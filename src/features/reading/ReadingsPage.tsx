@@ -1,6 +1,8 @@
 import { BookOpenText, CaretRight, CheckCircle, Timer } from '@phosphor-icons/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
+import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { LibraryTabs } from '@/components/LibraryTabs';
 import { PageHeader } from '@/components/PageHeader';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
@@ -16,6 +18,7 @@ import { SessionSummaryView } from '../session/SessionSummaryView';
 export function ReadingsPage() {
   const { lang, profile, content } = useActiveLanguage();
   const state = useStudyState(lang?.id, profile);
+
   const all = useMemo(() => (content ? readingsOf(content) : []), [content]);
 
   if (!lang || !content) return <ScreenSkeleton />;
@@ -24,7 +27,8 @@ export function ReadingsPage() {
 
   return (
     <div>
-      <PageHeader title="Lecturas" />
+      <PageHeader title="Biblioteca" right={profile ? <LanguageSwitcher lang={lang} profile={profile} /> : undefined} />
+      <LibraryTabs />
       <div className="px-5 pb-8">
         {groups.length === 0 ? (
           <EmptyState

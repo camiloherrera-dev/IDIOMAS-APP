@@ -91,6 +91,8 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const levelsParam = params.get('niveles') ?? '';
+  // palabras concretas (desde Vocabulario: un tema o una ficha)
+  const wordsParam = params.get('palabras') ?? '';
   const reduce = useReducedMotion();
   const [queue, setQueue] = useState<CardRow[] | null>(null);
   const [terms, setTerms] = useState<Map<string, Term> | null>(null);
@@ -112,9 +114,10 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       let q: CardRow[];
       if (free) {
         const levels = levelsParam.split(',').filter(Boolean);
-        const wanted =
-          termsOfLevels(termMap(content).values(), levels) ??
-          new Set((await db.cards.where('langId').equals(lang.id).toArray()).map((c) => c.termId));
+        const wanted = wordsParam
+          ? new Set(wordsParam.split(',').filter(Boolean))
+          : (termsOfLevels(termMap(content).values(), levels) ??
+            new Set((await db.cards.where('langId').equals(lang.id).toArray()).map((c) => c.termId)));
         q = await buildFreeQueue(lang.id, wanted);
       } else {
         const seen = await newSeenToday(lang.id);
@@ -130,7 +133,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       setQueue(q);
       shownAt.current = Date.now();
     })();
-  }, [lang, profile, content, queue, free, levelsParam]);
+  }, [lang, profile, content, queue, free, levelsParam, wordsParam]);
 
   const card = queue?.[index];
   const term = card ? terms?.get(card.termId) : undefined;
@@ -310,8 +313,8 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                 : 'No tienes tarjetas pendientes ahora mismo.'
           }
           action={
-            <Button size="lg" onClick={() => navigate(free ? '/repasar' : '/', { replace: true })}>
-              {free ? 'Volver a Repasar' : 'Ir a Hoy'}
+            <Button size="lg" onClick={() => (free ? navigate(-1) : navigate('/', { replace: true }))}>
+              {free ? 'Volver' : 'Ir a Hoy'}
             </Button>
           }
         />

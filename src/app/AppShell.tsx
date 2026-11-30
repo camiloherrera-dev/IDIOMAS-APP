@@ -1,20 +1,24 @@
-import { BookOpenText, Cards, House, Path, UserCircle, type Icon } from '@phosphor-icons/react';
+import { Books, Cards, House, Path, UserCircle, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { NavLink, Outlet } from 'react-router';
+import { NavLink, Outlet, useLocation } from 'react-router';
 import { cn } from '@/components/ui/cn';
 import { buildReviewQueue, newSeenToday } from '@/core/srs';
 import { useActiveLanguage } from '@/hooks/useLanguage';
+
+/** la pestaña Biblioteca agrupa palabras, guías, herramientas y lecturas */
+const LIBRARY = /^\/(palabras|guias|herramientas|lecturas)(\/|$)/;
 
 const TABS: { to: string; label: string; icon: Icon; end?: boolean }[] = [
   { to: '/', label: 'Hoy', icon: House, end: true },
   { to: '/ruta', label: 'Ruta', icon: Path },
   { to: '/repasar', label: 'Repasar', icon: Cards },
-  { to: '/guias', label: 'Guías', icon: BookOpenText },
+  { to: '/palabras', label: 'Biblioteca', icon: Books },
   { to: '/perfil', label: 'Perfil', icon: UserCircle },
 ];
 
 export function AppShell() {
   const { lang, profile } = useActiveLanguage();
+  const { pathname } = useLocation();
   const due = useLiveQuery(async () => {
     if (!lang || !profile) return 0;
     const seen = await newSeenToday(lang.id);
@@ -42,27 +46,31 @@ export function AppShell() {
               <NavLink
                 to={to}
                 end={end}
-                className={({ isActive }) =>
-                  cn(
+                className={({ isActive: active }) => {
+                  const isActive = active || (to === '/palabras' && LIBRARY.test(pathname));
+                  return cn(
                     'pressable relative flex flex-1 flex-col items-center justify-center gap-0.5 text-[0.7rem] font-semibold',
                     isActive ? 'text-accent' : 'text-ink-3',
-                  )
-                }
+                  );
+                }}
               >
-                {({ isActive }) => (
-                  <>
-                    <span className="relative">
-                      <TabIcon size={26} weight={isActive ? 'fill' : 'regular'} />
-                      {to === '/repasar' && Boolean(due) && (
-                        <span className="absolute -top-1 -right-2.5 min-w-[1.15rem] rounded-full bg-accent px-1 text-center text-[0.65rem] leading-[1.15rem] font-bold text-accent-ink tabular-nums">
-                          {due! > 99 ? '99+' : due}
-                          <span className="sr-only"> por repasar</span>
-                        </span>
-                      )}
-                    </span>
-                    {label}
-                  </>
-                )}
+                {({ isActive: active }) => {
+                  const isActive = active || (to === '/palabras' && LIBRARY.test(pathname));
+                  return (
+                    <>
+                      <span className="relative">
+                        <TabIcon size={26} weight={isActive ? 'fill' : 'regular'} />
+                        {to === '/repasar' && Boolean(due) && (
+                          <span className="absolute -top-1 -right-2.5 min-w-[1.15rem] rounded-full bg-accent px-1 text-center text-[0.65rem] leading-[1.15rem] font-bold text-accent-ink tabular-nums">
+                            {due! > 99 ? '99+' : due}
+                            <span className="sr-only"> por repasar</span>
+                          </span>
+                        )}
+                      </span>
+                      {label}
+                    </>
+                  );
+                }}
               </NavLink>
             </li>
           ))}

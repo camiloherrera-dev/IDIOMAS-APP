@@ -1,25 +1,29 @@
-import { ArrowLeft, BookBookmark, CheckCircle, MagnifyingGlass, Plus, Trash } from '@phosphor-icons/react';
+import { BookBookmark, CaretRight, MagnifyingGlass, Plus, Shuffle, Trash } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Suspense, useMemo, useState } from 'react';
-import { useNavigate } from 'react-router';
+import { useNavigate, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
+import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { LibraryTabs } from '@/components/LibraryTabs';
+import { PageHeader } from '@/components/PageHeader';
 import { SpeakButton } from '@/components/SpeakButton';
 import { TermText } from '@/components/TermText';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { EmptyState } from '@/components/ui/EmptyState';
-import { IconButton } from '@/components/ui/IconButton';
 import { Segmented } from '@/components/ui/Segmented';
 import { Sheet } from '@/components/ui/Sheet';
 import { ScreenSkeleton, Skeleton } from '@/components/ui/Skeleton';
 import { normalize, stripDiacritics } from '@/core/answer-check';
-import { addTermsToDeck, cardId } from '@/core/srs';
+import { addTermsToDeck, cardId, termsInDeck } from '@/core/srs';
+import { isHard, wordPlaces, wordStatus, type WordPlace, type WordStatus } from '@/core/vocab';
 import type { LanguagePack, Term } from '@/core/types';
 import { recordDeletion } from '@/db/sync';
-import { db } from '@/db';
+import { db, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
-type Filter = 'all' | 'deck' | 'mine';
+type Status = 'all' | WordStatus | 'hard';
+const MINE = 'mias';
 
 interface Entry extends Term {
   custom?: boolean;
@@ -27,19 +31,39 @@ interface Entry extends Term {
 
 const fold = (s: string) => stripDiacritics(normalize(s));
 
+const STATUS_LABEL: Record<WordStatus, string> = { new: 'Sin ver', learning: 'Aprendiendo', known: 'Sabida' };
+const STATUS_DOT: Record<WordStatus, string> = { new: 'bg-line', learning: 'bg-warn', known: 'bg-ok' };
+
+/**
+ * Vocabulario: todas las palabras del curso por nivel y por tema, con su estado (sin ver,
+ * aprendiendo, sabida), ficha, búsqueda, palabras propias y botones para practicar.
+ */
 export function DictionaryPage() {
-  const { lang, content } = useActiveLanguage();
+  const { lang, profile, content } = useActiveLanguage();
   const navigate = useNavigate();
+  const [params, setParams] = useSearchParams();
   const [q, setQ] = useState('');
-  const [filter, setFilter] = useState<Filter>('all');
+  const [status, setStatus] = useState<Status>('all');
+  const [hide, setHide] = useState(false);
+  const [shown, setShown] = useState<Set<string>>(new Set());
   const [selected, setSelected] = useState<Entry | null>(null);
   const [adding, setAdding] = useState(false);
 
+  const levels = lang?.levels ?? [];
+  const wanted = params.get('nivel') ?? '';
+  const level = wanted === MINE || levels.some((l) => l.id === wanted) ? wanted : '';
+  const setLevel = (v: string) => {
+    setShown(new Set());
+    setParams(v ? { nivel: v } : {}, { replace: true });
+  };
+
   const custom = useLiveQuery(() => (lang ? db.customTerms.where('langId').equals(lang.id).toArray() : []), [lang?.id]);
   const deck = useLiveQuery(
-    async () => new Set((lang ? await db.cards.where('langId').equals(lang.id).toArray() : []).map((c) => c.termId)),
-    [lang?.id],
+    () => (lang && content ? termsInDeck(lang.id, content.legacy) : Promise.resolve(new Map<string, CardRow>())),
+    [lang?.id, content],
   );
+
+  const places = useMemo(() => (content ? wordPlaces(content) : new Map<string, WordPlace>()), [content]);
 
   const entries: Entry[] = useMemo(() => {
     const mine: Entry[] = (custom ?? []).map((c) => ({
@@ -52,39 +76,135 @@ export function DictionaryPage() {
       examples: [],
       custom: true,
     }));
-    return [...mine, ...(content?.vocab ?? [])];
-  }, [custom, content]);
+    // las del curso en el orden de la ruta
+    const course = [...(content?.vocab ?? [])].sort(
+      (a, b) => (places.get(a.id)?.order ?? 1e9) - (places.get(b.id)?.order ?? 1e9),
+    );
+    return [...mine, ...course];
+  }, [custom, content, places]);
+
+  const inLevel = useMemo(
+    () => entries.filter((e) => (level === MINE ? e.custom : !level || e.level === level)),
+    [entries, level],
+  );
+
+  const counts = useMemo(() => {
+    const c = { new: 0, learning: 0, known: 0, hard: 0 };
+    for (const e of inLevel) {
+      const card = deck?.get(e.id);
+      c[wordStatus(card)]++;
+      if (isHard(card)) c.hard++;
+    }
+    return c;
+  }, [inLevel, deck]);
 
   const list = useMemo(() => {
     const query = fold(q);
-    return entries.filter((e) => {
-      if (filter === 'deck' && !deck?.has(e.id)) return false;
-      if (filter === 'mine' && !e.custom) return false;
+    return inLevel.filter((e) => {
+      const card = deck?.get(e.id);
+      if (status === 'hard' ? !isHard(card) : status !== 'all' && wordStatus(card) !== status) return false;
       if (!query) return true;
       return [e.term, e.reading ?? '', e.meaning.es, ...e.tags].some((s) => fold(s).includes(query));
     });
-  }, [entries, q, filter, deck]);
+  }, [inLevel, q, status, deck]);
 
-  if (!lang || !content || !deck) return <ScreenSkeleton />;
+  // con un nivel elegido y sin búsqueda, por tema
+  const groups = useMemo(() => {
+    if (!level || level === MINE || q) return [{ topic: '', items: list }];
+    const out: { topic: string; items: Entry[] }[] = [];
+    for (const e of list) {
+      const topic = places.get(e.id)?.topic ?? 'Otras';
+      const last = out[out.length - 1];
+      if (last?.topic === topic) last.items.push(e);
+      else out.push({ topic, items: [e] });
+    }
+    return out;
+  }, [list, level, q, places]);
+
+  if (!lang || !content || !deck || !profile) return <ScreenSkeleton />;
+
+  const practice = (items: Entry[]) => {
+    const ids = items.filter((e) => deck.has(e.id)).map((e) => e.id);
+    if (ids.length) navigate(`/repasar/libre?palabras=${encodeURIComponent(ids.join(','))}`);
+  };
+  const unseen = inLevel.filter((e) => !e.custom && !deck.has(e.id));
+  const levelName = levels.find((l) => l.id === level)?.name;
 
   return (
     <div>
-      <header className="pt-safe flex items-center justify-between gap-2 px-3 pb-1">
-        <IconButton label="Volver" onClick={() => navigate(-1)}>
-          <ArrowLeft size={22} weight="bold" />
-        </IconButton>
-        <Button size="sm" variant="secondary" onClick={() => setAdding(true)}>
-          <Plus size={16} weight="bold" />
-          Agregar palabra
-        </Button>
-      </header>
+      <PageHeader title="Biblioteca" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <LibraryTabs />
       <div className="px-5">
-        <h1 className="pt-1 text-[2rem] leading-tight font-bold tracking-tight">Mis palabras</h1>
-        <p className="text-ink-2">
-          {entries.length} en el curso de {lang.name.toLowerCase()}, {deck.size} en tu mazo.
-        </p>
+        <div className="mt-4 flex items-center justify-between gap-3">
+          <h2 className="text-xl font-bold tracking-tight">Vocabulario</h2>
+          <Button size="sm" variant="secondary" onClick={() => setAdding(true)}>
+            <Plus size={16} weight="bold" />
+            Agregar palabra
+          </Button>
+        </div>
 
-        <label className="relative mt-5 block">
+        <div className="no-scrollbar -mx-5 mt-3 flex gap-2 overflow-x-auto px-5" role="radiogroup" aria-label="Nivel">
+          {[{ id: '', name: 'Todas' }, ...levels, { id: MINE, name: 'Mías' }].map((l) => (
+            <button
+              key={l.id || 'todas'}
+              type="button"
+              role="radio"
+              aria-checked={level === l.id}
+              onClick={() => setLevel(l.id)}
+              className={cn(
+                'pressable shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold whitespace-nowrap',
+                level === l.id ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-2',
+              )}
+            >
+              {l.name}
+            </button>
+          ))}
+        </div>
+
+        {level !== MINE && (
+          <section className="card mt-4 p-4" aria-label="Resumen">
+            <p className="text-sm text-ink-2 tabular-nums">
+              {levelName ?? 'Todo el curso'}: <strong className="text-ink">{counts.known}</strong> sabidas ·{' '}
+              <strong className="text-ink">{counts.learning}</strong> aprendiendo · {counts.new} sin ver
+            </p>
+            <div className="mt-2 flex h-2.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
+              <span className="bg-ok" style={{ width: `${(counts.known / Math.max(1, inLevel.length)) * 100}%` }} />
+              <span className="bg-warn" style={{ width: `${(counts.learning / Math.max(1, inLevel.length)) * 100}%` }} />
+            </div>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Button size="sm" disabled={counts.known + counts.learning === 0} onClick={() => practice(inLevel)}>
+                <Shuffle size={16} weight="bold" />
+                Practicar {levelName ?? 'todo'}
+              </Button>
+              {level && unseen.length > 0 && (
+                <Button
+                  size="sm"
+                  variant="secondary"
+                  onClick={async () => {
+                    const n = await addTermsToDeck(
+                      lang.id,
+                      unseen.map((e) => e.id),
+                      new Date(),
+                      db,
+                      content.legacy,
+                    );
+                    toast.success(`${n} palabras agregadas a tu mazo`, {
+                      description:
+                        profile.nextDayNew === false
+                          ? 'Entran al repaso poco a poco, según tus palabras nuevas por día.'
+                          : 'Te saldrán en el repaso desde mañana.',
+                    });
+                  }}
+                >
+                  <Plus size={16} weight="bold" />
+                  Agregar las {unseen.length} sin ver
+                </Button>
+              )}
+            </div>
+          </section>
+        )}
+
+        <label className="relative mt-4 block">
           <span className="sr-only">Buscar palabra</span>
           <MagnifyingGlass size={20} className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-ink-3" />
           <input
@@ -98,29 +218,42 @@ export function DictionaryPage() {
           />
         </label>
 
-        <Segmented
-          className="mt-3"
-          label="Filtrar"
-          value={filter}
-          onChange={setFilter}
-          options={[
-            { value: 'all', label: 'Todas' },
-            { value: 'deck', label: 'En mi mazo' },
-            { value: 'mine', label: 'Agregadas por mí' },
-          ]}
-        />
+        <div className="mt-3 flex items-center gap-2">
+          <Segmented
+            className="min-w-0 flex-1"
+            label="Estado"
+            value={status}
+            onChange={setStatus}
+            options={[
+              { value: 'all', label: 'Todas' },
+              { value: 'new', label: `Sin ver` },
+              { value: 'learning', label: `Aprendiendo` },
+              { value: 'known', label: `Sabidas` },
+              { value: 'hard', label: `Difíciles${counts.hard ? ` (${counts.hard})` : ''}` },
+            ]}
+          />
+        </div>
+        <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm font-medium text-ink-2">
+          <input
+            type="checkbox"
+            checked={hide}
+            onChange={(e) => setHide(e.target.checked)}
+            className="size-4 accent-[var(--c-accent)]"
+          />
+          Ocultar significados para ponerme a prueba
+        </label>
 
         {list.length === 0 ? (
           <EmptyState
             icon={<BookBookmark size={26} weight="fill" />}
-            title={filter === 'mine' && !q ? 'Aún no agregaste palabras' : 'Sin resultados'}
+            title={level === MINE && !q ? 'Aún no agregaste palabras' : 'Sin resultados'}
             body={
-              filter === 'mine' && !q
+              level === MINE && !q
                 ? 'Guarda aquí palabras que encuentres en series, canciones o conversaciones.'
                 : 'Prueba con otra palabra o cambia el filtro.'
             }
             action={
-              filter === 'mine' && !q ? (
+              level === MINE && !q ? (
                 <Button onClick={() => setAdding(true)}>
                   <Plus size={16} weight="bold" /> Agregar palabra
                 </Button>
@@ -128,35 +261,86 @@ export function DictionaryPage() {
             }
           />
         ) : (
-          <ul className="card mt-4 mb-4 divide-y divide-line overflow-hidden">
-            {list.map((e) => (
-              <li key={e.id}>
-                <button
-                  type="button"
-                  onClick={() => setSelected(e)}
-                  className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-sunken active:bg-sunken"
-                >
-                  <span className="min-w-0 flex-1">
-                    <span className="flex items-baseline gap-2">
-                      <span lang={lang.locale} className={cn('font-semibold', lang.script === 'hanzi' && 'font-han text-xl')}>
-                        {e.term}
-                      </span>
-                      {e.reading && <span className="truncate text-sm text-ink-3">{e.reading}</span>}
-                    </span>
-                    <span className="block truncate text-sm text-ink-2">{e.meaning.es}</span>
-                  </span>
-                  {deck.has(e.id) && (
-                    <CheckCircle size={20} weight="fill" className="shrink-0 text-accent" aria-label="En tu mazo" />
+          groups.map((g) => (
+            <section key={g.topic || 'lista'} className="mt-5 mb-2" aria-label={g.topic || 'Palabras'}>
+              {g.topic && (
+                <div className="mb-2 flex items-center justify-between gap-3">
+                  <h3 className="font-bold tracking-tight">
+                    {g.topic} <span className="font-medium text-ink-3 tabular-nums">· {g.items.length}</span>
+                  </h3>
+                  {g.items.some((e) => deck.has(e.id)) && (
+                    <button type="button" className="text-sm font-semibold text-accent" onClick={() => practice(g.items)}>
+                      Practicar
+                    </button>
                   )}
-                </button>
-              </li>
-            ))}
-          </ul>
+                </div>
+              )}
+              <ul className="card divide-y divide-line overflow-hidden">
+                {g.items.map((e) => {
+                  const card = deck.get(e.id);
+                  const st = wordStatus(card);
+                  const veiled = hide && !shown.has(e.id);
+                  return (
+                    <li key={e.id} className="flex items-center">
+                      <button
+                        type="button"
+                        onClick={() => setSelected(e)}
+                        className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-sunken active:bg-sunken"
+                      >
+                        <span className={cn('size-2.5 shrink-0 rounded-full', STATUS_DOT[st])} aria-label={STATUS_LABEL[st]} />
+                        <span className="min-w-0 flex-1">
+                          <span className="flex items-baseline gap-2">
+                            <span
+                              lang={lang.locale}
+                              className={cn('font-semibold', lang.script === 'hanzi' && 'font-han text-xl')}
+                            >
+                              {e.term}
+                            </span>
+                            {e.reading && !veiled && <span className="truncate text-sm text-ink-3">{e.reading}</span>}
+                          </span>
+                          {!veiled && <span className="block truncate text-sm text-ink-2">{e.meaning.es}</span>}
+                        </span>
+                        {isHard(card) && (
+                          <span className="shrink-0 rounded-full bg-bad-soft px-2 py-0.5 text-xs font-semibold text-bad">
+                            difícil
+                          </span>
+                        )}
+                      </button>
+                      {veiled && (
+                        <button
+                          type="button"
+                          className="mr-3 shrink-0 rounded-full bg-sunken px-3 py-1.5 text-sm font-semibold text-ink-2"
+                          onClick={() => setShown((s) => new Set(s).add(e.id))}
+                          aria-label={`Ver el significado de ${e.term}`}
+                        >
+                          Ver
+                        </button>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ))
         )}
+        <div className="h-4" />
       </div>
 
       <Sheet open={Boolean(selected)} onClose={() => setSelected(null)} title={selected ? 'Ficha de palabra' : ''}>
-        {selected && <TermDetail entry={selected} lang={lang} inDeck={deck.has(selected.id)} onDone={() => setSelected(null)} />}
+        {selected && (
+          <TermDetail
+            entry={selected}
+            lang={lang}
+            card={deck.get(selected.id)}
+            place={places.get(selected.id)}
+            legacy={content.legacy}
+            onDone={() => setSelected(null)}
+            onOpen={(to) => {
+              setSelected(null);
+              navigate(to);
+            }}
+          />
+        )}
       </Sheet>
 
       <Sheet open={adding} onClose={() => setAdding(false)} title="Agregar palabra">
@@ -166,9 +350,39 @@ export function DictionaryPage() {
   );
 }
 
-function TermDetail({ entry, lang, inDeck, onDone }: { entry: Entry; lang: LanguagePack; inDeck: boolean; onDone: () => void }) {
+function TermDetail({
+  entry,
+  lang,
+  card,
+  place,
+  legacy,
+  onDone,
+  onOpen,
+}: {
+  entry: Entry;
+  lang: LanguagePack;
+  card: CardRow | undefined;
+  place: WordPlace | undefined;
+  legacy?: Record<string, string>;
+  onDone: () => void;
+  onOpen: (to: string) => void;
+}) {
+  const inDeck = Boolean(card);
+  const st = wordStatus(card);
   return (
     <div className="flex flex-col gap-5 px-2 pb-3">
+      <p className="flex flex-wrap items-center gap-2 text-sm">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-sunken px-2.5 py-1 font-semibold">
+          <span className={cn('size-2 rounded-full', STATUS_DOT[st])} aria-hidden />
+          {STATUS_LABEL[st]}
+        </span>
+        {entry.level && (
+          <span className="rounded-full bg-sunken px-2.5 py-1 font-semibold text-ink-2">
+            {lang.levels.find((l) => l.id === entry.level)?.name ?? entry.level}
+          </span>
+        )}
+        {card && card.lapses > 0 && <span className="text-ink-3">{card.lapses} fallos</span>}
+      </p>
       <div className="flex items-center gap-4">
         <SpeakButton text={entry.term} locale={lang.locale} />
         <TermText lang={lang} term={entry} size="lg" />
@@ -194,6 +408,21 @@ function TermDetail({ entry, lang, inDeck, onDone }: { entry: Entry; lang: Langu
             </li>
           ))}
         </ul>
+      )}
+
+      {place && (
+        <button
+          type="button"
+          onClick={() => onOpen(`/leccion/${place.lesson.id}`)}
+          className="flex items-center justify-between gap-3 rounded-[var(--radius-control)] bg-sunken px-4 py-3 text-left"
+        >
+          <span>
+            <span className="block text-xs font-semibold text-ink-3">Se enseña en</span>
+            <span className="block font-semibold">{place.lesson.title}</span>
+            <span className="block text-sm text-ink-2">{place.topic}</span>
+          </span>
+          <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />
+        </button>
       )}
 
       {lang.termDetail && (
@@ -225,14 +454,14 @@ function TermDetail({ entry, lang, inDeck, onDone }: { entry: Entry; lang: Langu
           <Trash size={18} weight="bold" /> Eliminar palabra
         </Button>
       ) : inDeck ? (
-        <p className="flex items-center gap-2 text-sm font-medium text-ink-2">
-          <CheckCircle size={18} weight="fill" className="text-accent" /> Ya está en tu mazo de repaso.
-        </p>
+        <Button size="lg" variant="secondary" onClick={() => onOpen(`/repasar/libre?palabras=${encodeURIComponent(entry.id)}`)}>
+          <Shuffle size={18} weight="bold" /> Practicar esta palabra
+        </Button>
       ) : (
         <Button
           size="lg"
           onClick={async () => {
-            await addTermsToDeck(lang.id, [entry.id]);
+            await addTermsToDeck(lang.id, [entry.id], new Date(), db, legacy);
             toast.success('Agregada a tu mazo');
             onDone();
           }}

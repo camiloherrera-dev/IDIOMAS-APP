@@ -116,7 +116,7 @@ export function ProfilePage() {
         </section>
 
         <ul className="card mb-2 divide-y divide-line overflow-hidden">
-          <LinkRow to="/palabras" icon={BookBookmark} label="Mis palabras" />
+          <LinkRow to="/palabras" icon={BookBookmark} label="Vocabulario" />
           <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
           <li>
             <button

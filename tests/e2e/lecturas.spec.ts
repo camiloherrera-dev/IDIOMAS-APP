@@ -12,7 +12,10 @@ test('lecturas, escritura, subtítulo de audio y ajuste de pinyin', async ({ pag
   // lista de lecturas, desde Repasar
   await page.goto('/repasar');
   await page.getByRole('link', { name: /Lecturas/ }).click();
-  await expect(page.getByRole('heading', { name: 'Lecturas', level: 1 })).toBeVisible();
+  await expect(page.getByRole('navigation', { name: 'Biblioteca' }).getByRole('link', { name: 'Lecturas' })).toHaveAttribute(
+    'aria-current',
+    'page',
+  );
   await expect(page.getByText('con tiempo')).toHaveCount(2);
   await shot(page, 'lec-01-lista');
 

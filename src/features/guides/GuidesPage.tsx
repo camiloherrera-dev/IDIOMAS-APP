@@ -2,6 +2,7 @@ import { CaretRight, MagnifyingGlass, Wrench } from '@phosphor-icons/react';
 import { useState } from 'react';
 import { Link } from 'react-router';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { LibraryTabs } from '@/components/LibraryTabs';
 import { PageHeader } from '@/components/PageHeader';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { useActiveLanguage } from '@/hooks/useLanguage';
@@ -19,7 +20,8 @@ export function GuidesPage() {
 
   return (
     <div>
-      <PageHeader title="Guías" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <PageHeader title="Biblioteca" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <LibraryTabs />
 
       <div className="px-5">
         {lang.tools && lang.tools.length > 0 && !query && (

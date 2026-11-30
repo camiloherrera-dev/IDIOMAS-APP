@@ -242,8 +242,8 @@ export function ReviewHome() {
             <BookBookmark size={22} weight="fill" />
           </span>
           <span className="flex-1">
-            <span className="block font-semibold">Mis palabras</span>
-            <span className="block text-sm text-ink-3">Diccionario, búsqueda y palabras propias</span>
+            <span className="block font-semibold">Vocabulario</span>
+            <span className="block text-sm text-ink-3">Palabras por nivel y tema, con su estado, y palabras propias</span>
           </span>
           <CaretRight size={18} weight="bold" className="text-ink-3" />
         </Link>
