@@ -7,7 +7,7 @@
       "destination": "/api/auth?__auth=:path*"
     },
     {
-      "source": "/((?!api/|assets/|icons/|sw.js|workbox-|manifest.webmanifest).*)",
+      "source": "/((?!api/|assets/|icons/|\\.well-known/|sw.js|workbox-|manifest.webmanifest).*)",
       "destination": "/index.html"
     }
   ],

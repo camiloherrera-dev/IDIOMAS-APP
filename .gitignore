@@ -22,3 +22,10 @@ __pycache__
 
 # listas oficiales de referencia del curso de alemán (tienen derechos de autor)
 content-src/de/referencia/
+
+# Android: la clave de firma nunca va al repositorio
+android/*.keystore
+android/app/
+android/build/
+android/*.apk
+android/*.aab
