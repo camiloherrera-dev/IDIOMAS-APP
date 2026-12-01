@@ -62,6 +62,9 @@ jobs:
           mkdir -p ~/.bubblewrap
           echo "{\"jdkPath\":\"$JAVA_HOME\",\"androidSdkPath\":\"$ANDROID_HOME\"}" > ~/.bubblewrap/config.json
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          # Bubblewrap busca las herramientas en la ruta antigua «tools/»: se enlaza a cmdline-tools
+          [ -e "$ANDROID_HOME/tools/bin/sdkmanager" ] || sudo ln -sfn "$ANDROID_HOME/cmdline-tools/latest" "$ANDROID_HOME/tools"
+          ls "$ANDROID_HOME/build-tools" | tail -3
 
       - name: Generar el proyecto y compilar
         working-directory: android
