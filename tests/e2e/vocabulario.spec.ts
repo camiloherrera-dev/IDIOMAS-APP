@@ -54,3 +54,45 @@ test('vocabulario por nivel y tema, con estado, ficha y práctica', async ({ pag
 
   expect(errors.filter((e) => !IGNORED_ERRORS.test(e))).toEqual([]);
 });
+
+test('alemán: artículo con color, plural, búsqueda por plural, filtro der/die/das y cobertura', async ({ page }) => {
+  test.setTimeout(120_000);
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+
+  await onboard(page, 'Alemán');
+  await page.goto('/palabras?nivel=A1');
+  await expect(page.getByRole('heading', { name: 'Vocabulario' })).toBeVisible();
+
+  // la búsqueda por el plural encuentra la palabra, que se muestra con su artículo y su plural
+  await page.getByRole('searchbox', { name: 'Buscar palabra' }).fill('tische');
+  const row = page.locator('ul.card > li').filter({ hasText: 'Tisch' });
+  await expect(row).toHaveCount(1);
+  await expect(row.getByText('der', { exact: true })).toHaveClass(/text-der/);
+  await expect(row.getByText(/die Tische/)).toBeVisible();
+  await shot(page, 'voc-de-01-busqueda');
+
+  // la ficha muestra el género y el plural junto al nivel
+  await row.getByRole('button').first().click();
+  const sheet = page.getByRole('dialog');
+  await expect(sheet.getByText('Masculino', { exact: true })).toBeVisible();
+  await expect(sheet.getByText('Plural: die Tische', { exact: true })).toBeVisible();
+  await shot(page, 'voc-de-02-ficha');
+  await page.keyboard.press('Escape');
+
+  // filtro por artículo: con «das» solo quedan neutros
+  await page.getByRole('searchbox', { name: 'Buscar palabra' }).fill('');
+  await page.getByRole('radio', { name: 'das', exact: true }).click();
+  const leads = page.locator('ul.card > li .text-der, ul.card > li .text-die');
+  await expect(page.locator('ul.card > li .text-das').first()).toBeVisible();
+  await expect(leads).toHaveCount(0);
+  await shot(page, 'voc-de-03-das');
+
+  // el perfil muestra el vocabulario por nivel y enlaza a cada uno
+  await page.goto('/perfil');
+  await page.getByRole('link', { name: /^B1/ }).click();
+  await expect(page).toHaveURL(/palabras\?nivel=B1/);
+
+  expect(errors.filter((e) => !IGNORED_ERRORS.test(e))).toEqual([]);
+});

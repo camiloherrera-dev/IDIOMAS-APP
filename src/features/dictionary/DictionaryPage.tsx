@@ -14,9 +14,8 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { Segmented } from '@/components/ui/Segmented';
 import { Sheet } from '@/components/ui/Sheet';
 import { ScreenSkeleton, Skeleton } from '@/components/ui/Skeleton';
-import { normalize, stripDiacritics } from '@/core/answer-check';
 import { addTermsToDeck, cardId, termsInDeck } from '@/core/srs';
-import { isHard, wordPlaces, wordStatus, type WordPlace, type WordStatus } from '@/core/vocab';
+import { isHard, wordMatches, wordPlaces, wordStatus, type WordPlace, type WordStatus } from '@/core/vocab';
 import type { LanguagePack, Term } from '@/core/types';
 import { recordDeletion } from '@/db/sync';
 import { db, type CardRow } from '@/db';
@@ -28,8 +27,6 @@ const MINE = 'mias';
 interface Entry extends Term {
   custom?: boolean;
 }
-
-const fold = (s: string) => stripDiacritics(normalize(s));
 
 const STATUS_LABEL: Record<WordStatus, string> = { new: 'Sin ver', learning: 'Aprendiendo', known: 'Sabida' };
 const STATUS_DOT: Record<WordStatus, string> = { new: 'bg-line', learning: 'bg-warn', known: 'bg-ok' };
@@ -48,6 +45,7 @@ export function DictionaryPage() {
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [selected, setSelected] = useState<Entry | null>(null);
   const [adding, setAdding] = useState(false);
+  const [group, setGroup] = useState('');
 
   const levels = lang?.levels ?? [];
   const wanted = params.get('nivel') ?? '';
@@ -99,14 +97,14 @@ export function DictionaryPage() {
   }, [inLevel, deck]);
 
   const list = useMemo(() => {
-    const query = fold(q);
     return inLevel.filter((e) => {
       const card = deck?.get(e.id);
       if (status === 'hard' ? !isHard(card) : status !== 'all' && wordStatus(card) !== status) return false;
-      if (!query) return true;
-      return [e.term, e.reading ?? '', e.meaning.es, ...e.tags].some((s) => fold(s).includes(query));
+      // el filtro del idioma (der, die, das) solo cuenta donde se muestra
+      if (group && lang?.wordFilter && level !== MINE && lang.wordGrammar?.(e)?.group !== group) return false;
+      return wordMatches(e, q, lang);
     });
-  }, [inLevel, q, status, deck]);
+  }, [inLevel, q, status, deck, group, lang, level]);
 
   // con un nivel elegido y sin búsqueda, por tema
   const groups = useMemo(() => {
@@ -233,6 +231,15 @@ export function DictionaryPage() {
             ]}
           />
         </div>
+        {lang.wordFilter && level !== MINE && (
+          <Segmented
+            className="mt-2"
+            label={lang.wordFilter.label}
+            value={group}
+            onChange={setGroup}
+            options={[{ value: '', label: `${lang.wordFilter.label}: todos` }, ...lang.wordFilter.options]}
+          />
+        )}
         <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm font-medium text-ink-2">
           <input
             type="checkbox"
@@ -290,12 +297,7 @@ export function DictionaryPage() {
                         <span className={cn('size-2.5 shrink-0 rounded-full', STATUS_DOT[st])} aria-label={STATUS_LABEL[st]} />
                         <span className="min-w-0 flex-1">
                           <span className="flex items-baseline gap-2">
-                            <span
-                              lang={lang.locale}
-                              className={cn('font-semibold', lang.script === 'hanzi' && 'font-han text-xl')}
-                            >
-                              {e.term}
-                            </span>
+                            <WordLabel lang={lang} entry={e} />
                             {e.reading && !veiled && <span className="truncate text-sm text-ink-3">{e.reading}</span>}
                           </span>
                           {!veiled && <span className="block truncate text-sm text-ink-2">{e.meaning.es}</span>}
@@ -350,6 +352,25 @@ export function DictionaryPage() {
   );
 }
 
+/** la palabra en la lista: con artículo de color y plural en gris si el idioma lo define */
+function WordLabel({ lang, entry }: { lang: LanguagePack; entry: Entry }) {
+  const g = lang.wordGrammar?.(entry);
+  if (!g) {
+    return (
+      <span lang={lang.locale} className={cn('font-semibold', lang.script === 'hanzi' && 'font-han text-xl')}>
+        {entry.term}
+      </span>
+    );
+  }
+  return (
+    <span lang={lang.locale} className="min-w-0 truncate">
+      {g.lead && <span className={cn('font-bold', g.lead.className)}>{g.lead.text} </span>}
+      <span className="font-semibold">{g.base}</span>
+      {g.aside && <span className="text-sm text-ink-3"> · {g.aside}</span>}
+    </span>
+  );
+}
+
 function TermDetail({
   entry,
   lang,
@@ -369,6 +390,7 @@ function TermDetail({
 }) {
   const inDeck = Boolean(card);
   const st = wordStatus(card);
+  const grammar = lang.wordGrammar?.(entry);
   return (
     <div className="flex flex-col gap-5 px-2 pb-3">
       <p className="flex flex-wrap items-center gap-2 text-sm">
@@ -381,6 +403,11 @@ function TermDetail({
             {lang.levels.find((l) => l.id === entry.level)?.name ?? entry.level}
           </span>
         )}
+        {grammar?.facts.map((f) => (
+          <span key={f} className="rounded-full bg-sunken px-2.5 py-1 font-semibold text-ink-2">
+            {f}
+          </span>
+        ))}
         {card && card.lapses > 0 && <span className="text-ink-3">{card.lapses} fallos</span>}
       </p>
       <div className="flex items-center gap-4">

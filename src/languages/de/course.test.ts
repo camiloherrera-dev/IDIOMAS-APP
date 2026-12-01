@@ -61,6 +61,28 @@ describe('curso de alemán', () => {
     expect(bad.map((t) => t.term)).toEqual([]);
   });
 
+  it('toda palabra tiene un nivel del curso y los sustantivos con artículo muestran artículo y género', () => {
+    const levels = new Set(de.levels.map((l) => l.id));
+    expect(content.vocab.filter((t) => !t.level || !levels.has(t.level)).map((t) => t.term)).toEqual([]);
+    const bad = content.vocab.filter((t) => {
+      if (t.pos !== 'sustantivo' || !/^(der|die|das) /.test(t.term)) return false;
+      const x = (t.extra ?? {}) as { gender?: string; plural?: string };
+      const g = de.wordGrammar?.(t);
+      const pluralOk = x.plural === 'sin plural' || x.plural === 'solo plural' || /^die \S/.test(x.plural ?? '');
+      return !['m', 'f', 'n', 'pl'].includes(x.gender ?? '') || !pluralOk || !g?.lead || g.facts.length === 0;
+    });
+    expect(bad.map((t) => t.term)).toEqual([]);
+  });
+
+  it('la cobertura del perfil cubre todos los niveles y cada uno tiene palabras', () => {
+    expect(de.coverage?.map((c) => c.level)).toEqual(de.levels.map((l) => l.id));
+    for (const { level } of de.coverage ?? [])
+      expect(
+        content.vocab.some((t) => t.level === level),
+        level,
+      ).toBe(true);
+  });
+
   it('las frases llevan palabra foco', () => {
     for (const { lesson } of flattenLessons(content))
       for (const s of lesson.sentences)

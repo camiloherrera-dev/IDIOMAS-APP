@@ -3,6 +3,7 @@ import { buildContent } from '@/core/content/build';
 import type { LanguagePack } from '@/core/types';
 import { deArticlePlugin } from './exercises/Article';
 import { deGapPlugin } from './exercises/Gap';
+import { germanWordGrammar } from './utils/grammar';
 import { normalizeGerman } from './utils/normalize';
 
 const de: LanguagePack = {
@@ -27,6 +28,13 @@ const de: LanguagePack = {
     { id: 'B1', name: 'B1 · Intermedio' },
     { id: 'B2', name: 'B2 · Intermedio alto' },
   ],
+  // A1 a B1 siguen las listas del Goethe-Zertifikat; B2 no tiene lista oficial y se arma por temas del examen
+  coverage: [
+    { level: 'A1', label: 'A1' },
+    { level: 'A2', label: 'A2' },
+    { level: 'B1', label: 'B1' },
+    { level: 'B2', label: 'B2' },
+  ],
   // una diéresis olvidada (schon/schön) cuenta como "casi correcto"
   answerCheck: { diacritics: 'lenient', typoTolerance: true },
   normalizeAnswer: normalizeGerman,
@@ -38,6 +46,15 @@ const de: LanguagePack = {
       legacy: () => import('./content/legacy.json').then((m) => m.default),
       legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
     }),
+  wordGrammar: germanWordGrammar,
+  wordFilter: {
+    label: 'Artículo',
+    options: [
+      { value: 'der', label: 'der' },
+      { value: 'die', label: 'die' },
+      { value: 'das', label: 'das' },
+    ],
+  },
   exercises: [deArticlePlugin, deGapPlugin],
   // el género se aprende produciéndolo: cada sustantivo trae su ejercicio de der/die/das
   drills: (term) => {

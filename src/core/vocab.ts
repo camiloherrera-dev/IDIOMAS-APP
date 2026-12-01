@@ -1,6 +1,7 @@
+import { normalize, stripDiacritics } from './answer-check';
 import { isKnown } from './srs';
 import { flattenLessons } from './lessons';
-import type { LanguageContent, Lesson } from './types';
+import type { LanguageContent, LanguagePack, Lesson, Term } from './types';
 import type { CardRow } from '@/db';
 
 export type WordStatus = 'new' | 'learning' | 'known';
@@ -38,4 +39,17 @@ export function wordPlaces(content: LanguageContent): Map<string, WordPlace> {
   }
   placeCache.set(content, out);
   return out;
+}
+
+/** para buscar: minúsculas y sin tildes ni diéresis («schon» encuentra «schön») */
+export const foldSearch = (s: string) => stripDiacritics(normalize(s));
+
+type Searchable = Pick<Term, 'term' | 'reading' | 'meaning' | 'tags'> & Partial<Pick<Term, 'pos' | 'extra'>>;
+
+/** la palabra coincide con la búsqueda (término, lectura, significado, etiquetas y formas del idioma, como el plural) */
+export function wordMatches(term: Searchable, query: string, lang?: Pick<LanguagePack, 'wordGrammar'>): boolean {
+  const q = foldSearch(query);
+  if (!q) return true;
+  const forms = lang?.wordGrammar?.(term)?.forms ?? [];
+  return [term.term, term.reading ?? '', term.meaning.es, ...term.tags, ...forms].some((s) => foldSearch(s).includes(q));
 }
