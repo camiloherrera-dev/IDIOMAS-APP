@@ -55,6 +55,9 @@ export function authOptions(): BetterAuthOptions {
       : {},
     session: { expiresIn: 60 * 24 * 60 * 60, updateAge: 24 * 60 * 60 },
     user: { deleteUser: { enabled: true } },
+    // Google solo se une a una cuenta existente si su correo ya está verificado: evita que alguien
+    // registre tu correo con su contraseña y luego herede tu cuenta cuando entras con Google.
+    account: { accountLinking: { enabled: true, requireLocalEmailVerified: true, allowDifferentEmails: false } },
     rateLimit: {
       enabled: !dev,
       storage: 'database',
@@ -62,7 +65,8 @@ export function authOptions(): BetterAuthOptions {
       max: 120,
       customRules: {
         '/sign-in/email': { window: 60, max: 6 },
-        '/sign-up/email': { window: 60, max: 4 },
+        // cuentas nuevas: pocas por hora y por IP, para que no se puedan crear en masa
+        '/sign-up/email': { window: 60 * 60, max: 5 },
         '/change-password': { window: 60, max: 5 },
         '/delete-user': { window: 60, max: 5 },
       },

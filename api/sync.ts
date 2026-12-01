@@ -1,26 +1,36 @@
 /**
- * Función serverless (Vercel) que guarda el progreso en Neon (Postgres).
+ * Sincronización ANTIGUA por código (antes de las cuentas). Se mantiene solo para que quien
+ * ya tenía un código pueda seguir usándolo y pasarlo a su cuenta (/api/legacy-import).
  *
- *   POST   /api/sync  { code, mode, snapshot }  → { snapshot }   fusiona y devuelve
- *   DELETE /api/sync  { code }                   → { ok: true }   borra los datos
+ *   POST   /api/sync  { code, mode: 'link' | 'sync', snapshot }  → { snapshot }
+ *   DELETE /api/sync  { code }                                     → { ok: true }
  *
- * Variables de entorno: DATABASE_URL (cadena de conexión de Neon).
- * Opcional: ALLOWED_ORIGINS (orígenes permitidos separados por coma; por defecto *).
+ * Endurecido:
+ * - Ya NO crea códigos nuevos (mode 'create' → 410): sin sesión ni límite, cualquiera podía
+ *   llenar la base. Para reactivarlo temporalmente: LEGACY_SYNC_CREATE=1.
+ * - Solo acepta peticiones de la propia app (o de ALLOWED_ORIGINS); sin CORS abierto.
+ * - Límite de tamaño por petición y por código guardado.
  *
+ * Variables de entorno: DATABASE_URL. Opcional: ALLOWED_ORIGINS, LEGACY_SYNC_CREATE.
  * El código nunca se guarda: la fila se identifica con su SHA-256.
  */
 import { createHash } from 'node:crypto';
 import { neon } from '@neondatabase/serverless';
 import { emptySnapshot, isSnapshot, mergeSnapshots, SYNC_CODE_RE, type SyncSnapshot } from '../src/db/sync/merge.js';
+import { allowedOrigins, sameOrigin } from './_lib/http.js';
 
-const MAX_BYTES = 4 * 1024 * 1024;
+/** tamaño máximo de una petición y de lo guardado por código */
+const MAX_BYTES = 1_500_000;
+const MAX_STORED_BYTES = 3_000_000;
 
+const creationEnabled = () => process.env.LEGACY_SYNC_CREATE === '1';
+
+/** CORS solo para orígenes listados en ALLOWED_ORIGINS (p. ej. la app en GitHub Pages) */
 function cors(request: Request): Record<string, string> {
-  const allowed = (process.env.ALLOWED_ORIGINS ?? '*').split(',').map((s) => s.trim());
   const origin = request.headers.get('origin') ?? '';
-  const allow = allowed.includes('*') ? '*' : allowed.includes(origin) ? origin : allowed[0];
+  if (!allowedOrigins().includes(origin)) return { Vary: 'Origin' };
   return {
-    'Access-Control-Allow-Origin': allow,
+    'Access-Control-Allow-Origin': origin,
     'Access-Control-Allow-Methods': 'POST, DELETE, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type',
     'Access-Control-Max-Age': '86400',
@@ -75,9 +85,12 @@ export function OPTIONS(request: Request) {
 
 export async function POST(request: Request) {
   try {
+    if (!sameOrigin(request)) return json(request, 403, { error: 'Origen no permitido.' });
     const body = await readBody(request);
     const code = typeof body?.code === 'string' ? body.code : '';
     const mode = body?.mode === 'create' || body?.mode === 'link' ? body.mode : 'sync';
+    if (mode === 'create' && !creationEnabled())
+      return json(request, 410, { error: 'Ya no se crean códigos nuevos. Crea una cuenta para guardar tu progreso en la nube.' });
     if (!SYNC_CODE_RE.test(code)) return json(request, 400, { error: 'Código de sincronización inválido.' });
     if (!isSnapshot(body?.snapshot)) return json(request, 400, { error: 'Datos inválidos.' });
     const incoming = body.snapshot as SyncSnapshot;
@@ -90,8 +103,9 @@ export async function POST(request: Request) {
     for (let attempt = 0; attempt < 4; attempt++) {
       const rows = (await sql`SELECT data, version FROM lingo_sync WHERE id = ${id}`) as { data: unknown; version: number }[];
       if (!rows.length) {
-        if (mode === 'link') return json(request, 404, { error: 'Ese código no existe.' });
+        if (mode !== 'create') return json(request, 404, { error: 'Ese código no existe.' });
         const merged = mergeSnapshots(emptySnapshot(), incoming);
+        if (JSON.stringify(merged).length > MAX_STORED_BYTES) return json(request, 413, { error: 'Datos demasiado grandes.' });
         const ins = await sql`
           INSERT INTO lingo_sync (id, data) VALUES (${id}, ${JSON.stringify(merged)}::jsonb)
           ON CONFLICT (id) DO NOTHING RETURNING version`;
@@ -100,6 +114,7 @@ export async function POST(request: Request) {
       }
       const stored = isSnapshot(rows[0].data) ? rows[0].data : emptySnapshot();
       const merged = mergeSnapshots(stored, incoming);
+      if (JSON.stringify(merged).length > MAX_STORED_BYTES) return json(request, 413, { error: 'Datos demasiado grandes.' });
       const upd = await sql`
         UPDATE lingo_sync
         SET data = ${JSON.stringify(merged)}::jsonb, version = version + 1, updated_at = now()
@@ -118,6 +133,7 @@ export async function POST(request: Request) {
 
 export async function DELETE(request: Request) {
   try {
+    if (!sameOrigin(request)) return json(request, 403, { error: 'Origen no permitido.' });
     const body = await readBody(request);
     const code = typeof body?.code === 'string' ? body.code : '';
     if (!SYNC_CODE_RE.test(code)) return json(request, 400, { error: 'Código de sincronización inválido.' });

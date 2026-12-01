@@ -1,9 +1,18 @@
+import DOMPurify from 'dompurify';
 import { marked } from 'marked';
 import { useMemo } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
 import type { LanguagePack } from '@/core/types';
 
 type Block = { kind: 'md'; html: string } | { kind: 'examples'; rows: { text: string; reading?: string; translation: string }[] };
+
+/**
+ * Markdown → HTML seguro. `marked` no limpia HTML peligroso (<script>, onerror=, javascript:),
+ * así que todo pasa por DOMPurify antes de llegar a dangerouslySetInnerHTML.
+ */
+export function renderMarkdown(md: string): string {
+  return DOMPurify.sanitize(marked.parse(md, { async: false }), { USE_PROFILES: { html: true } });
+}
 
 /** separa el Markdown de los bloques ```ejemplos (que se renderizan con audio) */
 export function parseGuide(body: string): Block[] {
@@ -12,7 +21,7 @@ export function parseGuide(body: string): Block[] {
   let last = 0;
   for (const m of body.matchAll(re)) {
     const before = body.slice(last, m.index);
-    if (before.trim()) blocks.push({ kind: 'md', html: marked.parse(before, { async: false }) });
+    if (before.trim()) blocks.push({ kind: 'md', html: renderMarkdown(before) });
     const rows = m[1]
       .split('\n')
       .map((l) => l.trim())
@@ -27,7 +36,7 @@ export function parseGuide(body: string): Block[] {
     last = (m.index ?? 0) + m[0].length;
   }
   const rest = body.slice(last);
-  if (rest.trim()) blocks.push({ kind: 'md', html: marked.parse(rest, { async: false }) });
+  if (rest.trim()) blocks.push({ kind: 'md', html: renderMarkdown(rest) });
   return blocks;
 }
 

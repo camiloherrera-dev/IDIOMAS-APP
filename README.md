@@ -86,6 +86,16 @@ Cómo funciona:
 - **Código de sincronización (sistema anterior):** sigue funcionando sin cuenta. Con la sesión iniciada, en **Cuenta → Importar un código** ese progreso pasa a la cuenta y el código deja de funcionar.
 - **GitHub Pages** solo sirve archivos estáticos, así que ahí no hay cuentas. Si defines la variable de repositorio `APP_URL` con la URL de Vercel, la pantalla de cuenta enlaza a ella.
 
+## Seguridad
+
+- **Datos por usuario:** cada consulta de `/api/rows` filtra por el usuario de la sesión (Better Auth, cookie httpOnly). Todo el SQL usa parámetros.
+- **Cupo en la nube:** cada cuenta puede guardar hasta 200 000 filas y 40 MB (`ROWS_MAX_PER_USER`, `ROWS_MAX_BYTES_PER_USER`). Si un lote lo pasa, se deshace completo y la app muestra el aviso.
+- **Registro:** máximo 5 cuentas nuevas por hora y por IP. Google solo se une a una cuenta existente si su correo ya está verificado (evita el robo de cuenta "pre-hijacking").
+- **CSRF y CORS:** las escrituras exigen `Origin` de la propia app (o `Sec-Fetch-Site: same-origin`); otros orígenes solo con `ALLOWED_ORIGINS`. No hay CORS abierto.
+- **Códigos antiguos (`/api/sync`):** ya no se crean códigos nuevos; solo se pueden vincular los existentes y pasarlos a una cuenta.
+- **Cabeceras:** `vercel.json` envía CSP estricta (sin `unsafe-eval` ni scripts en línea salvo el del tema, por hash), `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` y HSTS. **Si cambias el `<script>` de `index.html`, actualiza su hash en la CSP**: `tests/csp.test.ts` falla si no coincide.
+- **HTML de las guías:** el Markdown pasa por DOMPurify antes de insertarse.
+
 ## Arquitectura
 
 ```

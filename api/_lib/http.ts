@@ -34,13 +34,27 @@ export function fail(err: unknown): Response {
   return json(500, { error: 'Error del servidor.' });
 }
 
-/** solo se aceptan escrituras desde el mismo origen que la app */
-export function sameOrigin(request: Request): boolean {
+/**
+ * Defensa contra CSRF en escrituras: el navegador siempre manda `Origin` en POST/DELETE,
+ * así que una petición sin `Origin` solo se acepta si `Sec-Fetch-Site` dice que es del mismo sitio.
+ * `extra` permite otros orígenes explícitos (ALLOWED_ORIGINS).
+ */
+export function sameOrigin(request: Request, extra: string[] = allowedOrigins()): boolean {
   const origin = request.headers.get('origin');
-  if (!origin) return true; // peticiones del mismo origen sin cabecera (algunos navegadores en GET)
+  if (!origin) return request.headers.get('sec-fetch-site') === 'same-origin';
   try {
-    return new URL(origin).host === new URL(request.url).host || new URL(origin).host === request.headers.get('host');
+    const host = new URL(origin).host;
+    if (host === new URL(request.url).host || host === request.headers.get('host')) return true;
+    return extra.includes(new URL(origin).origin);
   } catch {
     return false;
   }
+}
+
+/** orígenes adicionales permitidos (ALLOWED_ORIGINS, separados por coma; nunca "*") */
+export function allowedOrigins(env: Record<string, string | undefined> = process.env): string[] {
+  return (env.ALLOWED_ORIGINS ?? '')
+    .split(',')
+    .map((s) => s.trim().replace(/\/$/, ''))
+    .filter((s) => s && s !== '*');
 }

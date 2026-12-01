@@ -11,7 +11,7 @@ import { ROW_LIMITS, rowProblem, type SyncRow } from '../src/db/sync/merge.js';
 import { accountsEnabled, sessionUser } from './_lib/auth.js';
 import { asDb, getPool } from './_lib/db.js';
 import { fail, HttpError, json, readJson, sameOrigin } from './_lib/http.js';
-import { pullRows, pushRows } from './_lib/rowstore.js';
+import { pullRows, pushRows, QuotaExceededError } from './_lib/rowstore.js';
 import { ensureSchema } from './_lib/schema.js';
 
 function deviceOf(request: Request): string | null {
@@ -49,7 +49,7 @@ export async function POST(request: Request) {
     const user = await userOf(request);
     const body = await readJson(request, ROW_LIMITS.bodyBytes);
     const rows = body.rows;
-    if (!Array.isArray(rows) || rows.length > ROW_LIMITS.batch)
+    if (!Array.isArray(rows) || rows.length === 0 || rows.length > ROW_LIMITS.batch)
       throw new HttpError(400, `Envía entre 1 y ${ROW_LIMITS.batch} filas.`);
     for (const r of rows) {
       const problem = rowProblem(r);
@@ -57,6 +57,7 @@ export async function POST(request: Request) {
     }
     return json(200, await pushRows(asDb(getPool()), user.id, deviceOf(request), rows as SyncRow[]));
   } catch (err) {
+    if (err instanceof QuotaExceededError) return fail(new HttpError(413, err.message));
     return fail(err);
   }
 }

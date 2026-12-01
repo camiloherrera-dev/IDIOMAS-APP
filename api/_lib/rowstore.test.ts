@@ -3,7 +3,16 @@ import { PGlite } from '@electric-sql/pglite';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { emptySnapshot, type SyncRow } from '../../src/db/sync/merge';
 import { pgliteDb } from './pglite';
-import { hashSyncCode, importLegacyCode, pullRows, pushRows, ROWS_DDL, type Db } from './rowstore';
+import {
+  hashSyncCode,
+  importLegacyCode,
+  pullRows,
+  pushRows,
+  QuotaExceededError,
+  quotaFromEnv,
+  ROWS_DDL,
+  type Db,
+} from './rowstore';
 
 let pg: PGlite;
 let db: Db;
@@ -129,5 +138,24 @@ describe('almacén de filas', () => {
     expect(await importLegacyCode(db, 'ana', 'ABCD-EFGH-JKLM-NPQR-STUV')).toBeNull();
     const pulled = await pullRows(db, 'ana', 'cualquiera', 0);
     expect(pulled.rows.map((r) => `${r.tbl}:${r.id}`).sort()).toEqual(['cards:zh:a', 'customTerms:viejo', 'reviewLogs:zh:a|5']);
+  });
+  it('respeta el cupo por usuario y deshace el lote que lo pasa', async () => {
+    const quota = { rows: 2, bytes: 1_000_000 };
+    await pushRows(db, 'ana', 'movil', [card('zh:a'), card('zh:b')], quota);
+    await expect(pushRows(db, 'ana', 'movil', [card('zh:c')], quota)).rejects.toBeInstanceOf(QuotaExceededError);
+    const { rows } = await pg.query<{ n: number }>(`SELECT count(*)::int AS n FROM lingo_rows WHERE user_id = 'ana'`);
+    expect(rows[0].n).toBe(2);
+    // actualizar filas que ya existen sigue funcionando, y el cupo de otro usuario es aparte
+    await pushRows(db, 'ana', 'movil', [card('zh:a', { reps: 4, last_review: 90 })], quota);
+    await pushRows(db, 'beto', 'pc', [card('zh:c')], quota);
+    await expect(pushRows(db, 'ana', 'movil', [card('zh:d')], { rows: 100, bytes: 10 })).rejects.toBeInstanceOf(
+      QuotaExceededError,
+    );
+  });
+
+  it('lee el cupo de las variables de entorno con valores por defecto', () => {
+    expect(quotaFromEnv({})).toEqual({ rows: 200_000, bytes: 40 * 1024 * 1024 });
+    expect(quotaFromEnv({ ROWS_MAX_PER_USER: '10', ROWS_MAX_BYTES_PER_USER: 'x' }).rows).toBe(10);
+    expect(quotaFromEnv({ ROWS_MAX_BYTES_PER_USER: '-1' }).bytes).toBe(40 * 1024 * 1024);
   });
 });

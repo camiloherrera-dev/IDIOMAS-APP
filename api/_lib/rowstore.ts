@@ -42,6 +42,30 @@ export const ROWS_DDL = [
 
 const key = (tbl: string, id: string) => `${tbl}\u0000${id}`;
 
+/**
+ * Cupo por usuario: evita que una cuenta (o muchas cuentas falsas) llenen la base.
+ * Se puede ajustar con las variables ROWS_MAX_PER_USER y ROWS_MAX_BYTES_PER_USER.
+ */
+export interface Quota {
+  rows: number;
+  bytes: number;
+}
+export const DEFAULT_QUOTA: Quota = { rows: 200_000, bytes: 40 * 1024 * 1024 };
+
+export function quotaFromEnv(env: Record<string, string | undefined> = process.env): Quota {
+  const n = (v: string | undefined, d: number) => {
+    const x = Number(v);
+    return Number.isSafeInteger(x) && x > 0 ? x : d;
+  };
+  return { rows: n(env.ROWS_MAX_PER_USER, DEFAULT_QUOTA.rows), bytes: n(env.ROWS_MAX_BYTES_PER_USER, DEFAULT_QUOTA.bytes) };
+}
+
+export class QuotaExceededError extends Error {
+  constructor() {
+    super('Tu cuenta llegó al límite de datos guardados en la nube.');
+  }
+}
+
 export interface PushResult {
   /** filas que se escribieron */
   applied: number;
@@ -54,7 +78,13 @@ export interface PushResult {
  * `deviceId` marca quién escribió la versión guardada, para no devolvérsela en el pull;
  * con `null` todos los dispositivos la reciben.
  */
-export async function pushRows(db: Db, userId: string, deviceId: string | null, input: SyncRow[]): Promise<PushResult> {
+export async function pushRows(
+  db: Db,
+  userId: string,
+  deviceId: string | null,
+  input: SyncRow[],
+  quota: Quota = quotaFromEnv(),
+): Promise<PushResult> {
   // si la misma fila viene dos veces en el lote, se fusionan
   const incoming = new Map<string, SyncRow>();
   for (const r of input) {
@@ -113,6 +143,12 @@ export async function pushRows(db: Db, userId: string, deviceId: string | null, 
           writes.map((w) => w.device),
         ],
       );
+      // dentro de la transacción: si el lote pasa el cupo, se deshace completo
+      const used = await q.query<{ n: string | number; bytes: string | number }>(
+        `SELECT count(*) AS n, coalesce(sum(pg_column_size(data)), 0) AS bytes FROM lingo_rows WHERE user_id = $1`,
+        [userId],
+      );
+      if (Number(used.rows[0].n) > quota.rows || Number(used.rows[0].bytes) > quota.bytes) throw new QuotaExceededError();
     }
     return { applied: writes.length, changed };
   });

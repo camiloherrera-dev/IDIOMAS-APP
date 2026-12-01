@@ -6,7 +6,7 @@ import { SYNC_CODE_RE } from '../src/db/sync/merge.js';
 import { accountsEnabled, sessionUser } from './_lib/auth.js';
 import { asDb, getPool } from './_lib/db.js';
 import { fail, HttpError, json, readJson, sameOrigin } from './_lib/http.js';
-import { importLegacyCode } from './_lib/rowstore.js';
+import { importLegacyCode, QuotaExceededError } from './_lib/rowstore.js';
 import { ensureSchema } from './_lib/schema.js';
 
 export async function POST(request: Request) {
@@ -23,6 +23,7 @@ export async function POST(request: Request) {
     if (imported === null) throw new HttpError(404, 'Ese código no existe o ya se importó.');
     return json(200, { imported });
   } catch (err) {
+    if (err instanceof QuotaExceededError) return fail(new HttpError(413, err.message));
     return fail(err);
   }
 }

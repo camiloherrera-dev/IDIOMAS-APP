@@ -39,10 +39,10 @@ vi.mock('@neondatabase/serverless', () => ({
 
 const { POST, DELETE, OPTIONS } = await import('../api/sync');
 
-const req = (method: string, body: unknown) =>
+const req = (method: string, body: unknown, origin = 'https://lingo.test') =>
   new Request('https://lingo.test/api/sync', {
     method,
-    headers: { 'Content-Type': 'application/json', Origin: 'https://camilo.github.io' },
+    headers: { 'Content-Type': 'application/json', Origin: origin },
     body: JSON.stringify(body),
   });
 
@@ -56,19 +56,42 @@ describe('api/sync', () => {
   beforeEach(() => {
     rows.clear();
     process.env.DATABASE_URL = 'postgres://simulada';
+    delete process.env.LEGACY_SYNC_CREATE;
+    delete process.env.ALLOWED_ORIGINS;
   });
 
-  it('crea, fusiona y devuelve el resultado', async () => {
+  it('ya no crea códigos nuevos', async () => {
+    const res = await POST(req('POST', { code: generateSyncCode(), mode: 'create', snapshot: emptySnapshot() }));
+    expect(res.status).toBe(410);
+    expect(rows.size).toBe(0);
+    // sincronizar con un código que no existe tampoco lo crea
+    const res2 = await POST(req('POST', { code: generateSyncCode(), mode: 'sync', snapshot: emptySnapshot() }));
+    expect(res2.status).toBe(404);
+    expect(rows.size).toBe(0);
+  });
+
+  it('con LEGACY_SYNC_CREATE=1 crea, fusiona y devuelve el resultado', async () => {
+    process.env.LEGACY_SYNC_CREATE = '1';
     const code = generateSyncCode();
     let res = await POST(req('POST', { code, mode: 'create', snapshot: withName('iPhone', 10) }));
     expect(res.status).toBe(200);
-    expect(res.headers.get('access-control-allow-origin')).toBe('*');
+    expect(res.headers.get('access-control-allow-origin')).toBeNull(); // sin CORS abierto
 
     res = await POST(req('POST', { code, mode: 'sync', snapshot: withName('PC', 5) }));
     const body = (await res.json()) as { snapshot: ReturnType<typeof emptySnapshot> };
     expect(body.snapshot.tables.profile[0].name).toBe('iPhone'); // el más reciente gana
     expect(rows.size).toBe(1);
     expect([...rows.keys()][0]).not.toContain(code); // el código no se guarda en claro
+  });
+
+  it('rechaza otros orígenes salvo los de ALLOWED_ORIGINS', async () => {
+    const body = { code: generateSyncCode(), mode: 'link', snapshot: emptySnapshot() };
+    expect((await POST(req('POST', body, 'https://malo.example'))).status).toBe(403);
+    expect((await DELETE(req('DELETE', { code: body.code }, 'https://malo.example'))).status).toBe(403);
+    process.env.ALLOWED_ORIGINS = 'https://camilo.github.io';
+    const res = await POST(req('POST', body, 'https://camilo.github.io'));
+    expect(res.status).toBe(404);
+    expect(res.headers.get('access-control-allow-origin')).toBe('https://camilo.github.io');
   });
 
   it('vincular con un código inexistente da 404', async () => {
@@ -82,6 +105,7 @@ describe('api/sync', () => {
   });
 
   it('borra los datos y responde a OPTIONS', async () => {
+    process.env.LEGACY_SYNC_CREATE = '1';
     const code = generateSyncCode();
     await POST(req('POST', { code, mode: 'create', snapshot: emptySnapshot() }));
     expect((await DELETE(req('DELETE', { code }))).status).toBe(200);

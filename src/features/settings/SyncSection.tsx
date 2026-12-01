@@ -3,7 +3,8 @@ import { useState } from 'react';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/Button';
 import { Sheet } from '@/components/ui/Sheet';
-import { deleteCloudData, disableSync, enableSync, linkSync, syncNow, useSyncStore } from '@/db/sync';
+import { Link } from 'react-router';
+import { deleteCloudData, disableSync, linkSync, syncNow, useSyncStore } from '@/db/sync';
 
 function timeAgo(ts: number | null): string {
   if (!ts) return 'nunca';
@@ -37,11 +38,11 @@ export function SyncSection() {
           aria-hidden
         />
         <div className="min-w-0 flex-1">
-          <p className="font-semibold">{code ? 'Sincronización activada' : 'Sincronización desactivada'}</p>
+          <p className="font-semibold">{code ? 'Sincronización con código' : 'Código de sincronización (antiguo)'}</p>
           <p className="text-sm text-ink-3">
             {code
               ? `Tu progreso se guarda en la nube. Última vez: ${busy ? 'sincronizando…' : timeAgo(lastSyncAt)}.`
-              : 'Guarda tu progreso en la nube y úsalo en el iPhone y en el computador con el mismo código.'}
+              : 'Para guardar tu progreso en la nube, crea una cuenta. Si ya tenías un código de antes, vincúlalo aquí y luego pásalo a tu cuenta.'}
           </p>
           {error && (
             <p role="alert" className="mt-1 text-sm font-medium text-bad">
@@ -90,15 +91,12 @@ export function SyncSection() {
             </>
           ) : (
             <div className="mt-3 flex flex-wrap gap-2">
-              <Button
-                size="sm"
-                disabled={busy}
-                onClick={async () => {
-                  if (await enableSync()) toast.success('Sincronización activada');
-                }}
+              <Link
+                to="/cuenta"
+                className="pressable inline-flex h-10 items-center rounded-[var(--radius-control)] bg-accent px-4 text-sm font-semibold text-accent-ink"
               >
-                {busy ? 'Activando…' : 'Activar'}
-              </Button>
+                Crear cuenta
+              </Link>
               <Button size="sm" variant="secondary" disabled={busy} onClick={() => setLinking(true)}>
                 <LinkSimple size={16} weight="bold" /> Ya tengo un código
               </Button>
