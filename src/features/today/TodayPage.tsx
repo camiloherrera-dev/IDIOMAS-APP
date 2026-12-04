@@ -310,8 +310,8 @@ function Row({
         <RowIcon size={22} weight="fill" />
       </span>
       <span className="min-w-0 flex-1">
-        <span className={cn('block truncate font-semibold', disabled && 'text-ink-3')}>{title}</span>
-        <span className="block truncate text-sm text-ink-3">{detail}</span>
+        <span className={cn('line-clamp-2 block leading-snug font-semibold', disabled && 'text-ink-3')}>{title}</span>
+        <span className="mt-0.5 line-clamp-2 block text-sm leading-snug text-ink-3">{detail}</span>
       </span>
       {!disabled && <CaretRight size={18} weight="bold" className="text-ink-3" />}
     </>

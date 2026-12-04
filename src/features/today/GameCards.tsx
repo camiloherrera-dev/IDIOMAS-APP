@@ -44,9 +44,9 @@ export function MissionsCard({ langId, game, drillTo }: { langId: string; game: 
           {claimedCount}/{total}
         </span>
       </div>
-      <ul className="mt-3 grid gap-3">
+      <ul className="mt-3 flex flex-col gap-3.5">
         {game.missions.map((m) => (
-          <li key={m.id} className="flex items-center gap-3">
+          <li key={m.id} className="flex min-w-0 items-center gap-3">
             <span
               className={cn(
                 'flex size-9 shrink-0 items-center justify-center rounded-full',
@@ -58,19 +58,22 @@ export function MissionsCard({ langId, game, drillTo }: { langId: string; game: 
             <div className="min-w-0 flex-1">
               <Link
                 to={m.id === 'drill1' && drillTo ? drillTo : m.to}
-                className={cn('block truncate text-[0.95rem] font-semibold', m.claimed && 'text-ink-3 line-through')}
+                className={cn(
+                  'block text-[0.95rem] leading-snug font-semibold text-pretty',
+                  m.claimed && 'text-ink-3 line-through',
+                )}
               >
                 <Tx k={m.title} />
               </Link>
-              <div className="mt-1 flex items-center gap-2">
-                <Bar value={m.value / m.target} className="flex-1" />
-                <span className="text-xs text-ink-3 tabular-nums">
+              <div className="mt-1.5 flex items-center gap-2">
+                <Bar value={m.value / m.target} className="min-w-0 flex-1" />
+                <span className="shrink-0 text-xs text-ink-3 tabular-nums">
                   {m.value}/{m.target}
                 </span>
               </div>
             </div>
             {m.done && !m.claimed && (
-              <Button size="sm" onClick={() => void claim(m.id)}>
+              <Button size="sm" className="shrink-0 px-3" onClick={() => void claim(m.id)}>
                 +{MISSION_XP} XP
               </Button>
             )}
@@ -97,6 +100,7 @@ export function MissionsCard({ langId, game, drillTo }: { langId: string; game: 
         {weeklyReady && (
           <Button
             size="sm"
+            className="shrink-0 px-3"
             onClick={() =>
               void claimWeekly(langId).then(async (ok) => {
                 if (ok)
