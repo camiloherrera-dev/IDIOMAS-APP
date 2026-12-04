@@ -119,6 +119,16 @@ export function SettingsPage() {
             />
           </div>
           <Switch
+            checked={profile.immersion ?? false}
+            onChange={(immersion) => void updateProfile({ immersion })}
+            label={`Interfaz en ${lang.name.toLowerCase()}`}
+            description={
+              lang.id === 'zh'
+                ? 'Botones, menús y metas en chino. Pasa el mouse o mantén presionado cualquier texto para ver el pinyin y el español.'
+                : 'Botones, menús y metas en el idioma que estudias. Pasa el mouse o mantén presionado un texto para verlo en español.'
+            }
+          />
+          <Switch
             checked={profile.nextDayNew ?? true}
             onChange={(nextDayNew) => void updateProfile({ nextDayNew })}
             label="Repasar las palabras al día siguiente"

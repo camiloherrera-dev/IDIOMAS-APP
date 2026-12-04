@@ -2,6 +2,8 @@ import { Barbell, CaretRight, Cards, Flag, Flame, GraduationCap, Snowflake, Targ
 import { useLiveQuery } from 'dexie-react-hooks';
 import { motion, useReducedMotion } from 'motion/react';
 import { Link, useNavigate } from 'react-router';
+import { toast } from 'sonner';
+import type { ReactNode } from 'react';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
@@ -14,12 +16,23 @@ import { useCoverage } from '@/hooks/useCoverage';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useStudyState } from '@/hooks/useStudyState';
 import { InstallBanner } from '@/app/InstallBanner';
+import { markGoalMet, spendShield } from '@/core/gamification/actions';
+import { readiness } from '@/core/gamification/missions';
+import { useGame } from '@/hooks/useGame';
+import { Tx } from '@/i18n/Tx';
+import { useEffect } from 'react';
+import { ExamCard, MissionsCard } from './GameCards';
 import { ContentError } from '../ContentError';
 
-function greeting(name: string) {
+function Greeting({ name }: { name: string }) {
   const h = new Date().getHours();
   const base = h < 12 ? 'Buenos días' : h < 19 ? 'Buenas tardes' : 'Buenas noches';
-  return name ? `${base}, ${name}` : base;
+  return (
+    <>
+      <Tx k={base} />
+      {name ? `, ${name}` : ''}
+    </>
+  );
 }
 
 export function TodayPage() {
@@ -29,6 +42,8 @@ export function TodayPage() {
   const reduce = useReducedMotion();
   const weak = useLiveQuery(() => (lang ? weakSkills(lang.id) : []), [lang?.id]);
   const coverage = useCoverage(lang, content);
+  const hasWeak = Boolean(weak && weak.length > 0);
+  const game = useGame(lang?.id, content, profile, hasWeak);
 
   if (error) return <ContentError message={error} />;
   if (!profile || !lang || !content || !state) return <ScreenSkeleton />;
@@ -75,17 +90,31 @@ export function TodayPage() {
   const dayValue = next ? (lessonPart + reviewPart) / 2 : reviewPart;
   const goalMet = dayValue >= 1;
   const lvl = playerLevel(state.totalXp);
+
+  // preparación para el examen de la meta: lecciones y palabras hasta ese nivel, y el mejor simulacro
+  const examReady = (() => {
+    if (!goalCfg || !levels.includes(goalCfg.level)) return undefined;
+    const idx = levels.indexOf(goalCfg.level);
+    const upTo = all.filter((r) => levels.indexOf(r.lesson.level) <= idx);
+    const cov = (coverage ?? []).filter((c) => levels.indexOf(c.level) <= idx && levels.indexOf(c.level) >= 0);
+    return readiness(
+      { done: upTo.filter((r) => state.completed.has(r.lesson.id)).length, total: upTo.length },
+      { known: cov.reduce((s, c) => s + c.known, 0), total: cov.reduce((s, c) => s + c.total, 0) },
+      game?.sims.get(goalCfg.level),
+    );
+  })();
   const unit = next ? content.units[next.unitIndex] : undefined;
 
   const primary =
     state.dueCount > 0
-      ? { label: `Repasar ${state.dueCount} ${state.dueCount === 1 ? 'tarjeta' : 'tarjetas'}`, to: '/repasar' }
+      ? { label: 'Repasar {n} tarjetas', vars: { n: state.dueCount }, to: '/repasar' }
       : next
         ? {
             label: doneCount === 0 ? 'Empezar la primera lección' : 'Continuar la ruta',
+            vars: undefined,
             to: `/leccion/${next.lesson.id}`,
           }
-        : { label: 'Práctica libre', to: '/practica' };
+        : { label: 'Práctica libre', vars: undefined, to: '/practica' };
 
   const enter = (i: number) =>
     reduce
@@ -114,7 +143,7 @@ export function TodayPage() {
 
       <div className="px-5">
         <motion.h1 {...enter(0)} className="pt-5 text-[2rem] leading-[1.1] font-bold tracking-tight text-balance">
-          {greeting(profile.name)}
+          <Greeting name={profile.name} />
         </motion.h1>
 
         <motion.section {...enter(1)} className="card mt-6 p-5" aria-label="Meta diaria">
@@ -123,26 +152,36 @@ export function TodayPage() {
               <span className="text-lg font-bold tabular-nums">{Math.min(100, Math.round(dayValue * 100))}%</span>
             </ProgressRing>
             <div className="min-w-0">
-              <p className="text-sm font-medium text-ink-3">Meta de hoy</p>
+              <p className="text-sm font-medium text-ink-3">
+                <Tx k="Meta de hoy" />
+              </p>
               {next ? (
                 <p className="text-2xl font-bold tracking-tight tabular-nums">
                   {state.lessonsToday}{' '}
                   <span className="text-ink-3">
-                    / {lessonGoal} {lessonGoal === 1 ? 'lección' : 'lecciones'}
+                    / {lessonGoal} <Tx k={lessonGoal === 1 ? 'lección' : 'lecciones'} />
                   </span>
                 </p>
               ) : (
                 <p className="text-2xl font-bold tracking-tight">Repaso</p>
               )}
               <p className="mt-0.5 text-sm text-ink-2">
-                {goalMet
-                  ? 'Meta cumplida. Lo que sumes ahora es extra.'
-                  : state.dueCount > 0
-                    ? `Y ${state.dueCount} ${state.dueCount === 1 ? 'tarjeta' : 'tarjetas'} por repasar.`
-                    : 'Repaso al día.'}
+                {goalMet ? (
+                  <Tx k="Meta cumplida. Lo que sumes ahora es extra." />
+                ) : state.dueCount > 0 ? (
+                  <Tx k="Y {n} tarjetas por repasar." vars={{ n: state.dueCount }} />
+                ) : (
+                  <Tx k="Repaso al día." />
+                )}
               </p>
               <p className="mt-1 text-xs text-ink-3 tabular-nums">
-                Nivel {lvl.level} · +{state.todayXp.toLocaleString('es')} XP hoy
+                <Tx k="Nivel" /> {lvl.level} · <Tx k="+{n} XP hoy" vars={{ n: state.todayXp.toLocaleString('es') }} />
+                {game && game.goalStreak.current > 0 && (
+                  <>
+                    {' · '}
+                    <Tx k="Racha de meta" />: {game.goalStreak.current}
+                  </>
+                )}
               </p>
             </div>
           </div>
@@ -153,9 +192,19 @@ export function TodayPage() {
             </p>
           )}
           <Button size="lg" className="mt-5" onClick={() => navigate(primary.to)}>
-            {primary.label}
+            <Tx k={primary.label} vars={primary.vars} />
           </Button>
         </motion.section>
+
+        {game && (
+          <motion.div {...enter(2)}>
+            <GameEffects langId={lang.id} goalMet={goalMet} goalToday={game.goalToday} shieldFor={game.shieldFor} />
+            <MissionsCard langId={lang.id} game={game} drillTo={weakest ? `/refuerzo/${weakest.skill}` : undefined} />
+            {goalCfg && pace?.hasGoal && examReady && (
+              <ExamCard langId={lang.id} level={goalCfg.level} name={pace.name} date={goalCfg.date} ready={examReady} />
+            )}
+          </motion.div>
+        )}
 
         <motion.ul {...enter(2)} className="card mt-4 divide-y divide-line overflow-hidden">
           {next && unit && (
@@ -163,7 +212,11 @@ export function TodayPage() {
               to={`/leccion/${next.lesson.id}`}
               icon={GraduationCap}
               title={next.lesson.title}
-              detail={`Siguiente lección · ${unit.title}`}
+              detail={
+                <>
+                  <Tx k="Siguiente lección" /> · {unit.title}
+                </>
+              }
             />
           )}
           {!next && <Row to="/ruta" icon={GraduationCap} title="Ruta completada" detail={`Terminaste las ${total} lecciones`} />}
@@ -211,14 +264,14 @@ export function TodayPage() {
           <Row
             to="/repasar"
             icon={Cards}
-            title={state.dueCount > 0 ? `${state.dueCount} por repasar` : 'Repasos al día'}
+            title={state.dueCount > 0 ? <Tx k="{n} por repasar" vars={{ n: state.dueCount }} /> : <Tx k="Repasos al día" />}
             detail={`${state.deckSize} ${state.deckSize === 1 ? 'palabra' : 'palabras'} en tu mazo`}
           />
           <Row
             to="/practica"
             icon={Barbell}
-            title="Práctica rápida"
-            detail={state.deckSize >= 4 ? 'Ejercicios con lo que ya sabes' : 'Disponible cuando tengas 4 palabras'}
+            title={<Tx k="Práctica rápida" />}
+            detail={state.deckSize >= 4 ? <Tx k="Ejercicios con lo que ya sabes" /> : 'Disponible cuando tengas 4 palabras'}
             disabled={state.deckSize < 4}
           />
         </motion.ul>
@@ -242,8 +295,8 @@ function Row({
 }: {
   to: string;
   icon: Icon;
-  title: string;
-  detail: string;
+  title: ReactNode;
+  detail: ReactNode;
   disabled?: boolean;
 }) {
   const inner = (
@@ -276,4 +329,28 @@ function Row({
       )}
     </li>
   );
+}
+
+/** guarda la meta cumplida y gasta un escudo si ayer se rompía la racha de meta */
+function GameEffects({
+  langId,
+  goalMet,
+  goalToday,
+  shieldFor,
+}: {
+  langId: string;
+  goalMet: boolean;
+  goalToday: boolean;
+  shieldFor?: string;
+}) {
+  useEffect(() => {
+    if (goalMet && !goalToday) void markGoalMet(langId);
+  }, [langId, goalMet, goalToday]);
+  useEffect(() => {
+    if (!shieldFor) return;
+    void spendShield(langId, shieldFor).then(
+      (ok) => ok && toast('Un escudo salvó tu racha de meta', { description: 'Ayer no cumpliste la meta, pero la racha sigue.' }),
+    );
+  }, [langId, shieldFor]);
+  return null;
 }

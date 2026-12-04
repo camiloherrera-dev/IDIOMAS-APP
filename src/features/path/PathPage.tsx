@@ -1,4 +1,4 @@
-import { BookOpenText, Check, Ear, Exam, LockSimple, PuzzlePiece, Repeat, Star } from '@phosphor-icons/react';
+import { Crown, BookOpenText, Check, Ear, Exam, LockSimple, PuzzlePiece, Repeat, Star } from '@phosphor-icons/react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
@@ -10,6 +10,9 @@ import { Segmented } from '@/components/ui/Segmented';
 import { flattenLessons, isUnlocked, levelsOf, nextLesson } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useStudyState } from '@/hooks/useStudyState';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { db } from '@/db';
+import { Tx } from '@/i18n/Tx';
 import { ContentError } from '../ContentError';
 
 /** desplazamiento horizontal de cada nodo para que la ruta serpentee */
@@ -23,6 +26,10 @@ export function PathPage() {
   const currentRef = useRef<HTMLDivElement>(null);
   const ready = Boolean(content && state);
   const [picked, setPicked] = useState<string | null>(null);
+  const bosses = useLiveQuery(
+    async () => new Set((await db.achievements.toArray()).filter((a) => a.id.startsWith('boss:')).map((a) => a.id.slice(5))),
+    [],
+  );
 
   useEffect(() => {
     if (ready) currentRef.current?.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
@@ -85,15 +92,26 @@ export function PathPage() {
                   </span>
                 </div>
                 <p className="mt-1 text-sm text-ink-2">{unit.description}</p>
-                {guide && (
-                  <Link
-                    to={`/guias/${guide}`}
-                    className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
-                  >
-                    <BookOpenText size={16} weight="bold" />
-                    Leer la guía
-                  </Link>
-                )}
+                <div className="flex flex-wrap gap-x-5">
+                  {guide && (
+                    <Link
+                      to={`/guias/${guide}`}
+                      className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
+                    >
+                      <BookOpenText size={16} weight="bold" />
+                      Leer la guía
+                    </Link>
+                  )}
+                  {refs.length > 0 && doneCount === refs.length && (
+                    <Link
+                      to={`/jefe/${unit.id}`}
+                      className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
+                    >
+                      <Crown size={16} weight={bosses?.has(unit.id) ? 'fill' : 'bold'} />
+                      {bosses?.has(unit.id) ? 'Medalla ganada' : <Tx k="Jefe de unidad" />}
+                    </Link>
+                  )}
+                </div>
               </div>
 
               <ol className="mt-6 flex flex-col items-center gap-7">

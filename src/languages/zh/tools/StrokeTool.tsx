@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import type { LanguagePack } from '@/core/types';
+import { countActivity } from '@/core/gamification';
 import { useContentStore } from '@/stores/content';
 
 type Mode = 'idle' | 'animating' | 'quiz' | 'done';
@@ -67,7 +68,10 @@ export function StrokeCanvas({ char, size = 260 }: { char: string; size?: number
     setMistakes(0);
     void writer.current?.quiz({
       onMistake: () => setMistakes((m) => m + 1),
-      onComplete: () => setMode('done'),
+      onComplete: () => {
+        setMode('done');
+        void countActivity('zh', 'stroke');
+      },
     });
   };
 

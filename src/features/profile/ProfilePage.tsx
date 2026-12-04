@@ -15,6 +15,7 @@ import { forecast } from '@/core/srs';
 import { db } from '@/db';
 import { playerLevel } from '@/core/lessons/pace';
 import { AccountCard } from '@/features/settings/AccountRow';
+import { Tx } from '@/i18n/Tx';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 const WEEKS = 15;
@@ -24,7 +25,9 @@ function LevelStat({ xp }: { xp: number }) {
   const l = playerLevel(xp);
   return (
     <div className="card px-4 py-3.5">
-      <dt className="text-sm text-ink-3">Nivel</dt>
+      <dt className="text-sm text-ink-3">
+        <Tx k="Nivel" />
+      </dt>
       <dd className="mt-0.5 text-[1.5rem] leading-tight font-bold tracking-tight tabular-nums">{l.level}</dd>
       <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
         <div className="h-full rounded-full bg-accent" style={{ width: `${(l.into / l.span) * 100}%` }} />
@@ -109,7 +112,7 @@ export function ProfilePage() {
 
         <section className="card p-5" aria-labelledby="logros-h">
           <h2 id="logros-h" className="font-bold tracking-tight">
-            Logros
+            <Tx k="Logros" />
           </h2>
           <p className="text-sm text-ink-3">
             {data.unlocked.size} de {ACHIEVEMENTS.length} desbloqueados
@@ -208,7 +211,7 @@ function Heatmap({ byDate, goal }: { byDate: Map<string, number>; goal: number }
     <section className="card p-5" aria-labelledby="actividad-h">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="actividad-h" className="font-bold tracking-tight">
-          Actividad
+          <Tx k="Actividad" />
         </h2>
         <p className="text-sm text-ink-3 tabular-nums" aria-live="polite">
           {hover ? `${fmt(hover.date)}: ${hover.xp} XP` : `${activeDays} ${activeDays === 1 ? 'día' : 'días'} con estudio`}

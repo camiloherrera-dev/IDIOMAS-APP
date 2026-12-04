@@ -13,6 +13,7 @@ import type { SessionItem } from '@/core/lessons';
 import type { CheckResult, ExerciseContext, LanguageContent, LanguagePack } from '@/core/types';
 import { GuideBody } from '@/features/guides/GuideBody';
 import { useProfile } from '@/hooks/useProfile';
+import { Tx } from '@/i18n/Tx';
 import { IntroCard } from './IntroCard';
 
 export interface SessionSummary {
@@ -235,17 +236,17 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
           >
             {isIntro || invalid ? (
               <Button size="lg" onClick={advance}>
-                {invalid ? 'Saltar' : 'Entendido'}
+                <Tx k={invalid ? 'Saltar' : 'Entendido'} />
               </Button>
             ) : result ? (
               <Button size="lg" variant={result.correct ? 'ok' : 'bad'} onClick={advance} autoFocus>
-                Continuar
+                <Tx k="Continuar" />
               </Button>
             ) : plugin?.autoSubmit ? (
               <p className="flex h-14 items-center justify-center text-sm text-ink-3">Toca una palabra y luego su pareja</p>
             ) : (
               <Button size="lg" disabled={answer === null} onClick={() => check()}>
-                Comprobar
+                <Tx k="Comprobar" />
               </Button>
             )}
           </div>
@@ -284,7 +285,9 @@ function FeedbackPanel({ result, reduce }: { result: CheckResult; reduce: boolea
       <div className="flex items-start gap-3">
         <Icon size={30} weight="fill" className={cn('shrink-0', ok ? 'text-ok' : 'text-bad')} />
         <div className="min-w-0">
-          <p className={cn('text-lg font-bold', ok ? 'text-ok' : 'text-bad')}>{title}</p>
+          <p className={cn('text-lg font-bold', ok ? 'text-ok' : 'text-bad')}>
+            <Tx k={title} />
+          </p>
           {result.feedback && <p className="text-ink">{result.feedback}</p>}
           {result.solution && (!ok || result.partial) && (
             <p className="mt-1 text-ink">

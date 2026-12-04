@@ -133,7 +133,7 @@ export function ReadingSessionPage() {
       content={content}
       items={items}
       onExit={() => navigate(-1)}
-      onFinish={(s) => void completePractice(lang.id, s).then(() => setSummary(s))}
+      onFinish={(s) => void completePractice(lang.id, s, 'reading').then(() => setSummary(s))}
     />
   );
 }

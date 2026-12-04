@@ -11,6 +11,8 @@ export interface Profile {
   dailyGoalXp: number;
   /** meta diaria de lecciones; 0 o sin valor = automática (según la meta de nivel, o 3 si no hay) */
   dailyLessons?: number;
+  /** modo inmersión: la interfaz en el idioma que estudias */
+  immersion?: boolean;
   newPerDay: number;
   /** las palabras de cada lección se repasan todas desde el día siguiente (sin límite diario); por defecto sí */
   nextDayNew?: boolean;
@@ -126,11 +128,30 @@ export interface DailyStatRow {
   reviews: number;
   answered: number;
   correct: number;
+  /** contadores de actividades del día (lecturas, trazos, tonos, refuerzos…) para las misiones */
+  counts?: Record<string, number>;
+  /** misiones del día ya reclamadas */
+  missions?: string[];
+  /** ese día se cumplió la meta (lecciones + repaso al día) */
+  goalMet?: boolean;
+  /** un escudo protegió la racha de meta ese día */
+  shielded?: boolean;
+  /** semana (lunes YYYY-MM-DD) cuyo reto se reclamó este día */
+  weekly?: string;
 }
 
+/**
+ * Logros desbloqueados. También guarda, con ids propios, otras marcas que se sincronizan:
+ * `boss:<unidad>` (medalla del jefe), `sim:<idioma>:<nivel>` (último simulacro), `shields` (escudos).
+ */
 export interface AchievementRow {
   id: string;
   unlockedAt: number;
+  /** simulacro: nota del último intento y la mejor (0 a 1) */
+  score?: number;
+  best?: number;
+  /** escudos disponibles */
+  count?: number;
 }
 
 export interface MetaRow {

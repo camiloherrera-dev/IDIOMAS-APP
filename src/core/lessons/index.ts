@@ -616,3 +616,49 @@ export function buildSkillSession(
   );
   return shuffleArray(items, rand);
 }
+
+/** cuántos ejercicios tiene el jefe de unidad */
+export const BOSS_SIZE = 10;
+
+/**
+ * Jefe de unidad: mezcla todo lo de una unidad terminada (escucha, significado, escritura y
+ * frases) sin pinyin. Se gana la medalla sin ningún error.
+ */
+export function buildBossSession(
+  content: LanguageContent,
+  unitId: string,
+  lang: LanguagePack,
+  rand: Rand = Math.random,
+): SessionItem[] {
+  const unit = content.units.find((u) => u.id === unitId);
+  if (!unit) return [];
+  const terms = termMap(content);
+  const words = [...new Set(unit.lessons.flatMap((l) => l.vocab))]
+    .map((id) => terms.get(id))
+    .filter((t): t is Term => Boolean(t));
+  if (words.length < 4) return [];
+  const sentences = unit.lessons.flatMap((l) => l.sentences);
+  const key = `boss-${unitId}`;
+  const ctx: SentenceCtx = { lang, others: sentences, fillers: words.map((w) => w.term), showReading: false, rand };
+  const fromSentences =
+    sentences.length >= 3 ? sentenceItems(sentences, [['order', 'cloze', 'listen']], ctx, undefined, `${key}-f`, 4) : [];
+  const kinds: DrillKind[] = [
+    'listen',
+    'meaning',
+    'write',
+    'reverse',
+    'listen',
+    'write',
+    'meaning',
+    'reverse',
+    'listen',
+    'write',
+  ];
+  const pool = shuffleArray(words, rand);
+  const drills = kinds.slice(0, BOSS_SIZE - fromSentences.length).flatMap((k, i): SessionItem[] => {
+    const t = pool[i % pool.length];
+    const data = drillFor(k, t, words, lang, rand) ?? drillFor('meaning', t, words, lang, rand);
+    return data ? [{ kind: 'exercise', key: `${key}-d${i}`, data }] : [];
+  });
+  return shuffleArray([...drills, ...fromSentences], rand);
+}

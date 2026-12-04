@@ -7,6 +7,7 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import { playCorrect, playWrong, speak } from '@/core/audio';
 import type { LanguagePack } from '@/core/types';
 import { useProfile } from '@/hooks/useProfile';
+import { countActivity } from '@/core/gamification';
 import { TONE_NAMES } from '../utils/pinyin';
 
 interface Drill {
@@ -65,6 +66,7 @@ export default function ToneTrainerTool({ lang }: { lang: LanguagePack }) {
     setPicked(d);
     const ok = d.tone === round.target.tone;
     setScore((s) => ({ right: s.right + (ok ? 1 : 0), total: s.total + 1 }));
+    if (ok) void countActivity('zh', 'tone');
     if (profile?.sounds) (ok ? playCorrect : playWrong)();
   };
 

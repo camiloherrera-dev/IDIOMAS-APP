@@ -1,6 +1,8 @@
 import { Exam } from '@phosphor-icons/react';
 import { useEffect, useState } from 'react';
-import { useNavigate, useParams } from 'react-router';
+import { useNavigate, useParams, useSearchParams } from 'react-router';
+import { examScale } from '@/core/gamification/missions';
+import { recordSimulacro } from '@/core/gamification/actions';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
@@ -19,6 +21,8 @@ export function LevelTestPage() {
   const { level = '' } = useParams();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
+  // simulacro: misma prueba, pero solo mide; no marca lecciones ni toca el mazo
+  const sim = useSearchParams()[0].get('simulacro') === '1';
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [started, setStarted] = useState(false);
   const [result, setResult] = useState<{ summary: SessionSummary; passed: boolean; words: number; lessons: number } | null>(null);
@@ -40,6 +44,25 @@ export function LevelTestPage() {
           action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
         />
       </div>
+    );
+  }
+
+  if (result && sim) {
+    const score = result.summary.correctFirstTry / Math.max(1, result.summary.answered);
+    const scale = examScale(lang.id, level);
+    const pts = scale ? Math.round(score * scale.max) : 0;
+    return (
+      <SessionSummaryView
+        title={scale ? `${pts} de ${scale.max}` : `${Math.round(score * 100)} %`}
+        subtitle={
+          scale
+            ? `Puntaje estimado para el ${name} (se aprueba con ${scale.pass}). ${pts >= scale.pass ? 'Vas aprobando.' : `Te faltan unos ${scale.pass - pts} puntos.`} Tu ruta y tu mazo no cambiaron.`
+            : `Acertaste el ${Math.round(score * 100)} %. Tu ruta y tu mazo no cambiaron.`
+        }
+        summary={result.summary}
+        primary={{ label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) }}
+        secondary={{ label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) }}
+      />
     );
   }
 
@@ -65,12 +88,12 @@ export function LevelTestPage() {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={<Exam size={28} weight="fill" />}
-          title={`Prueba de ${name}`}
-          body={`${items.filter((i) => i.kind === 'exercise').length} preguntas en tres partes, como el examen: escucha, lectura y escritura. Unos 10 minutos. Con ${Math.round(PASS_SCORE * 100)} % o más al primer intento, el nivel queda completo y puedes seguir con el siguiente. Si no, no pasa nada.`}
+          title={sim ? `Simulacro de ${name}` : `Prueba de ${name}`}
+          body={`${items.filter((i) => i.kind === 'exercise').length} preguntas en tres partes, como el examen: escucha, lectura y escritura. Unos 10 minutos. ${sim ? 'Solo mide cómo vas: no marca lecciones ni cambia tu mazo.' : `Con ${Math.round(PASS_SCORE * 100)} % o más al primer intento, el nivel queda completo y puedes seguir con el siguiente. Si no, no pasa nada.`}`}
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => setStarted(true)}>
-                Empezar la prueba
+                {sim ? 'Empezar el simulacro' : 'Empezar la prueba'}
               </Button>
               <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
                 Volver
@@ -89,9 +112,15 @@ export function LevelTestPage() {
       items={items}
       onExit={() => navigate(-1)}
       onFinish={(summary) => {
-        const passed = summary.correctFirstTry / Math.max(1, summary.answered) >= PASS_SCORE;
-        if (passed) void completeLevelTest(lang.id, content, level, summary).then((r) => setResult({ summary, passed, ...r }));
-        else void completePractice(lang.id, summary).then(() => setResult({ summary, passed, words: 0, lessons: 0 }));
+        const score = summary.correctFirstTry / Math.max(1, summary.answered);
+        const passed = score >= PASS_SCORE;
+        if (sim) {
+          void recordSimulacro(lang.id, level, score)
+            .then(() => completePractice(lang.id, summary, 'test'))
+            .then(() => setResult({ summary, passed, words: 0, lessons: 0 }));
+        } else if (passed)
+          void completeLevelTest(lang.id, content, level, summary).then((r) => setResult({ summary, passed, ...r }));
+        else void completePractice(lang.id, summary, 'test').then(() => setResult({ summary, passed, words: 0, lessons: 0 }));
       }}
     />
   );

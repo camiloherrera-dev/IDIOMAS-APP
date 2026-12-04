@@ -34,6 +34,7 @@ const OnboardingPage = lazy(() =>
   })),
 );
 const PathPage = lazy(() => import('@/features/path/PathPage').then((m) => ({ default: m.PathPage })));
+const AlbumPage = lazy(() => import('@/features/album/AlbumPage').then((m) => ({ default: m.AlbumPage })));
 const ReadingsPage = lazy(() => import('@/features/reading/ReadingsPage').then((m) => ({ default: m.ReadingsPage })));
 const ReadingSessionPage = lazy(() => import('@/features/reading/ReadingsPage').then((m) => ({ default: m.ReadingSessionPage })));
 const PracticePage = lazy(() =>
@@ -41,6 +42,7 @@ const PracticePage = lazy(() =>
     default: m.PracticePage,
   })),
 );
+const BossPage = lazy(() => import('@/features/test/BossPage').then((m) => ({ default: m.BossPage })));
 const LevelTestPage = lazy(() => import('@/features/test/LevelTestPage').then((m) => ({ default: m.LevelTestPage })));
 const SkillPage = lazy(() => import('@/features/practice/SkillPage').then((m) => ({ default: m.SkillPage })));
 const ProfilePage = lazy(() =>
@@ -106,6 +108,7 @@ export function App() {
                 <Route path="palabras" element={<DictionaryPage />} />
                 <Route path="ajustes" element={<SettingsPage />} />
                 <Route path="lecturas" element={<ReadingsPage />} />
+                <Route path="caracteres" element={<AlbumPage />} />
               </Route>
               <Route path="leccion/:lessonId" element={<LessonRoute />} />
               <Route path="repasar/sesion" element={<ReviewSession />} />
@@ -113,6 +116,7 @@ export function App() {
               <Route path="practica" element={<PracticePage />} />
               <Route path="lecturas/:id" element={<ReadingSessionPage />} />
               <Route path="prueba/:level" element={<LevelTestPage />} />
+              <Route path="jefe/:unitId" element={<BossPage />} />
               <Route path="refuerzo/:skill" element={<SkillPage />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />

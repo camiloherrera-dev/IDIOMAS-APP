@@ -37,6 +37,7 @@ export interface Activity {
   reviews: number;
   answered: number;
   correct: number;
+  counts?: Record<string, number>;
 }
 
 export async function recordActivity(langId: string, delta: Partial<Activity>, now = new Date(), database: LingoDB = db) {
@@ -59,8 +60,18 @@ export async function recordActivity(langId: string, delta: Partial<Activity>, n
     reviews: current.reviews + (delta.reviews ?? 0),
     answered: current.answered + (delta.answered ?? 0),
     correct: current.correct + (delta.correct ?? 0),
+    ...(delta.counts
+      ? {
+          counts: Object.entries(delta.counts).reduce((acc, [k, v]) => ({ ...acc, [k]: (acc[k] ?? 0) + v }), {
+            ...(current.counts ?? {}),
+          }),
+        }
+      : {}),
   });
 }
+
+/** suma 1 (o n) a un contador de actividad del día, sin XP */
+export const countActivity = (langId: string, key: string, n = 1) => recordActivity(langId, { counts: { [key]: n } });
 
 export interface StreakInfo {
   current: number;
@@ -140,20 +151,36 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: 'unit-complete', title: 'Unidad cerrada', description: 'Completa todas las lecciones de una unidad.' },
   { id: 'reviews-500', title: 'Constancia', description: 'Haz 500 repasos.' },
   { id: 'polyglot', title: 'Dos frentes', description: 'Completa una lección en dos idiomas.' },
+  { id: 'words-500', title: '500 palabras', description: 'Ten 500 palabras en tu mazo.' },
+  { id: 'words-1000', title: 'Mil palabras', description: 'Ten 1000 palabras en tu mazo.' },
+  { id: 'words-2500', title: 'Biblioteca andante', description: 'Ten 2500 palabras en tu mazo.' },
+  { id: 'streak-100', title: 'Cien días', description: 'Mantén una racha de 100 días.' },
+  { id: 'goal-7', title: 'Semana redonda', description: 'Cumple tu meta 7 días seguidos.' },
+  { id: 'goal-30', title: 'Mes redondo', description: 'Cumple tu meta 30 días seguidos.' },
+  { id: 'reviews-5000', title: 'Memoria de hierro', description: 'Haz 5000 repasos.' },
+  { id: 'readings-25', title: 'Lector', description: 'Haz 25 lecturas.' },
+  { id: 'missions-50', title: 'Cazamisiones', description: 'Reclama 50 misiones.' },
+  { id: 'weekly-4', title: 'Cuatro semanas', description: 'Cumple el reto semanal 4 veces.' },
+  { id: 'level-done', title: 'Nivel terminado', description: 'Completa todas las lecciones de un nivel.' },
+  { id: 'boss-1', title: 'Primer jefe', description: 'Vence a un jefe de unidad sin errores.' },
+  { id: 'boss-10', title: 'Cazajefes', description: 'Gana 10 medallas de unidad.' },
+  { id: 'sim-pass', title: 'Aprobado', description: 'Saca nota de aprobado en un simulacro (60 % o más).' },
 ];
 
 /** evalúa y guarda logros nuevos; devuelve los recién desbloqueados */
 export async function evaluateAchievements(
-  unitsByLang: Record<string, { lessons: { id: string }[] }[]>,
+  unitsByLang: Record<string, { level?: string; lessons: { id: string }[] }[]>,
   now = new Date(),
   database: LingoDB = db,
 ): Promise<AchievementDef[]> {
-  const [unlocked, progress, cardCount, logCount, streak] = await Promise.all([
+  const [unlocked, progress, cardCount, logCount, streak, stats, recog] = await Promise.all([
     database.achievements.toArray(),
     database.lessonProgress.toArray(),
     database.cards.count(),
     database.reviewLogs.count(),
     getStreak(now, database),
+    database.dailyStats.toArray(),
+    database.cards.filter((c) => !c.kind || c.kind === 'recog').count(),
   ]);
   const have = new Set(unlocked.map((a) => a.id));
   const done = new Set(progress.map((p) => p.lessonId));
@@ -161,6 +188,17 @@ export async function evaluateAchievements(
   const unitDone = Object.values(unitsByLang).some((units) =>
     units.some((u) => u.lessons.length > 0 && u.lessons.every((l) => done.has(l.id))),
   );
+
+  const levelDone = Object.values(unitsByLang).some((units) => {
+    const byLevel = new Map<string, string[]>();
+    for (const u of units) for (const l of u.lessons) byLevel.set(u.level ?? '', [...(byLevel.get(u.level ?? '') ?? []), l.id]);
+    return [...byLevel.values()].some((ids) => ids.length > 0 && ids.every((id) => done.has(id)));
+  });
+  const goalDays = stats.filter((r) => r.goalMet || r.shielded).map((r) => r.date);
+  const goal = computeStreak(goalDays, now);
+  const sum = (f: (r: (typeof stats)[number]) => number) => stats.reduce((s, r) => s + f(r), 0);
+  const bosses = unlocked.filter((a) => a.id.startsWith('boss:')).length;
+  const simPass = unlocked.some((a) => a.id.startsWith('sim:') && (a.best ?? 0) >= 0.6);
 
   const checks: Record<string, boolean> = {
     'first-lesson': progress.length > 0,
@@ -171,6 +209,20 @@ export async function evaluateAchievements(
     'unit-complete': unitDone,
     'reviews-500': logCount >= 500,
     polyglot: langsWithLesson.size >= 2,
+    'words-500': recog >= 500,
+    'words-1000': recog >= 1000,
+    'words-2500': recog >= 2500,
+    'streak-100': streak.current >= 100,
+    'goal-7': goal.current >= 7 || goal.best >= 7,
+    'goal-30': goal.current >= 30 || goal.best >= 30,
+    'reviews-5000': logCount >= 5000,
+    'readings-25': sum((r) => r.counts?.reading ?? 0) >= 25,
+    'missions-50': sum((r) => r.missions?.length ?? 0) >= 50,
+    'weekly-4': stats.filter((r) => r.weekly).length >= 4,
+    'level-done': levelDone,
+    'boss-1': bosses >= 1,
+    'boss-10': bosses >= 10,
+    'sim-pass': simPass,
   };
 
   const fresh = ACHIEVEMENTS.filter((a) => checks[a.id] && !have.has(a.id));

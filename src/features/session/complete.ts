@@ -22,7 +22,7 @@ function unitsByLang(): Record<string, LanguageContent['units']> {
   );
 }
 
-async function announceAchievements() {
+export async function announceAchievements() {
   const fresh = await evaluateAchievements(unitsByLang());
   for (const a of fresh) toast.success(`Logro: ${a.title}`, { description: a.description });
 }
@@ -46,13 +46,26 @@ export async function completeLesson(
     completedAt: Date.now(),
   });
   const newWords = await addTermsToDeck(langId, lesson.vocab, new Date(), db, legacy);
-  await recordActivity(langId, { xp, ms: summary.ms, answered: summary.answered, correct: summary.correctFirstTry });
+  await recordActivity(langId, {
+    xp,
+    ms: summary.ms,
+    answered: summary.answered,
+    correct: summary.correctFirstTry,
+    counts: perfect ? { lesson: 1, perfect: 1 } : { lesson: 1 },
+  });
   await announceAchievements();
   return { xp, newWords };
 }
 
-export async function completePractice(langId: string, summary: SessionSummary): Promise<CompletionResult> {
-  await recordActivity(langId, { xp: summary.xp, ms: summary.ms, answered: summary.answered, correct: summary.correctFirstTry });
+/** sesión fuera de la ruta; `kind` alimenta las misiones (reading, drill, practice, test, boss) */
+export async function completePractice(langId: string, summary: SessionSummary, kind = 'practice'): Promise<CompletionResult> {
+  await recordActivity(langId, {
+    xp: summary.xp,
+    ms: summary.ms,
+    answered: summary.answered,
+    correct: summary.correctFirstTry,
+    counts: { [kind]: 1 },
+  });
   await announceAchievements();
   return { xp: summary.xp, newWords: 0 };
 }

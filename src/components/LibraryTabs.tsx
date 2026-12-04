@@ -1,18 +1,23 @@
 import { NavLink } from 'react-router';
+import { useProfile } from '@/hooks/useProfile';
+import { Tx } from '@/i18n/Tx';
 import { cn } from './ui/cn';
 
 const ITEMS = [
   { to: '/palabras', label: 'Palabras' },
   { to: '/guias', label: 'Guías' },
   { to: '/lecturas', label: 'Lecturas' },
+  // solo en idiomas con caracteres (chino)
+  { to: '/caracteres', label: 'Caracteres', only: 'zh' },
 ];
 
 /** Biblioteca: palabras, guías y lecturas comparten una pestaña de la barra inferior */
 export function LibraryTabs() {
+  const active = useProfile()?.activeLang;
   return (
     <nav aria-label="Biblioteca" className="px-5 pt-2">
       <ul className="flex gap-1 rounded-[0.9rem] bg-sunken p-1">
-        {ITEMS.map((i) => (
+        {ITEMS.filter((i) => !i.only || i.only === active).map((i) => (
           <li key={i.to} className="flex flex-1">
             <NavLink
               to={i.to}
@@ -24,7 +29,7 @@ export function LibraryTabs() {
                 )
               }
             >
-              {i.label}
+              <Tx k={i.label} />
             </NavLink>
           </li>
         ))}

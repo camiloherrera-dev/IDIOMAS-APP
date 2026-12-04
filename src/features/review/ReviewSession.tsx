@@ -37,6 +37,7 @@ import {
 import type { CheckResult, Term } from '@/core/types';
 import { db, type CardKind, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
+import { Tx } from '@/i18n/Tx';
 import { afterReviewSession } from '../session/complete';
 
 const GRADES: { grade: Grade; label: string; tone: string }[] = [
@@ -532,7 +533,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   suggested !== null && suggested !== g && 'opacity-60',
                 )}
               >
-                <span className="text-[0.95rem]">{label}</span>
+                <span className="text-[0.95rem]">
+                  <Tx k={label} />
+                </span>
                 <span className="text-xs font-medium opacity-75 tabular-nums">
                   {practiceOnly ? (g === Rating.Again ? 'mañana' : 'práctica') : intervals?.[g]}
                 </span>
@@ -543,7 +546,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
           <div className="h-14" />
         ) : (
           <Button size="lg" onClick={flip} disabled={!term}>
-            Mostrar respuesta
+            <Tx k="Mostrar respuesta" />
           </Button>
         )}
       </footer>

@@ -3,10 +3,11 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { cn } from '@/components/ui/cn';
 import { buildReviewQueue, newSeenToday } from '@/core/srs';
+import { Tx } from '@/i18n/Tx';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 /** la pestaña Biblioteca agrupa palabras, guías, herramientas y lecturas */
-const LIBRARY = /^\/(palabras|guias|herramientas|lecturas)(\/|$)/;
+const LIBRARY = /^\/(palabras|guias|herramientas|lecturas|caracteres)(\/|$)/;
 
 const TABS: { to: string; label: string; icon: Icon; end?: boolean }[] = [
   { to: '/', label: 'Hoy', icon: House, end: true },
@@ -67,7 +68,7 @@ export function AppShell() {
                           </span>
                         )}
                       </span>
-                      {label}
+                      <Tx k={label} />
                     </>
                   );
                 }}
