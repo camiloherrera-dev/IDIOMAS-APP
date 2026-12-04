@@ -13,11 +13,28 @@ import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { ACHIEVEMENTS, addDays, dayKey, getStreak } from '@/core/gamification';
 import { forecast } from '@/core/srs';
 import { db } from '@/db';
+import { playerLevel } from '@/core/lessons/pace';
 import { AccountCard } from '@/features/settings/AccountRow';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 const WEEKS = 15;
 const WEEKDAYS = ['L', 'M', 'X', 'J', 'V', 'S', 'D'];
+
+function LevelStat({ xp }: { xp: number }) {
+  const l = playerLevel(xp);
+  return (
+    <div className="card px-4 py-3.5">
+      <dt className="text-sm text-ink-3">Nivel</dt>
+      <dd className="mt-0.5 text-[1.5rem] leading-tight font-bold tracking-tight tabular-nums">{l.level}</dd>
+      <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
+        <div className="h-full rounded-full bg-accent" style={{ width: `${(l.into / l.span) * 100}%` }} />
+      </div>
+      <dd className="mt-1.5 text-xs text-ink-3 tabular-nums">
+        {xp.toLocaleString('es')} XP · faltan {l.toNext.toLocaleString('es')} para el {l.level + 1}
+      </dd>
+    </div>
+  );
+}
 
 /** 0-4: nivel de intensidad del mapa de calor respecto a la meta diaria */
 function level(xp: number, goal: number) {
@@ -53,7 +70,10 @@ export function ProfilePage() {
       (acc, s) => ({ xp: acc.xp + s.xp, answered: acc.answered + s.answered, correct: acc.correct + s.correct }),
       { xp: 0, answered: 0, correct: 0 },
     );
-    return { byDate, totals, cards, unlocked: new Map(unlocked.map((a) => [a.id, a.unlockedAt])), streak, fc };
+    // referencia del mapa de calor: tu XP típico en un día de estudio (la mediana)
+    const active = [...byDate.values()].filter((x) => x > 0).sort((a, b) => a - b);
+    const typical = active.length ? active[Math.floor(active.length / 2)] : 0;
+    return { byDate, totals, typical, cards, unlocked: new Map(unlocked.map((a) => [a.id, a.unlockedAt])), streak, fc };
   }, [lang?.id]);
 
   if (!lang || !profile || !data) return <ScreenSkeleton />;
@@ -78,13 +98,13 @@ export function ProfilePage() {
             value={`${data.streak.current} ${data.streak.current === 1 ? 'día' : 'días'}`}
             detail={`Mejor: ${data.streak.best}`}
           />
-          <Stat label="XP total" value={data.totals.xp.toLocaleString('es')} />
+          <LevelStat xp={data.totals.xp} />
           <Stat label="Palabras en el mazo" value={String(data.cards)} detail="Todos los idiomas" />
           <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
         </dl>
 
         {coverage && coverage.length > 0 && <CoverageCard rows={coverage} />}
-        <Heatmap byDate={data.byDate} goal={profile.dailyGoalXp} />
+        <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />
         <Forecast buckets={data.fc} />
 
         <section className="card p-5" aria-labelledby="logros-h">

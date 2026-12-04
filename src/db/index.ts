@@ -9,6 +9,8 @@ export interface Profile {
   activeLang: string;
   langs: string[];
   dailyGoalXp: number;
+  /** meta diaria de lecciones; 0 o sin valor = automática (según la meta de nivel, o 3 si no hay) */
+  dailyLessons?: number;
   newPerDay: number;
   /** las palabras de cada lección se repasan todas desde el día siguiente (sin límite diario); por defecto sí */
   nextDayNew?: boolean;

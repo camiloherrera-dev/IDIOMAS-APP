@@ -13,10 +13,10 @@ import { languages } from '@/languages';
 import { isIOS, isStandalone } from '@/app/InstallBanner';
 
 const GOALS = [
-  { xp: 20, label: 'Suave', detail: 'Unos 2 minutos al día' },
-  { xp: 30, label: 'Normal', detail: 'Unos 5 minutos al día' },
-  { xp: 50, label: 'Serio', detail: 'Unos 10 minutos al día' },
-  { xp: 80, label: 'Intenso', detail: '15 minutos o más' },
+  { n: 1, label: 'Suave', detail: 'Unos 5 minutos al día' },
+  { n: 3, label: 'Normal', detail: 'Unos 10–15 minutos al día' },
+  { n: 5, label: 'Serio', detail: 'Unos 20–25 minutos al día' },
+  { n: 8, label: 'Intenso', detail: '35 minutos o más' },
 ];
 
 export function OnboardingPage() {
@@ -28,7 +28,7 @@ export function OnboardingPage() {
   const [step, setStep] = useState(0);
   const [name, setName] = useState('');
   const [langs, setLangs] = useState<string[]>([]);
-  const [goal, setGoal] = useState(30);
+  const [goal, setGoal] = useState(3);
   const steps = showInstall ? 4 : 3;
 
   const finish = async () => {
@@ -37,7 +37,7 @@ export function OnboardingPage() {
       name: name.trim(),
       langs,
       activeLang: langs[0],
-      dailyGoalXp: goal,
+      dailyLessons: goal,
       onboarded: true,
       createdAt: Date.now(),
       updatedAt: Date.now(),
@@ -149,25 +149,29 @@ export function OnboardingPage() {
           {step === 2 && (
             <>
               <h1 className="text-[2rem] leading-tight font-bold tracking-tight">Tu meta diaria</h1>
-              <p className="mt-2 text-ink-2">Lo importante es la constancia. Puedes cambiarla luego.</p>
+              <p className="mt-2 text-ink-2">
+                Lecciones nuevas al día, más tu repaso. Lo importante es la constancia; puedes cambiarla luego.
+              </p>
               <div className="mt-8 grid gap-2.5" role="radiogroup" aria-label="Meta diaria">
                 {GOALS.map((g) => (
                   <button
-                    key={g.xp}
+                    key={g.n}
                     type="button"
                     role="radio"
-                    aria-checked={goal === g.xp}
-                    onClick={() => setGoal(g.xp)}
+                    aria-checked={goal === g.n}
+                    onClick={() => setGoal(g.n)}
                     className={cn(
                       'pressable flex items-center justify-between rounded-[var(--radius-control)] bg-surface px-4 py-4 text-left',
-                      goal === g.xp ? 'shadow-[inset_0_0_0_2px_var(--c-ink)]' : 'hairline',
+                      goal === g.n ? 'shadow-[inset_0_0_0_2px_var(--c-ink)]' : 'hairline',
                     )}
                   >
                     <span>
                       <span className="block font-bold">{g.label}</span>
                       <span className="block text-sm text-ink-3">{g.detail}</span>
                     </span>
-                    <span className="text-sm font-semibold text-ink-2 tabular-nums">{g.xp} XP</span>
+                    <span className="text-sm font-semibold text-ink-2 tabular-nums">
+                      {g.n} {g.n === 1 ? 'lección' : 'lecciones'}
+                    </span>
                   </button>
                 ))}
               </div>

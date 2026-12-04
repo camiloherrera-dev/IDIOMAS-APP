@@ -8,6 +8,7 @@ import { cn } from '@/components/ui/cn';
 import { ProgressRing } from '@/components/ui/ProgressRing';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { flattenLessons, levelsOf, nextLesson } from '@/core/lessons';
+import { playerLevel, projectFinish } from '@/core/lessons/pace';
 import { weakSkills } from '@/core/skills';
 import { useCoverage } from '@/hooks/useCoverage';
 import { useActiveLanguage } from '@/hooks/useLanguage';
@@ -39,21 +40,41 @@ export function TodayPage() {
   const weakest = weak?.find((w) => all.some((r) => r.lesson.skill === w.skill));
   const weakTitle = weakest ? (content.guides.find((g) => g.id === weakest.skill)?.title ?? weakest.skill) : undefined;
 
-  // meta: terminar un nivel antes de una fecha → ritmo necesario
+  // meta: terminar un nivel antes de una fecha → ritmo necesario; y a tu ritmo real, cuándo terminas
   const goalCfg = profile.goals?.[lang.id];
   const levels = levelsOf(content);
-  const goalIdx = goalCfg ? levels.indexOf(goalCfg.level) : -1;
+  const shortDate = (d: Date) =>
+    d.toLocaleDateString('es', {
+      day: 'numeric',
+      month: 'short',
+      year: d.getFullYear() !== new Date().getFullYear() ? 'numeric' : undefined,
+    });
   const pace = (() => {
-    if (!goalCfg || goalIdx < 0) return undefined;
-    const left = all.filter((r) => levels.indexOf(r.lesson.level) <= goalIdx && !state.completed.has(r.lesson.id)).length;
-    const days = Math.ceil((new Date(`${goalCfg.date}T23:59:59`).getTime() - Date.now()) / 86_400_000);
-    const cov = coverage?.find((c) => c.level === goalCfg.level);
-    const name = lang.levels.find((l) => l.id === goalCfg.level)?.name ?? goalCfg.level;
-    const when = new Date(`${goalCfg.date}T12:00:00`).toLocaleDateString('es', { day: 'numeric', month: 'short' });
-    return { left, days, perDay: days > 0 ? Math.ceil(left / days) : left, cov, name, when };
+    const level = goalCfg && levels.includes(goalCfg.level) ? goalCfg.level : next?.lesson.level;
+    if (!level) return undefined;
+    const idx = levels.indexOf(level);
+    const left = all.filter((r) => levels.indexOf(r.lesson.level) <= idx && !state.completed.has(r.lesson.id)).length;
+    const cov = coverage?.find((c) => c.level === level);
+    const name = lang.levels.find((l) => l.id === level)?.name ?? level;
+    const finish = projectFinish(left, state.pace);
+    const deadline = goalCfg?.level === level ? goalCfg.date : undefined;
+    const days = deadline ? Math.ceil((new Date(`${deadline}T23:59:59`).getTime() - Date.now()) / 86_400_000) : 0;
+    const when = deadline ? shortDate(new Date(`${deadline}T12:00:00`)) : undefined;
+    const late = !!(deadline && finish && finish.getTime() > new Date(`${deadline}T23:59:59`).getTime());
+    return { left, days, perDay: days > 0 ? Math.ceil(left / days) : left, cov, name, when, finish, late, hasGoal: !!deadline };
   })();
-  const goal = profile.dailyGoalXp;
-  const goalMet = state.todayXp >= goal;
+  // meta diaria: lecciones (elegidas o las que pide tu meta de nivel) + dejar el repaso al día
+  const lessonGoal =
+    profile.dailyLessons && profile.dailyLessons > 0
+      ? profile.dailyLessons
+      : pace?.hasGoal && pace.days > 0
+        ? Math.max(1, pace.perDay)
+        : 3;
+  const lessonPart = Math.min(1, state.lessonsToday / lessonGoal);
+  const reviewPart = state.dueCount === 0 ? 1 : state.reviewedToday / (state.reviewedToday + state.dueCount);
+  const dayValue = next ? (lessonPart + reviewPart) / 2 : reviewPart;
+  const goalMet = dayValue >= 1;
+  const lvl = playerLevel(state.totalXp);
   const unit = next ? content.units[next.unitIndex] : undefined;
 
   const primary =
@@ -98,18 +119,30 @@ export function TodayPage() {
 
         <motion.section {...enter(1)} className="card mt-6 p-5" aria-label="Meta diaria">
           <div className="flex items-center gap-5">
-            <ProgressRing value={state.todayXp / goal} size={84} stroke={9}>
-              <span className="text-lg font-bold tabular-nums">{Math.min(100, Math.round((state.todayXp / goal) * 100))}%</span>
+            <ProgressRing value={dayValue} size={84} stroke={9}>
+              <span className="text-lg font-bold tabular-nums">{Math.min(100, Math.round(dayValue * 100))}%</span>
             </ProgressRing>
             <div className="min-w-0">
               <p className="text-sm font-medium text-ink-3">Meta de hoy</p>
-              <p className="text-2xl font-bold tracking-tight tabular-nums">
-                {state.todayXp} <span className="text-ink-3">/ {goal} XP</span>
-              </p>
+              {next ? (
+                <p className="text-2xl font-bold tracking-tight tabular-nums">
+                  {state.lessonsToday}{' '}
+                  <span className="text-ink-3">
+                    / {lessonGoal} {lessonGoal === 1 ? 'lección' : 'lecciones'}
+                  </span>
+                </p>
+              ) : (
+                <p className="text-2xl font-bold tracking-tight">Repaso</p>
+              )}
               <p className="mt-0.5 text-sm text-ink-2">
                 {goalMet
                   ? 'Meta cumplida. Lo que sumes ahora es extra.'
-                  : `Te faltan ${goal - state.todayXp} XP, unos ${Math.max(1, Math.ceil((goal - state.todayXp) / 12))} minutos.`}
+                  : state.dueCount > 0
+                    ? `Y ${state.dueCount} ${state.dueCount === 1 ? 'tarjeta' : 'tarjetas'} por repasar.`
+                    : 'Repaso al día.'}
+              </p>
+              <p className="mt-1 text-xs text-ink-3 tabular-nums">
+                Nivel {lvl.level} · +{state.todayXp.toLocaleString('es')} XP hoy
               </p>
             </div>
           </div>
@@ -140,14 +173,27 @@ export function TodayPage() {
               icon={Flag}
               title={
                 pace.left === 0
-                  ? `Meta ${pace.name} cumplida`
-                  : pace.days > 0
-                    ? `${pace.perDay} ${pace.perDay === 1 ? 'lección' : 'lecciones'} al día para ${pace.name}`
-                    : `Meta ${pace.name}: quedan ${pace.left} lecciones`
+                  ? `${pace.name} terminado`
+                  : pace.finish
+                    ? `A tu ritmo terminas ${pace.name} el ${shortDate(pace.finish)}`
+                    : `Quedan ${pace.left} lecciones para ${pace.name}`
               }
-              detail={`${pace.days > 0 ? `Faltan ${pace.days} días (${pace.when})` : `La fecha era el ${pace.when}`} · quedan ${pace.left}${
-                pace.cov ? ` · sabes ${pace.cov.known} de ${pace.cov.total} palabras` : ''
-              }`}
+              detail={[
+                pace.finish && pace.left > 0
+                  ? `${state.pace.toLocaleString('es', { maximumFractionDigits: 1 })} al día`
+                  : undefined,
+                pace.hasGoal
+                  ? pace.days > 0
+                    ? pace.late
+                      ? `para el ${pace.when} necesitas ${pace.perDay} al día`
+                      : `llegas antes del ${pace.when}`
+                    : `la fecha era el ${pace.when}`
+                  : undefined,
+                `quedan ${pace.left}`,
+                pace.cov ? `sabes ${pace.cov.known} de ${pace.cov.total} palabras` : undefined,
+              ]
+                .filter(Boolean)
+                .join(' · ')}
             />
           )}
           {weakest && weakTitle && (

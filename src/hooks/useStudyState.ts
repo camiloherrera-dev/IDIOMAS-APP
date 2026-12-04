@@ -1,5 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { dayKey, getStreak } from '@/core/gamification';
+import { lessonPace, lessonsToday } from '@/core/lessons/pace';
 import { buildReviewQueue, newSeenToday } from '@/core/srs';
 import { db, type Profile } from '@/db';
 
@@ -8,12 +9,20 @@ export function useStudyState(langId: string | undefined, profile: Profile | und
   return useLiveQuery(async () => {
     if (!langId || !profile) return undefined;
     const now = new Date();
-    const [progress, cards, seen, today, streak] = await Promise.all([
+    const midnight = new Date(now);
+    midnight.setHours(0, 0, 0, 0);
+    const [progress, cards, seen, today, streak, reviewedToday, allStats] = await Promise.all([
       db.lessonProgress.where('langId').equals(langId).toArray(),
       db.cards.where('langId').equals(langId).toArray(),
       newSeenToday(langId, now),
       db.dailyStats.where('date').equals(dayKey(now)).toArray(),
       getStreak(now),
+      db.reviewLogs
+        .where('reviewedAt')
+        .aboveOrEqual(midnight.getTime())
+        .filter((r) => r.langId === langId)
+        .count(),
+      db.dailyStats.toArray(),
     ]);
     const queue = await buildReviewQueue(
       langId,
@@ -37,6 +46,13 @@ export function useStudyState(langId: string | undefined, profile: Profile | und
       todayXp: today.reduce((s, r) => s + r.xp, 0),
       todayXpLang: today.find((r) => r.langId === langId)?.xp ?? 0,
       streak,
+      /** lecciones hechas hoy (sin las que marca una prueba de nivel) */
+      lessonsToday: lessonsToday(progress, now),
+      /** ritmo real: lecciones por día en los últimos 14 días */
+      pace: lessonPace(progress, now),
+      reviewedToday,
+      /** XP de siempre, todos los idiomas (para el nivel) */
+      totalXp: allStats.reduce((s, r) => s + r.xp, 0),
     };
   }, [langId, profile?.reviewCap, profile?.newPerDay, profile?.nextDayNew]);
 }

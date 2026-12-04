@@ -101,17 +101,20 @@ export function SettingsPage() {
 
         <Group title="Estudio">
           <div className="px-4 py-3.5">
-            <p className="font-semibold">Meta diaria</p>
-            <p className="mb-2 text-sm text-ink-3">Unos 12 XP equivalen a un minuto de práctica.</p>
+            <p className="font-semibold">Lecciones al día</p>
+            <p className="mb-2 text-sm text-ink-3">
+              La meta de hoy es hacer estas lecciones y dejar el repaso al día. «Auto» usa las que pide tu meta de nivel.
+            </p>
             <Segmented
-              label="Meta diaria"
-              value={String(profile.dailyGoalXp)}
-              onChange={(v) => void updateProfile({ dailyGoalXp: Number(v) })}
+              label="Lecciones al día"
+              value={String(profile.dailyLessons ?? 0)}
+              onChange={(v) => void updateProfile({ dailyLessons: Number(v) })}
               options={[
-                { value: '20', label: 'Suave' },
-                { value: '30', label: 'Normal' },
-                { value: '50', label: 'Serio' },
-                { value: '80', label: 'Intenso' },
+                { value: '0', label: 'Auto' },
+                { value: '3', label: '3' },
+                { value: '5', label: '5' },
+                { value: '8', label: '8' },
+                { value: '10', label: '10' },
               ]}
             />
           </div>
