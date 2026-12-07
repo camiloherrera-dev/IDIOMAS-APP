@@ -1,0 +1,184 @@
+import { CalendarCheck, CaretDown, Crown, Exam, Fire, LockSimple, Target, Trophy } from '@phosphor-icons/react';
+import { cn } from '@/components/ui/cn';
+import { ACHIEVEMENTS, computeStreak } from '@/core/gamification';
+import { examScale } from '@/core/gamification/missions';
+import type { LanguageContent, LanguagePack } from '@/core/types';
+import type { AchievementRow, DailyStatRow } from '@/db';
+import { Tx } from '@/i18n/Tx';
+
+const fmt = (t: number) => new Date(t).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' });
+
+function Highlight({ icon: Icon, value, label }: { icon: typeof Trophy; value: string; label: string }) {
+  return (
+    <div className="rounded-[var(--radius-control)] bg-sunken px-2 py-3 text-center">
+      <Icon size={22} weight="fill" className="mx-auto text-accent" />
+      <p className="mt-1 text-lg leading-tight font-bold tabular-nums">{value}</p>
+      <p className="text-[0.72rem] leading-tight text-ink-3">{label}</p>
+    </div>
+  );
+}
+
+/** vitrina del perfil: logros con fecha, medallas de jefe por nivel, retos semanales, récords y simulacros */
+export function Showcase({
+  lang,
+  content,
+  marks,
+  stats,
+  bestStreak,
+}: {
+  lang: LanguagePack;
+  content?: LanguageContent;
+  marks: AchievementRow[];
+  stats: DailyStatRow[];
+  bestStreak: number;
+}) {
+  const byId = new Map(marks.map((m) => [m.id, m]));
+  const earned = ACHIEVEMENTS.filter((a) => byId.has(a.id)).sort(
+    (a, b) => byId.get(b.id)!.unlockedAt - byId.get(a.id)!.unlockedAt,
+  );
+  const locked = ACHIEVEMENTS.filter((a) => !byId.has(a.id));
+
+  const bosses = new Set(marks.filter((m) => m.id.startsWith('boss:')).map((m) => m.id.slice(5)));
+  const units = content?.units ?? [];
+  const levels = lang.levels
+    .map((l) => ({ ...l, units: units.filter((u) => u.level === l.id) }))
+    .filter((l) => l.units.length > 0);
+  const bossTotal = units.length;
+  const bossWon = units.filter((u) => bosses.has(u.id)).length;
+
+  const weeks = stats.filter((s) => s.weekly).length;
+  const goalBest = computeStreak(
+    stats.filter((s) => s.goalMet || s.shielded).map((s) => s.date),
+    new Date(),
+  ).best;
+  const sims = lang.levels
+    .map((l) => ({ level: l, sim: byId.get(`sim:${lang.id}:${l.id}`) }))
+    .filter((x): x is { level: (typeof lang.levels)[number]; sim: AchievementRow } => Boolean(x.sim));
+
+  return (
+    <section className="card p-5" aria-labelledby="vitrina-h">
+      <h2 id="vitrina-h" className="font-bold tracking-tight">
+        Vitrina
+      </h2>
+      <p className="text-sm text-ink-3">Todo lo que has ganado, en un solo lugar.</p>
+
+      <div className="mt-4 grid grid-cols-3 gap-2">
+        <Highlight icon={Trophy} value={`${earned.length}/${ACHIEVEMENTS.length}`} label="logros" />
+        <Highlight icon={Crown} value={`${bossWon}/${bossTotal}`} label="medallas de jefe" />
+        <Highlight icon={CalendarCheck} value={String(weeks)} label={weeks === 1 ? 'reto semanal' : 'retos semanales'} />
+      </div>
+
+      <h3 className="mt-5 text-sm font-bold">Récords</h3>
+      <ul className="mt-2 grid gap-1.5">
+        <li className="flex items-center gap-2.5 text-sm">
+          <Fire size={18} weight="fill" className="text-accent" />
+          <span className="flex-1">Mejor racha</span>
+          <span className="font-semibold tabular-nums">
+            {bestStreak} {bestStreak === 1 ? 'día' : 'días'}
+          </span>
+        </li>
+        <li className="flex items-center gap-2.5 text-sm">
+          <Target size={18} weight="fill" className="text-accent" />
+          <span className="flex-1">Mejor racha de meta</span>
+          <span className="font-semibold tabular-nums">
+            {goalBest} {goalBest === 1 ? 'día' : 'días'}
+          </span>
+        </li>
+        {sims.map(({ level, sim }) => {
+          const scale = examScale(lang.id, level.id);
+          const best = sim.best ?? 0;
+          return (
+            <li key={level.id} className="flex items-center gap-2.5 text-sm">
+              <Exam size={18} weight="fill" className="text-accent" />
+              <span className="flex-1">Mejor simulacro {level.name}</span>
+              <span className="font-semibold tabular-nums">
+                {scale ? `${Math.round(best * scale.max)}/${scale.max}` : `${Math.round(best * 100)} %`}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+
+      {levels.length > 0 && (
+        <>
+          <h3 className="mt-5 text-sm font-bold">
+            <Tx k="Jefe de unidad" />: medallas
+          </h3>
+          <ul className="mt-2 grid gap-3">
+            {levels.map((l) => {
+              const won = l.units.filter((u) => bosses.has(u.id)).length;
+              return (
+                <li key={l.id}>
+                  <p className="flex justify-between text-xs text-ink-3">
+                    <span className="font-semibold text-ink-2">{l.name}</span>
+                    <span className="tabular-nums">
+                      {won}/{l.units.length}
+                    </span>
+                  </p>
+                  <ul className="mt-1 flex flex-wrap gap-1" aria-label={`Medallas de ${l.name}`}>
+                    {l.units.map((u) => {
+                      const has = bosses.has(u.id);
+                      return (
+                        <li
+                          key={u.id}
+                          title={`${u.title}${has ? ' · ganada' : ''}`}
+                          aria-label={`${u.title}: ${has ? 'medalla ganada' : 'sin medalla'}`}
+                          className={cn(
+                            'flex size-7 items-center justify-center rounded-full',
+                            has ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-3/60',
+                          )}
+                        >
+                          <Crown size={15} weight={has ? 'fill' : 'regular'} />
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      )}
+
+      <h3 className="mt-5 text-sm font-bold">
+        <Tx k="Logros" /> ganados
+      </h3>
+      {earned.length === 0 ? (
+        <p className="mt-1 text-sm text-ink-3">Aún ninguno. El primero llega al completar una lección.</p>
+      ) : (
+        <ul className="mt-2 grid grid-cols-2 gap-2">
+          {earned.map((a) => (
+            <li key={a.id} className="rounded-[var(--radius-control)] bg-accent-soft p-3">
+              <span className="flex size-9 items-center justify-center rounded-full bg-accent text-accent-ink">
+                <Trophy size={18} weight="fill" />
+              </span>
+              <p className="mt-2 text-sm font-semibold">{a.title}</p>
+              <p className="text-xs leading-snug text-ink-3">{a.description}</p>
+              <p className="mt-1 text-[0.7rem] font-medium text-accent">{fmt(byId.get(a.id)!.unlockedAt)}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {locked.length > 0 && (
+        <details className="group mt-4">
+          <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-semibold text-ink-2">
+            Por ganar ({locked.length})
+            <CaretDown size={14} weight="bold" className="transition-transform group-open:rotate-180" />
+          </summary>
+          <ul className="mt-2 grid grid-cols-2 gap-2">
+            {locked.map((a) => (
+              <li key={a.id} className="rounded-[var(--radius-control)] bg-sunken p-3">
+                <span className="flex size-9 items-center justify-center rounded-full bg-surface text-ink-3">
+                  <LockSimple size={16} weight="fill" />
+                </span>
+                <p className="mt-2 text-sm font-semibold text-ink-2">{a.title}</p>
+                <p className="text-xs leading-snug text-ink-3">{a.description}</p>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </section>
+  );
+}

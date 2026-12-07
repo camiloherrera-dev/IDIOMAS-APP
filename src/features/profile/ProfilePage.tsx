@@ -1,4 +1,4 @@
-import { BookBookmark, CaretRight, ChatsCircle, GearSix, LockSimple, Trophy, type Icon } from '@phosphor-icons/react';
+import { BookBookmark, CaretRight, ChatsCircle, GearSix, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { Link } from 'react-router';
@@ -10,12 +10,13 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { PageHeader } from '@/components/PageHeader';
 import { cn } from '@/components/ui/cn';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
-import { ACHIEVEMENTS, addDays, dayKey, getStreak } from '@/core/gamification';
+import { addDays, dayKey, getStreak } from '@/core/gamification';
 import { forecast } from '@/core/srs';
 import { db } from '@/db';
 import { playerLevel } from '@/core/lessons/pace';
 import { AccountCard } from '@/features/settings/AccountRow';
 import { Tx } from '@/i18n/Tx';
+import { Showcase } from './Showcase';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 const WEEKS = 15;
@@ -76,7 +77,7 @@ export function ProfilePage() {
     // referencia del mapa de calor: tu XP típico en un día de estudio (la mediana)
     const active = [...byDate.values()].filter((x) => x > 0).sort((a, b) => a - b);
     const typical = active.length ? active[Math.floor(active.length / 2)] : 0;
-    return { byDate, totals, typical, cards, unlocked: new Map(unlocked.map((a) => [a.id, a.unlockedAt])), streak, fc };
+    return { byDate, totals, typical, cards, marks: unlocked, stats, streak, fc };
   }, [lang?.id]);
 
   if (!lang || !profile || !data) return <ScreenSkeleton />;
@@ -106,37 +107,10 @@ export function ProfilePage() {
           <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
         </dl>
 
+        <Showcase lang={lang} content={content} marks={data.marks} stats={data.stats} bestStreak={data.streak.best} />
         {coverage && coverage.length > 0 && <CoverageCard rows={coverage} />}
         <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />
         <Forecast buckets={data.fc} />
-
-        <section className="card p-5" aria-labelledby="logros-h">
-          <h2 id="logros-h" className="font-bold tracking-tight">
-            <Tx k="Logros" />
-          </h2>
-          <p className="text-sm text-ink-3">
-            {data.unlocked.size} de {ACHIEVEMENTS.length} desbloqueados
-          </p>
-          <ul className="mt-4 grid grid-cols-2 gap-2.5">
-            {ACHIEVEMENTS.map((a) => {
-              const at = data.unlocked.get(a.id);
-              return (
-                <li key={a.id} className={cn('rounded-[var(--radius-control)] p-3', at ? 'bg-accent-soft' : 'bg-sunken')}>
-                  <span
-                    className={cn(
-                      'flex size-9 items-center justify-center rounded-full',
-                      at ? 'bg-accent text-accent-ink' : 'bg-surface text-ink-3',
-                    )}
-                  >
-                    {at ? <Trophy size={18} weight="fill" /> : <LockSimple size={16} weight="fill" />}
-                  </span>
-                  <p className={cn('mt-2 text-sm font-semibold', !at && 'text-ink-2')}>{a.title}</p>
-                  <p className="text-xs leading-snug text-ink-3">{a.description}</p>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
 
         <ul className="card mb-2 divide-y divide-line overflow-hidden">
           <LinkRow to="/palabras" icon={BookBookmark} label="Vocabulario" />

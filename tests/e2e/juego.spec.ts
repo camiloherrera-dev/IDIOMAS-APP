@@ -46,7 +46,12 @@ test('misiones, meta de examen, simulacro, álbum, jefe de unidad e interfaz en 
   // perfil: nivel y logros nuevos
   await page.goto('/perfil');
   await expect(page.getByText('Nivel', { exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Vitrina' })).toBeVisible();
+  await expect(page.getByText('medallas de jefe')).toBeVisible();
+  await page.getByText(/Por ganar/).click();
   await expect(page.getByText('Mil palabras')).toBeVisible();
+  await page.getByRole('heading', { name: 'Vitrina' }).scrollIntoViewIfNeeded();
+  await shot(page, 'juego-04-vitrina');
 
   // interfaz en chino, con el español a mano
   await page.goto('/ajustes');
