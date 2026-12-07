@@ -176,7 +176,7 @@ export async function evaluateAchievements(
   const [unlocked, progress, cardCount, logCount, streak, stats, recog] = await Promise.all([
     database.achievements.toArray(),
     database.lessonProgress.toArray(),
-    database.cards.count(),
+    database.cards.filter((c) => c.kind !== 'hand').count(),
     database.reviewLogs.count(),
     getStreak(now, database),
     database.dailyStats.toArray(),

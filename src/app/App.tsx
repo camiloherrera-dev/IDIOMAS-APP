@@ -42,6 +42,9 @@ const PracticePage = lazy(() =>
     default: m.PracticePage,
   })),
 );
+const HandwritingPage = lazy(() =>
+  import('@/features/handwriting/HandwritingPage').then((m) => ({ default: m.HandwritingPage })),
+);
 const BossPage = lazy(() => import('@/features/test/BossPage').then((m) => ({ default: m.BossPage })));
 const LevelTestPage = lazy(() => import('@/features/test/LevelTestPage').then((m) => ({ default: m.LevelTestPage })));
 const SkillPage = lazy(() => import('@/features/practice/SkillPage').then((m) => ({ default: m.SkillPage })));
@@ -117,6 +120,7 @@ export function App() {
               <Route path="lecturas/:id" element={<ReadingSessionPage />} />
               <Route path="prueba/:level" element={<LevelTestPage />} />
               <Route path="jefe/:unitId" element={<BossPage />} />
+              <Route path="escritura" element={<HandwritingPage />} />
               <Route path="refuerzo/:skill" element={<SkillPage />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />

@@ -18,6 +18,8 @@ import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
 import { getLanguage, languages } from '@/languages';
 import { AccountRow } from './AccountRow';
+import { DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
+import { DEFAULT_HAND_PER_DAY } from '@/core/handwriting';
 import { SyncSection } from './SyncSection';
 
 const VOICE_SAMPLES: Record<string, string> = {
@@ -143,6 +145,38 @@ export function SettingsPage() {
                 value={String(profile.newPerDay)}
                 onChange={(v) => void updateProfile({ newPerDay: Number(v) })}
                 options={['5', '8', '12', '16', '20'].map((v) => ({ value: v, label: v }))}
+              />
+            </div>
+          )}
+          <div className="px-4 py-3.5">
+            <p className="font-semibold">Escucha y escritura nuevas por día</p>
+            <p className="mb-2 text-sm text-ink-3">
+              Cuántas tarjetas de escucha y de escritura entran al repaso cada día. Si se acumulan muchas en espera, súbelo.
+            </p>
+            <Segmented
+              label="Escucha y escritura nuevas por día"
+              value={String(profile.extraPerDay ?? DEFAULT_EXTRA_PER_DAY)}
+              onChange={(v) => void updateProfile({ extraPerDay: Number(v) })}
+              options={['8', '15', '25', '40'].map((v) => ({ value: v, label: v }))}
+            />
+          </div>
+          {lang.id === 'zh' && (
+            <div className="px-4 py-3.5">
+              <p className="font-semibold">Escribir a mano: caracteres nuevos por día</p>
+              <p className="mb-2 text-sm text-ink-3">
+                De la lista oficial de escritura del HSK (400 hasta HSK 4, 550 con HSK 5). Van en su propia sesión, fuera del tope
+                de repasos.
+              </p>
+              <Segmented
+                label="Caracteres a mano nuevos por día"
+                value={String(profile.handPerDay ?? DEFAULT_HAND_PER_DAY)}
+                onChange={(v) => void updateProfile({ handPerDay: Number(v) })}
+                options={[
+                  { value: '0', label: 'Apagado' },
+                  { value: '5', label: '5' },
+                  { value: '10', label: '10' },
+                  { value: '15', label: '15' },
+                ]}
               />
             </div>
           )}

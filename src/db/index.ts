@@ -13,6 +13,10 @@ export interface Profile {
   dailyLessons?: number;
   /** modo inmersión: la interfaz en el idioma que estudias */
   immersion?: boolean;
+  /** tarjetas de escucha y escritura nuevas por día (por defecto 15) */
+  extraPerDay?: number;
+  /** caracteres nuevos para escribir a mano por día; 0 = apagado (por defecto 10) */
+  handPerDay?: number;
   newPerDay: number;
   /** las palabras de cada lección se repasan todas desde el día siguiente (sin límite diario); por defecto sí */
   nextDayNew?: boolean;
@@ -51,7 +55,8 @@ export interface StoredFsrs {
 }
 
 /** recog: ver la palabra y recordar el significado; listen: solo se oye; produce: del significado a la palabra, escribiendo */
-export type CardKind = 'recog' | 'listen' | 'produce';
+/** `hand`: escribir a mano un carácter de la lista oficial de escritura (va en su propia sesión) */
+export type CardKind = 'recog' | 'listen' | 'produce' | 'hand';
 
 export interface CardRow extends StoredFsrs {
   /** `${langId}:${termId}` para reconocer; `${langId}:${termId}#listen|#produce` para las hermanas */

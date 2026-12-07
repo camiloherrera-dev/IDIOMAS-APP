@@ -11,9 +11,19 @@ import { PageHeader } from '@/components/PageHeader';
 import { Button } from '@/components/ui/Button';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { cn } from '@/components/ui/cn';
-import { estimateMs, formatDuration, formatNextAt, nextAvailable, reviewPace, setSuspended, State } from '@/core/srs';
+import {
+  estimateMs,
+  formatDuration,
+  formatNextAt,
+  nextAvailable,
+  reviewPace,
+  setSuspended,
+  State,
+  DEFAULT_EXTRA_PER_DAY,
+} from '@/core/srs';
 import { db } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
+import { HandwritingCard } from '@/features/handwriting/HandwritingCard';
 import { useStudyState } from '@/hooks/useStudyState';
 
 export function ReviewHome() {
@@ -24,13 +34,15 @@ export function ReviewHome() {
 
   const stats = useLiveQuery(async () => {
     if (!lang) return undefined;
-    const everything = await db.cards.where('langId').equals(lang.id).toArray();
+    const everything = (await db.cards.where('langId').equals(lang.id).toArray()).filter((c) => c.kind !== 'hand');
     const cards = everything.filter((c) => !c.suspended);
     const now = Date.now();
     const next = nextAvailable(cards, new Date(now), profile?.nextDayNew ?? true);
     return {
       deck: cards.map((c) => ({ termId: c.termId, kind: c.kind })),
       newCount: cards.filter((c) => c.state === State.New).length,
+      // tarjetas de escucha y escritura que esperan su cupo diario
+      waitingExtra: cards.filter((c) => c.state === State.New && (c.kind === 'listen' || c.kind === 'produce')).length,
       learning: cards.filter((c) => c.state === State.Learning || c.state === State.Relearning).length,
       mature: cards.filter((c) => c.state === State.Review && c.scheduled_days >= 21).length,
       young: cards.filter((c) => c.state === State.Review && c.scheduled_days < 21).length,
@@ -130,6 +142,14 @@ export function ReviewHome() {
             ))}
           </dl>
         )}
+        {!empty && stats.waitingExtra > 0 && (
+          <p className="mt-2 px-1 text-xs text-ink-3">
+            De las nuevas, {stats.waitingExtra} son de escucha y escritura: entran {profile.extraPerDay ?? DEFAULT_EXTRA_PER_DAY}{' '}
+            al día (se cambia en Ajustes).
+          </p>
+        )}
+
+        {lang.id === 'zh' && content && <HandwritingCard langId={lang.id} content={content} profile={profile} />}
 
         {byLevel.length > 0 && (
           <section className="card mt-4 p-5" aria-labelledby="free-h">

@@ -20,7 +20,17 @@ export function PracticePage() {
   const [summary, setSummary] = useState<SessionSummary | null>(null);
   const [round, setRound] = useState(0);
 
-  const cards = useLiveQuery(() => (lang ? db.cards.where('langId').equals(lang.id).toArray() : []), [lang?.id]);
+  const cards = useLiveQuery(
+    () =>
+      lang
+        ? db.cards
+            .where('langId')
+            .equals(lang.id)
+            .filter((c) => c.kind !== 'hand')
+            .toArray()
+        : [],
+    [lang?.id],
+  );
 
   useEffect(() => {
     if (!lang || !content || !cards || items) return;

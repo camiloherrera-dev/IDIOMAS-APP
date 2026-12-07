@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { dayKey, getStreak } from '@/core/gamification';
 import { lessonPace, lessonsToday } from '@/core/lessons/pace';
-import { buildReviewQueue, newSeenToday } from '@/core/srs';
+import { buildReviewQueue, newSeenToday, DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { db, type Profile } from '@/db';
 
 /** estado reactivo de estudio para un idioma: progreso, repasos, racha y XP de hoy */
@@ -13,7 +13,11 @@ export function useStudyState(langId: string | undefined, profile: Profile | und
     midnight.setHours(0, 0, 0, 0);
     const [progress, cards, seen, today, streak, reviewedToday, allStats] = await Promise.all([
       db.lessonProgress.where('langId').equals(langId).toArray(),
-      db.cards.where('langId').equals(langId).toArray(),
+      db.cards
+        .where('langId')
+        .equals(langId)
+        .filter((c) => c.kind !== 'hand')
+        .toArray(),
       newSeenToday(langId, now),
       db.dailyStats.where('date').equals(dayKey(now)).toArray(),
       getStreak(now),
@@ -26,7 +30,13 @@ export function useStudyState(langId: string | undefined, profile: Profile | und
     ]);
     const queue = await buildReviewQueue(
       langId,
-      { reviewCap: profile.reviewCap, newPerDay: profile.newPerDay, nextDayNew: profile.nextDayNew ?? true, seen },
+      {
+        reviewCap: profile.reviewCap,
+        newPerDay: profile.newPerDay,
+        extraPerDay: profile.extraPerDay ?? DEFAULT_EXTRA_PER_DAY,
+        nextDayNew: profile.nextDayNew ?? true,
+        seen,
+      },
       now,
     );
     const last = progress.reduce<(typeof progress)[number] | undefined>(
@@ -54,5 +64,5 @@ export function useStudyState(langId: string | undefined, profile: Profile | und
       /** XP de siempre, todos los idiomas (para el nivel) */
       totalXp: allStats.reduce((s, r) => s + r.xp, 0),
     };
-  }, [langId, profile?.reviewCap, profile?.newPerDay, profile?.nextDayNew]);
+  }, [langId, profile?.reviewCap, profile?.newPerDay, profile?.extraPerDay, profile?.nextDayNew]);
 }

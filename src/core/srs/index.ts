@@ -33,6 +33,12 @@ export const kindOf = (row: Pick<CardRow, 'kind'>): CardKind => row.kind ?? 'rec
 
 export const SIBLING_KINDS: CardKind[] = ['listen', 'produce'];
 
+/** las tarjetas de escribir a mano van en su propia sesión: fuera del repaso normal */
+export const isHand = (row: Pick<CardRow, 'kind'>) => row.kind === 'hand';
+
+/** cupo por defecto de tarjetas hermanas nuevas por día */
+export const DEFAULT_EXTRA_PER_DAY = 15;
+
 export function rowToCard(row: CardRow): Card {
   return {
     due: new Date(row.due),
@@ -277,6 +283,8 @@ export interface NewSeen {
   words: number;
   /** tarjetas hermanas (escuchar, producir) vistas hoy por primera vez */
   extra: number;
+  /** caracteres para escribir a mano vistos hoy por primera vez */
+  hand?: number;
   /** términos con algún repaso hoy (para no mostrar dos tarjetas de la misma palabra el mismo día) */
   terms: Set<string>;
 }
@@ -290,14 +298,16 @@ export async function newSeenToday(langId: string, now = new Date(), database: L
   const ids = [...new Set(logs.map((l) => l.cardId))];
   let words = 0;
   let extra = 0;
+  let hand = 0;
   for (const id of ids) {
     const earliest = await database.reviewLogs.where('cardId').equals(id).first();
     if (earliest && earliest.reviewedAt >= start) {
-      if (id.includes('#')) extra++;
+      if (id.endsWith('#hand')) hand++;
+      else if (id.includes('#')) extra++;
       else words++;
     }
   }
-  return { words, extra, terms: new Set(ids.map(termOfCardId)) };
+  return { words, extra, hand, terms: new Set(ids.map(termOfCardId)) };
 }
 
 /** cuántas palabras nuevas se estudiaron por primera vez hoy */
@@ -308,6 +318,8 @@ export async function countNewSeenToday(langId: string, now = new Date(), databa
 export interface QueueOptions {
   reviewCap: number;
   newPerDay: number;
+  /** cupo diario de tarjetas hermanas nuevas (escucha y escritura); por defecto `newPerDay` */
+  extraPerDay?: number;
   /** resultado de `newSeenToday`; un número se interpreta como palabras nuevas ya vistas */
   seen: NewSeen | number;
   /**
@@ -378,7 +390,7 @@ export async function buildReviewQueue(
       .where('[langId+due]')
       .between([langId, 0], [langId, startOfTomorrow(now)], true, false)
       .toArray()
-  ).filter((c) => !c.suspended && availableAt(c, nextDay) <= t);
+  ).filter((c) => !c.suspended && !isHand(c) && availableAt(c, nextDay) <= t);
   const taken = new Set<string>();
   const out: CardRow[] = [];
   const take = (c: CardRow, bury: boolean) => {
@@ -400,7 +412,7 @@ export async function buildReviewQueue(
   // (con `nextDayNew` las palabras de lecciones de días anteriores entran todas)
   const fresh = due.filter((c) => c.state === State.New).sort((a, b) => a.createdAt - b.createdAt);
   let words = nextDay ? Infinity : Math.max(0, opts.newPerDay - seen.words);
-  let extra = Math.max(0, opts.newPerDay - seen.extra);
+  let extra = Math.max(0, (opts.extraPerDay ?? opts.newPerDay) - seen.extra);
   for (const c of fresh) {
     if (kindOf(c) === 'recog') {
       if (words > 0 && take(c, true)) words--;
@@ -419,7 +431,11 @@ export interface Pace {
   samples: number;
 }
 
-export const DEFAULT_PACE: Pace = { perCard: { recog: 9000, listen: 10_000, produce: 16_000 }, againRate: 0.1, samples: 0 };
+export const DEFAULT_PACE: Pace = {
+  perCard: { recog: 9000, listen: 10_000, produce: 16_000, hand: 25_000 },
+  againRate: 0.1,
+  samples: 0,
+};
 /** repasos mínimos para fiarse del ritmo propio */
 export const PACE_MIN_SAMPLES = 30;
 
@@ -494,7 +510,7 @@ export async function buildFreeQueue(
 ): Promise<CardRow[]> {
   const cards = await database.cards.where('langId').equals(langId).toArray();
   return shuffled(
-    cards.filter((c) => !c.suspended && termIds.has(c.termId)),
+    cards.filter((c) => !c.suspended && !isHand(c) && termIds.has(c.termId)),
     random,
   );
 }
@@ -549,7 +565,7 @@ export async function forecast(langId: string, days = 14, now = new Date(), data
   const start = startOfDay(now);
   const buckets = Array.from({ length: days }, (_, i) => ({ day: i, count: 0 }));
   for (const c of cards) {
-    if (c.state === State.New || c.suspended) continue;
+    if (c.state === State.New || c.suspended || isHand(c)) continue;
     const idx = Math.max(0, Math.floor((c.due - start) / 86_400_000));
     if (idx < days) buckets[idx].count++;
   }

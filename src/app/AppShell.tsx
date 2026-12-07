@@ -2,7 +2,7 @@ import { Books, Cards, House, Path, UserCircle, type Icon } from '@phosphor-icon
 import { useLiveQuery } from 'dexie-react-hooks';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { cn } from '@/components/ui/cn';
-import { buildReviewQueue, newSeenToday } from '@/core/srs';
+import { buildReviewQueue, newSeenToday, DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { Tx } from '@/i18n/Tx';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
@@ -26,11 +26,12 @@ export function AppShell() {
     const q = await buildReviewQueue(lang.id, {
       reviewCap: profile.reviewCap,
       newPerDay: profile.newPerDay,
+      extraPerDay: profile.extraPerDay ?? DEFAULT_EXTRA_PER_DAY,
       nextDayNew: profile.nextDayNew ?? true,
       seen,
     });
     return q.length;
-  }, [lang?.id, profile?.reviewCap, profile?.newPerDay, profile?.nextDayNew]);
+  }, [lang?.id, profile?.reviewCap, profile?.newPerDay, profile?.extraPerDay, profile?.nextDayNew]);
 
   return (
     <div className="mx-auto min-h-[100dvh] max-w-lg">

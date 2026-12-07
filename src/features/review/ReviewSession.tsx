@@ -33,6 +33,7 @@ import {
   undoGrade,
   type Grade,
   type UndoToken,
+  DEFAULT_EXTRA_PER_DAY,
 } from '@/core/srs';
 import type { CheckResult, Term } from '@/core/types';
 import { db, type CardKind, type CardRow } from '@/db';
@@ -47,7 +48,7 @@ const GRADES: { grade: Grade; label: string; tone: string }[] = [
   { grade: Rating.Easy, label: 'Fácil', tone: 'bg-accent-soft text-accent' },
 ];
 
-const KIND_LABEL: Record<CardKind, string> = { recog: 'Reconocer', listen: 'Escuchar', produce: 'Escribir' };
+const KIND_LABEL: Record<CardKind, string> = { recog: 'Reconocer', listen: 'Escuchar', produce: 'Escribir', hand: 'A mano' };
 
 /** tarjetas personalizadas (custom:<id>) no están en el contenido del paquete */
 async function resolveTerms(cards: CardRow[], base: Map<string, Term>): Promise<Map<string, Term>> {
@@ -125,6 +126,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
         q = await buildReviewQueue(lang.id, {
           reviewCap: profile.reviewCap,
           newPerDay: profile.newPerDay,
+          extraPerDay: profile.extraPerDay ?? DEFAULT_EXTRA_PER_DAY,
           nextDayNew: profile.nextDayNew ?? true,
           seen,
         });

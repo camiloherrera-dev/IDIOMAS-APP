@@ -62,7 +62,7 @@ export function ProfilePage() {
     if (!lang) return undefined;
     const [stats, cards, unlocked, streak, fc] = await Promise.all([
       db.dailyStats.toArray(),
-      db.cards.toArray().then((all) => new Set(all.map((c) => `${c.langId}:${c.termId}`)).size),
+      db.cards.toArray().then((all) => new Set(all.filter((c) => c.kind !== 'hand').map((c) => `${c.langId}:${c.termId}`)).size),
       db.achievements.toArray(),
       getStreak(),
       forecast(lang.id, 14),
