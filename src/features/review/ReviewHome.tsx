@@ -47,7 +47,7 @@ export function ReviewHome() {
       mature: cards.filter((c) => c.state === State.Review && c.scheduled_days >= 21).length,
       young: cards.filter((c) => c.state === State.Review && c.scheduled_days < 21).length,
       nextIn: next ? formatNextAt(next, new Date(now)) : null,
-      apart: everything.filter((c) => c.suspended).sort((a, b) => b.lapses - a.lapses),
+      apart: everything.filter((c) => c.suspended && !c.retired).sort((a, b) => b.lapses - a.lapses),
     };
   }, [lang?.id, profile?.nextDayNew]);
 

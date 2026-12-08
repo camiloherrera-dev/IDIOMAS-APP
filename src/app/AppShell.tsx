@@ -1,9 +1,11 @@
 import { Books, Cards, House, Path, UserCircle, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
+import { useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { cn } from '@/components/ui/cn';
 import { buildReviewQueue, newSeenToday, DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { Tx } from '@/i18n/Tx';
+import { retireListenCards } from '@/core/listen';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 /** la pestaña Biblioteca agrupa palabras, guías, herramientas y lecturas */
@@ -18,8 +20,12 @@ const TABS: { to: string; label: string; icon: Icon; end?: boolean }[] = [
 ];
 
 export function AppShell() {
-  const { lang, profile } = useActiveLanguage();
+  const { lang, profile, content } = useActiveLanguage();
   const { pathname } = useLocation();
+  // una vez por idioma cargado: retira las tarjetas de escuchar que sonarían ambiguas
+  useEffect(() => {
+    if (lang && content) void retireListenCards(lang, content);
+  }, [lang, content]);
   const due = useLiveQuery(async () => {
     if (!lang || !profile) return 0;
     const seen = await newSeenToday(lang.id);

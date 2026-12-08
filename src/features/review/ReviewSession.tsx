@@ -39,6 +39,7 @@ import type { CheckResult, Term } from '@/core/types';
 import { db, type CardKind, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { Tx } from '@/i18n/Tx';
+import { listenMode, listenText } from '@/core/listen';
 import { afterReviewSession } from '../session/complete';
 
 const GRADES: { grade: Grade; label: string; tone: string }[] = [
@@ -163,7 +164,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     setAudio('playing');
     listens.current += 1;
     if (listens.current >= SUBTITLE_AFTER) setSubtitle(true);
-    speak(term.term, lang.locale, {
+    speak(listenText(term, lang), lang.locale, {
       rate: replayRate(rate ?? 0.9, listens.current),
       onEnd: () => setAudio((a) => (a === 'playing' ? 'idle' : a)),
       onBlocked: () => setAudio('blocked'),
@@ -217,7 +218,11 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     async (g: Grade) => {
       if (!card || busy) return;
       setBusy(true);
-      const opts = { retention: profile?.retention, siblingKinds: profile?.cardKinds ?? [], nextDayNew: nextDay };
+      // palabras chinas de un carácter sin frase de ejemplo: sin tarjeta de escuchar (sonaría ambigua)
+      const kinds = (profile?.cardKinds ?? []).filter(
+        (k) => k !== 'listen' || !term || !lang || listenMode(term, lang) !== 'none',
+      );
+      const opts = { retention: profile?.retention, siblingKinds: kinds, nextDayNew: nextDay };
       const elapsed = Date.now() - shownAt.current;
       const res = free
         ? await gradeFree(card.id, g, elapsed, new Date(), db, opts)
@@ -330,6 +335,8 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   // en idiomas con caracteres, la lectura va en el reverso: en el frente sería una pista
   const frontReading = !lang.features.characters && !profile?.hideReading;
   const example = term?.examples[0];
+  // escuchar en contexto: palabras chinas de un carácter suenan dentro de su frase de ejemplo
+  const inSentence = kind === 'listen' && !!term && !!lang && listenMode(term, lang) === 'sentence';
 
   return (
     <div className="mx-auto flex min-h-[100dvh] max-w-lg flex-col">
@@ -415,7 +422,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   <p className="text-sm text-ink-3">
                     {audio === 'blocked'
                       ? 'Toca el altavoz para escuchar. Si no suena, revisa el volumen y que el teléfono no esté en silencio.'
-                      : 'Escucha y recuerda qué significa. Toca la tarjeta para comprobar.'}
+                      : inSentence
+                        ? 'Escucha la frase y piensa qué significa la palabra de un carácter. Toca la tarjeta para comprobar.'
+                        : 'Escucha y recuerda qué significa. Toca la tarjeta para comprobar.'}
                   </p>
                   {subtitle && (
                     <p
@@ -423,7 +432,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                       className={cn('text-2xl font-semibold', lang.script === 'hanzi' && 'font-han')}
                       data-testid="subtitulo"
                     >
-                      {term.term}
+                      {inSentence ? example?.text : term.term}
                     </p>
                   )}
                   <p className="hidden text-xs text-ink-3 pointer-fine:block">R repite · Espacio muestra la respuesta</p>
@@ -507,7 +516,18 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   <SpeakButton text={example.text} locale={lang.locale} size="sm" label="Escuchar el ejemplo" />
                   <div className="min-w-0">
                     <p lang={lang.locale} className="font-medium">
-                      {example.text}
+                      {inSentence
+                        ? example.text.split(term.term).flatMap((part, i) =>
+                            i === 0
+                              ? [part]
+                              : [
+                                  <mark key={i} className="rounded bg-accent-soft px-0.5 text-accent">
+                                    {term.term}
+                                  </mark>,
+                                  part,
+                                ],
+                          )
+                        : example.text}
                     </p>
                     <p className="text-sm text-ink-2">{example.translation}</p>
                   </div>

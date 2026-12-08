@@ -68,6 +68,8 @@ export interface CardRow extends StoredFsrs {
   kind?: CardKind;
   /** fuera de la cola hasta que se reactive (a mano o por fallarla demasiado) */
   suspended?: boolean;
+  /** retirada por la app (no por fallos): fuera del repaso y de la lista de apartadas */
+  retired?: boolean;
   /** se suspendió sola por fallarla muchas veces */
   leech?: boolean;
   /** truco propio para recordarla */
