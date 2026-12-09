@@ -164,6 +164,8 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: 'level-done', title: 'Nivel terminado', description: 'Completa todas las lecciones de un nivel.' },
   { id: 'boss-1', title: 'Primer jefe', description: 'Vence a un jefe de unidad sin errores.' },
   { id: 'boss-10', title: 'Cazajefes', description: 'Gana 10 medallas de unidad.' },
+  { id: 'rank-1', title: 'Despertar', description: 'Asciende a Despertado con tu primera prueba de ascenso.' },
+  { id: 'rank-4', title: 'Supremo', description: 'Asciende al rango Supremo.' },
   { id: 'sim-pass', title: 'Aprobado', description: 'Saca nota de aprobado en un simulacro (60 % o más).' },
 ];
 
@@ -223,6 +225,8 @@ export async function evaluateAchievements(
     'boss-1': bosses >= 1,
     'boss-10': bosses >= 10,
     'sim-pass': simPass,
+    'rank-1': unlocked.some((a) => a.id.startsWith('rank:')),
+    'rank-4': unlocked.some((a) => /^rank:[^:]+:([4-9])$/.test(a.id)),
   };
 
   const fresh = ACHIEVEMENTS.filter((a) => checks[a.id] && !have.has(a.id));

@@ -43,9 +43,15 @@ test('misiones, meta de examen, simulacro, álbum, jefe de unidad e interfaz en 
   await page.goto('/jefe/zh-h1-u01');
   await expect(page.getByRole('button', { name: 'Enfrentar al jefe' })).toBeVisible();
 
-  // perfil: nivel y logros nuevos
+  // la prueba de ascenso se abre al terminar las lecciones del nivel
+  await page.goto('/ascenso');
+  await expect(page.getByText(/Se abre cuando termines todas las lecciones de HSK 1/)).toBeVisible();
+
+  // perfil: rango, vitrina y logros nuevos
   await page.goto('/perfil');
-  await expect(page.getByText('Nivel', { exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Bestia Durmiente/ })).toBeVisible();
+  await expect(page.getByText(/Termina las lecciones de HSK 1/)).toBeVisible();
+  await shot(page, 'juego-05-rango');
   await expect(page.getByRole('heading', { name: 'Vitrina' })).toBeVisible();
   await expect(page.getByText('medallas de jefe')).toBeVisible();
   await page.getByText(/Por ganar/).click();

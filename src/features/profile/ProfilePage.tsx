@@ -13,32 +13,15 @@ import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { addDays, dayKey, getStreak } from '@/core/gamification';
 import { forecast } from '@/core/srs';
 import { db } from '@/db';
-import { playerLevel } from '@/core/lessons/pace';
 import { AccountCard } from '@/features/settings/AccountRow';
 import { Tx } from '@/i18n/Tx';
 import { Showcase } from './Showcase';
+import { useRank } from '@/hooks/useRank';
+import { RankCard } from './RankCard';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 const WEEKS = 15;
 const WEEKDAYS = ['L', 'M', 'X', 'J', 'V', 'S', 'D'];
-
-function LevelStat({ xp }: { xp: number }) {
-  const l = playerLevel(xp);
-  return (
-    <div className="card px-4 py-3.5">
-      <dt className="text-sm text-ink-3">
-        <Tx k="Nivel" />
-      </dt>
-      <dd className="mt-0.5 text-[1.5rem] leading-tight font-bold tracking-tight tabular-nums">{l.level}</dd>
-      <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
-        <div className="h-full rounded-full bg-accent" style={{ width: `${(l.into / l.span) * 100}%` }} />
-      </div>
-      <dd className="mt-1.5 text-xs text-ink-3 tabular-nums">
-        {xp.toLocaleString('es')} XP · faltan {l.toNext.toLocaleString('es')} para el {l.level + 1}
-      </dd>
-    </div>
-  );
-}
 
 /** 0-4: nivel de intensidad del mapa de calor respecto a la meta diaria */
 function level(xp: number, goal: number) {
@@ -58,6 +41,7 @@ const LEVEL_BG = [
 
 export function ProfilePage() {
   const { lang, profile, content } = useActiveLanguage();
+  const rank = useRank(lang, content);
   const coverage = useCoverage(lang, content);
   const data = useLiveQuery(async () => {
     if (!lang) return undefined;
@@ -96,13 +80,14 @@ export function ProfilePage() {
         <div className="mt-3">
           <AccountCard />
         </div>
+        {rank && <RankCard r={rank} maxRank={Math.min(lang.levels.length, 6)} />}
         <dl className="grid grid-cols-2 gap-2.5">
           <Stat
             label="Racha"
             value={`${data.streak.current} ${data.streak.current === 1 ? 'día' : 'días'}`}
             detail={`Mejor: ${data.streak.best}`}
           />
-          <LevelStat xp={data.totals.xp} />
+          <Stat label="XP total" value={data.totals.xp.toLocaleString('es')} detail="Todos los idiomas" />
           <Stat label="Palabras en el mazo" value={String(data.cards)} detail="Todos los idiomas" />
           <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
         </dl>

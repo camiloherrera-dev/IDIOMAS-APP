@@ -75,3 +75,11 @@ export async function recordSimulacro(langId: string, level: string, score: numb
   const cur = await database.achievements.get(id);
   await database.achievements.put({ id, unlockedAt: Date.now(), score, best: Math.max(cur?.best ?? 0, score) });
 }
+
+/** asciende al rango `n` del idioma (si no lo tenía) */
+export async function ascend(langId: string, n: number, database: LingoDB = db) {
+  const id = `rank:${langId}:${n}`;
+  if (await database.achievements.get(id)) return false;
+  await database.achievements.put({ id, unlockedAt: Date.now() });
+  return true;
+}

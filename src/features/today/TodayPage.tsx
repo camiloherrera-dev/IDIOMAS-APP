@@ -1,4 +1,15 @@
-import { Barbell, CaretRight, Cards, Flag, Flame, GraduationCap, Snowflake, Target, type Icon } from '@phosphor-icons/react';
+import {
+  Barbell,
+  CaretRight,
+  Cards,
+  Flag,
+  Flame,
+  GraduationCap,
+  Snowflake,
+  Target,
+  type Icon,
+  Crown,
+} from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { motion, useReducedMotion } from 'motion/react';
 import { Link, useNavigate } from 'react-router';
@@ -22,6 +33,7 @@ import { useGame } from '@/hooks/useGame';
 import { Tx } from '@/i18n/Tx';
 import { useEffect } from 'react';
 import { ExamCard, MissionsCard } from './GameCards';
+import { useRank } from '@/hooks/useRank';
 import { ContentError } from '../ContentError';
 
 function Greeting({ name }: { name: string }) {
@@ -44,6 +56,7 @@ export function TodayPage() {
   const coverage = useCoverage(lang, content);
   const hasWeak = Boolean(weak && weak.length > 0);
   const game = useGame(lang?.id, content, profile, hasWeak);
+  const rank = useRank(lang, content);
 
   if (error) return <ContentError message={error} />;
   if (!profile || !lang || !content || !state) return <ScreenSkeleton />;
@@ -175,7 +188,16 @@ export function TodayPage() {
                 )}
               </p>
               <p className="mt-1 text-xs text-ink-3 tabular-nums">
-                <Tx k="Nivel" /> {lvl.level} · <Tx k="+{n} XP hoy" vars={{ n: state.todayXp.toLocaleString('es') }} />
+                {rank ? (
+                  <Link to="/perfil" className="font-semibold text-accent">
+                    {rank.title.es}
+                  </Link>
+                ) : (
+                  <>
+                    <Tx k="Nivel" /> {lvl.level}
+                  </>
+                )}{' '}
+                · <Tx k="+{n} XP hoy" vars={{ n: state.todayXp.toLocaleString('es') }} />
                 {game && game.goalStreak.current > 0 && (
                   <>
                     {' · '}
@@ -195,6 +217,23 @@ export function TodayPage() {
             <Tx k={primary.label} vars={primary.vars} />
           </Button>
         </motion.section>
+
+        {rank?.canAscend && rank.nextRank && (
+          <motion.div {...enter(2)}>
+            <Link to="/ascenso" className="card pressable mt-4 flex items-center gap-3.5 px-4 py-4">
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink">
+                <Crown size={22} weight="fill" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold">Prueba de ascenso disponible</span>
+                <span className="block text-sm text-ink-3">
+                  Terminaste {rank.nextLevel?.name}: apruébala con 70 % y asciendes a {rank.nextRank.es} {rank.nextRank.zh}.
+                </span>
+              </span>
+              <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />
+            </Link>
+          </motion.div>
+        )}
 
         {game && (
           <motion.div {...enter(2)}>
