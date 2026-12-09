@@ -40,6 +40,7 @@ import { db, type CardKind, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { Tx } from '@/i18n/Tx';
 import { listenMode, listenText } from '@/core/listen';
+import { pressSpeak, useShortcutHelp } from '@/core/keys';
 import { afterReviewSession } from '../session/complete';
 
 const GRADES: { grade: Grade; label: string; tone: string }[] = [
@@ -276,10 +277,22 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     setIndex((i) => i + 1);
   };
 
-  // atajos de teclado en escritorio: espacio voltea, 1-4 califica, z deshace
+  const help = useShortcutHelp('review');
+  // atajos de teclado en escritorio: espacio voltea, 1-4 califica, z deshace, r escucha, esc termina, ? ayuda
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('[role="dialog"][aria-modal="true"]')) return;
       const inInput = (e.target as HTMLElement).tagName === 'INPUT';
+      if (e.key === 'Escape') {
+        if (inInput) (e.target as HTMLElement).blur();
+        else navigate(-1);
+        return;
+      }
+      if (e.key === '?' && !inInput) {
+        e.preventDefault();
+        help.open();
+        return;
+      }
       if (inInput && !flipped) return;
       if (e.key === ' ' && !flipped && kind !== 'produce') {
         e.preventDefault();
@@ -290,13 +303,14 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
         void grade(suggested);
       } else if (e.key.toLowerCase() === 'z' && !inInput) {
         void undoLast();
-      } else if (e.key.toLowerCase() === 'r' && !inInput && kind === 'listen' && !flipped) {
-        playListen();
+      } else if (e.key.toLowerCase() === 'r' && !inInput) {
+        if (kind === 'listen' && !flipped) playListen();
+        else pressSpeak();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [flipped, kind, flip, grade, undoLast, suggested, playListen]);
+  }, [flipped, kind, flip, grade, undoLast, suggested, playListen, navigate, help.open]);
 
   const finished = queue && index >= queue.length;
   useEffect(() => {
@@ -357,7 +371,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
         <IconButton label="Apartar esta tarjeta" onClick={() => void suspend()} disabled={!term}>
           <EyeSlash size={20} weight="bold" />
         </IconButton>
+        {help.button}
       </header>
+      {help.sheet}
 
       <main className="flex flex-1 flex-col px-5 pt-2 pb-4 [perspective:1400px]">
         {!term ? (

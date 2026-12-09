@@ -33,6 +33,7 @@ export function ChoiceButton({ state, children, index, className, ...props }: Ch
     <button
       type="button"
       aria-pressed={state === 'selected'}
+      data-choice={index}
       className={cn(
         'pressable flex min-h-14 w-full items-center gap-3 rounded-[var(--radius-control)] px-4 py-3 text-left text-[1.0625rem] font-medium',
         STATE[state],

@@ -140,7 +140,8 @@ export function TodayPage() {
 
   return (
     <div>
-      <header className="pt-safe flex items-center justify-between gap-3 px-5 pb-1">
+      {/* en escritorio idioma y racha están en el menú lateral */}
+      <header className="pt-safe flex items-center justify-between gap-3 px-5 pb-1 lg:hidden">
         <LanguageSwitcher lang={lang} profile={profile} />
         <div
           className={cn(

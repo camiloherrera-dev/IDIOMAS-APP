@@ -29,6 +29,7 @@ export function SpeakButton({ text, locale, size = 'md', className, label = 'Esc
       aria-label={supported ? label : 'Audio no disponible en este navegador'}
       title={supported ? label : 'Audio no disponible en este navegador'}
       disabled={!supported}
+      data-speak=""
       onClick={(e) => {
         e.stopPropagation();
         setPlaying(true);

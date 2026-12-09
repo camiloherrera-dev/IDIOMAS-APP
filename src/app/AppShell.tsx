@@ -1,23 +1,11 @@
-import { Books, Cards, House, Path, UserCircle, type Icon } from '@phosphor-icons/react';
-import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { cn } from '@/components/ui/cn';
-import { buildReviewQueue, newSeenToday, DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { Tx } from '@/i18n/Tx';
 import { retireListenCards } from '@/core/listen';
 import { useActiveLanguage } from '@/hooks/useLanguage';
-
-/** la pestaña Biblioteca agrupa palabras, guías, herramientas y lecturas */
-const LIBRARY = /^\/(palabras|guias|herramientas|lecturas|caracteres)(\/|$)/;
-
-const TABS: { to: string; label: string; icon: Icon; end?: boolean }[] = [
-  { to: '/', label: 'Hoy', icon: House, end: true },
-  { to: '/ruta', label: 'Ruta', icon: Path },
-  { to: '/repasar', label: 'Repasar', icon: Cards },
-  { to: '/palabras', label: 'Biblioteca', icon: Books },
-  { to: '/perfil', label: 'Perfil', icon: UserCircle },
-];
+import { LIBRARY, Sidebar, TABS } from './Sidebar';
+import { useDueCount } from './useDueCount';
 
 export function AppShell() {
   const { lang, profile, content } = useActiveLanguage();
@@ -26,27 +14,17 @@ export function AppShell() {
   useEffect(() => {
     if (lang && content) void retireListenCards(lang, content);
   }, [lang, content]);
-  const due = useLiveQuery(async () => {
-    if (!lang || !profile) return 0;
-    const seen = await newSeenToday(lang.id);
-    const q = await buildReviewQueue(lang.id, {
-      reviewCap: profile.reviewCap,
-      newPerDay: profile.newPerDay,
-      extraPerDay: profile.extraPerDay ?? DEFAULT_EXTRA_PER_DAY,
-      nextDayNew: profile.nextDayNew ?? true,
-      seen,
-    });
-    return q.length;
-  }, [lang?.id, profile?.reviewCap, profile?.newPerDay, profile?.extraPerDay, profile?.nextDayNew]);
+  const due = useDueCount(lang?.id, profile);
 
   return (
-    <div className="mx-auto min-h-[100dvh] max-w-lg">
-      <div className="pb-tabbar">
+    <div className="min-h-[100dvh] lg:pl-60">
+      <Sidebar lang={lang} profile={profile} due={due} />
+      <div className="pb-tabbar mx-auto max-w-lg lg:max-w-xl lg:pt-4">
         <Outlet />
       </div>
       <nav
         aria-label="Principal"
-        className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-[color-mix(in_oklab,var(--c-bg)_94%,transparent)] backdrop-blur-xl backdrop-saturate-150 supports-[not(backdrop-filter:blur(1px))]:bg-bg"
+        className="fixed inset-x-0 bottom-0 z-30 border-t lg:hidden border-line bg-[color-mix(in_oklab,var(--c-bg)_94%,transparent)] backdrop-blur-xl backdrop-saturate-150 supports-[not(backdrop-filter:blur(1px))]:bg-bg"
       >
         <ul className="mx-auto grid h-[var(--tabbar-h)] max-w-lg grid-cols-5 px-1" style={{ marginBottom: 'var(--safe-bottom)' }}>
           {TABS.map(({ to, label, icon: TabIcon, end }) => (

@@ -8,7 +8,16 @@ import { cn } from './ui/cn';
 import { Sheet } from './ui/Sheet';
 
 /** chip del idioma activo + hoja para cambiar o añadir idiomas */
-export function LanguageSwitcher({ lang, profile }: { lang: LanguagePack; profile: Profile }) {
+export function LanguageSwitcher({
+  lang,
+  profile,
+  variant = 'chip',
+}: {
+  lang: LanguagePack;
+  profile: Profile;
+  /** chip: píldora de los encabezados; row: fila a todo el ancho del menú lateral */
+  variant?: 'chip' | 'row';
+}) {
   const [open, setOpen] = useState(false);
 
   const choose = async (id: string) => {
@@ -26,10 +35,15 @@ export function LanguageSwitcher({ lang, profile }: { lang: LanguagePack; profil
         type="button"
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
-        className="pressable flex h-11 items-center gap-2 rounded-full bg-surface pr-3 pl-1 hairline"
+        className={cn(
+          'pressable flex items-center gap-2',
+          variant === 'chip'
+            ? 'h-11 rounded-full bg-surface pr-3 pl-1 hairline'
+            : 'h-10 w-full rounded-[0.6rem] px-1.5 text-left hover:bg-sunken',
+        )}
       >
-        <LangBadge lang={lang} size="sm" className="rounded-full" />
-        <span className="text-sm font-semibold">{lang.name}</span>
+        <LangBadge lang={lang} size="sm" className={variant === 'chip' ? 'rounded-full' : 'size-7 rounded-[0.45rem]'} />
+        <span className={cn('text-sm font-semibold', variant === 'row' && 'min-w-0 flex-1 truncate')}>{lang.name}</span>
         <CaretDown size={14} weight="bold" className="text-ink-3" />
       </button>
 

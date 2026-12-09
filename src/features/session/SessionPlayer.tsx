@@ -14,6 +14,7 @@ import type { CheckResult, ExerciseContext, LanguageContent, LanguagePack } from
 import { GuideBody } from '@/features/guides/GuideBody';
 import { useProfile } from '@/hooks/useProfile';
 import { Tx } from '@/i18n/Tx';
+import { useSessionShortcuts, useShortcutHelp } from '@/core/keys';
 import { IntroCard } from './IntroCard';
 
 export interface SessionSummary {
@@ -140,6 +141,11 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
 
   useEffect(() => () => stopSpeaking(), []);
 
+  // 1–9, R, Esc y ? (Enter va arriba); la lista se abre con ? o con el botón de teclado
+  const help = useShortcutHelp('lesson');
+  const requestExit = useCallback(() => (done.size > 0 ? setConfirmExit(true) : onExit()), [done.size, onExit]);
+  useSessionShortcuts({ onExit: requestExit, onHelp: help.open });
+
   if (!entry) return null;
 
   const isIntro = entry.item.kind !== 'exercise';
@@ -148,7 +154,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
   return (
     <div className="mx-auto flex min-h-[100dvh] max-w-lg flex-col">
       <header className="pt-safe sticky top-0 z-10 flex items-center gap-2 bg-bg px-3 pb-2">
-        <IconButton label="Salir de la sesión" onClick={() => (done.size > 0 ? setConfirmExit(true) : onExit())}>
+        <IconButton label="Salir de la sesión" onClick={requestExit}>
           <X size={22} weight="bold" />
         </IconButton>
         <div
@@ -167,6 +173,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
           />
         </div>
         <ComboBadge combo={stats.current.combo} />
+        {help.button}
       </header>
 
       <main className="flex-1 px-5 pt-4 pb-48">
@@ -253,6 +260,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
         </div>
       </footer>
 
+      {help.sheet}
       <Sheet open={confirmExit} onClose={() => setConfirmExit(false)} title="¿Salir de la sesión?">
         <p className="px-2 pb-5 text-ink-2">Lo que llevas de esta sesión no se guardará.</p>
         <div className="grid gap-2.5 pb-2">

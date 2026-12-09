@@ -185,10 +185,27 @@
       background-color 160ms ease,
       border-color 160ms ease,
       color 160ms ease,
-      box-shadow 160ms ease;
+      box-shadow 160ms ease,
+      filter 160ms ease;
   }
   .pressable:active:not(:disabled) {
     transform: scale(0.97);
+  }
+
+  /* con ratón o trackpad: cursor de mano y un leve cambio al pasar por encima */
+  @media (hover: hover) and (pointer: fine) {
+    button:not(:disabled),
+    [role='button']:not([aria-disabled='true']),
+    summary,
+    label[for] {
+      cursor: pointer;
+    }
+    .pressable:hover:not(:disabled) {
+      filter: brightness(0.97);
+    }
+    .dark .pressable:hover:not(:disabled) {
+      filter: brightness(1.1);
+    }
   }
 
   .card {
@@ -222,6 +239,12 @@
   }
   .pb-tabbar {
     padding-bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 1.5rem);
+  }
+  /* en escritorio no hay barra inferior: el menú va a la izquierda */
+  @media (min-width: 64rem) {
+    .pb-tabbar {
+      padding-bottom: 3rem;
+    }
   }
 
   .no-scrollbar {

@@ -7,7 +7,8 @@ export function PageHeader({ title, subtitle, right }: { title: string; subtitle
         <h1 className="title-rule text-[2rem] leading-tight font-bold tracking-tight">{title}</h1>
         {subtitle && <p className="mt-0.5 text-ink-2">{subtitle}</p>}
       </div>
-      {right && <div className="shrink-0 pt-1.5">{right}</div>}
+      {/* en escritorio el idioma está en el menú lateral */}
+      {right && <div className="shrink-0 pt-1.5 lg:hidden">{right}</div>}
     </header>
   );
 }
