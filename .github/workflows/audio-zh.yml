@@ -1,0 +1,106 @@
+# Genera el audio pregrabado del chino (Kokoro + verificación con SenseVoice) en GitHub Actions.
+# Gratis en repos públicos. No toca main: deja el resultado en una rama `audio-out/...` para revisarla.
+#
+# Cómo lanzarlo (cualquiera de los dos):
+#   - Actions → «Audio chino» → Run workflow, con los niveles (p. ej. "3 4"), o
+#   - subir una rama llamada audio-run/3 o audio-run/3-4 (el nombre indica los niveles).
+name: Audio chino
+
+on:
+  workflow_dispatch:
+    inputs:
+      levels:
+        description: 'Niveles HSK separados por espacio (p. ej. "3 4")'
+        default: '3'
+  push:
+    branches: ['audio-run/**']
+
+permissions:
+  contents: write
+
+env:
+  LEVELS: ${{ github.event.inputs.levels || '' }}
+  SHARDS: 4
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Niveles
+        run: |
+          if [ -z "$LEVELS" ]; then
+            L="${GITHUB_REF_NAME#audio-run/}"; LEVELS="${L//-/ }"
+          fi
+          echo "LEVELS=$LEVELS" >> "$GITHUB_ENV"
+          echo "Niveles: $LEVELS"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q sherpa-onnx soundfile numpy pypinyin
+
+      - name: Modelos (con caché)
+        id: modelos
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: modelos-kokoro-sensevoice-v1
+
+      - name: Descargar modelos
+        if: steps.modelos.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models && cd models
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download
+          curl -sSL --fail -o kokoro.tar.bz2 $B/tts-models/kokoro-multi-lang-v1_1.tar.bz2
+          curl -sSL --fail -o sv.tar.bz2 $B/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17.tar.bz2
+          tar xjf kokoro.tar.bz2 && tar xjf sv.tar.bz2
+          rm -f kokoro.tar.bz2 sv.tar.bz2
+
+      - name: Generar y verificar (parte ${{ matrix.shard }} de 4)
+        run: |
+          ASR=models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+          OUT=parte-${{ matrix.shard }}
+          python3 -I scripts/audio/gen_zh.py models --check "$ASR" --out "$OUT" --failed "$OUT/failed.json" \
+            --shard ${{ matrix.shard }}/$SHARDS $LEVELS
+          python3 -I scripts/audio/gen_zh.py models --check "$ASR" --out "$OUT" --failed "$OUT/failed.json" \
+            --shard ${{ matrix.shard }}/$SHARDS --rescue $LEVELS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.shard }}
+          path: parte-${{ matrix.shard }}
+          retention-days: 3
+
+  unir:
+    needs: generar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unir y subir a una rama
+        run: |
+          python3 scripts/audio/merge_zh.py partes
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          RAMA="audio-out/${{ github.run_id }}"
+          git checkout -b "$RAMA"
+          git add public/audio/zh scripts/audio/failed-zh.json
+          git commit -q -m "Audio del chino generado en GitHub Actions (run ${{ github.run_id }})"
+          git push origin "$RAMA"
+          echo "Rama con el resultado: $RAMA" >> "$GITHUB_STEP_SUMMARY"

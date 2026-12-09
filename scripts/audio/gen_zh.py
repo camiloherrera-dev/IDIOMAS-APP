@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Genera el audio pregrabado del chino (Kokoro v1.1-zh, voces variadas) para los niveles HSK pedidos.
 
-Uso:  python3 -I scripts/audio/gen_zh.py MODELO_DIR [--check ASR_DIR] 2 [3 4 ...]
+Uso:  python3 -I scripts/audio/gen_zh.py MODELO_DIR [--check ASR_DIR] [opciones] 2 [3 4 ...]
+Opciones: --out DIR (por defecto public/audio/zh), --shard I/N (solo la parte I de N, para repartir el
+trabajo), --failed ARCHIVO (lista de fallos), --rescue (más intentos solo para los fallidos), --prune
+(borra los MP3 que ya no están en el manifest; solo si se generaron todos los niveles).
+En GitHub Actions lo corre .github/workflows/audio-zh.yml y scripts/audio/merge_zh.py une las partes.
   MODELO_DIR: carpeta que contiene kokoro-multi-lang-v1_1/ (modelo de sherpa-onnx, licencia Apache-2.0)
 Salida: public/audio/zh/<id>.mp3 y public/audio/zh/manifest.json  { "texto": "id", "texto|p0.85": "id" }
 Con --check ASR_DIR (modelo SenseVoice de sherpa-onnx) cada audio se transcribe y se compara por pinyin
 sin tonos con el texto; si trae sílabas de más o de menos se reintenta con otra voz y, si ninguna sale
-limpia, se omite del manifest (la app usa entonces la voz del navegador). Fallos: /tmp/gen_failed.json.
+limpia, se omite del manifest (la app usa entonces la voz del navegador).
 Es reanudable: salta los MP3 que ya existen. El id es sha1(clave)[:10].
 Voces: cada texto usa siempre la misma (según su hash), así una palabra suena igual cada vez pero
 el conjunto varía. En los diálogos, el hablante F (|p1.15) usa una voz femenina y el M (|p0.85) una masculina.
@@ -84,9 +88,25 @@ def voice_for(key):
     return pool[h % len(pool)]
 
 
+def opt(args, name, default=None):
+    """quita `name VALOR` de args y devuelve VALOR (o default)"""
+    if name not in args: return default
+    i = args.index(name)
+    v = args[i + 1]
+    del args[i:i + 2]
+    return v
+
+
 def main():
+    global OUT
     args = sys.argv[1:]
     model = args.pop(0)
+    OUT = os.path.abspath(opt(args, '--out', OUT))
+    shard = opt(args, '--shard')
+    FAILED = opt(args, '--failed', '/tmp/gen_failed.json')
+    prune = '--prune' in args
+    if prune: args.remove('--prune')
+    threads = min(4, os.cpu_count() or 2)
     asr_dir = args.pop(args.index('--check') + 1) if '--check' in args else None
     if '--check' in args: args.remove('--check')
     rescue = '--rescue' in args
@@ -95,7 +115,7 @@ def main():
     rec = None
     if asr_dir:
         from pypinyin import lazy_pinyin
-        rec = sherpa_onnx.OfflineRecognizer.from_sense_voice(model=f'{asr_dir}/model.int8.onnx', tokens=f'{asr_dir}/tokens.txt', language='zh', use_itn=False, num_threads=2)
+        rec = sherpa_onnx.OfflineRecognizer.from_sense_voice(model=f'{asr_dir}/model.int8.onnx', tokens=f'{asr_dir}/tokens.txt', language='zh', use_itn=False, num_threads=threads)
 
         def hear(samples, sr):
             st = rec.create_stream(); st.accept_waveform(sr, np.array(samples, dtype=np.float32)); rec.decode_stream(st)
@@ -118,22 +138,26 @@ def main():
     keys = set()
     for lv in levels:
         t, v = keys_for(lv); keys |= t | v
+    if shard:  # reparto por posición en la lista ordenada: partes de tamaño parecido
+        i, n = map(int, shard.split('/'))
+        keys = {k for j, k in enumerate(sorted(keys)) if j % n == i}
     d = f'{model}/kokoro-multi-lang-v1_1'
     tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(
         model=sherpa_onnx.OfflineTtsModelConfig(
             kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=f'{d}/model.onnx', voices=f'{d}/voices.bin', tokens=f'{d}/tokens.txt',
                                                            data_dir=f'{d}/espeak-ng-data', dict_dir=f'{d}/dict',
                                                            lexicon=f'{d}/lexicon-us-en.txt,{d}/lexicon-zh.txt'),
-            num_threads=2),
+            num_threads=threads),
         rule_fsts=f'{d}/date-zh.fst,{d}/number-zh.fst'))
     os.makedirs(OUT, exist_ok=True)
     mpath = f'{OUT}/manifest.json'
-    manifest = {}
+    manifest = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {}  # se suma a lo que ya hay
     todo = sorted(keys)
     if rescue:  # solo los que fallaron antes
-        todo = [k for k in todo if k in json.load(open('/tmp/gen_failed.json', encoding='utf-8'))] + [k for k in todo if os.path.exists(f'{OUT}/{kid(k)}.mp3')]
+        old = json.load(open(FAILED, encoding='utf-8')) if os.path.exists(FAILED) else {}
+        todo = [k for k in todo if k in old] + [k for k in todo if os.path.exists(f'{OUT}/{kid(k)}.mp3')]
     print(f'{len(todo)} claves, {sum(1 for k in todo if os.path.exists(f"{OUT}/{kid(k)}.mp3"))} ya hechas', flush=True)
-    fpath = '/tmp/gen_failed.json'
+    fpath = FAILED
     failed = json.load(open(fpath, encoding='utf-8')) if os.path.exists(fpath) else {}
     for i, key in enumerate(todo, 1):
         text, _, p = key.partition('|p')
@@ -166,9 +190,10 @@ def main():
             json.dump(manifest, open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
             print(f'{i}/{len(todo)}', flush=True)
     json.dump(manifest, open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    keep = {f'{v}.mp3' for v in manifest.values()}
-    for f in os.listdir(OUT):  # borra los audios que ya no están en la lista
-        if f.endswith('.mp3') and f not in keep: os.remove(f'{OUT}/{f}')
+    if prune:
+        keep = {f'{v}.mp3' for v in manifest.values()}
+        for f in os.listdir(OUT):  # borra los audios que ya no están en la lista
+            if f.endswith('.mp3') and f not in keep: os.remove(f'{OUT}/{f}')
     print('listo', len(manifest), 'entradas;', len(failed), 'omitidas (fallan la verificación)', flush=True)
 
 
