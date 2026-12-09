@@ -58,6 +58,12 @@ export function AppShell() {
                   const isActive = active || (to === '/palabras' && LIBRARY.test(pathname));
                   return (
                     <>
+                      {isActive && (
+                        <span
+                          aria-hidden
+                          className="absolute top-0 left-1/2 h-[3px] w-6 -translate-x-1/2 rounded-b-full bg-[var(--c-rule)]"
+                        />
+                      )}
                       <span className="relative">
                         <TabIcon size={26} weight={isActive ? 'fill' : 'regular'} />
                         {to === '/repasar' && Boolean(due) && (

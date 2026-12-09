@@ -69,6 +69,11 @@
   --c-accent-ink: var(--pl-accent-ink, oklch(0.99 0.003 255));
   --c-accent-soft: color-mix(in oklab, var(--c-accent) 13%, var(--c-surface));
   --c-secondary: var(--secondary, oklch(0.8 0.13 85));
+  /* detalles que pinta la paleta (src/core/palettes.ts); sin paleta, los de siempre */
+  --c-flame: var(--flame, oklch(0.68 0.19 45));
+  --c-rule: var(--rule, transparent);
+  --c-ring-track: var(--ring-track, var(--c-sunken));
+  --c-card-edge: var(--pl-card-edge, transparent);
 
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -97,6 +102,7 @@
   --c-accent: var(--accent-dark);
   --c-secondary: var(--secondary-dark, var(--secondary, oklch(0.8 0.13 85)));
   --c-accent-ink: var(--pd-accent-ink, oklch(0.17 0.01 262));
+  --c-card-edge: var(--pd-card-edge, transparent);
   --c-accent-soft: color-mix(in oklab, var(--c-accent) 18%, var(--c-surface));
   --shadow-card: 0 1px 0 oklch(1 0 0 / 0.04) inset, 0 8px 24px -14px oklch(0 0 0 / 0.6);
   color-scheme: dark;
@@ -109,6 +115,7 @@
   --s-line: var(--sl-line);
   --s-accent: var(--sl-accent);
   --s-secondary: var(--sl-secondary);
+  --s-edge: var(--sl-edge, transparent);
 }
 .dark .palette-swatch {
   --s-bg: var(--sd-bg);
@@ -116,6 +123,7 @@
   --s-line: var(--sd-line);
   --s-accent: var(--sd-accent);
   --s-secondary: var(--sd-secondary);
+  --s-edge: var(--sd-edge, transparent);
 }
 
 @layer base {
@@ -186,7 +194,20 @@
   .card {
     background: var(--c-surface);
     border-radius: var(--radius-card);
-    box-shadow: var(--shadow-card);
+    box-shadow:
+      inset 0 0 0 1px var(--c-card-edge),
+      var(--shadow-card);
+  }
+
+  /* filete corto bajo los títulos de página, en el color de detalle de la paleta */
+  .title-rule::after {
+    content: '';
+    display: block;
+    width: 2.25rem;
+    height: 3px;
+    margin-top: 0.5rem;
+    border-radius: 9999px;
+    background: var(--c-rule);
   }
 
   .hairline {

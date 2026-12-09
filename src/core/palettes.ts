@@ -20,8 +20,10 @@ export interface Tones {
   accent: string;
   /** texto sobre el acento */
   accentInk: string;
-  /** detalle secundario (meta cumplida) */
+  /** color de los detalles: meta cumplida, racha, pestaña activa y filete bajo los títulos */
   secondary: string;
+  /** filo de las tarjetas (las paletas chinas lo llevan en oro) */
+  edge?: string;
 }
 
 export interface Palette {
@@ -111,33 +113,76 @@ export const PALETTES: Palette[] = [
       description: 'Laca roja y oro sobre papel de arroz.',
     },
     neutrals(70, 1.1, 40),
-    { accent: 'oklch(0.53 0.19 30)', secondary: 'oklch(0.78 0.14 80)' },
+    {
+      accent: 'oklch(0.53 0.19 30)',
+      secondary: 'oklch(0.78 0.14 80)',
+      line: 'oklch(0.86 0.045 78)',
+      edge: 'oklch(0.76 0.13 80 / 0.55)',
+    },
     {
       accent: 'oklch(0.72 0.16 35)',
       secondary: 'oklch(0.8 0.13 85)',
       bg: 'oklch(0.165 0.014 30)',
       surface: 'oklch(0.212 0.018 30)',
       sunken: 'oklch(0.188 0.016 30)',
-      line: 'oklch(0.305 0.022 30)',
+      line: 'oklch(0.34 0.045 70)',
+      edge: 'oklch(0.72 0.12 82 / 0.42)',
     },
   ),
   palette(
     { id: 'jade', name: 'Jade imperial', native: '翡翠', group: 'zh', description: 'Verde jade con detalles dorados.' },
     neutrals(165, 1.1),
-    { accent: 'oklch(0.49 0.1 165)', secondary: 'oklch(0.79 0.13 85)' },
-    { accent: 'oklch(0.77 0.12 165)', secondary: 'oklch(0.8 0.13 85)' },
+    {
+      accent: 'oklch(0.49 0.1 165)',
+      secondary: 'oklch(0.79 0.13 85)',
+      line: 'oklch(0.865 0.04 110)',
+      edge: 'oklch(0.76 0.13 80 / 0.55)',
+    },
+    {
+      accent: 'oklch(0.77 0.12 165)',
+      secondary: 'oklch(0.8 0.13 85)',
+      line: 'oklch(0.33 0.035 110)',
+      edge: 'oklch(0.72 0.12 82 / 0.42)',
+    },
   ),
   palette(
     { id: 'tinta', name: 'Tinta y papel', native: '水墨', group: 'zh', description: 'Tinta negra, papel xuan y un sello rojo.' },
     neutrals(85, 0.7, 60),
-    { accent: 'oklch(0.3 0.012 60)', secondary: 'oklch(0.58 0.19 30)' },
-    { accent: 'oklch(0.9 0.012 85)', secondary: 'oklch(0.7 0.15 32)', accentInk: 'oklch(0.18 0.01 60)' },
+    {
+      accent: 'oklch(0.3 0.012 60)',
+      secondary: 'oklch(0.58 0.19 30)',
+      line: 'oklch(0.86 0.03 78)',
+      edge: 'oklch(0.74 0.11 78 / 0.5)',
+    },
+    {
+      accent: 'oklch(0.9 0.012 85)',
+      secondary: 'oklch(0.7 0.15 32)',
+      accentInk: 'oklch(0.18 0.01 60)',
+      line: 'oklch(0.33 0.03 75)',
+      edge: 'oklch(0.7 0.1 80 / 0.38)',
+    },
   ),
   palette(
-    { id: 'porcelana', name: 'Porcelana azul', native: '青花', group: 'zh', description: 'Azul cobalto sobre porcelana blanca.' },
+    {
+      id: 'porcelana',
+      name: 'Porcelana azul',
+      native: '青花',
+      group: 'zh',
+      description: 'Azul cobalto y oro sobre porcelana blanca.',
+    },
     neutrals(250, 0.8),
-    { accent: 'oklch(0.45 0.15 262)', secondary: 'oklch(0.74 0.09 235)' },
-    { accent: 'oklch(0.75 0.12 258)', secondary: 'oklch(0.72 0.09 235)' },
+    {
+      accent: 'oklch(0.45 0.15 262)',
+      secondary: 'oklch(0.78 0.13 82)',
+      line: 'oklch(0.875 0.03 90)',
+      edge: 'oklch(0.76 0.13 80 / 0.55)',
+    },
+    {
+      accent: 'oklch(0.75 0.12 258)',
+      secondary: 'oklch(0.8 0.12 85)',
+      line: 'oklch(0.33 0.03 95)',
+      edge: 'oklch(0.72 0.12 82 / 0.42)',
+    },
   ),
   // ---------- portugués ----------
   palette(
@@ -238,18 +283,24 @@ export function paletteVars(p: Palette): Record<string, string> {
     ['accentInk', 'accent-ink'],
   ];
   for (const [k, name] of keys) {
-    out[`--pl-${name}`] = p.light[k];
-    out[`--pd-${name}`] = p.dark[k];
+    out[`--pl-${name}`] = p.light[k] as string;
+    out[`--pd-${name}`] = p.dark[k] as string;
   }
+  if (p.light.edge) out['--pl-card-edge'] = p.light.edge;
+  if (p.dark.edge) out['--pd-card-edge'] = p.dark.edge;
   out['--accent-light'] = p.light.accent;
   out['--accent-dark'] = p.dark.accent;
   out['--secondary'] = p.light.secondary;
   out['--secondary-dark'] = p.dark.secondary;
+  // detalles en el color secundario (con "auto" se quedan los de siempre)
+  out['--flame'] = 'var(--c-secondary)';
+  out['--rule'] = 'var(--c-secondary)';
+  out['--ring-track'] = 'color-mix(in oklab, var(--c-secondary) 32%, var(--c-sunken))';
   return out;
 }
 
 /** todas las variables que puede tocar una paleta (para limpiarlas al volver a "auto") */
-export const PALETTE_VAR_NAMES = Object.keys(paletteVars(PALETTES[0]));
+export const PALETTE_VAR_NAMES = [...new Set(PALETTES.flatMap((p) => Object.keys(paletteVars(p))))];
 
 /** color de la barra del navegador para la paleta (o los neutros por defecto) */
 export function themeColor(p: Palette | undefined, dark: boolean): string {

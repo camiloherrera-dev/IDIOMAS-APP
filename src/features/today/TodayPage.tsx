@@ -86,13 +86,13 @@ export function TodayPage() {
           )}
           aria-label={`Racha de ${state.streak.current} días`}
         >
-          <Flame size={20} weight="fill" className={state.streak.activeToday ? 'text-[oklch(0.68_0.19_45)]' : 'text-ink-3'} />
+          <Flame size={20} weight="fill" className={state.streak.activeToday ? 'text-[var(--c-flame)]' : 'text-ink-3'} />
           {state.streak.current}
         </div>
       </header>
 
       <div className="px-5">
-        <motion.h1 {...enter(0)} className="pt-5 text-[2rem] leading-[1.1] font-bold tracking-tight text-balance">
+        <motion.h1 {...enter(0)} className="title-rule pt-5 text-[2rem] leading-[1.1] font-bold tracking-tight text-balance">
           {greeting(profile.name)}
         </motion.h1>
 

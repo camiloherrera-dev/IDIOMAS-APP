@@ -23,6 +23,8 @@ function swatchStyle(p: Palette | undefined, lang: LanguagePack): CSSProperties 
     v[`--sl-${k}`] = light;
     v[`--sd-${k}`] = dark;
   }
+  if (p?.light.edge) v['--sl-edge'] = p.light.edge;
+  if (p?.dark.edge) v['--sd-edge'] = p.dark.edge;
   return v as CSSProperties;
 }
 
@@ -37,7 +39,7 @@ function Swatch({ p, lang, glyph, small }: { p: Palette | undefined; lang: Langu
         small ? 'size-10 p-1.5' : 'h-[4.5rem] w-full p-2',
       )}
     >
-      <span className="flex w-full items-center gap-1.5 rounded-[0.6rem] bg-[var(--s-surface)] p-1.5 shadow-[0_1px_2px_oklch(0_0_0/0.08)]">
+      <span className="flex w-full items-center gap-1.5 rounded-[0.6rem] bg-[var(--s-surface)] p-1.5 shadow-[inset_0_0_0_1px_var(--s-edge),0_1px_2px_oklch(0_0_0/0.08)]">
         {!small && (
           <span
             lang={p?.group === 'zh' ? 'zh' : undefined}
