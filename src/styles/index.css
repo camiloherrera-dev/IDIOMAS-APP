@@ -27,6 +27,9 @@
   --color-bad-soft: var(--c-bad-soft);
   --color-warn: var(--c-warn);
   --color-warn-soft: var(--c-warn-soft);
+  --color-der: var(--c-der);
+  --color-die: var(--c-die);
+  --color-das: var(--c-das);
 
   --radius-card: 1.375rem;
   --radius-control: 1rem;
@@ -40,27 +43,37 @@
 }
 
 :root {
-  --c-bg: oklch(0.972 0.004 255);
-  --c-surface: oklch(0.995 0.002 255);
-  --c-sunken: oklch(0.948 0.006 255);
-  --c-line: oklch(0.9 0.007 255);
-  --c-ink: oklch(0.21 0.016 262);
-  --c-ink-2: oklch(0.43 0.016 262);
-  --c-ink-3: oklch(0.53 0.014 262);
+  --c-bg: var(--pl-bg, oklch(0.972 0.004 255));
+  --c-surface: var(--pl-surface, oklch(0.995 0.002 255));
+  --c-sunken: var(--pl-sunken, oklch(0.948 0.006 255));
+  --c-line: var(--pl-line, oklch(0.9 0.007 255));
+  --c-ink: var(--pl-ink, oklch(0.21 0.016 262));
+  --c-ink-2: var(--pl-ink-2, oklch(0.43 0.016 262));
+  --c-ink-3: var(--pl-ink-3, oklch(0.53 0.014 262));
   --c-ok: oklch(0.5 0.12 152);
   --c-ok-soft: oklch(0.95 0.045 152);
   --c-bad: oklch(0.55 0.19 25);
   --c-bad-soft: oklch(0.95 0.03 25);
   --c-warn: oklch(0.52 0.12 65);
   --c-warn-soft: oklch(0.96 0.05 85);
+  /* artículos alemanes: azul, rojo y verde, con contraste AA sobre la superficie */
+  --c-der: oklch(0.48 0.15 258);
+  --c-die: oklch(0.52 0.19 18);
+  --c-das: oklch(0.49 0.12 150);
 
-  /* el paquete de idioma sobrescribe --accent-light / --accent-dark */
+  /* el paquete de idioma (o la paleta elegida) sobrescribe --accent-light / --accent-dark;
+     la paleta además pone los neutros con --pl-* (claro) y --pd-* (oscuro): src/core/palettes.ts */
   --accent-light: oklch(0.5 0.12 250);
   --accent-dark: oklch(0.72 0.12 250);
   --c-accent: var(--accent-light);
-  --c-accent-ink: oklch(0.99 0.003 255);
+  --c-accent-ink: var(--pl-accent-ink, oklch(0.99 0.003 255));
   --c-accent-soft: color-mix(in oklab, var(--c-accent) 13%, var(--c-surface));
   --c-secondary: var(--secondary, oklch(0.8 0.13 85));
+  /* detalles que pinta la paleta (src/core/palettes.ts); sin paleta, los de siempre */
+  --c-flame: var(--flame, oklch(0.68 0.19 45));
+  --c-rule: var(--rule, transparent);
+  --c-ring-track: var(--ring-track, var(--c-sunken));
+  --c-card-edge: var(--pl-card-edge, transparent);
 
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -70,24 +83,47 @@
 }
 
 .dark {
-  --c-bg: oklch(0.165 0.009 262);
-  --c-surface: oklch(0.21 0.011 262);
-  --c-sunken: oklch(0.185 0.01 262);
-  --c-line: oklch(0.3 0.012 262);
-  --c-ink: oklch(0.96 0.004 262);
-  --c-ink-2: oklch(0.78 0.01 262);
-  --c-ink-3: oklch(0.68 0.01 262);
+  --c-bg: var(--pd-bg, oklch(0.165 0.009 262));
+  --c-surface: var(--pd-surface, oklch(0.21 0.011 262));
+  --c-sunken: var(--pd-sunken, oklch(0.185 0.01 262));
+  --c-line: var(--pd-line, oklch(0.3 0.012 262));
+  --c-ink: var(--pd-ink, oklch(0.96 0.004 262));
+  --c-ink-2: var(--pd-ink-2, oklch(0.78 0.01 262));
+  --c-ink-3: var(--pd-ink-3, oklch(0.68 0.01 262));
   --c-ok: oklch(0.74 0.14 152);
   --c-ok-soft: oklch(0.29 0.05 152);
   --c-bad: oklch(0.72 0.16 25);
   --c-bad-soft: oklch(0.29 0.06 25);
   --c-warn: oklch(0.8 0.13 80);
   --c-warn-soft: oklch(0.3 0.05 80);
+  --c-der: oklch(0.76 0.12 255);
+  --c-die: oklch(0.75 0.14 18);
+  --c-das: oklch(0.77 0.14 150);
   --c-accent: var(--accent-dark);
-  --c-accent-ink: oklch(0.17 0.01 262);
+  --c-secondary: var(--secondary-dark, var(--secondary, oklch(0.8 0.13 85)));
+  --c-accent-ink: var(--pd-accent-ink, oklch(0.17 0.01 262));
+  --c-card-edge: var(--pd-card-edge, transparent);
   --c-accent-soft: color-mix(in oklab, var(--c-accent) 18%, var(--c-surface));
   --shadow-card: 0 1px 0 oklch(1 0 0 / 0.04) inset, 0 8px 24px -14px oklch(0 0 0 / 0.6);
   color-scheme: dark;
+}
+
+/* muestras del selector de paletas: cada una trae sus colores claro (--sl-*) y oscuro (--sd-*) */
+.palette-swatch {
+  --s-bg: var(--sl-bg);
+  --s-surface: var(--sl-surface);
+  --s-line: var(--sl-line);
+  --s-accent: var(--sl-accent);
+  --s-secondary: var(--sl-secondary);
+  --s-edge: var(--sl-edge, transparent);
+}
+.dark .palette-swatch {
+  --s-bg: var(--sd-bg);
+  --s-surface: var(--sd-surface);
+  --s-line: var(--sd-line);
+  --s-accent: var(--sd-accent);
+  --s-secondary: var(--sd-secondary);
+  --s-edge: var(--sd-edge, transparent);
 }
 
 @layer base {
@@ -158,7 +194,20 @@
   .card {
     background: var(--c-surface);
     border-radius: var(--radius-card);
-    box-shadow: var(--shadow-card);
+    box-shadow:
+      inset 0 0 0 1px var(--c-card-edge),
+      var(--shadow-card);
+  }
+
+  /* filete corto bajo los títulos de página, en el color de detalle de la paleta */
+  .title-rule::after {
+    content: '';
+    display: block;
+    width: 2.25rem;
+    height: 3px;
+    margin-top: 0.5rem;
+    border-radius: 9999px;
+    background: var(--c-rule);
   }
 
   .hairline {

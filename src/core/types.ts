@@ -82,6 +82,22 @@ export interface AnswerCheckOptions {
   typoTolerance: boolean;
 }
 
+/** datos gramaticales de una palabra para listas y fichas (p. ej. artículo y plural en alemán) */
+export interface WordGrammar {
+  /** partícula que va delante y se resalta con color (el artículo); siempre va escrita */
+  lead?: { text: string; className: string };
+  /** la palabra sin la partícula */
+  base: string;
+  /** forma relacionada que se muestra en gris al lado (el plural) */
+  aside?: string;
+  /** datos cortos para la ficha, junto al nivel ("Masculino", "Plural: die Tische") */
+  facts: string[];
+  /** formas extra que también encuentra la búsqueda (el plural) */
+  forms: string[];
+  /** valor que usa `wordFilter` (en alemán, el artículo) */
+  group?: string;
+}
+
 export interface LanguagePack {
   id: string;
   name: string;
@@ -120,5 +136,9 @@ export interface LanguagePack {
   coverage?: { level: string; label: string }[];
   /** bloque extra en la ficha de una palabra (p. ej. orden de trazos) */
   termDetail?: LazyExoticComponent<ComponentType<{ term: Pick<Term, 'term' | 'reading'> }>>;
+  /** gramática de una palabra para Vocabulario: artículo con color, plural, datos de la ficha, formas para buscar */
+  wordGrammar?: (term: Pick<Term, 'term' | 'pos' | 'extra'>) => WordGrammar | undefined;
+  /** filtro extra en Vocabulario por `WordGrammar.group` (p. ej. der, die, das) */
+  wordFilter?: { label: string; options: { value: string; label: string }[] };
   renderTerm?: ComponentType<{ term: Pick<Term, 'term' | 'reading'>; size?: 'sm' | 'md' | 'lg' | 'xl'; showReading?: boolean }>;
 }

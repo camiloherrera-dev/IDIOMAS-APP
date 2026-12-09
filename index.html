@@ -15,11 +15,13 @@
     <link rel="apple-touch-icon" href="%BASE_URL%icons/apple-touch-icon-180.png" />
     <title>Lingo Lab</title>
     <script>
-      // Aplicar tema antes del primer pintado para evitar destello
+      // Aplicar tema y paleta antes del primer pintado para evitar destello
       try {
         var t = localStorage.getItem('lingo-theme') || 'system';
         var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
         if (dark) document.documentElement.classList.add('dark');
+        var pal = JSON.parse(localStorage.getItem('lingo-palette') || 'null');
+        if (pal) for (var k in pal) if (/^--[a-z-]+$/.test(k)) document.documentElement.style.setProperty(k, String(pal[k]));
       } catch (e) {}
     </script>
   </head>

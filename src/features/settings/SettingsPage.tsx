@@ -20,6 +20,7 @@ import { getLanguage, languages } from '@/languages';
 import { AccountRow } from './AccountRow';
 import { DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { DEFAULT_HAND_PER_DAY } from '@/core/handwriting';
+import { PalettePicker } from './PalettePicker';
 import { SyncSection } from './SyncSection';
 
 const VOICE_SAMPLES: Record<string, string> = {
@@ -99,6 +100,7 @@ export function SettingsPage() {
               ]}
             />
           </div>
+          <PalettePicker value={profile.palette} lang={lang} />
         </Group>
 
         <Group title="Estudio">
