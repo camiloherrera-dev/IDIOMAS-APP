@@ -35,6 +35,7 @@ import { useEffect } from 'react';
 import { ExamCard, MissionsCard } from './GameCards';
 import { useRank } from '@/hooks/useRank';
 import { ContentError } from '../ContentError';
+import { useDesktop } from '@/hooks/useMediaQuery';
 
 function Greeting({ name }: { name: string }) {
   const h = new Date().getHours();
@@ -57,6 +58,7 @@ export function TodayPage() {
   const hasWeak = Boolean(weak && weak.length > 0);
   const game = useGame(lang?.id, content, profile, hasWeak);
   const rank = useRank(lang, content);
+  const desk = useDesktop();
 
   if (error) return <ContentError message={error} />;
   if (!profile || !lang || !content || !state) return <ScreenSkeleton />;
@@ -138,6 +140,16 @@ export function TodayPage() {
           transition: { duration: 0.22, delay: i * 0.03, ease: [0.23, 1, 0.32, 1] as const },
         };
 
+  // misiones, reto y examen: en el celular bajo la meta; en escritorio, columna derecha
+  const missions = game && (
+    <motion.div {...enter(2)}>
+      <GameEffects langId={lang.id} goalMet={goalMet} goalToday={game.goalToday} shieldFor={game.shieldFor} />
+      <MissionsCard langId={lang.id} game={game} drillTo={weakest ? `/refuerzo/${weakest.skill}` : undefined} />
+      {goalCfg && pace?.hasGoal && examReady && (
+        <ExamCard langId={lang.id} level={goalCfg.level} name={pace.name} date={goalCfg.date} ready={examReady} />
+      )}
+    </motion.div>
+  );
   return (
     <div>
       {/* en escritorio idioma y racha están en el menú lateral */}
@@ -160,167 +172,166 @@ export function TodayPage() {
           <Greeting name={profile.name} />
         </motion.h1>
 
-        <motion.section {...enter(1)} className="card mt-6 p-5" aria-label="Meta diaria">
-          <div className="flex items-center gap-5">
-            <ProgressRing value={dayValue} size={84} stroke={9}>
-              <span className="text-lg font-bold tabular-nums">{Math.min(100, Math.round(dayValue * 100))}%</span>
-            </ProgressRing>
-            <div className="min-w-0">
-              <p className="text-sm font-medium text-ink-3">
-                <Tx k="Meta de hoy" />
-              </p>
-              {next ? (
-                <p className="text-2xl font-bold tracking-tight tabular-nums">
-                  {state.lessonsToday}{' '}
-                  <span className="text-ink-3">
-                    / {lessonGoal} <Tx k={lessonGoal === 1 ? 'lección' : 'lecciones'} />
-                  </span>
+        <div className="lg:mt-2 lg:grid lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:items-start lg:gap-6">
+          <div>
+            <motion.section {...enter(1)} className="card mt-6 p-5" aria-label="Meta diaria">
+              <div className="flex items-center gap-5">
+                <ProgressRing value={dayValue} size={84} stroke={9}>
+                  <span className="text-lg font-bold tabular-nums">{Math.min(100, Math.round(dayValue * 100))}%</span>
+                </ProgressRing>
+                <div className="min-w-0">
+                  <p className="text-sm font-medium text-ink-3">
+                    <Tx k="Meta de hoy" />
+                  </p>
+                  {next ? (
+                    <p className="text-2xl font-bold tracking-tight tabular-nums">
+                      {state.lessonsToday}{' '}
+                      <span className="text-ink-3">
+                        / {lessonGoal} <Tx k={lessonGoal === 1 ? 'lección' : 'lecciones'} />
+                      </span>
+                    </p>
+                  ) : (
+                    <p className="text-2xl font-bold tracking-tight">Repaso</p>
+                  )}
+                  <p className="mt-0.5 text-sm text-ink-2">
+                    {goalMet ? (
+                      <Tx k="Meta cumplida. Lo que sumes ahora es extra." />
+                    ) : state.dueCount > 0 ? (
+                      <Tx k="Y {n} tarjetas por repasar." vars={{ n: state.dueCount }} />
+                    ) : (
+                      <Tx k="Repaso al día." />
+                    )}
+                  </p>
+                  <p className="mt-1 text-xs text-ink-3 tabular-nums">
+                    {rank ? (
+                      <Link to="/perfil" className="font-semibold text-accent">
+                        {rank.title.en}
+                      </Link>
+                    ) : (
+                      <>
+                        <Tx k="Nivel" /> {lvl.level}
+                      </>
+                    )}{' '}
+                    · <Tx k="+{n} XP hoy" vars={{ n: state.todayXp.toLocaleString('es') }} />
+                    {game && game.goalStreak.current > 0 && (
+                      <>
+                        {' · '}
+                        <Tx k="Racha de meta" />: {game.goalStreak.current}
+                      </>
+                    )}
+                  </p>
+                </div>
+              </div>
+              {state.streak.frozenDays.length > 0 && (
+                <p className="mt-4 flex items-center gap-2 text-sm text-ink-2">
+                  <Snowflake size={16} weight="bold" className="text-accent" />
+                  El congelador de esta semana salvó tu racha.
                 </p>
-              ) : (
-                <p className="text-2xl font-bold tracking-tight">Repaso</p>
               )}
-              <p className="mt-0.5 text-sm text-ink-2">
-                {goalMet ? (
-                  <Tx k="Meta cumplida. Lo que sumes ahora es extra." />
-                ) : state.dueCount > 0 ? (
-                  <Tx k="Y {n} tarjetas por repasar." vars={{ n: state.dueCount }} />
-                ) : (
-                  <Tx k="Repaso al día." />
-                )}
-              </p>
-              <p className="mt-1 text-xs text-ink-3 tabular-nums">
-                {rank ? (
-                  <Link to="/perfil" className="font-semibold text-accent">
-                    {rank.title.en}
-                  </Link>
-                ) : (
-                  <>
-                    <Tx k="Nivel" /> {lvl.level}
-                  </>
-                )}{' '}
-                · <Tx k="+{n} XP hoy" vars={{ n: state.todayXp.toLocaleString('es') }} />
-                {game && game.goalStreak.current > 0 && (
-                  <>
-                    {' · '}
-                    <Tx k="Racha de meta" />: {game.goalStreak.current}
-                  </>
-                )}
-              </p>
-            </div>
-          </div>
-          {state.streak.frozenDays.length > 0 && (
-            <p className="mt-4 flex items-center gap-2 text-sm text-ink-2">
-              <Snowflake size={16} weight="bold" className="text-accent" />
-              El congelador de esta semana salvó tu racha.
-            </p>
-          )}
-          <Button size="lg" className="mt-5" onClick={() => navigate(primary.to)}>
-            <Tx k={primary.label} vars={primary.vars} />
-          </Button>
-        </motion.section>
+              <Button size="lg" className="mt-5" onClick={() => navigate(primary.to)}>
+                <Tx k={primary.label} vars={primary.vars} />
+              </Button>
+            </motion.section>
 
-        {rank?.canAscend && rank.nextRank && (
-          <motion.div {...enter(2)}>
-            <Link to="/ascenso" className="card pressable mt-4 flex items-center gap-3.5 px-4 py-4">
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink">
-                <Crown size={22} weight="fill" />
-              </span>
-              <span className="min-w-0 flex-1">
-                <span className="block font-semibold">Prueba de ascenso disponible</span>
-                <span className="block text-sm text-ink-3">
-                  Terminaste {rank.nextLevel?.name}: apruébala con 70 % y asciendes a {rank.nextRank.en} {rank.nextRank.zh}.
-                </span>
-              </span>
-              <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />
-            </Link>
-          </motion.div>
-        )}
-
-        {game && (
-          <motion.div {...enter(2)}>
-            <GameEffects langId={lang.id} goalMet={goalMet} goalToday={game.goalToday} shieldFor={game.shieldFor} />
-            <MissionsCard langId={lang.id} game={game} drillTo={weakest ? `/refuerzo/${weakest.skill}` : undefined} />
-            {goalCfg && pace?.hasGoal && examReady && (
-              <ExamCard langId={lang.id} level={goalCfg.level} name={pace.name} date={goalCfg.date} ready={examReady} />
+            {rank?.canAscend && rank.nextRank && (
+              <motion.div {...enter(2)}>
+                <Link to="/ascenso" className="card pressable mt-4 flex items-center gap-3.5 px-4 py-4">
+                  <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink">
+                    <Crown size={22} weight="fill" />
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-semibold">Prueba de ascenso disponible</span>
+                    <span className="block text-sm text-ink-3">
+                      Terminaste {rank.nextLevel?.name}: apruébala con 70 % y asciendes a {rank.nextRank.en} {rank.nextRank.zh}.
+                    </span>
+                  </span>
+                  <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />
+                </Link>
+              </motion.div>
             )}
-          </motion.div>
-        )}
 
-        <motion.ul {...enter(2)} className="card mt-4 divide-y divide-line overflow-hidden">
-          {next && unit && (
-            <Row
-              to={`/leccion/${next.lesson.id}`}
-              icon={GraduationCap}
-              title={next.lesson.title}
-              detail={
-                <>
-                  <Tx k="Siguiente lección" /> · {unit.title}
-                </>
-              }
-            />
-          )}
-          {!next && <Row to="/ruta" icon={GraduationCap} title="Ruta completada" detail={`Terminaste las ${total} lecciones`} />}
-          {pace && (
-            <Row
-              to="/ruta"
-              icon={Flag}
-              title={
-                pace.left === 0
-                  ? `${pace.name} terminado`
-                  : pace.finish
-                    ? `A tu ritmo terminas ${pace.name} el ${shortDate(pace.finish)}`
-                    : `Quedan ${pace.left} lecciones para ${pace.name}`
-              }
-              detail={[
-                pace.finish && pace.left > 0
-                  ? `${state.pace.toLocaleString('es', { maximumFractionDigits: 1 })} al día`
-                  : undefined,
-                pace.hasGoal
-                  ? pace.days > 0
-                    ? pace.late
-                      ? `para el ${pace.when} necesitas ${pace.perDay} al día`
-                      : `llegas antes del ${pace.when}`
-                    : `la fecha era el ${pace.when}`
-                  : undefined,
-                `quedan ${pace.left}`,
-                pace.cov ? `sabes ${pace.cov.known} de ${pace.cov.total} palabras` : undefined,
-              ]
-                .filter(Boolean)
-                .join(' · ')}
-            />
-          )}
-          {weakest && weakTitle && (
-            <Row
-              to={`/refuerzo/${weakest.skill}`}
-              icon={Target}
-              title={`Refuerza: ${weakTitle}`}
-              detail={
-                weakest.total === 0
-                  ? 'Lo marcaste como punto débil. 10 ejercicios para fijarlo.'
-                  : `Lo fallaste ${weakest.wrong} veces. 10 ejercicios para fijarlo.`
-              }
-            />
-          )}
-          <Row
-            to="/repasar"
-            icon={Cards}
-            title={state.dueCount > 0 ? <Tx k="{n} por repasar" vars={{ n: state.dueCount }} /> : <Tx k="Repasos al día" />}
-            detail={`${state.deckSize} ${state.deckSize === 1 ? 'palabra' : 'palabras'} en tu mazo`}
-          />
-          <Row
-            to="/practica"
-            icon={Barbell}
-            title={<Tx k="Práctica rápida" />}
-            detail={state.deckSize >= 4 ? <Tx k="Ejercicios con lo que ya sabes" /> : 'Disponible cuando tengas 4 palabras'}
-            disabled={state.deckSize < 4}
-          />
-        </motion.ul>
+            {!desk && missions}
 
-        <InstallBanner />
+            <motion.ul {...enter(2)} className="card mt-4 divide-y divide-line overflow-hidden">
+              {next && unit && (
+                <Row
+                  to={`/leccion/${next.lesson.id}`}
+                  icon={GraduationCap}
+                  title={next.lesson.title}
+                  detail={
+                    <>
+                      <Tx k="Siguiente lección" /> · {unit.title}
+                    </>
+                  }
+                />
+              )}
+              {!next && (
+                <Row to="/ruta" icon={GraduationCap} title="Ruta completada" detail={`Terminaste las ${total} lecciones`} />
+              )}
+              {pace && (
+                <Row
+                  to="/ruta"
+                  icon={Flag}
+                  title={
+                    pace.left === 0
+                      ? `${pace.name} terminado`
+                      : pace.finish
+                        ? `A tu ritmo terminas ${pace.name} el ${shortDate(pace.finish)}`
+                        : `Quedan ${pace.left} lecciones para ${pace.name}`
+                  }
+                  detail={[
+                    pace.finish && pace.left > 0
+                      ? `${state.pace.toLocaleString('es', { maximumFractionDigits: 1 })} al día`
+                      : undefined,
+                    pace.hasGoal
+                      ? pace.days > 0
+                        ? pace.late
+                          ? `para el ${pace.when} necesitas ${pace.perDay} al día`
+                          : `llegas antes del ${pace.when}`
+                        : `la fecha era el ${pace.when}`
+                      : undefined,
+                    `quedan ${pace.left}`,
+                    pace.cov ? `sabes ${pace.cov.known} de ${pace.cov.total} palabras` : undefined,
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')}
+                />
+              )}
+              {weakest && weakTitle && (
+                <Row
+                  to={`/refuerzo/${weakest.skill}`}
+                  icon={Target}
+                  title={`Refuerza: ${weakTitle}`}
+                  detail={
+                    weakest.total === 0
+                      ? 'Lo marcaste como punto débil. 10 ejercicios para fijarlo.'
+                      : `Lo fallaste ${weakest.wrong} veces. 10 ejercicios para fijarlo.`
+                  }
+                />
+              )}
+              <Row
+                to="/repasar"
+                icon={Cards}
+                title={state.dueCount > 0 ? <Tx k="{n} por repasar" vars={{ n: state.dueCount }} /> : <Tx k="Repasos al día" />}
+                detail={`${state.deckSize} ${state.deckSize === 1 ? 'palabra' : 'palabras'} en tu mazo`}
+              />
+              <Row
+                to="/practica"
+                icon={Barbell}
+                title={<Tx k="Práctica rápida" />}
+                detail={state.deckSize >= 4 ? <Tx k="Ejercicios con lo que ya sabes" /> : 'Disponible cuando tengas 4 palabras'}
+                disabled={state.deckSize < 4}
+              />
+            </motion.ul>
 
-        <motion.p {...enter(3)} className="mt-6 px-1 text-sm text-ink-3">
-          Llevas {doneCount} de {total} lecciones de {lang.name.toLowerCase()}.
-        </motion.p>
+            <InstallBanner />
+
+            <motion.p {...enter(3)} className="mt-6 px-1 text-sm text-ink-3">
+              Llevas {doneCount} de {total} lecciones de {lang.name.toLowerCase()}.
+            </motion.p>
+          </div>
+          {desk && <div className="lg:sticky lg:top-6 lg:pt-2">{missions}</div>}
+        </div>
       </div>
     </div>
   );

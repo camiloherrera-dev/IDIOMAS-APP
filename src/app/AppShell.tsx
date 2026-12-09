@@ -7,6 +7,9 @@ import { useActiveLanguage } from '@/hooks/useLanguage';
 import { LIBRARY, Sidebar, TABS } from './Sidebar';
 import { useDueCount } from './useDueCount';
 
+/** pantallas con diseño propio para escritorio: usan todo el ancho; el resto (guías, herramientas) se lee en columna */
+const WIDE = /^\/(ruta|repasar|palabras|perfil|guias|lecturas|caracteres|ajustes)?\/?$/;
+
 export function AppShell() {
   const { lang, profile, content } = useActiveLanguage();
   const { pathname } = useLocation();
@@ -19,7 +22,9 @@ export function AppShell() {
   return (
     <div className="min-h-[100dvh] lg:pl-60">
       <Sidebar lang={lang} profile={profile} due={due} />
-      <div className="pb-tabbar mx-auto max-w-lg lg:max-w-xl lg:pt-4">
+      <div
+        className={cn('pb-tabbar mx-auto max-w-lg lg:pt-4', WIDE.test(pathname) ? 'lg:max-w-[68rem] lg:px-4' : 'lg:max-w-2xl')}
+      >
         <Outlet />
       </div>
       <nav

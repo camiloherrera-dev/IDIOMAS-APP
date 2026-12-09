@@ -1,5 +1,8 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 import { IGNORED_ERRORS, onboard, playLesson, shot } from './helpers';
+
+/** la ficha de palabra: hoja en el celular, panel lateral en escritorio */
+const wordCard = (page: Page) => page.getByRole('dialog').or(page.getByRole('complementary', { name: 'Ficha de palabra' }));
 
 test('vocabulario por nivel y tema, con estado, ficha y práctica', async ({ page }) => {
   test.setTimeout(180_000);
@@ -41,7 +44,7 @@ test('vocabulario por nivel y tema, con estado, ficha y práctica', async ({ pag
   // ficha: estado, lección donde se enseña y botón de práctica
   await rows.first().getByRole('button').first().click();
   await expect(page.getByText('Se enseña en')).toBeVisible();
-  await expect(page.getByRole('dialog').getByText('Aprendiendo', { exact: true })).toBeVisible();
+  await expect(wordCard(page).getByText('Aprendiendo', { exact: true })).toBeVisible();
   await shot(page, 'voc-02-ficha');
   await page.getByRole('button', { name: 'Practicar esta palabra' }).click();
   await expect(page.getByText(/Libre · /)).toBeVisible();
@@ -75,7 +78,7 @@ test('alemán: artículo con color, plural, búsqueda por plural, filtro der/die
 
   // la ficha muestra el género y el plural junto al nivel
   await row.getByRole('button').first().click();
-  const sheet = page.getByRole('dialog');
+  const sheet = wordCard(page);
   await expect(sheet.getByText('Masculino', { exact: true })).toBeVisible();
   await expect(sheet.getByText('Plural: die Tische', { exact: true })).toBeVisible();
   await shot(page, 'voc-de-02-ficha');

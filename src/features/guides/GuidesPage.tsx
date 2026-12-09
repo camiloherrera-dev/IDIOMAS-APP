@@ -59,9 +59,13 @@ export function GuidesPage() {
           />
         </label>
 
-        <ul className="card mt-4 divide-y divide-line overflow-hidden">
+        {/* en escritorio: dos columnas de tarjetas */}
+        <ul className="card mt-4 divide-y divide-line overflow-hidden lg:grid lg:grid-cols-2 lg:gap-3 lg:divide-y-0 lg:overflow-visible lg:rounded-none lg:bg-transparent lg:shadow-none">
           {guides.map((g) => (
-            <li key={g.id}>
+            <li
+              key={g.id}
+              className="lg:overflow-hidden lg:rounded-[var(--radius-card)] lg:bg-surface lg:shadow-[var(--shadow-card)]"
+            >
               <Link
                 to={`/guias/${g.id}`}
                 className="flex items-center gap-3 px-4 py-4 transition-colors hover:bg-sunken active:bg-sunken"

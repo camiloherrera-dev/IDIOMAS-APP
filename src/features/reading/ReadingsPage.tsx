@@ -52,7 +52,7 @@ export function ReadingsPage() {
                     </span>
                   )}
                 </h2>
-                <ul className="mt-2 grid gap-2">
+                <ul className="mt-2 grid gap-2 lg:grid-cols-2 xl:grid-cols-3">
                   {g.items.map((r) => (
                     <li key={r.id}>
                       <Link to={`/lecturas/${r.id}`} className="card pressable flex items-center gap-3.5 px-4 py-3.5">

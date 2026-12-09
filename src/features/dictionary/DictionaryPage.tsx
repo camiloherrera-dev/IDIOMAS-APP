@@ -13,6 +13,7 @@ import { cn } from '@/components/ui/cn';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { Segmented } from '@/components/ui/Segmented';
 import { Sheet } from '@/components/ui/Sheet';
+import { useDesktop } from '@/hooks/useMediaQuery';
 import { ScreenSkeleton, Skeleton } from '@/components/ui/Skeleton';
 import { addTermsToDeck, cardId, termsInDeck } from '@/core/srs';
 import { isHard, wordMatches, wordPlaces, wordStatus, type WordPlace, type WordStatus } from '@/core/vocab';
@@ -45,6 +46,7 @@ export function DictionaryPage() {
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [selected, setSelected] = useState<Entry | null>(null);
   const [adding, setAdding] = useState(false);
+  const desk = useDesktop();
   const [group, setGroup] = useState('');
 
   const levels = lang?.levels ?? [];
@@ -132,203 +134,232 @@ export function DictionaryPage() {
     <div>
       <PageHeader title="Biblioteca" right={<LanguageSwitcher lang={lang} profile={profile} />} />
       <LibraryTabs />
-      <div className="px-5">
-        <div className="mt-4 flex items-center justify-between gap-3">
-          <h2 className="text-xl font-bold tracking-tight">Vocabulario</h2>
-          <Button size="sm" variant="secondary" onClick={() => setAdding(true)}>
-            <Plus size={16} weight="bold" />
-            Agregar palabra
-          </Button>
-        </div>
+      {/* en escritorio: lista a la izquierda y la ficha de la palabra elegida a la derecha */}
+      <div className="px-5 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,25rem)] lg:items-start lg:gap-6">
+        <div className="min-w-0">
+          <div className="mt-4 flex items-center justify-between gap-3">
+            <h2 className="text-xl font-bold tracking-tight">Vocabulario</h2>
+            <Button size="sm" variant="secondary" onClick={() => setAdding(true)}>
+              <Plus size={16} weight="bold" />
+              Agregar palabra
+            </Button>
+          </div>
 
-        <div className="no-scrollbar -mx-5 mt-3 flex gap-2 overflow-x-auto px-5" role="radiogroup" aria-label="Nivel">
-          {[{ id: '', name: 'Todas' }, ...levels, { id: MINE, name: 'Mías' }].map((l) => (
-            <button
-              key={l.id || 'todas'}
-              type="button"
-              role="radio"
-              aria-checked={level === l.id}
-              onClick={() => setLevel(l.id)}
-              className={cn(
-                'pressable shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold whitespace-nowrap',
-                level === l.id ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-2',
-              )}
-            >
-              {l.name}
-            </button>
-          ))}
-        </div>
+          <div className="no-scrollbar -mx-5 mt-3 flex gap-2 overflow-x-auto px-5" role="radiogroup" aria-label="Nivel">
+            {[{ id: '', name: 'Todas' }, ...levels, { id: MINE, name: 'Mías' }].map((l) => (
+              <button
+                key={l.id || 'todas'}
+                type="button"
+                role="radio"
+                aria-checked={level === l.id}
+                onClick={() => setLevel(l.id)}
+                className={cn(
+                  'pressable shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold whitespace-nowrap',
+                  level === l.id ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-2',
+                )}
+              >
+                {l.name}
+              </button>
+            ))}
+          </div>
 
-        {level !== MINE && (
-          <section className="card mt-4 p-4" aria-label="Resumen">
-            <p className="text-sm text-ink-2 tabular-nums">
-              {levelName ?? 'Todo el curso'}: <strong className="text-ink">{counts.known}</strong> sabidas ·{' '}
-              <strong className="text-ink">{counts.learning}</strong> aprendiendo · {counts.new} sin ver
-            </p>
-            <div className="mt-2 flex h-2.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
-              <span className="bg-ok" style={{ width: `${(counts.known / Math.max(1, inLevel.length)) * 100}%` }} />
-              <span className="bg-warn" style={{ width: `${(counts.learning / Math.max(1, inLevel.length)) * 100}%` }} />
-            </div>
-            <div className="mt-3 flex flex-wrap gap-2">
-              <Button size="sm" disabled={counts.known + counts.learning === 0} onClick={() => practice(inLevel)}>
-                <Shuffle size={16} weight="bold" />
-                Practicar {levelName ?? 'todo'}
-              </Button>
-              {level && unseen.length > 0 && (
-                <Button
-                  size="sm"
-                  variant="secondary"
-                  onClick={async () => {
-                    const n = await addTermsToDeck(
-                      lang.id,
-                      unseen.map((e) => e.id),
-                      new Date(),
-                      db,
-                      content.legacy,
-                    );
-                    toast.success(`${n} palabras agregadas a tu mazo`, {
-                      description:
-                        profile.nextDayNew === false
-                          ? 'Entran al repaso poco a poco, según tus palabras nuevas por día.'
-                          : 'Te saldrán en el repaso desde mañana.',
-                    });
-                  }}
-                >
-                  <Plus size={16} weight="bold" />
-                  Agregar las {unseen.length} sin ver
+          {level !== MINE && (
+            <section className="card mt-4 p-4" aria-label="Resumen">
+              <p className="text-sm text-ink-2 tabular-nums">
+                {levelName ?? 'Todo el curso'}: <strong className="text-ink">{counts.known}</strong> sabidas ·{' '}
+                <strong className="text-ink">{counts.learning}</strong> aprendiendo · {counts.new} sin ver
+              </p>
+              <div className="mt-2 flex h-2.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
+                <span className="bg-ok" style={{ width: `${(counts.known / Math.max(1, inLevel.length)) * 100}%` }} />
+                <span className="bg-warn" style={{ width: `${(counts.learning / Math.max(1, inLevel.length)) * 100}%` }} />
+              </div>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Button size="sm" disabled={counts.known + counts.learning === 0} onClick={() => practice(inLevel)}>
+                  <Shuffle size={16} weight="bold" />
+                  Practicar {levelName ?? 'todo'}
                 </Button>
-              )}
-            </div>
-          </section>
-        )}
+                {level && unseen.length > 0 && (
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    onClick={async () => {
+                      const n = await addTermsToDeck(
+                        lang.id,
+                        unseen.map((e) => e.id),
+                        new Date(),
+                        db,
+                        content.legacy,
+                      );
+                      toast.success(`${n} palabras agregadas a tu mazo`, {
+                        description:
+                          profile.nextDayNew === false
+                            ? 'Entran al repaso poco a poco, según tus palabras nuevas por día.'
+                            : 'Te saldrán en el repaso desde mañana.',
+                      });
+                    }}
+                  >
+                    <Plus size={16} weight="bold" />
+                    Agregar las {unseen.length} sin ver
+                  </Button>
+                )}
+              </div>
+            </section>
+          )}
 
-        <label className="relative mt-4 block">
-          <span className="sr-only">Buscar palabra</span>
-          <MagnifyingGlass size={20} className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-ink-3" />
-          <input
-            type="search"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            placeholder={lang.features.romanization === 'pinyin' ? 'Hanzi, pinyin o español' : 'Palabra o significado'}
-            autoCapitalize="off"
-            autoCorrect="off"
-            className="h-12 w-full rounded-[var(--radius-control)] bg-surface pr-4 pl-11 text-ink outline-none hairline placeholder:text-ink-3 focus:shadow-[inset_0_0_0_2px_var(--c-accent)]"
-          />
-        </label>
+          <label className="relative mt-4 block">
+            <span className="sr-only">Buscar palabra</span>
+            <MagnifyingGlass size={20} className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-ink-3" />
+            <input
+              type="search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder={lang.features.romanization === 'pinyin' ? 'Hanzi, pinyin o español' : 'Palabra o significado'}
+              autoCapitalize="off"
+              autoCorrect="off"
+              className="h-12 w-full rounded-[var(--radius-control)] bg-surface pr-4 pl-11 text-ink outline-none hairline placeholder:text-ink-3 focus:shadow-[inset_0_0_0_2px_var(--c-accent)]"
+            />
+          </label>
 
-        <div className="mt-3 flex items-center gap-2">
-          <Segmented
-            className="min-w-0 flex-1"
-            label="Estado"
-            value={status}
-            onChange={setStatus}
-            options={[
-              { value: 'all', label: 'Todas' },
-              { value: 'new', label: `Sin ver` },
-              { value: 'learning', label: `Aprendiendo` },
-              { value: 'known', label: `Sabidas` },
-              { value: 'hard', label: `Difíciles${counts.hard ? ` (${counts.hard})` : ''}` },
-            ]}
-          />
-        </div>
-        {lang.wordFilter && level !== MINE && (
-          <Segmented
-            className="mt-2"
-            label={lang.wordFilter.label}
-            value={group}
-            onChange={setGroup}
-            options={[{ value: '', label: `${lang.wordFilter.label}: todos` }, ...lang.wordFilter.options]}
-          />
-        )}
-        <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm font-medium text-ink-2">
-          <input
-            type="checkbox"
-            checked={hide}
-            onChange={(e) => setHide(e.target.checked)}
-            className="size-4 accent-[var(--c-accent)]"
-          />
-          Ocultar significados para ponerme a prueba
-        </label>
+          <div className="mt-3 flex items-center gap-2">
+            <Segmented
+              className="min-w-0 flex-1"
+              label="Estado"
+              value={status}
+              onChange={setStatus}
+              options={[
+                { value: 'all', label: 'Todas' },
+                { value: 'new', label: `Sin ver` },
+                { value: 'learning', label: `Aprendiendo` },
+                { value: 'known', label: `Sabidas` },
+                { value: 'hard', label: `Difíciles${counts.hard ? ` (${counts.hard})` : ''}` },
+              ]}
+            />
+          </div>
+          {lang.wordFilter && level !== MINE && (
+            <Segmented
+              className="mt-2"
+              label={lang.wordFilter.label}
+              value={group}
+              onChange={setGroup}
+              options={[{ value: '', label: `${lang.wordFilter.label}: todos` }, ...lang.wordFilter.options]}
+            />
+          )}
+          <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm font-medium text-ink-2">
+            <input
+              type="checkbox"
+              checked={hide}
+              onChange={(e) => setHide(e.target.checked)}
+              className="size-4 accent-[var(--c-accent)]"
+            />
+            Ocultar significados para ponerme a prueba
+          </label>
 
-        {list.length === 0 ? (
-          <EmptyState
-            icon={<BookBookmark size={26} weight="fill" />}
-            title={level === MINE && !q ? 'Aún no agregaste palabras' : 'Sin resultados'}
-            body={
-              level === MINE && !q
-                ? 'Guarda aquí palabras que encuentres en series, canciones o conversaciones.'
-                : 'Prueba con otra palabra o cambia el filtro.'
-            }
-            action={
-              level === MINE && !q ? (
-                <Button onClick={() => setAdding(true)}>
-                  <Plus size={16} weight="bold" /> Agregar palabra
-                </Button>
-              ) : undefined
-            }
-          />
-        ) : (
-          groups.map((g) => (
-            <section key={g.topic || 'lista'} className="mt-5 mb-2" aria-label={g.topic || 'Palabras'}>
-              {g.topic && (
-                <div className="mb-2 flex items-center justify-between gap-3">
-                  <h3 className="font-bold tracking-tight">
-                    {g.topic} <span className="font-medium text-ink-3 tabular-nums">· {g.items.length}</span>
-                  </h3>
-                  {g.items.some((e) => deck.has(e.id)) && (
-                    <button type="button" className="text-sm font-semibold text-accent" onClick={() => practice(g.items)}>
-                      Practicar
-                    </button>
-                  )}
-                </div>
-              )}
-              <ul className="card divide-y divide-line overflow-hidden">
-                {g.items.map((e) => {
-                  const card = deck.get(e.id);
-                  const st = wordStatus(card);
-                  const veiled = hide && !shown.has(e.id);
-                  return (
-                    <li key={e.id} className="flex items-center">
-                      <button
-                        type="button"
-                        onClick={() => setSelected(e)}
-                        className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-sunken active:bg-sunken"
-                      >
-                        <span className={cn('size-2.5 shrink-0 rounded-full', STATUS_DOT[st])} aria-label={STATUS_LABEL[st]} />
-                        <span className="min-w-0 flex-1">
-                          <span className="flex items-baseline gap-2">
-                            <WordLabel lang={lang} entry={e} />
-                            {e.reading && !veiled && <span className="truncate text-sm text-ink-3">{e.reading}</span>}
-                          </span>
-                          {!veiled && <span className="block truncate text-sm text-ink-2">{e.meaning.es}</span>}
-                        </span>
-                        {isHard(card) && (
-                          <span className="shrink-0 rounded-full bg-bad-soft px-2 py-0.5 text-xs font-semibold text-bad">
-                            difícil
-                          </span>
-                        )}
+          {list.length === 0 ? (
+            <EmptyState
+              icon={<BookBookmark size={26} weight="fill" />}
+              title={level === MINE && !q ? 'Aún no agregaste palabras' : 'Sin resultados'}
+              body={
+                level === MINE && !q
+                  ? 'Guarda aquí palabras que encuentres en series, canciones o conversaciones.'
+                  : 'Prueba con otra palabra o cambia el filtro.'
+              }
+              action={
+                level === MINE && !q ? (
+                  <Button onClick={() => setAdding(true)}>
+                    <Plus size={16} weight="bold" /> Agregar palabra
+                  </Button>
+                ) : undefined
+              }
+            />
+          ) : (
+            groups.map((g) => (
+              <section key={g.topic || 'lista'} className="mt-5 mb-2" aria-label={g.topic || 'Palabras'}>
+                {g.topic && (
+                  <div className="mb-2 flex items-center justify-between gap-3">
+                    <h3 className="font-bold tracking-tight">
+                      {g.topic} <span className="font-medium text-ink-3 tabular-nums">· {g.items.length}</span>
+                    </h3>
+                    {g.items.some((e) => deck.has(e.id)) && (
+                      <button type="button" className="text-sm font-semibold text-accent" onClick={() => practice(g.items)}>
+                        Practicar
                       </button>
-                      {veiled && (
+                    )}
+                  </div>
+                )}
+                <ul className="card divide-y divide-line overflow-hidden">
+                  {g.items.map((e) => {
+                    const card = deck.get(e.id);
+                    const st = wordStatus(card);
+                    const veiled = hide && !shown.has(e.id);
+                    return (
+                      <li key={e.id} className="flex items-center">
                         <button
                           type="button"
-                          className="mr-3 shrink-0 rounded-full bg-sunken px-3 py-1.5 text-sm font-semibold text-ink-2"
-                          onClick={() => setShown((s) => new Set(s).add(e.id))}
-                          aria-label={`Ver el significado de ${e.term}`}
+                          onClick={() => setSelected(e)}
+                          aria-current={desk && selected?.id === e.id ? 'true' : undefined}
+                          className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-sunken active:bg-sunken aria-[current=true]:bg-accent-soft"
                         >
-                          Ver
+                          <span className={cn('size-2.5 shrink-0 rounded-full', STATUS_DOT[st])} aria-label={STATUS_LABEL[st]} />
+                          <span className="min-w-0 flex-1">
+                            <span className="flex items-baseline gap-2">
+                              <WordLabel lang={lang} entry={e} />
+                              {e.reading && !veiled && <span className="truncate text-sm text-ink-3">{e.reading}</span>}
+                            </span>
+                            {!veiled && <span className="block truncate text-sm text-ink-2">{e.meaning.es}</span>}
+                          </span>
+                          {isHard(card) && (
+                            <span className="shrink-0 rounded-full bg-bad-soft px-2 py-0.5 text-xs font-semibold text-bad">
+                              difícil
+                            </span>
+                          )}
                         </button>
-                      )}
-                    </li>
-                  );
-                })}
-              </ul>
-            </section>
-          ))
+                        {veiled && (
+                          <button
+                            type="button"
+                            className="mr-3 shrink-0 rounded-full bg-sunken px-3 py-1.5 text-sm font-semibold text-ink-2"
+                            onClick={() => setShown((s) => new Set(s).add(e.id))}
+                            aria-label={`Ver el significado de ${e.term}`}
+                          >
+                            Ver
+                          </button>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            ))
+          )}
+          <div className="h-4" />
+        </div>
+        {desk && (
+          <aside aria-label="Ficha de palabra" className="card sticky top-6 mt-4 max-h-[calc(100dvh-3rem)] overflow-y-auto p-3">
+            {selected ? (
+              <>
+                <h2 className="px-3 pt-2 pb-3 text-lg font-bold tracking-tight">Ficha de palabra</h2>
+                <TermDetail
+                  entry={selected}
+                  lang={lang}
+                  card={deck.get(selected.id)}
+                  place={places.get(selected.id)}
+                  legacy={content.legacy}
+                  onDone={() => setSelected(null)}
+                  onOpen={(to) => {
+                    setSelected(null);
+                    navigate(to);
+                  }}
+                />
+              </>
+            ) : (
+              <p className="px-3 py-10 text-center text-sm text-ink-3">
+                Elige una palabra de la lista para ver su ficha, ejemplos y audio.
+              </p>
+            )}
+          </aside>
         )}
-        <div className="h-4" />
       </div>
 
-      <Sheet open={Boolean(selected)} onClose={() => setSelected(null)} title={selected ? 'Ficha de palabra' : ''}>
+      <Sheet open={!desk && Boolean(selected)} onClose={() => setSelected(null)} title={selected ? 'Ficha de palabra' : ''}>
         {selected && (
           <TermDetail
             entry={selected}

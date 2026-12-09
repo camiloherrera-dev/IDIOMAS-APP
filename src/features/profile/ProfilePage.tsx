@@ -14,6 +14,7 @@ import { addDays, dayKey, getStreak } from '@/core/gamification';
 import { forecast } from '@/core/srs';
 import { db } from '@/db';
 import { AccountCard } from '@/features/settings/AccountRow';
+import { useDesktop } from '@/hooks/useMediaQuery';
 import { Tx } from '@/i18n/Tx';
 import { Showcase } from './Showcase';
 import { useRank } from '@/hooks/useRank';
@@ -40,6 +41,7 @@ const LEVEL_BG = [
 ];
 
 export function ProfilePage() {
+  const desk = useDesktop();
   const { lang, profile, content } = useActiveLanguage();
   const rank = useRank(lang, content);
   const coverage = useCoverage(lang, content);
@@ -68,6 +70,51 @@ export function ProfilePage() {
 
   const accuracy = data.totals.answered ? Math.round((data.totals.correct / data.totals.answered) * 100) : null;
 
+  const account = <AccountCard />;
+  const rankCard = rank && <RankCard r={rank} maxRank={Math.min(lang.levels.length, 6)} />;
+  const stats = (
+    <dl className="grid grid-cols-2 gap-2.5">
+      <Stat
+        label="Racha"
+        value={`${data.streak.current} ${data.streak.current === 1 ? 'día' : 'días'}`}
+        detail={`Mejor: ${data.streak.best}`}
+      />
+      <Stat label="XP total" value={data.totals.xp.toLocaleString('es')} detail="Todos los idiomas" />
+      <Stat label="Palabras en el mazo" value={String(data.cards)} detail="Todos los idiomas" />
+      <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
+    </dl>
+  );
+  const showcase = <Showcase lang={lang} content={content} marks={data.marks} stats={data.stats} bestStreak={data.streak.best} />;
+  const cover = coverage && coverage.length > 0 && <CoverageCard rows={coverage} />;
+  const heatmap = <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />;
+  const forecastCard = <Forecast buckets={data.fc} />;
+  const links = (
+    <ul className="card mb-2 divide-y divide-line overflow-hidden">
+      <LinkRow to="/palabras" icon={BookBookmark} label="Vocabulario" />
+      <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
+      <li>
+        <button
+          type="button"
+          disabled={!content}
+          onClick={() => {
+            if (!content) return;
+            void buildTutorContext(lang, content, profile)
+              .then((text) => navigator.clipboard.writeText(text))
+              .then(() => toast.success('Contexto copiado', { description: 'Pégalo al empezar la sesión con tu tutor.' }))
+              .catch(() => toast.error('No se pudo copiar el contexto.'));
+          }}
+          className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors hover:bg-sunken active:bg-sunken"
+        >
+          <ChatsCircle size={22} weight="fill" className="text-accent" />
+          <span className="flex-1">
+            <span className="block font-semibold">Copiar contexto para el tutor</span>
+            <span className="block text-sm text-ink-3">Nivel, palabras en aprendizaje y puntos débiles, listo para pegar</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  );
+
   return (
     <div>
       <PageHeader
@@ -76,54 +123,33 @@ export function ProfilePage() {
         right={<LanguageSwitcher lang={lang} profile={profile} />}
       />
 
-      <div className="flex flex-col gap-4 px-5">
-        <div className="mt-3">
-          <AccountCard />
+      {desk ? (
+        <div className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] items-start gap-5 px-5 pt-3">
+          <div className="flex flex-col gap-5">
+            {rankCard}
+            {heatmap}
+            {showcase}
+          </div>
+          <div className="flex flex-col gap-5">
+            {account}
+            {stats}
+            {forecastCard}
+            {cover}
+            {links}
+          </div>
         </div>
-        {rank && <RankCard r={rank} maxRank={Math.min(lang.levels.length, 6)} />}
-        <dl className="grid grid-cols-2 gap-2.5">
-          <Stat
-            label="Racha"
-            value={`${data.streak.current} ${data.streak.current === 1 ? 'día' : 'días'}`}
-            detail={`Mejor: ${data.streak.best}`}
-          />
-          <Stat label="XP total" value={data.totals.xp.toLocaleString('es')} detail="Todos los idiomas" />
-          <Stat label="Palabras en el mazo" value={String(data.cards)} detail="Todos los idiomas" />
-          <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
-        </dl>
-
-        <Showcase lang={lang} content={content} marks={data.marks} stats={data.stats} bestStreak={data.streak.best} />
-        {coverage && coverage.length > 0 && <CoverageCard rows={coverage} />}
-        <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />
-        <Forecast buckets={data.fc} />
-
-        <ul className="card mb-2 divide-y divide-line overflow-hidden">
-          <LinkRow to="/palabras" icon={BookBookmark} label="Vocabulario" />
-          <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
-          <li>
-            <button
-              type="button"
-              disabled={!content}
-              onClick={() => {
-                if (!content) return;
-                void buildTutorContext(lang, content, profile)
-                  .then((text) => navigator.clipboard.writeText(text))
-                  .then(() => toast.success('Contexto copiado', { description: 'Pégalo al empezar la sesión con tu tutor.' }))
-                  .catch(() => toast.error('No se pudo copiar el contexto.'));
-              }}
-              className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors hover:bg-sunken active:bg-sunken"
-            >
-              <ChatsCircle size={22} weight="fill" className="text-accent" />
-              <span className="flex-1">
-                <span className="block font-semibold">Copiar contexto para el tutor</span>
-                <span className="block text-sm text-ink-3">
-                  Nivel, palabras en aprendizaje y puntos débiles, listo para pegar
-                </span>
-              </span>
-            </button>
-          </li>
-        </ul>
-      </div>
+      ) : (
+        <div className="flex flex-col gap-4 px-5">
+          <div className="mt-3">{account}</div>
+          {rankCard}
+          {stats}
+          {showcase}
+          {cover}
+          {heatmap}
+          {forecastCard}
+          {links}
+        </div>
+      )}
     </div>
   );
 }

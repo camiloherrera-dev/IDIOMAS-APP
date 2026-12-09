@@ -68,13 +68,14 @@ export function SettingsPage() {
 
   return (
     <div>
-      <header className="pt-safe flex items-center gap-1 px-3 pb-1">
+      <header className="pt-safe flex items-center gap-1 px-3 pb-1 lg:hidden">
         <IconButton label="Volver" onClick={() => navigate(-1)}>
           <ArrowLeft size={22} weight="bold" />
         </IconButton>
       </header>
-      <div className="flex flex-col gap-7 px-5 pb-6">
-        <h1 className="text-[2rem] leading-tight font-bold tracking-tight">Ajustes</h1>
+      {/* en escritorio los grupos se reparten en dos columnas */}
+      <div className="flex flex-col gap-7 px-5 pb-6 lg:block lg:columns-2 lg:gap-x-6 lg:[&>section]:mb-7 lg:[&>section]:break-inside-avoid">
+        <h1 className="text-[2rem] leading-tight font-bold tracking-tight lg:mb-6 lg:pt-3 lg:[column-span:all]">Ajustes</h1>
 
         <Group title="Tú">
           <label className="flex flex-col gap-1.5 px-4 py-3.5">

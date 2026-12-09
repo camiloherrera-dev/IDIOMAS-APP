@@ -14,6 +14,18 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '@/db';
 import { Tx } from '@/i18n/Tx';
 import { ContentError } from '../ContentError';
+import { useDesktop } from '@/hooks/useMediaQuery';
+import type { Icon } from '@phosphor-icons/react';
+
+/** icono y nombre de cada tipo de lección (vista de escritorio) */
+const KIND_ICON: Partial<Record<string, Icon>> = { grammar: PuzzlePiece, listening: Ear, reading: BookOpenText, review: Repeat };
+const KIND_LABEL: Partial<Record<string, string>> = {
+  vocab: 'Vocabulario',
+  grammar: 'Gramática',
+  listening: 'Escucha',
+  reading: 'Lectura',
+  review: 'Repaso',
+};
 
 /** desplazamiento horizontal de cada nodo para que la ruta serpentee */
 const OFFSETS = [0, 44, 64, 44, 0, -44, -64, -44];
@@ -23,7 +35,8 @@ export function PathPage() {
   const state = useStudyState(lang?.id, profile);
   const navigate = useNavigate();
   const reduce = useReducedMotion();
-  const currentRef = useRef<HTMLDivElement>(null);
+  const currentRef = useRef<HTMLDivElement & HTMLLIElement>(null);
+  const desk = useDesktop();
   const ready = Boolean(content && state);
   const [picked, setPicked] = useState<string | null>(null);
   const bosses = useLiveQuery(
@@ -53,7 +66,7 @@ export function PathPage() {
       <PageHeader title="Ruta" right={<LanguageSwitcher lang={lang} profile={profile} />} />
 
       {levels.length > 1 && (
-        <div className="px-5 pt-1">
+        <div className="px-5 pt-1 lg:max-w-xl">
           <Segmented
             label="Nivel"
             value={level}
@@ -81,8 +94,12 @@ export function PathPage() {
           const doneCount = refs.filter((r) => state.completed.has(r.lesson.id)).length;
           const guide = unit.lessons.find((l) => l.intro && guideIds.has(l.intro))?.intro;
           return (
-            <section key={unit.id} aria-labelledby={`unit-${unit.id}`}>
-              <div className="rounded-[var(--radius-card)] bg-accent-soft px-5 py-4">
+            <section
+              key={unit.id}
+              aria-labelledby={`unit-${unit.id}`}
+              className="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-6"
+            >
+              <div className="rounded-[var(--radius-card)] bg-accent-soft px-5 py-4 lg:sticky lg:top-6">
                 <div className="flex items-baseline justify-between gap-3">
                   <h2 id={`unit-${unit.id}`} className="text-lg leading-snug font-bold tracking-tight">
                     {unit.title}
@@ -114,73 +131,119 @@ export function PathPage() {
                 </div>
               </div>
 
-              <ol className="mt-6 flex flex-col items-center gap-7">
-                {refs.map((ref) => {
-                  const done = state.completed.has(ref.lesson.id);
-                  const unlocked = isUnlocked(ref, all, state.completed);
-                  const current = ref.lesson.id === currentId;
-                  const offset = OFFSETS[ref.order % OFFSETS.length];
-                  return (
-                    <li
-                      key={ref.lesson.id}
-                      style={{ transform: `translateX(${offset}px)` }}
-                      className="flex flex-col items-center"
-                    >
-                      <div ref={current ? currentRef : undefined} className="relative">
-                        {current && !reduce && (
-                          <motion.span
-                            aria-hidden
-                            className="absolute -inset-2 rounded-full border-2 border-accent"
-                            animate={{ opacity: [0.55, 0.15, 0.55] }}
-                            transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
-                          />
-                        )}
+              {desk ? (
+                <ol className="grid grid-cols-2 gap-2 xl:grid-cols-3">
+                  {refs.map((ref) => {
+                    const done = state.completed.has(ref.lesson.id);
+                    const unlocked = isUnlocked(ref, all, state.completed);
+                    const current = ref.lesson.id === currentId;
+                    const KindIcon = done ? Check : !unlocked ? LockSimple : (KIND_ICON[ref.lesson.kind] ?? Star);
+                    return (
+                      <li key={ref.lesson.id} ref={current ? currentRef : undefined}>
                         <button
                           type="button"
                           disabled={!unlocked}
                           onClick={() => navigate(`/leccion/${ref.lesson.id}`)}
                           aria-label={`${ref.lesson.title}${done ? ', completada' : unlocked ? '' : ', bloqueada'}`}
                           className={cn(
-                            'pressable relative flex size-[4.5rem] items-center justify-center rounded-full',
-                            done && 'bg-accent text-accent-ink shadow-[0_5px_0_color-mix(in_oklab,var(--c-accent)_70%,black)]',
-                            current &&
-                              !done &&
-                              'bg-accent text-accent-ink shadow-[0_5px_0_color-mix(in_oklab,var(--c-accent)_70%,black)]',
-                            !unlocked && 'bg-sunken text-ink-3 shadow-[0_5px_0_var(--c-line)]',
-                            unlocked && !done && !current && 'bg-surface text-accent shadow-[0_5px_0_var(--c-line)] hairline',
+                            'flex h-full w-full items-center gap-3 rounded-[0.9rem] px-3 py-2.5 text-left transition-colors',
+                            current ? 'bg-surface shadow-[inset_0_0_0_2px_var(--c-accent)]' : 'bg-surface hairline',
+                            unlocked ? 'hover:bg-sunken' : 'cursor-not-allowed opacity-60',
                           )}
                         >
-                          {done ? (
-                            <Check size={30} weight="bold" />
-                          ) : unlocked ? (
-                            ref.lesson.kind === 'grammar' ? (
-                              <PuzzlePiece size={30} weight="fill" />
-                            ) : ref.lesson.kind === 'listening' ? (
-                              <Ear size={30} weight="fill" />
-                            ) : ref.lesson.kind === 'reading' ? (
-                              <BookOpenText size={30} weight="fill" />
-                            ) : ref.lesson.kind === 'review' ? (
-                              <Repeat size={30} weight="bold" />
-                            ) : (
-                              <Star size={30} weight="fill" />
-                            )
-                          ) : (
-                            <LockSimple size={26} weight="fill" />
-                          )}
+                          <span
+                            className={cn(
+                              'flex size-9 shrink-0 items-center justify-center rounded-full',
+                              done || current
+                                ? 'bg-accent text-accent-ink'
+                                : unlocked
+                                  ? 'bg-accent-soft text-accent'
+                                  : 'bg-sunken text-ink-3',
+                            )}
+                          >
+                            <KindIcon size={18} weight={done ? 'bold' : 'fill'} />
+                          </span>
+                          <span className="min-w-0 flex-1">
+                            <span className="line-clamp-2 block text-sm leading-snug font-semibold">{ref.lesson.title}</span>
+                            <span className="block text-xs text-ink-3">
+                              {KIND_LABEL[ref.lesson.kind] ?? 'Lección'}
+                              {current && !done && ' · siguiente'}
+                            </span>
+                          </span>
                         </button>
-                      </div>
-                      <p
-                        className={cn(
-                          'mt-3 max-w-[11rem] text-center text-sm leading-snug font-semibold',
-                          unlocked ? 'text-ink' : 'text-ink-3',
-                        )}
+                      </li>
+                    );
+                  })}
+                </ol>
+              ) : (
+                <ol className="mt-6 flex flex-col items-center gap-7">
+                  {refs.map((ref) => {
+                    const done = state.completed.has(ref.lesson.id);
+                    const unlocked = isUnlocked(ref, all, state.completed);
+                    const current = ref.lesson.id === currentId;
+                    const offset = OFFSETS[ref.order % OFFSETS.length];
+                    return (
+                      <li
+                        key={ref.lesson.id}
+                        style={{ transform: `translateX(${offset}px)` }}
+                        className="flex flex-col items-center"
                       >
-                        {ref.lesson.title}
-                      </p>
-                    </li>
-                  );
-                })}
-              </ol>
+                        <div ref={current ? currentRef : undefined} className="relative">
+                          {current && !reduce && (
+                            <motion.span
+                              aria-hidden
+                              className="absolute -inset-2 rounded-full border-2 border-accent"
+                              animate={{ opacity: [0.55, 0.15, 0.55] }}
+                              transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
+                            />
+                          )}
+                          <button
+                            type="button"
+                            disabled={!unlocked}
+                            onClick={() => navigate(`/leccion/${ref.lesson.id}`)}
+                            aria-label={`${ref.lesson.title}${done ? ', completada' : unlocked ? '' : ', bloqueada'}`}
+                            className={cn(
+                              'pressable relative flex size-[4.5rem] items-center justify-center rounded-full',
+                              done && 'bg-accent text-accent-ink shadow-[0_5px_0_color-mix(in_oklab,var(--c-accent)_70%,black)]',
+                              current &&
+                                !done &&
+                                'bg-accent text-accent-ink shadow-[0_5px_0_color-mix(in_oklab,var(--c-accent)_70%,black)]',
+                              !unlocked && 'bg-sunken text-ink-3 shadow-[0_5px_0_var(--c-line)]',
+                              unlocked && !done && !current && 'bg-surface text-accent shadow-[0_5px_0_var(--c-line)] hairline',
+                            )}
+                          >
+                            {done ? (
+                              <Check size={30} weight="bold" />
+                            ) : unlocked ? (
+                              ref.lesson.kind === 'grammar' ? (
+                                <PuzzlePiece size={30} weight="fill" />
+                              ) : ref.lesson.kind === 'listening' ? (
+                                <Ear size={30} weight="fill" />
+                              ) : ref.lesson.kind === 'reading' ? (
+                                <BookOpenText size={30} weight="fill" />
+                              ) : ref.lesson.kind === 'review' ? (
+                                <Repeat size={30} weight="bold" />
+                              ) : (
+                                <Star size={30} weight="fill" />
+                              )
+                            ) : (
+                              <LockSimple size={26} weight="fill" />
+                            )}
+                          </button>
+                        </div>
+                        <p
+                          className={cn(
+                            'mt-3 max-w-[11rem] text-center text-sm leading-snug font-semibold',
+                            unlocked ? 'text-ink' : 'text-ink-3',
+                          )}
+                        >
+                          {ref.lesson.title}
+                        </p>
+                      </li>
+                    );
+                  })}
+                </ol>
+              )}
             </section>
           );
         })}
