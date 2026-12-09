@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Genera el audio pregrabado del chino (MeloTTS, voz A) para los niveles HSK pedidos.
+"""Genera el audio pregrabado del chino (Kokoro v1.1-zh, voces variadas) para los niveles HSK pedidos.
 
 Uso:  python3 -I scripts/audio/gen_zh.py MODELO_DIR 2 [3 4 ...]
-  MODELO_DIR: carpeta que contiene vits-melo-tts-zh_en/ (modelo de sherpa-onnx, licencia MIT)
+  MODELO_DIR: carpeta que contiene kokoro-multi-lang-v1_1/ (modelo de sherpa-onnx, licencia Apache-2.0)
 Salida: public/audio/zh/<id>.mp3 y public/audio/zh/manifest.json  { "texto": "id", "texto|p0.85": "id" }
 Es reanudable: salta los MP3 que ya existen. El id es sha1(clave)[:10].
-Las voces graves/agudas de los diálogos (pitch ≠ 1) se hacen cambiando el tono con ffmpeg.
+Voces: cada texto usa siempre la misma (según su hash), así una palabra suena igual cada vez pero
+el conjunto varía. En los diálogos, el hablante F (|p1.15) usa una voz femenina y el M (|p0.85) una masculina.
 """
 import glob, hashlib, json, os, re, subprocess, sys, tempfile
+import numpy as np
 import sherpa_onnx, soundfile as sf
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -15,6 +17,8 @@ CONTENT = os.path.join(ROOT, 'src/languages/zh/content')
 OUT = os.path.join(ROOT, 'public/audio/zh')
 HAN, LAT = re.compile(r'[一-鿿]'), re.compile(r'[A-Za-zÀ-ÿ]')
 PITCH = {'F': 1.15, 'M': 0.85}
+FEM, MAS = [15, 25, 40], [60, 75, 90]  # ids de voz de Kokoro elegidas a oído
+LEAD, TAIL = 0.4, 0.5  # segundos de silencio antes y después: que no se corte el inicio
 BASE_SPEED = 0.9  # el reproductor usa rate/0.9 como velocidad de reproducción
 
 
@@ -47,7 +51,16 @@ def keys_for(level):
     return texts, variants
 
 
-def kid(key): return hashlib.sha1(key.encode('utf-8')).hexdigest()[:10]
+def kid(key):
+    # 'k1:' cambia los nombres respecto a la voz anterior: así los celulares no reusan audios viejos de la caché
+    return hashlib.sha1(('k1:' + key).encode('utf-8')).hexdigest()[:10]
+
+
+def voice_for(key):
+    text, _, p = key.partition('|p')
+    h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
+    pool = FEM if p == str(PITCH['F']) else MAS if p == str(PITCH['M']) else FEM + MAS
+    return pool[h % len(pool)]
 
 
 def main():
@@ -55,12 +68,14 @@ def main():
     keys = set()
     for lv in levels:
         t, v = keys_for(lv); keys |= t | v
-    d = f'{model}/vits-melo-tts-zh_en'
+    d = f'{model}/kokoro-multi-lang-v1_1'
     tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(
         model=sherpa_onnx.OfflineTtsModelConfig(
-            vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=f'{d}/model.onnx', lexicon=f'{d}/lexicon.txt', tokens=f'{d}/tokens.txt', dict_dir=f'{d}/dict'),
+            kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=f'{d}/model.onnx', voices=f'{d}/voices.bin', tokens=f'{d}/tokens.txt',
+                                                           data_dir=f'{d}/espeak-ng-data', dict_dir=f'{d}/dict',
+                                                           lexicon=f'{d}/lexicon-us-en.txt,{d}/lexicon-zh.txt'),
             num_threads=2),
-        rule_fsts=f'{d}/date.fst,{d}/number.fst'))
+        rule_fsts=f'{d}/date-zh.fst,{d}/number-zh.fst'))
     os.makedirs(OUT, exist_ok=True)
     mpath = f'{OUT}/manifest.json'
     manifest = {}
@@ -71,15 +86,12 @@ def main():
         mp3 = f'{OUT}/{kid(key)}.mp3'
         manifest[key] = kid(key)
         if os.path.exists(mp3): continue
-        a = tts.generate(text, sid=0, speed=BASE_SPEED)
+        a = tts.generate(text, sid=voice_for(key), speed=BASE_SPEED)
+        sr = a.sample_rate
+        pcm = np.concatenate([np.zeros(int(LEAD * sr), np.float32), np.array(a.samples, np.float32), np.zeros(int(TAIL * sr), np.float32)])
         with tempfile.TemporaryDirectory() as tmp:
-            w = f'{tmp}/a.wav'; sf.write(w, a.samples, a.sample_rate)
-            # 0,12 s de silencio delante y 0,25 s detrás: que no se corten las palabras sueltas
-            flt = ['adelay=120|120', 'apad=pad_dur=0.25']
-            if p:
-                r = float(p)
-                flt = [f'asetrate={a.sample_rate}*{r}', f'aresample={a.sample_rate}', f'atempo={1/r:.4f}'] + flt
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-af', ','.join(flt), '-ac', '1', '-b:a', '32k', mp3], check=True)
+            w = f'{tmp}/a.wav'; sf.write(w, pcm, sr)
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-ac', '1', '-b:a', '32k', mp3], check=True)
         if i % 50 == 0:
             json.dump(manifest, open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
             print(f'{i}/{len(todo)}', flush=True)
