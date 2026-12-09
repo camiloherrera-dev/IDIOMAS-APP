@@ -20,29 +20,39 @@ export function PracticePage() {
   const [summary, setSummary] = useState<SessionSummary | null>(null);
   const [round, setRound] = useState(0);
 
+  // ojo: sin idioma devuelve undefined (no []), para no armar la práctica con un mazo vacío
+  // antes de que lleguen las tarjetas
   const cards = useLiveQuery(
-    () =>
+    async () =>
       lang
-        ? db.cards
-            .where('langId')
-            .equals(lang.id)
-            .filter((c) => c.kind !== 'hand')
-            .toArray()
-        : [],
+        ? {
+            langId: lang.id,
+            rows: await db.cards
+              .where('langId')
+              .equals(lang.id)
+              .filter((c) => c.kind !== 'hand')
+              .toArray(),
+          }
+        : undefined,
     [lang?.id],
   );
 
   useEffect(() => {
-    if (!lang || !content || !cards || items) return;
+    if (!lang || !content || !cards || cards.langId !== lang.id || items) return;
     const terms = termMap(content);
-    // prioriza lo más reciente y lo más difícil
-    const ranked = [...cards].sort(
+    // palabras ya vistas primero, de la más difícil a la más reciente; luego las nuevas.
+    // Una palabra tiene varias tarjetas (reconocer, escuchar, escribir): se cuenta una sola vez.
+    const ranked = [...cards.rows].sort(
       (a, b) =>
-        (b.state === State.New ? 1 : 0) - (a.state === State.New ? 1 : 0) ||
+        (a.state === State.New ? 1 : 0) - (b.state === State.New ? 1 : 0) ||
         b.difficulty - a.difficulty ||
         b.createdAt - a.createdAt,
     );
-    const learned = ranked.slice(0, 30).flatMap((c) => terms.get(c.termId) ?? []);
+    const seen = new Set<string>();
+    const learned = ranked
+      .flatMap((c) => terms.get(c.termId) ?? [])
+      .filter((t) => !seen.has(t.id) && seen.add(t.id))
+      .slice(0, 30);
     setItems(buildPracticeSession(learned, lang, 10));
   }, [lang, content, cards, items, round]);
 

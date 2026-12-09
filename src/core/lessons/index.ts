@@ -449,7 +449,9 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
  * Práctica generada a partir de palabras ya aprendidas: mezcla reconocer,
  * escuchar, escribir y emparejar.
  */
-export function buildPracticeSession(learned: Term[], lang: LanguagePack, count = 10, rand: Rand = Math.random): SessionItem[] {
+export function buildPracticeSession(terms: Term[], lang: LanguagePack, count = 10, rand: Rand = Math.random): SessionItem[] {
+  // sin repetidas: una palabra repetida haría opciones o parejas idénticas
+  const learned = [...new Map(terms.map((t) => [t.id, t])).values()];
   if (learned.length < 4) return [];
   const pool = shuffleArray(learned, rand);
   const items: SessionItem[] = [];
