@@ -190,7 +190,7 @@ export function TodayPage() {
               <p className="mt-1 text-xs text-ink-3 tabular-nums">
                 {rank ? (
                   <Link to="/perfil" className="font-semibold text-accent">
-                    {rank.title.es}
+                    {rank.title.en}
                   </Link>
                 ) : (
                   <>
@@ -227,7 +227,7 @@ export function TodayPage() {
               <span className="min-w-0 flex-1">
                 <span className="block font-semibold">Prueba de ascenso disponible</span>
                 <span className="block text-sm text-ink-3">
-                  Terminaste {rank.nextLevel?.name}: apruébala con 70 % y asciendes a {rank.nextRank.es} {rank.nextRank.zh}.
+                  Terminaste {rank.nextLevel?.name}: apruébala con 70 % y asciendes a {rank.nextRank.en} {rank.nextRank.zh}.
                 </span>
               </span>
               <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />

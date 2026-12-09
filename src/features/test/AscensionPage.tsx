@@ -46,14 +46,14 @@ export function AscensionPage() {
         </motion.div>
         <motion.div initial={reduce ? false : { y: 16, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.35 }}>
           <p className="mt-8 text-sm font-semibold tracking-[0.2em] text-accent uppercase">Ascenso</p>
-          <h1 className="mt-2 text-4xl font-bold tracking-tight">{r.es}</h1>
+          <h1 className="mt-2 text-4xl font-bold tracking-tight">{r.en}</h1>
           <p className="mt-1 text-2xl font-han" lang="zh-CN">
             {r.zh}
           </p>
           <p className="text-ink-3">{r.py}</p>
           <p className="mx-auto mt-6 max-w-[32ch] text-ink-2">
             Aprobaste la prueba de {rank.nextLevel?.name ?? 'nivel'} con {Math.round(result.score * 100)} %. Empiezas como{' '}
-            <strong>{t.es}</strong>: tu clase vuelve a Bestia y sube con el XP que ganes en este rango.
+            <strong>{t.en}</strong>: tu clase vuelve a Beast y sube con el XP que ganes en este rango.
           </p>
         </motion.div>
         <Button size="lg" className="mt-8 w-full" onClick={() => navigate('/perfil', { replace: true })}>
@@ -96,7 +96,7 @@ export function AscensionPage() {
       <div className="pt-safe">
         <EmptyState
           icon={<LockSimple size={28} weight="fill" />}
-          title={`Prueba de ascenso a ${rank.nextRank.es}`}
+          title={`Prueba de ascenso a ${rank.nextRank.en}`}
           body={`Se abre cuando termines todas las lecciones de ${rank.nextLevel.name}: llevas ${rank.lessons.done} de ${rank.lessons.total}.`}
           action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
         />
@@ -112,8 +112,8 @@ export function AscensionPage() {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={<Sparkle size={28} weight="fill" />}
-          title={`Prueba de ascenso: ${rank.nextRank.es} ${rank.nextRank.zh}`}
-          body={`La prueba de ${rank.nextLevel.name}: ${items.filter((i) => i.kind === 'exercise').length} preguntas de escucha, lectura y escritura. Con ${Math.round(ASCENT_SCORE * 100)} % o más al primer intento asciendes a ${rank.nextRank.es}. No marca lecciones ni cambia tu mazo.`}
+          title={`Prueba de ascenso: ${rank.nextRank.en} ${rank.nextRank.zh}`}
+          body={`La prueba de ${rank.nextLevel.name}: ${items.filter((i) => i.kind === 'exercise').length} preguntas de escucha, lectura y escritura. Con ${Math.round(ASCENT_SCORE * 100)} % o más al primer intento asciendes a ${rank.nextRank.en}. No marca lecciones ni cambia tu mazo.`}
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => setStarted(true)}>

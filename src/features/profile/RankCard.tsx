@@ -19,7 +19,7 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
         <div className="min-w-0">
           <p className="text-xs font-semibold tracking-[0.15em] text-accent uppercase">Rango {r.rank}</p>
           <h2 id="rango-h" className="text-2xl leading-tight font-bold tracking-tight">
-            {r.title.es}
+            {r.title.en}
           </h2>
           <p className="text-ink-2">
             <span lang="zh-CN" className="font-han">
@@ -32,23 +32,23 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
 
       <div className="mt-4">
         <div className="flex items-baseline justify-between text-sm">
-          <span className="font-semibold">Clase: {r.cls.es}</span>
+          <span className="font-semibold">Clase: {r.cls.en}</span>
           <span className="text-ink-3 tabular-nums">
-            {r.next ? `${r.toNext.toLocaleString('es')} XP para ${r.next.es}` : 'Clase máxima'}
+            {r.next ? `${r.toNext.toLocaleString('es')} XP para ${r.next.en}` : 'Clase máxima'}
           </span>
         </div>
         <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-sunken" aria-hidden>
           <div className="h-full rounded-full bg-accent" style={{ width: `${r.progress * 100}%` }} />
         </div>
         <p className="mt-1 text-xs text-ink-3 tabular-nums">
-          {r.xp.toLocaleString('es')} XP en este rango · la clase vuelve a Bestia al ascender
+          {r.xp.toLocaleString('es')} XP en este rango · la clase vuelve a Beast al ascender
         </p>
       </div>
 
       {r.nextRank && r.nextLevel ? (
         <div className="mt-4 rounded-[var(--radius-control)] bg-sunken p-3.5">
           <p className="text-sm font-semibold">
-            Siguiente rango: {r.nextRank.es}{' '}
+            Siguiente rango: {r.nextRank.en}{' '}
             <span lang="zh-CN" className="font-han font-normal text-ink-2">
               {r.nextRank.zh}
             </span>
@@ -82,7 +82,7 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
         <ol className="mt-2 grid gap-1">
           {RANKS.map((x, i) => (
             <li
-              key={x.es}
+              key={x.en}
               className={cn(
                 'flex items-center gap-2.5 rounded-[0.6rem] px-2.5 py-1.5 text-sm',
                 i === r.rank ? 'bg-accent-soft font-semibold' : i > maxRank ? 'text-ink-3' : '',
@@ -93,7 +93,7 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
               ) : (
                 <Crown size={14} weight={i <= r.rank ? 'fill' : 'regular'} className="text-accent" />
               )}
-              <span className="flex-1">{x.es}</span>
+              <span className="flex-1">{x.en}</span>
               <span lang="zh-CN" className="font-han">
                 {x.zh}
               </span>
@@ -105,14 +105,14 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
         <ul className="mt-1 flex flex-wrap gap-1.5">
           {CLASSES.map((c, i) => (
             <li
-              key={c.es}
+              key={c.en}
               className={cn(
                 'rounded-full px-2.5 py-1 text-xs',
                 i <= r.index ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-3',
               )}
               title={`${c.zh} ${c.py} · desde ${c.min.toLocaleString('es')} XP`}
             >
-              {c.es} <span lang="zh-CN">{c.zh}</span>
+              {c.en} <span lang="zh-CN">{c.zh}</span>
             </li>
           ))}
         </ul>
@@ -120,7 +120,7 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
           <p className="mt-3 text-xs text-ink-3">
             Ascensos:{' '}
             {r.history
-              .map((h) => `${RANKS[h.n].es} (${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short' })})`)
+              .map((h) => `${RANKS[h.n].en} (${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short' })})`)
               .join(' · ')}
           </p>
         )}

@@ -164,8 +164,8 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: 'level-done', title: 'Nivel terminado', description: 'Completa todas las lecciones de un nivel.' },
   { id: 'boss-1', title: 'Primer jefe', description: 'Vence a un jefe de unidad sin errores.' },
   { id: 'boss-10', title: 'Cazajefes', description: 'Gana 10 medallas de unidad.' },
-  { id: 'rank-1', title: 'Despertar', description: 'Asciende a Despertado con tu primera prueba de ascenso.' },
-  { id: 'rank-4', title: 'Supremo', description: 'Asciende al rango Supremo.' },
+  { id: 'rank-1', title: 'Despertar', description: 'Asciende a Awakened con tu primera prueba de ascenso.' },
+  { id: 'rank-4', title: 'Supremo', description: 'Asciende al rango Supreme.' },
   { id: 'sim-pass', title: 'Aprobado', description: 'Saca nota de aprobado en un simulacro (60 % o más).' },
 ];
 
