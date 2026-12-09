@@ -31,5 +31,5 @@ missing = [k for k, v in manifest.items() if not os.path.exists(f'{OUT}/{v}.mp3'
 if missing:
     sys.exit(f'faltan {len(missing)} MP3 del manifest, p. ej. {missing[:3]}')
 json.dump(dict(sorted(manifest.items())), open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-json.dump(sorted(failed), open(FAILED, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+open(FAILED, 'w', encoding='utf-8').write(json.dumps(sorted(failed), ensure_ascii=False, indent=2) + '\n')  # formato que acepta prettier
 print(f'{len(parts)} partes, {copied} MP3 copiados, {len(manifest)} en el manifest, {len(failed)} fallos')
