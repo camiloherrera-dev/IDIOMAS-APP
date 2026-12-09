@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { IGNORED_ERRORS, onboard } from './helpers';
 
-for (const lesson of ['zh-h2-u01-l1', 'zh-h3-u01-l1']) {
+for (const lesson of ['zh-h2-u01-l1', 'zh-h3-u01-l1', 'zh-h4-u01-l1']) {
   test(`el chino suena con el audio pregrabado (MP3) al tocar escuchar: ${lesson}`, async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(e.message));
