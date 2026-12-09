@@ -85,7 +85,7 @@ export function App() {
   const { profile, lang } = useActiveLanguage();
   const accountStatus = useAccount((s) => s.status);
   const location = useLocation();
-  useApplyTheme(profile?.theme, lang);
+  useApplyTheme(profile?.theme, lang, profile ? (profile.palette ?? 'auto') : undefined);
 
   return (
     <MotionConfig reducedMotion="user">

@@ -18,6 +18,7 @@ import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
 import { getLanguage, languages } from '@/languages';
 import { AccountRow } from './AccountRow';
+import { PalettePicker } from './PalettePicker';
 import { SyncSection } from './SyncSection';
 
 const VOICE_SAMPLES: Record<string, string> = {
@@ -97,6 +98,7 @@ export function SettingsPage() {
               ]}
             />
           </div>
+          <PalettePicker value={profile.palette} lang={lang} />
         </Group>
 
         <Group title="Estudio">

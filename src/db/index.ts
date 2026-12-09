@@ -14,6 +14,8 @@ export interface Profile {
   nextDayNew?: boolean;
   reviewCap: number;
   theme: ThemePref;
+  /** paleta de colores (src/core/palettes.ts); 'auto' = acento del idioma activo */
+  palette?: string;
   voiceRate: number;
   sounds: boolean;
   /** ocultar pinyin/lectura en tarjetas a medida que se avanza */
@@ -224,6 +226,7 @@ export const DEFAULT_PROFILE: Profile = {
   nextDayNew: true,
   reviewCap: 50,
   theme: 'system',
+  palette: 'auto',
   voiceRate: 0.9,
   sounds: true,
   hideReading: false,

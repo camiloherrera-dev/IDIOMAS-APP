@@ -26,7 +26,8 @@ export function ProgressRing({
           cy={size / 2}
           r={r}
           fill="none"
-          stroke="var(--c-accent)"
+          // meta cumplida: el anillo toma el color secundario de la paleta (oro, coral...)
+          stroke={pct >= 1 ? 'var(--c-secondary)' : 'var(--c-accent)'}
           strokeWidth={stroke}
           strokeLinecap="round"
           strokeDasharray={c}
