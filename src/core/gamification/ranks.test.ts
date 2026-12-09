@@ -1,13 +1,25 @@
 import { describe, expect, it } from 'vitest';
-import { CLASSES, RANKS, classOf, title } from './ranks';
+import { CLASSES, RANKS, classOf, classThresholds, levelBase, title } from './ranks';
 
 describe('rangos y clases', () => {
-  it('la clase sube con el XP del rango', () => {
-    expect(classOf(0).cls.en).toBe('Beast');
-    expect(classOf(1_499).cls.en).toBe('Beast');
-    expect(classOf(12_000).cls.en).toBe('Devil');
-    expect(classOf(6_000)).toMatchObject({ toNext: 6_000 });
-    expect(classOf(1_000_000)).toMatchObject({ cls: { en: 'Titan' }, progress: 1, toNext: 0 });
+  it('los umbrales escalan con la base del nivel', () => {
+    const t = classThresholds(10_000);
+    expect(t).toEqual([0, 800, 2_200, 4_200, 6_500, 9_000, 12_500]);
+    expect(classOf(0, t).cls.en).toBe('Beast');
+    expect(classOf(4_200, t).cls.en).toBe('Devil');
+    expect(classOf(5_000, t)).toMatchObject({ toNext: 1_500 });
+    expect(classOf(1_000_000, t)).toMatchObject({ cls: { en: 'Titan' }, progress: 1, toNext: 0 });
+  });
+
+  it('solo con lecciones se llega a Terror; Titan pide extra', () => {
+    // HSK 3 del curso: 136 lecciones, 2448 ejercicios
+    const base = levelBase(136, 2448);
+    const t = classThresholds(base);
+    const lessonsOnly = 2448 * 11 + 136 * 25; // todo perfecto, sin repaso
+    expect(classOf(lessonsOnly, t).cls.en).toBe('Tyrant');
+    expect(classOf(base, t).cls.en).toBe('Terror');
+    expect(classOf(base * 1.2, t).cls.en).toBe('Terror');
+    expect(classOf(base * 1.26, t).cls.en).toBe('Titan');
   });
 
   it('el título junta rango y clase', () => {

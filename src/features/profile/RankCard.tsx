@@ -101,7 +101,7 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
             </li>
           ))}
         </ol>
-        <p className="mt-3 text-xs font-semibold text-ink-2">Clases (por XP dentro del rango)</p>
+        <p className="mt-3 text-xs font-semibold text-ink-2">Clases en este rango (XP desde el último ascenso)</p>
         <ul className="mt-1 flex flex-wrap gap-1.5">
           {CLASSES.map((c, i) => (
             <li
@@ -110,9 +110,15 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
                 'rounded-full px-2.5 py-1 text-xs',
                 i <= r.index ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-3',
               )}
-              title={`${c.zh} ${c.py} · desde ${c.min.toLocaleString('es')} XP`}
+              title={`${c.zh} ${c.py} · desde ${r.thresholds[i].toLocaleString('es')} XP`}
             >
               {c.en} <span lang="zh-CN">{c.zh}</span>
+              {i > 0 && (
+                <span className="opacity-70">
+                  {' '}
+                  · {(r.thresholds[i] / 1000).toLocaleString('es', { maximumFractionDigits: 1 })}k
+                </span>
+              )}
             </li>
           ))}
         </ul>

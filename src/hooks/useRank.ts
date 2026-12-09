@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { dayKey } from '@/core/gamification';
-import { RANKS, classOf, rankMarkId, title } from '@/core/gamification/ranks';
-import { flattenLessons } from '@/core/lessons';
+import { RANKS, classOf, classThresholds, levelBase, rankMarkId, title } from '@/core/gamification/ranks';
+import { flattenLessons, levelSize } from '@/core/lessons';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import { db } from '@/db';
 
@@ -20,7 +20,10 @@ export function useRank(lang: LanguagePack | undefined, content: LanguageContent
     const since = rank > 0 ? marks.find((m) => m.id === rankMarkId(lang.id, rank))!.unlockedAt : 0;
     const sinceDay = since ? dayKey(new Date(since)) : '';
     const xp = stats.filter((s) => s.date >= sinceDay).reduce((a, s) => a + s.xp, 0);
-    const c = classOf(xp);
+    // los umbrales de clase salen del nivel que estudias en este rango
+    const studying = lang.levels[Math.min(rank, lang.levels.length - 1)];
+    const size = levelSize(content, studying.id, lang);
+    const c = classOf(xp, classThresholds(levelBase(size.lessons, size.exercises)));
 
     // el siguiente ascenso: terminar las lecciones del nivel y aprobar su prueba
     const nextLevel = rank < max ? lang.levels[rank] : undefined;

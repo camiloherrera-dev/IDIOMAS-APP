@@ -664,3 +664,27 @@ export function buildBossSession(
   });
   return shuffleArray([...drills, ...fromSentences], rand);
 }
+
+const sizeCache = new WeakMap<LanguageContent, Map<string, { lessons: number; exercises: number }>>();
+
+/** cuántas lecciones y ejercicios tiene un nivel (se calcula una vez por contenido y nivel) */
+export function levelSize(content: LanguageContent, levelId: string, lang: LanguagePack): { lessons: number; exercises: number } {
+  let byLevel = sizeCache.get(content);
+  if (!byLevel) sizeCache.set(content, (byLevel = new Map()));
+  const hit = byLevel.get(levelId);
+  if (hit) return hit;
+  let lessons = 0;
+  let exercises = 0;
+  let seed = 1;
+  const rand = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+  for (const r of flattenLessons(content)) {
+    if (r.lesson.level !== levelId) continue;
+    lessons++;
+    exercises += buildLessonSession(r.lesson, content, { lang, introduce: true, rand }).filter(
+      (i) => i.kind === 'exercise',
+    ).length;
+  }
+  const size = { lessons, exercises };
+  byLevel.set(levelId, size);
+  return size;
+}
