@@ -132,3 +132,144 @@ describe('voz', () => {
     expect(synth.spoken[0].volume).toBe(0);
   });
 });
+
+/** imitación mínima de <audio> */
+class FakeAudio {
+  static instances: FakeAudio[] = [];
+  src = '';
+  playbackRate = 1;
+  played: string[] = [];
+  onplaying: (() => void) | null = null;
+  onended: (() => void) | null = null;
+  onerror: (() => void) | null = null;
+  rejectWith: string | null = null;
+  constructor() {
+    FakeAudio.instances.push(this);
+  }
+  play() {
+    if (this.rejectWith) return Promise.reject({ name: this.rejectWith });
+    this.played.push(this.src);
+    setTimeout(() => this.onplaying?.(), 5);
+    setTimeout(() => this.onended?.(), 30);
+    return Promise.resolve();
+  }
+  pause() {}
+}
+
+async function loadClips(manifest: Record<string, string> | null) {
+  FakeAudio.instances = [];
+  const synth = fakeSynth({ voices: [{ name: 'Tingting', lang: 'zh-CN' }] });
+  vi.stubGlobal('Audio', FakeAudio);
+  vi.stubGlobal(
+    'fetch',
+    vi.fn(async () => ({ ok: manifest !== null, json: async () => manifest })),
+  );
+  const audio = await load(synth);
+  await audio.preloadAudio('zh-CN');
+  return { audio, synth };
+}
+
+describe('audio pregrabado', () => {
+  it('reproduce el MP3 si el texto está en la lista y ajusta la velocidad', async () => {
+    const { audio, synth } = await loadClips({ 谢谢: 'abc1234567' });
+    const onStart = vi.fn();
+    const onEnd = vi.fn();
+    audio.speak('谢谢', 'zh-CN', { rate: 0.45, onStart, onEnd });
+    await vi.advanceTimersByTimeAsync(100);
+    const el = FakeAudio.instances[0];
+    expect(el.played).toEqual(['/audio/zh/abc1234567.mp3']);
+    expect(el.playbackRate).toBeCloseTo(0.5);
+    expect(onStart).toHaveBeenCalledTimes(1);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    expect(synth.spoken).toHaveLength(0);
+  });
+
+  it('ignora espacios y corchetes de las frases marcadas al buscar el audio', async () => {
+    const { audio } = await loadClips({ '今天比昨天冷。': 'abc1234569' });
+    expect(audio.clipUrl('今天 [比] 昨天 冷。', 'zh-CN')).toBe('/audio/zh/abc1234569.mp3');
+  });
+
+  it('si el texto no está pregrabado, usa la voz del navegador', async () => {
+    const { audio, synth } = await loadClips({ 谢谢: 'abc1234567' });
+    audio.speak('再见', 'zh-CN');
+    await vi.advanceTimersByTimeAsync(200);
+    expect(synth.spoken.map((u) => u.text)).toEqual(['再见']);
+    expect(FakeAudio.instances[0]?.played ?? []).toHaveLength(0);
+  });
+
+  it('si no hay lista de audios, todo sigue con la voz del navegador', async () => {
+    const { audio, synth } = await loadClips(null);
+    audio.speak('谢谢', 'zh-CN');
+    await vi.advanceTimersByTimeAsync(200);
+    expect(synth.spoken.map((u) => u.text)).toEqual(['谢谢']);
+  });
+
+  it('si el MP3 falla al cargar, cae a la voz del navegador', async () => {
+    const { audio, synth } = await loadClips({ 谢谢: 'abc1234567' });
+    audio.speak('谢谢', 'zh-CN');
+    FakeAudio.instances[0].onerror?.();
+    await vi.advanceTimersByTimeAsync(200);
+    expect(synth.spoken.map((u) => u.text)).toEqual(['谢谢']);
+  });
+
+  it('avisa si el navegador bloquea el audio (iOS sin gesto)', async () => {
+    const { audio } = await loadClips({ 谢谢: 'abc1234567' });
+    // el elemento se crea en la primera llamada; se prepara el rechazo antes de reproducir
+    const orig = FakeAudio.prototype.play;
+    FakeAudio.prototype.play = function (this: FakeAudio) {
+      this.rejectWith = 'NotAllowedError';
+      return orig.call(this);
+    };
+    const onBlocked = vi.fn();
+    const onEnd = vi.fn();
+    audio.speak('谢谢', 'zh-CN', { onBlocked, onEnd });
+    await vi.advanceTimersByTimeAsync(50);
+    FakeAudio.prototype.play = orig;
+    expect(onBlocked).toHaveBeenCalledTimes(1);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+
+  it('un diálogo suena con los audios de cada voz, en orden', async () => {
+    const { audio, synth } = await loadClips({ 你好: 'a000000001', '你好|p1.15': 'a000000002', 在哪儿: 'a000000003' });
+    const onEnd = vi.fn();
+    audio.speakSequence(
+      [
+        { text: '你好', pitch: 1.15 },
+        { text: '你好', pitch: 0.85 },
+      ],
+      'zh-CN',
+      { onEnd },
+    );
+    await vi.advanceTimersByTimeAsync(300);
+    // la voz grave (0.85) no existe en la lista: todo el diálogo cae a la voz del navegador
+    expect(FakeAudio.instances[0]?.played ?? []).toHaveLength(0);
+    expect(synth.spoken).toHaveLength(2);
+
+    audio.speakSequence(
+      [
+        { text: '你好', pitch: 1.15 },
+        { text: '你好', pitch: 1 },
+        { text: '在哪儿', pitch: 1 },
+      ],
+      'zh-CN',
+      { onEnd },
+    );
+    await vi.advanceTimersByTimeAsync(300);
+    expect(FakeAudio.instances[0].played).toEqual([
+      '/audio/zh/a000000002.mp3',
+      '/audio/zh/a000000001.mp3',
+      '/audio/zh/a000000003.mp3',
+    ]);
+  });
+
+  it('otro audio interrumpe al anterior y este avisa que terminó', async () => {
+    const { audio } = await loadClips({ 谢谢: 'abc1234567', 再见: 'abc1234568' });
+    const first = vi.fn();
+    audio.speak('谢谢', 'zh-CN', { onEnd: first });
+    await vi.advanceTimersByTimeAsync(10);
+    audio.speak('再见', 'zh-CN');
+    expect(first).toHaveBeenCalledTimes(1);
+    await vi.advanceTimersByTimeAsync(100);
+    expect(first).toHaveBeenCalledTimes(1);
+  });
+});

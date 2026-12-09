@@ -50,6 +50,17 @@ export default defineConfig({
             },
           },
           {
+            // Audio pregrabado (voz neuronal): se guarda al oírlo y suena sin conexión. Safari pide rangos.
+            urlPattern: ({ url }) => /\/audio\/[a-z]+\/[0-9a-f]{10}\.mp3$/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'audio-clips',
+              expiration: { maxEntries: 6000, maxAgeSeconds: 60 * 60 * 24 * 365 },
+              cacheableResponse: { statuses: [0, 200] },
+              rangeRequests: true,
+            },
+          },
+          {
             // Datos de trazos de hanzi-writer (se descargan por carácter)
             urlPattern: ({ url }) => url.hostname === 'cdn.jsdelivr.net' && url.pathname.includes('hanzi-writer-data'),
             handler: 'CacheFirst',

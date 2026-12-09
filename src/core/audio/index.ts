@@ -10,6 +10,10 @@
  * - Chrome carga las voces de forma asíncrona: se esperan (hasta 1 s) antes de elegir una.
  * - Chrome puede no avisar el final si el enunciado se recolecta: se guarda una referencia.
  * - Si el navegador bloquea el audio, `onBlocked` avisa para mostrar "toca para escuchar".
+ *
+ * Audio pregrabado: para los idiomas con `public/audio/<idioma>/manifest.json` (hoy, chino HSK 2) se
+ * reproduce el MP3 de una voz neuronal; lo que no está pregrabado, o falla al cargar, cae a la voz
+ * del navegador como siempre.
  */
 
 let voicesCache: SpeechSynthesisVoice[] = [];
@@ -46,16 +50,20 @@ if (typeof speechSynthesis !== 'undefined') {
 let unlocked = false;
 /** con el primer toque o tecla, desbloquea la voz en iOS (un enunciado vacío y mudo) */
 export function unlockSpeechOnFirstGesture() {
-  if (typeof window === 'undefined' || !ttsSupported() || unlocked) return;
+  if (typeof window === 'undefined' || unlocked) return;
   const unlock = () => {
     if (unlocked) return;
     unlocked = true;
-    try {
-      const u = new SpeechSynthesisUtterance(' ');
-      u.volume = 0;
-      speechSynthesis.speak(u);
-    } catch {
-      /* sin voz: nada que desbloquear */
+    const lang = document.documentElement.dataset.lang;
+    if (lang) void preloadAudio(lang);
+    if (ttsSupported()) {
+      try {
+        const u = new SpeechSynthesisUtterance(' ');
+        u.volume = 0;
+        speechSynthesis.speak(u);
+      } catch {
+        /* sin voz: nada que desbloquear */
+      }
     }
     for (const ev of ['pointerdown', 'touchend', 'keydown'] as const) window.removeEventListener(ev, unlock, true);
   };
@@ -97,6 +105,7 @@ const live = new Set<SpeechSynthesisUtterance>();
 let generation = 0;
 
 function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
+  stopClips();
   const my = ++generation;
   let started = false;
   let finished = false;
@@ -151,15 +160,120 @@ function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
   });
 }
 
-export function speak(text: string, locale: string, { rate = 0.9, ...opts }: SpeakOptions = {}): void {
-  if (!ttsSupported() || !text.trim()) {
-    opts.onEnd?.();
-    return;
+// ---------- audio pregrabado (voz neuronal) ----------
+
+/** velocidad con la que se generaron los MP3; el ajuste del usuario se aplica como playbackRate relativo */
+const CLIP_BASE_RATE = 0.9;
+const manifests = new Map<string, Record<string, string> | null>();
+const loading = new Map<string, Promise<void>>();
+let clipEl: HTMLAudioElement | null = null;
+/** termina (avisando con onEnd) lo que esté sonando con audio pregrabado */
+let cancelClips: (() => void) | null = null;
+
+function stopClips() {
+  const c = cancelClips;
+  cancelClips = null;
+  c?.();
+  clipEl?.pause();
+}
+
+const langOf = (locale: string) => locale.toLowerCase().split(/[-_]/)[0];
+const audioBase = () => `${(import.meta.env?.BASE_URL as string | undefined) ?? '/'}audio`;
+
+/** baja (una vez) la lista de audios pregrabados del idioma; sin ella se usa la voz del navegador */
+export function preloadAudio(locale: string): Promise<void> {
+  const lang = langOf(locale);
+  if (lang !== 'zh' || typeof fetch === 'undefined' || typeof Audio === 'undefined') return Promise.resolve();
+  let p = loading.get(lang);
+  if (!p) {
+    p = fetch(`${audioBase()}/${lang}/manifest.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<Record<string, string>>) : null))
+      .catch(() => null)
+      .then((m) => {
+        manifests.set(lang, m && typeof m === 'object' ? m : null);
+      });
+    loading.set(lang, p);
   }
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = locale;
-  u.rate = rate;
-  play([u], opts);
+  return p;
+}
+
+/** URL del audio pregrabado para un texto (y tono, para las voces de los diálogos), si existe */
+export function clipUrl(text: string, locale: string, pitch = 1): string | undefined {
+  const lang = langOf(locale);
+  // en chino los espacios y corchetes de las frases marcadas no se leen (igual que en scripts/audio/gen_zh.py)
+  const clean = text.replace(/[\s[\]]+/g, '');
+  const id = manifests.get(lang)?.[pitch === 1 ? clean : `${clean}|p${pitch}`];
+  return id ? `${audioBase()}/${lang}/${id}.mp3` : undefined;
+}
+
+/** reproduce varios audios seguidos; si uno no carga, `fallback` lee todo con la voz del navegador */
+function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: () => void) {
+  stopClips();
+  const my = ++generation;
+  if (ttsSupported()) speechSynthesis.cancel();
+  const el = (clipEl ??= new Audio());
+  let i = 0;
+  let started = false;
+  let done = false;
+  const finish = () => {
+    if (done) return;
+    done = true;
+    cancelClips = null;
+    el.onended = el.onerror = el.onplaying = null;
+    opts.onEnd?.();
+  };
+  cancelClips = finish;
+  const bail = () => {
+    if (done || my !== generation) return;
+    done = true;
+    cancelClips = null;
+    el.onended = el.onerror = el.onplaying = null;
+    el.pause();
+    if (ttsSupported()) fallback();
+    else opts.onEnd?.();
+  };
+  const next = () => {
+    if (my !== generation) return;
+    el.src = urls[i];
+    el.playbackRate = Math.min(2, Math.max(0.5, rate / CLIP_BASE_RATE));
+    el.play().catch((e: unknown) => {
+      if (my !== generation) return;
+      if ((e as { name?: string })?.name === 'NotAllowedError' && !started) {
+        opts.onBlocked?.();
+        finish();
+      } else bail();
+    });
+  };
+  el.onplaying = () => {
+    if (!started) {
+      started = true;
+      opts.onStart?.();
+    }
+  };
+  el.onerror = bail;
+  el.onended = () => {
+    if (my !== generation) return;
+    if (++i < urls.length) next();
+    else finish();
+  };
+  next();
+}
+
+export function speak(text: string, locale: string, { rate = 0.9, ...opts }: SpeakOptions = {}): void {
+  void preloadAudio(locale);
+  const url = clipUrl(text, locale);
+  const tts = () => {
+    if (!ttsSupported() || !text.trim()) {
+      opts.onEnd?.();
+      return;
+    }
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = locale;
+    u.rate = rate;
+    play([u], opts);
+  };
+  if (url) playClips([url], rate, opts, tts);
+  else tts();
 }
 
 export interface SpeechPart {
@@ -170,24 +284,30 @@ export interface SpeechPart {
 
 /** lee varias partes seguidas (p. ej. los turnos de un diálogo, alternando el tono de voz) */
 export function speakSequence(parts: SpeechPart[], locale: string, { rate = 0.9, ...opts }: SpeakOptions = {}): void {
-  if (!ttsSupported() || parts.length === 0) {
-    opts.onEnd?.();
-    return;
-  }
-  const us = parts.map((part) => {
-    const u = new SpeechSynthesisUtterance(part.text);
-    u.lang = locale;
-    u.rate = rate;
-    u.pitch = part.pitch ?? 1;
-    return u;
-  });
-  play(us, opts);
+  void preloadAudio(locale);
+  const tts = () => {
+    if (!ttsSupported() || parts.length === 0) {
+      opts.onEnd?.();
+      return;
+    }
+    const us = parts.map((part) => {
+      const u = new SpeechSynthesisUtterance(part.text);
+      u.lang = locale;
+      u.rate = rate;
+      u.pitch = part.pitch ?? 1;
+      return u;
+    });
+    play(us, opts);
+  };
+  const urls = parts.map((part) => clipUrl(part.text, locale, part.pitch ?? 1));
+  if (parts.length > 0 && urls.every(Boolean)) playClips(urls as string[], rate, opts, tts);
+  else tts();
 }
 
 export function stopSpeaking(): void {
-  if (!ttsSupported()) return;
   generation++;
-  speechSynthesis.cancel();
+  stopClips();
+  if (ttsSupported()) speechSynthesis.cancel();
 }
 
 // ---------- sonidos de feedback (sintetizados, sin archivos) ----------
