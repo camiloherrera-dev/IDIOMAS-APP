@@ -64,7 +64,7 @@ Para escoger el posesivo correcto, hazte dos preguntas:
 | el hermano de Pedro | de él → sein | der Bruder (m) | **sein Bruder** |
 | la hermana de Pedro | de él → sein | die Schwester (f) | **seine Schwester** |
 
-**Error típico de hispanohablantes:** pensar que el posesivo concuerda con el dueño. En español "su hermana" es igual si es de Pedro o de Ana. En alemán, la hermana de Pedro es **seine Schwester** y la de Ana es **ihre Schwester**.
+**Error típico de hispanohablantes:** escoger sein o ihr según el sustantivo que sigue. La palabra (sein / ihr) la decide el **dueño**; el sustantivo solo decide la terminación. En español "su hermana" es igual si es de Pedro o de Ana. En alemán, la hermana de Pedro es **seine Schwester** y la de Ana es **ihre Schwester**.
 
 ```ejemplos
 Das ist Lukas. Seine Schwester heißt Mia. | Él es Lukas. Su hermana se llama Mia.
@@ -104,7 +104,7 @@ Ich liebe meine Familie. | Amo a mi familia.
 
 ## Errores típicos
 
-- Concordar con el dueño en vez del sustantivo: ~~Anas seine Mutter~~ → **Anas Mutter** o **ihre Mutter**.
+- Escoger sein / ihr según el sustantivo y no según el dueño: ~~Ana und sein Bruder~~ → **Ana und ihr Bruder**.
 - Escribir **Ihr** formal con minúscula.
 - Decir ~~euere~~ en vez de **eure**.
 - Olvidar la **-e** con femeninos y plurales: ~~mein Schwester~~ → **meine Schwester**.

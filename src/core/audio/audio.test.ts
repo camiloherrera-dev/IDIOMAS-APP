@@ -156,7 +156,7 @@ class FakeAudio {
   pause() {}
 }
 
-async function loadClips(manifest: Record<string, string> | null) {
+async function loadClips(manifest: Record<string, string> | null, locale = 'zh-CN') {
   FakeAudio.instances = [];
   const synth = fakeSynth({ voices: [{ name: 'Tingting', lang: 'zh-CN' }] });
   vi.stubGlobal('Audio', FakeAudio);
@@ -165,7 +165,7 @@ async function loadClips(manifest: Record<string, string> | null) {
     vi.fn(async () => ({ ok: manifest !== null, json: async () => manifest })),
   );
   const audio = await load(synth);
-  await audio.preloadAudio('zh-CN');
+  await audio.preloadAudio(locale);
   return { audio, synth };
 }
 
@@ -187,6 +187,20 @@ describe('audio pregrabado', () => {
   it('ignora espacios y corchetes de las frases marcadas al buscar el audio', async () => {
     const { audio } = await loadClips({ '今天比昨天冷。': 'abc1234569' });
     expect(audio.clipUrl('今天 [比] 昨天 冷。', 'zh-CN')).toBe('/audio/zh/abc1234569.mp3');
+  });
+
+  it('en alemán los espacios importan: solo se quitan los corchetes y los espacios repetidos', async () => {
+    const { audio } = await loadClips({ 'Ich rufe dich an.': 'abc1234570', 'der Tisch': 'abc1234571' }, 'de-DE');
+    expect(audio.clipKey('Ich [rufe] dich  [an].', 'de-DE')).toBe('Ich rufe dich an.');
+    expect(audio.clipUrl('Ich [rufe] dich [an].', 'de-DE')).toBe('/audio/de/abc1234570.mp3');
+    expect(audio.clipUrl('der Tisch', 'de-DE')).toBe('/audio/de/abc1234571.mp3');
+    expect(audio.clipUrl('derTisch', 'de-DE')).toBeUndefined();
+  });
+
+  it('un idioma sin audio pregrabado no pide la lista', async () => {
+    const { audio } = await loadClips({ Olá: 'abc1234572' }, 'pt-BR');
+    expect(fetch).not.toHaveBeenCalled();
+    expect(audio.hasClip('Olá', 'pt-BR')).toBe(false);
   });
 
   it('con el audio ya precargado suena desde memoria (blob), sin volver a la red', async () => {

@@ -130,7 +130,7 @@ Wir haben am Abend ferngesehen. | En la noche vimos televisión.
 | schreiben | hat geschrieben | escribir |
 | sprechen | hat gesprochen | hablar |
 | treffen | hat getroffen | encontrarse con |
-| nehmen | hat genommen | tomar, coger |
+| nehmen | hat genommen | tomar, agarrar |
 | finden | hat gefunden | encontrar |
 | kaufen | hat gekauft | comprar |
 | spielen | hat gespielt | jugar |

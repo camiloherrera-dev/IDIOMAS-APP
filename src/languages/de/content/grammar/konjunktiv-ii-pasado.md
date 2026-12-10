@@ -94,7 +94,7 @@ Con un modal no se usa el participio (~~gesollt~~, ~~gekonnt~~), sino **dos infi
 | Das **hättest** du nicht **sagen dürfen**. | Eso no debiste haberlo dicho. | algo que estaba mal |
 | Sie **hätte** **mitkommen wollen**. | Habría querido venir. | intención no cumplida |
 
-**En una subordinada, hätte no va al final:** se pone **delante** de los dos infinitivos. Es la única excepción a la regla del verbo al final.
+**En una subordinada, hätte no va al final:** se pone **delante** de los dos infinitivos. Es una de las pocas excepciones a la regla del verbo al final.
 
 ```ejemplos
 Ich weiß, dass ich mehr hätte lernen sollen. | Sé que debí haber estudiado más.

@@ -54,18 +54,19 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
 
   const entry = queue[pos];
 
-  // baja ya los audios del ejercicio actual y los 2 siguientes (todo texto con caracteres chinos)
+  // baja ya los audios del ejercicio actual y los 2 siguientes. En chino basta con los textos con caracteres
+  // chinos; en los demás idiomas se pasan todos y prefetchAudio solo baja los que tienen audio.
   useEffect(() => {
-    if (!lang.locale.startsWith('zh')) return;
+    const zh = lang.locale.startsWith('zh');
     const texts: string[] = [];
     const walk = (o: unknown) => {
       if (typeof o === 'string') {
-        if (/[\u4e00-\u9fff]/.test(o)) texts.push(o);
+        if (zh ? /[\u4e00-\u9fff]/.test(o) : o.length > 1 && o.length < 400) texts.push(o);
       } else if (Array.isArray(o)) o.forEach(walk);
       else if (o && typeof o === 'object') Object.values(o).forEach(walk);
     };
     queue.slice(pos, pos + 3).forEach((e) => walk(e.item));
-    void prefetchAudio(texts.slice(0, 60), lang.locale);
+    void prefetchAudio(texts.slice(0, zh ? 60 : 120), lang.locale);
   }, [queue, pos, lang.locale]);
   const prefs = useMemo(
     () => ({ voiceRate: profile?.voiceRate ?? 0.9, sounds: profile?.sounds ?? true, showPinyin: profile?.showPinyin ?? true }),

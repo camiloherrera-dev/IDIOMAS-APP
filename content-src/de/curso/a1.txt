@@ -69,6 +69,7 @@ heißen = llamarse
   pos: verbo
   tags: presentaciones
   p3: er heißt
+  pret: hieß
   perf: hat geheißen
   ej: Ich heiße Carlos. = Me llamo Carlos.
   ej: Wie heißt du? = ¿Cómo te llamas?
@@ -78,6 +79,7 @@ kommen = venir
   pos: verbo
   tags: presentaciones
   p3: er kommt
+  pret: kam
   perf: ist gekommen
   ej: Ich komme aus Kolumbien. = Soy de Colombia.
   ej: Woher kommst du? = ¿De dónde eres?
@@ -96,6 +98,7 @@ sein = ser, estar
   pos: verbo
   tags: presentaciones
   p3: er ist
+  pret: war
   perf: ist gewesen
   ej: Ich bin Ana. = Soy Ana.
   ej: Das ist Herr Klein. = Este es el señor Klein.
@@ -198,6 +201,7 @@ verstehen = entender, comprender
   pos: verbo
   tags: alfabeto
   p3: er versteht
+  pret: verstand
   perf: hat verstanden
   ej: Verstehst du? = ¿Entiendes?
   ej: Ja, ich verstehe. = Sí, entiendo.
@@ -989,6 +993,7 @@ haben = tener
   pos: verbo
   tags: casa
   p3: er hat
+  pret: hatte
   perf: hat gehabt
   ej: Wir haben ein Haus. = Tenemos una casa.
   ej: Hast du einen Fernseher? = ¿Tienes televisor?
@@ -1101,7 +1106,7 @@ die Miete = el arriendo, el alquiler
   n: Kaltmiete = sin calefacción ni gastos; Warmmiete = con todo incluido.
 mieten (mietet, hat gemietet) = arrendar, tomar en arriendo
 vermieten (vermietet, hat vermietet) = arrendar, dar en arriendo
-der Vermieter = el arrendador, el dueño del piso
+der Vermieter = el arrendador, el dueño del apartamento
   id: de-a2-0035
   pos: sustantivo
   tags: vivienda
@@ -1228,6 +1233,7 @@ essen = comer
   pos: verbo
   tags: verbos, comida
   p3: er isst
+  pret: aß
   perf: hat gegessen
   ej: Wir essen Brot mit Käse. = Comemos pan con queso.
   ej: Isst du Fleisch? = ¿Comes carne?
@@ -1237,6 +1243,7 @@ trinken = beber, tomar
   pos: verbo
   tags: verbos, bebidas
   p3: er trinkt
+  pret: trank
   perf: hat getrunken
   ej: Was trinkst du? = ¿Qué tomas?
   ej: Er trinkt einen Kaffee. = Él se toma un café.
@@ -1269,11 +1276,12 @@ kosten = costar
   ej: Wie viel kostet das? = ¿Cuánto cuesta eso?
   ej: Die Äpfel kosten zwei Euro. = Las manzanas cuestan dos euros.
   n: Casi siempre en tercera persona: es kostet, sie kosten. Tras -t se añade e: kostet.
-nehmen = tomar, coger; llevarse (al comprar o pedir)
+nehmen = tomar, agarrar; llevarse (al comprar o pedir)
   id: de-a1-0213
   pos: verbo
   tags: verbos, compras, cambio-vocal
   p3: er nimmt
+  pret: nahm
   perf: hat genommen
   ej: Ich nehme ein Kilo Äpfel. = Me llevo un kilo de manzanas.
   ej: Was nimmst du? = ¿Qué vas a pedir?
@@ -1580,6 +1588,7 @@ aufstehen = levantarse
   pos: verbo
   tags: verbos, rutina, separable
   p3: er steht auf
+  pret: stand auf
   perf: ist aufgestanden
   sep: sí
   ej: Ich stehe um sechs Uhr auf. = Me levanto a las seis.
@@ -1606,6 +1615,7 @@ anfangen = empezar, comenzar
   pos: verbo
   tags: verbos, rutina, separable, cambio-vocal
   p3: er fängt an
+  pret: fing an
   perf: hat angefangen
   sep: sí
   ej: Die Arbeit fängt um acht Uhr an. = El trabajo empieza a las ocho.
@@ -1626,6 +1636,7 @@ anrufen = llamar (por teléfono)
   pos: verbo
   tags: verbos, rutina, separable
   p3: er ruft an
+  pret: rief an
   perf: hat angerufen
   sep: sí
   ej: Ich rufe meine Mutter an. = Llamo a mi mamá.
@@ -1636,6 +1647,7 @@ fernsehen = ver televisión
   pos: verbo
   tags: verbos, rutina, separable, cambio-vocal
   p3: er sieht fern
+  pret: sah fern
   perf: hat ferngesehen
   sep: sí
   ej: Abends sehe ich fern. = Por la noche veo televisión.
@@ -1655,6 +1667,7 @@ schlafen = dormir
   pos: verbo
   tags: verbos, rutina, cambio-vocal
   p3: er schläft
+  pret: schlief
   perf: hat geschlafen
   ej: Ich schlafe acht Stunden. = Duermo ocho horas.
   ej: Das Baby schläft. = El bebé está durmiendo.
@@ -1687,6 +1700,7 @@ lesen = leer
   pos: verbo
   tags: verbos, tiempo-libre, cambio-vocal
   p3: er liest
+  pret: las
   perf: hat gelesen
   ej: Ich lese gern Bücher. = Me gusta leer libros.
   ej: Liest du gern? = ¿Te gusta leer?
@@ -1696,6 +1710,7 @@ schwimmen = nadar
   pos: verbo
   tags: verbos, tiempo-libre, deporte
   p3: er schwimmt
+  pret: schwamm
   perf: ist geschwommen
   ej: Wir schwimmen am Sonntag. = Nadamos el domingo.
   n: Regular en presente: ich schwimme, du schwimmst. 'Ir a nadar': schwimmen gehen.
@@ -1906,6 +1921,7 @@ abbiegen = girar, doblar (en una calle)
   pos: verbo
   tags: verbos, direcciones, separable
   p3: er biegt ab
+  pret: bog ab
   perf: ist abgebogen
   sep: sí
   ej: Biegen Sie links ab! = ¡Gire a la izquierda!
@@ -1918,6 +1934,7 @@ können = poder; saber (hacer algo)
   pos: verbo
   tags: verbos, modales
   p3: er kann
+  pret: konnte
   perf: hat gekonnt
   ej: Kannst du heute kommen? = ¿Puedes venir hoy?
   ej: Ich kann gut schwimmen. = Sé nadar bien.
@@ -1927,6 +1944,7 @@ müssen = tener que, deber
   pos: verbo
   tags: verbos, modales
   p3: er muss
+  pret: musste
   perf: hat gemusst
   ej: Ich muss heute arbeiten. = Hoy tengo que trabajar.
   ej: Du musst nicht kommen. = No tienes que venir.
@@ -1936,6 +1954,7 @@ wollen = querer
   pos: verbo
   tags: verbos, modales
   p3: er will
+  pret: wollte
   perf: hat gewollt
   ej: Wir wollen das Museum besuchen. = Queremos visitar el museo.
   ej: Was willst du machen? = ¿Qué quieres hacer?
@@ -1945,6 +1964,7 @@ dürfen = poder (tener permiso)
   pos: verbo
   tags: verbos, modales
   p3: er darf
+  pret: durfte
   perf: hat gedurft
   ej: Hier darf man nicht parken. = Aquí no se puede parquear.
   ej: Darf ich hier sitzen? = ¿Me puedo sentar aquí?
@@ -2015,6 +2035,7 @@ fahren = ir (en vehículo), viajar; conducir
   pos: verbo
   tags: verbos, transporte, cambio-vocal
   p3: er fährt
+  pret: fuhr
   perf: ist gefahren
   ej: Wir fahren nach Hamburg. = Vamos a Hamburgo.
   ej: Am Samstag bin ich nach Köln gefahren. = El sábado fui a Colonia.
@@ -2024,6 +2045,7 @@ treffen = encontrarse con, quedar con (alguien)
   pos: verbo
   tags: verbos, tiempo-libre, cambio-vocal
   p3: er trifft
+  pret: traf
   perf: hat getroffen
   ej: Ich treffe heute Anna. = Hoy me veo con Anna.
   ej: Ich habe Freunde getroffen. = Me vi con unos amigos.
@@ -2033,6 +2055,7 @@ bleiben = quedarse, permanecer
   pos: verbo
   tags: verbos
   p3: er bleibt
+  pret: blieb
   perf: ist geblieben
   ej: Ich bleibe heute zu Hause. = Hoy me quedo en casa.
   ej: Wir sind zu Hause geblieben. = Nos quedamos en casa.

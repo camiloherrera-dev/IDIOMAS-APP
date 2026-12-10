@@ -48,7 +48,7 @@ Los verbos fuertes cambian la vocal de la raíz y **no llevan -te**. En **ich** 
 | ihr | kamt | gingt | fuhrt |
 | sie, Sie | kamen | gingen | fuhren |
 
-Si la forma termina en **-d**, **-t**, **-s** o **-ß**, se añade una **e** en **du** e **ihr**: **du fandest**, **ihr fandet**, **du lasest**, **du aßest**. Estas formas casi no se usan; en la práctica verás sobre todo **ich**, **er** y los plurales.
+Si la forma termina en **-d**, **-t**, **-s** o **-ß**, se añade una **e** en **du** (y en **ihr** si termina en -d o -t): **du fandest**, **ihr fandet**, **du lasest**, **du aßest**. Estas formas casi no se usan; en la práctica verás sobre todo **ich**, **er** y los plurales.
 
 ## Verbos mixtos: cambio de vocal + -te
 
@@ -81,7 +81,7 @@ Recuerda también: **haben → hatte**, **werden → wurde**, y los modales sin 
 | sterben | starb | ist gestorben | morir |
 | sehen | sah | hat gesehen | ver |
 | geben | gab | hat gegeben | dar |
-| nehmen | nahm | hat genommen | tomar, coger |
+| nehmen | nahm | hat genommen | tomar, agarrar |
 | finden | fand | hat gefunden | encontrar |
 | stehen | stand | hat gestanden | estar de pie |
 | liegen | lag | hat gelegen | estar acostado |

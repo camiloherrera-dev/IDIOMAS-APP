@@ -1,0 +1,116 @@
+# Genera el audio pregrabado del alemán (voces de Piper + verificación con Whisper) en GitHub Actions.
+# El chino tiene su propio flujo (audio-zh.yml). Gratis en repos públicos. No toca main: deja el resultado
+# en una rama `audio-out/...` para revisarla.
+#
+# Cómo lanzarlo (cualquiera de los dos):
+#   - Actions → «Audio alemán» → Run workflow, con los niveles (p. ej. "a1 a2"), o
+#   - subir una rama llamada audio-de/a1 o audio-de/a1-a2-b1-b2 (el nombre indica los niveles).
+# Si la rama de la que se lanza ya tiene audios en public/audio/de, solo se generan los que faltan.
+name: Audio alemán
+
+on:
+  workflow_dispatch:
+    inputs:
+      levels:
+        description: 'Niveles separados por espacio (p. ej. "a1 a2")'
+        default: 'a1'
+  push:
+    branches: ['audio-de/**']
+
+permissions:
+  contents: write
+
+env:
+  LANG_ID: de
+  LEVELS: ${{ github.event.inputs.levels || '' }}
+  SHARDS: 8
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Niveles
+        run: |
+          if [ -z "$LEVELS" ]; then
+            L="${GITHUB_REF_NAME#audio-de/}"; LEVELS="${L//-/ }"
+          fi
+          echo "LEVELS=$LEVELS" >> "$GITHUB_ENV"
+          echo "Niveles: $LEVELS"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          # sherpa-onnx 2.x ya no trae el frontend de espeak que usan las voces de Piper
+          pip install -q "sherpa-onnx<2" soundfile numpy num2words
+
+      - name: Modelos (con caché)
+        id: modelos
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: modelos-${{ env.LANG_ID }}-${{ hashFiles('scripts/audio/voices-de.json') }}-whisper-small-v1
+
+      - name: Descargar modelos
+        if: steps.modelos.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models && cd models
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download
+          for v in $(python3 -c "import json; c=json.load(open('../scripts/audio/voices-de.json')); print(' '.join(sorted({n for g in c.values() for n, _ in g})))"); do
+            curl -sSL --fail $B/tts-models/vits-piper-de_DE-$v.tar.bz2 | tar xj
+          done
+          curl -sSL --fail $B/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj
+          rm -f sherpa-onnx-whisper-small/small-encoder.onnx sherpa-onnx-whisper-small/small-decoder.onnx
+
+      - name: Audios que ya existen
+        run: |
+          # cada parte parte de los MP3 que ya hay: así solo se generan los textos nuevos o cambiados
+          mkdir -p parte-${{ matrix.shard }}
+          if [ -f public/audio/de/manifest.json ]; then cp public/audio/de/*.mp3 public/audio/de/manifest.json parte-${{ matrix.shard }}/; fi
+
+      - name: Generar y verificar (parte ${{ matrix.shard }} de 8)
+        run: |
+          OUT=parte-${{ matrix.shard }}
+          python3 -I scripts/audio/gen_audio.py de models --check models/sherpa-onnx-whisper-small --out "$OUT" \
+            --failed "$OUT/failed.json" --shard ${{ matrix.shard }}/$SHARDS $LEVELS
+          python3 -I scripts/audio/gen_audio.py de models --check models/sherpa-onnx-whisper-small --out "$OUT" \
+            --failed "$OUT/failed.json" --shard ${{ matrix.shard }}/$SHARDS --rescue $LEVELS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.shard }}
+          path: parte-${{ matrix.shard }}
+          retention-days: 3
+
+  unir:
+    needs: generar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unir y subir a una rama
+        run: |
+          python3 scripts/audio/merge_audio.py de partes
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          RAMA="audio-out/${{ github.run_id }}"
+          git checkout -b "$RAMA"
+          git add public/audio/de scripts/audio/failed-de.json
+          git commit -q -m "Audio del alemán generado en GitHub Actions (run ${{ github.run_id }})"
+          git push origin "$RAMA"
+          echo "Rama con el resultado: $RAMA" >> "$GITHUB_STEP_SUMMARY"

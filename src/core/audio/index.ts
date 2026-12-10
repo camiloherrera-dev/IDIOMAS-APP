@@ -178,12 +178,24 @@ function stopClips() {
 }
 
 const langOf = (locale: string) => locale.toLowerCase().split(/[-_]/)[0];
+/** idiomas con audio pregrabado en public/audio/<idioma>/ (los demás usan siempre la voz del navegador) */
+const PRERECORDED = new Set(['zh', 'de']);
+
+/**
+ * la clave con la que el generador guardó el texto. En chino los espacios y corchetes de las frases marcadas
+ * no se leen (scripts/audio/gen_zh.py); en los demás idiomas los espacios importan: solo se quitan los
+ * corchetes y se juntan los espacios repetidos (scripts/audio/gen_audio.py).
+ */
+export function clipKey(text: string, locale: string): string {
+  if (langOf(locale) === 'zh') return text.replace(/[\s[\]]+/g, '');
+  return text.replace(/[[\]]/g, '').replace(/\s+/g, ' ').trim();
+}
 const audioBase = () => `${(import.meta.env?.BASE_URL as string | undefined) ?? '/'}audio`;
 
 /** baja (una vez) la lista de audios pregrabados del idioma; sin ella se usa la voz del navegador */
 export function preloadAudio(locale: string): Promise<void> {
   const lang = langOf(locale);
-  if (lang !== 'zh' || typeof fetch === 'undefined' || typeof Audio === 'undefined') return Promise.resolve();
+  if (!PRERECORDED.has(lang) || typeof fetch === 'undefined' || typeof Audio === 'undefined') return Promise.resolve();
   let p = loading.get(lang);
   if (!p) {
     p = fetch(`${audioBase()}/${lang}/manifest.json`)
@@ -257,8 +269,7 @@ export const hasClip = (text: string, locale: string) => clipUrl(text, locale) !
 /** URL del audio pregrabado para un texto (y tono, para las voces de los diálogos), si existe */
 export function clipUrl(text: string, locale: string, pitch = 1): string | undefined {
   const lang = langOf(locale);
-  // en chino los espacios y corchetes de las frases marcadas no se leen (igual que en scripts/audio/gen_zh.py)
-  const clean = text.replace(/[\s[\]]+/g, '');
+  const clean = clipKey(text, locale);
   const id = manifests.get(lang)?.[pitch === 1 ? clean : `${clean}|p${pitch}`];
   return id ? `${audioBase()}/${lang}/${id}.mp3` : undefined;
 }

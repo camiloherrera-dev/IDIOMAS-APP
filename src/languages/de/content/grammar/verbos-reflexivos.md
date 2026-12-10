@@ -58,7 +58,7 @@ Cuando además hay **otro objeto en acusativo** (normalmente una parte del cuerp
 | Du kämmst **dich**. (Te peinas.) | Du kämmst **dir** die Haare. (Te peinas el pelo.) |
 | Er wäscht **sich**. | Er wäscht **sich** die Hände. |
 
-Fíjate: igual que en español, el alemán usa el **artículo** con las partes del cuerpo (**die** Hände = **las** manos), no el posesivo. No digas ~~Ich wasche meine Hände~~ (es posible, pero suena menos natural).
+Fíjate: igual que en español, el alemán usa el **artículo** con las partes del cuerpo (**die** Hände = **las** manos), no el posesivo. **Ich wasche meine Hände** es posible, pero suena menos natural.
 
 ```ejemplos
 Ich putze mir die Zähne. | Me lavo los dientes.
