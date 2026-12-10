@@ -56,6 +56,39 @@ test.describe('escritorio (1440 px)', () => {
   });
 });
 
+test.describe('biblioteca con teclado (1440 px)', () => {
+  test.use({ viewport: { width: 1440, height: 900 } });
+
+  test('las flechas recorren las palabras y la ficha las sigue', async ({ page }) => {
+    await onboard(page, 'Chino');
+    await page.goto('/palabras');
+    const ficha = page.getByRole('complementary', { name: 'Ficha de palabra' });
+    await expect(ficha.getByText(/Con las flechas/)).toBeVisible();
+
+    const rows = page.locator('[data-word]');
+    await expect(rows.first()).toBeVisible();
+    await page.keyboard.press('ArrowDown');
+    await expect(rows.nth(0)).toHaveAttribute('aria-current', 'true');
+    await expect(ficha.getByRole('heading', { name: 'Ficha de palabra' })).toBeVisible();
+
+    await page.keyboard.press('ArrowDown');
+    await expect(rows.nth(1)).toHaveAttribute('aria-current', 'true');
+    await expect(rows.nth(0)).not.toHaveAttribute('aria-current', 'true');
+    await page.keyboard.press('ArrowUp');
+    await expect(rows.nth(0)).toHaveAttribute('aria-current', 'true');
+
+    // desde el buscador, ↓ baja a la lista sin perder lo escrito
+    await page.getByRole('searchbox').fill('');
+    await page.getByRole('searchbox').focus();
+    await page.keyboard.press('ArrowDown');
+    await expect(rows.nth(1)).toHaveAttribute('aria-current', 'true');
+
+    await page.locator('body').click({ position: { x: 1400, y: 880 } });
+    await page.keyboard.press('Escape');
+    await expect(ficha.getByText(/Con las flechas/)).toBeVisible();
+  });
+});
+
 test('en el celular sigue la barra inferior y no hay menú lateral', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await onboard(page, 'Chino');

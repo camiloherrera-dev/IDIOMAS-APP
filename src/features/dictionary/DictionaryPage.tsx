@@ -1,6 +1,6 @@
 import { BookBookmark, CaretRight, MagnifyingGlass, Plus, Shuffle, Trash } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Suspense, useMemo, useState } from 'react';
+import { Suspense, useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
@@ -14,6 +14,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { Segmented } from '@/components/ui/Segmented';
 import { Sheet } from '@/components/ui/Sheet';
 import { useDesktop } from '@/hooks/useMediaQuery';
+import { isTyping } from '@/core/keys';
 import { ScreenSkeleton, Skeleton } from '@/components/ui/Skeleton';
 import { addTermsToDeck, cardId, termsInDeck } from '@/core/srs';
 import { isHard, wordMatches, wordPlaces, wordStatus, type WordPlace, type WordStatus } from '@/core/vocab';
@@ -120,6 +121,50 @@ export function DictionaryPage() {
     }
     return out;
   }, [list, level, q, places]);
+
+  // escritorio: ↑ ↓ (o ← →) recorren la lista y la ficha sigue a la palabra; R la escucha; Esc cierra la ficha
+  useEffect(() => {
+    if (!desk) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
+      const el = e.target as HTMLElement | null;
+      const typing = isTyping(el);
+      const vertical = e.key === 'ArrowDown' || e.key === 'ArrowUp';
+      const dir = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
+      if (dir) {
+        // en el buscador ← → siguen moviendo el cursor del texto; ↑ ↓ bajan a la lista
+        if (typing && !(vertical && el?.getAttribute('type') === 'search')) return;
+        if (!list.length) return;
+        e.preventDefault();
+        const i = selected ? list.findIndex((x) => x.id === selected.id) : -1;
+        const next = list[i < 0 ? (dir > 0 ? 0 : list.length - 1) : Math.min(list.length - 1, Math.max(0, i + dir))];
+        setSelected(next);
+        requestAnimationFrame(() => {
+          const row = document.querySelector<HTMLElement>(`[data-word="${CSS.escape(next.id)}"]`);
+          if (!row) return;
+          if (typing) row.scrollIntoView({ block: 'nearest' });
+          else row.focus();
+        });
+        return;
+      }
+      if (typing || !selected) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setSelected(null);
+      } else if (e.key.toLowerCase() === 'r') {
+        const speak = document.querySelector<HTMLButtonElement>(
+          'aside[aria-label="Ficha de palabra"] [data-speak]:not(:disabled)',
+        );
+        if (speak) {
+          e.preventDefault();
+          speak.click();
+        }
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [desk, list, selected]);
 
   if (!lang || !content || !deck || !profile) return <ScreenSkeleton />;
 
@@ -296,6 +341,7 @@ export function DictionaryPage() {
                         <button
                           type="button"
                           onClick={() => setSelected(e)}
+                          data-word={e.id}
                           aria-current={desk && selected?.id === e.id ? 'true' : undefined}
                           className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-sunken active:bg-sunken aria-[current=true]:bg-accent-soft"
                         >
@@ -352,7 +398,7 @@ export function DictionaryPage() {
               </>
             ) : (
               <p className="px-3 py-10 text-center text-sm text-ink-3">
-                Elige una palabra de la lista para ver su ficha, ejemplos y audio.
+                Elige una palabra de la lista para ver su ficha, ejemplos y audio. Con las flechas ↑ ↓ recorres la lista.
               </p>
             )}
           </aside>

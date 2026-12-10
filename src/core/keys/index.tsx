@@ -76,6 +76,12 @@ const REVIEW: Row[] = [
   [['Esc'], 'Terminar el repaso'],
 ];
 
+const LIBRARY: Row[] = [
+  [['↑', '↓'], 'Palabra anterior o siguiente'],
+  [['R'], 'Escuchar la palabra'],
+  [['Esc'], 'Cerrar la ficha'],
+];
+
 export function Kbd({ children }: { children: ReactNode }) {
   return (
     <kbd className="inline-flex h-6 min-w-6 items-center justify-center rounded-[0.4rem] border border-line border-b-2 bg-surface px-1.5 font-sans text-xs font-semibold text-ink-2 tabular-nums">
@@ -122,9 +128,10 @@ export function ShortcutsSheet({
 }) {
   const lesson = <Table key="l" title="Lecciones" rows={LESSON} />;
   const review = <Table key="r" title="Repaso de tarjetas" rows={REVIEW} />;
+  const library = <Table key="b" title="Biblioteca de palabras" rows={LIBRARY} />;
   return (
     <Sheet open={open} onClose={onClose} title="Atajos de teclado">
-      {context === 'review' ? [review, lesson] : [lesson, review]}
+      {context === 'review' ? [review, lesson, library] : [lesson, review, library]}
       <p className="px-2 pb-3 text-sm text-ink-3">
         Pulsa <Kbd>?</Kbd> en cualquier lección o repaso para volver a ver esta lista.
       </p>
