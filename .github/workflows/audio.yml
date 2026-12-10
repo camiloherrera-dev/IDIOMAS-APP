@@ -41,6 +41,8 @@ jobs:
           if [ -z "$LEVELS" ]; then
             L="${GITHUB_REF_NAME#audio-de/}"; LEVELS="${L//-/ }"
           fi
+          # solo los niveles (a1, b2…): el resto del nombre de la rama (p. ej. «-r2») se ignora
+          LEVELS=$(echo $LEVELS | tr ' ' '\n' | grep -E '^[abc][12]$' | tr '\n' ' ')
           echo "LEVELS=$LEVELS" >> "$GITHUB_ENV"
           echo "Niveles: $LEVELS"
 
