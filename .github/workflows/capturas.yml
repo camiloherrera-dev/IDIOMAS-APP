@@ -1,0 +1,38 @@
+# Capturas de pantalla de un idioma a 390 y 1440 px, para revisarlas a ojo. No toca main ni despliega nada:
+# deja las imágenes como artefacto «capturas» del run (se pueden bajar desde Actions o con gh).
+#
+# Cómo lanzarlo: Actions → «Capturas» → Run workflow (idioma: de), o subir una rama capturas/de.
+name: Capturas
+
+on:
+  workflow_dispatch:
+    inputs:
+      idioma:
+        description: 'Idioma (de, zh, pt)'
+        default: 'de'
+  push:
+    branches: ['capturas/**']
+
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Capturas
+        run: |
+          IDIOMA="${{ github.event.inputs.idioma }}"; [ -z "$IDIOMA" ] && IDIOMA="${GITHUB_REF_NAME#capturas/}"
+          mkdir -p capturas
+          CAPTURAS="$IDIOMA" SHOTS="$PWD/capturas" npx playwright test tests/e2e/capturas.spec.ts --project=desktop-chromium
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas
+          path: capturas
+          retention-days: 7

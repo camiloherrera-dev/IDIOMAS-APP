@@ -1,15 +1,21 @@
 import { expect, test } from '@playwright/test';
 import { IGNORED_ERRORS, onboard } from './helpers';
 
-for (const lesson of ['zh-h2-u01-l1', 'zh-h3-u01-l1', 'zh-h4-u02-l1']) {
-  test(`el chino suena con el audio pregrabado al tocar escuchar: ${lesson}`, async ({ page }) => {
+const CASES = [
+  ...['zh-h2-u01-l1', 'zh-h3-u01-l1', 'zh-h4-u02-l1'].map((lesson) => ({ lesson, lang: 'zh', name: 'Chino' })),
+  // alemán: la primera lección de A1 y una de B1 con frases largas
+  ...['de-u01-l01', 'de-u14-l01'].map((lesson) => ({ lesson, lang: 'de', name: 'Alemán' })),
+];
+
+for (const { lesson, lang, name } of CASES) {
+  test(`${name.toLowerCase()}: suena con el audio pregrabado al tocar escuchar (${lesson})`, async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
     // los MP3 se precargan al abrir la lección: se anotan todos desde el principio
     const mp3s: { url: string; type: string }[] = [];
     page.on('response', (r) => {
-      if (/\/audio\/zh\/[0-9a-f]{10}\.mp3$/.test(r.url()) && r.status() < 400)
+      if (new RegExp(`/audio/${lang}/[0-9a-f]{10}\\.mp3$`).test(r.url()) && r.status() < 400)
         mp3s.push({ url: r.url(), type: r.headers()['content-type'] ?? '' });
     });
     // se registra qué fuente usa cada <audio> al reproducir
@@ -23,7 +29,7 @@ for (const lesson of ['zh-h2-u01-l1', 'zh-h3-u01-l1', 'zh-h4-u02-l1']) {
       };
     });
 
-    await onboard(page, 'Chino');
+    await onboard(page, name);
     await page.goto(`/leccion/${lesson}`);
     const speak = page.getByRole('button', { name: /^Escuchar/ }).first();
     await expect(speak).toBeVisible();
