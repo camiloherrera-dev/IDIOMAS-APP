@@ -2,22 +2,40 @@ import { expect, test } from '@playwright/test';
 import { IGNORED_ERRORS, onboard } from './helpers';
 
 for (const lesson of ['zh-h2-u01-l1', 'zh-h3-u01-l1', 'zh-h4-u02-l1']) {
-  test(`el chino suena con el audio pregrabado (MP3) al tocar escuchar: ${lesson}`, async ({ page }) => {
+  test(`el chino suena con el audio pregrabado al tocar escuchar: ${lesson}`, async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+    // los MP3 se precargan al abrir la lección: se anotan todos desde el principio
+    const mp3s: { url: string; type: string }[] = [];
+    page.on('response', (r) => {
+      if (/\/audio\/zh\/[0-9a-f]{10}\.mp3$/.test(r.url()) && r.status() < 400)
+        mp3s.push({ url: r.url(), type: r.headers()['content-type'] ?? '' });
+    });
+    // se registra qué fuente usa cada <audio> al reproducir
+    await page.addInitScript(() => {
+      const w = window as unknown as { __played: string[] };
+      w.__played = [];
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+        w.__played.push(this.src);
+        return play.call(this);
+      };
+    });
 
     await onboard(page, 'Chino');
-    const manifest = page.waitForResponse((r) => r.url().endsWith('/audio/zh/manifest.json') && r.ok());
     await page.goto(`/leccion/${lesson}`);
-    await manifest;
-
     const speak = page.getByRole('button', { name: /^Escuchar/ }).first();
     await expect(speak).toBeVisible();
-    const mp3 = page.waitForResponse((r) => /\/audio\/zh\/[0-9a-f]{10}\.mp3$/.test(r.url()) && r.status() < 400);
+    await expect.poll(() => mp3s.length).toBeGreaterThan(0);
+    expect(mp3s[0].type).toMatch(/audio/);
+
+    // precargado: suena desde memoria (blob), sin esperar a la red
+    await page.waitForTimeout(500);
     await speak.click();
-    const res = await mp3;
-    expect(res.headers()['content-type']).toMatch(/audio/);
+    await expect
+      .poll(() => page.evaluate(() => (window as unknown as { __played: string[] }).__played))
+      .toContainEqual(expect.stringMatching(/^blob:/));
 
     expect(errors.filter((e) => !IGNORED_ERRORS.test(e))).toEqual([]);
   });

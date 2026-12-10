@@ -197,6 +197,63 @@ export function preloadAudio(locale: string): Promise<void> {
   return p;
 }
 
+// Los audios se bajan con fetch y se reproducen desde memoria (blob). Si se le diera la URL al <audio>,
+// el navegador la pide por rangos (respuesta 206), el service worker no la guarda y cada reproducción
+// vuelve a esperar a la red: eso se sentía como un desfase al repasar.
+const blobs = new Map<string, string>(); // URL del MP3 → URL del blob, en orden de uso (el más viejo primero)
+const pending = new Map<string, Promise<void>>();
+const MAX_BLOBS = 150;
+const canBlob = () => typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function';
+
+/** baja un MP3 a memoria (y de paso a la caché sin conexión) para que suene sin esperar */
+function fetchClip(url: string): Promise<void> {
+  if (!canBlob() || blobs.has(url)) return Promise.resolve();
+  let p = pending.get(url);
+  if (!p) {
+    p = fetch(url)
+      .then((r) => (r.ok ? r.blob() : null))
+      .then((b) => {
+        if (!b) return;
+        blobs.set(url, URL.createObjectURL(b));
+        while (blobs.size > MAX_BLOBS) {
+          const [old, obj] = blobs.entries().next().value as [string, string];
+          blobs.delete(old);
+          URL.revokeObjectURL(obj);
+        }
+      })
+      .catch(() => {})
+      .finally(() => pending.delete(url));
+    pending.set(url, p);
+  }
+  return p;
+}
+
+/** el audio listo para el <audio>: el blob si ya está en memoria (y lo marca como recién usado), si no la URL */
+function playable(url: string): string {
+  const obj = blobs.get(url);
+  if (!obj) {
+    void fetchClip(url);
+    return url;
+  }
+  blobs.delete(url);
+  blobs.set(url, obj);
+  return obj;
+}
+
+/** prepara los audios de lo que viene (p. ej. las próximas tarjetas) para que suenen al instante */
+export async function prefetchAudio(texts: (string | undefined)[], locale: string): Promise<void> {
+  await preloadAudio(locale);
+  await Promise.all(
+    texts.map((t) => {
+      const url = t ? clipUrl(t, locale) : undefined;
+      return url ? fetchClip(url) : undefined;
+    }),
+  );
+}
+
+/** ¿hay audio pregrabado para este texto? (sirve aunque el navegador no tenga voz para el idioma) */
+export const hasClip = (text: string, locale: string) => clipUrl(text, locale) !== undefined;
+
 /** URL del audio pregrabado para un texto (y tono, para las voces de los diálogos), si existe */
 export function clipUrl(text: string, locale: string, pitch = 1): string | undefined {
   const lang = langOf(locale);
@@ -234,7 +291,7 @@ function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: (
   };
   const next = () => {
     if (my !== generation) return;
-    el.src = urls[i];
+    el.src = playable(urls[i]);
     el.playbackRate = Math.min(2, Math.max(0.5, rate / CLIP_BASE_RATE));
     el.play().catch((e: unknown) => {
       if (my !== generation) return;
