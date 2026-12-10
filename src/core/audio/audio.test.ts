@@ -189,6 +189,22 @@ describe('audio pregrabado', () => {
     expect(audio.clipUrl('今天 [比] 昨天 冷。', 'zh-CN')).toBe('/audio/zh/abc1234569.mp3');
   });
 
+  it('con el audio ya precargado suena desde memoria (blob), sin volver a la red', async () => {
+    const { audio } = await loadClips({ 谢谢: 'abc1234567' });
+    let n = 0;
+    vi.stubGlobal('URL', Object.assign(URL, { createObjectURL: () => `blob:mem-${++n}`, revokeObjectURL: () => {} }));
+    const fetchMock = vi.fn(async () => ({ ok: true, blob: async () => new Blob(['x']) }));
+    vi.stubGlobal('fetch', fetchMock);
+    await audio.prefetchAudio(['谢谢', '没有音频'], 'zh-CN');
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    audio.speak('谢谢', 'zh-CN');
+    await vi.advanceTimersByTimeAsync(100);
+    expect(FakeAudio.instances[0].played).toEqual(['blob:mem-1']);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(audio.hasClip('谢谢', 'zh-CN')).toBe(true);
+    expect(audio.hasClip('没有音频', 'zh-CN')).toBe(false);
+  });
+
   it('si el texto no está pregrabado, usa la voz del navegador', async () => {
     const { audio, synth } = await loadClips({ 谢谢: 'abc1234567' });
     audio.speak('再见', 'zh-CN');

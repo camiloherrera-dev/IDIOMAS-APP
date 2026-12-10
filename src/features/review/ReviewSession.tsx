@@ -12,7 +12,7 @@ import { IconButton } from '@/components/ui/IconButton';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { checkText } from '@/core/answer-check';
 import { replayRate, SUBTITLE_AFTER } from '@/core/exercises/ListenControls';
-import { hasVoiceFor, speak, ttsSupported, whenVoicesReady } from '@/core/audio';
+import { hasClip, hasVoiceFor, prefetchAudio, preloadAudio, speak, ttsSupported, whenVoicesReady } from '@/core/audio';
 import { termMap } from '@/core/lessons';
 import {
   availableAt,
@@ -159,9 +159,14 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   // escuchas de esta tarjeta: la segunda va más lenta y a la tercera aparece la palabra escrita
   const listens = useRef(0);
   const [subtitle, setSubtitle] = useState(false);
+  // con audio pregrabado no hace falta que el navegador tenga voz para el idioma
+  const canHear = useCallback(
+    () => !!term && !!lang && (hasClip(listenText(term, lang), lang.locale) || (ttsSupported() && hasVoiceFor(lang.locale))),
+    [term, lang],
+  );
   const playListen = useCallback(() => {
     if (!term || !lang) return;
-    if (!ttsSupported() || !hasVoiceFor(lang.locale)) return setAudio('novoice');
+    if (!canHear()) return setAudio('novoice');
     setAudio('playing');
     listens.current += 1;
     if (listens.current >= SUBTITLE_AFTER) setSubtitle(true);
@@ -170,14 +175,14 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       onEnd: () => setAudio((a) => (a === 'playing' ? 'idle' : a)),
       onBlocked: () => setAudio('blocked'),
     });
-  }, [term, lang, rate]);
+  }, [term, lang, rate, canHear]);
 
   useEffect(() => {
     if (card && term && lang && kind === 'listen' && !flipped) {
       let alive = true;
-      void whenVoicesReady().then(() => {
+      void Promise.all([whenVoicesReady(), preloadAudio(lang.locale)]).then(() => {
         if (!alive) return;
-        if (!ttsSupported() || !hasVoiceFor(lang.locale)) setAudio('novoice');
+        if (!canHear()) setAudio('novoice');
         else playListen();
       });
       return () => {
@@ -187,7 +192,17 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     setAudio('idle');
     if (kind === 'produce' && !flipped && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
     return undefined;
-  }, [card, term, lang, kind, flipped, playListen]);
+  }, [card, term, lang, kind, flipped, playListen, canHear]);
+
+  // baja ya los audios de esta tarjeta y las 3 siguientes: así suenan sin esperar a la red
+  useEffect(() => {
+    if (!queue || !terms || !lang) return;
+    const texts = queue.slice(index, index + 4).flatMap((c) => {
+      const t = terms.get(c.termId);
+      return t ? [t.term, listenText(t, lang), t.examples?.[0]?.text] : [];
+    });
+    void prefetchAudio(texts, lang.locale);
+  }, [queue, terms, index, lang]);
 
   const flip = useCallback(() => {
     if (flipped || !card || !lang || !term) return;

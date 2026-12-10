@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { IconButton } from '@/components/ui/IconButton';
 import { Sheet } from '@/components/ui/Sheet';
-import { playCorrect, playWrong, stopSpeaking } from '@/core/audio';
+import { playCorrect, playWrong, prefetchAudio, stopSpeaking } from '@/core/audio';
 import { getPlugin } from '@/core/exercises';
 import { XP } from '@/core/gamification';
 import { recordSkill } from '@/core/skills';
@@ -53,6 +53,20 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
   const finished = useRef(false);
 
   const entry = queue[pos];
+
+  // baja ya los audios del ejercicio actual y los 2 siguientes (todo texto con caracteres chinos)
+  useEffect(() => {
+    if (!lang.locale.startsWith('zh')) return;
+    const texts: string[] = [];
+    const walk = (o: unknown) => {
+      if (typeof o === 'string') {
+        if (/[\u4e00-\u9fff]/.test(o)) texts.push(o);
+      } else if (Array.isArray(o)) o.forEach(walk);
+      else if (o && typeof o === 'object') Object.values(o).forEach(walk);
+    };
+    queue.slice(pos, pos + 3).forEach((e) => walk(e.item));
+    void prefetchAudio(texts.slice(0, 60), lang.locale);
+  }, [queue, pos, lang.locale]);
   const prefs = useMemo(
     () => ({ voiceRate: profile?.voiceRate ?? 0.9, sounds: profile?.sounds ?? true, showPinyin: profile?.showPinyin ?? true }),
     [profile?.voiceRate, profile?.sounds, profile?.showPinyin],
