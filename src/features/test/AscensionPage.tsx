@@ -25,8 +25,9 @@ export function AscensionPage() {
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [started, setStarted] = useState(false);
   const [result, setResult] = useState<{
-    summary: SessionSummary;
-    score: number;
+    /** sin resumen ni nota en los sellos de maestría (no hay prueba) */
+    summary?: SessionSummary;
+    score?: number;
     ascended: boolean;
     to: number;
     /** clase con la que se ascendió */
@@ -62,7 +63,9 @@ export function AscensionPage() {
             <p className="mt-1 text-lg text-ink-3">{lang.id === 'zh' ? `${r.zh}印` : r[lang.id as 'de' | 'pt']}</p>
           )}
           <p className="mx-auto mt-6 max-w-[34ch] text-ink-2">
-            Aprobaste la prueba de {rank.nextLevel?.name ?? 'nivel'} con {Math.round(result.score * 100)} % y ascendiste como{' '}
+            {result.score === undefined
+              ? 'Dominaste lo que enseña el curso y ascendiste como '
+              : `Aprobaste la prueba de ${rank.nextLevel?.name ?? 'nivel'} con ${Math.round(result.score * 100)} % y ascendiste como `}
             <strong className="text-ink">{prev.es}</strong>. Queda guardado en tu perfil.
           </p>
           <p className="mx-auto mt-3 max-w-[34ch] text-sm text-ink-3">
@@ -81,7 +84,7 @@ export function AscensionPage() {
     );
   }
 
-  if (result) {
+  if (result?.summary && result.score !== undefined) {
     return (
       <SessionSummaryView
         title={`${Math.round(result.score * 100)} %`}
@@ -93,13 +96,60 @@ export function AscensionPage() {
     );
   }
 
+  // sello de maestría: no hay prueba, se sella al cumplir los requisitos
+  if (!rank.nextLevel && rank.nextRank && rank.mastery) {
+    const next = rank.nextRank;
+    return (
+      <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
+        <EmptyState
+          icon={rank.canAscend ? <Sparkle size={28} weight="fill" /> : <LockSimple size={28} weight="fill" />}
+          title={`Sello de ${next.es} (maestría)`}
+          body={
+            <>
+              <span className="block">El curso no tiene más niveles: este sello se gana dominando lo que ya enseña.</span>
+              <ul className="mt-3 grid gap-1.5 text-left">
+                {rank.mastery.reqs.map((q) => (
+                  <li key={q.key} className="flex items-start gap-2 text-sm">
+                    <span className={q.done ? 'text-accent' : 'text-ink-3'}>{q.done ? '✓' : '○'}</span>
+                    <span className="flex-1 text-ink">{q.label}</span>
+                    <span className="text-xs text-ink-3 tabular-nums">{q.progress}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          }
+          action={
+            rank.canAscend ? (
+              <Button
+                size="lg"
+                onClick={() =>
+                  void (async () => {
+                    const from = rank.index;
+                    const to = rank.rank + 1;
+                    const ascended = await ascend(lang.id, to, undefined, from);
+                    if (ascended) await announceAchievements();
+                    setResult({ ascended, to, from });
+                  })()
+                }
+              >
+                Sellar el {next.es}
+              </Button>
+            ) : (
+              <Button onClick={() => navigate('/perfil')}>Ver mi rango</Button>
+            )
+          }
+        />
+      </div>
+    );
+  }
+
   if (!rank.nextLevel || !rank.nextRank) {
     return (
       <div className="pt-safe">
         <EmptyState
           icon={<Crown size={28} weight="fill" />}
-          title="Rango máximo del curso"
-          body="Ya ascendiste con todos los niveles que tiene el curso. Los rangos siguientes llegan con los niveles nuevos."
+          title="Sello de Jade"
+          body="Tienes el sello más alto: dominaste todo lo que enseña este curso."
           action={<Button onClick={() => navigate('/perfil')}>Ver mi rango</Button>}
         />
       </div>

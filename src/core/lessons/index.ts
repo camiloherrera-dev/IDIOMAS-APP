@@ -1,5 +1,6 @@
 import { shuffleArray } from './random';
 import { gapSentence, parseSentence, plainSentence } from './sentences';
+import { confusability, formSimilarity, hardest, sameMeaning, sameSense, sharedWords } from './hard';
 import type { ExerciseData, Guide, LanguageContent, LanguagePack, Lesson, Sentence, Term } from '../types';
 
 export type SessionItem =
@@ -95,8 +96,23 @@ function withAnswer(correct: string, wrong: string[], rand: Rand) {
   return { options, answer: options.indexOf(correct) };
 }
 
-/** distractores: primero de la misma categoría gramatical y luego del resto del pozo */
-function pickDistractors(target: Term, pool: Term[], n: number, rand: Rand, by: (t: Term) => string): Term[] {
+/**
+ * distractores: primero de la misma categoría gramatical y luego del resto del pozo.
+ * Con `hard` (pruebas y simulacros) se eligen los más parecidos a la respuesta.
+ */
+function pickDistractors(target: Term, pool: Term[], n: number, rand: Rand, by: (t: Term) => string, hard = false): Term[] {
+  if (hard) {
+    const seenHard = new Set([by(target), meaningOf(target), target.term]);
+    const cands = pool.filter((t) => t.id !== target.id && t.term !== target.term && !sameSense(target, t));
+    const out: Term[] = [];
+    for (const t of hardest(cands, (c) => confusability(target, c), cands.length, rand)) {
+      if (out.length >= n) break;
+      if (seenHard.has(by(t))) continue;
+      seenHard.add(by(t));
+      out.push(t);
+    }
+    return out;
+  }
   const seen = new Set([by(target), meaningOf(target), target.term]);
   const out: Term[] = [];
   const take = (list: Term[]) => {
@@ -121,9 +137,10 @@ export function drillFor(
   pool: Term[],
   lang: LanguagePack,
   rand: Rand = Math.random,
+  hard = false,
 ): ExerciseData | undefined {
   if (kind === 'meaning') {
-    const d = pickDistractors(t, pool, 3, rand, meaningOf);
+    const d = pickDistractors(t, pool, 3, rand, meaningOf, hard);
     if (d.length < 2) return undefined;
     return {
       type: 'multiple-choice',
@@ -135,7 +152,7 @@ export function drillFor(
     };
   }
   if (kind === 'listen') {
-    const d = pickDistractors(t, pool, 3, rand, meaningOf);
+    const d = pickDistractors(t, pool, 3, rand, meaningOf, hard);
     if (d.length < 2) return undefined;
     return {
       type: 'listen-choose',
@@ -145,7 +162,7 @@ export function drillFor(
     };
   }
   if (kind === 'reverse') {
-    const d = pickDistractors(t, pool, 3, rand, (x) => x.term);
+    const d = pickDistractors(t, pool, 3, rand, (x) => x.term, hard);
     if (d.length < 2) return undefined;
     return {
       type: 'multiple-choice',
@@ -191,6 +208,10 @@ interface SentenceCtx {
   fillers: string[];
   showReading: boolean;
   rand: Rand;
+  /** pruebas y simulacros: opciones parecidas a la respuesta y palabras de sobra al ordenar */
+  hard?: boolean;
+  /** palabra → término, para comparar categoría y lectura en los huecos */
+  termByWord?: Map<string, Term>;
 }
 
 /** un ejercicio a partir de una frase en contexto */
@@ -204,10 +225,25 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
     if (!focus.length) return undefined;
     const pick = focus[Math.floor(rand() * focus.length)];
     const inSentence = new Set(tokens.map((t) => t.word));
-    const wrong = shuffleArray(
-      [...new Set(ctx.fillers)].filter((w) => w !== pick.t.word && !inSentence.has(w)),
-      rand,
-    ).slice(0, 3);
+    const gapTerm = ctx.termByWord?.get(pick.t.word);
+    const cands = [...new Set(ctx.fillers)].filter((w) => {
+      if (w === pick.t.word || inSentence.has(w)) return false;
+      if (!ctx.hard || !gapTerm) return true;
+      // en pruebas no vale un sinónimo de la respuesta (habría dos correctas)
+      const ct = ctx.termByWord?.get(w);
+      return !ct || !sameSense(gapTerm, ct);
+    });
+    const wrong = ctx.hard
+      ? hardest(
+          cands,
+          (w) => {
+            const ct = ctx.termByWord?.get(w);
+            return gapTerm && ct ? confusability(gapTerm, ct) : formSimilarity(pick.t.word, w);
+          },
+          3,
+          rand,
+        )
+      : shuffleArray(cands, rand).slice(0, 3);
     if (wrong.length < 2) return undefined;
     return {
       type: 'multiple-choice',
@@ -221,10 +257,30 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
   }
 
   if (kind === 'meaning' || kind === 'listen') {
-    const wrong = shuffleArray(
-      [...new Set(ctx.others.map((o) => o.tr))].filter((tr) => tr !== s.tr),
-      rand,
-    ).slice(0, 2);
+    const others = ctx.others.filter(
+      (o, i, all) =>
+        o.tr !== s.tr &&
+        all.findIndex((x) => x.tr === o.tr) === i &&
+        // en pruebas no vale una traducción que diga casi lo mismo
+        (!ctx.hard || (!sameMeaning(s.tr, o.tr) && plainSentence(o, lang) !== plain)),
+    );
+    const own = tokens.map((t) => t.word);
+    // en pruebas: traducciones de frases que comparten palabras con esta, y una opción más
+    const wrong = ctx.hard
+      ? hardest(
+          others,
+          (o) =>
+            sharedWords(
+              own,
+              parseSentence(o).map((t) => t.word),
+            ) * 2,
+          3,
+          rand,
+        ).map((o) => o.tr)
+      : shuffleArray(
+          others.map((o) => o.tr),
+          rand,
+        ).slice(0, 2);
     if (wrong.length < 2) return undefined;
     const choice = withAnswer(s.tr, wrong, rand);
     return kind === 'meaning'
@@ -241,8 +297,18 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
 
   const words = tokens.map((t) => t.word).filter(Boolean);
   if (words.length < 3 || words.length > 9) return undefined;
-  if (kind === 'order') return { type: 'word-order', prompt: s.tr, words, distractors: [] };
-  return { type: 'word-order', prompt: s.tr, audioText: plain, words, distractors: [] };
+  // en pruebas, dos palabras de sobra parecidas a las de la frase
+  const extra = ctx.hard
+    ? hardest(
+        [...new Set(ctx.fillers)].filter((w) => !words.includes(w)),
+        (w) =>
+          Math.max(...words.map((x) => formSimilarity(x, w, ctx.termByWord?.get(x)?.reading, ctx.termByWord?.get(w)?.reading))),
+        2,
+        rand,
+      )
+    : [];
+  if (kind === 'order') return { type: 'word-order', prompt: s.tr, words, distractors: extra };
+  return { type: 'word-order', prompt: s.tr, audioText: plain, words, distractors: extra };
 }
 
 interface ContentIndex {
@@ -522,13 +588,25 @@ export function buildLevelTest(
     .map((r) => r.lesson)
     .filter((l) => l.level === level);
   const key = `test-${level}`;
-  const ctx: SentenceCtx = { lang, others: sentences, fillers: words.map((w) => w.term), showReading: false, rand };
+  // distractores difíciles: las palabras más parecidas de este nivel y de los anteriores
+  const order = levelsOf(content);
+  const known = order.slice(0, Math.max(0, order.indexOf(level)) + 1).flatMap((lv) => index.byLevel.get(lv) ?? []);
+  const termByWord = new Map(known.map((t) => [t.term, t]));
+  const ctx: SentenceCtx = {
+    lang,
+    others: sentences,
+    fillers: known.map((t) => t.term),
+    showReading: false,
+    rand,
+    hard: true,
+    termByWord,
+  };
   const pool = shuffleArray(words, rand);
   let w = 0;
   const drills = (kinds: DrillKind[], prefix: string): SessionItem[] =>
     kinds.flatMap((k, i) => {
       const t = pool[w++ % pool.length];
-      const data = drillFor(k, t, words, lang, rand) ?? drillFor('meaning', t, words, lang, rand);
+      const data = drillFor(k, t, known, lang, rand, true) ?? drillFor('meaning', t, known, lang, rand, true);
       return data ? [{ kind: 'exercise' as const, key: `${key}-${prefix}${i}`, data }] : [];
     });
   const fromSentences = (kinds: SentenceKind[], n: number, prefix: string) =>

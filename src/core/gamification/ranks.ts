@@ -67,6 +67,34 @@ export function classThresholds(base: number): number[] {
   return t;
 }
 
+/**
+ * Sellos de maestría: los rangos que el curso todavía no cubre con niveles no se ganan con
+ * contenido nuevo, sino dominando el que ya existe. Así Jade significa lo mismo en todos los
+ * idiomas: «dominaste todo lo que este curso enseña». Si el curso crece, la prueba del nivel
+ * nuevo da el sello que tocaba y los de maestría se corren un lugar (nadie baja de rango).
+ */
+export interface MasteryGoal {
+  /** fracción del vocabulario del curso que debe estar «sabida» (la memoria la sostiene 3 semanas o más) */
+  vocab: number;
+  /** nota mínima en el simulacro del último nivel del curso */
+  sim?: number;
+  /** vencer a todos los jefes de unidad */
+  bosses?: boolean;
+  /** tener la clase más alta (Maestro Sellador) en el rango actual */
+  maxClass?: boolean;
+}
+
+/** requisitos del sello `rank` cuando el curso tiene `levels` niveles; undefined si se gana con un nivel */
+export function masteryGoal(rank: number, levels: number): MasteryGoal | undefined {
+  const top = RANKS.length - 1;
+  if (rank <= levels || rank > top) return undefined;
+  const fromTop = top - rank; // 0 = Jade
+  if (fromTop === 0) return { vocab: 0.95, bosses: true, maxClass: true };
+  if (fromTop === 1) return { vocab: 0.8, sim: 0.8 };
+  if (fromTop === 2) return { vocab: 0.6, sim: 0.7 };
+  return { vocab: 0.4, sim: 0.6 };
+}
+
 /** nota mínima en la prueba de ascenso */
 export const ASCENT_SCORE = 0.7;
 
