@@ -134,7 +134,11 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
 function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: string }) {
   const m = RANKS[rank.rank];
   const target = rank.title.target;
-  const level = rank.nextLevel ? `${shortLevel(rank.nextLevel.name)} en curso` : 'Nivel máximo';
+  const level = rank.nextLevel
+    ? `${shortLevel(rank.nextLevel.name)} en curso`
+    : rank.nextRank
+      ? 'Maestría del curso'
+      : 'Nivel máximo';
   return (
     <>
       <div className="relative mx-auto w-fit">
@@ -213,6 +217,35 @@ function RanksSheet({ open, onClose, rank, lang }: { open: boolean; onClose: () 
   return (
     <Sheet open={open} onClose={onClose} title={`Rangos · ${lang.name}`}>
       <div className="hanko px-2 pb-4">
+        {rank.nextRank && rank.mastery && (
+          <div className="mb-4 rounded-[14px] bg-[var(--hk-soft)] px-4 py-3.5">
+            <p className="text-sm font-semibold text-[var(--hk-ink)]">Siguiente sello: {rank.nextRank.es} (maestría)</p>
+            <p className="mt-0.5 text-sm text-[var(--hk-muted)]">
+              El curso no tiene más niveles: este sello se gana dominando lo que ya enseña.
+            </p>
+            <ul className="mt-2.5 grid gap-1.5">
+              {rank.mastery.reqs.map((q) => (
+                <li key={q.key} className="flex items-start gap-2 text-sm">
+                  {q.done ? (
+                    <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-[var(--hk-accent)]" aria-label="Cumplido" />
+                  ) : (
+                    <span
+                      aria-label="Pendiente"
+                      className="mt-1 size-3.5 shrink-0 rounded-full border-2 border-[var(--hk-muted)]"
+                    />
+                  )}
+                  <span className="min-w-0 flex-1 text-[var(--hk-ink)]">{q.label}</span>
+                  <span className="shrink-0 text-xs text-[var(--hk-muted)] tabular-nums">{q.progress}</span>
+                </li>
+              ))}
+            </ul>
+            {rank.canAscend && (
+              <Button className="mt-3 w-full" onClick={() => navigate('/ascenso')}>
+                Sellar el {rank.nextRank.es} <ArrowRight size={18} weight="bold" />
+              </Button>
+            )}
+          </div>
+        )}
         {rank.nextRank && rank.nextLevel && (
           <div className="mb-4 rounded-[14px] bg-[var(--hk-soft)] px-4 py-3.5">
             <p className="text-sm font-semibold text-[var(--hk-ink)]">Siguiente sello: {rank.nextRank.es}</p>
@@ -262,7 +295,9 @@ function RanksSheet({ open, onClose, rank, lang }: { open: boolean; onClose: () 
                         ? h
                           ? `Ascendiste como ${CLASSES[h.cls].es} · ${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' })}`
                           : `Al aprobar ${shortLevel(lv.name)}`
-                        : 'El curso todavía no llega a este nivel'}
+                        : h
+                          ? `Ascendiste como ${CLASSES[h.cls].es} · ${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' })}`
+                          : 'Sello de maestría: dominar todo el curso'}
                   </span>
                 </span>
                 {got ? (

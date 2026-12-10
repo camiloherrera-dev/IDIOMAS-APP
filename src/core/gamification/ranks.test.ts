@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CLASSES, RANKS, classOf, classThresholds, levelBase, materialLabel, title } from './ranks';
+import { CLASSES, RANKS, classOf, classThresholds, levelBase, masteryGoal, materialLabel, title } from './ranks';
 
 describe('rangos y clases', () => {
   it('los umbrales escalan con la base del nivel', () => {
@@ -49,5 +49,19 @@ describe('ascenso', () => {
     // sin clase (versiones anteriores): la fila no lleva el campo
     await ascend('zh', 2, database);
     expect(await database.achievements.get('rank:zh:2')).not.toHaveProperty('cls');
+  });
+});
+
+describe('sellos de maestría', () => {
+  it('los niveles del curso dan sellos; lo que falta hasta Jade es maestría', () => {
+    // chino y alemán: 4 niveles → Oro y Jade de maestría
+    expect(masteryGoal(4, 4)).toBeUndefined();
+    expect(masteryGoal(5, 4)).toEqual({ vocab: 0.8, sim: 0.8 });
+    expect(masteryGoal(6, 4)).toEqual({ vocab: 0.95, bosses: true, maxClass: true });
+    // portugués: 3 niveles → Plata, Oro y Jade
+    expect(masteryGoal(4, 3)).toEqual({ vocab: 0.6, sim: 0.7 });
+    // un curso de 6 niveles no tiene maestría
+    expect(masteryGoal(6, 6)).toBeUndefined();
+    expect(masteryGoal(7, 4)).toBeUndefined();
   });
 });

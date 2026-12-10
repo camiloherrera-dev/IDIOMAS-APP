@@ -240,10 +240,19 @@ export function TodayPage() {
                     <Crown size={22} weight="fill" />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block font-semibold">Prueba de ascenso disponible</span>
-                    <span className="block text-sm text-ink-3">
-                      Terminaste {rank.nextLevel?.name}: apruébala con 70 % y sellas tu rango en {rank.nextRank.es}.
-                    </span>
+                    {rank.nextLevel ? (
+                      <>
+                        <span className="block font-semibold">Prueba de ascenso disponible</span>
+                        <span className="block text-sm text-ink-3">
+                          Terminaste {rank.nextLevel.name}: apruébala con 70 % y sellas tu rango en {rank.nextRank.es}.
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="block font-semibold">Sello de {rank.nextRank.es} disponible</span>
+                        <span className="block text-sm text-ink-3">Cumpliste los requisitos de maestría. Séllalo.</span>
+                      </>
+                    )}
                   </span>
                   <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />
                 </Link>
