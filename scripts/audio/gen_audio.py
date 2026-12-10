@@ -118,7 +118,11 @@ def number_words(t, lang):
 
 
 def letters(t, lang):
-    t = number_words(t.lower(), lang).replace('ß', 'ss')  # después de los números: «dreißig» también lleva ß
+    t = t.lower().replace('%', ' prozent ').replace('€', ' euro ')
+    t = re.sub(r'\b(\d{1,2})[:.](\d{2})(\s*uhr)?', r'\1 uhr \2', t)  # 8:15 Uhr y 8.15 Uhr = acht Uhr fünfzehn
+    t = number_words(t, lang).replace('ß', 'ss')  # después de los números: «dreißig» también lleva ß
+    # Whisper escribe 100 y 1000 en cifras: «einhundert» y «hundert» son lo mismo
+    t = re.sub(r'\bein(hundert|tausend)', r'\1', t)
     t = unicodedata.normalize('NFD', t)
     return ''.join(c for c in t if c.isalnum() and not unicodedata.combining(c))
 
