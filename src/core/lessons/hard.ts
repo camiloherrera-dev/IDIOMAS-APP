@@ -54,9 +54,25 @@ export function formSimilarity(a: string, b: string, ra?: string, rb?: string): 
   return s;
 }
 
+/**
+ * Clases cerradas (conjunciones, partículas, preposiciones): entre ellas suele haber varias que
+ * caben en el mismo hueco (尽管…还是 / 尽管…但是), así que en «completar la frase» no se usan
+ * como distractores de una palabra de su misma clase.
+ */
+const CLOSED = /conjunci|part[ií]cula|preposici|art[ií]culo|clasificador/;
+export const isClosedClass = (t?: Term) => !!t?.pos && CLOSED.test(t.pos);
+
+/** ¿comparten categoría? («verbo / sustantivo» comparte con «verbo») */
+const sharePos = (a?: string, b?: string) => {
+  if (!a || !b) return false;
+  const pb = new Set(b.split('/').map((x) => x.trim()));
+  return a.split('/').some((x) => pb.has(x.trim()));
+};
+export const samePos = (a: Term, b: Term) => sharePos(a.pos, b.pos);
+
 /** qué tan fácil es confundir `cand` con `target` */
 export function confusability(target: Term, cand: Term): number {
-  const pos = target.pos && cand.pos && target.pos === cand.pos ? 4 : 0;
+  const pos = sharePos(target.pos, cand.pos) ? 4 : 0;
   return pos + formSimilarity(target.term, cand.term, target.reading, cand.reading);
 }
 
@@ -90,8 +106,9 @@ function glosses(t: Term): string[] {
  * 但 y 但是 son «pero»). Esas no sirven como distractor: habría dos respuestas correctas.
  */
 export function sameSense(a: Term, b: Term): boolean {
-  const ga = new Set(glosses(a));
-  return glosses(b).some((g) => ga.has(g));
+  const ga = glosses(a);
+  // misma acepción, o una contenida en la otra («inscribirse» / «inscribirse a un examen», «frente a» / «al frente»)
+  return glosses(b).some((gb) => ga.some((g) => g === gb || sameMeaning(g, gb)));
 }
 
 const STOP = new Set(

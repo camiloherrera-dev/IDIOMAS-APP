@@ -1,6 +1,6 @@
 import { shuffleArray } from './random';
 import { gapSentence, parseSentence, plainSentence } from './sentences';
-import { confusability, formSimilarity, hardest, sameMeaning, sameSense, sharedWords } from './hard';
+import { confusability, formSimilarity, hardest, isClosedClass, sameMeaning, samePos, sameSense, sharedWords } from './hard';
 import type { ExerciseData, Guide, LanguageContent, LanguagePack, Lesson, Sentence, Term } from '../types';
 
 export type SessionItem =
@@ -229,9 +229,12 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
     const cands = [...new Set(ctx.fillers)].filter((w) => {
       if (w === pick.t.word || inSentence.has(w)) return false;
       if (!ctx.hard || !gapTerm) return true;
-      // en pruebas no vale un sinónimo de la respuesta (habría dos correctas)
+      // en pruebas no vale un sinónimo de la respuesta (habría dos correctas), ni otra palabra de
+      // una clase cerrada de la misma categoría (dos conjunciones pueden caber en el mismo hueco)
       const ct = ctx.termByWord?.get(w);
-      return !ct || !sameSense(gapTerm, ct);
+      if (!ct) return true;
+      if (sameSense(gapTerm, ct)) return false;
+      return !(isClosedClass(gapTerm) && samePos(gapTerm, ct));
     });
     const wrong = ctx.hard
       ? hardest(
