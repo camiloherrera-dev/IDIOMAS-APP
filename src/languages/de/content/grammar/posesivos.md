@@ -90,7 +90,7 @@ El contexto casi siempre lo aclara: si va seguido de un verbo, es el pronombre; 
 
 **der Vater** (papá), **die Mutter** (mamá), **die Eltern** (papás, siempre plural), **der Sohn** (hijo), **die Tochter** (hija), **der Bruder** (hermano), **die Schwester** (hermana), **die Geschwister** (hermanos, en general), **der Großvater / Opa**, **die Großmutter / Oma**, **der Onkel**, **die Tante**, **der Cousin**, **die Cousine**, **der Mann** (esposo), **die Frau** (esposa).
 
-**Falsos amigos:** **die Eltern** son los papás, no "los ancianos". Y para "mis hermanos" (hombres y mujeres) se dice **meine Geschwister**, no "meine Brüder" (que serían solo hombres).
+**Falsos amigos:** Para "mis hermanos" (hombres y mujeres) se dice **meine Geschwister**, no "meine Brüder" (que serían solo hombres).
 
 ## Avance: el acusativo
 

@@ -154,7 +154,7 @@ Con preposición (el sustantivo va sin artículo o con uno fijo):
 Fíjate en las parejas: **stehen / kommen** describen un estado o algo que pasa solo; **stellen / bringen / setzen** indican que alguien lo causa.
 
 ```ejemplos
-Wir müssen bis morgen eine Entscheidung treffen. | Tenemos que tomar una decisión hasta mañana.
+Wir müssen bis morgen eine Entscheidung treffen. | Tenemos que tomar una decisión para mañana.
 Darf ich Ihnen eine Frage stellen? | ¿Puedo hacerle una pregunta?
 Ein Umzug kommt für mich nicht in Frage. | Un trasteo no es una opción para mí.
 Bitte geben Sie mir bis Freitag Bescheid. | Por favor avíseme hasta el viernes.
