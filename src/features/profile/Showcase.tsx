@@ -2,6 +2,7 @@ import { CalendarCheck, CaretDown, Crown, Exam, Fire, LockSimple, Target, Trophy
 import { cn } from '@/components/ui/cn';
 import { ACHIEVEMENTS, computeStreak } from '@/core/gamification';
 import { examScale } from '@/core/gamification/missions';
+import { CLASSES, RANKS } from '@/core/gamification/ranks';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import type { AchievementRow, DailyStatRow } from '@/db';
 import { Tx } from '@/i18n/Tx';
@@ -25,12 +26,15 @@ export function Showcase({
   marks,
   stats,
   bestStreak,
+  ascents = [],
 }: {
   lang: LanguagePack;
   content?: LanguageContent;
   marks: AchievementRow[];
   stats: DailyStatRow[];
   bestStreak: number;
+  /** ascensos de rango con la clase que se tenía al ascender */
+  ascents?: { n: number; cls: number }[];
 }) {
   const byId = new Map(marks.map((m) => [m.id, m]));
   const earned = ACHIEVEMENTS.filter((a) => byId.has(a.id)).sort(
@@ -84,6 +88,13 @@ export function Showcase({
             {goalBest} {goalBest === 1 ? 'día' : 'días'}
           </span>
         </li>
+        {ascents.map((a) => (
+          <li key={a.n} className="flex items-center gap-2.5 text-sm">
+            <Crown size={18} weight="fill" className="text-accent" />
+            <span className="flex-1">Ascenso a {RANKS[a.n].en}</span>
+            <span className="font-semibold">como {CLASSES[a.cls].en}</span>
+          </li>
+        ))}
         {sims.map(({ level, sim }) => {
           const scale = examScale(lang.id, level.id);
           const best = sim.best ?? 0;

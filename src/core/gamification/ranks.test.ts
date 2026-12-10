@@ -30,3 +30,18 @@ describe('rangos y clases', () => {
     expect(CLASSES).toHaveLength(7);
   });
 });
+
+describe('ascenso', () => {
+  it('guarda la clase con la que se asciende y no repite el ascenso', async () => {
+    const { LingoDB } = await import('@/db');
+    const { ascend } = await import('./actions');
+    const database = new LingoDB(`ascend-${Math.random()}`);
+    expect(await ascend('zh', 1, database, 4)).toBe(true);
+    expect(await database.achievements.get('rank:zh:1')).toMatchObject({ cls: 4 });
+    expect(await ascend('zh', 1, database, 6)).toBe(false);
+    expect((await database.achievements.get('rank:zh:1'))?.cls).toBe(4);
+    // sin clase (versiones anteriores): la fila no lleva el campo
+    await ascend('zh', 2, database);
+    expect(await database.achievements.get('rank:zh:2')).not.toHaveProperty('cls');
+  });
+});

@@ -161,6 +161,8 @@ export interface AchievementRow {
   best?: number;
   /** escudos disponibles */
   count?: number;
+  /** ascenso (rank:…): índice de la clase que tenías en el rango anterior al ascender (0 = Beast) */
+  cls?: number;
 }
 
 export interface MetaRow {

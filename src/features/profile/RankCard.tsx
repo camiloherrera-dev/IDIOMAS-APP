@@ -74,6 +74,28 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
         <p className="mt-4 text-sm text-ink-3">Rango máximo de este curso.</p>
       )}
 
+      {r.history.length > 0 && (
+        <div className="mt-4">
+          <h3 className="text-sm font-semibold text-ink-2">Trayectoria</h3>
+          <ol className="mt-1.5 grid gap-1">
+            {r.history.map((h) => (
+              <li key={h.n} className="flex items-center gap-2.5 text-sm">
+                <Crown size={14} weight="fill" className="shrink-0 text-accent" />
+                <span className="min-w-0 flex-1">
+                  <span className="font-semibold">
+                    {RANKS[h.n - 1].en} {CLASSES[h.cls].en}
+                  </span>
+                  <span className="text-ink-3"> → {RANKS[h.n].en}</span>
+                </span>
+                <span className="text-xs text-ink-3 tabular-nums">
+                  {new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short' })}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+
       <details className="group mt-4">
         <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-semibold text-ink-2">
           Rangos y clases
@@ -122,14 +144,6 @@ export function RankCard({ r, maxRank }: { r: Rank; maxRank: number }) {
             </li>
           ))}
         </ul>
-        {r.history.length > 0 && (
-          <p className="mt-3 text-xs text-ink-3">
-            Ascensos:{' '}
-            {r.history
-              .map((h) => `${RANKS[h.n].en} (${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short' })})`)
-              .join(' · ')}
-          </p>
-        )}
       </details>
     </section>
   );

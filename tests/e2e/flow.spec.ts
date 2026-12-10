@@ -68,6 +68,8 @@ test('flujo completo: onboarding, lección, repaso y pantallas', async ({ page }
   // cambiar a chino desde el selector
   await page.getByRole('button', { name: /Portugués/ }).click();
   await page.getByRole('button', { name: /Chino mandarín/ }).click();
+  // el diálogo se cierra con animación: mientras tanto su opción también se llama así
+  await expect(page.getByRole('dialog', { name: 'Idioma' })).toBeHidden();
   await expect(page.getByRole('button', { name: /Chino mandarín/ })).toBeVisible();
   await page.getByRole('button', { name: 'Empezar la primera lección' }).click();
   await page.locator('footer').getByRole('button', { name: 'Entendido' }).waitFor();

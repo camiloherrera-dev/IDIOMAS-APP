@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { ascend, recordSimulacro } from '@/core/gamification/actions';
-import { ASCENT_SCORE, RANKS, title } from '@/core/gamification/ranks';
+import { ASCENT_SCORE, CLASSES, RANKS, title } from '@/core/gamification/ranks';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
@@ -22,7 +22,14 @@ export function AscensionPage() {
   const reduce = useReducedMotion();
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [started, setStarted] = useState(false);
-  const [result, setResult] = useState<{ summary: SessionSummary; score: number; ascended: boolean; to: number } | null>(null);
+  const [result, setResult] = useState<{
+    summary: SessionSummary;
+    score: number;
+    ascended: boolean;
+    to: number;
+    /** clase con la que se ascendió */
+    from: number;
+  } | null>(null);
 
   const level = rank?.nextLevel?.id;
   useEffect(() => {
@@ -51,9 +58,16 @@ export function AscensionPage() {
             {r.zh}
           </p>
           <p className="text-ink-3">{r.py}</p>
-          <p className="mx-auto mt-6 max-w-[32ch] text-ink-2">
-            Aprobaste la prueba de {rank.nextLevel?.name ?? 'nivel'} con {Math.round(result.score * 100)} %. Empiezas como{' '}
-            <strong>{t.en}</strong>: tu clase vuelve a Beast y sube con el XP que ganes en este rango.
+          <p className="mx-auto mt-6 max-w-[34ch] text-ink-2">
+            Aprobaste la prueba de {rank.nextLevel?.name ?? 'nivel'} con {Math.round(result.score * 100)} % y ascendiste como{' '}
+            <strong className="text-ink">
+              {RANKS[result.to - 1].en} {CLASSES[result.from].en}
+            </strong>
+            . Queda guardado en tu perfil.
+          </p>
+          <p className="mx-auto mt-3 max-w-[34ch] text-sm text-ink-3">
+            Ahora eres <strong className="text-ink-2">{t.en}</strong>. Nueva meta: {r.en} {CLASSES[CLASSES.length - 1].en}, con el
+            XP que ganes en este rango.
           </p>
         </motion.div>
         <Button size="lg" className="mt-8 w-full" onClick={() => navigate('/perfil', { replace: true })}>
@@ -141,9 +155,10 @@ export function AscensionPage() {
         void (async () => {
           await recordSimulacro(lang.id, level, score);
           await completePractice(lang.id, summary, 'test');
-          const ascended = score >= ASCENT_SCORE && (await ascend(lang.id, to));
+          const from = rank.index;
+          const ascended = score >= ASCENT_SCORE && (await ascend(lang.id, to, undefined, from));
           if (ascended) await announceAchievements();
-          setResult({ summary, score, ascended, to });
+          setResult({ summary, score, ascended, to, from });
         })();
       }}
     />

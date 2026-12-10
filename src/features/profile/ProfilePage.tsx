@@ -84,7 +84,16 @@ export function ProfilePage() {
       <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
     </dl>
   );
-  const showcase = <Showcase lang={lang} content={content} marks={data.marks} stats={data.stats} bestStreak={data.streak.best} />;
+  const showcase = (
+    <Showcase
+      lang={lang}
+      content={content}
+      marks={data.marks}
+      stats={data.stats}
+      bestStreak={data.streak.best}
+      ascents={rank?.history}
+    />
+  );
   const cover = coverage && coverage.length > 0 && <CoverageCard rows={coverage} />;
   const heatmap = <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />;
   const forecastCard = <Forecast buckets={data.fc} />;

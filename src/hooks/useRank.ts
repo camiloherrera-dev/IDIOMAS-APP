@@ -41,9 +41,19 @@ export function useRank(lang: LanguagePack | undefined, content: LanguageContent
       lessons: { done: lessonsDone, total: lessons.length },
       canAscend: !!nextLevel && lessons.length > 0 && lessonsDone === lessons.length,
       history: marks
-        .map((m) => ({ n: Number(m.id.split(':')[2]), at: m.unlockedAt }))
-        .filter((h) => h.n >= 1)
-        .sort((a, b) => a.n - b.n),
+        .map((m) => ({ n: Number(m.id.split(':')[2]), at: m.unlockedAt, cls: m.cls }))
+        .filter((h) => h.n >= 1 && h.n <= max)
+        .sort((a, b) => a.n - b.n)
+        .map((h, i, all) => {
+          if (h.cls !== undefined) return { n: h.n, at: h.at, cls: h.cls };
+          // ascensos de antes de guardar la clase: se calcula con el XP de ese rango y los umbrales de su nivel
+          const from = i > 0 ? dayKey(new Date(all[i - 1].at)) : '';
+          const to = dayKey(new Date(h.at));
+          const xpThen = stats.filter((s) => s.date >= from && s.date <= to).reduce((a, s) => a + s.xp, 0);
+          const lv = lang.levels[h.n - 1];
+          const sz = levelSize(content, lv.id, lang);
+          return { n: h.n, at: h.at, cls: classOf(xpThen, classThresholds(levelBase(sz.lessons, sz.exercises))).index };
+        }),
     };
   }, [lang?.id, content]);
 }
