@@ -73,9 +73,15 @@ def keys_for(lang, level):
 
 # ---------------------------------------------------------------- voces
 
+# variantes del muestreo de Piper (noise_scale, noise_scale_w): cada una pronuncia un poco distinto
+NOISE = [(0.667, 0.8), (0.8, 1.0), (0.333, 0.5)]
+
+
 def load_voices(lang):
+    """voces principales de mujer y de hombre, y las de respaldo (solo para rescatar lo que las principales no dicen bien)"""
     cfg = json.load(open(f'{ROOT}/scripts/audio/voices-{lang}.json', encoding='utf-8'))
-    return [tuple(v) for v in cfg['female']], [tuple(v) for v in cfg['male']]
+    tup = lambda k: [tuple(v) for v in cfg.get(k, [])]
+    return tup('female'), tup('male'), tup('female_backup'), tup('male_backup')
 
 
 def pool_for(key, fem, mas):
@@ -83,14 +89,17 @@ def pool_for(key, fem, mas):
     return fem if p == str(PITCH['F']) else mas if p == str(PITCH['M']) else fem + mas
 
 
-def voice_order(key, fem, mas, rescue=False):
-    """voces a probar, en orden: la fija del texto (por su hash) y las demás de su grupo; al rescatar, todas"""
-    text = key.partition('|p')[0]
+def voice_order(key, fem, mas, fem_b=(), mas_b=(), rescue=False):
+    """intentos (voz, velocidad, ruido) en orden: la voz fija del texto (por su hash) y las demás de su grupo;
+    al rescatar, más velocidades y variantes de ruido y, al final, las voces de respaldo del grupo"""
+    text, _, p = key.partition('|p')
     pool = pool_for(key, fem, mas)
     h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
     order = [pool[(h + i) % len(pool)] for i in range(len(pool))]
-    if not rescue: return [(v, BASE_SPEED) for v in order[:3]]
-    return [(v, s) for s in (BASE_SPEED, 1.0, 0.8) for v in order]
+    if not rescue: return [(v, BASE_SPEED, NOISE[0]) for v in order[:3]]
+    backup = list(fem_b) if p == str(PITCH['F']) else list(mas_b) if p == str(PITCH['M']) else list(fem_b) + list(mas_b)
+    main = [(v, s, n) for n in NOISE for s in (BASE_SPEED, 1.0) for v in order]
+    return main + [(v, s, n) for n in NOISE[:2] for s in (BASE_SPEED, 1.0) for v in backup]
 
 
 def kid(lang, key):
@@ -109,7 +118,7 @@ def number_words(t, lang):
 
 
 def letters(t, lang):
-    t = number_words(t.lower().replace('ß', 'ss'), lang)
+    t = number_words(t.lower(), lang).replace('ß', 'ss')  # después de los números: «dreißig» también lleva ß
     t = unicodedata.normalize('NFD', t)
     return ''.join(c for c in t if c.isalnum() and not unicodedata.combining(c))
 
@@ -169,17 +178,18 @@ def main():
 
     import sherpa_onnx, soundfile as sf
     threads = min(4, os.cpu_count() or 2)
-    fem, mas = load_voices(lang)
+    fem, mas, fem_b, mas_b = load_voices(lang)
     engines = {}
 
-    def tts_for(name):
-        if name not in engines:
+    def tts_for(name, noise):
+        if (name, noise) not in engines:
             d = glob.glob(f'{models}/vits-piper-*-{name}')[0]
             onnx = glob.glob(f'{d}/*.onnx')[0]
-            engines[name] = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-                vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=onnx, tokens=f'{d}/tokens.txt', data_dir=f'{d}/espeak-ng-data'),
+            engines[name, noise] = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+                vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=onnx, tokens=f'{d}/tokens.txt', data_dir=f'{d}/espeak-ng-data',
+                                                           noise_scale=noise[0], noise_scale_w=noise[1]),
                 num_threads=threads)))
-        return engines[name]
+        return engines[name, noise]
 
     clean = None
     if asr_dir:
@@ -211,8 +221,8 @@ def main():
             continue
         if key in failed and not rescue: continue
         chosen = None
-        for (name, sid), speed in voice_order(key, fem, mas, rescue):
-            a = tts_for(name).generate(text, sid=sid, speed=speed)
+        for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue):
+            a = tts_for(name, noise).generate(text, sid=sid, speed=speed)
             if not len(a.samples): continue
             sr = a.sample_rate
             # se verifica el audio final, con su silencio: sin él, Whisper se equivoca más en palabras sueltas
