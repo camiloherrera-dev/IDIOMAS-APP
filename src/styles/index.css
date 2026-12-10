@@ -347,3 +347,40 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Hanko (identidad de marca): por ahora solo en el perfil ----------
+   Papel en claro y Tinta en oscuro. El rojo es solo para la tinta de los sellos. */
+.hanko {
+  --hk-bg: #e9e2d3;
+  --hk-app: #f7f2e8;
+  --hk-surface: #fffdf8;
+  --hk-line: #e2d9c7;
+  --hk-ink: #1f1d1a;
+  --hk-muted: #6a6358;
+  --hk-soft: #eee6d6;
+  --hk-accent: #2f6b4a;
+  --hk-on-accent: #fffdf8;
+  --hk-link: #2f6b4a;
+  --hk-seal: #d63f2c;
+  --hk-ghost: #cfc5b3;
+}
+.dark .hanko {
+  --hk-bg: #0d0e0c;
+  --hk-app: #161714;
+  --hk-surface: #1f201c;
+  --hk-line: #34362f;
+  --hk-ink: #efebe2;
+  --hk-muted: #a6a196;
+  --hk-soft: #2a2c27;
+  --hk-accent: #5fa77e;
+  --hk-on-accent: #0e1a13;
+  --hk-link: #86c9a4;
+  --hk-seal: #e85742;
+  --hk-ghost: #4a4c45;
+}
+.font-hk-serif {
+  font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
+}
+.font-hk-cjk {
+  font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'Noto Sans SC', serif;
+}

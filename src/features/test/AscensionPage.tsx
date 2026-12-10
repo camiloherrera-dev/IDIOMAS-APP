@@ -7,6 +7,8 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { ascend, recordSimulacro } from '@/core/gamification/actions';
 import { ASCENT_SCORE, CLASSES, RANKS, title } from '@/core/gamification/ranks';
+import { HankoSeal } from '@/components/hanko/HankoSeal';
+import { Mascot } from '@/components/hanko/Mascot';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
@@ -40,34 +42,33 @@ export function AscensionPage() {
 
   if (result?.ascended) {
     const r = RANKS[result.to];
-    const t = title(result.to, 0);
+    const t = title(result.to, 0, lang.id);
+    const prev = title(result.to - 1, result.from, lang.id);
     return (
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col items-center justify-center px-6 text-center">
         <motion.div
           initial={reduce ? false : { scale: 0.6, opacity: 0, rotate: -12 }}
           animate={{ scale: 1, opacity: 1, rotate: 0 }}
           transition={{ type: 'spring', stiffness: 160, damping: 14 }}
-          className="flex size-28 items-center justify-center rounded-full bg-accent text-accent-ink shadow-[0_0_0_10px_var(--c-accent-soft)]"
+          className="hanko relative"
         >
-          <Crown size={56} weight="fill" />
+          <Mascot rank={result.to} size={120} mood="happy" pose="wave" />
+          <HankoSeal size={64} className="absolute -right-12 bottom-0" />
         </motion.div>
         <motion.div initial={reduce ? false : { y: 16, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.35 }}>
           <p className="mt-8 text-sm font-semibold tracking-[0.2em] text-accent uppercase">Ascenso</p>
-          <h1 className="mt-2 text-4xl font-bold tracking-tight">{r.en}</h1>
-          <p className="mt-1 text-2xl font-han" lang="zh-CN">
-            {r.zh}
-          </p>
-          <p className="text-ink-3">{r.py}</p>
+          <h1 className="font-hk-serif mt-2 text-4xl font-bold tracking-tight">Sello de {r.es}</h1>
+          {lang.id in { zh: 1, de: 1, pt: 1 } && (
+            <p className="mt-1 text-lg text-ink-3">{lang.id === 'zh' ? `${r.zh}印` : r[lang.id as 'de' | 'pt']}</p>
+          )}
           <p className="mx-auto mt-6 max-w-[34ch] text-ink-2">
             Aprobaste la prueba de {rank.nextLevel?.name ?? 'nivel'} con {Math.round(result.score * 100)} % y ascendiste como{' '}
-            <strong className="text-ink">
-              {RANKS[result.to - 1].en} {CLASSES[result.from].en}
-            </strong>
-            . Queda guardado en tu perfil.
+            <strong className="text-ink">{prev.es}</strong>. Queda guardado en tu perfil.
           </p>
           <p className="mx-auto mt-3 max-w-[34ch] text-sm text-ink-3">
-            Ahora eres <strong className="text-ink-2">{t.en}</strong>. Nueva meta: {r.en} {CLASSES[CLASSES.length - 1].en}, con el
-            XP que ganes en este rango.
+            Ahora eres <strong className="text-ink-2">{t.es}</strong>
+            {t.target && <> ({t.target})</>}. Nueva meta: {CLASSES[CLASSES.length - 1].es} de {r.es}, con el XP que ganes en este
+            rango.
           </p>
         </motion.div>
         <Button size="lg" className="mt-8 w-full" onClick={() => navigate('/perfil', { replace: true })}>
@@ -110,7 +111,7 @@ export function AscensionPage() {
       <div className="pt-safe">
         <EmptyState
           icon={<LockSimple size={28} weight="fill" />}
-          title={`Prueba de ascenso a ${rank.nextRank.en}`}
+          title={`Prueba de ascenso al Sello de ${rank.nextRank.es}`}
           body={`Se abre cuando termines todas las lecciones de ${rank.nextLevel.name}: llevas ${rank.lessons.done} de ${rank.lessons.total}.`}
           action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
         />
@@ -126,8 +127,8 @@ export function AscensionPage() {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={<Sparkle size={28} weight="fill" />}
-          title={`Prueba de ascenso: ${rank.nextRank.en} ${rank.nextRank.zh}`}
-          body={`La prueba de ${rank.nextLevel.name}: ${items.filter((i) => i.kind === 'exercise').length} preguntas de escucha, lectura y escritura. Con ${Math.round(ASCENT_SCORE * 100)} % o más al primer intento asciendes a ${rank.nextRank.en}. No marca lecciones ni cambia tu mazo.`}
+          title={`Prueba de ascenso: Sello de ${rank.nextRank.es}`}
+          body={`La prueba de ${rank.nextLevel.name}: ${items.filter((i) => i.kind === 'exercise').length} preguntas de escucha, lectura y escritura. Con ${Math.round(ASCENT_SCORE * 100)} % o más al primer intento asciendes al Sello de ${rank.nextRank.es}. No marca lecciones ni cambia tu mazo.`}
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => setStarted(true)}>

@@ -1,41 +1,51 @@
 /**
- * Rangos y clases, en inglés y en chino. El título junta los dos: «Transcendent Devil» (超凡魔鬼).
- * - Rango: uno por nivel del curso, y se sube aprobando la prueba de ascenso del nivel.
- * - Clase: según el XP ganado desde el último ascenso; vuelve a Beast con cada rango nuevo.
+ * Rangos y clases de Hanko (el sello personal japonés). El título junta los dos: «Escriba de Bambú».
+ * - Rango = material del sello: uno por nivel del curso, se sube aprobando la prueba de ascenso.
+ * - Clase = oficio con el sello: según el XP ganado desde el último ascenso; vuelve a Aprendiz al ascender.
+ * Todo es por idioma: se puede ser Grabador de Bronce en chino y Aprendiz de Madera en alemán.
+ * Las traducciones al chino, alemán y portugués no las ha revisado un nativo todavía.
  */
 
 export interface Named {
-  /** nombre en inglés (como en las novelas de este estilo) */
-  en: string;
+  es: string;
   zh: string;
-  py: string;
+  de: string;
+  pt: string;
 }
 
-/** rango n = niveles ascendidos (0 = ninguno) */
-export const RANKS: Named[] = [
-  { en: 'Sleeper', zh: '沉睡者', py: 'chénshuìzhě' },
-  { en: 'Awakened', zh: '觉醒者', py: 'juéxǐngzhě' },
-  { en: 'Ascended', zh: '飞升者', py: 'fēishēngzhě' },
-  { en: 'Transcendent', zh: '超凡者', py: 'chāofánzhě' },
-  { en: 'Supreme', zh: '至尊', py: 'zhìzūn' },
-  { en: 'Sacred', zh: '神圣者', py: 'shénshèngzhě' },
-  { en: 'Divine', zh: '神', py: 'shén' },
+/** colores del material: cuerpo de la mascota, fondo y borde de la etiqueta, y su texto */
+export interface Material extends Named {
+  body: string;
+  bg: string;
+  bd: string;
+  fg: string;
+}
+
+/** rango n = niveles ascendidos (0 = Madera, el inicial) */
+export const RANKS: Material[] = [
+  { es: 'Madera', zh: '木', de: 'Holz', pt: 'Madeira', body: '#E3C9A3', bg: '#EBD9BE', bd: '#9C7449', fg: '#6B4A2B' },
+  { es: 'Bambú', zh: '竹', de: 'Bambus', pt: 'Bambu', body: '#DCE6BD', bg: '#DDE8C7', bd: '#6E8B3D', fg: '#3F5A1E' },
+  { es: 'Piedra', zh: '石', de: 'Stein', pt: 'Pedra', body: '#ECE3D2', bg: '#E8E1D4', bd: '#8A8172', fg: '#4A443A' },
+  { es: 'Bronce', zh: '铜', de: 'Bronze', pt: 'Bronze', body: '#E2BC93', bg: '#EBCFB0', bd: '#A0622D', fg: '#6E3F16' },
+  { es: 'Plata', zh: '银', de: 'Silber', pt: 'Prata', body: '#E6EAEE', bg: '#ECEFF2', bd: '#8E99A4', fg: '#4A5560' },
+  { es: 'Oro', zh: '金', de: 'Gold', pt: 'Ouro', body: '#F3DC94', bg: '#F6E3B0', bd: '#C8973E', fg: '#7A5714' },
+  { es: 'Jade', zh: '玉', de: 'Jade', pt: 'Jade', body: '#C3E3D3', bg: '#D3EBE1', bd: '#2F7D6B', fg: '#1D5245' },
 ];
 
 /**
  * Clases por XP desde el último ascenso. Los umbrales no son fijos: son una fracción de la
  * «base» del nivel que estudias (lo que dan sus lecciones bien hechas más el repaso normal).
- * - Solo con lecciones y repaso llegas a Tyrant, y a Terror si casi no fallas.
- * - Titan pide un 25 % por encima de la base: misiones, reto semanal, práctica, lecturas, jefes.
+ * - Solo con lecciones y repaso llegas a Calígrafo, y a Guardasellos si casi no fallas.
+ * - Maestro Sellador pide un 25 % por encima de la base: misiones, reto semanal, práctica, lecturas, jefes.
  */
 export const CLASSES: (Named & { factor: number })[] = [
-  { en: 'Beast', zh: '野兽', py: 'yěshòu', factor: 0 },
-  { en: 'Monster', zh: '怪物', py: 'guàiwù', factor: 0.08 },
-  { en: 'Demon', zh: '恶魔', py: 'èmó', factor: 0.22 },
-  { en: 'Devil', zh: '魔鬼', py: 'móguǐ', factor: 0.42 },
-  { en: 'Tyrant', zh: '暴君', py: 'bàojūn', factor: 0.65 },
-  { en: 'Terror', zh: '恐怖', py: 'kǒngbù', factor: 0.9 },
-  { en: 'Titan', zh: '泰坦', py: 'tàitǎn', factor: 1.25 },
+  { es: 'Aprendiz', zh: '学徒', de: 'Lehrling', pt: 'Aprendiz', factor: 0 },
+  { es: 'Copista', zh: '抄写员', de: 'Kopist', pt: 'Copista', factor: 0.08 },
+  { es: 'Escriba', zh: '书吏', de: 'Schreiber', pt: 'Escriba', factor: 0.22 },
+  { es: 'Grabador', zh: '刻印师', de: 'Graveur', pt: 'Gravador', factor: 0.42 },
+  { es: 'Calígrafo', zh: '书法家', de: 'Kalligraf', pt: 'Calígrafo', factor: 0.65 },
+  { es: 'Guardasellos', zh: '掌印', de: 'Siegelbewahrer', pt: 'Guardião do Selo', factor: 0.9 },
+  { es: 'Maestro Sellador', zh: '宗师', de: 'Siegelmeister', pt: 'Mestre Selador', factor: 1.25 },
 ];
 
 /** XP por ejercicio acertado contando el bono de racha (10 + 5 cada 5), y por lección completa y perfecta */
@@ -51,7 +61,10 @@ export function levelBase(lessons: number, exercises: number): number {
 
 /** XP mínimo de cada clase para una base (redondeado a centenas) */
 export function classThresholds(base: number): number[] {
-  return CLASSES.map((c) => Math.round((c.factor * base) / 100) * 100);
+  // en niveles con poco contenido el redondeo dejaría varias clases en 0: cada una pide al menos 10 XP más
+  const t = CLASSES.map((c) => Math.round((c.factor * base) / 100) * 100);
+  for (let i = 1; i < t.length; i++) t[i] = Math.max(t[i], t[i - 1] + 10);
+  return t;
 }
 
 /** nota mínima en la prueba de ascenso */
@@ -74,13 +87,37 @@ export function classOf(xp: number, thresholds: number[]) {
   };
 }
 
-/** «Transcendent Devil» / «超凡魔鬼» */
-export function title(rank: number, classIndex: number) {
+/** «Escriba de Bambú» */
+export function titleEs(rank: number, classIndex: number) {
+  return `${CLASSES[classIndex].es} de ${RANKS[Math.min(rank, RANKS.length - 1)].es}`;
+}
+
+/**
+ * El título en el idioma que se estudia: 竹印书吏 · Bambus-Schreiber · Escriba de Bambu.
+ * Para un idioma sin traducción de títulos devuelve undefined (se muestra solo el español).
+ */
+export function titleTarget(rank: number, classIndex: number, langId: string): string | undefined {
   const r = RANKS[Math.min(rank, RANKS.length - 1)];
   const c = CLASSES[classIndex];
-  return {
-    en: `${r.en} ${c.en}`,
-    zh: `${r.zh.replace(/者$/, '')}${c.zh}`,
-    py: `${r.py.replace(/zhě$/, '')} ${c.py}`,
-  };
+  switch (langId) {
+    case 'zh':
+      return `${r.zh}印${c.zh}`;
+    case 'de':
+      return `${r.de}-${c.de}`;
+    case 'pt':
+      return `${c.pt} de ${r.pt}`;
+    default:
+      return undefined;
+  }
+}
+
+/** «Sello de Bambú» (+ «· 竹印» en chino) */
+export function materialLabel(rank: number, langId: string) {
+  const r = RANKS[Math.min(rank, RANKS.length - 1)];
+  return `Sello de ${r.es}${langId === 'zh' ? ` · ${r.zh}印` : ''}`;
+}
+
+/** título completo para mostrar */
+export function title(rank: number, classIndex: number, langId: string) {
+  return { es: titleEs(rank, classIndex), target: titleTarget(rank, classIndex, langId) };
 }

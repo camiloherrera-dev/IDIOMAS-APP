@@ -49,9 +49,13 @@ test('misiones, meta de examen, simulacro, álbum, jefe de unidad e interfaz en 
 
   // perfil: rango, vitrina y logros nuevos
   await page.goto('/perfil');
-  await expect(page.getByRole('heading', { name: /Sleeper Beast/ })).toBeVisible();
-  await expect(page.getByText(/Termina las lecciones de HSK 1/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Aprendiz de Madera' })).toBeVisible();
   await shot(page, 'juego-05-rango');
+  // lo que falta para el siguiente sello está en «Ver rangos»
+  await page.getByRole('button', { name: 'Ver rangos' }).click();
+  await expect(page.getByText(/Termina las lecciones de HSK 1/)).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toBeHidden();
   await expect(page.getByRole('heading', { name: 'Vitrina' })).toBeVisible();
   await expect(page.getByText('medallas de jefe')).toBeVisible();
   await page.getByText(/Por ganar/).click();

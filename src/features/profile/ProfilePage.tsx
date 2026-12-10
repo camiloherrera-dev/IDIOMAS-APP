@@ -1,13 +1,12 @@
 import { BookBookmark, CaretRight, ChatsCircle, GearSix, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { toast } from 'sonner';
 import { CoverageCard } from '@/components/CoverageCard';
 import { useCoverage } from '@/hooks/useCoverage';
 import { buildTutorContext } from './tutorContext';
-import { LanguageSwitcher } from '@/components/LanguageSwitcher';
-import { PageHeader } from '@/components/PageHeader';
+import { IconButton } from '@/components/ui/IconButton';
 import { cn } from '@/components/ui/cn';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { addDays, dayKey, getStreak } from '@/core/gamification';
@@ -18,7 +17,7 @@ import { useDesktop } from '@/hooks/useMediaQuery';
 import { Tx } from '@/i18n/Tx';
 import { Showcase } from './Showcase';
 import { useRank } from '@/hooks/useRank';
-import { RankCard } from './RankCard';
+import { HankoHero } from './HankoHero';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 const WEEKS = 15;
@@ -42,6 +41,7 @@ const LEVEL_BG = [
 
 export function ProfilePage() {
   const desk = useDesktop();
+  const navigate = useNavigate();
   const { lang, profile, content } = useActiveLanguage();
   const rank = useRank(lang, content);
   const coverage = useCoverage(lang, content);
@@ -71,7 +71,7 @@ export function ProfilePage() {
   const accuracy = data.totals.answered ? Math.round((data.totals.correct / data.totals.answered) * 100) : null;
 
   const account = <AccountCard />;
-  const rankCard = rank && <RankCard r={rank} maxRank={Math.min(lang.levels.length, 6)} />;
+  const hero = <HankoHero name={profile.name} langs={profile.langs.length ? profile.langs : [lang.id]} initial={lang.id} />;
   const stats = (
     <dl className="grid grid-cols-2 gap-2.5">
       <Stat
@@ -126,16 +126,17 @@ export function ProfilePage() {
 
   return (
     <div>
-      <PageHeader
-        title="Perfil"
-        subtitle={profile.name || undefined}
-        right={<LanguageSwitcher lang={lang} profile={profile} />}
-      />
+      <header className="pt-safe flex items-center justify-between gap-3 px-4 pt-2 pb-3 lg:px-5">
+        <h1 className="font-hk-serif text-2xl font-bold tracking-tight">Perfil</h1>
+        <IconButton label="Ajustes" onClick={() => navigate('/ajustes')}>
+          <GearSix size={22} />
+        </IconButton>
+      </header>
 
       {desk ? (
-        <div className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] items-start gap-5 px-5 pt-3">
+        <div className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] items-start gap-5 px-5">
           <div className="flex flex-col gap-5">
-            {rankCard}
+            {hero}
             {heatmap}
             {showcase}
           </div>
@@ -148,9 +149,9 @@ export function ProfilePage() {
           </div>
         </div>
       ) : (
-        <div className="flex flex-col gap-4 px-5">
+        <div className="flex flex-col gap-4 px-4">
+          {hero}
           <div className="mt-3">{account}</div>
-          {rankCard}
           {stats}
           {showcase}
           {cover}

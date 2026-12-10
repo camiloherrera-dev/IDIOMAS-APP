@@ -67,7 +67,7 @@ export function Showcase({
       <p className="text-sm text-ink-3">Todo lo que has ganado, en un solo lugar.</p>
 
       <div className="mt-4 grid grid-cols-3 gap-2">
-        <Highlight icon={Trophy} value={`${earned.length}/${ACHIEVEMENTS.length}`} label="logros" />
+        <Highlight icon={Trophy} value={`${earned.length}/${ACHIEVEMENTS.length}`} label="estampillas" />
         <Highlight icon={Crown} value={`${bossWon}/${bossTotal}`} label="medallas de jefe" />
         <Highlight icon={CalendarCheck} value={String(weeks)} label={weeks === 1 ? 'reto semanal' : 'retos semanales'} />
       </div>
@@ -91,8 +91,8 @@ export function Showcase({
         {ascents.map((a) => (
           <li key={a.n} className="flex items-center gap-2.5 text-sm">
             <Crown size={18} weight="fill" className="text-accent" />
-            <span className="flex-1">Ascenso a {RANKS[a.n].en}</span>
-            <span className="font-semibold">como {CLASSES[a.cls].en}</span>
+            <span className="flex-1">Sello de {RANKS[a.n].es}</span>
+            <span className="font-semibold">como {CLASSES[a.cls].es}</span>
           </li>
         ))}
         {sims.map(({ level, sim }) => {
@@ -151,9 +151,7 @@ export function Showcase({
         </>
       )}
 
-      <h3 className="mt-5 text-sm font-bold">
-        <Tx k="Logros" /> ganados
-      </h3>
+      <h3 className="mt-5 text-sm font-bold">Estampillas ganadas</h3>
       {earned.length === 0 ? (
         <p className="mt-1 text-sm text-ink-3">Aún ninguno. El primero llega al completar una lección.</p>
       ) : (

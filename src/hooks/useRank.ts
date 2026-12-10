@@ -36,7 +36,7 @@ export function useRank(lang: LanguagePack | undefined, content: LanguageContent
       nextRank: rank < max ? RANKS[rank + 1] : undefined,
       xp,
       ...c,
-      title: title(rank, c.index),
+      title: title(rank, c.index, lang.id),
       nextLevel,
       lessons: { done: lessonsDone, total: lessons.length },
       canAscend: !!nextLevel && lessons.length > 0 && lessonsDone === lessons.length,
