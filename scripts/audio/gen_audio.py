@@ -39,6 +39,11 @@ def keys_for(lang, level):
     """textos del nivel que la app puede leer: palabras, ejemplos, frases, diálogos y soluciones"""
     content = f'{ROOT}/src/languages/{lang}/content'
     plain, voiced = set(), set()
+    if level == 'extra':
+        # lo que la app lee fuera de las unidades (guías, tablas, palabras de las lecturas, ejercicios armados en
+        # la app): lo junta tests/audio-coverage-de.test.tsx con WRITE_SPEAKABLES=1
+        for t in json.load(open(f'{ROOT}/scripts/audio/extra-{lang}.json', encoding='utf-8')): plain.add(norm(t))
+        return plain, voiced
 
     def add(t):
         if isinstance(t, str) and t.strip(): plain.add(norm(t))
@@ -66,7 +71,7 @@ def keys_for(lang, level):
                     add(ex['sentence'].replace('___', ex['answers'][0]))
                 elif t == 'translate-write':
                     add(ex['answers'][0] if ex.get('direction') == 'to-target' and ex.get('answers') else ex.get('prompt'))
-                elif t == 'word-order': add(' '.join(ex.get('words', [])))
+                elif t == 'word-order': add(ex.get('audioText') or ' '.join(ex.get('words', [])))
                 elif t == 'compose': add(ex.get('model'))
     return plain, voiced
 
@@ -86,16 +91,16 @@ def load_voices(lang):
 
 def pool_for(key, fem, mas):
     _, _, p = key.partition('|p')
-    return fem if p == str(PITCH['F']) else mas if p == str(PITCH['M']) else fem + mas
+    return fem if p == str(PITCH['F']) else mas if p == str(PITCH['M']) else mas + fem
 
 
 def voice_order(key, fem, mas, fem_b=(), mas_b=(), rescue=False):
     """intentos (voz, velocidad, ruido) en orden: la voz fija del texto (por su hash) y las demás de su grupo;
     al rescatar, más velocidades y variantes de ruido y, al final, las voces de respaldo del grupo"""
     text, _, p = key.partition('|p')
-    pool = pool_for(key, fem, mas)
-    h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
-    order = [pool[(h + i) % len(pool)] for i in range(len(pool))]
+    # siempre la primera voz del grupo (la de mejor calidad) y las demás solo si esa no pasa la verificación:
+    # así cada personaje de un diálogo suena siempre igual y las palabras y frases sueltas van con thorsten-high
+    order = list(pool_for(key, fem, mas))
     if not rescue: return [(v, BASE_SPEED, NOISE[0]) for v in order[:3]]
     backup = list(fem_b) if p == str(PITCH['F']) else list(mas_b) if p == str(PITCH['M']) else list(fem_b) + list(mas_b)
     main = [(v, s, n) for n in NOISE for s in (BASE_SPEED, 1.0) for v in order]
@@ -226,7 +231,7 @@ def main():
         if key in failed and not rescue: continue
         chosen = None
         for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue):
-            a = tts_for(name, noise).generate(text, sid=sid, speed=speed)
+            a = tts_for(name, noise).generate(text.replace('→', ','), sid=sid, speed=speed)
             if not len(a.samples): continue
             sr = a.sample_rate
             # se verifica el audio final, con su silencio: sin él, Whisper se equivoca más en palabras sueltas
@@ -242,8 +247,8 @@ def main():
         pcm = chosen
         with tempfile.TemporaryDirectory() as tmp:
             w = f'{tmp}/a.wav'; sf.write(w, pcm, sr)
-            # 22 kHz y 32 kbps: las voces de Piper llegan hasta 22 kHz y así suenan claras sin pesar mucho
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-ac', '1', '-ar', '22050', '-b:a', '32k', mp3], check=True)
+            # 22 kHz y 40 kbps: las voces de Piper llegan hasta 22 kHz; con 32 kbps se oían artefactos
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-ac', '1', '-ar', '22050', '-b:a', '40k', mp3], check=True)
         manifest[key] = kid(lang, key)
         if i % 50 == 0:
             json.dump(manifest, open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

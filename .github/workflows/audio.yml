@@ -4,8 +4,10 @@
 #
 # Cómo lanzarlo (cualquiera de los dos):
 #   - Actions → «Audio alemán» → Run workflow, con los niveles (p. ej. "a1 a2"), o
-#   - subir una rama llamada audio-de/a1 o audio-de/a1-a2-b1-b2 (el nombre indica los niveles).
-# Si la rama de la que se lanza ya tiene audios en public/audio/de, solo se generan los que faltan.
+#   - subir una rama llamada audio-de/a1 o audio-de/a1-a2-b1-b2-extra (el nombre indica los niveles; «extra» son
+#     las guías, tablas y lecturas de scripts/audio/extra-de.json).
+# Si la rama de la que se lanza ya tiene audios en public/audio/de, solo se generan los que faltan; con «todo» en
+# el nombre (audio-de/a1-a2-b1-b2-extra-todo) se regenera todo, p. ej. tras cambiar de voz.
 name: Audio alemán
 
 on:
@@ -23,7 +25,7 @@ permissions:
 env:
   LANG_ID: de
   LEVELS: ${{ github.event.inputs.levels || '' }}
-  SHARDS: 8
+  SHARDS: 16
 
 jobs:
   generar:
@@ -32,7 +34,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
       - uses: actions/checkout@v4
 
@@ -42,7 +44,8 @@ jobs:
             L="${GITHUB_REF_NAME#audio-de/}"; LEVELS="${L//-/ }"
           fi
           # solo los niveles (a1, b2…): el resto del nombre de la rama (p. ej. «-r2») se ignora
-          LEVELS=$(echo $LEVELS | tr ' ' '\n' | grep -E '^[abc][12]$' | tr '\n' ' ')
+          case " $LEVELS " in *" todo "*) echo "TODO=1" >> "$GITHUB_ENV";; esac
+          LEVELS=$(echo $LEVELS | tr ' ' '\n' | grep -E '^([abc][12]|extra)$' | tr '\n' ' ')
           echo "LEVELS=$LEVELS" >> "$GITHUB_ENV"
           echo "Niveles: $LEVELS"
 
@@ -78,9 +81,9 @@ jobs:
         run: |
           # cada parte parte de los MP3 que ya hay: así solo se generan los textos nuevos o cambiados
           mkdir -p parte-${{ matrix.shard }}
-          if [ -f public/audio/de/manifest.json ]; then cp public/audio/de/*.mp3 public/audio/de/manifest.json parte-${{ matrix.shard }}/; fi
+          if [ -f public/audio/de/manifest.json ] && [ -z "$TODO" ]; then cp public/audio/de/*.mp3 public/audio/de/manifest.json parte-${{ matrix.shard }}/; fi
 
-      - name: Generar y verificar (parte ${{ matrix.shard }} de 8)
+      - name: Generar y verificar (parte ${{ matrix.shard }} de 16)
         run: |
           OUT=parte-${{ matrix.shard }}
           python3 -I scripts/audio/gen_audio.py de models --check models/sherpa-onnx-whisper-small --out "$OUT" \

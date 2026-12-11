@@ -24,3 +24,12 @@ Aviso que pide la licencia de M-AILABS:
 
 Descartadas: pavoque (CC BY-NC-SA, no permite uso comercial), css10 de Coqui (no lee números),
 eva_k y ramona (se entienden peor), thorsten_emotional (peor que thorsten-high).
+
+
+## Reparto de voces (desde dic. 2026)
+
+- Palabras, frases sueltas, guías, tablas y narradores: **thorsten-high** (la de mejor calidad). karlsson-low y
+  kerstin-low solo si thorsten no pasa la verificación con Whisper.
+- Diálogos: los turnos de hombre van siempre con thorsten-high (karlsson-low de respaldo) y los de mujer con
+  kerstin-low (eva_k-x_low de respaldo). Antes la voz se elegía por texto y un mismo personaje cambiaba de voz.
+- MP3 a 40 kbps (antes 32).
