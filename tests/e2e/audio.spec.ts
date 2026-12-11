@@ -5,6 +5,8 @@ const CASES = [
   ...['zh-h2-u01-l1', 'zh-h3-u01-l1', 'zh-h4-u02-l1'].map((lesson) => ({ lesson, lang: 'zh', name: 'Chino' })),
   // alemán: la primera lección de A1 y una de B1 con frases largas
   ...['de-u01-l01', 'de-u14-l01'].map((lesson) => ({ lesson, lang: 'de', name: 'Alemán' })),
+  // portugués: la primera lección de A1 y una de la unidad de rutina
+  ...['pt-u01-l01', 'pt-a1-rotina-l1'].map((lesson) => ({ lesson, lang: 'pt', name: 'Portugués' })),
 ];
 
 for (const { lesson, lang, name } of CASES) {
