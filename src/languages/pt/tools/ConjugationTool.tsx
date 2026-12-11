@@ -4,7 +4,18 @@ import { SpeakButton } from '@/components/SpeakButton';
 import { cn } from '@/components/ui/cn';
 import { Segmented } from '@/components/ui/Segmented';
 import type { LanguagePack } from '@/core/types';
-import { COMMON_VERBS, conjugateAll, isIrregular, PT_PERSONS, PT_TENSES, TENSE_LABELS, type PtTense } from '../utils/conjugate';
+import {
+  COMMON_VERBS,
+  conjugateAll,
+  gerund,
+  isIrregular,
+  participle,
+  PT_PERSONS,
+  TENSE_GROUPS,
+  TENSE_LABELS,
+  TENSE_TRIGGERS,
+  type PtTense,
+} from '../utils/conjugate';
 
 const SLOT = [0, 1, 1, 2, 3, 3] as const;
 const VERB_RE = /^[a-zà-úç]+(ar|er|ir)$|^pôr$/;
@@ -12,7 +23,13 @@ const VERB_RE = /^[a-zà-úç]+(ar|er|ir)$|^pôr$/;
 export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
   const [verb, setVerb] = useState('ser');
   const [query, setQuery] = useState('');
+  const [group, setGroup] = useState(TENSE_GROUPS[0].id);
   const [tense, setTense] = useState<PtTense>('presente');
+  const trigger = TENSE_TRIGGERS[tense];
+  const pickGroup = (id: string) => {
+    setGroup(id);
+    setTense(TENSE_GROUPS.find((g) => g.id === id)!.tenses[0]);
+  };
 
   const q = query.trim().toLowerCase();
   const suggestions = useMemo(
@@ -20,6 +37,11 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
     [q],
   );
   const forms = conjugateAll(verb, tense);
+  const rows = PT_PERSONS.map((p, i) => ({ p, form: forms?.[SLOT[i]] ?? '' })).filter(
+    (r) => tense !== 'imperativo' || r.p === 'você' || r.p === 'nós' || r.p === 'vocês',
+  );
+  const lead = (p: string) =>
+    trigger?.word ? `${trigger.word} ${p.split('/')[0]}` : tense === 'imperativo' ? '' : p.split('/')[0];
   const meaning = COMMON_VERBS.find((v) => v.verb === verb)?.meaning;
   const known = COMMON_VERBS.some((v) => v.verb === verb);
   const canUseQuery = VERB_RE.test(q) && q !== verb && !COMMON_VERBS.some((v) => v.verb === q);
@@ -88,26 +110,59 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
       </div>
 
       <Segmented
-        label="Tiempo verbal"
-        value={tense}
-        onChange={setTense}
-        options={PT_TENSES.map((t) => ({ value: t, label: TENSE_LABELS[t] }))}
+        label="Modo"
+        value={group}
+        onChange={pickGroup}
+        options={TENSE_GROUPS.map((g) => ({ value: g.id, label: g.label }))}
       />
+
+      <div role="radiogroup" aria-label="Tiempo verbal" className="no-scrollbar -mx-5 -mt-2 flex gap-2 overflow-x-auto px-5">
+        {TENSE_GROUPS.find((g) => g.id === group)!.tenses.map((t) => (
+          <button
+            key={t}
+            type="button"
+            role="radio"
+            aria-checked={t === tense}
+            onClick={() => setTense(t)}
+            className={cn(
+              'pressable min-h-11 shrink-0 rounded-full px-4 py-2 text-sm font-semibold whitespace-nowrap',
+              t === tense ? 'bg-ink text-surface' : 'bg-surface text-ink-2 hairline',
+            )}
+          >
+            {TENSE_LABELS[t]}
+          </button>
+        ))}
+      </div>
+
+      {trigger && <p className="-mt-1 text-sm text-ink-2">{trigger.hint}</p>}
 
       {forms ? (
         <ul className="card divide-y divide-line overflow-hidden">
-          {PT_PERSONS.map((p, i) => (
+          {rows.map(({ p, form }) => (
             <li key={p} className="flex items-center gap-3 px-4 py-2.5">
-              <span className="w-20 shrink-0 text-sm text-ink-3">{p}</span>
+              <span className="w-24 shrink-0 text-sm text-ink-3">{trigger?.word ? `${trigger.word} ${p}` : p}</span>
               <span lang="pt-BR" className="flex-1 text-lg font-semibold">
-                {forms[SLOT[i]]}
+                {form}
               </span>
-              <SpeakButton text={`${p.split('/')[0]} ${forms[SLOT[i]]}`} locale={lang.locale} size="sm" />
+              <SpeakButton text={`${lead(p)} ${form}`.trim()} locale={lang.locale} size="sm" />
             </li>
           ))}
         </ul>
       ) : (
         <p className="text-ink-2">No se pudo conjugar este verbo.</p>
+      )}
+
+      {forms && (
+        <p className="text-sm text-ink-2">
+          Gerundio:{' '}
+          <span lang="pt-BR" className="font-semibold text-ink">
+            {gerund(verb)}
+          </span>{' '}
+          · Participio:{' '}
+          <span lang="pt-BR" className="font-semibold text-ink">
+            {participle(verb).join(' / ')}
+          </span>
+        </p>
       )}
 
       {!known && (
