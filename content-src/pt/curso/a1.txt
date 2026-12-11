@@ -910,6 +910,7 @@ terceiro = tercero #adj
 -- pt-a1-cidade-l3 | ¿Cerca o lejos?
 andar = caminar, andar #v
 a pé = a pie #expr
+  pos: expresión
 o carro = el carro
 o metrô = el metro
 demorar = demorar, tardar #v
@@ -1118,3 +1119,123 @@ a piscina = la piscina
 passear = pasear #v
 o passeio = el paseo
 tomar sol = tomar el sol #expr
+
+== pt-a1-lazer | A1 | Tiempo libre | Habla de tus pasatiempos, deportes, música y planes con amigos.
+
+-- pt-a1-lazer-l1 | Pasatiempos y deporte
+o passatempo = el pasatiempo
+jogar = jugar #v
+o jogo = el juego, el partido
+o futebol = el fútbol
+o esporte = el deporte
+o time = el equipo
+a academia = el gimnasio
+  ff: sí
+  n: Academia no es la «academia» de estudios: en Brasil es el gimnasio.
+treinar = entrenar #v
+
+-- pt-a1-lazer-l2 | Música y cine
+dançar = bailar #v
+o violão, violões = la guitarra (acústica)
+a canção, canções = la canción
+o filme = la película
+o show = el concierto
+a série = la serie
+assistir (a) = ver (tv, cine) #v
+  ff: sí
+  n: Assistir a un filme es verlo; no significa «asistir» a un lugar en este uso.
+a banda = la banda
+
+-- pt-a1-lazer-l3 | Planes con amigos
+sozinho = solo #adj
+junto = junto #adj
+convidar = invitar #v
+o convite = la invitación
+marcar = fijar, quedar en #v
+o encontro = el encuentro, la cita
+o programa = el plan
+  ff: sí
+  n: En Brasil «programa» también es un plan para salir: «Qual é o programa de hoje?» = ¿qué plan hay hoy?
+chato = aburrido, fastidioso #adj
+
+-- pt-a1-lazer-l4 | ¿Cada cuánto?
+a vez, vezes = la vez
+quase = casi #adv
+de vez em quando = de vez en cuando #expr
+geralmente = generalmente #adv
+demais = muchísimo, demasiado #adv
+toda semana = cada semana #expr
+
+-- pt-a1-lazer-l5 | Fútbol y competencias
+o jogador = el jugador
+ganhar = ganar #v
+o gol = el gol
+a bola = el balón
+a corrida = la carrera
+o torcedor = el hincha
+o campeão, campeões = el campeón
+
+-- pt-a1-lazer-l6 | Fin de semana
+o churrasco = el asado
+a balada = la rumba, la fiesta nocturna
+o feriado = el festivo
+a feira = la feria, el mercado callejero
+bater papo = charlar #expr
+
+== pt-a1-corpo | A1 | El cuerpo y la salud | Nombra las partes del cuerpo, di cómo te sientes y habla con un médico.
+
+-- pt-a1-corpo-l1 | La cabeza y la cara
+o corpo = el cuerpo
+a cabeça = la cabeza
+o rosto = la cara, el rostro
+o olho = el ojo
+o nariz, narizes = la nariz
+a boca = la boca
+a orelha = la oreja
+o cabelo = el cabello, el pelo
+o pescoço = el cuello
+
+-- pt-a1-corpo-l2 | Brazos y piernas
+o braço = el brazo
+a mão, mãos = la mano
+o dedo = el dedo
+a perna = la pierna
+o pé = el pie
+o joelho = la rodilla
+as costas = la espalda
+a barriga = la barriga, el abdomen
+
+-- pt-a1-corpo-l3 | No me siento bien
+sentir-se = sentirse #v
+a dor, dores = el dolor
+doer = doler #v
+a febre = la fiebre
+a tosse = la tos
+o resfriado = el resfriado
+o remédio = el medicamento
+
+-- pt-a1-corpo-l4 | Hambre, sed y sueño
+a fome = el hambre
+a sede = la sed
+o sono = el sueño
+o medo = el miedo
+a pressa = la prisa
+a vontade = las ganas
+
+-- pt-a1-corpo-l5 | En el médico
+o médico = el médico
+  formas: médica médicos médicas
+a receita = la receta médica
+a saúde = la salud
+o plano de saúde, planos de saúde = el seguro de salud
+melhorar = mejorar #v
+piorar = empeorar #v
+deitar-se = acostarse #v
+
+-- pt-a1-corpo-l6 | Cuidarse
+saudável = saludable #adj
+cuidar (de) = cuidar #v
+o peso = el peso
+fazer bem = hacer bien #expr
+fazer mal = hacer mal, hacerle daño #expr
+magro = delgado #adj
