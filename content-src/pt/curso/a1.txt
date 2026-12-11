@@ -556,3 +556,388 @@ ter = tener
   ej: Eu tenho dois irmãos. = Tengo dos hermanos.
   n: Presente: eu tenho, você/ele/ela tem, nós temos, vocês/eles/elas têm. En Brasil también significa 'haber': 'Tem café?' (¿Hay café?).
 
+== pt-u04 | A1 | Comida y restaurante | Pide en un restaurante y habla de comida con verbos regulares en presente. | sin-repaso
+
+-- pt-u04-l01 | Arroz con fríjoles | intro=verbos-regulares-presente
+comer = comer
+  id: pt-a2-0001
+  pos: verbo
+  tags: verbos, comida, regular-er
+  ff: no
+  ej: Eu como arroz todos os dias. = Como arroz todos los días.
+  n: Regular en -er: como, come, comemos, comem.
+beber = beber, tomar
+  id: pt-a2-0002
+  pos: verbo
+  tags: verbos, comida, regular-er
+  ff: no
+  ej: Você bebe café? = ¿Tomas café?
+  n: Regular en -er: bebo, bebe, bebemos, bebem. Para bebidas también se usa mucho 'tomar': tomar um café.
+pão = pan
+  id: pt-a2-0003
+  pos: sustantivo
+  tags: comida, masculino
+  ff: no
+  ej: Eu como pão no café da manhã. = Como pan en el desayuno.
+  n: Masculino (o pão). Plural: pães. 'Café da manhã' es el desayuno.
+arroz = arroz
+  id: pt-a2-0004
+  pos: sustantivo
+  tags: comida, masculino
+  ff: no
+  ej: Arroz com feijão é o prato típico do Brasil. = El arroz con fríjoles es el plato típico de Brasil.
+  n: Masculino (o arroz). La r inicial suena como una j suave: 'harrós'.
+feijão = fríjoles
+  id: pt-a2-0005
+  pos: sustantivo
+  tags: comida, masculino
+  ff: no
+  ej: O feijão está delicioso. = Los fríjoles están deliciosos.
+  n: Masculino. En Brasil se usa en singular para el plato: arroz e feijão. La feijoada se hace con fríjol negro.
+carne = carne
+  id: pt-a2-0006
+  pos: sustantivo
+  tags: comida, femenino
+  ff: no
+  ej: Eu não como carne. = No como carne.
+  n: Femenino (a carne). Suena 'carni'.
+frango = pollo
+  id: pt-a2-0007
+  pos: sustantivo
+  tags: comida, masculino
+  ff: no
+  ej: Frango com salada, por favor. = Pollo con ensalada, por favor.
+  n: Masculino (o frango). Ojo: 'polvo' en portugués es pulpo, no pollo.
+água = agua
+  id: pt-a2-0008
+  pos: sustantivo
+  tags: bebidas, femenino
+  ff: no
+  ej: Um copo de água, por favor. = Un vaso de agua, por favor.
+  n: Femenino y con artículo femenino: a água (en español decimos 'el agua').
+fruta = fruta
+  id: pt-a2-0009
+  pos: sustantivo
+  tags: comida, femenino
+  ff: no
+  ej: Nós comemos muita fruta. = Comemos mucha fruta.
+  n: Femenino (a fruta).
+
+-- pt-u04-l02 | En el restaurante | intro=falsos-amigos
+garçom = mesero
+  id: pt-a2-0010
+  pos: sustantivo
+  tags: restaurante, masculino
+  ff: no
+  ej: Garçom, a conta, por favor! = ¡Mesero, la cuenta, por favor!
+  n: Masculino. Femenino: garçonete. Viene del francés garçon.
+cardápio = menú, carta
+  id: pt-a2-0011
+  pos: sustantivo
+  tags: restaurante, masculino
+  ff: no
+  ej: Posso ver o cardápio? = ¿Puedo ver el menú?
+  n: Masculino (o cardápio). También se entiende 'menu'.
+conta = cuenta (la factura)
+  id: pt-a2-0012
+  pos: sustantivo
+  tags: restaurante, femenino
+  ff: no
+  ej: A conta, por favor. = La cuenta, por favor.
+  n: Femenino (a conta). Sin diptongo: conta, no 'cuenta'.
+copo = vaso (para beber)
+  id: pt-a2-0013
+  pos: sustantivo
+  tags: restaurante, masculino, falso-amigo
+  ff: sí
+  ej: Um copo de suco, por favor. = Un vaso de jugo, por favor.
+  n: Masculino. Falso amigo: copo es vaso. Una copa (de vino) es 'taça'.
+prato = plato
+  id: pt-a2-0014
+  pos: sustantivo
+  tags: restaurante, masculino
+  ff: no
+  ej: Qual é o prato do dia? = ¿Cuál es el plato del día?
+  n: Masculino (o prato). Plato con r: pl del español muchas veces es pr en portugués (praia, playa).
+suco = jugo
+  id: pt-a2-0015
+  pos: sustantivo
+  tags: bebidas, masculino
+  ff: no
+  ej: Um suco de laranja, por favor. = Un jugo de naranja, por favor.
+  n: Masculino (o suco). En Portugal se dice 'sumo'.
+almoçar = almorzar
+  id: pt-a2-0016
+  pos: verbo
+  tags: verbos, restaurante, regular-ar
+  ff: no
+  ej: Nós almoçamos ao meio-dia. = Almorzamos al mediodía.
+  n: Regular en -ar: almoço, almoça, almoçamos, almoçam. El almuerzo: o almoço.
+jantar = cenar; la cena
+  id: pt-a2-0017
+  pos: verbo
+  tags: verbos, restaurante, regular-ar
+  ff: no
+  ej: Eles jantam às oito. = Ellos cenan a las ocho.
+  n: Regular en -ar: janto, janta, jantamos, jantam. También es sustantivo: o jantar (la cena). Ojo: 'cena' en portugués significa escena.
+gostar = gustar
+  id: pt-a2-0018
+  pos: verbo
+  tags: verbos, regular-ar
+  ff: no
+  ej: Eu gosto de café. = Me gusta el café.
+  n: Estructura distinta al español: la persona es el sujeto y siempre lleva 'de'. 'Eu gosto de café' = me gusta el café. Gosto, gosta, gostamos, gostam.
+
+-- pt-u04-l03 | El postre y la cuenta | intro=verbos-regulares-presente
+abrir = abrir
+  id: pt-a2-0019
+  pos: verbo
+  tags: verbos, regular-ir
+  ff: no
+  ej: O restaurante abre às onze. = El restaurante abre a las once.
+  n: Regular en -ir: abro, abre, abrimos, abrem.
+dividir = dividir, compartir
+  id: pt-a2-0020
+  pos: verbo
+  tags: verbos, restaurante, regular-ir
+  ff: no
+  ej: Vamos dividir a conta? = ¿Dividimos la cuenta?
+  n: Regular en -ir: divido, divide, dividimos, dividem. 'Rachar a conta' es una forma coloquial.
+decidir = decidir
+  id: pt-a2-0021
+  pos: verbo
+  tags: verbos, regular-ir
+  ff: no
+  ej: Você decide a sobremesa. = Tú decides el postre.
+  n: Regular en -ir: decido, decide, decidimos, decidem.
+garrafa = botella
+  id: pt-a2-0022
+  pos: sustantivo
+  tags: restaurante, femenino, falso-amigo
+  ff: sí
+  ej: Uma garrafa de água, por favor. = Una botella de agua, por favor.
+  n: Femenino (a garrafa). Falso amigo: en español una garrafa es un recipiente grande; en portugués es cualquier botella.
+sobremesa = postre
+  id: pt-a2-0023
+  pos: sustantivo
+  tags: comida, femenino, falso-amigo
+  ff: sí
+  ej: De sobremesa, eu quero pudim. = De postre, quiero flan.
+  n: Femenino (a sobremesa). Falso amigo: la sobremesa española (la charla después de comer) no tiene una palabra exacta en portugués.
+gostoso = rico, sabroso, delicioso
+  id: pt-a2-0024
+  pos: adjetivo
+  tags: comida, descripciones
+  ff: no
+  ej: Este bolo está muito gostoso! = ¡Esta torta está muy rica!
+  n: Femenino: gostosa. Para comida es perfecto; referido a personas tiene connotación sexual, mejor evitarlo.
+cerveja = cerveza
+  id: pt-a2-0025
+  pos: sustantivo
+  tags: bebidas, femenino
+  ff: no
+  ej: Duas cervejas, por favor. = Dos cervezas, por favor.
+  n: Femenino (a cerveja), por eso: duas cervejas.
+bolo = torta, ponqué, pastel
+  id: pt-a2-0026
+  pos: sustantivo
+  tags: comida, masculino
+  ff: no
+  ej: A sobremesa é bolo de chocolate. = El postre es torta de chocolate.
+  n: Masculino (o bolo). Bolo de aniversário: torta de cumpleaños.
+
+== pt-a1-rotina | A1 | Mi día a día | Habla de lo que haces cada día: idiomas, mañana, estudio, trabajo y frecuencia.
+
+-- pt-a1-rotina-l1 | Hablar y vivir
+falar = hablar #v
+morar = vivir (residir) #v
+português = portugués #adj
+espanhol = español #adj
+inglês = inglés #adj
+ler = leer #v
+escrever = escribir #v
+ouvir = oír, escuchar #v
+
+-- pt-a1-rotina-l2 | Verbos del día a día
+perguntar = preguntar #v
+ajudar = ayudar #v
+esperar = esperar (aguardar) #v
+precisar (de) = necesitar #v
+chegar = llegar #v
+começar = comenzar, empezar #v
+sair = salir #v
+voltar = volver, regresar #v
+
+-- pt-a1-rotina-l3 | Por la mañana
+a manhã = la mañana
+acordar = despertarse, despertar #v
+levantar-se = levantarse #v
+o banho = el baño (ducha)
+escovar = cepillar #v
+o dente = el diente
+o café da manhã = el desayuno
+tomar = tomar #v
+cedo = temprano #adv
+
+-- pt-a1-rotina-l4 | Personas y lugares de estudio
+a aula = la clase
+o colega = el colega, el compañero
+a escola = el colegio
+a faculdade = la universidad (carrera)
+  ff: sí
+  n: No es la «facultad» de la universidad: faculdade es la universidad o la carrera en sí. Una universidad grande se dice universidade.
+o homem, homens = el hombre
+a mulher = la mujer
+a casa = la casa
+
+-- pt-a1-rotina-l5 | Partes del día y trabajo
+o dia = el día
+o almoço = el almuerzo
+a tarde = la tarde
+a noite = la noche
+o trabalho = el trabajo
+o chefe = el jefe
+a reunião, reuniões = la reunión
+
+-- pt-a1-rotina-l6 | Verbos irregulares básicos
+ir = ir #v
+fazer = hacer #v
+querer = querer #v
+poder = poder #v
+ver = ver #v
+vir = venir #v
+dizer = decir #v
+saber = saber #v
+
+-- pt-a1-rotina-l7 | ¿Cada cuánto?
+às vezes = a veces #expr
+normalmente = normalmente #adv
+todo dia = todos los días #expr
+a semana = la semana
+o fim de semana = el fin de semana
+o mês, meses = el mes
+dormir = dormir #v
+ficar = quedarse, estar #v
+
+== pt-a1-casa | A1 | Mi casa | Describe tu casa, sus partes, los muebles y dónde está cada cosa.
+
+-- pt-a1-casa-l1 | Partes de la casa
+a sala = la sala
+o quarto = la habitación, el cuarto
+  n: Quarto es la habitación de dormir, no un «cuarto» cualquiera de la casa. Se pronuncia «cuártu».
+a cozinha = la cocina
+o banheiro = el baño
+  n: Es el baño de la casa. En Brasil no se pregunta por «o toalete»: se dice «onde é o banheiro?».
+o jardim, jardins = el jardín
+a porta = la puerta
+a janela = la ventana
+
+-- pt-a1-casa-l2 | Muebles y aparatos
+a cama = la cama
+a mesa = la mesa
+a cadeira = la silla
+o armário = el armario
+a geladeira = la nevera
+o fogão, fogões = la estufa, la cocina (aparato)
+o chuveiro = la ducha
+a luz, luzes = la luz
+
+-- pt-a1-casa-l3 | Objetos de todos los días
+a chave = la llave
+o celular, celulares = el celular
+o livro = el libro
+o caderno = el cuaderno
+a caneta = el bolígrafo
+a mochila = la mochila
+a bolsa = la cartera, el bolso
+a carteira = la billetera
+  ff: sí
+  n: Carteira no es la «cartera» (bolso): es la billetera. El bolso se dice bolsa.
+
+-- pt-a1-casa-l4 | Vivir en casa
+alugar = alquilar, arrendar #v
+o aluguel, aluguéis = el arriendo, el alquiler
+o vizinho = el vecino
+mudar-se = mudarse #v
+arrumar = ordenar, arreglar #v
+limpar = limpiar #v
+cozinhar = cocinar #v
+fechar = cerrar #v
+
+-- pt-a1-casa-l5 | Cómo es tu casa
+claro = claro, luminoso #adj
+escuro = oscuro #adj
+limpo = limpio #adj
+sujo = sucio #adj
+barulhento = ruidoso #adj
+cheio = lleno #adj
+vazio = vacío #adj
+bagunçado = desordenado #adj
+
+-- pt-a1-casa-l6 | ¿Dónde está?
+em cima de = encima de #prep
+embaixo de = debajo de #prep
+ao lado de = al lado de #prep
+na frente de = delante de, frente a #prep
+atrás de = detrás de #prep
+dentro de = dentro de #prep
+fora de = fuera de #prep
+
+== pt-a1-cidade | A1 | La ciudad y las direcciones | Ubícate en la ciudad, pregunta cómo llegar y entiende direcciones.
+
+-- pt-a1-cidade-l1 | Lugares del barrio
+a cidade = la ciudad
+o bairro = el barrio
+a rua = la calle
+a praça = la plaza
+a padaria = la panadería
+a igreja = la iglesia
+o museu = el museo
+bom = bueno #adj
+ruim = malo #adj
+
+-- pt-a1-cidade-l2 | Indicar el camino
+virar = girar, doblar #v
+em frente = derecho, adelante #expr
+à direita = a la derecha #expr
+à esquerda = a la izquierda #expr
+a esquina = la esquina
+a quadra = la cuadra
+atravessar = cruzar #v
+primeiro = primero #adj
+terceiro = tercero #adj
+
+-- pt-a1-cidade-l3 | ¿Cerca o lejos?
+andar = caminar, andar #v
+a pé = a pie #expr
+o carro = el carro
+o metrô = el metro
+demorar = demorar, tardar #v
+meia hora = media hora #expr
+o trânsito = el tráfico
+o tempo = el tiempo (duración), el clima
+
+-- pt-a1-cidade-l4 | Pedir ayuda
+o endereço = la dirección (domicilio)
+procurar = buscar #v
+achar = encontrar, creer, opinar #v
+devagar = despacio #adv
+de novo = otra vez #expr
+a ajuda = la ayuda
+
+-- pt-a1-cidade-l5 | Naturaleza y edificios
+o rio = el río
+o mar = el mar
+a praia = la playa
+a montanha = la montaña
+a ponte = el puente
+o prédio = el edificio
+o campo = el campo
+
+-- pt-a1-cidade-l6 | Tiendas y servicios
+a loja = la tienda
+o correio = el correo
+a delegacia = la comisaría
+aberto = abierto #adj
+fechado = cerrado #adj
+a fila = la fila, la cola

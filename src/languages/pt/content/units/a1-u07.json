@@ -1,0 +1,847 @@
+{
+ "id": "pt-a1-cidade",
+ "title": "La ciudad y las direcciones",
+ "description": "Ubícate en la ciudad, pregunta cómo llegar y entiende direcciones.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "pt-a1-cidade-l1",
+   "unit": "pt-a1-cidade",
+   "title": "Lugares del barrio",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-cidade",
+    "pt-w-bairro",
+    "pt-w-rua",
+    "pt-w-praca",
+    "pt-w-padaria",
+    "pt-w-igreja",
+    "pt-w-museu",
+    "pt-w-bom",
+    "pt-w-ruim"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu moro em uma [cidade] grande.",
+     "tr": "Vivo en una ciudad grande."
+    },
+    {
+     "text": "Meu [bairro] é [bom] e tranquilo.",
+     "tr": "Mi barrio es bueno y tranquilo."
+    },
+    {
+     "text": "Minha [rua] é barulhenta e [ruim] de noite.",
+     "tr": "Mi calle es ruidosa y mala de noche."
+    },
+    {
+     "text": "A [praça] fica perto da [igreja].",
+     "tr": "La plaza queda cerca de la iglesia."
+    },
+    {
+     "text": "A [padaria] abre cedo.",
+     "tr": "La panadería abre temprano."
+    },
+    {
+     "text": "O [museu] é novo e bonito.",
+     "tr": "El museo es nuevo y bonito."
+    }
+   ],
+   "choices": [
+    "cidade",
+    "bairro",
+    "bom",
+    "rua",
+    "ruim",
+    "praça",
+    "igreja",
+    "padaria",
+    "museu",
+    "Vire",
+    "à",
+    "direita",
+    "primeira",
+    "em",
+    "frente",
+    "quadras",
+    "esquina",
+    "esquerda",
+    "Atravesse",
+    "terceira",
+    "a",
+    "pé",
+    "andar",
+    "carro",
+    "metrô",
+    "demoro",
+    "meia",
+    "hora",
+    "trânsito",
+    "tempo",
+    "endereço",
+    "procuro",
+    "acho",
+    "devagar",
+    "de",
+    "novo",
+    "ajuda",
+    "rio",
+    "mar",
+    "praia",
+    "montanha",
+    "ponte",
+    "prédio",
+    "campo",
+    "loja",
+    "aberta",
+    "correio",
+    "fechado",
+    "delegacia",
+    "fila"
+   ]
+  },
+  {
+   "id": "pt-a1-cidade-l2",
+   "unit": "pt-a1-cidade",
+   "title": "Indicar el camino",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-virar",
+    "pt-w-em-frente",
+    "pt-w-a-direita",
+    "pt-w-a-esquerda",
+    "pt-w-esquina",
+    "pt-w-quadra",
+    "pt-w-atravessar",
+    "pt-w-primeiro",
+    "pt-w-terceiro"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[Vire] [à] [direita] na [primeira] rua.",
+     "tr": "Gire a la derecha en la primera calle."
+    },
+    {
+     "text": "Siga [em] [frente] por duas [quadras].",
+     "tr": "Siga derecho por dos cuadras."
+    },
+    {
+     "text": "Na [esquina], vire [à] [esquerda].",
+     "tr": "En la esquina, gire a la izquierda."
+    },
+    {
+     "text": "[Atravesse] a rua.",
+     "tr": "Cruce la calle."
+    },
+    {
+     "text": "O banco é na [terceira] rua.",
+     "tr": "El banco es en la tercera calle."
+    }
+   ],
+   "choices": [
+    "cidade",
+    "bairro",
+    "bom",
+    "rua",
+    "ruim",
+    "praça",
+    "igreja",
+    "padaria",
+    "museu",
+    "Vire",
+    "à",
+    "direita",
+    "primeira",
+    "em",
+    "frente",
+    "quadras",
+    "esquina",
+    "esquerda",
+    "Atravesse",
+    "terceira",
+    "a",
+    "pé",
+    "andar",
+    "carro",
+    "metrô",
+    "demoro",
+    "meia",
+    "hora",
+    "trânsito",
+    "tempo",
+    "endereço",
+    "procuro",
+    "acho",
+    "devagar",
+    "de",
+    "novo",
+    "ajuda",
+    "rio",
+    "mar",
+    "praia",
+    "montanha",
+    "ponte",
+    "prédio",
+    "campo",
+    "loja",
+    "aberta",
+    "correio",
+    "fechado",
+    "delegacia",
+    "fila"
+   ]
+  },
+  {
+   "id": "pt-g-direcoes",
+   "unit": "pt-a1-cidade",
+   "title": "Dar indicaciones",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "direcoes",
+   "skill": "direcoes",
+   "sentences": [
+    {
+     "text": "[Vire] à direita.",
+     "tr": "Gire a la derecha."
+    },
+    {
+     "text": "[Siga] em frente.",
+     "tr": "Siga derecho."
+    },
+    {
+     "text": "[Atravesse] a rua.",
+     "tr": "Cruce la calle."
+    },
+    {
+     "text": "[Pare] na esquina.",
+     "tr": "Pare en la esquina."
+    },
+    {
+     "text": "Por favor, [vire] à esquerda.",
+     "tr": "Por favor, gire a la izquierda."
+    },
+    {
+     "text": "[Atravesse] a praça e [siga] em frente.",
+     "tr": "Cruce la plaza y siga derecho."
+    }
+   ],
+   "choices": [
+    "vire",
+    "siga",
+    "atravesse",
+    "pare"
+   ]
+  },
+  {
+   "id": "pt-a1-cidade-l3",
+   "unit": "pt-a1-cidade",
+   "title": "¿Cerca o lejos?",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-andar",
+    "pt-w-a-pe",
+    "pt-w-carro",
+    "pt-w-metro",
+    "pt-w-demorar",
+    "pt-w-meia-hora",
+    "pt-w-transito",
+    "pt-w-tempo"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu vou à faculdade [a] [pé].",
+     "tr": "Voy a la universidad a pie."
+    },
+    {
+     "text": "Eu gosto de [andar] no centro.",
+     "tr": "Me gusta caminar por el centro."
+    },
+    {
+     "text": "Meu pai vai de [carro] para o trabalho.",
+     "tr": "Mi papá va en carro al trabajo."
+    },
+    {
+     "text": "Eu vou de [metrô].",
+     "tr": "Voy en metro."
+    },
+    {
+     "text": "De metrô, eu [demoro] [meia] [hora].",
+     "tr": "En metro me demoro media hora."
+    },
+    {
+     "text": "Hoje o [trânsito] está muito ruim.",
+     "tr": "Hoy el tráfico está muy malo."
+    },
+    {
+     "text": "Quanto [tempo] você demora?",
+     "tr": "¿Cuánto tiempo te demoras?"
+    }
+   ],
+   "choices": [
+    "cidade",
+    "bairro",
+    "bom",
+    "rua",
+    "ruim",
+    "praça",
+    "igreja",
+    "padaria",
+    "museu",
+    "Vire",
+    "à",
+    "direita",
+    "primeira",
+    "em",
+    "frente",
+    "quadras",
+    "esquina",
+    "esquerda",
+    "Atravesse",
+    "terceira",
+    "a",
+    "pé",
+    "andar",
+    "carro",
+    "metrô",
+    "demoro",
+    "meia",
+    "hora",
+    "trânsito",
+    "tempo",
+    "endereço",
+    "procuro",
+    "acho",
+    "devagar",
+    "de",
+    "novo",
+    "ajuda",
+    "rio",
+    "mar",
+    "praia",
+    "montanha",
+    "ponte",
+    "prédio",
+    "campo",
+    "loja",
+    "aberta",
+    "correio",
+    "fechado",
+    "delegacia",
+    "fila"
+   ]
+  },
+  {
+   "id": "pt-g-lugares-preposicoes",
+   "unit": "pt-a1-cidade",
+   "title": "Preposiciones de lugar",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "lugares-preposicoes",
+   "skill": "lugares-preposicoes",
+   "sentences": [
+    {
+     "text": "Eu moro [em] uma cidade grande.",
+     "tr": "Vivo en una ciudad grande."
+    },
+    {
+     "text": "Eu vou [para] casa.",
+     "tr": "Voy a casa."
+    },
+    {
+     "text": "Eu venho [de] Medellín.",
+     "tr": "Vengo de Medellín."
+    },
+    {
+     "text": "Eu vou [até] a praça a pé.",
+     "tr": "Voy hasta la plaza a pie."
+    },
+    {
+     "text": "O museu fica [perto] da praça.",
+     "tr": "El museo queda cerca de la plaza."
+    },
+    {
+     "text": "O banco fica [longe] do centro.",
+     "tr": "El banco queda lejos del centro."
+    },
+    {
+     "text": "Eu vou à faculdade [de] metrô.",
+     "tr": "Voy a la universidad en metro."
+    }
+   ],
+   "choices": [
+    "em",
+    "para",
+    "de",
+    "até",
+    "perto",
+    "longe"
+   ]
+  },
+  {
+   "id": "pt-a1-cidade-l4",
+   "unit": "pt-a1-cidade",
+   "title": "Pedir ayuda",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-endereco",
+    "pt-w-procurar",
+    "pt-w-achar",
+    "pt-w-devagar",
+    "pt-w-de-novo",
+    "pt-w-ajuda"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Qual é o seu [endereço]?",
+     "tr": "¿Cuál es su dirección?"
+    },
+    {
+     "text": "Eu [procuro] a farmácia.",
+     "tr": "Busco la farmacia."
+    },
+    {
+     "text": "Eu [acho] que o banco fica aqui.",
+     "tr": "Creo que el banco queda aquí."
+    },
+    {
+     "text": "Você pode falar mais [devagar]?",
+     "tr": "¿Puede hablar más despacio?"
+    },
+    {
+     "text": "Pode repetir [de] [novo]?",
+     "tr": "¿Puede repetir otra vez?"
+    },
+    {
+     "text": "Eu preciso de [ajuda].",
+     "tr": "Necesito ayuda."
+    }
+   ],
+   "choices": [
+    "cidade",
+    "bairro",
+    "bom",
+    "rua",
+    "ruim",
+    "praça",
+    "igreja",
+    "padaria",
+    "museu",
+    "Vire",
+    "à",
+    "direita",
+    "primeira",
+    "em",
+    "frente",
+    "quadras",
+    "esquina",
+    "esquerda",
+    "Atravesse",
+    "terceira",
+    "a",
+    "pé",
+    "andar",
+    "carro",
+    "metrô",
+    "demoro",
+    "meia",
+    "hora",
+    "trânsito",
+    "tempo",
+    "endereço",
+    "procuro",
+    "acho",
+    "devagar",
+    "de",
+    "novo",
+    "ajuda",
+    "rio",
+    "mar",
+    "praia",
+    "montanha",
+    "ponte",
+    "prédio",
+    "campo",
+    "loja",
+    "aberta",
+    "correio",
+    "fechado",
+    "delegacia",
+    "fila"
+   ]
+  },
+  {
+   "id": "pt-a1-cidade-l5",
+   "unit": "pt-a1-cidade",
+   "title": "Naturaleza y edificios",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-rio",
+    "pt-w-mar",
+    "pt-w-praia",
+    "pt-w-montanha",
+    "pt-w-ponte",
+    "pt-w-predio",
+    "pt-w-campo"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "O [rio] fica perto da cidade.",
+     "tr": "El río queda cerca de la ciudad."
+    },
+    {
+     "text": "O [mar] é muito grande.",
+     "tr": "El mar es muy grande."
+    },
+    {
+     "text": "Eu gosto de ir à [praia] no fim de semana.",
+     "tr": "Me gusta ir a la playa el fin de semana."
+    },
+    {
+     "text": "A [montanha] é muito alta.",
+     "tr": "La montaña es muy alta."
+    },
+    {
+     "text": "A [ponte] fica atrás do [prédio].",
+     "tr": "El puente queda detrás del edificio."
+    },
+    {
+     "text": "Minha família mora no [campo].",
+     "tr": "Mi familia vive en el campo."
+    }
+   ],
+   "choices": [
+    "cidade",
+    "bairro",
+    "bom",
+    "rua",
+    "ruim",
+    "praça",
+    "igreja",
+    "padaria",
+    "museu",
+    "Vire",
+    "à",
+    "direita",
+    "primeira",
+    "em",
+    "frente",
+    "quadras",
+    "esquina",
+    "esquerda",
+    "Atravesse",
+    "terceira",
+    "a",
+    "pé",
+    "andar",
+    "carro",
+    "metrô",
+    "demoro",
+    "meia",
+    "hora",
+    "trânsito",
+    "tempo",
+    "endereço",
+    "procuro",
+    "acho",
+    "devagar",
+    "de",
+    "novo",
+    "ajuda",
+    "rio",
+    "mar",
+    "praia",
+    "montanha",
+    "ponte",
+    "prédio",
+    "campo",
+    "loja",
+    "aberta",
+    "correio",
+    "fechado",
+    "delegacia",
+    "fila"
+   ]
+  },
+  {
+   "id": "pt-a1-cidade-l6",
+   "unit": "pt-a1-cidade",
+   "title": "Tiendas y servicios",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-loja",
+    "pt-w-correio",
+    "pt-w-delegacia",
+    "pt-w-aberto",
+    "pt-w-fechado",
+    "pt-w-fila"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "A [loja] está [aberta].",
+     "tr": "La tienda está abierta."
+    },
+    {
+     "text": "O [correio] está [fechado] hoje.",
+     "tr": "El correo está cerrado hoy."
+    },
+    {
+     "text": "A [delegacia] fica na rua do banco.",
+     "tr": "La comisaría queda en la calle del banco."
+    },
+    {
+     "text": "Tem uma [fila] grande no banco.",
+     "tr": "Hay una fila grande en el banco."
+    }
+   ],
+   "choices": [
+    "cidade",
+    "bairro",
+    "bom",
+    "rua",
+    "ruim",
+    "praça",
+    "igreja",
+    "padaria",
+    "museu",
+    "Vire",
+    "à",
+    "direita",
+    "primeira",
+    "em",
+    "frente",
+    "quadras",
+    "esquina",
+    "esquerda",
+    "Atravesse",
+    "terceira",
+    "a",
+    "pé",
+    "andar",
+    "carro",
+    "metrô",
+    "demoro",
+    "meia",
+    "hora",
+    "trânsito",
+    "tempo",
+    "endereço",
+    "procuro",
+    "acho",
+    "devagar",
+    "de",
+    "novo",
+    "ajuda",
+    "rio",
+    "mar",
+    "praia",
+    "montanha",
+    "ponte",
+    "prédio",
+    "campo",
+    "loja",
+    "aberta",
+    "correio",
+    "fechado",
+    "delegacia",
+    "fila"
+   ]
+  },
+  {
+   "id": "pt-a1-e-escucha-como-llegar",
+   "unit": "pt-a1-cidade",
+   "title": "Escucha: cómo llegar",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Com licença, onde fica a farmácia?"
+      },
+      {
+       "s": "M",
+       "text": "Siga em frente e vire à direita na segunda rua."
+      }
+     ],
+     "question": "Onde a mulher precisa virar?",
+     "options": [
+      "à direita",
+      "à esquerda",
+      "em frente"
+     ],
+     "answer": 0,
+     "tr": "Una mujer pregunta dónde queda la farmacia y un hombre le explica."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Você vai à faculdade de carro?"
+      },
+      {
+       "s": "F",
+       "text": "Não, eu vou de metrô. Demora meia hora."
+      }
+     ],
+     "question": "Quanto tempo demora?",
+     "options": [
+      "meia hora",
+      "uma hora",
+      "dez minutos"
+     ],
+     "answer": 0,
+     "tr": "Un hombre pregunta cómo va una mujer a la universidad."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Você sabe onde é o banco?"
+      },
+      {
+       "s": "M",
+       "text": "Eu acho que é atrás da igreja, perto da praça."
+      }
+     ],
+     "question": "Onde fica o banco?",
+     "options": [
+      "atrás da igreja",
+      "na frente do museu",
+      "ao lado da padaria"
+     ],
+     "answer": 0,
+     "tr": "Una mujer busca un banco y un hombre cree saber dónde queda."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Desculpa, a loja está aberta?"
+      },
+      {
+       "s": "F",
+       "text": "Não, está fechada hoje. Abre amanhã às oito."
+      }
+     ],
+     "question": "Quando a loja abre?",
+     "options": [
+      "amanhã",
+      "hoje",
+      "no domingo"
+     ],
+     "answer": 0,
+     "tr": "Un hombre pregunta si una tienda está abierta."
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-r-meu-bairro",
+   "unit": "pt-a1-cidade",
+   "title": "Lectura: Meu bairro",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Meu bairro",
+     "text": "Eu moro em um bairro tranquilo no centro da cidade. Na minha rua tem uma padaria, uma farmácia e uma loja. A praça fica na frente da igreja.\nO museu é novo e bonito, mas o trânsito é ruim. Eu vou à faculdade a pé: demoro meia hora. O metrô fica longe da minha casa.",
+     "tr": "Vivo en un barrio tranquilo en el centro de la ciudad. En mi calle hay una panadería, una farmacia y una tienda. La plaza queda frente a la iglesia. El museo es nuevo y bonito, pero el tráfico es malo. Voy a la universidad a pie: me demoro media hora. El metro queda lejos de mi casa.",
+     "question": "¿Dónde vive la persona?",
+     "options": [
+      "En un barrio tranquilo del centro",
+      "En el campo",
+      "Cerca de la playa"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Meu bairro",
+     "text": "Eu moro em um bairro tranquilo no centro da cidade. Na minha rua tem uma padaria, uma farmácia e uma loja. A praça fica na frente da igreja.\nO museu é novo e bonito, mas o trânsito é ruim. Eu vou à faculdade a pé: demoro meia hora. O metrô fica longe da minha casa.",
+     "tr": "Vivo en un barrio tranquilo en el centro de la ciudad. En mi calle hay una panadería, una farmacia y una tienda. La plaza queda frente a la iglesia. El museo es nuevo y bonito, pero el tráfico es malo. Voy a la universidad a pie: me demoro media hora. El metro queda lejos de mi casa.",
+     "question": "¿Cómo va a la universidad?",
+     "options": [
+      "A pie",
+      "En metro",
+      "En carro"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Meu bairro",
+     "text": "Eu moro em um bairro tranquilo no centro da cidade. Na minha rua tem uma padaria, uma farmácia e uma loja. A praça fica na frente da igreja.\nO museu é novo e bonito, mas o trânsito é ruim. Eu vou à faculdade a pé: demoro meia hora. O metrô fica longe da minha casa.",
+     "tr": "Vivo en un barrio tranquilo en el centro de la ciudad. En mi calle hay una panadería, una farmacia y una tienda. La plaza queda frente a la iglesia. El museo es nuevo y bonito, pero el tráfico es malo. Voy a la universidad a pie: me demoro media hora. El metro queda lejos de mi casa.",
+     "question": "¿Qué queda lejos de su casa?",
+     "options": [
+      "El metro",
+      "El museo",
+      "La panadería"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Describe tu barrio: qué hay y cómo es.",
+     "must": [
+      "rua",
+      "praça",
+      "loja"
+     ],
+     "mustForms": [
+      [
+       "rua",
+       "ruas"
+      ],
+      [
+       "praça",
+       "praças"
+      ],
+      [
+       "loja",
+       "lojas"
+      ]
+     ],
+     "minWords": 25,
+     "model": "Eu moro em um bairro bonito. Na minha rua tem uma loja e uma padaria. A praça fica perto da minha casa e a igreja fica ao lado da praça.",
+     "modelTr": "Vivo en un barrio bonito. En mi calle hay una tienda y una panadería. La plaza queda cerca de mi casa y la iglesia queda al lado de la plaza."
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-cidade-rep",
+   "unit": "pt-a1-cidade",
+   "title": "Repaso: La ciudad y las direcciones",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}

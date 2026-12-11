@@ -6,7 +6,7 @@ Una tanda es una carpeta con archivos en el formato de las fuentes:
   curso.txt       unidades y lecciones nuevas. Secciones: «@@ NEW» (unidades nuevas, al final del nivel)
                   o «@@ <id de unidad>» (lecciones que se añaden a una unidad existente)
   frases.txt, gramatica.txt, escucha.txt, lecturas.txt    se añaden al final del archivo del nivel
-  base.txt, nombres.txt                                    líneas extra para esos archivos (opcional)
+  base.txt, nombres.txt, cognados.txt                      líneas extra para esos archivos (opcional)
 
 Uso:
   python3 content-src/pt/herramientas/probar_tanda.py b1 content-src/pt/_b1/tanda1            prueba
@@ -109,7 +109,7 @@ def merge(root, level, tanda):
         if os.path.exists(p):
             os.makedirs(os.path.join(src, kind), exist_ok=True)
             open(os.path.join(src, kind, f'{level}.txt'), 'a', encoding='utf-8').write('\n' + read(p).strip('\n') + '\n')
-    for name in ('base.txt', 'nombres.txt'):
+    for name in ('base.txt', 'nombres.txt', 'cognados.txt'):
         p = os.path.join(tanda, name)
         if os.path.exists(p): open(os.path.join(src, name), 'a', encoding='utf-8').write('\n' + read(p).strip('\n') + '\n')
     if dropped: print('quitadas de la tanda porque ya están en el curso:', ' '.join(dropped))

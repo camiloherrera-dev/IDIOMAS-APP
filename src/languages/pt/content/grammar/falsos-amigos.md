@@ -1,7 +1,7 @@
 ---
 title: Falsos amigos
 summary: Palabras que se parecen al español pero significan otra cosa.
-level: A2
+level: A1
 order: 6
 ---
 

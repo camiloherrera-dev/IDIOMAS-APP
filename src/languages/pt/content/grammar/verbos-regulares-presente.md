@@ -1,7 +1,7 @@
 ---
 title: Verbos regulares en presente
 summary: Las terminaciones de los verbos en -ar, -er e -ir y cómo usar gostar de.
-level: A2
+level: A1
 order: 5
 ---
 

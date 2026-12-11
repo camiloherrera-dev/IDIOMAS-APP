@@ -1,0 +1,924 @@
+{
+ "id": "pt-a1-casa",
+ "title": "Mi casa",
+ "description": "Describe tu casa, sus partes, los muebles y dónde está cada cosa.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "pt-a1-casa-l1",
+   "unit": "pt-a1-casa",
+   "title": "Partes de la casa",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-sala",
+    "pt-w-quarto",
+    "pt-w-cozinha",
+    "pt-w-banheiro",
+    "pt-w-jardim",
+    "pt-w-porta",
+    "pt-w-janela"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Meu [quarto] é pequeno, mas bonito.",
+     "tr": "Mi habitación es pequeña, pero bonita."
+    },
+    {
+     "text": "A [cozinha] é grande e a [sala] é nova.",
+     "tr": "La cocina es grande y la sala es nueva."
+    },
+    {
+     "text": "Onde é o [banheiro]?",
+     "tr": "¿Dónde está el baño?"
+    },
+    {
+     "text": "O [jardim] da minha casa é pequeno.",
+     "tr": "El jardín de mi casa es pequeño."
+    },
+    {
+     "text": "A [porta] é grande e a [janela] é pequena.",
+     "tr": "La puerta es grande y la ventana es pequeña."
+    }
+   ],
+   "choices": [
+    "quarto",
+    "cozinha",
+    "sala",
+    "banheiro",
+    "jardim",
+    "porta",
+    "janela",
+    "cama",
+    "mesa",
+    "cadeiras",
+    "armário",
+    "geladeira",
+    "fogão",
+    "chuveiro",
+    "luz",
+    "chave",
+    "celular",
+    "livro",
+    "caderno",
+    "caneta",
+    "mochila",
+    "bolsa",
+    "carteira",
+    "alugo",
+    "aluguel",
+    "vizinho",
+    "nos",
+    "mudar",
+    "arrumo",
+    "limpa",
+    "cozinho",
+    "fechar",
+    "clara",
+    "escuro",
+    "sujo",
+    "barulhenta",
+    "cheio",
+    "vazia",
+    "bagunçado",
+    "em",
+    "cima",
+    "da",
+    "embaixo",
+    "ao",
+    "lado",
+    "na",
+    "frente",
+    "do",
+    "atrás",
+    "dentro",
+    "de",
+    "fora"
+   ]
+  },
+  {
+   "id": "pt-a1-casa-l2",
+   "unit": "pt-a1-casa",
+   "title": "Muebles y aparatos",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-cama",
+    "pt-w-mesa",
+    "pt-w-cadeira",
+    "pt-w-armario",
+    "pt-w-geladeira",
+    "pt-w-fogao",
+    "pt-w-chuveiro",
+    "pt-w-luz"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "A [cama] é grande e nova.",
+     "tr": "La cama es grande y nueva."
+    },
+    {
+     "text": "Na cozinha tem uma [mesa] e quatro [cadeiras].",
+     "tr": "En la cocina hay una mesa y cuatro sillas."
+    },
+    {
+     "text": "O [armário] do meu quarto é velho.",
+     "tr": "El armario de mi habitación es viejo."
+    },
+    {
+     "text": "A [geladeira] e o [fogão] estão na cozinha.",
+     "tr": "La nevera y la estufa están en la cocina."
+    },
+    {
+     "text": "O [chuveiro] do banheiro é pequeno.",
+     "tr": "La ducha del baño es pequeña."
+    },
+    {
+     "text": "Eu não gosto da [luz] do banheiro.",
+     "tr": "No me gusta la luz del baño."
+    }
+   ],
+   "choices": [
+    "quarto",
+    "cozinha",
+    "sala",
+    "banheiro",
+    "jardim",
+    "porta",
+    "janela",
+    "cama",
+    "mesa",
+    "cadeiras",
+    "armário",
+    "geladeira",
+    "fogão",
+    "chuveiro",
+    "luz",
+    "chave",
+    "celular",
+    "livro",
+    "caderno",
+    "caneta",
+    "mochila",
+    "bolsa",
+    "carteira",
+    "alugo",
+    "aluguel",
+    "vizinho",
+    "nos",
+    "mudar",
+    "arrumo",
+    "limpa",
+    "cozinho",
+    "fechar",
+    "clara",
+    "escuro",
+    "sujo",
+    "barulhenta",
+    "cheio",
+    "vazia",
+    "bagunçado",
+    "em",
+    "cima",
+    "da",
+    "embaixo",
+    "ao",
+    "lado",
+    "na",
+    "frente",
+    "do",
+    "atrás",
+    "dentro",
+    "de",
+    "fora"
+   ]
+  },
+  {
+   "id": "pt-g-tem-existencial",
+   "unit": "pt-a1-casa",
+   "title": "Hay y está",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "tem-existencial",
+   "skill": "tem-existencial",
+   "sentences": [
+    {
+     "text": "Na sala [tem] um sofá.",
+     "tr": "En la sala hay un sofá."
+    },
+    {
+     "text": "[Tem] uma geladeira na cozinha?",
+     "tr": "¿Hay una nevera en la cocina?"
+    },
+    {
+     "text": "Não [tem] água.",
+     "tr": "No hay agua."
+    },
+    {
+     "text": "[Tem] dois quartos no apartamento.",
+     "tr": "Hay dos habitaciones en el apartamento."
+    },
+    {
+     "text": "A chave [está] na mesa.",
+     "tr": "La llave está en la mesa."
+    },
+    {
+     "text": "Onde [está] o meu celular?",
+     "tr": "¿Dónde está mi celular?"
+    },
+    {
+     "text": "Os livros [estão] no quarto.",
+     "tr": "Los libros están en la habitación."
+    }
+   ],
+   "choices": [
+    "tem",
+    "está",
+    "estão"
+   ]
+  },
+  {
+   "id": "pt-a1-casa-l3",
+   "unit": "pt-a1-casa",
+   "title": "Objetos de todos los días",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-chave",
+    "pt-w-celular",
+    "pt-w-livro",
+    "pt-w-caderno",
+    "pt-w-caneta",
+    "pt-w-mochila",
+    "pt-w-bolsa",
+    "pt-w-carteira"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu preciso da [chave].",
+     "tr": "Necesito la llave."
+    },
+    {
+     "text": "Meu [celular] está em casa.",
+     "tr": "Mi celular está en casa."
+    },
+    {
+     "text": "Eu leio um [livro] em português.",
+     "tr": "Leo un libro en portugués."
+    },
+    {
+     "text": "Eu escrevo no [caderno] com a [caneta].",
+     "tr": "Escribo en el cuaderno con el bolígrafo."
+    },
+    {
+     "text": "A [mochila] do meu irmão é grande.",
+     "tr": "La mochila de mi hermano es grande."
+    },
+    {
+     "text": "Minha mãe tem uma [bolsa] bonita.",
+     "tr": "Mi mamá tiene una cartera bonita."
+    },
+    {
+     "text": "Onde está a [carteira]?",
+     "tr": "¿Dónde está la billetera?"
+    }
+   ],
+   "choices": [
+    "quarto",
+    "cozinha",
+    "sala",
+    "banheiro",
+    "jardim",
+    "porta",
+    "janela",
+    "cama",
+    "mesa",
+    "cadeiras",
+    "armário",
+    "geladeira",
+    "fogão",
+    "chuveiro",
+    "luz",
+    "chave",
+    "celular",
+    "livro",
+    "caderno",
+    "caneta",
+    "mochila",
+    "bolsa",
+    "carteira",
+    "alugo",
+    "aluguel",
+    "vizinho",
+    "nos",
+    "mudar",
+    "arrumo",
+    "limpa",
+    "cozinho",
+    "fechar",
+    "clara",
+    "escuro",
+    "sujo",
+    "barulhenta",
+    "cheio",
+    "vazia",
+    "bagunçado",
+    "em",
+    "cima",
+    "da",
+    "embaixo",
+    "ao",
+    "lado",
+    "na",
+    "frente",
+    "do",
+    "atrás",
+    "dentro",
+    "de",
+    "fora"
+   ]
+  },
+  {
+   "id": "pt-g-contracoes",
+   "unit": "pt-a1-casa",
+   "title": "Contracciones con el artículo",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "contracoes",
+   "skill": "contracoes",
+   "sentences": [
+    {
+     "text": "A chave está [na] mesa.",
+     "tr": "La llave está en la mesa."
+    },
+    {
+     "text": "O livro está [no] quarto.",
+     "tr": "El libro está en la habitación."
+    },
+    {
+     "text": "Eu vou [ao] banheiro.",
+     "tr": "Voy al baño."
+    },
+    {
+     "text": "Eu vou [à] escola.",
+     "tr": "Voy al colegio."
+    },
+    {
+     "text": "A porta [da] cozinha é nova.",
+     "tr": "La puerta de la cocina es nueva."
+    },
+    {
+     "text": "O quarto [do] meu irmão é grande.",
+     "tr": "La habitación de mi hermano es grande."
+    },
+    {
+     "text": "Eu gosto [da] minha casa.",
+     "tr": "Me gusta mi casa."
+    }
+   ],
+   "choices": [
+    "do",
+    "da",
+    "no",
+    "na",
+    "ao",
+    "à"
+   ]
+  },
+  {
+   "id": "pt-a1-casa-l4",
+   "unit": "pt-a1-casa",
+   "title": "Vivir en casa",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-alugar",
+    "pt-w-aluguel",
+    "pt-w-vizinho",
+    "pt-w-mudar-se",
+    "pt-w-arrumar",
+    "pt-w-limpar",
+    "pt-w-cozinhar",
+    "pt-w-fechar"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu [alugo] um apartamento.",
+     "tr": "Alquilo un apartamento."
+    },
+    {
+     "text": "O [aluguel] é muito caro.",
+     "tr": "El arriendo es muy caro."
+    },
+    {
+     "text": "Meu [vizinho] é muito simpático.",
+     "tr": "Mi vecino es muy simpático."
+    },
+    {
+     "text": "Nós vamos [nos] [mudar] amanhã.",
+     "tr": "Nos vamos a mudar mañana."
+    },
+    {
+     "text": "Eu [arrumo] o meu quarto no fim de semana.",
+     "tr": "Ordeno mi habitación el fin de semana."
+    },
+    {
+     "text": "Minha mãe [limpa] a cozinha.",
+     "tr": "Mi mamá limpia la cocina."
+    },
+    {
+     "text": "Eu [cozinho] arroz e feijão.",
+     "tr": "Cocino arroz y fríjoles."
+    },
+    {
+     "text": "Você pode [fechar] a porta?",
+     "tr": "¿Puedes cerrar la puerta?"
+    }
+   ],
+   "choices": [
+    "quarto",
+    "cozinha",
+    "sala",
+    "banheiro",
+    "jardim",
+    "porta",
+    "janela",
+    "cama",
+    "mesa",
+    "cadeiras",
+    "armário",
+    "geladeira",
+    "fogão",
+    "chuveiro",
+    "luz",
+    "chave",
+    "celular",
+    "livro",
+    "caderno",
+    "caneta",
+    "mochila",
+    "bolsa",
+    "carteira",
+    "alugo",
+    "aluguel",
+    "vizinho",
+    "nos",
+    "mudar",
+    "arrumo",
+    "limpa",
+    "cozinho",
+    "fechar",
+    "clara",
+    "escuro",
+    "sujo",
+    "barulhenta",
+    "cheio",
+    "vazia",
+    "bagunçado",
+    "em",
+    "cima",
+    "da",
+    "embaixo",
+    "ao",
+    "lado",
+    "na",
+    "frente",
+    "do",
+    "atrás",
+    "dentro",
+    "de",
+    "fora"
+   ]
+  },
+  {
+   "id": "pt-g-posesivos",
+   "unit": "pt-a1-casa",
+   "title": "Posesivos",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "posesivos",
+   "skill": "posesivos",
+   "sentences": [
+    {
+     "text": "Esta é a [minha] casa.",
+     "tr": "Esta es mi casa."
+    },
+    {
+     "text": "O [meu] quarto é pequeno.",
+     "tr": "Mi habitación es pequeña."
+    },
+    {
+     "text": "Onde fica a [sua] casa?",
+     "tr": "¿Dónde queda su casa?"
+    },
+    {
+     "text": "Este é o quarto [dele].",
+     "tr": "Esta es la habitación de él."
+    },
+    {
+     "text": "Esta é a cozinha [dela].",
+     "tr": "Esta es la cocina de ella."
+    },
+    {
+     "text": "A [nossa] casa é grande.",
+     "tr": "Nuestra casa es grande."
+    },
+    {
+     "text": "O [seu] apartamento é novo?",
+     "tr": "¿Su apartamento es nuevo?"
+    }
+   ],
+   "choices": [
+    "meu",
+    "minha",
+    "seu",
+    "sua",
+    "nosso",
+    "nossa",
+    "dele",
+    "dela"
+   ]
+  },
+  {
+   "id": "pt-a1-casa-l5",
+   "unit": "pt-a1-casa",
+   "title": "Cómo es tu casa",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-claro",
+    "pt-w-escuro",
+    "pt-w-limpo",
+    "pt-w-sujo",
+    "pt-w-barulhento",
+    "pt-w-cheio",
+    "pt-w-vazio",
+    "pt-w-baguncado"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "A sala é [clara] e o quarto é [escuro].",
+     "tr": "La sala es luminosa y la habitación es oscura."
+    },
+    {
+     "text": "A cozinha está [limpa], mas o banheiro está [sujo].",
+     "tr": "La cocina está limpia, pero el baño está sucio."
+    },
+    {
+     "text": "A minha casa é [barulhenta] de noite.",
+     "tr": "Mi casa es ruidosa por la noche."
+    },
+    {
+     "text": "O armário está [cheio] e a geladeira está [vazia].",
+     "tr": "El armario está lleno y la nevera está vacía."
+    },
+    {
+     "text": "O meu quarto está [bagunçado].",
+     "tr": "Mi habitación está desordenada."
+    }
+   ],
+   "choices": [
+    "quarto",
+    "cozinha",
+    "sala",
+    "banheiro",
+    "jardim",
+    "porta",
+    "janela",
+    "cama",
+    "mesa",
+    "cadeiras",
+    "armário",
+    "geladeira",
+    "fogão",
+    "chuveiro",
+    "luz",
+    "chave",
+    "celular",
+    "livro",
+    "caderno",
+    "caneta",
+    "mochila",
+    "bolsa",
+    "carteira",
+    "alugo",
+    "aluguel",
+    "vizinho",
+    "nos",
+    "mudar",
+    "arrumo",
+    "limpa",
+    "cozinho",
+    "fechar",
+    "clara",
+    "escuro",
+    "sujo",
+    "barulhenta",
+    "cheio",
+    "vazia",
+    "bagunçado",
+    "em",
+    "cima",
+    "da",
+    "embaixo",
+    "ao",
+    "lado",
+    "na",
+    "frente",
+    "do",
+    "atrás",
+    "dentro",
+    "de",
+    "fora"
+   ]
+  },
+  {
+   "id": "pt-a1-casa-l6",
+   "unit": "pt-a1-casa",
+   "title": "¿Dónde está?",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-em-cima-de",
+    "pt-w-embaixo-de",
+    "pt-w-ao-lado-de",
+    "pt-w-na-frente-de",
+    "pt-w-atras-de",
+    "pt-w-dentro-de",
+    "pt-w-fora-de"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "A chave está [em] [cima] [da] mesa.",
+     "tr": "La llave está encima de la mesa."
+    },
+    {
+     "text": "O livro está [embaixo] [da] cama.",
+     "tr": "El libro está debajo de la cama."
+    },
+    {
+     "text": "O sofá está [ao] [lado] [da] janela.",
+     "tr": "El sofá está al lado de la ventana."
+    },
+    {
+     "text": "A cozinha fica [na] [frente] [do] banheiro.",
+     "tr": "La cocina queda frente al baño."
+    },
+    {
+     "text": "O jardim fica [atrás] [da] casa.",
+     "tr": "El jardín queda detrás de la casa."
+    },
+    {
+     "text": "Meu irmão está [dentro] [de] casa e eu estou [fora] [de] casa.",
+     "tr": "Mi hermano está dentro de casa y yo estoy fuera de casa."
+    }
+   ],
+   "choices": [
+    "quarto",
+    "cozinha",
+    "sala",
+    "banheiro",
+    "jardim",
+    "porta",
+    "janela",
+    "cama",
+    "mesa",
+    "cadeiras",
+    "armário",
+    "geladeira",
+    "fogão",
+    "chuveiro",
+    "luz",
+    "chave",
+    "celular",
+    "livro",
+    "caderno",
+    "caneta",
+    "mochila",
+    "bolsa",
+    "carteira",
+    "alugo",
+    "aluguel",
+    "vizinho",
+    "nos",
+    "mudar",
+    "arrumo",
+    "limpa",
+    "cozinho",
+    "fechar",
+    "clara",
+    "escuro",
+    "sujo",
+    "barulhenta",
+    "cheio",
+    "vazia",
+    "bagunçado",
+    "em",
+    "cima",
+    "da",
+    "embaixo",
+    "ao",
+    "lado",
+    "na",
+    "frente",
+    "do",
+    "atrás",
+    "dentro",
+    "de",
+    "fora"
+   ]
+  },
+  {
+   "id": "pt-a1-e-escucha-mi-casa",
+   "unit": "pt-a1-casa",
+   "title": "Escucha: mi casa",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Onde fica a sua casa?"
+      },
+      {
+       "s": "M",
+       "text": "Fica perto da faculdade. Eu moro em um apartamento pequeno."
+      }
+     ],
+     "question": "Onde o homem mora?",
+     "options": [
+      "em um apartamento pequeno",
+      "em uma casa grande",
+      "na faculdade"
+     ],
+     "answer": 0,
+     "tr": "Una mujer le pregunta a un hombre dónde queda su casa."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "O que tem na sua sala?"
+      },
+      {
+       "s": "F",
+       "text": "Tem um sofá, uma mesa e quatro cadeiras."
+      }
+     ],
+     "question": "Quantas cadeiras tem na sala?",
+     "options": [
+      "quatro",
+      "duas",
+      "cinco"
+     ],
+     "answer": 0,
+     "tr": "Un hombre pregunta qué hay en la sala de una mujer."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Você sabe onde está a minha chave?"
+      },
+      {
+       "s": "M",
+       "text": "Está em cima da mesa, ao lado do celular."
+      }
+     ],
+     "question": "Onde está a chave?",
+     "options": [
+      "em cima da mesa",
+      "embaixo da cama",
+      "na bolsa"
+     ],
+     "answer": 0,
+     "tr": "Una mujer busca su llave y un hombre le dice dónde está."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Eu quero alugar um quarto. Quanto é o aluguel?"
+      },
+      {
+       "s": "F",
+       "text": "O aluguel é caro, mas o quarto é grande e claro."
+      }
+     ],
+     "question": "Como é o quarto?",
+     "options": [
+      "grande e claro",
+      "pequeno e escuro",
+      "barulhento e sujo"
+     ],
+     "answer": 0,
+     "tr": "Un hombre pregunta por el arriendo de una habitación."
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-r-minha-casa-nova",
+   "unit": "pt-a1-casa",
+   "title": "Lectura: Minha casa nova",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Minha casa nova",
+     "text": "Eu me chamo Laura e moro em um apartamento novo com a minha irmã. A sala é grande e clara. Na cozinha tem uma mesa e quatro cadeiras.\nMeu quarto é pequeno, mas bonito. A cama fica ao lado da janela. O banheiro é limpo, mas o aluguel é muito caro.",
+     "tr": "Me llamo Laura y vivo en un apartamento nuevo con mi hermana. La sala es grande y luminosa. En la cocina hay una mesa y cuatro sillas. Mi habitación es pequeña, pero bonita. La cama queda al lado de la ventana. El baño está limpio, pero el arriendo es muy caro.",
+     "question": "¿Con quién vive Laura?",
+     "options": [
+      "Con su hermana",
+      "Con su mamá",
+      "Con sus colegas"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Minha casa nova",
+     "text": "Eu me chamo Laura e moro em um apartamento novo com a minha irmã. A sala é grande e clara. Na cozinha tem uma mesa e quatro cadeiras.\nMeu quarto é pequeno, mas bonito. A cama fica ao lado da janela. O banheiro é limpo, mas o aluguel é muito caro.",
+     "tr": "Me llamo Laura y vivo en un apartamento nuevo con mi hermana. La sala es grande y luminosa. En la cocina hay una mesa y cuatro sillas. Mi habitación es pequeña, pero bonita. La cama queda al lado de la ventana. El baño está limpio, pero el arriendo es muy caro.",
+     "question": "¿Cómo es la sala?",
+     "options": [
+      "Grande y luminosa",
+      "Pequeña y oscura",
+      "Ruidosa y sucia"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Minha casa nova",
+     "text": "Eu me chamo Laura e moro em um apartamento novo com a minha irmã. A sala é grande e clara. Na cozinha tem uma mesa e quatro cadeiras.\nMeu quarto é pequeno, mas bonito. A cama fica ao lado da janela. O banheiro é limpo, mas o aluguel é muito caro.",
+     "tr": "Me llamo Laura y vivo en un apartamento nuevo con mi hermana. La sala es grande y luminosa. En la cocina hay una mesa y cuatro sillas. Mi habitación es pequeña, pero bonita. La cama queda al lado de la ventana. El baño está limpio, pero el arriendo es muy caro.",
+     "question": "¿Qué es caro en el apartamento?",
+     "options": [
+      "El arriendo",
+      "La cama",
+      "La mesa"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Describe tu casa o tu habitación: cómo es y qué hay en ella.",
+     "must": [
+      "quarto",
+      "janela",
+      "cama"
+     ],
+     "mustForms": [
+      [
+       "quarto",
+       "quartos"
+      ],
+      [
+       "janela",
+       "janelas"
+      ],
+      [
+       "cama",
+       "camas"
+      ]
+     ],
+     "minWords": 25,
+     "model": "Eu moro em uma casa pequena. Meu quarto é bonito e claro. Tem uma cama grande e uma janela ao lado da porta. Eu gosto muito da minha casa.",
+     "modelTr": "Vivo en una casa pequeña. Mi habitación es bonita y luminosa. Hay una cama grande y una ventana al lado de la puerta. Me gusta mucho mi casa."
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-casa-rep",
+   "unit": "pt-a1-casa",
+   "title": "Repaso: Mi casa",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}

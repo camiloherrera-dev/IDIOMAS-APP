@@ -361,7 +361,7 @@ for lv in LEVELS:
                 used = {w.lower() for w in words(parts[3])}
                 for w in must:
                     t = (by_bare.get(bare(w)) or [None])[0]
-                    fs = sorted(term_forms(t)) if t else [w.lower()]
+                    fs = sorted(term_forms(t, lx.verb_forms)) if t else [w.lower()]
                     if not t: errors.append(f'{where}: W: «{w}» no es una palabra del curso')
                     if not used & set(fs): errors.append(f'{where}: el texto modelo no usa «{w}»')
                     forms.append(fs)
