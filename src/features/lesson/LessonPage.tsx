@@ -11,6 +11,8 @@ import { getLanguage, languages } from '@/languages';
 import { useContentStore } from '@/stores/content';
 import { useEffect } from 'react';
 import { MapTrifold } from '@phosphor-icons/react';
+import { StudyLoadNotice } from '@/components/StudyLoadNotice';
+import { useStudyLoad } from '@/hooks/useStudyLoad';
 import { completeLesson, type CompletionResult } from '../session/complete';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
 import { SessionSummaryView } from '../session/SessionSummaryView';
@@ -26,6 +28,7 @@ export function LessonPage() {
 
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [result, setResult] = useState<{ summary: SessionSummary; completion: CompletionResult } | null>(null);
+  const studyLoad = useStudyLoad(result ? lang.id : undefined);
 
   useEffect(() => {
     void load(lang.id);
@@ -73,6 +76,7 @@ export function LessonPage() {
         subtitle={ref.lesson.title}
         summary={{ ...result.summary, xp: result.completion.xp }}
         newWords={result.completion.newWords}
+        notice={following?.lesson.kind === 'vocab' ? <StudyLoadNotice load={studyLoad} /> : undefined}
         primary={
           following
             ? { label: 'Siguiente lección', onClick: () => navigate(`/leccion/${following.lesson.id}`, { replace: true }) }

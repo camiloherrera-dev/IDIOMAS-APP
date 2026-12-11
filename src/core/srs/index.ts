@@ -272,7 +272,7 @@ export function formatInterval(ms: number): string {
   return `${(d / 365).toFixed(1).replace('.0', '')} a`;
 }
 
-function startOfDay(now: Date): number {
+export function startOfDay(now: Date): number {
   const start = new Date(now);
   start.setHours(0, 0, 0, 0);
   return start.getTime();

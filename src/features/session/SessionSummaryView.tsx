@@ -11,9 +11,11 @@ interface Props {
   newWords?: number;
   primary: { label: string; onClick: () => void };
   secondary?: { label: string; onClick: () => void };
+  /** aviso informativo encima de los botones (no cambia lo que hacen) */
+  notice?: ReactNode;
 }
 
-export function SessionSummaryView({ title, subtitle, summary, newWords, primary, secondary }: Props) {
+export function SessionSummaryView({ title, subtitle, summary, newWords, primary, secondary, notice }: Props) {
   const reduce = useReducedMotion();
   const accuracy = summary.answered ? Math.round((summary.correctFirstTry / summary.answered) * 100) : 100;
   const minutes = Math.max(1, Math.round(summary.ms / 60000));
@@ -57,6 +59,7 @@ export function SessionSummaryView({ title, subtitle, summary, newWords, primary
             {newWords === 1 ? '1 palabra nueva entró' : `${newWords} palabras nuevas entraron`} a tu mazo de repaso.
           </p>
         )}
+        {notice}
       </div>
 
       <div className="grid gap-2.5 pb-2">

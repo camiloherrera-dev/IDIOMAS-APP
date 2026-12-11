@@ -40,6 +40,27 @@ export const STRINGS: Record<string, Translation> = {
     pt: 'E {n} cartões para revisar.',
   },
   Nivel: { zh: ['等级', 'děngjí'], de: 'Stufe', pt: 'Nível' },
+  // aviso de carga de estudio
+  'Hoy ya sumaste {n} palabras nuevas': {
+    zh: ['今天你已经学了{n}个新词', 'jīntiān nǐ yǐjīng xuéle {n} gè xīn cí'],
+    de: 'Heute hast du schon {n} neue Wörter gelernt',
+    pt: 'Hoje você já aprendeu {n} palavras novas',
+  },
+  'Tienes {n} repasos atrasados': {
+    zh: ['你有{n}张卡片该复习了', 'nǐ yǒu {n} zhāng kǎpiàn gāi fùxí le'],
+    de: 'Du hast {n} überfällige Wiederholungen',
+    pt: 'Você tem {n} revisões atrasadas',
+  },
+  'Para que se queden, te rinde más repasar o seguir con gramática, escucha o lectura, que no traen palabras nuevas. Puedes seguir igual.':
+    {
+      zh: [
+        '想记得牢，现在最好先复习，或者上语法、听力、阅读课，这些课没有新词。你也可以继续学。',
+        'xiǎng jì de láo, xiànzài zuì hǎo xiān fùxí, huòzhě shàng yǔfǎ, tīnglì, yuèdú kè, zhèxiē kè méiyǒu xīn cí. Nǐ yě kěyǐ jìxù xué.',
+      ],
+      de: 'Damit sie hängen bleiben, wiederhole jetzt oder mach mit Grammatik, Hören oder Lesen weiter: Dort kommen keine neuen Wörter dazu. Du kannst aber auch weitermachen.',
+      pt: 'Para fixar, vale mais revisar ou seguir com gramática, escuta ou leitura, que não trazem palavras novas. Você pode continuar mesmo assim.',
+    },
+  'Ir al repaso': { zh: ['去复习', 'qù fùxí'], de: 'Zur Wiederholung', pt: 'Ir para a revisão' },
   'Continuar la ruta': { zh: ['继续学习', 'jìxù xuéxí'], de: 'Weiterlernen', pt: 'Continuar a trilha' },
   'Empezar la primera lección': {
     zh: ['开始第一课', 'kāishǐ dì yī kè'],

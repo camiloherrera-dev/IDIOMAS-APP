@@ -36,6 +36,8 @@ import { ExamCard, MissionsCard } from './GameCards';
 import { useRank } from '@/hooks/useRank';
 import { ContentError } from '../ContentError';
 import { useDesktop } from '@/hooks/useMediaQuery';
+import { StudyLoadNotice } from '@/components/StudyLoadNotice';
+import { useStudyLoad } from '@/hooks/useStudyLoad';
 
 function Greeting({ name }: { name: string }) {
   const h = new Date().getHours();
@@ -59,6 +61,7 @@ export function TodayPage() {
   const game = useGame(lang?.id, content, profile, hasWeak);
   const rank = useRank(lang, content);
   const desk = useDesktop();
+  const load = useStudyLoad(lang?.id);
 
   if (error) return <ContentError message={error} />;
   if (!profile || !lang || !content || !state) return <ScreenSkeleton />;
@@ -228,6 +231,7 @@ export function TodayPage() {
                   El congelador de esta semana salvó tu racha.
                 </p>
               )}
+              {next?.lesson.kind === 'vocab' && <StudyLoadNotice load={load} className="mt-4" />}
               <Button size="lg" className="mt-5" onClick={() => navigate(primary.to)}>
                 <Tx k={primary.label} vars={primary.vars} />
               </Button>
