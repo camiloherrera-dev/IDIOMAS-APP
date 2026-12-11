@@ -1,0 +1,141 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "legal",
+  "speakPrompt": true,
+  "options": [
+   "alto",
+   "pequeño",
+   "chévere, bacano"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Eu sou baixo",
+  "options": [
+   "Soy bajo",
+   "Soy alto",
+   "Estoy cansado"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "ter",
+  "verbMeaning": "tener",
+  "person": "eu",
+  "tense": "presente",
+  "answer": "tenho",
+  "sentence": "Eu ___ uma irmã."
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "pequeno",
+    "pequeño"
+   ],
+   [
+    "velho",
+    "viejo"
+   ],
+   [
+    "novo",
+    "nuevo"
+   ],
+   [
+    "baixo",
+    "bajo"
+   ],
+   [
+    "legal",
+    "chévere"
+   ]
+  ]
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "ter",
+  "verbMeaning": "tener",
+  "person": "nós",
+  "tense": "presente",
+  "answer": "temos",
+  "sentence": "Nós ___ uma casa pequena."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "Mi casa es pequeña",
+  "options": [
+   "Meu casa é pequeno",
+   "Minha casa é pequena",
+   "Minha casa está pequena"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Tengo un hermano",
+  "answers": [
+   "Eu tenho um irmão",
+   "Tenho um irmão"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "ter",
+  "verbMeaning": "tener",
+  "person": "eles/elas",
+  "tense": "presente",
+  "answer": "têm",
+  "sentence": "Eles ___ dois filhos."
+ },
+ {
+  "type": "word-order",
+  "prompt": "La familia de Ana es muy grande.",
+  "words": [
+   "A",
+   "família",
+   "da",
+   "Ana",
+   "é",
+   "muito",
+   "grande."
+  ],
+  "distractors": [
+   "está"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Ele é velho e muito legal",
+  "options": [
+   "Es joven y muy chévere",
+   "Es viejo y muy chévere",
+   "Es viejo y está cansado"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "O apartamento é novo e bonito",
+  "answers": [
+   "El apartamento es nuevo y bonito",
+   "El apartamento es nuevo y lindo"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Ella es baja y bonita",
+  "answers": [
+   "Ela é baixa e bonita"
+  ],
+  "direction": "to-target"
+ }
+]

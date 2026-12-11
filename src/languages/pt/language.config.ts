@@ -30,13 +30,15 @@ const pt: LanguagePack = {
       units: import.meta.glob('./content/units/*.json', { import: 'default' }),
       vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
       grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+      legacy: () => import('./content/legacy.json').then((m) => m.default),
+      legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
     }),
   exercises: [ptConjugatePlugin],
   tools: [
     {
       id: 'conjugacion',
       title: 'Tabla de conjugación',
-      description: 'Presente, pretéritos y futuro de los verbos más usados.',
+      description: 'Todos los tiempos, con los tres subjuntivos y la palabra que los pide.',
       Component: lazy(() => import('./tools/ConjugationTool')),
     },
     {

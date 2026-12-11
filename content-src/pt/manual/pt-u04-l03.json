@@ -1,0 +1,148 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "sobremesa",
+  "speakPrompt": true,
+  "options": [
+   "charla después de comer",
+   "postre",
+   "mantel"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Vamos dividir a conta?",
+  "options": [
+   "¿Pedimos la cuenta?",
+   "¿Abrimos la botella?",
+   "¿Dividimos la cuenta?"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "abrir",
+  "verbMeaning": "abrir",
+  "person": "ele/ela",
+  "tense": "presente",
+  "answer": "abre",
+  "sentence": "O garçom ___ a garrafa."
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "garrafa",
+    "botella"
+   ],
+   [
+    "sobremesa",
+    "postre"
+   ],
+   [
+    "gostoso",
+    "sabroso"
+   ],
+   [
+    "cerveja",
+    "cerveza"
+   ],
+   [
+    "bolo",
+    "torta"
+   ]
+  ]
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "dividir",
+  "verbMeaning": "dividir",
+  "person": "nós",
+  "tense": "presente",
+  "answer": "dividimos",
+  "sentence": "Nós ___ a conta."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "botella",
+  "options": [
+   "copo",
+   "garrafa",
+   "prato"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "La torta está deliciosa",
+  "answers": [
+   "O bolo está gostoso",
+   "O bolo está muito gostoso",
+   "O bolo está delicioso",
+   "O bolo está uma delícia",
+   "O bolo é gostoso"
+  ],
+  "direction": "to-target",
+  "hint": "Torta: o bolo (masculino)."
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "decidir",
+  "verbMeaning": "decidir",
+  "person": "eu",
+  "tense": "presente",
+  "answer": "decido",
+  "sentence": "Eu ___ amanhã."
+ },
+ {
+  "type": "word-order",
+  "prompt": "Dos cervezas, por favor.",
+  "words": [
+   "Duas",
+   "cervejas,",
+   "por",
+   "favor."
+  ],
+  "distractors": [
+   "dois"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "A sobremesa é bolo de chocolate",
+  "options": [
+   "El postre es torta de chocolate",
+   "La sobremesa es larga",
+   "El postre es fruta"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Vocês abrem a garrafa?",
+  "answers": [
+   "¿Ustedes abren la botella?",
+   "¿Abren la botella?"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Ellos dividen el postre.",
+  "words": [
+   "Eles",
+   "dividem",
+   "a",
+   "sobremesa."
+  ],
+  "distractors": [
+   "o",
+   "divide"
+  ]
+ }
+]

@@ -1,0 +1,147 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "você",
+  "speakPrompt": true,
+  "options": [
+   "yo",
+   "tú, usted",
+   "él"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Como você se chama?",
+  "options": [
+   "¿Cómo te llamas?",
+   "¿De dónde eres?",
+   "¿Todo bien?"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Me llamo Camilo",
+  "answers": [
+   "Eu me chamo Camilo",
+   "Me chamo Camilo",
+   "Meu nome é Camilo",
+   "O meu nome é Camilo",
+   "Eu sou o Camilo",
+   "Sou o Camilo",
+   "Eu sou Camilo",
+   "Sou Camilo"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "word-order",
+  "prompt": "¿De dónde eres?",
+  "words": [
+   "De",
+   "onde",
+   "você",
+   "é?"
+  ],
+  "distractors": [
+   "eu"
+  ]
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "eu",
+    "yo"
+   ],
+   [
+    "você",
+    "tú"
+   ],
+   [
+    "brasileiro",
+    "brasileño"
+   ],
+   [
+    "de onde",
+    "de dónde"
+   ],
+   [
+    "como",
+    "cómo"
+   ]
+  ]
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "brasileña",
+  "options": [
+   "brasileiro",
+   "colombiana",
+   "brasileira"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Eu sou colombiano",
+  "options": [
+   "Soy brasileño",
+   "Soy colombiano",
+   "Eres colombiano"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "word-order",
+  "prompt": "Mucho gusto, mi nombre es Ana.",
+  "words": [
+   "Muito",
+   "prazer,",
+   "meu",
+   "nome",
+   "é",
+   "Ana."
+  ],
+  "distractors": [
+   "me"
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Soy colombiana",
+  "answers": [
+   "Eu sou colombiana",
+   "Sou colombiana"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "translate-write",
+  "prompt": "De onde você é?",
+  "answers": [
+   "¿De dónde eres?",
+   "¿De dónde es usted?",
+   "¿Usted de dónde es?",
+   "¿De dónde es?",
+   "¿Tú de dónde eres?"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Você é brasileiro?",
+  "options": [
+   "Soy brasileño",
+   "¿Eres colombiano?",
+   "¿Eres brasileño?"
+  ],
+  "answer": 2
+ }
+]

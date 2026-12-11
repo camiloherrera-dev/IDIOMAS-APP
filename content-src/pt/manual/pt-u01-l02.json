@@ -1,0 +1,151 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "obrigado",
+  "speakPrompt": true,
+  "options": [
+   "perdón",
+   "gracias",
+   "de nada"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "De nada",
+  "options": [
+   "De nada",
+   "Por favor",
+   "Con permiso"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "con permiso",
+  "options": [
+   "desculpa",
+   "por favor",
+   "com licença"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "obrigado",
+    "gracias"
+   ],
+   [
+    "desculpa",
+    "perdón"
+   ],
+   [
+    "sim",
+    "sí"
+   ],
+   [
+    "não",
+    "no"
+   ],
+   [
+    "muito prazer",
+    "mucho gusto"
+   ]
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "No, gracias",
+  "answers": [
+   "Não, obrigado",
+   "Não, obrigada"
+  ],
+  "direction": "to-target",
+  "hint": "Si eres mujer: obrigada."
+ },
+ {
+  "type": "word-order",
+  "prompt": "Sí, por favor.",
+  "words": [
+   "Sim,",
+   "por",
+   "favor."
+  ],
+  "distractors": [
+   "não"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Com licença",
+  "options": [
+   "Mucho gusto",
+   "Con permiso",
+   "De nada"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "word-order",
+  "prompt": "Perdón, ¡muchas gracias!",
+  "words": [
+   "Desculpa,",
+   "muito",
+   "obrigado!"
+  ],
+  "distractors": [
+   "de"
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Muito prazer",
+  "answers": [
+   "Mucho gusto",
+   "Encantado",
+   "Encantada",
+   "Un placer",
+   "Mucho placer"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "desculpa",
+  "speakPrompt": true,
+  "options": [
+   "por favor",
+   "hola",
+   "gracias",
+   "perdón"
+  ],
+  "answer": 3
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Gracias, chao",
+  "answers": [
+   "Obrigado, tchau",
+   "Obrigada, tchau"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Sim, obrigada",
+  "options": [
+   "No, gracias",
+   "Sí, gracias",
+   "Sí, por favor"
+  ],
+  "answer": 1
+ }
+]

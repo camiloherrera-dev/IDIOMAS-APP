@@ -1,0 +1,147 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "amanhã",
+  "speakPrompt": true,
+  "options": [
+   "ayer",
+   "mañana",
+   "hoy"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Que horas são?",
+  "options": [
+   "¿Qué hora es?",
+   "¿Cuántos años tienes?",
+   "¿Qué día es hoy?"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "hoje",
+    "hoy"
+   ],
+   [
+    "ontem",
+    "ayer"
+   ],
+   [
+    "amanhã",
+    "mañana"
+   ],
+   [
+    "segunda-feira",
+    "lunes"
+   ],
+   [
+    "meio-dia",
+    "mediodía"
+   ]
+  ]
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "lunes",
+  "options": [
+   "sábado",
+   "domingo",
+   "segunda-feira"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "São duas horas",
+  "options": [
+   "Son las doce",
+   "Son las dos",
+   "Es la una"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Hoy es sábado",
+  "answers": [
+   "Hoje é sábado"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Hasta mañana, buenas noches.",
+  "words": [
+   "Até",
+   "amanhã,",
+   "boa",
+   "noite."
+  ],
+  "distractors": [
+   "ontem"
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "É meio-dia",
+  "answers": [
+   "Es mediodía",
+   "Es el mediodía",
+   "Son las doce"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Son las tres.",
+  "words": [
+   "São",
+   "três",
+   "horas."
+  ],
+  "distractors": [
+   "é"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Hoje é domingo",
+  "options": [
+   "Mañana es domingo",
+   "Hoy es domingo",
+   "Ayer fue domingo"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "¿Qué hora es?",
+  "answers": [
+   "Que horas são?"
+  ],
+  "direction": "to-target",
+  "hint": "En portugués se pregunta en plural."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "ontem",
+  "speakPrompt": true,
+  "options": [
+   "mañana",
+   "hoy",
+   "ayer"
+  ],
+  "answer": 2
+ }
+]

@@ -1,0 +1,141 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "frango",
+  "speakPrompt": true,
+  "options": [
+   "fresa",
+   "carne",
+   "pollo"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Eu como arroz e feijão",
+  "options": [
+   "Como pan y carne",
+   "Como arroz y fríjoles",
+   "Bebo agua"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "comer",
+  "verbMeaning": "comer",
+  "person": "eu",
+  "tense": "presente",
+  "answer": "como",
+  "sentence": "Eu ___ pão todos os dias."
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "pão",
+    "pan"
+   ],
+   [
+    "feijão",
+    "fríjoles"
+   ],
+   [
+    "frango",
+    "pollo"
+   ],
+   [
+    "água",
+    "agua"
+   ]
+  ]
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "beber",
+  "verbMeaning": "beber, tomar",
+  "person": "nós",
+  "tense": "presente",
+  "answer": "bebemos",
+  "sentence": "Nós ___ muita água."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "el pan",
+  "options": [
+   "o pau",
+   "os pães",
+   "o pão"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Bebo agua",
+  "answers": [
+   "Eu bebo água",
+   "Bebo água",
+   "Eu tomo água",
+   "Tomo água"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "word-order",
+  "prompt": "No como carne.",
+  "words": [
+   "Eu",
+   "não",
+   "como",
+   "carne."
+  ],
+  "distractors": [
+   "comer"
+  ]
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "comer",
+  "verbMeaning": "comer",
+  "person": "eles/elas",
+  "tense": "presente",
+  "answer": "comem",
+  "sentence": "Eles não ___ carne."
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Você bebe café?",
+  "options": [
+   "¿Tomas café?",
+   "¿Comes fruta?",
+   "¿Bebes agua?"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Nós comemos frango com arroz",
+  "answers": [
+   "Comemos pollo con arroz",
+   "Nosotros comemos pollo con arroz",
+   "Nosotras comemos pollo con arroz"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "pão",
+  "speakPrompt": true,
+  "options": [
+   "palo",
+   "pan",
+   "pato"
+  ],
+  "answer": 1
+ }
+]

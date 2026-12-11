@@ -1,0 +1,146 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "bom dia",
+  "speakPrompt": true,
+  "options": [
+   "buenas noches",
+   "buenos días",
+   "buenas tardes"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Boa tarde",
+  "options": [
+   "Buenos días",
+   "Buenas noches",
+   "Buenas tardes"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "chao",
+  "options": [
+   "olá",
+   "tchau",
+   "oi"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "oi",
+    "hola"
+   ],
+   [
+    "bom dia",
+    "buenos días"
+   ],
+   [
+    "boa noite",
+    "buenas noches"
+   ],
+   [
+    "tchau",
+    "chao"
+   ],
+   [
+    "até logo",
+    "hasta luego"
+   ]
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Oi, tudo bem?",
+  "options": [
+   "Hola, ¿todo bien?",
+   "Chao, hasta luego",
+   "Buenas noches"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Buenos días",
+  "answers": [
+   "Bom dia"
+  ],
+  "direction": "to-target",
+  "hint": "En portugués va en singular."
+ },
+ {
+  "type": "word-order",
+  "prompt": "Hola, ¿todo bien?",
+  "words": [
+   "Oi,",
+   "tudo",
+   "bem?"
+  ],
+  "distractors": [
+   "boa"
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Boa noite",
+  "answers": [
+   "Buenas noches"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "até logo",
+  "speakPrompt": true,
+  "options": [
+   "buenas tardes",
+   "hola",
+   "hasta luego"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "word-order",
+  "prompt": "Buenas tardes, ¡hasta luego!",
+  "words": [
+   "Boa",
+   "tarde,",
+   "até",
+   "logo!"
+  ],
+  "distractors": [
+   "dia"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Tchau, até logo!",
+  "options": [
+   "Hola, buenos días",
+   "Chao, ¡hasta luego!",
+   "Buenas tardes"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Hola, buenas noches",
+  "answers": [
+   "Oi, boa noite",
+   "Olá, boa noite"
+  ],
+  "direction": "to-target"
+ }
+]

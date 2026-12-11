@@ -1,0 +1,143 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "irmã",
+  "speakPrompt": true,
+  "options": [
+   "hija",
+   "hermana",
+   "madre"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Minha mãe é brasileira",
+  "options": [
+   "Mi mamá es brasileña",
+   "Mi hermana es brasileña",
+   "Mi mamá es colombiana"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "mãe",
+    "madre"
+   ],
+   [
+    "pai",
+    "padre"
+   ],
+   [
+    "irmão",
+    "hermano"
+   ],
+   [
+    "filha",
+    "hija"
+   ],
+   [
+    "avó",
+    "abuela"
+   ]
+  ]
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "ser",
+  "verbMeaning": "ser",
+  "person": "eles/elas",
+  "tense": "presente",
+  "answer": "são",
+  "sentence": "Meus pais ___ colombianos."
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "estar",
+  "verbMeaning": "estar",
+  "person": "ele/ela",
+  "tense": "presente",
+  "answer": "está",
+  "sentence": "Meu pai ___ cansado hoje."
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "ser",
+  "verbMeaning": "ser",
+  "person": "nós",
+  "tense": "presente",
+  "answer": "somos",
+  "sentence": "Nós ___ irmãos."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "abuelo",
+  "options": [
+   "avó",
+   "pai",
+   "avô"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Mi papá es colombiano",
+  "answers": [
+   "Meu pai é colombiano",
+   "O meu pai é colombiano"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Mi hermano está cansado.",
+  "words": [
+   "Meu",
+   "irmão",
+   "está",
+   "cansado."
+  ],
+  "distractors": [
+   "é",
+   "minha"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "A filha da Ana",
+  "options": [
+   "El hijo de Ana",
+   "La hermana de Ana",
+   "La hija de Ana"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Minha família é colombiana",
+  "answers": [
+   "Mi familia es colombiana"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "filho",
+  "speakPrompt": true,
+  "options": [
+   "padre",
+   "hijo",
+   "hermano",
+   "abuelo"
+  ],
+  "answer": 1
+ }
+]

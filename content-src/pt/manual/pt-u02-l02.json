@@ -1,0 +1,138 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "doze",
+  "speakPrompt": true,
+  "options": [
+   "dos",
+   "doce",
+   "diez"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "onze",
+  "options": [
+   "once",
+   "doce",
+   "nueve"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "nove",
+    "nueve"
+   ],
+   [
+    "dez",
+    "diez"
+   ],
+   [
+    "vinte",
+    "veinte"
+   ],
+   [
+    "trinta",
+    "treinta"
+   ],
+   [
+    "cem",
+    "cien"
+   ]
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "¿Cuántos años tienes?",
+  "answers": [
+   "Quantos anos você tem?",
+   "Você tem quantos anos?",
+   "Quantos anos tem?"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Tengo veinte años.",
+  "words": [
+   "Eu",
+   "tenho",
+   "vinte",
+   "anos."
+  ],
+  "distractors": [
+   "sou"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Quantos anos você tem?",
+  "options": [
+   "¿Qué hora es?",
+   "¿Cuántos años tienes?",
+   "¿De dónde eres?"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "treinta y cinco",
+  "options": [
+   "trinta e cinco",
+   "trinta y cinco",
+   "treinta e cinco"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "veintidós",
+  "answers": [
+   "vinte e dois",
+   "vinte e duas",
+   "22"
+  ],
+  "direction": "to-target",
+  "hint": "Los números compuestos llevan 'e': vinte e um."
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Eu tenho trinta anos",
+  "options": [
+   "Tengo trece años",
+   "Tengo tres años",
+   "Tengo treinta años"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Ela tem doze anos",
+  "answers": [
+   "Ella tiene doce años",
+   "Tiene doce años"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "ano",
+  "speakPrompt": true,
+  "options": [
+   "mes",
+   "día",
+   "año"
+  ],
+  "answer": 2
+ }
+]

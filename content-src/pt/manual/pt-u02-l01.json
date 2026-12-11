@@ -1,0 +1,146 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "três",
+  "speakPrompt": true,
+  "options": [
+   "dos",
+   "tres",
+   "seis"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "cinco",
+  "options": [
+   "cuatro",
+   "siete",
+   "cinco"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "dois",
+    "dos"
+   ],
+   [
+    "quatro",
+    "cuatro"
+   ],
+   [
+    "sete",
+    "siete"
+   ],
+   [
+    "oito",
+    "ocho"
+   ],
+   [
+    "três",
+    "tres"
+   ]
+  ]
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "siete",
+  "options": [
+   "seis",
+   "oito",
+   "sete"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Dois cafés, por favor",
+  "options": [
+   "Dos cafés, por favor",
+   "Doce cafés, por favor",
+   "Un café, por favor"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Un café, por favor",
+  "answers": [
+   "Um café, por favor"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Tres cafés, por favor.",
+  "words": [
+   "Três",
+   "cafés,",
+   "por",
+   "favor."
+  ],
+  "distractors": [
+   "duas"
+  ]
+ },
+ {
+  "type": "translate-write",
+  "prompt": "quatro",
+  "answers": [
+   "cuatro",
+   "4"
+  ],
+  "direction": "to-native"
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "oito",
+  "speakPrompt": true,
+  "options": [
+   "siete",
+   "cuatro",
+   "ocho",
+   "seis"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "seis, sete, oito",
+  "options": [
+   "tres, cuatro, cinco",
+   "seis, siete, ocho",
+   "uno, dos, tres"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "translate-write",
+  "prompt": "dos cafés",
+  "answers": [
+   "dois cafés"
+  ],
+  "direction": "to-target",
+  "hint": "Café es masculino: dois."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "una hora",
+  "options": [
+   "um hora",
+   "uma hora",
+   "uma horas"
+  ],
+  "answer": 1
+ }
+]

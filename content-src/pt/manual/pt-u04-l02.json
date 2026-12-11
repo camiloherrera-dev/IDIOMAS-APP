@@ -1,0 +1,145 @@
+[
+ {
+  "type": "multiple-choice",
+  "question": "¿Qué significa?",
+  "prompt": "copo",
+  "speakPrompt": true,
+  "options": [
+   "copa",
+   "vaso",
+   "taza"
+  ],
+  "answer": 1
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "A conta, por favor",
+  "options": [
+   "El menú, por favor",
+   "Un vaso, por favor",
+   "La cuenta, por favor"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "gostar",
+  "verbMeaning": "gustar",
+  "person": "eu",
+  "tense": "presente",
+  "answer": "gosto",
+  "sentence": "Eu ___ de frango."
+ },
+ {
+  "type": "match-pairs",
+  "pairs": [
+   [
+    "garçom",
+    "mesero"
+   ],
+   [
+    "cardápio",
+    "menú"
+   ],
+   [
+    "conta",
+    "cuenta"
+   ],
+   [
+    "copo",
+    "vaso"
+   ],
+   [
+    "suco",
+    "jugo"
+   ]
+  ]
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "almoçar",
+  "verbMeaning": "almorzar",
+  "person": "nós",
+  "tense": "presente",
+  "answer": "almoçamos",
+  "sentence": "Nós ___ ao meio-dia."
+ },
+ {
+  "type": "multiple-choice",
+  "question": "¿Cómo se dice?",
+  "prompt": "Me gusta el café",
+  "options": [
+   "Eu gosto café",
+   "Me gosta o café",
+   "Eu gosto de café"
+  ],
+  "answer": 2
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Un jugo, por favor",
+  "answers": [
+   "Um suco, por favor"
+  ],
+  "direction": "to-target"
+ },
+ {
+  "type": "pt-conjugate",
+  "verb": "jantar",
+  "verbMeaning": "cenar",
+  "person": "vocês",
+  "tense": "presente",
+  "answer": "jantam",
+  "sentence": "Vocês ___ às oito?"
+ },
+ {
+  "type": "word-order",
+  "prompt": "Mesero, el menú, por favor.",
+  "words": [
+   "Garçom,",
+   "o",
+   "cardápio,",
+   "por",
+   "favor."
+  ],
+  "distractors": [
+   "a"
+  ]
+ },
+ {
+  "type": "listen-choose",
+  "question": "Escucha y elige el significado",
+  "audioText": "Qual é o prato do dia?",
+  "options": [
+   "¿Cuál es el plato del día?",
+   "¿Qué hora es?",
+   "¿Dónde está el mesero?"
+  ],
+  "answer": 0
+ },
+ {
+  "type": "translate-write",
+  "prompt": "Eu gosto de frango",
+  "answers": [
+   "Me gusta el pollo",
+   "A mí me gusta el pollo",
+   "Me gusta pollo"
+  ],
+  "direction": "to-native",
+  "hint": "Con gostar, la persona es el sujeto."
+ },
+ {
+  "type": "word-order",
+  "prompt": "Cenamos a las ocho.",
+  "words": [
+   "Nós",
+   "jantamos",
+   "às",
+   "oito."
+  ],
+  "distractors": [
+   "jantam"
+  ]
+ }
+]

@@ -1,0 +1,558 @@
+# Curso de portugués, A1. Formato en build.py. Las unidades migradas del curso anterior conservan sus ids.
+
+== pt-u01 | A1 | Saludos y presentaciones | Saluda, despídete, da las gracias y preséntate en portugués. | sin-repaso
+
+-- pt-u01-l01 | Hola y chao | intro=saludos
+oi = hola (informal)
+  id: pt-a1-0001
+  pos: interjección
+  tags: saludos
+  ff: no
+  ej: Oi, tudo bem? = Hola, ¿todo bien?
+  n: Es el saludo más común en Brasil, entre amigos y también con desconocidos.
+olá = hola (un poco más formal)
+  id: pt-a1-0002
+  pos: interjección
+  tags: saludos
+  ff: no
+  ej: Olá, bom dia! = ¡Hola, buenos días!
+  n: Lleva tilde en la a final: olá.
+bom dia = buenos días
+  id: pt-a1-0003
+  pos: expresión
+  tags: saludos
+  ff: no
+  ej: Bom dia, Ana! = ¡Buenos días, Ana!
+  n: En singular, a diferencia del español. 'Bom' termina en m: la vocal se nasaliza y los labios casi no se cierran.
+boa tarde = buenas tardes
+  id: pt-a1-0004
+  pos: expresión
+  tags: saludos
+  ff: no
+  ej: Boa tarde, senhor. = Buenas tardes, señor.
+  n: En singular. 'Tarde' suena aproximadamente 'tarchi' en gran parte de Brasil.
+boa noite = buenas noches
+  id: pt-a1-0005
+  pos: expresión
+  tags: saludos
+  ff: no
+  ej: Boa noite, até amanhã! = ¡Buenas noches, hasta mañana!
+  n: Se usa al llegar y al despedirse, igual que en español. 'Noite' suena 'noichi'.
+tchau = chao, adiós
+  id: pt-a1-0006
+  pos: interjección
+  tags: saludos, despedidas
+  ff: no
+  ej: Tchau, até logo! = ¡Chao, hasta luego!
+  n: Se escribe con tch. Es la despedida más común en Brasil.
+até logo = hasta luego
+  id: pt-a1-0007
+  pos: expresión
+  tags: saludos, despedidas
+  ff: no
+  ej: Até logo, pessoal! = ¡Hasta luego, gente!
+  n: 'Até' significa 'hasta'. También se dice: até mais, até amanhã.
+tudo bem? = ¿todo bien?, ¿cómo estás?
+  id: pt-a1-0008
+  pos: expresión
+  tags: saludos
+  ff: no
+  ej: Oi, Pedro! Tudo bem? Tudo bem, e você? = ¡Hola, Pedro! ¿Todo bien? Todo bien, ¿y tú?
+  n: Se responde con 'tudo bem' o 'tudo bom'. Es casi automático, como '¿qué más?' en Colombia.
+
+-- pt-u01-l02 | Gracias, perdón y por favor | intro=pronunciacion
+obrigado = gracias (lo dice un hombre)
+  id: pt-a1-0009
+  pos: interjección
+  tags: cortesía
+  ff: no
+  ej: Muito obrigado pela ajuda! = ¡Muchas gracias por la ayuda!
+  n: Una mujer dice: obrigada. Concuerda con quien habla, no con quien escucha.
+por favor = por favor
+  id: pt-a1-0010
+  pos: expresión
+  tags: cortesía
+  ff: no
+  ej: Um café, por favor. = Un café, por favor.
+  n: Igual que en español.
+de nada = de nada
+  id: pt-a1-0011
+  pos: expresión
+  tags: cortesía
+  ff: no
+  ej: Obrigada! De nada. = ¡Gracias! De nada.
+  n: También se oye 'por nada' o 'imagina'.
+desculpa = perdón, disculpa
+  id: pt-a1-0012
+  pos: interjección
+  tags: cortesía
+  ff: no
+  ej: Desculpa, eu não entendi. = Perdón, no entendí.
+  n: Más formal: desculpe. También existe 'perdão'.
+com licença = con permiso, disculpe (para pasar o interrumpir)
+  id: pt-a1-0013
+  pos: expresión
+  tags: cortesía
+  ff: no
+  ej: Com licença, posso passar? = Con permiso, ¿puedo pasar?
+  n: Se escribe con m y con ç: com licença.
+sim = sí
+  id: pt-a1-0014
+  pos: adverbio
+  tags: cortesía
+  ff: no
+  ej: Sim, eu sou de Bogotá. = Sí, soy de Bogotá.
+  n: La m final no se pronuncia como m: nasaliza la i. Muchas veces los brasileños responden repitiendo el verbo: 'Você é colombiano? Sou.'
+não = no
+  id: pt-a1-0015
+  pos: adverbio
+  tags: cortesía
+  ff: no
+  ej: Não, obrigado. = No, gracias.
+  n: Diptongo nasal ão: suena parecido a 'naun' por la nariz, sin cerrar con n.
+muito prazer = mucho gusto
+  id: pt-a1-0016
+  pos: expresión
+  tags: presentaciones
+  ff: no
+  ej: Muito prazer! O prazer é meu. = ¡Mucho gusto! El gusto es mío.
+  n: 'Muito' se pronuncia con nasal: 'muinto'. 'Prazer' es masculino.
+
+-- pt-u01-l03 | ¿Cómo te llamas? | intro=saludos
+eu = yo
+  id: pt-a1-0017
+  pos: pronombre
+  tags: pronombres
+  ff: no
+  ej: Eu sou colombiano. = Yo soy colombiano.
+  n: En Brasil el pronombre sujeto se dice mucho más que en español.
+você = tú, usted
+  id: pt-a1-0018
+  pos: pronombre
+  tags: pronombres
+  ff: no
+  ej: Você é brasileiro? = ¿Eres brasileño?
+  n: En Brasil 'você' es la forma normal para tratar a alguien. El verbo va en tercera persona: você é, você fala. Para mucho respeto: o senhor, a senhora.
+meu nome é = mi nombre es, me llamo
+  id: pt-a1-0019
+  pos: expresión
+  tags: presentaciones
+  ff: no
+  ej: Meu nome é Camilo. = Mi nombre es Camilo.
+  n: 'Meu' (mi) es para sustantivos masculinos; para femeninos se usa 'minha': minha mãe.
+me chamo = me llamo
+  id: pt-a1-0020
+  pos: expresión
+  tags: presentaciones
+  ff: no
+  ej: Eu me chamo Camilo. = Me llamo Camilo.
+  n: Viene del verbo chamar-se. En Brasil el pronombre va antes del verbo: 'Eu me chamo', 'Como você se chama?'
+como = cómo
+  id: pt-a1-0021
+  pos: adverbio
+  tags: preguntas
+  ff: no
+  ej: Como você se chama? = ¿Cómo te llamas?
+  n: En portugués no lleva tilde ni en preguntas: como.
+de onde = de dónde
+  id: pt-a1-0022
+  pos: expresión
+  tags: preguntas, presentaciones
+  ff: no
+  ej: De onde você é? = ¿De dónde eres?
+  n: 'Onde' es 'dónde'. Sin tilde.
+colombiano = colombiano
+  id: pt-a1-0023
+  pos: adjetivo
+  tags: nacionalidades
+  ff: no
+  ej: Eu sou colombiano, de Medellín. = Soy colombiano, de Medellín.
+  n: Femenino: colombiana. La o final átona suena casi como u: 'colombianu'.
+brasileiro = brasileño
+  id: pt-a1-0024
+  pos: adjetivo
+  tags: nacionalidades
+  ff: no
+  ej: Ela é brasileira, do Rio. = Ella es brasileña, de Río.
+  n: Femenino: brasileira. La terminación -eño del español muchas veces corresponde a -eiro en portugués.
+
+== pt-u02 | A1 | Números, horas y fechas | Cuenta, di tu edad, pregunta la hora y habla de los días. | sin-repaso
+
+-- pt-u02-l01 | Del uno al ocho | intro=numeros
+um = uno, un
+  id: pt-a1-0025
+  pos: número
+  tags: números
+  ff: no
+  ej: Um café, por favor. = Un café, por favor.
+  n: Femenino: uma (uma hora, uma irmã). La m final nasaliza la u.
+dois = dos
+  id: pt-a1-0026
+  pos: número
+  tags: números
+  ff: no
+  ej: Dois cafés, por favor. = Dos cafés, por favor.
+  n: Femenino: duas (duas horas, duas cervejas). En español 'dos' no cambia, en portugués sí.
+três = tres
+  id: pt-a1-0027
+  pos: número
+  tags: números
+  ff: no
+  ej: Três pães de queijo, por favor. = Tres panes de queso, por favor.
+  n: Lleva acento circunflejo: três.
+quatro = cuatro
+  id: pt-a1-0028
+  pos: número
+  tags: números
+  ff: no
+  ej: Eu tenho quatro gatos. = Tengo cuatro gatos.
+  n: Se escribe con qua, no con cua.
+cinco = cinco
+  id: pt-a1-0029
+  pos: número
+  tags: números
+  ff: no
+  ej: Só cinco minutos, por favor. = Solo cinco minutos, por favor.
+  n: Igual que en español, pero la o final suena casi como u.
+seis = seis
+  id: pt-a1-0030
+  pos: número
+  tags: números
+  ff: no
+  ej: São seis horas. = Son las seis.
+  n: Al dictar números de teléfono, los brasileños suelen decir 'meia' (de meia dúzia, media docena) en lugar de seis.
+sete = siete
+  id: pt-a1-0031
+  pos: número
+  tags: números
+  ff: no
+  ej: A aula é às sete. = La clase es a las siete.
+  n: La te final suena 'chi': 'sechi'.
+oito = ocho
+  id: pt-a1-0032
+  pos: número
+  tags: números
+  ff: no
+  ej: Ele tem oito anos. = Él tiene ocho años.
+  n: Diptongo oi: 'oitu'.
+
+-- pt-u02-l02 | ¿Cuántos años tienes? | intro=numeros
+nove = nueve
+  id: pt-a1-0033
+  pos: número
+  tags: números
+  ff: no
+  ej: São nove horas. = Son las nueve.
+  n: Sin diptongo: nove, no 'nueve'.
+dez = diez
+  id: pt-a1-0034
+  pos: número
+  tags: números
+  ff: no
+  ej: São dez reais. = Son diez reales.
+  n: Sin diptongo y con e abierta: 'dés'.
+onze = once
+  id: pt-a1-0035
+  pos: número
+  tags: números
+  ff: no
+  ej: O ônibus chega às onze. = El bus llega a las once.
+  n: Con z sonora, como un zumbido de abeja.
+doze = doce
+  id: pt-a1-0036
+  pos: número
+  tags: números
+  ff: no
+  ej: Eu quero doze ovos. = Quiero doce huevos.
+  n: Ojo: 'doze' es doce, y 'dois' es dos.
+vinte = veinte
+  id: pt-a1-0037
+  pos: número
+  tags: números
+  ff: no
+  ej: Ela tem vinte anos. = Ella tiene veinte años.
+  n: Los compuestos llevan 'e': vinte e um, vinte e dois. Suena 'vinchi'.
+trinta = treinta
+  id: pt-a1-0038
+  pos: número
+  tags: números
+  ff: no
+  ej: Eu tenho trinta e dois anos. = Tengo treinta y dos años.
+  n: Sin diptongo: trinta, no 'treinta'.
+cem = cien
+  id: pt-a1-0039
+  pos: número
+  tags: números
+  ff: no
+  ej: Cem reais é muito caro! = ¡Cien reales es muy caro!
+  n: Desde 101 se dice 'cento': cento e um, cento e vinte.
+ano = año
+  id: pt-a1-0040
+  pos: sustantivo
+  tags: tiempo, masculino
+  ff: no
+  ej: Feliz ano novo! = ¡Feliz año nuevo!
+  n: Sustantivo masculino (o ano). El portugués no tiene ñ: año se escribe ano. Plural: anos.
+quantos anos você tem? = ¿cuántos años tienes?
+  id: pt-a1-0041
+  pos: expresión
+  tags: preguntas, edad
+  ff: no
+  ej: Quantos anos você tem? Tenho vinte e cinco. = ¿Cuántos años tienes? Tengo veinticinco.
+  n: Para responder: 'Eu tenho ... anos' (tengo ... años). Tenho viene de ter (tener).
+
+-- pt-u02-l03 | La hora y los días | intro=numeros
+que horas são? = ¿qué hora es?
+  id: pt-a1-0042
+  pos: expresión
+  tags: horas, preguntas
+  ff: no
+  ej: Que horas são? São três horas. = ¿Qué hora es? Son las tres.
+  n: En portugués se pregunta en plural. Para la una: 'É uma hora'.
+hora = hora
+  id: pt-a1-0043
+  pos: sustantivo
+  tags: horas, femenino
+  ff: no
+  ej: A reunião é daqui a uma hora. = La reunión es dentro de una hora.
+  n: Sustantivo femenino (a hora). La h es muda, como en español.
+meio-dia = mediodía
+  id: pt-a1-0044
+  pos: sustantivo
+  tags: horas, masculino
+  ff: no
+  ej: Eu almoço ao meio-dia. = Almuerzo al mediodía.
+  n: Medianoche: meia-noite. 'Y media' se dice 'e meia': duas e meia.
+hoje = hoy
+  id: pt-a1-0045
+  pos: adverbio
+  tags: fechas
+  ff: no
+  ej: Hoje é segunda-feira. = Hoy es lunes.
+  n: La j suena como la 'll' o 'y' rioplatense (como en 'yo' de Buenos Aires): 'oyi'.
+amanhã = mañana (el día siguiente)
+  id: pt-a1-0046
+  pos: adverbio
+  tags: fechas
+  ff: no
+  ej: Até amanhã! = ¡Hasta mañana!
+  n: La mañana como parte del día es 'a manhã': de manhã (por la mañana). 'nh' suena como ñ.
+ontem = ayer
+  id: pt-a1-0047
+  pos: adverbio
+  tags: fechas
+  ff: no
+  ej: Ontem foi domingo. = Ayer fue domingo.
+  n: La terminación -em es nasal: 'ontein'.
+segunda-feira = lunes
+  id: pt-a1-0048
+  pos: sustantivo
+  tags: fechas, días, femenino
+  ff: no
+  ej: Na segunda-feira eu trabalho. = El lunes trabajo.
+  n: Femenino. Los días de lunes a viernes se numeran: segunda, terça, quarta, quinta, sexta-feira. En la conversación se omite '-feira'.
+sábado = sábado
+  id: pt-a1-0049
+  pos: sustantivo
+  tags: fechas, días, masculino
+  ff: no
+  ej: No sábado eu descanso. = El sábado descanso.
+  n: Masculino: o sábado. 'No sábado' equivale a 'el sábado'.
+domingo = domingo
+  id: pt-a1-0050
+  pos: sustantivo
+  tags: fechas, días, masculino
+  ff: no
+  ej: Domingo é dia de família. = El domingo es día de familia.
+  n: Masculino: o domingo.
+
+== pt-u03 | A1 | Ser vs. estar, familia y descripciones | Usa ser, estar y ter para hablar de tu familia y describir personas. | sin-repaso
+
+-- pt-u03-l01 | Ser y estar | intro=ser-estar
+ser = ser
+  id: pt-a1-0051
+  pos: verbo
+  tags: verbos, irregular
+  ff: no
+  ej: Eu sou colombiano. = Soy colombiano.
+  n: Presente: eu sou, você/ele/ela é, nós somos, vocês/eles/elas são. Irregular.
+estar = estar
+  id: pt-a1-0052
+  pos: verbo
+  tags: verbos, irregular
+  ff: no
+  ej: Eu estou cansado hoje. = Hoy estoy cansado.
+  n: Presente: eu estou, você/ele/ela está, nós estamos, vocês/eles/elas estão. En la conversación se acorta: tô, tá.
+cansado = cansado
+  id: pt-a1-0053
+  pos: adjetivo
+  tags: estados
+  ff: no
+  ej: Ela está muito cansada. = Ella está muy cansada.
+  n: Femenino: cansada. Va con estar, como en español.
+feliz = feliz
+  id: pt-a1-0054
+  pos: adjetivo
+  tags: estados
+  ff: no
+  ej: Hoje eu estou muito feliz. = Hoy estoy muy feliz.
+  n: Igual para masculino y femenino. Plural: felizes.
+alto = alto
+  id: pt-a1-0055
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Meu pai é muito alto. = Mi papá es muy alto.
+  n: Femenino: alta. La l final de sílaba suena como u: 'auto'.
+inteligente = inteligente
+  id: pt-a1-0056
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Você é muito inteligente! = ¡Eres muy inteligente!
+  n: Suena 'inteliyenchi': la g ante e suena como la y rioplatense y la te final como 'chi'.
+doente = enfermo
+  id: pt-a1-0057
+  pos: adjetivo
+  tags: estados
+  ff: no
+  ej: Ele está doente hoje. = Él está enfermo hoy.
+  n: Igual para masculino y femenino. 'Enfermeiro' es enfermero, pero 'enfermo' casi no se usa: se dice doente.
+ocupado = ocupado
+  id: pt-a1-0058
+  pos: adjetivo
+  tags: estados
+  ff: no
+  ej: Desculpa, estou ocupado agora. = Perdón, estoy ocupado ahora.
+  n: Femenino: ocupada.
+
+-- pt-u03-l02 | Mi familia | intro=pronunciacion
+família = familia
+  id: pt-a1-0059
+  pos: sustantivo
+  tags: familia, femenino
+  ff: no
+  ej: Minha família é grande. = Mi familia es grande.
+  n: Femenino (a família). Lleva tilde en la primera i.
+mãe = madre, mamá
+  id: pt-a1-0060
+  pos: sustantivo
+  tags: familia, femenino
+  ff: no
+  ej: Minha mãe é professora. = Mi mamá es profesora.
+  n: Femenino. Diptongo nasal ãe: suena parecido a 'main' por la nariz.
+pai = padre, papá
+  id: pt-a1-0061
+  pos: sustantivo
+  tags: familia, masculino
+  ff: no
+  ej: Meu pai é de Cali. = Mi papá es de Cali.
+  n: Masculino. 'Os pais' significa 'los padres' (papá y mamá).
+irmão = hermano
+  id: pt-a1-0062
+  pos: sustantivo
+  tags: familia, masculino
+  ff: no
+  ej: Meu irmão mora em Bogotá. = Mi hermano vive en Bogotá.
+  n: Masculino. Plural: irmãos (hermanos). La h del español desaparece: hermano, irmão.
+irmã = hermana
+  id: pt-a1-0063
+  pos: sustantivo
+  tags: familia, femenino
+  ff: no
+  ej: Minha irmã está em São Paulo. = Mi hermana está en São Paulo.
+  n: Femenino. Plural: irmãs.
+filho = hijo
+  id: pt-a1-0064
+  pos: sustantivo
+  tags: familia, masculino
+  ff: no
+  ej: Ele tem dois filhos. = Él tiene dos hijos.
+  n: Masculino. 'lh' suena parecido a 'li' dicho rápido, como en 'familia': 'filio'.
+filha = hija
+  id: pt-a1-0065
+  pos: sustantivo
+  tags: familia, femenino
+  ff: no
+  ej: A filha da Ana tem oito anos. = La hija de Ana tiene ocho años.
+  n: Femenino. En Brasil es común poner artículo antes del nombre: a Ana, o Pedro.
+avô = abuelo
+  id: pt-a1-0066
+  pos: sustantivo
+  tags: familia, masculino
+  ff: no
+  ej: Meu avô tem oitenta anos. = Mi abuelo tiene ochenta años.
+  n: Masculino. Lleva circunflejo (ô cerrada). No confundir con avó (abuela, ó abierta). Abuelos: avós.
+avó = abuela
+  id: pt-a1-0067
+  pos: sustantivo
+  tags: familia, femenino
+  ff: no
+  ej: A avó do Pedro é muito simpática. = La abuela de Pedro es muy simpática.
+  n: Femenino. Lleva tilde aguda (ó abierta). Compárala con avô (abuelo).
+
+-- pt-u03-l03 | ¿Cómo es? | intro=ser-estar
+grande = grande
+  id: pt-a1-0068
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: A casa é grande. = La casa es grande.
+  n: Igual para masculino y femenino. Suena 'granyi': la de final suena 'yi'.
+pequeno = pequeño
+  id: pt-a1-0069
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: O apartamento é pequeno. = El apartamento es pequeño.
+  n: Femenino: pequena. Sin ñ ni nh: pequeno.
+novo = nuevo; joven
+  id: pt-a1-0070
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Meu carro é novo. = Mi carro es nuevo.
+  n: Femenino: nova. Con personas también significa joven: 'Ele é muito novo' (es muy joven).
+velho = viejo
+  id: pt-a1-0071
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Este computador é muito velho. = Este computador es muy viejo.
+  n: Femenino: velha. Para personas es más amable decir 'idoso' (mayor).
+simpático = simpático, amable
+  id: pt-a1-0072
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Os brasileiros são muito simpáticos. = Los brasileños son muy simpáticos.
+  n: Femenino: simpática.
+legal = chévere, bacano
+  id: pt-a1-0073
+  pos: adjetivo
+  tags: descripciones, coloquial
+  ff: sí
+  ej: Seu irmão é muito legal! = ¡Tu hermano es muy chévere!
+  n: En Brasil casi siempre significa chévere o buena gente. El sentido jurídico (según la ley) existe, pero es mucho menos frecuente en la conversación.
+baixo = bajo (de estatura)
+  id: pt-a1-0074
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Eu sou baixo e minha irmã é alta. = Yo soy bajo y mi hermana es alta.
+  n: Femenino: baixa. La x suena como 'sh': 'baishu'.
+bonito = bonito, lindo
+  id: pt-a1-0075
+  pos: adjetivo
+  tags: descripciones
+  ff: no
+  ej: Que cidade bonita! = ¡Qué ciudad tan bonita!
+  n: Femenino: bonita.
+ter = tener
+  id: pt-a1-0076
+  pos: verbo
+  tags: verbos, irregular
+  ff: no
+  ej: Eu tenho dois irmãos. = Tengo dos hermanos.
+  n: Presente: eu tenho, você/ele/ela tem, nós temos, vocês/eles/elas têm. En Brasil también significa 'haber': 'Tem café?' (¿Hay café?).
+
