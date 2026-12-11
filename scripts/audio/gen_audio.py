@@ -108,7 +108,7 @@ def voice_order(key, fem, mas, fem_b=(), mas_b=(), rescue=False):
     order = list(pool_for(key, fem, mas))
     if not rescue: return [(v, BASE_SPEED, NOISE[0]) for v in order[:3]]
     backup = list(fem_b) if p == str(PITCH['F']) else list(mas_b) if p == str(PITCH['M']) else list(fem_b) + list(mas_b)
-    main = [(v, s, n) for n in NOISE for s in (BASE_SPEED, 1.0) for v in order]
+    main = [(v, s, n) for n in NOISE for s in (BASE_SPEED, 1.0, 0.8, 1.1) for v in order]
     return main + [(v, s, n) for n in NOISE[:2] for s in (BASE_SPEED, 1.0) for v in backup]
 
 

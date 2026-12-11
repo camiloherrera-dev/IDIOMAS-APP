@@ -29,12 +29,11 @@ eva_k y ramona (se entienden peor), thorsten_emotional (peor que thorsten-high).
 ## Portugués de Brasil
 
 Kokoro (kokoro-multi-lang-v1_0 de sherpa-onnx, pesos con licencia Apache-2.0), el mismo motor del chino. Piper solo
-tiene voces de hombre para pt_BR, y Kokoro trae una de mujer. La lista que usa el generador está en `voices-pt.json`.
+tiene voces de hombre para pt_BR, y Kokoro trae una de mujer. Camilo eligió a oído pf_dora y pm_alex (11 de dic. de 2026); pm_santa quedó descartada. La lista que usa el generador está en `voices-pt.json`.
 
 | Voz | Uso | id (sid) |
 | --- | --- | --- |
 | pm_alex | hombre (palabras, frases sueltas y turnos M de los diálogos) | 43 |
-| pm_santa | hombre, respaldo | 44 |
 | pf_dora | mujer (turnos F de los diálogos) | 42 |
 
 Piper (rhasspy/piper-voices, pt_BR) revisado el 11 de dic. de 2026 y descartado: cadu y jeff (datos CC0, partidas de un
