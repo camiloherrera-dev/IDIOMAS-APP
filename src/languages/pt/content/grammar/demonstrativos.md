@@ -6,7 +6,7 @@ order: 119
 ---
 
 ## Tres distancias
-| | cerca de mí | cerca de ti | lejos de los dos |
+| | cerca de mí | cerca de ti | lejos |
 | --- | --- | --- | --- |
 | masculino | **este** / **estes** | **esse** / **esses** | **aquele** / **aqueles** |
 | femenino | **esta** / **estas** | **essa** / **essas** | **aquela** / **aquelas** |

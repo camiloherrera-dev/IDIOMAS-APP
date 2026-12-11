@@ -8,17 +8,19 @@ order: 112
 ## Los verbos que más vas a usar
 Estos verbos se salen del patrón regular, pero solo cambian pocas formas. Recuerda que **você**, **ele** y **ela** usan la misma forma, igual que **vocês**, **eles** y **elas**.
 
-| | eu | você, ele, ela | nós | vocês, eles, elas |
+| | eu | ele/ela | nós | eles/elas |
 | --- | --- | --- | --- | --- |
-| **ir** (ir) | vou | vai | vamos | vão |
-| **fazer** (hacer) | faço | faz | fazemos | fazem |
-| **querer** (querer) | quero | quer | queremos | querem |
-| **poder** (poder) | posso | pode | podemos | podem |
-| **ver** (ver) | vejo | vê | vemos | veem |
-| **vir** (venir) | venho | vem | vimos | vêm |
-| **dizer** (decir) | digo | diz | dizemos | dizem |
-| **saber** (saber) | sei | sabe | sabemos | sabem |
-| **ter** (tener) | tenho | tem | temos | têm |
+| **ir** | vou | vai | vamos | vão |
+| **fazer** | faço | faz | fazemos | fazem |
+| **querer** | quero | quer | queremos | querem |
+| **poder** | posso | pode | podemos | podem |
+| **ver** | vejo | vê | vemos | veem |
+| **vir** | venho | vem | vimos | vêm |
+| **dizer** | digo | diz | dizemos | dizem |
+| **saber** | sei | sabe | sabemos | sabem |
+| **ter** | tenho | tem | temos | têm |
+
+Significados: **ir** (ir), **fazer** (hacer), **querer** (querer), **poder** (poder), **ver** (ver), **vir** (venir), **dizer** (decir), **saber** (saber), **ter** (tener). La columna **ele/ela** sirve también para **você**, y **eles/elas** para **vocês**.
 
 ## Detalles que ayudan
 - **ir** con un lugar usa **para** o **a**: *Eu vou para a escola.*

@@ -1066,7 +1066,8 @@ tirar = quitar, sacar #v
 == pt-a1-clima | A1 | Clima, estaciones y meses | Habla del tiempo, las estaciones, los meses y las fechas.
 
 -- pt-a1-clima-l1 | ¿Qué tiempo hace?
-frio = frío (también sustantivo: o frio) #adj
+frio = frío #adj
+  n: También funciona como sustantivo: o frio (el frío). Para hablar del clima se dice «faz frio».
 o calor = el calor
 o sol = el sol
 a chuva = la lluvia
@@ -1239,3 +1240,131 @@ o peso = el peso
 fazer bem = hacer bien #expr
 fazer mal = hacer mal, hacerle daño #expr
 magro = delgado #adj
+
+== pt-a1-viagem | A1 | Transporte y viajes | Muévete en bus, tren o avión, reserva un hotel y habla de tus viajes.
+
+-- pt-a1-viagem-l1 | Medios de transporte
+o ônibus = el bus
+o trem, trens = el tren
+o avião, aviões = el avión
+o barco = el barco
+o aeroporto = el aeropuerto
+a rodoviária = la terminal de buses
+o ponto de ônibus, pontos de ônibus = la parada de bus
+o aplicativo = la aplicación (del celular)
+
+-- pt-a1-viagem-l2 | Preparar el viaje
+a viagem, viagens = el viaje
+a mala = la maleta
+a passagem, passagens = el pasaje, el tiquete
+o voo = el vuelo
+a saída = la salida
+a chegada = la llegada
+o atraso = el retraso
+o portão, portões = la puerta de embarque
+ida e volta = ida y vuelta #expr
+
+-- pt-a1-viagem-l3 | Verbos de viaje
+pegar = tomar (un bus), coger #v
+descer = bajar(se) #v
+partir = salir, partir #v
+conhecer = conocer #v
+voar = volar #v
+dirigir = conducir, manejar #v
+
+-- pt-a1-viagem-l4 | En el hotel
+a recepção, recepções = la recepción
+o hóspede = el huésped
+a diária = la noche de hotel
+o térreo = la planta baja
+a vista = la vista
+a toalha = la toalla
+
+-- pt-a1-viagem-l5 | Horarios y buses
+atrasado = atrasado, retrasado #adj
+a linha = la línea (de bus)
+a parada = la parada
+a bilheteria = la taquilla
+lotado = lleno, repleto #adj
+o passageiro = el pasajero
+
+-- pt-a1-viagem-l6 | Países e idiomas
+o estrangeiro = el extranjero
+a língua = la lengua, el idioma
+o idioma = el idioma
+o sotaque = el acento
+a fronteira = la frontera
+a bandeira = la bandera
+
+== pt-a1-trabalho | A1 | Estudio y trabajo | Habla de tu profesión, tus estudios, tu empresa, tus mensajes y tus metas.
+
+-- pt-a1-trabalho-l1 | Profesiones
+o professor = el profesor
+  formas: professora professores professoras
+o engenheiro = el ingeniero
+  formas: engenheira engenheiros engenheiras
+o advogado = el abogado
+  formas: advogada advogados advogadas
+o enfermeiro = el enfermero
+  formas: enfermeira enfermeiros enfermeiras
+o motorista = el conductor
+o cozinheiro = el cocinero
+  formas: cozinheira cozinheiros cozinheiras
+o contador = el contador (profesión)
+  ff: sí
+  n: Contador es el contable, no un «contador» de agua o luz. Una mujer es contadora.
+o empresário = el empresario
+  formas: empresária empresários empresárias
+
+-- pt-a1-trabalho-l2 | En la empresa
+a empresa = la empresa
+o emprego = el empleo
+o escritório = la oficina
+  ff: sí
+  n: Escritório es la oficina de trabajo, no un «escritorio» (mueble). El mueble es la mesa o a escrivaninha.
+a vaga = la vacante
+o cargo = el cargo, el puesto
+a equipe = el equipo (de trabajo)
+a pessoa = la persona
+
+-- pt-a1-trabalho-l3 | Estudiar
+o curso = el curso, la carrera
+a matéria = la materia, la asignatura
+a prova = el examen
+a nota = la nota, la calificación
+o aluno = el alumno
+  formas: aluna alunos alunas
+a turma = el grupo de clase
+ensinar = enseñar #v
+o dever de casa, deveres de casa = la tarea (para la casa)
+
+-- pt-a1-trabalho-l4 | Mensajes y llamadas
+a mensagem, mensagens = el mensaje
+ligar = llamar (por teléfono) #v
+a ligação, ligações = la llamada
+atender = atender, contestar #v
+o prazo = el plazo
+o relatório = el informe
+o arquivo = el archivo
+
+-- pt-a1-trabalho-l5 | Días y descansos
+terça-feira = martes #s
+quarta-feira = miércoles #s
+quinta-feira = jueves #s
+sexta-feira = viernes #s
+a folga = el día libre
+as férias = las vacaciones #expr
+o compromisso = el compromiso, la cita
+o intervalo = el descanso, el recreo
+
+-- pt-a1-trabalho-l6 | Tareas y metas
+a tarefa = la tarea
+atrasar = atrasar(se), demorar #v
+o sonho = el sueño (meta)
+pretender = pensar en, tener la intención de #v
+  ff: sí
+  n: Pretender no es «pretender»: significa tener la intención de hacer algo. «Eu pretendo viajar» = pienso viajar.
+tentar = intentar #v
+a vida = la vida
+ano que vem = el año que viene #expr
+a carreira = la carrera (profesional)
