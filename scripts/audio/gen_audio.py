@@ -120,6 +120,9 @@ def kid(lang, key):
 
 # lo propio de cada idioma al comparar lo que dice el audio con el texto: lang de num2words, cómo se leen los
 # decimales y las unidades, y qué grafías equivalentes se igualan (Whisper escribe cifras, el texto lleva letras)
+# al rescatar, las palabras y frases muy cortas se verifican dentro de una frase portadora («Eu digo oi.»): Whisper
+# alucina con un audio de una sola palabra aunque esté bien dicho, y con una frase normal casi no se equivoca
+CARRIER = {'pt': 'Eu digo'}
 NUM = {'de': 'de', 'pt': 'pt_BR'}
 KOMMA = {'de': ' komma ', 'pt': ' vírgula '}
 
@@ -149,6 +152,8 @@ def letters(t, lang):
         # las cifras salen en masculino («2 horas» = dois): se igualan «duas»/«dois» y «uma»/«um» en los dos lados
         t = re.sub(r'\bduas\b', 'dois', t)
         t = re.sub(r'\buma\b', 'um', t)
+        # Whisper oye «tem» (la forma de «ele tem» en el habla de Brasil) como «tenho» o «tenha»: se igualan
+        t = re.sub(r'\btenh[oa]\b', 'tem', t)
     t = unicodedata.normalize('NFD', t)
     return ''.join(c for c in t if c.isalnum() and not unicodedata.combining(c))
 
@@ -276,6 +281,16 @@ def main():
             if clean is None or clean(text, pcm, sr):
                 chosen = pcm
                 break
+            if rescue and lang in CARRIER and len(text.split()) <= 4:
+                # misma voz y velocidad dentro de la frase portadora: debe sonar exactamente «Eu digo <texto>»
+                c = tts_for(name, noise).generate(f'{CARRIER[lang]} {text.rstrip(".?!")}.', sid=sid, speed=speed)
+                if len(c.samples):
+                    cpcm = np.concatenate([np.zeros(int(LEAD * sr), np.float32), np.array(c.samples, np.float32), np.zeros(int(TAIL * sr), np.float32)])
+                    want = letters(f'{CARRIER[lang]} {text}', lang)
+                    # exacto, salvo una letra en palabras de 3 a 8 letras (cem/sem, voo/vou suenan igual)
+                    if edits(want, letters(hear(cpcm, sr), lang)) <= (1 if len(text.split()) == 1 and 3 <= len(text) <= 8 else 0):
+                        chosen = pcm
+                        break
         if chosen is None:
             failed[key] = True
             json.dump(failed, open(failed_path, 'w', encoding='utf-8'), ensure_ascii=False)

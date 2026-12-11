@@ -198,9 +198,9 @@ describe('audio pregrabado', () => {
   });
 
   it('un idioma sin audio pregrabado no pide la lista', async () => {
-    const { audio } = await loadClips({ Olá: 'abc1234572' }, 'pt-BR');
+    const { audio } = await loadClips({ Hola: 'abc1234572' }, 'es-CO');
     expect(fetch).not.toHaveBeenCalled();
-    expect(audio.hasClip('Olá', 'pt-BR')).toBe(false);
+    expect(audio.hasClip('Hola', 'es-CO')).toBe(false);
   });
 
   it('con el audio ya precargado suena desde memoria (blob), sin volver a la red', async () => {
