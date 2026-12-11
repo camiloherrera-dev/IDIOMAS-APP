@@ -140,7 +140,7 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
         <ul className="card divide-y divide-line overflow-hidden">
           {rows.map(({ p, form }) => (
             <li key={p} className="flex items-center gap-3 px-4 py-2.5">
-              <span className="w-24 shrink-0 text-sm text-ink-3">{trigger?.word ? `${trigger.word} ${p}` : p}</span>
+              <span className="w-28 shrink-0 text-sm text-ink-3">{trigger?.word ? `${trigger.word} ${p}` : p}</span>
               <span lang="pt-BR" className="flex-1 text-lg font-semibold">
                 {form}
               </span>

@@ -38,8 +38,8 @@ Quando nós fizermos a festa, vou te convidar. | Cuando hagamos la fiesta, te vo
 
 ## Resumen para no fallar
 
-> **QUE** → presente (*espero que **seja***)
-> **SE** imposible → imperfeito (*se eu **fosse***)
-> **QUANDO / SE** posible en el futuro → futuro (*quando eu **for***, *se eu **puder***)
+- **QUE** → presente (*espero que **seja***)
+- **SE** imposible → imperfeito (*se eu **fosse***)
+- **QUANDO / SE** posible en el futuro → futuro (*quando eu **for***, *se eu **puder***)
 
 Las formas de cada uno están en la herramienta de conjugación, con la palabra que los pide delante.
