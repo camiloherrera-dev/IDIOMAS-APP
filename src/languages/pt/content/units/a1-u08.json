@@ -1,0 +1,889 @@
+{
+ "id": "pt-a1-compras",
+ "title": "De compras",
+ "description": "Pregunta precios, entiende cuánto cuesta algo, pide en una tienda y paga.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "pt-a1-compras-l1",
+   "unit": "pt-a1-compras",
+   "title": "Dinero y precios",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "numeros",
+   "vocab": [
+    "pt-w-preco",
+    "pt-w-dinheiro",
+    "pt-w-cartao",
+    "pt-w-moeda",
+    "pt-w-troco",
+    "pt-w-promocao",
+    "pt-w-custar",
+    "pt-w-desconto"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Qual é o [preço] disso?",
+     "tr": "¿Cuál es el precio de eso?"
+    },
+    {
+     "text": "Eu não tenho [dinheiro] hoje.",
+     "tr": "Hoy no tengo plata."
+    },
+    {
+     "text": "Você aceita [cartão]?",
+     "tr": "¿Aceptas tarjeta?"
+    },
+    {
+     "text": "Eu tenho uma [moeda] na carteira.",
+     "tr": "Tengo una moneda en la billetera."
+    },
+    {
+     "text": "Você tem [troco]?",
+     "tr": "¿Tienes cambio?"
+    },
+    {
+     "text": "Quanto [custa] o livro?",
+     "tr": "¿Cuánto cuesta el libro?"
+    },
+    {
+     "text": "Tem [promoção] ou [desconto] hoje?",
+     "tr": "¿Hay promoción o descuento hoy?"
+    }
+   ],
+   "choices": [
+    "preço",
+    "dinheiro",
+    "cartão",
+    "moeda",
+    "troco",
+    "custa",
+    "promoção",
+    "desconto",
+    "dezoito",
+    "dezesseis",
+    "dezessete",
+    "treze",
+    "quarenta",
+    "quinze",
+    "catorze",
+    "dezenove",
+    "cinquenta",
+    "oitenta",
+    "sessenta",
+    "noventa",
+    "duzentos",
+    "mil",
+    "cento",
+    "setenta",
+    "quinhentos",
+    "reais",
+    "real",
+    "centavos",
+    "atendente",
+    "vendedor",
+    "sacola",
+    "trocar",
+    "levar",
+    "dar",
+    "leite",
+    "ovos",
+    "queijo",
+    "macarrão",
+    "batatas",
+    "cebola",
+    "açúcar",
+    "peixe",
+    "dúzia",
+    "pacote",
+    "caixa",
+    "meio",
+    "coisa",
+    "tamanho"
+   ]
+  },
+  {
+   "id": "pt-a1-compras-l2",
+   "unit": "pt-a1-compras",
+   "title": "Números del 13 al 40",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "numeros",
+   "vocab": [
+    "pt-w-treze",
+    "pt-w-catorze",
+    "pt-w-quinze",
+    "pt-w-dezesseis",
+    "pt-w-dezessete",
+    "pt-w-dezoito",
+    "pt-w-dezenove",
+    "pt-w-quarenta"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu tenho [dezoito] anos.",
+     "tr": "Tengo dieciocho años."
+    },
+    {
+     "text": "Meu irmão tem [dezesseis] anos e minha irmã tem [dezessete].",
+     "tr": "Mi hermano tiene dieciséis años y mi hermana tiene diecisiete."
+    },
+    {
+     "text": "Meu apartamento é o número [treze].",
+     "tr": "Mi apartamento es el número trece."
+    },
+    {
+     "text": "Minha mãe tem [quarenta] anos.",
+     "tr": "Mi mamá tiene cuarenta años."
+    },
+    {
+     "text": "Tem [quinze] cadeiras na sala.",
+     "tr": "Hay quince sillas en la sala."
+    },
+    {
+     "text": "Tem [catorze] livros e [dezenove] cadernos na mochila.",
+     "tr": "Hay catorce libros y diecinueve cuadernos en la mochila."
+    }
+   ],
+   "choices": [
+    "preço",
+    "dinheiro",
+    "cartão",
+    "moeda",
+    "troco",
+    "custa",
+    "promoção",
+    "desconto",
+    "dezoito",
+    "dezesseis",
+    "dezessete",
+    "treze",
+    "quarenta",
+    "quinze",
+    "catorze",
+    "dezenove",
+    "cinquenta",
+    "oitenta",
+    "sessenta",
+    "noventa",
+    "duzentos",
+    "mil",
+    "cento",
+    "setenta",
+    "quinhentos",
+    "reais",
+    "real",
+    "centavos",
+    "atendente",
+    "vendedor",
+    "sacola",
+    "trocar",
+    "levar",
+    "dar",
+    "leite",
+    "ovos",
+    "queijo",
+    "macarrão",
+    "batatas",
+    "cebola",
+    "açúcar",
+    "peixe",
+    "dúzia",
+    "pacote",
+    "caixa",
+    "meio",
+    "coisa",
+    "tamanho"
+   ]
+  },
+  {
+   "id": "pt-a1-compras-l3",
+   "unit": "pt-a1-compras",
+   "title": "Decenas y centenas",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "numeros",
+   "vocab": [
+    "pt-w-cinquenta",
+    "pt-w-sessenta",
+    "pt-w-setenta",
+    "pt-w-oitenta",
+    "pt-w-noventa",
+    "pt-w-cento",
+    "pt-w-duzentos",
+    "pt-w-quinhentos",
+    "pt-w-mil"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Meu pai tem [cinquenta] anos e meu avô tem [oitenta].",
+     "tr": "Mi papá tiene cincuenta años y mi abuelo tiene ochenta."
+    },
+    {
+     "text": "Minha avó tem [sessenta] anos e meu vizinho tem [noventa].",
+     "tr": "Mi abuela tiene sesenta años y mi vecino tiene noventa."
+    },
+    {
+     "text": "O museu tem [duzentos] anos.",
+     "tr": "El museo tiene doscientos años."
+    },
+    {
+     "text": "Tem [mil] livros na biblioteca.",
+     "tr": "Hay mil libros en la biblioteca."
+    },
+    {
+     "text": "O aluguel é [cento] e vinte.",
+     "tr": "El arriendo es ciento veinte."
+    },
+    {
+     "text": "Meu avô tem [setenta] anos e tem [quinhentos] livros.",
+     "tr": "Mi abuelo tiene setenta años y tiene quinientos libros."
+    }
+   ],
+   "choices": [
+    "preço",
+    "dinheiro",
+    "cartão",
+    "moeda",
+    "troco",
+    "custa",
+    "promoção",
+    "desconto",
+    "dezoito",
+    "dezesseis",
+    "dezessete",
+    "treze",
+    "quarenta",
+    "quinze",
+    "catorze",
+    "dezenove",
+    "cinquenta",
+    "oitenta",
+    "sessenta",
+    "noventa",
+    "duzentos",
+    "mil",
+    "cento",
+    "setenta",
+    "quinhentos",
+    "reais",
+    "real",
+    "centavos",
+    "atendente",
+    "vendedor",
+    "sacola",
+    "trocar",
+    "levar",
+    "dar",
+    "leite",
+    "ovos",
+    "queijo",
+    "macarrão",
+    "batatas",
+    "cebola",
+    "açúcar",
+    "peixe",
+    "dúzia",
+    "pacote",
+    "caixa",
+    "meio",
+    "coisa",
+    "tamanho"
+   ]
+  },
+  {
+   "id": "pt-a1-compras-l4",
+   "unit": "pt-a1-compras",
+   "title": "Reales y atención",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-real",
+    "pt-w-centavo",
+    "pt-w-atendente",
+    "pt-w-vendedor",
+    "pt-w-sacola",
+    "pt-w-trocar",
+    "pt-w-levar",
+    "pt-w-dar"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "O livro custa vinte [reais].",
+     "tr": "El libro cuesta veinte reales."
+    },
+    {
+     "text": "Um [real] tem cem [centavos].",
+     "tr": "Un real tiene cien centavos."
+    },
+    {
+     "text": "O [atendente] é muito simpático.",
+     "tr": "El empleado es muy simpático."
+    },
+    {
+     "text": "O [vendedor] fala inglês.",
+     "tr": "El vendedor habla inglés."
+    },
+    {
+     "text": "Eu preciso de uma [sacola].",
+     "tr": "Necesito una bolsa."
+    },
+    {
+     "text": "Eu quero [trocar] este livro.",
+     "tr": "Quiero cambiar este libro."
+    },
+    {
+     "text": "Eu vou [levar] o livro.",
+     "tr": "Me llevo el libro."
+    },
+    {
+     "text": "Você pode me [dar] um desconto?",
+     "tr": "¿Me puede dar un descuento?"
+    }
+   ],
+   "choices": [
+    "preço",
+    "dinheiro",
+    "cartão",
+    "moeda",
+    "troco",
+    "custa",
+    "promoção",
+    "desconto",
+    "dezoito",
+    "dezesseis",
+    "dezessete",
+    "treze",
+    "quarenta",
+    "quinze",
+    "catorze",
+    "dezenove",
+    "cinquenta",
+    "oitenta",
+    "sessenta",
+    "noventa",
+    "duzentos",
+    "mil",
+    "cento",
+    "setenta",
+    "quinhentos",
+    "reais",
+    "real",
+    "centavos",
+    "atendente",
+    "vendedor",
+    "sacola",
+    "trocar",
+    "levar",
+    "dar",
+    "leite",
+    "ovos",
+    "queijo",
+    "macarrão",
+    "batatas",
+    "cebola",
+    "açúcar",
+    "peixe",
+    "dúzia",
+    "pacote",
+    "caixa",
+    "meio",
+    "coisa",
+    "tamanho"
+   ]
+  },
+  {
+   "id": "pt-a1-compras-l5",
+   "unit": "pt-a1-compras",
+   "title": "En el supermercado",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-leite",
+    "pt-w-ovo",
+    "pt-w-queijo",
+    "pt-w-batata",
+    "pt-w-cebola",
+    "pt-w-acucar",
+    "pt-w-peixe",
+    "pt-w-macarrao"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu bebo [leite] de manhã.",
+     "tr": "Bebo leche por la mañana."
+    },
+    {
+     "text": "Eu como [ovos] com pão.",
+     "tr": "Como huevos con pan."
+    },
+    {
+     "text": "Eu gosto de [queijo].",
+     "tr": "Me gusta el queso."
+    },
+    {
+     "text": "O [macarrão] com [queijo] é gostoso.",
+     "tr": "La pasta con queso es deliciosa."
+    },
+    {
+     "text": "Eu preciso de [batatas] e [cebola].",
+     "tr": "Necesito papas y cebolla."
+    },
+    {
+     "text": "Eu bebo café sem [açúcar].",
+     "tr": "Tomo café sin azúcar."
+    },
+    {
+     "text": "Eu não gosto de [peixe].",
+     "tr": "No me gusta el pescado."
+    }
+   ],
+   "choices": [
+    "preço",
+    "dinheiro",
+    "cartão",
+    "moeda",
+    "troco",
+    "custa",
+    "promoção",
+    "desconto",
+    "dezoito",
+    "dezesseis",
+    "dezessete",
+    "treze",
+    "quarenta",
+    "quinze",
+    "catorze",
+    "dezenove",
+    "cinquenta",
+    "oitenta",
+    "sessenta",
+    "noventa",
+    "duzentos",
+    "mil",
+    "cento",
+    "setenta",
+    "quinhentos",
+    "reais",
+    "real",
+    "centavos",
+    "atendente",
+    "vendedor",
+    "sacola",
+    "trocar",
+    "levar",
+    "dar",
+    "leite",
+    "ovos",
+    "queijo",
+    "macarrão",
+    "batatas",
+    "cebola",
+    "açúcar",
+    "peixe",
+    "dúzia",
+    "pacote",
+    "caixa",
+    "meio",
+    "coisa",
+    "tamanho"
+   ]
+  },
+  {
+   "id": "pt-g-demonstrativos",
+   "unit": "pt-a1-compras",
+   "title": "Este, esse y aquele",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "demonstrativos",
+   "skill": "demonstrativos",
+   "sentences": [
+    {
+     "text": "[Este] livro é novo.",
+     "tr": "Este libro es nuevo."
+    },
+    {
+     "text": "[Esta] loja é boa.",
+     "tr": "Esta tienda es buena."
+    },
+    {
+     "text": "[Esse] queijo é caro.",
+     "tr": "Ese queso es caro."
+    },
+    {
+     "text": "[Essa] sacola é grande.",
+     "tr": "Esa bolsa es grande."
+    },
+    {
+     "text": "[Aquele] prédio é novo.",
+     "tr": "Aquel edificio es nuevo."
+    },
+    {
+     "text": "[Aquela] praia é bonita.",
+     "tr": "Aquella playa es bonita."
+    },
+    {
+     "text": "O que é [isso]?",
+     "tr": "¿Qué es eso?"
+    },
+    {
+     "text": "Quanto custa [aquilo]?",
+     "tr": "¿Cuánto cuesta aquello?"
+    }
+   ],
+   "choices": [
+    "este",
+    "esta",
+    "esse",
+    "essa",
+    "aquele",
+    "aquela",
+    "isso",
+    "aquilo"
+   ]
+  },
+  {
+   "id": "pt-a1-compras-l6",
+   "unit": "pt-a1-compras",
+   "title": "Cantidades y envases",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "pt-w-duzia",
+    "pt-w-pacote",
+    "pt-w-caixa",
+    "pt-w-meio",
+    "pt-w-coisa",
+    "pt-w-tamanho"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Eu quero uma [dúzia] de ovos.",
+     "tr": "Quiero una docena de huevos."
+    },
+    {
+     "text": "Um [pacote] de arroz custa dez reais.",
+     "tr": "Un paquete de arroz cuesta diez reales."
+    },
+    {
+     "text": "Eu preciso de uma [caixa] grande.",
+     "tr": "Necesito una caja grande."
+    },
+    {
+     "text": "Eu quero [meio] quilo de queijo.",
+     "tr": "Quiero medio kilo de queso."
+    },
+    {
+     "text": "O que é essa [coisa]?",
+     "tr": "¿Qué es esa cosa?"
+    },
+    {
+     "text": "Qual é o [tamanho]?",
+     "tr": "¿Cuál es el tamaño?"
+    }
+   ],
+   "choices": [
+    "preço",
+    "dinheiro",
+    "cartão",
+    "moeda",
+    "troco",
+    "custa",
+    "promoção",
+    "desconto",
+    "dezoito",
+    "dezesseis",
+    "dezessete",
+    "treze",
+    "quarenta",
+    "quinze",
+    "catorze",
+    "dezenove",
+    "cinquenta",
+    "oitenta",
+    "sessenta",
+    "noventa",
+    "duzentos",
+    "mil",
+    "cento",
+    "setenta",
+    "quinhentos",
+    "reais",
+    "real",
+    "centavos",
+    "atendente",
+    "vendedor",
+    "sacola",
+    "trocar",
+    "levar",
+    "dar",
+    "leite",
+    "ovos",
+    "queijo",
+    "macarrão",
+    "batatas",
+    "cebola",
+    "açúcar",
+    "peixe",
+    "dúzia",
+    "pacote",
+    "caixa",
+    "meio",
+    "coisa",
+    "tamanho"
+   ]
+  },
+  {
+   "id": "pt-g-pedir-pagar",
+   "unit": "pt-a1-compras",
+   "title": "Pedir y pagar",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "pedir-pagar",
+   "skill": "pedir-pagar",
+   "sentences": [
+    {
+     "text": "Eu [queria] um quilo de queijo.",
+     "tr": "Quisiera un kilo de queso."
+    },
+    {
+     "text": "[Pode] me dar meio quilo de queijo?",
+     "tr": "¿Me puede dar medio kilo de queso?"
+    },
+    {
+     "text": "Quanto [custa] o pacote de arroz?",
+     "tr": "¿Cuánto cuesta el paquete de arroz?"
+    },
+    {
+     "text": "Quanto [é] tudo?",
+     "tr": "¿Cuánto es todo?"
+    },
+    {
+     "text": "Vocês [aceitam] cartão?",
+     "tr": "¿Aceptan tarjeta?"
+    },
+    {
+     "text": "Eu vou [levar] dois pacotes.",
+     "tr": "Me llevo dos paquetes."
+    },
+    {
+     "text": "Só [isso]? Sim, só [isso].",
+     "tr": "¿Solo eso? Sí, solo eso."
+    }
+   ],
+   "choices": [
+    "queria",
+    "pode",
+    "custa",
+    "é",
+    "aceitam",
+    "levar",
+    "isso"
+   ]
+  },
+  {
+   "id": "pt-a1-e-escucha-en-el-supermercado",
+   "unit": "pt-a1-compras",
+   "title": "Escucha: en el supermercado",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Bom dia! Eu queria uma dúzia de ovos e meio quilo de queijo."
+      },
+      {
+       "s": "M",
+       "text": "Claro. Mais alguma coisa?"
+      },
+      {
+       "s": "F",
+       "text": "Não, só isso. Quanto é?"
+      },
+      {
+       "s": "M",
+       "text": "Fica trinta reais."
+      }
+     ],
+     "question": "Quanto a mulher paga?",
+     "options": [
+      "trinta reais",
+      "vinte reais",
+      "quarenta reais"
+     ],
+     "answer": 0,
+     "tr": "Una mujer compra huevos y queso y pregunta cuánto es."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Você aceita cartão?"
+      },
+      {
+       "s": "F",
+       "text": "Aceito, sim. Mas hoje tem um desconto para dinheiro."
+      }
+     ],
+     "question": "Quando tem desconto?",
+     "options": [
+      "para dinheiro",
+      "para cartão",
+      "para o leite"
+     ],
+     "answer": 0,
+     "tr": "Un cliente pregunta si aceptan tarjeta y la vendedora habla de un descuento."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Com licença, quanto custa este pacote de macarrão?"
+      },
+      {
+       "s": "M",
+       "text": "Custa oito reais. Aquele pacote é mais caro."
+      }
+     ],
+     "question": "Quanto custa este pacote de macarrão?",
+     "options": [
+      "oito reais",
+      "cinco reais",
+      "dez reais"
+     ],
+     "answer": 0,
+     "tr": "Una mujer pregunta el precio de un paquete de pasta."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Eu queria um pacote de arroz, por favor."
+      },
+      {
+       "s": "F",
+       "text": "Cinco reais. Você tem troco?"
+      },
+      {
+       "s": "M",
+       "text": "Tenho só dez reais."
+      }
+     ],
+     "question": "O que o homem tem?",
+     "options": [
+      "dez reais",
+      "cinco reais",
+      "um cartão"
+     ],
+     "answer": 0,
+     "tr": "Un hombre compra arroz y la vendedora pide cambio."
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-r-no-supermercado",
+   "unit": "pt-a1-compras",
+   "title": "Lectura: No supermercado",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "No supermercado",
+     "text": "Hoje eu vou ao supermercado com a minha mãe. Nós precisamos de leite, ovos, queijo e uma dúzia de batatas. Tem uma promoção de macarrão: um pacote custa só cinco reais.\nO supermercado está cheio e a fila é grande. Eu pago com cartão. A atendente é simpática e dá uma sacola para a minha mãe.",
+     "tr": "Hoy voy al supermercado con mi mamá. Necesitamos leche, huevos, queso y una docena de papas. Hay una promoción de pasta: un paquete cuesta solo cinco reales. El supermercado está lleno y la fila es grande. Pago con tarjeta. La empleada es simpática y le da una bolsa a mi mamá.",
+     "question": "¿Con quién va al supermercado?",
+     "options": [
+      "Con su mamá",
+      "Con su hermano",
+      "Con una colega"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "No supermercado",
+     "text": "Hoje eu vou ao supermercado com a minha mãe. Nós precisamos de leite, ovos, queijo e uma dúzia de batatas. Tem uma promoção de macarrão: um pacote custa só cinco reais.\nO supermercado está cheio e a fila é grande. Eu pago com cartão. A atendente é simpática e dá uma sacola para a minha mãe.",
+     "tr": "Hoy voy al supermercado con mi mamá. Necesitamos leche, huevos, queso y una docena de papas. Hay una promoción de pasta: un paquete cuesta solo cinco reales. El supermercado está lleno y la fila es grande. Pago con tarjeta. La empleada es simpática y le da una bolsa a mi mamá.",
+     "question": "¿Qué está en promoción?",
+     "options": [
+      "La pasta",
+      "El queso",
+      "La leche"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "No supermercado",
+     "text": "Hoje eu vou ao supermercado com a minha mãe. Nós precisamos de leite, ovos, queijo e uma dúzia de batatas. Tem uma promoção de macarrão: um pacote custa só cinco reais.\nO supermercado está cheio e a fila é grande. Eu pago com cartão. A atendente é simpática e dá uma sacola para a minha mãe.",
+     "tr": "Hoy voy al supermercado con mi mamá. Necesitamos leche, huevos, queso y una docena de papas. Hay una promoción de pasta: un paquete cuesta solo cinco reales. El supermercado está lleno y la fila es grande. Pago con tarjeta. La empleada es simpática y le da una bolsa a mi mamá.",
+     "question": "¿Cómo paga?",
+     "options": [
+      "Con tarjeta",
+      "Con dinero en efectivo",
+      "No paga"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Cuenta qué compras en el supermercado y cuánto cuesta.",
+     "must": [
+      "preço",
+      "queijo",
+      "pacote"
+     ],
+     "mustForms": [
+      [
+       "preço",
+       "preços"
+      ],
+      [
+       "queijo",
+       "queijos"
+      ],
+      [
+       "pacote",
+       "pacotes"
+      ]
+     ],
+     "minWords": 25,
+     "model": "Eu preciso de queijo e de um pacote de arroz. O preço do queijo é caro, mas o arroz é barato. Eu pago com cartão e levo uma sacola.",
+     "modelTr": "Necesito queso y un paquete de arroz. El precio del queso es caro, pero el arroz es barato. Pago con tarjeta y llevo una bolsa."
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-compras-rep",
+   "unit": "pt-a1-compras",
+   "title": "Repaso: De compras",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}
