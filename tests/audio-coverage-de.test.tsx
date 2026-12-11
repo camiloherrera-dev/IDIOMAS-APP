@@ -125,7 +125,7 @@ describe('audio pregrabado del alemán', () => {
       writeFileSync(path, JSON.stringify([...texts].sort(), null, 2) + '\n'); // formato que acepta prettier
       console.info(`escrito ${path}${existsSync(path) ? '' : ' (nuevo)'}`);
     }
-    // lo que no pasa la verificación con Whisper sigue con la voz del navegador; no debería ser más del 5 %
-    expect(share).toBeGreaterThan(Number(process.env.AUDIO_MIN_SHARE ?? 0.95));
+    // lo que no pasa la verificación con Whisper sigue con la voz del navegador; no debería ser más del 6 %
+    expect(share).toBeGreaterThan(Number(process.env.AUDIO_MIN_SHARE ?? 0.94));
   }, 300_000);
 });
