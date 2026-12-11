@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Genera el audio pregrabado de un idioma con alfabeto latino (alemán; luego portugués) con voces de Piper.
+"""Genera el audio pregrabado de un idioma con alfabeto latino (alemán con voces de Piper; portugués con Kokoro).
 
 Uso:  python3 -I scripts/audio/gen_audio.py IDIOMA MODELOS_DIR [--check WHISPER_DIR] [opciones] a1 [a2 ...]
 Opciones: --out DIR (por defecto public/audio/IDIOMA), --shard I/N (solo la parte I de N), --failed ARCHIVO
 (lista de fallos), --rescue (más intentos solo para los fallidos), --list (solo cuenta los textos, sin generar).
 En GitHub Actions lo corre .github/workflows/audio.yml y scripts/audio/merge_audio.py une las partes.
 
-  MODELOS_DIR: carpeta con las voces de sherpa-onnx (vits-piper-de_DE-<voz>/), según scripts/audio/voices-IDIOMA.json
+  MODELOS_DIR: carpeta con las voces de sherpa-onnx, según scripts/audio/voices-IDIOMA.json: vits-piper-de_DE-<voz>/
+  (motor «piper», el de por defecto) o kokoro-multi-lang-v1_0/ (motor «kokoro», con «lang» para el espeak del idioma)
 Salida: public/audio/IDIOMA/<id>.mp3 y manifest.json  { "texto": "id", "texto|p1.15": "id" }
 La clave es el texto tal como lo pide la app, sin corchetes y con los espacios normalizados (igual que
 clipUrl en src/core/audio). En los diálogos, el hablante F (|p1.15) usa una voz de mujer y M (|p0.85) una de hombre.
@@ -67,7 +68,7 @@ def keys_for(lang, level):
                     add(ex.get('reveal'))
                 elif t == 'match-pairs':
                     for p in ex.get('pairs', []): add(p[0])
-                elif t == 'de-gap' and ex.get('answers'):
+                elif t in ('de-gap', 'pt-gap') and ex.get('answers'):
                     add(ex['sentence'].replace('___', ex['answers'][0]))
                 elif t == 'translate-write':
                     add(ex['answers'][0] if ex.get('direction') == 'to-target' and ex.get('answers') else ex.get('prompt'))
@@ -84,9 +85,13 @@ NOISE = [(0.667, 0.8), (0.8, 1.0), (0.333, 0.5)]
 
 def load_voices(lang):
     """voces principales de mujer y de hombre, y las de respaldo (solo para rescatar lo que las principales no dicen bien)"""
-    cfg = json.load(open(f'{ROOT}/scripts/audio/voices-{lang}.json', encoding='utf-8'))
+    cfg = load_cfg(lang)
     tup = lambda k: [tuple(v) for v in cfg.get(k, [])]
     return tup('female'), tup('male'), tup('female_backup'), tup('male_backup')
+
+
+def load_cfg(lang):
+    return json.load(open(f'{ROOT}/scripts/audio/voices-{lang}.json', encoding='utf-8'))
 
 
 def pool_for(key, fem, mas):
@@ -113,21 +118,37 @@ def kid(lang, key):
 
 # ---------------------------------------------------------------- verificación
 
+# lo propio de cada idioma al comparar lo que dice el audio con el texto: lang de num2words, cómo se leen los
+# decimales y las unidades, y qué grafías equivalentes se igualan (Whisper escribe cifras, el texto lleva letras)
+NUM = {'de': 'de', 'pt': 'pt_BR'}
+KOMMA = {'de': ' komma ', 'pt': ' vírgula '}
+
+
 def number_words(t, lang):
     from num2words import num2words
     def rep(m):
         a, _, b = m.group(0).replace('.', '').partition(',')
-        w = num2words(int(a), lang=lang)
-        return w + (' komma ' + ' '.join(num2words(int(d), lang=lang) for d in b) if b else '')
+        w = num2words(int(a), lang=NUM[lang])
+        return w + (KOMMA[lang] + ' '.join(num2words(int(d), lang=NUM[lang]) for d in b) if b else '')
     return re.sub(r'\d[\d.]*(,\d+)?', rep, t)
 
 
 def letters(t, lang):
-    t = t.lower().replace('%', ' prozent ').replace('€', ' euro ')
-    t = re.sub(r'\b(\d{1,2})[:.](\d{2})(\s*uhr)?', r'\1 uhr \2', t)  # 8:15 Uhr y 8.15 Uhr = acht Uhr fünfzehn
+    t = t.lower()
+    if lang == 'de':
+        t = t.replace('%', ' prozent ').replace('€', ' euro ')
+        t = re.sub(r'\b(\d{1,2})[:.](\d{2})(\s*uhr)?', r'\1 uhr \2', t)  # 8:15 Uhr y 8.15 Uhr = acht Uhr fünfzehn
+    elif lang == 'pt':
+        t = re.sub(r'r\$\s*(\d[\d.,]*)', r'\1 reais', t).replace('%', ' por cento ').replace('€', ' euros ')
+        t = re.sub(r'\b(\d{1,2})\s*h\s*(\d{2})?\b', lambda m: f'{m[1]} horas' + (f' {m[2]}' if m[2] else ''), t)
     t = number_words(t, lang).replace('ß', 'ss')  # después de los números: «dreißig» también lleva ß
-    # Whisper escribe 100 y 1000 en cifras: «einhundert» y «hundert» son lo mismo
-    t = re.sub(r'\bein(hundert|tausend)', r'\1', t)
+    if lang == 'de':
+        # Whisper escribe 100 y 1000 en cifras: «einhundert» y «hundert» son lo mismo
+        t = re.sub(r'\bein(hundert|tausend)', r'\1', t)
+    elif lang == 'pt':
+        # las cifras salen en masculino («2 horas» = dois): se igualan «duas»/«dois» y «uma»/«um» en los dos lados
+        t = re.sub(r'\bduas\b', 'dois', t)
+        t = re.sub(r'\buma\b', 'um', t)
     t = unicodedata.normalize('NFD', t)
     return ''.join(c for c in t if c.isalnum() and not unicodedata.combining(c))
 
@@ -141,9 +162,10 @@ def edits(a, b):
     return d[-1]
 
 
-def allowed(n):
-    """letras de diferencia toleradas: ninguna en textos cortos, pocas en frases largas"""
-    return 0 if n <= 8 else 1 if n <= 25 else n // 20
+def allowed(n, rescue=False):
+    """letras de diferencia toleradas: ninguna en textos cortos, pocas en frases largas. Al rescatar, una letra en las
+    palabras de 4 a 8 letras: Whisper pequeño confunde p/b o t/d en una palabra suelta aunque el audio sea correcto"""
+    return 1 if rescue and 4 <= n <= 8 else 0 if n <= 8 else 1 if n <= 25 else n // 20
 
 
 # ---------------------------------------------------------------- principal
@@ -190,8 +212,20 @@ def main():
     fem, mas, fem_b, mas_b = load_voices(lang)
     engines = {}
 
+    kokoro = load_cfg(lang).get('engine') == 'kokoro'
+    LANG_CODE = {'pt': 'pt-br'}  # código de espeak-ng de Kokoro
+
     def tts_for(name, noise):
+        if kokoro: noise = None  # Kokoro no tiene variantes de ruido: un solo motor para todas las voces
         if (name, noise) not in engines:
+            if kokoro:
+                d = glob.glob(f'{models}/kokoro-multi-lang-*')[0]
+                engines[name, noise] = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+                    kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=f'{d}/model.onnx', voices=f'{d}/voices.bin', tokens=f'{d}/tokens.txt',
+                                                                   data_dir=f'{d}/espeak-ng-data', dict_dir=f'{d}/dict',
+                                                                   lexicon=f'{d}/lexicon-us-en.txt,{d}/lexicon-zh.txt', lang=LANG_CODE[lang]),
+                    num_threads=threads)))
+                return engines[name, noise]
             d = glob.glob(f'{models}/vits-piper-*-{name}')[0]
             onnx = glob.glob(f'{d}/*.onnx')[0]
             engines[name, noise] = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
@@ -213,7 +247,7 @@ def main():
 
         def clean(text, samples, sr):
             want = letters(text, lang)
-            return edits(want, letters(hear(samples, sr), lang)) <= allowed(len(want))
+            return edits(want, letters(hear(samples, sr), lang)) <= allowed(len(want), rescue)
 
     os.makedirs(out, exist_ok=True)
     mpath = f'{out}/manifest.json'
@@ -230,7 +264,10 @@ def main():
             continue
         if key in failed and not rescue: continue
         chosen = None
+        tried = set()
         for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue):
+            if (name, sid, speed, None if kokoro else noise) in tried: continue
+            tried.add((name, sid, speed, None if kokoro else noise))
             a = tts_for(name, noise).generate(text.replace('→', ','), sid=sid, speed=speed)
             if not len(a.samples): continue
             sr = a.sample_rate
@@ -247,7 +284,7 @@ def main():
         pcm = chosen
         with tempfile.TemporaryDirectory() as tmp:
             w = f'{tmp}/a.wav'; sf.write(w, pcm, sr)
-            # 22 kHz y 40 kbps: las voces de Piper llegan hasta 22 kHz; con 32 kbps se oían artefactos
+            # 22 kHz y 40 kbps: las voces de Piper llegan hasta 22 kHz (Kokoro 24 kHz); con 32 kbps se oían artefactos
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-ac', '1', '-ar', '22050', '-b:a', '40k', mp3], check=True)
         manifest[key] = kid(lang, key)
         if i % 50 == 0:

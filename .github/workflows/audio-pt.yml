@@ -1,0 +1,119 @@
+# Genera el audio pregrabado del portugués de Brasil (voces de Kokoro, Apache-2.0 + verificación con Whisper) en
+# GitHub Actions. Es el mismo flujo que el del alemán (audio.yml), con otro motor de voz. Gratis en repos públicos. No toca main: deja el resultado
+# en una rama `audio-out/...` para revisarla.
+#
+# Cómo lanzarlo (cualquiera de los dos):
+#   - Actions → «Audio portugués» → Run workflow, con los niveles (p. ej. "a1 a2"), o
+#   - subir una rama llamada audio-pt/a1 o audio-pt/a1-a2-b1-b2-extra (el nombre indica los niveles; «extra» son
+#     las guías, tablas y lecturas de scripts/audio/extra-pt.json).
+# Si la rama de la que se lanza ya tiene audios en public/audio/pt, solo se generan los que faltan; con «todo» en
+# el nombre (audio-pt/a1-a2-b1-b2-extra-todo) se regenera todo, p. ej. tras cambiar de voz.
+name: Audio portugués
+
+on:
+  workflow_dispatch:
+    inputs:
+      levels:
+        description: 'Niveles separados por espacio (p. ej. "a1 a2")'
+        default: 'a1'
+  push:
+    branches: ['audio-pt/**']
+
+permissions:
+  contents: write
+
+env:
+  LANG_ID: pt
+  LEVELS: ${{ github.event.inputs.levels || '' }}
+  SHARDS: 16
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Niveles
+        run: |
+          if [ -z "$LEVELS" ]; then
+            L="${GITHUB_REF_NAME#audio-pt/}"; LEVELS="${L//-/ }"
+          fi
+          # solo los niveles (a1, b2…): el resto del nombre de la rama (p. ej. «-r2») se ignora
+          case " $LEVELS " in *" todo "*) echo "TODO=1" >> "$GITHUB_ENV";; esac
+          LEVELS=$(echo $LEVELS | tr ' ' '\n' | grep -E '^([abc][12]|extra)$' | tr '\n' ' ')
+          echo "LEVELS=$LEVELS" >> "$GITHUB_ENV"
+          echo "Niveles: $LEVELS"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          # sherpa-onnx 2.x ya no trae el frontend de espeak que usan las voces de Piper y Kokoro
+          pip install -q "sherpa-onnx<2" soundfile numpy num2words
+
+      - name: Modelos (con caché)
+        id: modelos
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: modelos-${{ env.LANG_ID }}-${{ hashFiles('scripts/audio/voices-pt.json') }}-kokoro-v1_0-whisper-small-v1
+
+      - name: Descargar modelos
+        if: steps.modelos.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models && cd models
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download
+          curl -sSL --fail $B/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
+          curl -sSL --fail $B/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj
+          rm -f sherpa-onnx-whisper-small/small-encoder.onnx sherpa-onnx-whisper-small/small-decoder.onnx
+
+      - name: Audios que ya existen
+        run: |
+          # cada parte parte de los MP3 que ya hay: así solo se generan los textos nuevos o cambiados
+          mkdir -p parte-${{ matrix.shard }}
+          if [ -f public/audio/pt/manifest.json ] && [ -z "$TODO" ]; then cp public/audio/pt/*.mp3 public/audio/pt/manifest.json parte-${{ matrix.shard }}/; fi
+
+      - name: Generar y verificar (parte ${{ matrix.shard }} de 16)
+        run: |
+          OUT=parte-${{ matrix.shard }}
+          python3 -I scripts/audio/gen_audio.py pt models --check models/sherpa-onnx-whisper-small --out "$OUT" \
+            --failed "$OUT/failed.json" --shard ${{ matrix.shard }}/$SHARDS $LEVELS
+          python3 -I scripts/audio/gen_audio.py pt models --check models/sherpa-onnx-whisper-small --out "$OUT" \
+            --failed "$OUT/failed.json" --shard ${{ matrix.shard }}/$SHARDS --rescue $LEVELS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.shard }}
+          path: parte-${{ matrix.shard }}
+          retention-days: 3
+
+  unir:
+    needs: generar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unir y subir a una rama
+        run: |
+          python3 scripts/audio/merge_audio.py pt partes
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          RAMA="audio-out/${{ github.run_id }}"
+          git checkout -b "$RAMA"
+          git add public/audio/pt scripts/audio/failed-pt.json
+          git commit -q -m "Audio del portugués generado en GitHub Actions (run ${{ github.run_id }})"
+          git push origin "$RAMA"
+          echo "Rama con el resultado: $RAMA" >> "$GITHUB_STEP_SUMMARY"

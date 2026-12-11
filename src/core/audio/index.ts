@@ -11,7 +11,7 @@
  * - Chrome puede no avisar el final si el enunciado se recolecta: se guarda una referencia.
  * - Si el navegador bloquea el audio, `onBlocked` avisa para mostrar "toca para escuchar".
  *
- * Audio pregrabado: para los idiomas con `public/audio/<idioma>/manifest.json` (hoy, chino HSK 2) se
+ * Audio pregrabado: para los idiomas con `public/audio/<idioma>/manifest.json` (chino, alemán y portugués) se
  * reproduce el MP3 de una voz neuronal; lo que no está pregrabado, o falla al cargar, cae a la voz
  * del navegador como siempre.
  */
@@ -179,7 +179,7 @@ function stopClips() {
 
 const langOf = (locale: string) => locale.toLowerCase().split(/[-_]/)[0];
 /** idiomas con audio pregrabado en public/audio/<idioma>/ (los demás usan siempre la voz del navegador) */
-const PRERECORDED = new Set(['zh', 'de']);
+const PRERECORDED = new Set(['zh', 'de', 'pt']);
 
 /**
  * la clave con la que el generador guardó el texto. En chino los espacios y corchetes de las frases marcadas
