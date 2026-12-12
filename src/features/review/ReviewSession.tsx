@@ -39,7 +39,7 @@ import type { CheckResult, Term } from '@/core/types';
 import { db, type CardKind, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { Tx } from '@/i18n/Tx';
-import { listenMode, listenText } from '@/core/listen';
+import { checkDictation, dictationGap, GAP, listenMode, listenText } from '@/core/listen';
 import { pressSpeak, useShortcutHelp } from '@/core/keys';
 import { afterReviewSession } from '../session/complete';
 
@@ -149,6 +149,10 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   const card = queue?.[index];
   const term = card ? terms?.get(card.termId) : undefined;
   const kind: CardKind = card ? kindOf(card) : 'recog';
+  // palabras chinas de un carácter: dictado con hueco (suena la frase y se escribe el carácter que falta)
+  const dictation = kind === 'listen' && !!term && !!lang && listenMode(term, lang) === 'dictation';
+  /** tarjetas con campo de texto: no se voltean al tocar */
+  const typing = kind === 'produce' || dictation;
   const retention = profile?.retention;
   const nextDay = profile?.nextDayNew ?? true;
   /** en repaso libre, las tarjetas que no tocaban hoy son práctica: no cambian su programación */
@@ -200,6 +204,11 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     return undefined;
   }, [card, term, lang, kind, flipped, playListen, canHear]);
 
+  // dictado: con teclado físico, el cursor ya está en el campo (en el celular no, para no tapar la frase con el teclado)
+  useEffect(() => {
+    if (dictation && !flipped && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+  }, [dictation, flipped, card]);
+
   // baja ya los audios de esta tarjeta y las 3 siguientes: así suenan sin esperar a la red
   useEffect(() => {
     if (!queue || !terms || !lang) return;
@@ -218,13 +227,29 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
 
   const submitTyped = useCallback(() => {
     if (!term || !lang || flipped || !typed.trim()) return;
+    if (kind === 'listen') {
+      // dictado con hueco: solo vale el carácter exacto; no se pronuncia la palabra para no regalar el reverso
+      const d = checkDictation(typed, term);
+      let feedback = d.feedback;
+      if (!d.ok && !feedback) {
+        // un homófono (mismo sonido, otro carácter) merece una explicación distinta a un error cualquiera
+        const written = typed.replace(/[\s\p{P}\p{S}]/gu, '');
+        const other = content?.vocab.find((t) => t.term === written);
+        if (other?.reading && other.reading === term.reading) feedback = 'Suena igual: fíjate en el contexto de la frase.';
+      }
+      const r: CheckResult = { correct: d.ok, feedback };
+      setTypedResult(r);
+      setSuggested(suggestGrade(r, Date.now() - shownAt.current));
+      setFlipped(true);
+      return;
+    }
     const answers = [term.term, ...(term.reading ? [term.reading] : [])];
     const r = checkText(typed, answers, lang.answerCheck, lang.normalizeAnswer);
     setTypedResult(r);
     setSuggested(suggestGrade(r, Date.now() - shownAt.current));
     setFlipped(true);
     speak(term.term, lang.locale, { rate });
-  }, [term, lang, flipped, typed, rate]);
+  }, [term, lang, flipped, typed, rate, kind, content]);
 
   const reset = () => {
     listens.current = 0;
@@ -338,7 +363,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
         return;
       }
       if (inInput && !flipped) return;
-      if (e.key === ' ' && !flipped && kind !== 'produce') {
+      if (e.key === ' ' && !flipped && !typing) {
         e.preventDefault();
         flip();
       } else if (flipped && ['1', '2', '3', '4'].includes(e.key)) {
@@ -354,7 +379,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [flipped, kind, flip, grade, undoLast, suggested, playListen, navigate, help.open]);
+  }, [flipped, kind, typing, flip, grade, undoLast, suggested, playListen, navigate, help.open]);
 
   // no se da por terminado mientras se guarda la última (podría volver a la cola si se falló)
   const finished = queue && index >= queue.length && pendingSaves === 0;
@@ -394,8 +419,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   // en idiomas con caracteres, la lectura va en el reverso: en el frente sería una pista
   const frontReading = !lang.features.characters && !profile?.hideReading;
   const example = term?.examples[0];
-  // escuchar en contexto: palabras chinas de un carácter suenan dentro de su frase de ejemplo
-  const inSentence = kind === 'listen' && !!term && !!lang && listenMode(term, lang) === 'sentence';
+  const gap = dictation && term ? dictationGap(term) : null;
 
   return (
     <div className="mx-auto flex min-h-[100dvh] max-w-lg flex-col">
@@ -405,7 +429,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
         </IconButton>
         <p className="flex-1 text-center text-sm font-semibold text-ink-2 tabular-nums" aria-live="polite">
           {free && 'Libre · '}
-          {KIND_LABEL[kind]} · {remaining} {remaining === 1 ? 'restante' : 'restantes'}
+          {dictation ? 'Dictado' : KIND_LABEL[kind]} · {remaining} {remaining === 1 ? 'restante' : 'restantes'}
           <span className="block text-xs font-medium text-ink-3">
             unos {formatDuration(estimateMs(queue.slice(index), pace))}
           </span>
@@ -437,17 +461,17 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
         ) : (
           <motion.div
             key={`${card.id}-${index}`}
-            role={kind === 'produce' ? undefined : 'button'}
-            tabIndex={kind === 'produce' ? undefined : 0}
-            onClick={kind === 'produce' ? undefined : flip}
-            aria-label={kind === 'produce' ? undefined : flipped ? 'Tarjeta, respuesta visible' : 'Tarjeta, toca para voltear'}
+            role={typing ? undefined : 'button'}
+            tabIndex={typing ? undefined : 0}
+            onClick={typing ? undefined : flip}
+            aria-label={typing ? undefined : flipped ? 'Tarjeta, respuesta visible' : 'Tarjeta, toca para voltear'}
             initial={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateY(8px) rotateY(0deg)' }}
             animate={reduce ? { opacity: 1 } : { opacity: 1, transform: `translateY(0px) rotateY(${flipped ? 180 : 0}deg)` }}
             // giro corto que arranca rápido: con una curva lenta al inicio parecía que la tarjeta no respondía
             transition={{ duration: flipped ? 0.26 : 0.16, ease: [0.2, 0.8, 0.2, 1] }}
             className={cn(
               'relative flex-1 text-left [transform-style:preserve-3d] will-change-transform',
-              kind !== 'produce' && 'cursor-pointer',
+              !typing && 'cursor-pointer',
             )}
             style={{ minHeight: '22rem' }}
           >
@@ -455,7 +479,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
             <div
               className={cn(
                 'card absolute inset-0 flex flex-col items-center justify-center gap-6 p-6 text-center [backface-visibility:hidden]',
-                (reduce || kind === 'produce') && flipped && 'invisible',
+                (reduce || typing) && flipped && 'invisible',
               )}
             >
               {kind === 'recog' && (
@@ -464,7 +488,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   <p className="text-sm text-ink-3">Toca para ver el significado</p>
                 </>
               )}
-              {kind === 'listen' && audio !== 'novoice' && (
+              {kind === 'listen' && !dictation && audio !== 'novoice' && (
                 <>
                   <span className="flex size-12 items-center justify-center rounded-full bg-sunken text-ink-2">
                     <Ear size={24} weight="fill" />
@@ -487,9 +511,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   <p className="text-sm text-ink-3">
                     {audio === 'blocked'
                       ? 'Toca el altavoz para escuchar. Si no suena, revisa el volumen y que el teléfono no esté en silencio.'
-                      : inSentence
-                        ? 'Escucha la frase y piensa qué significa la palabra de un carácter. Toca la tarjeta para comprobar.'
-                        : 'Escucha y recuerda qué significa. Toca la tarjeta para comprobar.'}
+                      : 'Escucha y recuerda qué significa. Toca la tarjeta para comprobar.'}
                   </p>
                   {subtitle && (
                     <p
@@ -497,13 +519,13 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                       className={cn('text-2xl font-semibold', lang.script === 'hanzi' && 'font-han')}
                       data-testid="subtitulo"
                     >
-                      {inSentence ? example?.text : term.term}
+                      {term.term}
                     </p>
                   )}
                   <p className="hidden text-xs text-ink-3 pointer-fine:block">R repite · Espacio muestra la respuesta</p>
                 </>
               )}
-              {kind === 'listen' && audio === 'novoice' && (
+              {kind === 'listen' && !dictation && audio === 'novoice' && (
                 <>
                   <TermText lang={lang} term={term} size="xl" showReading={false} className="text-center" />
                   <p className="max-w-[34ch] text-sm text-ink-3">
@@ -511,6 +533,71 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                     Instala una voz en los ajustes del sistema (en iPhone: Ajustes → Accesibilidad → Contenido leído → Voces).
                   </p>
                 </>
+              )}
+              {dictation && gap && (
+                <form
+                  className="flex w-full flex-col items-center gap-4"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    submitTyped();
+                  }}
+                >
+                  {audio !== 'novoice' ? (
+                    <button
+                      type="button"
+                      onClick={playListen}
+                      aria-label={audio === 'blocked' ? 'Toca para escuchar' : 'Escuchar de nuevo'}
+                      className={cn(
+                        'pressable inline-flex size-16 items-center justify-center rounded-full',
+                        audio === 'blocked' ? 'animate-pulse bg-accent text-accent-ink shadow-lg' : 'bg-accent-soft text-accent',
+                        audio === 'playing' && 'ring-4 ring-accent/30',
+                      )}
+                    >
+                      <SpeakerHigh size={30} weight="fill" />
+                    </button>
+                  ) : (
+                    <p className="max-w-[34ch] text-sm text-ink-3">
+                      Este dispositivo no tiene voz en chino: lee la frase y escribe el carácter que falta.
+                    </p>
+                  )}
+                  <p
+                    lang={lang.locale}
+                    className="font-han text-[1.75rem] leading-snug font-semibold text-balance"
+                    data-testid="dictado-frase"
+                  >
+                    {gap.masked}
+                  </p>
+                  {(subtitle || audio === 'novoice') && example && (
+                    <p className="text-sm text-ink-2" data-testid="subtitulo">
+                      {example.translation}
+                    </p>
+                  )}
+                  <label className="flex w-full flex-col gap-2 text-left">
+                    <span className="text-sm font-medium text-ink-2">Escribe el carácter que falta ({GAP})</span>
+                    <input
+                      ref={inputRef}
+                      lang={lang.locale}
+                      value={typed}
+                      onChange={(e) => setTyped(e.target.value)}
+                      autoCapitalize="off"
+                      autoCorrect="off"
+                      autoComplete="off"
+                      spellCheck={false}
+                      enterKeyHint="done"
+                      className="w-full rounded-[var(--radius-control)] bg-surface px-4 py-3.5 text-[1.125rem] text-ink outline-none hairline focus:shadow-[inset_0_0_0_2px_var(--c-accent)]"
+                    />
+                    <span className="text-sm text-ink-3">En caracteres, con el teclado de pinyin</span>
+                  </label>
+                  <div className="grid w-full grid-cols-2 gap-2">
+                    <Button type="button" variant="secondary" onClick={flip}>
+                      No lo sé
+                    </Button>
+                    <Button type="submit" disabled={!typed.trim()}>
+                      Comprobar
+                    </Button>
+                  </div>
+                  <p className="hidden text-xs text-ink-3 pointer-fine:block">Enter comprueba · Esc sale del campo y R repite</p>
+                </form>
               )}
               {kind === 'produce' && (
                 <form
@@ -558,7 +645,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
               className={cn(
                 'card absolute inset-0 flex flex-col items-center justify-center gap-4 overflow-y-auto p-6 text-center [backface-visibility:hidden]',
                 !reduce && '[transform:rotateY(180deg)]',
-                (reduce || kind === 'produce') && !flipped && 'invisible',
+                (reduce || typing) && !flipped && 'invisible',
               )}
             >
               {typedResult && (
@@ -581,7 +668,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   <SpeakButton text={example.text} locale={lang.locale} size="sm" label="Escuchar el ejemplo" />
                   <div className="min-w-0">
                     <p lang={lang.locale} className="font-medium">
-                      {inSentence
+                      {dictation
                         ? example.text.split(term.term).flatMap((part, i) =>
                             i === 0
                               ? [part]
@@ -594,6 +681,11 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                           )
                         : example.text}
                     </p>
+                    {dictation && example.reading && (
+                      <p className="text-sm text-ink-3" lang="zh-Latn">
+                        {example.reading}
+                      </p>
+                    )}
                     <p className="text-sm text-ink-2">{example.translation}</p>
                   </div>
                 </div>
@@ -629,7 +721,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
               </button>
             ))}
           </div>
-        ) : kind === 'produce' ? (
+        ) : typing ? (
           <div className="h-14" />
         ) : (
           <Button size="lg" onClick={flip} disabled={!term}>
