@@ -108,6 +108,12 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   const [reviewed, setReviewed] = useState(0);
   const [busy, setBusy] = useState(false);
   const [undo, setUndo] = useState<{ token: UndoToken; appended: boolean } | null>(null);
+  // la siguiente tarjeta aparece al instante y la calificación se guarda detrás, en orden
+  const saving = useRef<Promise<void>>(Promise.resolve());
+  const undoRef = useRef<{ token: UndoToken; appended: boolean } | null>(null);
+  const [pendingSaves, setPendingSaves] = useState(0);
+  /** posición ya calificada: evita calificar dos veces la misma tarjeta con dos toques muy seguidos */
+  const gradedAt = useRef(-1);
   const shownAt = useRef(Date.now());
   const [pace, setPace] = useState(DEFAULT_PACE);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -231,44 +237,65 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   };
 
   const grade = useCallback(
-    async (g: Grade) => {
-      if (!card || busy) return;
-      setBusy(true);
+    (g: Grade) => {
+      if (!card || busy || gradedAt.current === index) return;
+      gradedAt.current = index;
       // palabras chinas de un carácter sin frase de ejemplo: sin tarjeta de escuchar (sonaría ambigua)
       const kinds = (profile?.cardKinds ?? []).filter(
         (k) => k !== 'listen' || !term || !lang || listenMode(term, lang) !== 'none',
       );
       const opts = { retention: profile?.retention, siblingKinds: kinds, nextDayNew: nextDay };
       const elapsed = Date.now() - shownAt.current;
-      const res = free
-        ? await gradeFree(card.id, g, elapsed, new Date(), db, opts)
-        : { ...(await gradeCard(card.id, g, elapsed, new Date(), db, opts)), counted: true };
+      const now = new Date();
+      const graded = card;
+      const word = term?.term ?? '';
+      // pasa ya a la siguiente: esperar a la base de datos se sentía como un retraso al repasar seguido
       setReviewed((n) => n + 1);
-      // si vuelve a vencer en los próximos 20 minutos (o la fallaste practicando), se repite en esta sesión
-      let appended = false;
-      const again = res.counted ? res.card.due.getTime() - Date.now() < 20 * 60_000 : g === Rating.Again;
-      if (!res.leech && again) {
-        const fresh = await db.cards.get(card.id);
-        if (fresh) {
-          setQueue((q) => (q ? [...q, fresh] : q));
-          appended = true;
-        }
-      }
-      if (res.leech)
-        toast('La apartamos por ahora', {
-          description: `Fallaste «${term?.term ?? ''}» muchas veces. Está en Palabras difíciles para que le pongas un truco.`,
-        });
-      setUndo({ token: res.undo, appended });
+      undoRef.current = null;
+      setUndo(null);
       reset();
       setIndex((i) => i + 1);
-      setBusy(false);
+      setPendingSaves((n) => n + 1);
+      saving.current = saving.current
+        .then(async () => {
+          const res = free
+            ? await gradeFree(graded.id, g, elapsed, now, db, opts)
+            : { ...(await gradeCard(graded.id, g, elapsed, now, db, opts)), counted: true };
+          // si vuelve a vencer en los próximos 20 minutos (o la fallaste practicando), se repite en esta sesión
+          let appended = false;
+          const again = res.counted ? res.card.due.getTime() - Date.now() < 20 * 60_000 : g === Rating.Again;
+          if (!res.leech && again) {
+            const fresh = await db.cards.get(graded.id);
+            if (fresh) {
+              setQueue((q) => (q ? [...q, fresh] : q));
+              appended = true;
+            }
+          }
+          if (res.leech)
+            toast('La apartamos por ahora', {
+              description: `Fallaste «${word}» muchas veces. Está en Palabras difíciles para que le pongas un truco.`,
+            });
+          undoRef.current = { token: res.undo, appended };
+          setUndo(undoRef.current);
+        })
+        .catch((err: unknown) => {
+          console.error(err);
+          toast.error('No se pudo guardar el último repaso');
+        })
+        .finally(() => setPendingSaves((n) => n - 1));
     },
-    [card, busy, profile?.retention, profile?.cardKinds, term?.term, free, nextDay],
+    [card, busy, index, profile?.retention, profile?.cardKinds, term, lang, free, nextDay],
   );
 
   const undoLast = useCallback(async () => {
-    if (!undo || busy || index === 0) return;
+    if (busy || index === 0) return;
     setBusy(true);
+    await saving.current; // que termine de guardarse la última antes de deshacerla
+    const undo = undoRef.current;
+    if (!undo) {
+      setBusy(false);
+      return;
+    }
     await undoGrade(undo.token);
     setQueue((q) => {
       if (!q) return q;
@@ -277,11 +304,13 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       return next;
     });
     setReviewed((n) => Math.max(0, n - 1));
+    undoRef.current = null;
     setUndo(null);
     reset();
+    gradedAt.current = -1;
     setIndex((i) => i - 1);
     setBusy(false);
-  }, [undo, busy, index]);
+  }, [busy, index]);
 
   const suspend = async () => {
     if (!card || busy) return;
@@ -327,7 +356,8 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [flipped, kind, flip, grade, undoLast, suggested, playListen, navigate, help.open]);
 
-  const finished = queue && index >= queue.length;
+  // no se da por terminado mientras se guarda la última (podría volver a la cola si se falló)
+  const finished = queue && index >= queue.length && pendingSaves === 0;
   useEffect(() => {
     if (finished && reviewed > 0) void afterReviewSession();
   }, [finished, reviewed]);
@@ -411,10 +441,14 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
             tabIndex={kind === 'produce' ? undefined : 0}
             onClick={kind === 'produce' ? undefined : flip}
             aria-label={kind === 'produce' ? undefined : flipped ? 'Tarjeta, respuesta visible' : 'Tarjeta, toca para voltear'}
-            initial={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateY(16px) rotateY(0deg)' }}
+            initial={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateY(8px) rotateY(0deg)' }}
             animate={reduce ? { opacity: 1 } : { opacity: 1, transform: `translateY(0px) rotateY(${flipped ? 180 : 0}deg)` }}
-            transition={{ duration: flipped ? 0.42 : 0.28, ease: [0.77, 0, 0.175, 1] }}
-            className={cn('relative flex-1 text-left [transform-style:preserve-3d]', kind !== 'produce' && 'cursor-pointer')}
+            // giro corto que arranca rápido: con una curva lenta al inicio parecía que la tarjeta no respondía
+            transition={{ duration: flipped ? 0.26 : 0.16, ease: [0.2, 0.8, 0.2, 1] }}
+            className={cn(
+              'relative flex-1 text-left [transform-style:preserve-3d] will-change-transform',
+              kind !== 'produce' && 'cursor-pointer',
+            )}
             style={{ minHeight: '22rem' }}
           >
             {/* frente */}

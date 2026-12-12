@@ -78,3 +78,28 @@ test('flujo completo: onboarding, lección, repaso y pantallas', async ({ page }
   const relevant = errors.filter((e) => !IGNORED_ERRORS.test(e));
   expect(relevant, relevant.join('\n')).toEqual([]);
 });
+
+test('repaso seguido: pasa al instante, guarda todo y se puede deshacer', async ({ page }) => {
+  await onboard(page, 'Chino');
+  await page.goto('/leccion/zh-h1-u01-l1');
+  await playLesson(page);
+  await page.goto('/repasar/libre?niveles=HSK1');
+  const card = page.getByRole('button', { name: /Tarjeta, toca para voltear/ });
+  await card.waitFor();
+  const header = page.locator('header p[aria-live]');
+  const left = async () => Number((await header.innerText()).match(/(\d+) restantes?/)?.[1]);
+  const start = await left();
+
+  // tres tarjetas seguidas con el teclado, sin esperar
+  for (let i = 0; i < 3; i++) {
+    await page.keyboard.press('Space');
+    await page.keyboard.press('3');
+  }
+  await expect.poll(left).toBe(start - 3);
+
+  // deshacer devuelve la última
+  const undo = page.getByRole('button', { name: 'Deshacer el último repaso' });
+  await expect(undo).toBeEnabled();
+  await undo.click();
+  await expect.poll(left).toBe(start - 2);
+});
