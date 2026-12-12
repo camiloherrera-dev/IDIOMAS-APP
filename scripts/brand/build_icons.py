@@ -4,10 +4,9 @@ Uso:  python3 scripts/brand/build_icons.py
 Necesita rsvg-convert (librsvg) e ImageMagick (convert) para los PNG y el .ico.
 
 Salidas:
-  public/icons/logo.svg          sello B (vetas), el logo principal
-  public/icons/logo-presion.svg  sello C (presión), versión sin vetas
-  public/icons/favicon.svg       sello C sin borde irregular, para la pestaña del navegador
-  public/icons/favicon.ico       16, 32 y 48 px (C)
+  public/icons/logo.svg          el sello, logo principal
+  public/icons/favicon.svg       el sello sin borde irregular, para la pestaña del navegador
+  public/icons/favicon.ico       16, 32 y 48 px
   public/icons/apple-touch-icon-180.png, icon-192.png, icon-512.png, icon-maskable-512.png
 """
 import os
@@ -26,7 +25,7 @@ def const(name):
 
 
 STEMS = re.findall(r"'(M6[^']+|M14[^']+)'", SRC.split('HANKO_STEMS')[1].split('];')[0])
-TILDE_B, TILDE_C = const('HANKO_TILDE_B'), const('HANKO_TILDE_C')
+TILDE = const('HANKO_TILDE')
 STREAKS = re.findall(r"d: '([^']+)', w: ([\d.]+)", SRC)
 assert len(STEMS) == 2 and len(STREAKS) == 6, 'no se encontraron los trazos en HankoSeal.tsx'
 
@@ -35,16 +34,14 @@ EDGE = ('<filter id="e" x="-5%" y="-5%" width="110%" height="110%">'
         '<feDisplacementMap in="SourceGraphic" scale="6"/></filter>')
 
 
-def seal(variant, rough=True):
+def seal(rough=True):
     f = ' filter="url(#e)"' if rough else ''
     s = f'<g{f}><rect x="28" y="28" width="200" height="200" rx="30" fill="{RED}"/>'
     s += f'<rect x="44" y="44" width="168" height="168" rx="17" fill="none" stroke="{PAPER}" stroke-width="4.5"/></g>'
-    tr = ' transform="translate(128 128) scale(1.04) translate(-128 -128)"' if variant == 'C' else ''
-    s += f'<g fill="{PAPER}"{tr}>' + ''.join(f'<path d="{d}"/>' for d in STEMS)
-    s += f'<path d="{TILDE_C if variant == "C" else TILDE_B}"/></g>'
-    if variant == 'B':
-        s += f'<g fill="none" stroke="{RED}" stroke-linecap="round">'
-        s += ''.join(f'<path d="{d}" stroke-width="{w}"/>' for d, w in STREAKS) + '</g>'
+    s += f'<g fill="{PAPER}">' + ''.join(f'<path d="{d}"/>' for d in STEMS)
+    s += f'<path d="{TILDE}"/></g>'
+    s += f'<g fill="none" stroke="{RED}" stroke-linecap="round">'
+    s += ''.join(f'<path d="{d}" stroke-width="{w}"/>' for d, w in STREAKS) + '</g>'
     return s
 
 
@@ -69,20 +66,19 @@ def png(svg_text, name, px):
     os.remove(tmp)
 
 
-write('logo.svg', svg(seal('B'), 'Hanko'))
-write('logo-presion.svg', svg(seal('C'), 'Hanko'))
-fav = svg(seal('C', rough=False), 'Hanko', rough=False, scale=1.18)
+write('logo.svg', svg(seal(), 'Hanko'))
+fav = svg(seal(rough=False), 'Hanko', rough=False, scale=1.18)
 write('favicon.svg', fav)
 
 # íconos de la app: el sello estampado sobre papel
-app = svg(seal('B'), 'Hanko', bg=PAPER, scale=1.1)
+app = svg(seal(), 'Hanko', bg=PAPER, scale=1.1)
 png(app, 'icon-512.png', 512)
 png(app, 'icon-192.png', 192)
 png(app, 'apple-touch-icon-180.png', 180)
 # maskable: el sello dentro de la zona segura (círculo del 80 %)
-png(svg(seal('B'), 'Hanko', bg=PAPER, scale=0.84), 'icon-maskable-512.png', 512)
+png(svg(seal(), 'Hanko', bg=PAPER, scale=0.84), 'icon-maskable-512.png', 512)
 
-# favicon.ico (16, 32, 48) con la versión C, sin borde irregular
+# favicon.ico (16, 32, 48), sin borde irregular
 for px in (16, 32, 48):
     png(fav, f'_fav{px}.png', px)
 parts = [os.path.join(OUT, f'_fav{px}.png') for px in (16, 32, 48)]
