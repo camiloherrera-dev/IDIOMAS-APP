@@ -17,8 +17,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/apple-touch-icon-180.png', 'icons/favicon.svg', 'icons/favicon.ico'],
       manifest: {
-        name: 'Lingo Lab',
-        short_name: 'Lingo Lab',
+        name: 'Hanko',
+        short_name: 'Hanko',
         description: 'Estudia portugués, chino y alemán a diario, con repaso espaciado y práctica activa.',
         lang: 'es',
         start_url: base,
