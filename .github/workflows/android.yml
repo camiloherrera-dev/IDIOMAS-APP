@@ -74,17 +74,17 @@ jobs:
             '.appVersionCode = $code | .appVersionName = $name' twa-manifest.json > m.json && mv m.json twa-manifest.json
           bubblewrap update --skipVersionUpgrade --manifest=./twa-manifest.json
           bubblewrap build --skipPwaValidation --manifest=./twa-manifest.json
-          mv app-release-signed.apk "lingo-lab-${SIGNING}.apk"
+          mv app-release-signed.apk "hanko-${SIGNING}.apk"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: lingo-lab-apk
-          path: android/lingo-lab-*.apk
+          name: hanko-apk
+          path: android/hanko-*.apk
 
       - name: Publicar en la release «android»
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view android >/dev/null 2>&1 || gh release create android --title "Lingo Lab para Android" \
-            --notes "APK de Lingo Lab (abre la app web a pantalla completa). Descárgala desde el teléfono e instálala."
-          gh release upload android android/lingo-lab-*.apk --clobber
+          gh release view android >/dev/null 2>&1 || gh release create android --title "Hanko para Android" \
+            --notes "APK de Hanko (abre la app web a pantalla completa). Descárgala desde el teléfono e instálala."
+          gh release upload android android/hanko-*.apk --clobber

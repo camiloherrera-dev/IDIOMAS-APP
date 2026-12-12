@@ -102,4 +102,4 @@ createServer(async (req, res) => {
     console.error(err);
     res.writeHead(500).end();
   }
-}).listen(PORT, () => console.log(`Lingo Lab con cuentas en http://localhost:${PORT}`));
+}).listen(PORT, () => console.log(`Hanko con cuentas en http://localhost:${PORT}`));

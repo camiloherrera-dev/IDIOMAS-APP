@@ -3,6 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { NavLink, useLocation } from 'react-router';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { HankoLogo } from '@/components/hanko/HankoSeal';
 import { cn } from '@/components/ui/cn';
 import { getStreak } from '@/core/gamification';
 import { ShortcutsSheet } from '@/core/keys';
@@ -20,8 +21,6 @@ export const TABS: { to: string; label: string; icon: Icon; end?: boolean }[] = 
   { to: '/palabras', label: 'Biblioteca', icon: Books },
   { to: '/perfil', label: 'Perfil', icon: UserCircle },
 ];
-
-const base = (import.meta.env.BASE_URL as string | undefined) ?? '/';
 
 function Item({
   to,
@@ -87,8 +86,7 @@ export function Sidebar({ lang, profile, due }: { lang?: LanguagePack; profile?:
       className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-line bg-bg px-3 pt-5 pb-4 lg:flex"
     >
       <div className="flex items-center gap-2.5 px-2.5 pb-5">
-        <img src={`${base}icons/logo.svg`} alt="" className="size-6 rounded-[0.4rem]" />
-        <span className="text-[0.95rem] font-bold tracking-tight">Lingo Lab</span>
+        <HankoLogo size={26} />
       </div>
 
       {lang && profile && (

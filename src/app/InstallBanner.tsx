@@ -79,7 +79,7 @@ export function InstallBanner() {
     <div className="mt-4 rounded-[var(--radius-card)] bg-surface p-4 pr-2 hairline" role="region" aria-label="Instalar la app">
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
-          <p className="font-bold">Instala Lingo Lab</p>
+          <p className="font-bold">Instala Hanko</p>
           {kind === 'ios' && (
             <p className="mt-1 text-sm leading-relaxed text-ink-2">
               Toca <Export size={16} weight="bold" className="inline -translate-y-px text-accent" aria-label="Compartir" /> y

@@ -15,7 +15,8 @@ const TABLES = [
 const OPTIONAL: readonly string[] = ['skills'];
 
 const backupSchema = z.object({
-  app: z.literal('lingo-lab'),
+  // «lingo-lab» es el nombre de los respaldos hechos antes de llamarse Hanko
+  app: z.enum(['hanko', 'lingo-lab']),
   version: z.number().int().positive(),
   exportedAt: z.string(),
   tables: z.object(
@@ -38,7 +39,7 @@ export async function exportData(database: LingoDB = db): Promise<Backup> {
     // la marca _ts es solo de este dispositivo
     tables[name] = ((await database.table(name).toArray()) as Record<string, unknown>[]).map(({ _ts: _drop, ...row }) => row);
   }
-  return { app: 'lingo-lab', version: database.verno, exportedAt: new Date().toISOString(), tables };
+  return { app: 'hanko' as const, version: database.verno, exportedAt: new Date().toISOString(), tables };
 }
 
 export async function downloadBackup(): Promise<void> {
@@ -47,7 +48,7 @@ export async function downloadBackup(): Promise<void> {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `lingo-lab-${data.exportedAt.slice(0, 10)}.json`;
+  a.download = `hanko-${data.exportedAt.slice(0, 10)}.json`;
   document.body.append(a);
   a.click();
   a.remove();
@@ -57,7 +58,7 @@ export async function downloadBackup(): Promise<void> {
 /** reemplaza todos los datos locales por los del respaldo */
 export async function importData(raw: unknown, database: LingoDB = db): Promise<{ cards: number }> {
   const parsed = backupSchema.safeParse(raw);
-  if (!parsed.success) throw new Error('El archivo no es un respaldo válido de Lingo Lab.');
+  if (!parsed.success) throw new Error('El archivo no es un respaldo válido de Hanko.');
   const { tables } = parsed.data;
   await database.transaction(
     'rw',
