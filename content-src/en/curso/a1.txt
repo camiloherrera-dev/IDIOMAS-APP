@@ -958,3 +958,285 @@ lake = lago #s
   id: en-a1-0379
 sea = mar #s
   id: en-a1-0380
+
+== en-a1-ocio | A1 | Tiempo libre | Habla de lo que te gusta hacer y de lo que sabes hacer.
+
+-- en-a1-ocio-l1 | ¿Qué haces?
+play = jugar, tocar (un instrumento) #v
+  id: en-a1-0381
+swim = nadar #v
+  id: en-a1-0382
+sing = cantar #v
+  id: en-a1-0383
+run = correr #v
+  id: en-a1-0384
+draw = dibujar #v
+  id: en-a1-0385
+ride = montar (bici, caballo) #v
+  id: en-a1-0386
+bike = bicicleta #s
+  id: en-a1-0387
+game = juego, partido #s
+  id: en-a1-0388
+
+-- en-a1-ocio-l2 | Deportes
+soccer = fútbol #s
+  id: en-a1-0389
+  n: En Estados Unidos football es el fútbol americano; el fútbol de todo el mundo es soccer.
+basketball = baloncesto #s
+  id: en-a1-0390
+baseball = béisbol #s
+  id: en-a1-0391
+team = equipo #s
+  id: en-a1-0392
+ball = pelota, balón #s
+  id: en-a1-0393
+player = jugador, jugadora #s
+  id: en-a1-0394
+win = ganar #v
+  id: en-a1-0395
+lose = perder #v
+  id: en-a1-0396
+  ipa: luz
+  n: Lose (perder) se escribe con una o y suena «luz». Loose (suelto) suena distinto.
+
+-- en-a1-ocio-l3 | El fin de semana
+movie = película #s
+  id: en-a1-0397
+song = canción #s
+  id: en-a1-0398
+show = programa (de televisión), espectáculo #s
+  id: en-a1-0399
+weekend = fin de semana #s
+  id: en-a1-0400
+free = libre (sin ocupaciones) #adj
+  id: en-a1-0401
+  n: También significa «gratis».
+fun = divertido #adj
+  id: en-a1-0402
+  n: Fun es «diversión»; no se dice *funny* para «divertido» de una fiesta.
+boring = aburrido #adj
+  id: en-a1-0403
+party = fiesta #s
+  id: en-a1-0404
+
+-- en-a1-ocio-l4 | Lo que sé hacer
+drive = manejar, conducir #v
+  id: en-a1-0405
+fly = volar #v
+  id: en-a1-0406
+well = bien #adv
+  id: en-a1-0407
+  n: Well es el adverbio de good: she sings well.
+fast = rápido #adj
+  id: en-a1-0408
+jump = saltar #v
+  id: en-a1-0409
+climb = trepar, escalar #v
+  id: en-a1-0410
+use = usar #v
+  id: en-a1-0411
+  ipa: juz
+learn = aprender #v
+  id: en-a1-0412
+
+-- en-a1-ocio-l5 | Gustos
+love = amar, encantar #v
+  id: en-a1-0413
+hate = odiar #v
+  id: en-a1-0414
+enjoy = disfrutar #v
+  id: en-a1-0415
+  pat: + -ing
+prefer = preferir #v
+  id: en-a1-0416
+hobby = pasatiempo #s
+  id: en-a1-0417
+best = el mejor, lo mejor #adj
+  id: en-a1-0418
+
+== en-a1-clima | A1 | Clima y estaciones | Habla del clima y de lo que está pasando ahora.
+
+-- en-a1-clima-l1 | El tiempo
+weather = clima #s
+  id: en-a1-0419
+  inc: sí
+rain = lluvia #s
+  id: en-a1-0420
+snow = nieve #s
+  id: en-a1-0421
+  inc: sí
+sun = sol #s
+  id: en-a1-0422
+wind = viento #s
+  id: en-a1-0423
+  ipa: wɪnd
+cloud = nube #s
+  id: en-a1-0424
+storm = tormenta #s
+  id: en-a1-0425
+sky = cielo #s
+  id: en-a1-0426
+
+-- en-a1-clima-l2 | Cómo está el día
+sunny = soleado #adj
+  id: en-a1-0427
+rainy = lluvioso #adj
+  id: en-a1-0428
+cloudy = nublado #adj
+  id: en-a1-0429
+windy = con viento #adj
+  id: en-a1-0430
+hot = caliente, caluroso #adj
+  id: en-a1-0431
+cold = frío #adj
+  id: en-a1-0432
+warm = cálido, tibio #adj
+  id: en-a1-0433
+cool = fresco #adj
+  id: en-a1-0434
+
+-- en-a1-clima-l3 | Las estaciones
+spring = primavera #s
+  id: en-a1-0435
+summer = verano #s
+  id: en-a1-0436
+fall = otoño #s
+  id: en-a1-0437
+  uk: autumn
+  n: En EE. UU. se dice fall; autumn es más británico.
+winter = invierno #s
+  id: en-a1-0438
+season = estación del año, temporada #s
+  id: en-a1-0439
+degree = grado #s
+  id: en-a1-0440
+umbrella = paraguas #s
+  id: en-a1-0441
+ice = hielo #s
+  id: en-a1-0442
+  inc: sí
+
+-- en-a1-clima-l4 | Ropa para el clima
+coat = abrigo #s
+  id: en-a1-0443
+boot = bota #s
+  id: en-a1-0444
+shorts = pantaloneta #s
+  id: en-a1-0445
+  n: Siempre va en plural.
+sweater = suéter #s
+  id: en-a1-0446
+scarf = bufanda #s
+  id: en-a1-0447
+jeans = jeans #s
+  id: en-a1-0448
+  n: Siempre va en plural.
+T-shirt = camiseta #s
+  id: en-a1-0449
+
+-- en-a1-clima-l5 | Ahora mismo
+now = ahora #adv
+  id: en-a1-0450
+right now = ahora mismo #expr
+  id: en-a1-0451
+stay = quedarse #v
+  id: en-a1-0452
+leave = salir, irse, dejar #v
+  id: en-a1-0453
+carry = cargar, llevar #v
+  id: en-a1-0454
+hold = sostener, agarrar #v
+  id: en-a1-0455
+bring = traer #v
+  id: en-a1-0456
+hurry = apurarse #v
+  id: en-a1-0457
+
+== en-a1-viajes | A1 | Transporte y viajes | Compra un tiquete y pregunta cómo y cuándo viajar.
+
+-- en-a1-viajes-l1 | Cómo viajamos
+bus = bus #s
+  id: en-a1-0458
+train = tren #s
+  id: en-a1-0459
+plane = avión #s
+  id: en-a1-0460
+car = carro #s
+  id: en-a1-0461
+subway = metro (subterráneo) #s
+  id: en-a1-0462
+  n: En EE. UU. subway; en Londres, the Underground o the tube.
+boat = barco, bote #s
+  id: en-a1-0463
+truck = camión #s
+  id: en-a1-0464
+
+-- en-a1-viajes-l2 | En el aeropuerto
+ticket = tiquete, boleto #s
+  id: en-a1-0465
+airport = aeropuerto #s
+  id: en-a1-0466
+platform = andén #s
+  id: en-a1-0467
+flight = vuelo #s
+  id: en-a1-0468
+passport = pasaporte #s
+  id: en-a1-0469
+  n: La p del final se pronuncia, y la s no suena como en español.
+suitcase = maleta #s
+  id: en-a1-0470
+trip = viaje #s
+  id: en-a1-0471
+travel = viajar #v
+  id: en-a1-0472
+
+-- en-a1-viajes-l3 | Llegar y salir
+arrive = llegar #v
+  id: en-a1-0473
+  pat: + in / at
+return = volver, regresar #v
+  id: en-a1-0474
+catch = alcanzar, coger (un bus) #v
+  id: en-a1-0475
+miss = perder (un bus), extrañar #v
+  id: en-a1-0476
+delay = retraso #s
+  id: en-a1-0477
+gate = puerta de embarque #s
+  id: en-a1-0478
+on time = a tiempo #expr
+  id: en-a1-0479
+one-way = de ida #adj
+  id: en-a1-0480
+
+-- en-a1-viajes-l4 | Preguntas de viaje
+cost = costar #v
+  id: en-a1-0481
+seat = asiento #s
+  id: en-a1-0482
+full = lleno #adj
+  id: en-a1-0483
+empty = vacío #adj
+  id: en-a1-0484
+next = siguiente, próximo #adj
+  id: en-a1-0485
+last = último #adj
+  id: en-a1-0486
+
+-- en-a1-viajes-l5 | De vacaciones
+check in = registrarse (en un hotel o aeropuerto) #v
+  id: en-a1-0487
+check out = salir del hotel, pagar la cuenta #v
+  id: en-a1-0488
+double = doble #adj
+  id: en-a1-0489
+elevator = ascensor #s
+  id: en-a1-0490
+  uk: lift
+tour = recorrido, tour #s
+  id: en-a1-0491
+guide = guía #s
+  id: en-a1-0492
+view = vista #s
+  id: en-a1-0493
