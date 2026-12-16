@@ -21,12 +21,7 @@ r = run(os.path.join(EN, 'test_lemas.py'))
 print(r.stdout.strip())
 if r.returncode: fail('test_lemas.py falla')
 
-# la tanda de ejemplo pasa sin errores ni avisos
-r = run(os.path.join(HERE, 'probar_tanda.py'), 'a1', os.path.join(HERE, 'ejemplo'))
-lines = (r.stdout + r.stderr).splitlines()
-if r.returncode or any(l.startswith(('✗', '!')) for l in lines): fail('la tanda de ejemplo no sale limpia:\n' + '\n'.join(lines))
-
-# integrarla en una copia: ids definitivos, fichas con sus campos y unidad con todos los tipos de lección
+# integrarla en una copia sin curso: ids definitivos, fichas con sus campos y unidad con todos los tipos de lección
 tmp = tempfile.mkdtemp(prefix='en-gen-')
 try:
     shutil.copytree(EN, os.path.join(tmp, 'content-src', 'en'), ignore=shutil.ignore_patterns('curso', 'frases', 'gramatica', 'escucha',
@@ -37,6 +32,12 @@ try:
         os.makedirs(os.path.join(tmp, 'content-src', 'en', 'referencia'))
         shutil.copy(os.path.join(EN, 'referencia', 'cmudict.dict'), os.path.join(tmp, 'content-src', 'en', 'referencia'))
     else: print('(sin referencia/cmudict.dict: no se prueba el AFI automático)')
+    # la tanda de ejemplo pasa sin errores ni avisos (en una copia sin el curso real: sus palabras ya estarían en él)
+    r = run(os.path.join(tmp, 'content-src', 'en', 'herramientas', 'probar_tanda.py'), 'a1',
+            os.path.join(tmp, 'content-src', 'en', 'herramientas', 'ejemplo'), *([] if has_cmu else ['--sin-afi']))
+    lines = (r.stdout + r.stderr).splitlines()
+    if r.returncode or any(l.startswith(('✗', '!')) for l in lines):
+        fail('la tanda de ejemplo no sale limpia:\n' + '\n'.join(lines))
     r = run(os.path.join(tmp, 'content-src', 'en', 'herramientas', 'probar_tanda.py'), 'a1',
             os.path.join(tmp, 'content-src', 'en', 'herramientas', 'ejemplo'), '--aplicar', *([] if has_cmu else ['--sin-afi']))
     if r.returncode: fail('--aplicar falla:\n' + r.stdout + r.stderr)

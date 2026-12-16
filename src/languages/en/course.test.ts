@@ -1,0 +1,93 @@
+import { beforeAll, describe, expect, it } from 'vitest';
+import { buildContent } from '@/core/content/build';
+import { CORE_PLUGINS } from '@/core/exercises';
+import { buildLessonSession, flattenLessons } from '@/core/lessons';
+import { seeded } from '@/core/lessons/random';
+import { parseSentence } from '@/core/lessons/sentences';
+import type { LanguageContent } from '@/core/types';
+import en from './language.config';
+
+let content: LanguageContent;
+const plugins = new Map([...CORE_PLUGINS, ...(en.exercises ?? [])].map((p) => [p.type, p]));
+
+beforeAll(async () => {
+  content = await buildContent({
+    units: import.meta.glob('./content/units/*.json', { import: 'default' }),
+    vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
+    grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+    legacy: () => import('./content/legacy.json').then((m) => m.default),
+    legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
+  });
+});
+
+describe('curso de inglés', () => {
+  it('las unidades van en orden de nivel', () => {
+    const order = en.levels.map((l) => l.id);
+    const ranks = content.units.map((u) => order.indexOf(u.level));
+    expect(ranks.every((r) => r >= 0)).toBe(true);
+    expect([...ranks].sort((a, b) => a - b)).toEqual(ranks);
+  });
+
+  it('todas las lecciones generan una sesión válida', () => {
+    const empty: string[] = [];
+    for (const ref of flattenLessons(content)) {
+      const items = buildLessonSession(ref.lesson, content, { introduce: true, lang: en, rand: seeded(3) });
+      const exercises = items.filter((i) => i.kind === 'exercise');
+      if (exercises.length < (ref.lesson.kind === 'reading' ? 2 : 4)) empty.push(`${ref.lesson.id} (${exercises.length})`);
+      for (const item of exercises) {
+        if (item.kind !== 'exercise') continue;
+        const plugin = plugins.get(item.data.type);
+        expect(plugin, `${ref.lesson.id}: ${item.data.type}`).toBeDefined();
+        const r = plugin!.schema.safeParse(item.data);
+        expect(r.success, `${ref.lesson.id}: ${JSON.stringify(item.data).slice(0, 200)}`).toBe(true);
+        const d = item.data as { options?: string[]; answer?: number };
+        if (Array.isArray(d.options) && typeof d.answer === 'number') {
+          expect(d.answer, ref.lesson.id).toBeLessThan(d.options.length);
+          expect(new Set(d.options).size, `${ref.lesson.id}: ${d.options.join('|')}`).toBe(d.options.length);
+        }
+      }
+    }
+    expect(empty).toEqual([]);
+  });
+
+  it('cada palabra se enseña en alguna lección y tiene id estable y nivel del curso', () => {
+    const taught = new Set(content.units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)));
+    expect(content.vocab.filter((t) => !taught.has(t.id)).map((t) => t.term)).toEqual([]);
+    const levels = new Set(en.levels.map((l) => l.id));
+    expect(content.vocab.filter((t) => !t.level || !levels.has(t.level)).map((t) => t.term)).toEqual([]);
+    const ids = content.vocab.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids.filter((id) => !/^en-(a1|a2|b1|b2|c1|ex)-\d{4}$/.test(id))).toEqual([]);
+  });
+
+  it('los verbos irregulares muestran pasado y participio en la ficha', () => {
+    const go = content.vocab.find((t) => t.term === 'go');
+    expect(go).toBeDefined();
+    const facts = en.wordGrammar?.(go!)?.facts ?? [];
+    expect(facts).toContain('Pasado: went');
+    expect(facts).toContain('Participio: gone');
+  });
+
+  it('las frases llevan palabra foco', () => {
+    for (const { lesson } of flattenLessons(content))
+      for (const s of lesson.sentences)
+        expect(
+          parseSentence(s).some((t) => t.focus),
+          `${lesson.id}: ${s.text}`,
+        ).toBe(true);
+  });
+
+  it('las guías enlazadas existen', () => {
+    const guides = new Set(content.guides.map((g) => g.id));
+    for (const { lesson } of flattenLessons(content)) {
+      if (lesson.intro) expect(guides.has(lesson.intro), lesson.id).toBe(true);
+      if (lesson.skill) expect(guides.has(lesson.skill), `${lesson.id}: ${lesson.skill}`).toBe(true);
+    }
+  });
+
+  it('A1 tiene sus 14 unidades y ninguna lección de vocabulario está vacía', () => {
+    const a1 = content.units.filter((u) => u.level === 'A1');
+    expect(a1).toHaveLength(14);
+    for (const u of a1) for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
+  });
+});

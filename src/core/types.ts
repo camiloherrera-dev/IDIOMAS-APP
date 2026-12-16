@@ -143,6 +143,8 @@ export interface LanguagePack {
   termDetail?: LazyExoticComponent<ComponentType<{ term: Pick<Term, 'term' | 'reading'> }>>;
   /** gramática de una palabra para Vocabulario: artículo con color, plural, datos de la ficha, formas para buscar */
   wordGrammar?: (term: Pick<Term, 'term' | 'pos' | 'extra'>) => WordGrammar | undefined;
+  /** datos que se muestran en la tarjeta de palabra nueva de las lecciones (p. ej. AFI y pasado en inglés) */
+  introFacts?: (term: Pick<Term, 'term' | 'pos' | 'extra'>) => string[];
   /** filtro extra en Vocabulario por `WordGrammar.group` (p. ej. der, die, das) */
   wordFilter?: { label: string; options: { value: string; label: string }[] };
   renderTerm?: ComponentType<{ term: Pick<Term, 'term' | 'reading'>; size?: 'sm' | 'md' | 'lg' | 'xl'; showReading?: boolean }>;

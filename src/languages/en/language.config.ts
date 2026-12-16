@@ -52,6 +52,7 @@ const en: LanguagePack = {
       legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
     }),
   wordGrammar: englishWordGrammar,
+  introFacts: (t) => englishWordGrammar(t)?.facts ?? [],
 };
 
 export default en;

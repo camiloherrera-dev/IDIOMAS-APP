@@ -16,6 +16,7 @@ export function IntroCard({ term, lang }: { term: Term; lang: LanguagePack }) {
   }, [term.term, lang.locale, rate]);
 
   const example = term.examples[0];
+  const facts = lang.introFacts?.(term) ?? [];
   return (
     <div className="flex flex-col gap-6">
       <ExerciseHeading>Palabra nueva</ExerciseHeading>
@@ -27,6 +28,15 @@ export function IntroCard({ term, lang }: { term: Term; lang: LanguagePack }) {
           <p className="text-2xl font-semibold tracking-tight">{term.meaning.es}</p>
           {term.pos && <p className="mt-1 text-sm text-ink-3">{term.pos}</p>}
         </div>
+        {facts.length > 0 && (
+          <ul className="flex flex-wrap justify-center gap-2" aria-label="Datos de la palabra">
+            {facts.map((f) => (
+              <li key={f} className="rounded-full bg-sunken px-3 py-1 text-sm text-ink-2">
+                {f}
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
 
       {example && (
