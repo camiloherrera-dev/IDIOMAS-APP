@@ -81,7 +81,12 @@ async function validateLanguage(id: string) {
   // unidades y lecciones
   const lessonIds = new Set<string>();
   const unitFiles = files(join(content, 'units'), '.json');
-  if (unitFiles.length === 0) err(id, 'no hay unidades en content/units');
+  if (unitFiles.length === 0) {
+    // un idioma en preparación (draft: true en su language.config.ts) puede no tener contenido todavía
+    const draft = /^\s*draft:\s*true\b/m.test(readFileSync(join(dir, 'language.config.ts'), 'utf8'));
+    if (draft) warn(id, 'idioma en preparación: todavía no hay unidades en content/units');
+    else err(id, 'no hay unidades en content/units');
+  }
   for (const file of unitFiles) {
     const raw = readFileSync(file, 'utf8');
     if (DASHES.test(raw)) warn(rel(file), 'contiene guiones largos (— o –)');

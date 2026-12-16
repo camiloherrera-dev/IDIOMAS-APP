@@ -59,8 +59,8 @@ export function AscensionPage() {
         <motion.div initial={reduce ? false : { y: 16, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.35 }}>
           <p className="mt-8 text-sm font-semibold tracking-[0.2em] text-accent uppercase">Ascenso</p>
           <h1 className="font-hk-serif mt-2 text-4xl font-bold tracking-tight">Sello de {r.es}</h1>
-          {lang.id in { zh: 1, de: 1, pt: 1 } && (
-            <p className="mt-1 text-lg text-ink-3">{lang.id === 'zh' ? `${r.zh}印` : r[lang.id as 'de' | 'pt']}</p>
+          {lang.id in { zh: 1, de: 1, pt: 1, en: 1 } && (
+            <p className="mt-1 text-lg text-ink-3">{lang.id === 'zh' ? `${r.zh}印` : r[lang.id as 'de' | 'pt' | 'en']}</p>
           )}
           <p className="mx-auto mt-6 max-w-[34ch] text-ink-2">
             {result.score === undefined

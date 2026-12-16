@@ -24,7 +24,7 @@ export const fmt = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?
 const shortLevel = (name: string) => name.split(' · ')[0];
 
 /** el idioma de un texto para lectores de pantalla */
-const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR' };
+const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR', en: 'en-US' };
 
 /**
  * Cabecera del perfil de Hanko: selector de idioma, tarjeta con la mascota del material del rango,
@@ -268,7 +268,7 @@ function RanksSheet({ open, onClose, rank, lang }: { open: boolean; onClose: () 
             const cur = i === rank.rank;
             const lv = i > 0 ? lang.levels[i - 1] : undefined;
             const h = reached.get(i);
-            const t = titleTarget(i, 0, lang.id) ? m[lang.id as 'zh' | 'de' | 'pt'] : undefined;
+            const t = titleTarget(i, 0, lang.id) ? m[lang.id as 'zh' | 'de' | 'pt' | 'en'] : undefined;
             return (
               <li
                 key={m.es}

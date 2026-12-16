@@ -1,0 +1,53 @@
+# Palabras gramaticales y sus formas: no son tarjetas del curso, pero las frases pueden usarlas desde el
+# nivel indicado. Formato: nivel | lema | formas. Con #v tras el lema se añade la conjugación (con
+# irregulares.txt); con #s, el plural; con #adj, comparativos y adverbio en -ly.
+# Las contracciones (don't, it's, I'm, we'll, she'd) no se escriben: lemas.py las parte en sus piezas.
+# Lo que tiene significado propio que haya que aprender (want, like, here, today…) NO va aquí: va al curso.
+
+# verbos auxiliares
+A1 | be #v | am is are was were been being
+A1 | have #v | has had having
+A1 | do #v | does did done doing
+# modales y semimodales (se enseñan en la gramática de cada nivel, pero las frases los usan desde antes)
+A1 | can | could cannot
+A1 | will | would
+A2 | should | must shall
+B1 | may | might ought
+# artículos y determinantes
+A1 | the | a an
+A1 | this | that these those
+A1 | some | any no every each
+A1 | all | both
+A2 | either | neither
+A2 | another | other others
+# pronombres personales, de objeto, posesivos y reflexivos
+A1 | i | you he she it we they
+A1 | me | him her us them
+A1 | my | your his its our their
+A1 | mine | yours hers ours theirs
+A2 | myself | yourself himself herself itself ourselves yourselves themselves
+A2 | one | ones
+# indefinidos
+A1 | something | someone somebody anything anyone anybody nothing nobody everything everyone everybody
+A2 | somewhere | anywhere nowhere everywhere
+# interrogativos y relativos
+A1 | what | who where when why how which whose
+A2 | whom | whatever whoever wherever whenever however
+# preposiciones
+A1 | in | on at to from of with for about by
+A1 | up | down out off into over under near
+A2 | after | before during until till since through across along around behind between among against without within toward towards onto upon
+B1 | despite | throughout beyond beneath underneath alongside unlike via
+# conjunciones
+A1 | and | or but because so if than
+A2 | when | while although though unless whether
+B1 | whereas | nevertheless nonetheless moreover furthermore therefore hence thus
+# respuestas y negación
+A1 | yes | no not yeah okay ok
+# cantidades básicas
+A1 | very | too much many more most lot lots
+A2 | few | little less least enough several
+# palabras de uso constante sin tarjeta
+A1 | there
+A1 | also | just only
+A2 | as

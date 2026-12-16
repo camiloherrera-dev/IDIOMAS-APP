@@ -30,6 +30,10 @@ describe('rangos y clases', () => {
     expect(title(1, 2, 'pt').target).toBe('Escriba de Bambu');
     expect(title(0, 0, 'fr')).toEqual({ es: 'Aprendiz de Madera', target: undefined });
     expect(title(6, 6, 'pt').target).toBe('Mestre Selador de Jade');
+    expect(title(1, 2, 'en').target).toBe('Bamboo Scribe');
+    expect(title(0, 0, 'en').target).toBe('Wood Apprentice');
+    expect(title(6, 6, 'en').target).toBe('Jade Seal Master');
+    expect(materialLabel(1, 'en')).toBe('Sello de Bambú');
     expect(materialLabel(1, 'zh')).toBe('Sello de Bambú · 竹印');
     expect(materialLabel(1, 'de')).toBe('Sello de Bambú');
     expect(RANKS).toHaveLength(7);

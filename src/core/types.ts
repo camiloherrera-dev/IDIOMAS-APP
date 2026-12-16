@@ -100,6 +100,11 @@ export interface WordGrammar {
 
 export interface LanguagePack {
   id: string;
+  /**
+   * idioma en preparación: no aparece en la app publicada. Se ve en desarrollo (`npm run dev`) o al
+   * compilar con VITE_BORRADORES=1, para revisarlo antes de abrirlo a los usuarios.
+   */
+  draft?: boolean;
   name: string;
   nativeName: string;
   /** glifo corto para la insignia del idioma ("Pt", "中") */

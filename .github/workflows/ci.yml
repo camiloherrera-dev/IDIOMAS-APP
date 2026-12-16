@@ -18,6 +18,7 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run validate-content
+      - run: python3 content-src/en/herramientas/test_generador.py
       - run: npm test
       - run: npm run build
       - run: npx playwright install --with-deps webkit chromium
