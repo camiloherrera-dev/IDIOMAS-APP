@@ -1236,3 +1236,644 @@ unlikely = poco probable #adj
   id: en-b1-0283
   def: probably not going to happen
   col: very unlikely
+
+== en-b1-internet | B1 | Internet y redes | Habla de redes sociales, seguridad y tecnología.
+
+-- en-b1-internet-l1 | Redes sociales
+follower = seguidor #s
+  id: en-b1-0284
+  def: a person who follows your account online
+  col: gain followers
+hashtag = etiqueta (#) #s
+  id: en-b1-0285
+  def: a word with the # sign that groups posts on a topic
+  col: use a hashtag
+influencer = influenciador #s
+  id: en-b1-0286
+  ipa: ˈɪnfluənsər
+  def: a person with many followers who can change what people buy
+  col: a famous influencer
+profile = perfil #s
+  id: en-b1-0287
+  def: the page with a person's information on a site
+  col: update your profile
+comment = comentario, comentar #s
+  id: en-b1-0288
+  def: something that you write or say about a post
+  col: leave a comment
+feed = muro, flujo de publicaciones #s
+  id: en-b1-0289
+  def: the list of new posts that you see on a site
+  col: scroll through your feed
+viral = viral #adj
+  id: en-b1-0290
+  def: shared by very many people in a short time
+  col: go viral
+privacy = privacidad #s
+  id: en-b1-0291
+  def: your right to keep personal things secret
+  col: protect your privacy
+  inc: sí
+
+-- en-b1-internet-l2 | Seguridad en línea
+hacker = pirata informático #s
+  id: en-b1-0292
+  def: a person who enters other people's computers without permission
+  col: a hacker attack
+virus = virus #s
+  id: en-b1-0293
+  def: a bad program that harms a computer
+  col: catch a virus
+spam = correo basura #s
+  id: en-b1-0294
+  def: emails that nobody wants
+  col: a spam folder
+  inc: sí
+secure = seguro, protegido #adj
+  id: en-b1-0295
+  def: safe from danger or from attacks
+  col: a secure website
+account = cuenta #s
+  id: en-b1-0296
+  def: your own page or place on a website with a name and a password
+  col: create an account
+username = nombre de usuario #s
+  id: en-b1-0297
+  def: the name that you use to log in
+  col: choose a username
+protect = proteger #v
+  id: en-b1-0298
+  def: to keep someone or something safe
+  col: protect your data
+data = datos #s
+  id: en-b1-0299
+  def: facts and information stored on a computer
+  col: personal data
+  inc: sí
+
+-- en-b1-internet-l3 | Aparatos y programas
+tablet = tableta #s
+  id: en-b1-0300
+  def: a flat computer with a touch screen
+  col: read on a tablet
+smartphone = teléfono inteligente #s
+  id: en-b1-0301
+  def: a mobile phone that works like a small computer
+  col: a new smartphone
+cable = cable #s
+  id: en-b1-0302
+  def: a wire that connects a machine to power or to another machine
+  col: a USB cable
+storage = almacenamiento #s
+  id: en-b1-0303
+  def: space where you keep files
+  col: cloud storage
+  inc: sí
+wireless = inalámbrico #adj
+  id: en-b1-0304
+  def: working without wires
+  col: wireless headphones
+software = programa, software #s
+  id: en-b1-0305
+  def: programs that tell a computer what to do
+  col: install software
+  inc: sí
+webcam = cámara web #s
+  id: en-b1-0306
+  ipa: ˈwɛbˌkæm
+  def: a small camera on a computer for video calls
+  col: turn on your webcam
+signal = señal #s
+  id: en-b1-0307
+  def: a wave that carries sound or information
+  col: a weak signal
+
+-- en-b1-internet-l4 | Vida en línea
+browser = navegador #s
+  id: en-b1-0308
+  def: a program that you use to look at web pages
+  col: open a browser
+video call = videollamada #s
+  id: en-b1-0309
+  def: a call where you can see the other person
+  col: have a video call
+tab = pestaña #s
+  id: en-b1-0310
+  def: a part of a browser window for one web page
+  col: open a new tab
+bookmark = marcador, guardar enlace #s
+  id: en-b1-0311
+  def: a saved link to a web page that you like
+  col: bookmark a page
+subscribe = suscribirse #v
+  id: en-b1-0312
+  def: to pay or sign up to receive something regularly
+  col: subscribe to a channel
+podcast = pódcast #s
+  id: en-b1-0313
+  def: a program that you can download and listen to
+  col: listen to a podcast
+blog = blog #s
+  id: en-b1-0314
+  def: a website where a person writes about their life or ideas
+  col: write a blog
+
+-- en-b1-internet-l5 | Se inventó, se produce
+invent = inventar #v
+  id: en-b1-0315
+  def: to make something new for the first time
+  col: invent a machine
+produce = producir #v
+  id: en-b1-0316
+  ipa: prəˈdus
+  def: to make something, especially in large amounts
+  col: produce electricity
+publish = publicar #v
+  id: en-b1-0317
+  def: to print or put a book or a text online for people to read
+  col: publish a book
+design = diseñar, diseño #v
+  id: en-b1-0318
+  def: to plan how something will look and work
+  col: design a website
+discover = descubrir #v
+  id: en-b1-0319
+  def: to find something for the first time
+  col: discover a new planet
+manufacture = fabricar #v
+  id: en-b1-0320
+  def: to make things in a factory
+  col: manufacture cars
+develop = desarrollar #v
+  id: en-b1-0321
+  def: to make something grow or become better
+  col: develop an app
+release = lanzar, publicar (un producto) #v
+  id: en-b1-0322
+  def: to make something available to the public
+  col: release a new phone
+
+-- en-b1-internet-l6 | Falsos amigos útiles
+actual = real, verdadero #adj
+  id: en-b1-0323
+  ff: sí
+  def: real, not imagined or planned
+  col: the actual price
+  n: Actual no es «actual» (de ahora). Eso se dice current.
+eventually = al final, con el tiempo #adv
+  id: en-b1-0324
+  ff: sí
+  def: after a long time or a lot of effort
+  col: eventually, we found it
+  n: Eventually no es «eventualmente» (posiblemente).
+assist = ayudar #v
+  id: en-b1-0325
+  ff: sí
+  def: to help someone do something
+  col: assist a customer
+  n: Assist no es «asistir» a un lugar. Eso se dice attend.
+argument = discusión, pelea #s
+  id: en-b1-0326
+  ff: sí
+  def: an angry talk between people who disagree
+  col: have an argument
+  n: Argument también es «argumento» (razón), pero lo más común es «pelea».
+discussion = conversación, debate #s
+  id: en-b1-0327
+  ff: sí
+  def: a talk where people share ideas about a topic
+  col: have a discussion
+  n: Discussion no es una pelea. Una pelea es argument.
+fabric = tela #s
+  id: en-b1-0328
+  ff: sí
+  def: cloth that is used to make clothes
+  col: soft fabric
+  n: Fabric no es «fábrica». Fábrica se dice factory.
+lecture = conferencia, clase magistral #s
+  id: en-b1-0329
+  ff: sí
+  def: a long talk at a university about a topic
+  col: attend a lecture
+  n: Lecture no es «lectura». Lectura se dice reading.
+sympathetic = comprensivo #adj
+  id: en-b1-0330
+  ff: sí
+  def: showing that you understand other people's feelings
+  col: a sympathetic friend
+  n: Sympathetic no es «simpático». Simpático se dice nice o friendly.
+
+== en-b1-ambiente | B1 | Medio ambiente | Habla de los problemas del planeta y de lo que podemos hacer.
+
+-- en-b1-ambiente-l1 | Los problemas
+pollution = contaminación #s
+  id: en-b1-0331
+  def: dirty air, water or land caused by people
+  col: air pollution
+  inc: sí
+climate = clima #s
+  id: en-b1-0332
+  def: the usual weather of a place over many years
+  col: a warm climate
+global warming = calentamiento global #s
+  id: en-b1-0333
+  def: the rise of the temperature of the Earth
+  col: fight global warming
+drought = sequía #s
+  id: en-b1-0334
+  def: a long time with no rain
+  col: a severe drought
+deforestation = deforestación #s
+  id: en-b1-0335
+  def: the cutting down of many trees
+  col: stop deforestation
+  inc: sí
+landfill = vertedero #s
+  id: en-b1-0336
+  def: a place where garbage is buried
+  col: end up in a landfill
+extinction = extinción #s
+  id: en-b1-0337
+  def: the death of all members of a type of animal
+  col: a danger of extinction
+  inc: sí
+garbage = basura #s
+  id: en-b1-0338
+  def: things that you throw away
+  col: take out the garbage
+  inc: sí
+
+-- en-b1-ambiente-l2 | Las soluciones
+recycle = reciclar #v
+  id: en-b1-0339
+  def: to use materials again to make new things
+  col: recycle paper
+reuse = reutilizar #v
+  id: en-b1-0340
+  def: to use something again
+  col: reuse a bag
+solar = solar #adj
+  id: en-b1-0341
+  def: using the energy of the sun
+  col: solar panels
+renewable = renovable #adj
+  id: en-b1-0342
+  def: able to be used again and again, like wind or sun
+  col: renewable energy
+electricity = electricidad #s
+  id: en-b1-0343
+  def: the power that makes machines work
+  col: save electricity
+  inc: sí
+fuel = combustible #s
+  id: en-b1-0344
+  def: something that is burned to make power
+  col: run out of fuel
+  inc: sí
+energy = energía #s
+  id: en-b1-0345
+  def: power that makes things work
+  col: save energy
+  inc: sí
+carbon = carbono #s
+  id: en-b1-0346
+  def: a chemical that is in coal and in the gas from cars
+  col: carbon dioxide
+  inc: sí
+
+-- en-b1-ambiente-l3 | Animales y hábitats
+species = especie #s
+  id: en-b1-0347
+  def: a type of animal or plant
+  col: a rare species
+  inc: sí
+endangered = en peligro de extinción #adj
+  id: en-b1-0348
+  def: at risk of disappearing from the Earth
+  col: an endangered animal
+habitat = hábitat #s
+  id: en-b1-0349
+  def: the natural home of an animal or a plant
+  col: lose their habitat
+wildlife = fauna y flora silvestre #s
+  id: en-b1-0350
+  def: animals and plants that live in nature
+  col: protect wildlife
+  inc: sí
+rainforest = selva tropical #s
+  id: en-b1-0351
+  def: a thick forest in a hot place with a lot of rain
+  col: the Amazon rainforest
+ocean = océano #s
+  id: en-b1-0352
+  def: the very big area of salt water on Earth
+  col: the Pacific Ocean
+coast = costa #s
+  id: en-b1-0353
+  def: the land next to the sea
+  col: along the coast
+environment = medio ambiente #s
+  id: en-b1-0354
+  def: the air, water and land where people and animals live
+  col: protect the environment
+
+-- en-b1-ambiente-l4 | En casa
+plastic = plástico #s
+  id: en-b1-0355
+  def: a light material for bags and bottles
+  col: plastic bags
+  inc: sí
+compost = abono orgánico, compost #s
+  id: en-b1-0356
+  def: old food and leaves that become good soil
+  col: make compost
+  inc: sí
+reusable = reutilizable #adj
+  id: en-b1-0357
+  def: able to be used many times
+  col: a reusable bottle
+bulb = bombillo #s
+  id: en-b1-0358
+  def: the glass part of a lamp that makes light
+  col: change a bulb
+packaging = empaque #s
+  id: en-b1-0359
+  def: the paper or plastic around a product
+  col: too much packaging
+  inc: sí
+disposable = desechable #adj
+  id: en-b1-0360
+  def: made to be thrown away after one use
+  col: disposable cups
+bin = caneca #s
+  id: en-b1-0361
+  def: a container for garbage
+  col: put it in the bin
+switch off = apagar #v
+  id: en-b1-0362
+  def: to turn off a machine or a light
+  col: switch off the lights
+
+-- en-b1-ambiente-l5 | Predecir el futuro
+likely = probable #adj
+  id: en-b1-0363
+  def: probably going to happen
+  col: very likely
+certain = seguro, cierto #adj
+  id: en-b1-0364
+  def: completely sure
+  col: be certain about something
+doubt = duda, dudar #s
+  id: en-b1-0365
+  def: a feeling that you are not sure
+  col: no doubt
+predict = predecir #v
+  id: en-b1-0366
+  def: to say what will happen in the future
+  col: predict the weather
+prediction = predicción #s
+  id: en-b1-0367
+  def: a statement about what will happen
+  col: make a prediction
+guess = adivinar, suposición #v
+  id: en-b1-0368
+  def: to give an answer without knowing it is right
+  col: take a guess
+bet = apostar, estar seguro #v
+  id: en-b1-0369
+  def: to be sure that something will happen
+  col: I bet it will rain
+risk = riesgo #s
+  id: en-b1-0370
+  def: the chance that something bad will happen
+  col: take a risk
+
+-- en-b1-ambiente-l6 | Pasar a la acción
+protest = protesta, protestar #s
+  id: en-b1-0371
+  def: a public meeting to show that you do not agree
+  col: join a protest
+campaign = campaña #s
+  id: en-b1-0372
+  def: a plan of activities to get a result
+  col: start a campaign
+volunteer = voluntario, ser voluntario #s
+  id: en-b1-0373
+  def: a person who works without pay to help others
+  col: work as a volunteer
+donate = donar #v
+  id: en-b1-0374
+  def: to give money or things to help
+  col: donate to a charity
+organization = organización #s
+  id: en-b1-0375
+  def: a group of people who work together for a goal
+  col: a non-profit organization
+petition = petición, firmas #s
+  id: en-b1-0376
+  def: a paper that many people sign to ask for a change
+  col: sign a petition
+activist = activista #s
+  id: en-b1-0377
+  def: a person who works to change society
+  col: an environmental activist
+government = gobierno #s
+  id: en-b1-0378
+  def: the people who control a country
+  col: the local government
+
+== en-b1-comunidad | B1 | Ciudad y comunidad | Describe tu barrio, tus vecinos y cómo ayudar.
+
+-- en-b1-comunidad-l1 | Barrios y autoridades
+suburb = barrio periférico, afueras #s
+  id: en-b1-0379
+  def: an area of houses away from the center of a city
+  col: live in the suburbs
+resident = residente #s
+  id: en-b1-0380
+  def: a person who lives in a place
+  col: a local resident
+community = comunidad #s
+  id: en-b1-0381
+  def: the people who live in one area
+  col: a close community
+council = concejo #s
+  id: en-b1-0382
+  def: a group of people who govern a town
+  col: the city council
+mayor = alcalde #s
+  id: en-b1-0383
+  def: the head of a city's government
+  col: elect a mayor
+district = distrito, zona #s
+  id: en-b1-0384
+  def: a part of a city or a country
+  col: a business district
+population = población #s
+  id: en-b1-0385
+  def: the number of people who live in a place
+  col: a large population
+  inc: sí
+citizen = ciudadano #s
+  id: en-b1-0386
+  def: a person who belongs to a country or a city
+  col: a good citizen
+
+-- en-b1-comunidad-l2 | Lugares de la ciudad
+bakery = panadería #s
+  id: en-b1-0387
+  def: a shop that makes and sells bread
+  col: a local bakery
+supermarket = supermercado #s
+  id: en-b1-0388
+  def: a big store that sells food and other things
+  col: shop at the supermarket
+cinema = cine #s
+  id: en-b1-0389
+  def: a place where you watch films
+  col: go to the cinema
+stadium = estadio #s
+  id: en-b1-0390
+  def: a big place for sports games
+  col: a football stadium
+town hall = alcaldía, ayuntamiento #s
+  id: en-b1-0391
+  def: the building of the local government
+  col: meet at the town hall
+museum = museo #s
+  id: en-b1-0392
+  def: a place that shows old or important things
+  col: visit a museum
+
+-- en-b1-comunidad-l3 | Moverse por la ciudad
+pedestrian = peatón #s
+  id: en-b1-0393
+  def: a person who walks in the street
+  col: a pedestrian crossing
+bike lane = ciclovía #s
+  id: en-b1-0394
+  def: a part of the road for bicycles
+  col: ride in the bike lane
+roundabout = glorieta #s
+  id: en-b1-0395
+  def: a circle where roads meet and cars go around
+  col: turn at the roundabout
+junction = cruce, intersección #s
+  id: en-b1-0396
+  def: a place where two roads meet
+  col: a busy junction
+commuter = persona que viaja al trabajo #s
+  id: en-b1-0397
+  def: a person who travels to work every day
+  col: commuters on the train
+timetable = horario (de transporte) #s
+  id: en-b1-0398
+  def: a list of times when buses or trains leave
+  col: check the timetable
+rush hour = hora pico #s
+  id: en-b1-0399
+  def: the time when many people go to or from work
+  col: in the rush hour
+congestion = congestión #s
+  id: en-b1-0400
+  def: too many cars on a road
+  col: traffic congestion
+  inc: sí
+
+-- en-b1-comunidad-l4 | Vecinos y vivienda
+tenant = inquilino #s
+  id: en-b1-0401
+  def: a person who pays rent to live in a place
+  col: a new tenant
+balcony = balcón #s
+  id: en-b1-0402
+  def: a small place outside a window of a building
+  col: sit on the balcony
+garage = garaje #s
+  id: en-b1-0403
+  def: a building or room for a car
+  col: park in the garage
+fence = cerca #s
+  id: en-b1-0404
+  def: a wall made of wood or wire around a garden
+  col: paint the fence
+backyard = patio trasero #s
+  id: en-b1-0405
+  def: the garden behind a house
+  col: play in the backyard
+doorbell = timbre #s
+  id: en-b1-0406
+  def: a button that you press to make a sound at a door
+  col: ring the doorbell
+parcel = paquete #s
+  id: en-b1-0407
+  def: something wrapped in paper to be sent by mail
+  col: receive a parcel
+shared = compartido #adj
+  id: en-b1-0408
+  def: used by two or more people
+  col: a shared kitchen
+
+-- en-b1-comunidad-l5 | Describir con quién, qué y dónde
+whose = de quién, cuyo #pron
+  id: en-b1-0409
+  def: used to show who owns something
+  col: a man whose dog is lost
+whom = a quien #pron
+  id: en-b1-0410
+  def: used instead of who after a preposition
+  col: the people with whom I work
+the person who = la persona que #expr
+  id: en-b1-0411
+  def: used to describe a person
+  col: the person who called you
+the place where = el lugar donde #expr
+  id: en-b1-0412
+  def: used to describe a place
+  col: the place where I was born
+the day when = el día en que #expr
+  id: en-b1-0413
+  def: used to describe a time
+  col: the day when we met
+the reason why = la razón por la que #expr
+  id: en-b1-0414
+  def: used to talk about a cause
+  col: the reason why I called
+the thing that = lo que, la cosa que #expr
+  id: en-b1-0415
+  def: used to describe an object or idea
+  col: the thing that I like most
+
+-- en-b1-comunidad-l6 | Ayudar al barrio
+charity = organización benéfica #s
+  id: en-b1-0416
+  def: an organization that gives help to people who need it
+  col: give to charity
+fundraiser = evento para recaudar fondos #s
+  id: en-b1-0417
+  def: an event to get money for a good cause
+  col: organize a fundraiser
+shelter = refugio #s
+  id: en-b1-0418
+  def: a place where people or animals can stay safe
+  col: an animal shelter
+homeless = sin hogar #adj
+  id: en-b1-0419
+  def: having no place to live
+  col: homeless people
+donor = donante #s
+  id: en-b1-0420
+  def: a person who gives money or something else
+  col: a blood donor
+event = evento #s
+  id: en-b1-0421
+  def: something that happens, especially an important thing
+  col: a community event
+organize = organizar #v
+  id: en-b1-0422
+  def: to plan and arrange something
+  col: organize a party
+attend = asistir a #v
+  id: en-b1-0423
+  def: to go to an event or a place
+  col: attend a meeting
