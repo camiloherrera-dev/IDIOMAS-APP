@@ -616,3 +616,623 @@ hairdresser = peluquero, peluquera #s
   id: en-b1-0140
   def: a person who cuts and arranges hair
   col: go to the hairdresser
+
+== en-b1-dinero | B1 | Dinero y consumo | Habla de ahorro, deudas, compras y publicidad.
+
+-- en-b1-dinero-l1 | Ahorrar y prestar
+savings = ahorros #s
+  id: en-b1-0141
+  def: money that you keep and do not spend
+  col: put money in your savings
+loan = préstamo #s
+  id: en-b1-0142
+  def: money that a bank gives you and you must pay back
+  col: take out a loan
+debt = deuda #s
+  id: en-b1-0143
+  def: money that you owe to someone
+  col: be in debt
+interest = interés (del dinero) #s
+  id: en-b1-0144
+  def: extra money that you pay for a loan or get for savings
+  col: a high interest rate
+budget = presupuesto #s
+  id: en-b1-0145
+  def: a plan for how much money you will spend
+  col: a tight budget
+deposit = depositar, depósito #v
+  id: en-b1-0146
+  def: to put money into a bank
+  col: deposit money
+withdraw = retirar (dinero) #v
+  id: en-b1-0147
+  def: to take money out of a bank
+  col: withdraw cash
+owe = deber (dinero) #v
+  id: en-b1-0148
+  def: to have to pay money to someone
+  col: owe someone money
+
+-- en-b1-dinero-l2 | Comprar y devolver
+refund = reembolso, reembolsar #s
+  id: en-b1-0149
+  def: money that a store gives back to you
+  col: ask for a refund
+bargain = ganga #s
+  id: en-b1-0150
+  def: something that costs less than usual
+  col: a real bargain
+exchange = cambiar, cambio #v
+  id: en-b1-0151
+  def: to give back something and get another one
+  col: exchange a shirt
+complaint = queja, reclamo #s
+  id: en-b1-0152
+  def: a statement that says you are not happy
+  col: make a complaint
+voucher = bono, vale #s
+  id: en-b1-0153
+  def: a paper that you can use instead of money
+  col: a gift voucher
+coupon = cupón #s
+  id: en-b1-0154
+  def: a small paper that gives you a lower price
+  col: use a coupon
+deal = trato, oferta #s
+  id: en-b1-0155
+  def: an agreement, or a good price
+  col: a great deal
+second-hand = de segunda mano #adj
+  id: en-b1-0156
+  ipa: ˌsɛkəndˈhænd
+  def: not new, used before by someone else
+  col: second-hand clothes
+
+-- en-b1-dinero-l3 | Gastos e ingresos
+purchase = compra, comprar #s
+  id: en-b1-0157
+  def: something that you buy
+  col: make a purchase
+expense = gasto #s
+  id: en-b1-0158
+  def: money that you spend on something
+  col: a big expense
+tax = impuesto #s
+  id: en-b1-0159
+  def: money that people pay to the government
+  col: pay taxes
+salary = salario #s
+  id: en-b1-0160
+  def: money that you get every month for your job
+  col: a monthly salary
+income = ingresos #s
+  id: en-b1-0161
+  def: money that you receive from work or other sources
+  col: a low income
+fee = tarifa, cuota #s
+  id: en-b1-0162
+  def: money that you pay for a service
+  col: a small fee
+charge = cobrar, cargo #v
+  id: en-b1-0163
+  def: to ask someone to pay a price
+  col: charge a fee
+profit = ganancia #s
+  id: en-b1-0164
+  def: money that you make after paying all costs
+  col: make a profit
+
+-- en-b1-dinero-l4 | Describir precios
+overpriced = demasiado caro #adj
+  id: en-b1-0165
+  def: costing more than it is worth
+  col: an overpriced meal
+affordable = asequible #adj
+  id: en-b1-0166
+  def: not expensive, easy to pay for
+  col: affordable prices
+reasonable = razonable (precio) #adj
+  id: en-b1-0167
+  def: fair, not too high
+  col: a reasonable price
+luxury = lujo #s
+  id: en-b1-0168
+  def: something very nice and expensive that you do not need
+  col: a luxury hotel
+valuable = valioso #adj
+  id: en-b1-0169
+  def: worth a lot of money
+  col: a valuable ring
+wealthy = rico, adinerado #adj
+  id: en-b1-0170
+  def: having a lot of money
+  col: a wealthy family
+poor = pobre #adj
+  id: en-b1-0171
+  def: having very little money
+  col: a poor country
+broke = sin dinero, quebrado #adj
+  id: en-b1-0172
+  def: having no money at all
+  col: be completely broke
+
+-- en-b1-dinero-l5 | Demasiado, suficiente y varios
+enough = suficiente, bastante #adj
+  id: en-b1-0173
+  def: as much as you need
+  col: enough money
+several = varios #adj
+  id: en-b1-0174
+  def: more than two but not many
+  col: several times
+hardly = casi no #adv
+  id: en-b1-0175
+  def: almost not at all
+  col: hardly ever
+barely = apenas #adv
+  id: en-b1-0176
+  def: only just
+  col: barely enough
+neither = ninguno de los dos #pron
+  id: en-b1-0177
+  def: not one and not the other
+  col: neither of us
+either = cualquiera de los dos, tampoco #pron
+  id: en-b1-0178
+  def: one or the other of two
+  col: either of them
+enormous = enorme #adj
+  id: en-b1-0179
+  def: very, very big
+  col: an enormous bill
+
+-- en-b1-dinero-l6 | Publicidad y consumo
+advertisement = anuncio #s
+  id: en-b1-0180
+  def: a picture or film that tries to make you buy something
+  col: a TV advertisement
+consumer = consumidor #s
+  id: en-b1-0181
+  def: a person who buys things and uses services
+  col: consumer rights
+label = etiqueta #s
+  id: en-b1-0182
+  def: a small paper on a product with information
+  col: read the label
+trend = tendencia #s
+  id: en-b1-0183
+  def: a way that people are acting or buying now
+  col: follow a trend
+fashion = moda #s
+  id: en-b1-0184
+  def: a popular style of clothes at a time
+  col: out of fashion
+impulse = impulso #s
+  id: en-b1-0185
+  def: a sudden wish to do something
+  col: an impulse buy
+loyal = leal, fiel #adj
+  id: en-b1-0186
+  def: always supporting a person or a company
+  col: a loyal customer
+sample = muestra #s
+  id: en-b1-0187
+  def: a small amount of a product to try for free
+  col: a free sample
+
+== en-b1-imprevistos | B1 | Viajes con imprevistos | Cuenta qué pasó cuando algo salió mal en un viaje.
+
+-- en-b1-imprevistos-l1 | Cuando algo sale mal
+cancel = cancelar #v
+  id: en-b1-0188
+  def: to say that something will not happen
+  col: cancel a flight
+strike = huelga #s
+  id: en-b1-0189
+  def: a time when workers stop working to ask for something
+  col: a bus strike
+breakdown = daño (de un vehículo) #s
+  id: en-b1-0190
+  def: a time when a machine or car stops working
+  col: a car breakdown
+accident = accidente #s
+  id: en-b1-0191
+  def: a bad event that nobody wanted
+  col: a car accident
+emergency = emergencia #s
+  id: en-b1-0192
+  def: a sudden and dangerous situation
+  col: in an emergency
+ruin = arruinar #v
+  id: en-b1-0193
+  def: to spoil something completely
+  col: ruin a trip
+reschedule = reprogramar #v
+  id: en-b1-0194
+  def: to change the time of something
+  col: reschedule a flight
+compensation = compensación #s
+  id: en-b1-0195
+  def: money given to someone for a problem
+  col: ask for compensation
+
+-- en-b1-imprevistos-l2 | Hospedaje
+reservation = reserva #s
+  id: en-b1-0196
+  def: an arrangement to keep a room or a table for you
+  col: make a reservation
+hostel = hostal (económico) #s
+  id: en-b1-0197
+  def: a cheap place to sleep, often with shared rooms
+  col: stay in a hostel
+available = disponible #adj
+  id: en-b1-0198
+  def: free to use or to buy
+  col: a room is available
+apologize = disculparse #v
+  id: en-b1-0199
+  def: to say that you are sorry
+  col: apologize for the delay
+upgrade = mejora (de categoría) #s
+  id: en-b1-0200
+  def: a change to something better
+  col: a free upgrade
+included = incluido #adj
+  id: en-b1-0201
+  def: part of the price
+  col: breakfast is included
+shuttle = servicio de transporte (lanzadera) #s
+  id: en-b1-0202
+  def: a bus that goes between two places
+  col: an airport shuttle
+lobby = vestíbulo #s
+  id: en-b1-0203
+  def: the big room at the entrance of a hotel
+  col: wait in the lobby
+
+-- en-b1-imprevistos-l3 | En la carretera
+ferry = ferri, transbordador #s
+  id: en-b1-0204
+  def: a boat that carries people and cars
+  col: take a ferry
+highway = autopista #s
+  id: en-b1-0205
+  def: a wide road for fast cars
+  col: drive on the highway
+toll = peaje #s
+  id: en-b1-0206
+  def: money you pay to use a road
+  col: pay a toll
+detour = desvío #s
+  id: en-b1-0207
+  def: a longer way that you take because a road is closed
+  col: take a detour
+seatbelt = cinturón de seguridad #s
+  id: en-b1-0208
+  def: a belt that keeps you safe in a car
+  col: fasten your seatbelt
+tire = llanta #s
+  id: en-b1-0209
+  def: the rubber part around a wheel
+  col: a flat tire
+brake = freno, frenar #s
+  id: en-b1-0210
+  def: the part of a car that makes it stop
+  col: hit the brakes
+steering wheel = volante #s
+  id: en-b1-0211
+  def: the round thing that you turn to drive
+  col: hold the steering wheel
+
+-- en-b1-imprevistos-l4 | Seguridad y robos
+pickpocket = carterista #s
+  id: en-b1-0212
+  def: a thief who steals from people's pockets and bags
+  col: beware of pickpockets
+scam = estafa #s
+  id: en-b1-0213
+  def: a trick to get money from people
+  col: a travel scam
+insurance = seguro #s
+  id: en-b1-0214
+  def: money that a company pays if something bad happens
+  col: travel insurance
+  inc: sí
+embassy = embajada #s
+  id: en-b1-0215
+  def: the office of a country's representative in another country
+  col: go to the embassy
+theft = robo #s
+  id: en-b1-0216
+  def: the crime of stealing something
+  col: report a theft
+claim = reclamar, reclamo #v
+  id: en-b1-0217
+  def: to ask for something that you think is yours
+  col: claim on your insurance
+rob = robar (a una persona o lugar) #v
+  id: en-b1-0218
+  def: to take things from a person or a place by force
+  col: rob a bank
+witness = testigo #s
+  id: en-b1-0219
+  def: a person who sees something happen
+  col: a witness to the accident
+
+-- en-b1-imprevistos-l5 | Antes y después en el pasado
+by the time = para cuando #conj
+  id: en-b1-0220
+  def: at the moment when something happened
+  col: by the time we arrived
+the day before = el día anterior #expr
+  id: en-b1-0221
+  def: on the day that came just before
+  col: the day before the trip
+the previous day = el día previo #expr
+  id: en-b1-0222
+  def: the day before a time in the past
+  col: the previous day, it rained
+at that moment = en ese momento #expr
+  id: en-b1-0223
+  def: exactly then
+  col: at that moment, the phone rang
+in the meantime = mientras tanto #expr
+  id: en-b1-0224
+  def: during the time before something happens
+  col: in the meantime, wait here
+until then = hasta entonces #expr
+  id: en-b1-0225
+  def: up to that time
+  col: until then, I had never traveled
+by then = para entonces #expr
+  id: en-b1-0226
+  def: before or at that time
+  col: by then, it was too late
+that morning = esa mañana #expr
+  id: en-b1-0227
+  def: in the morning of a day in the past
+  col: that morning, I felt fine
+  
+-- en-b1-imprevistos-l6 | Reacciones
+regret = arrepentirse, arrepentimiento #v
+  id: en-b1-0228
+  def: to feel sorry about something that you did
+  col: regret a decision
+relieved = aliviado #adj
+  id: en-b1-0229
+  def: happy because a problem is over
+  col: feel relieved
+disappointed = decepcionado #adj
+  id: en-b1-0230
+  def: sad because something was not as good as you hoped
+  col: disappointed with the hotel
+furious = furioso #adj
+  id: en-b1-0231
+  def: extremely angry
+  col: furious about the delay
+miracle = milagro #s
+  id: en-b1-0232
+  def: something very lucky that seems impossible
+  col: a miracle
+luckily = por suerte #adv
+  id: en-b1-0233
+  def: because of good luck
+  col: luckily, nobody was hurt
+fortunately = afortunadamente #adv
+  id: en-b1-0234
+  def: by good luck, used when something good happens
+  col: fortunately, we had time
+otherwise = de lo contrario #adv
+  id: en-b1-0235
+  def: if not, or in a different way
+  col: hurry up, otherwise we will miss it
+
+== en-b1-habitos | B1 | Salud y hábitos | Habla de cómo cuidas tu cuerpo y qué harías en otra situación.
+
+-- en-b1-habitos-l1 | Hábitos sanos
+habit = hábito #s
+  id: en-b1-0236
+  def: something that you do often without thinking
+  col: a healthy habit
+diet = dieta #s
+  id: en-b1-0237
+  def: the food that you usually eat
+  col: a balanced diet
+balanced = equilibrado #adj
+  id: en-b1-0238
+  def: with the right amount of everything
+  col: a balanced meal
+nutrition = nutrición #s
+  id: en-b1-0239
+  def: the food that your body needs to grow and be healthy
+  col: good nutrition
+  inc: sí
+vitamin = vitamina #s
+  id: en-b1-0240
+  def: a thing in food that helps your body stay healthy
+  col: take vitamins
+organic = orgánico #adj
+  id: en-b1-0241
+  def: grown without chemicals
+  col: organic vegetables
+calorie = caloría #s
+  id: en-b1-0242
+  def: a unit that measures the energy in food
+  col: count calories
+portion = porción #s
+  id: en-b1-0243
+  def: an amount of food for one person
+  col: a small portion
+
+-- en-b1-habitos-l2 | Estrés y descanso
+stress = estrés #s
+  id: en-b1-0244
+  def: a feeling of worry that makes you tense
+  col: under stress
+  inc: sí
+relax = relajarse #v
+  id: en-b1-0245
+  def: to rest and feel calm
+  col: relax at home
+insomnia = insomnio #s
+  id: en-b1-0246
+  def: a problem of not being able to sleep
+  col: suffer from insomnia
+  inc: sí
+exhausted = agotado #adj
+  id: en-b1-0247
+  def: extremely tired
+  col: feel exhausted
+overwork = trabajar demasiado #v
+  id: en-b1-0248
+  def: to work too much
+  col: overwork yourself
+burnout = agotamiento laboral #s
+  id: en-b1-0249
+  def: being very tired from working too hard
+  col: a risk of burnout
+meditate = meditar #v
+  id: en-b1-0250
+  def: to sit quietly and clear your mind
+  col: meditate every morning
+mood = estado de ánimo #s
+  id: en-b1-0251
+  def: the way you feel at a certain time
+  col: be in a good mood
+
+-- en-b1-habitos-l3 | En el consultorio
+symptom = síntoma #s
+  id: en-b1-0252
+  def: a sign that you are sick
+  col: a common symptom
+diagnosis = diagnóstico #s
+  id: en-b1-0253
+  def: the doctor's opinion about what illness you have
+  col: get a diagnosis
+treatment = tratamiento #s
+  id: en-b1-0254
+  def: medical care for an illness
+  col: a course of treatment
+recover = recuperarse #v
+  id: en-b1-0255
+  def: to become well again after being sick
+  col: recover from the flu
+allergic = alérgico #adj
+  id: en-b1-0256
+  def: getting sick from a certain food or thing
+  col: allergic to nuts
+vaccine = vacuna #s
+  id: en-b1-0257
+  def: a medicine that protects you from a disease
+  col: get a vaccine
+surgery = cirugía #s
+  id: en-b1-0258
+  def: medical treatment where doctors cut the body
+  col: have surgery
+  inc: sí
+check-up = chequeo médico #s
+  id: en-b1-0259
+  def: a visit to the doctor to check that you are healthy
+  col: have a check-up
+
+-- en-b1-habitos-l4 | En el hospital
+ward = sala (de un hospital) #s
+  id: en-b1-0260
+  def: a big room in a hospital with beds
+  col: a children's ward
+emergency room = sala de urgencias #s
+  id: en-b1-0261
+  def: the part of a hospital for sudden, serious problems
+  col: go to the emergency room
+ambulance = ambulancia #s
+  id: en-b1-0262
+  def: a vehicle that takes sick people to a hospital
+  col: call an ambulance
+stretcher = camilla #s
+  id: en-b1-0263
+  def: a bed for carrying a person who cannot walk
+  col: carry on a stretcher
+patient = paciente #s
+  id: en-b1-0264
+  def: a person who gets medical care
+  col: a hospital patient
+wheelchair = silla de ruedas #s
+  id: en-b1-0265
+  def: a chair with wheels for people who cannot walk
+  col: use a wheelchair
+crutches = muletas #s
+  id: en-b1-0266
+  def: sticks that help you walk with a hurt leg
+  col: walk on crutches
+stitches = puntos (de sutura) #s
+  id: en-b1-0267
+  def: small threads that close a cut in the skin
+  col: get stitches
+
+-- en-b1-habitos-l5 | Cambiar de hábitos
+cut down = reducir #v
+  id: en-b1-0268
+  def: to reduce the amount of something
+  col: cut down on sugar
+take up = empezar (una actividad) #v
+  id: en-b1-0269
+  def: to start doing a new hobby or sport
+  col: take up yoga
+work out = hacer ejercicio #v
+  id: en-b1-0270
+  def: to exercise to stay fit
+  col: work out at the gym
+stick to = mantenerse en, ceñirse a #v
+  id: en-b1-0271
+  def: to continue with a plan and not change it
+  col: stick to a diet
+eat out = comer fuera #v
+  id: en-b1-0272
+  def: to eat in a restaurant
+  col: eat out on Fridays
+set a goal = ponerse una meta #expr
+  id: en-b1-0273
+  def: to decide what you want to achieve
+  col: set a goal for the year
+cut out = eliminar (algo de la dieta) #v
+  id: en-b1-0274
+  def: to stop eating or doing something
+  col: cut out sugar
+keep up = mantener (el ritmo) #v
+  id: en-b1-0275
+  def: to continue doing something at the same level
+  col: keep up the good work
+
+-- en-b1-habitos-l6 | Imaginar situaciones
+imagine = imaginar #v
+  id: en-b1-0276
+  def: to make a picture of something in your mind
+  col: imagine a different life
+suppose = suponer #v
+  id: en-b1-0277
+  def: to think that something is probably true
+  col: suppose you win
+opportunity = oportunidad #s
+  id: en-b1-0278
+  def: a chance to do something good
+  col: a great opportunity
+in your shoes = en tu lugar #expr
+  id: en-b1-0279
+  def: in your situation
+  col: if I were in your shoes
+would rather = preferiría #expr
+  id: en-b1-0280
+  def: used to say what you prefer
+  col: I would rather stay
+tempting = tentador #adj
+  id: en-b1-0281
+  def: making you want to do something
+  col: a tempting offer
+fantasy = fantasía #s
+  id: en-b1-0282
+  def: something that you imagine, not real
+  col: a fantasy world
+unlikely = poco probable #adj
+  id: en-b1-0283
+  def: probably not going to happen
+  col: very unlikely
