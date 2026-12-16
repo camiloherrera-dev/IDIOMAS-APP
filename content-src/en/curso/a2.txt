@@ -1090,3 +1090,180 @@ add = agregar, añadir #v
   id: en-a2-0441
 as soon as = en cuanto, tan pronto como #expr
   id: en-a2-0442
+
+== en-a2-cocinar | A2 | Cocinar | Sigue y da una receta, con cantidades y pasos.
+
+-- en-a2-cocinar-l1 | En la cocina
+pot = olla #s
+  id: en-a2-0443
+pan = sartén #s
+  id: en-a2-0444
+oven mitt = guante de cocina #s
+  id: en-a2-0445
+cutting board = tabla de picar #s
+  id: en-a2-0446
+recipe = receta #s
+  id: en-a2-0447
+ingredient = ingrediente #s
+  id: en-a2-0448
+  ipa: ɪnˈɡridiənt
+  n: Se pronuncia «ingrídient», con acento en la segunda sílaba.
+
+-- en-a2-cocinar-l2 | Verbos de cocina
+chop = picar, cortar en trozos #v
+  id: en-a2-0449
+peel = pelar #v
+  id: en-a2-0450
+fry = freír #v
+  id: en-a2-0451
+bake = hornear #v
+  id: en-a2-0452
+roast = asar #v
+  id: en-a2-0453
+stir = revolver #v
+  id: en-a2-0454
+spread = untar, extender #v
+  id: en-a2-0455
+
+-- en-a2-cocinar-l3 | Ingredientes
+flour = harina #s
+  id: en-a2-0456
+  inc: sí
+  n: Suena igual que flower (flor).
+butter = mantequilla #s
+  id: en-a2-0457
+  inc: sí
+oil = aceite #s
+  id: en-a2-0458
+  inc: sí
+salt = sal #s
+  id: en-a2-0459
+  inc: sí
+pepper = pimienta, pimiento #s
+  id: en-a2-0460
+garlic = ajo #s
+  id: en-a2-0461
+  inc: sí
+carrot = zanahoria #s
+  id: en-a2-0462
+lettuce = lechuga #s
+  id: en-a2-0463
+
+-- en-a2-cocinar-l4 | Cantidades y medidas
+cup of = taza de #expr
+  id: en-a2-0464
+spoonful = cucharada #s
+  id: en-a2-0465
+pinch = pizca #s
+  id: en-a2-0466
+pound = libra (medida de peso) #s
+  id: en-a2-0467
+liter = litro #s
+  id: en-a2-0468
+gram = gramo #s
+  id: en-a2-0469
+
+-- en-a2-cocinar-l5 | Los pasos de una receta
+after that = después de eso #expr
+  id: en-a2-0470
+meanwhile = mientras tanto #adv
+  id: en-a2-0471
+ready to eat = listo para comer #expr
+  id: en-a2-0472
+cool down = enfriarse #v
+  id: en-a2-0473
+turn over = dar la vuelta #v
+  id: en-a2-0474
+set the table = poner la mesa #expr
+  id: en-a2-0475
+at the same time = al mismo tiempo #expr
+  id: en-a2-0476
+
+== en-a2-comunicar | A2 | Correos, mensajes y llamadas | Escribe un correo informal, contesta el teléfono y ofrece o pide ayuda.
+
+-- en-a2-comunicar-l1 | Escribir un correo informal
+dear = querido, estimado #adj
+  id: en-a2-0477
+regards = saludos #s
+  id: en-a2-0478
+best wishes = mis mejores deseos #expr
+  id: en-a2-0479
+subject line = asunto (de un correo) #s
+  id: en-a2-0480
+  ipa: ˈsʌbdʒɪkt laɪn
+attach = adjuntar #v
+  id: en-a2-0481
+attachment = archivo adjunto #s
+  id: en-a2-0482
+reply = responder #v
+  id: en-a2-0483
+forward = reenviar #v
+  id: en-a2-0484
+inbox = bandeja de entrada #s
+  id: en-a2-0485
+
+-- en-a2-comunicar-l2 | Contestar el teléfono
+hang up = colgar #v
+  id: en-a2-0486
+call back = devolver la llamada #v
+  id: en-a2-0487
+voicemail = buzón de voz #s
+  id: en-a2-0488
+  ipa: ˈvɔɪsˌmeɪl
+leave a message = dejar un mensaje #expr
+  id: en-a2-0489
+wrong number = número equivocado #expr
+  id: en-a2-0490
+break up = cortarse (la llamada o la señal) #v
+  id: en-a2-0491
+
+-- en-a2-comunicar-l3 | Pedir y ofrecer ayuda
+would you mind = ¿le importaría…? #expr
+  id: en-a2-0492
+shall I = ¿quiere que yo…? #expr
+  id: en-a2-0493
+lend a hand = echar una mano #expr
+  id: en-a2-0494
+favor = favor #s
+  id: en-a2-0495
+  n: En EE. UU. se escribe favor (en el Reino Unido, favour).
+no problem = no hay problema #expr
+  id: en-a2-0496
+my pleasure = con gusto, es un placer #expr
+  id: en-a2-0497
+anything else = ¿algo más? #expr
+  id: en-a2-0498
+
+-- en-a2-comunicar-l4 | Números y letras al teléfono
+area code = código de área #s
+  id: en-a2-0499
+digit = dígito #s
+  id: en-a2-0500
+repeat that = repetir eso #expr
+  id: en-a2-0501
+dot = punto (.) #s
+  id: en-a2-0502
+dash = guion #s
+  id: en-a2-0503
+slowly = despacio #adv
+  id: en-a2-0504
+capital letter = letra mayúscula #expr
+  id: en-a2-0505
+
+-- en-a2-comunicar-l5 | Mensajes cortos
+hi there = hola a todos #expr
+  id: en-a2-0506
+thanks a lot = muchas gracias #expr
+  id: en-a2-0507
+see you soon = nos vemos pronto #expr
+  id: en-a2-0508
+on my way = en camino #expr
+  id: en-a2-0509
+running late = llegando tarde #expr
+  id: en-a2-0510
+just now = ahora mismo, hace un momento #expr
+  id: en-a2-0511
+by the way = por cierto #expr
+  id: en-a2-0512
+talk later = hablamos luego #expr
+  id: en-a2-0513

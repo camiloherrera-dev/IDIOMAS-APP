@@ -85,9 +85,18 @@ describe('curso de inglés', () => {
     }
   });
 
-  it('A1 tiene sus 14 unidades y ninguna lección de vocabulario está vacía', () => {
-    const a1 = content.units.filter((u) => u.level === 'A1');
-    expect(a1).toHaveLength(14);
-    for (const u of a1) for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
+  it.each(['A1', 'A2'])('%s tiene sus 14 unidades y ninguna lección de vocabulario está vacía', (level) => {
+    const units = content.units.filter((u) => u.level === level);
+    expect(units).toHaveLength(14);
+    for (const u of units)
+      for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
+  });
+
+  it('A2: verbos frasales y falsos amigos quedan bien en la ficha', () => {
+    const find = (t: string) => content.vocab.find((x) => x.term === t);
+    expect(find('grow up')?.id).toMatch(/^en-a2-\d{4}$/);
+    expect(find('take off')?.level).toBe('A2');
+    expect(find('carpet')?.extra?.falseFriend).toBe(true);
+    expect(find('exit')?.extra?.falseFriend).toBe(true);
   });
 });
