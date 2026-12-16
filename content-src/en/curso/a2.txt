@@ -820,3 +820,273 @@ greet = saludar #v
   id: en-a2-0330
 guest = invitado, huésped #s
   id: en-a2-0331
+
+== en-a2-fiestas | A2 | Fiestas e invitaciones | Invita, acepta, rechaza y disfruta una fiesta.
+
+-- en-a2-fiestas-l1 | Preparar la fiesta
+host = anfitrión #s
+  id: en-a2-0332
+come over = venir a casa de alguien #v
+  id: en-a2-0333
+balloon = globo #s
+  id: en-a2-0334
+candle = vela #s
+  id: en-a2-0335
+wrap = envolver #v
+  id: en-a2-0336
+toast = brindis, tostada #s
+  id: en-a2-0337
+let = dejar, permitir #v
+  id: en-a2-0338
+  pat: + persona + verbo base
+  n: Let's es «let us»: Let's go! («¡vamos!»).
+
+-- en-a2-fiestas-l2 | Aceptar y rechazar
+sounds good = suena bien #expr
+  id: en-a2-0339
+would love to = me encantaría #expr
+  id: en-a2-0340
+I'm afraid = lo siento, me temo que #expr
+  id: en-a2-0341
+another time = otra vez, en otra ocasión #expr
+  id: en-a2-0342
+have plans = tener planes #expr
+  id: en-a2-0343
+count on = contar con #v
+  id: en-a2-0344
+pity = lástima #s
+  id: en-a2-0345
+
+-- en-a2-fiestas-l3 | Comida y bebida
+chips = papas fritas (de bolsa) #s
+  id: en-a2-0346
+popcorn = crispetas, palomitas #s
+  id: en-a2-0347
+  inc: sí
+dessert = postre #s
+  id: en-a2-0348
+  n: Dessert (postre, dos s) no es desert (desierto): suenan casi igual.
+beer = cerveza #s
+  id: en-a2-0349
+wine = vino #s
+  id: en-a2-0350
+pour = servir (un líquido) #v
+  id: en-a2-0351
+napkin = servilleta #s
+  id: en-a2-0352
+cheers = ¡salud! #interj
+  id: en-a2-0353
+
+-- en-a2-fiestas-l4 | Música y risas
+loud = fuerte, ruidoso (sonido) #adj
+  id: en-a2-0354
+band = banda, grupo musical #s
+  id: en-a2-0355
+stage = escenario #s
+  id: en-a2-0356
+cheer = vitorear, animar #v
+  id: en-a2-0357
+clap = aplaudir #v
+  id: en-a2-0358
+joke = chiste #s
+  id: en-a2-0359
+hug = abrazar, abrazo #v
+  id: en-a2-0360
+
+-- en-a2-fiestas-l5 | Después de la fiesta
+mess = desorden #s
+  id: en-a2-0361
+clean up = limpiar, recoger #v
+  id: en-a2-0362
+leftovers = sobras #s
+  id: en-a2-0363
+thank = agradecer #v
+  id: en-a2-0364
+sweep = barrer #v
+  id: en-a2-0365
+dish = plato (comida), loza #s
+  id: en-a2-0366
+throw away = botar a la basura #v
+  id: en-a2-0367
+tidy = ordenado #adj
+  id: en-a2-0368
+
+== en-a2-series | A2 | Series, películas y música | Cuenta una película, da tu opinión y habla de música.
+
+-- en-a2-series-l1 | Cine y televisión
+channel = canal #s
+  id: en-a2-0369
+character = personaje #s
+  id: en-a2-0370
+  n: Trampa de pronunciación: suena «kárecter».
+plot = trama #s
+  id: en-a2-0371
+scene = escena #s
+  id: en-a2-0372
+  ipa: sin
+ending = final #s
+  id: en-a2-0373
+cast = reparto #s
+  id: en-a2-0374
+stream = ver en línea (streaming) #v
+  id: en-a2-0375
+
+-- en-a2-series-l2 | Cómo te hace sentir
+scary = que da miedo #adj
+  id: en-a2-0376
+exciting = emocionante #adj
+  id: en-a2-0377
+bored = aburrido (que se aburre) #adj
+  id: en-a2-0378
+interested = interesado #adj
+  id: en-a2-0379
+interesting = interesante #adj
+  id: en-a2-0380
+surprised = sorprendido #adj
+  id: en-a2-0381
+confusing = confuso #adj
+  id: en-a2-0382
+tiring = agotador #adj
+  id: en-a2-0383
+
+-- en-a2-series-l3 | Música
+singer = cantante #s
+  id: en-a2-0384
+tune = melodía #s
+  id: en-a2-0385
+beat = ritmo, golpe #s
+  id: en-a2-0386
+drums = batería (instrumento) #s
+  id: en-a2-0387
+playlist = lista de reproducción #s
+  id: en-a2-0388
+hit = éxito (canción) #s
+  id: en-a2-0389
+fan = admirador, hincha #s
+  id: en-a2-0390
+
+-- en-a2-series-l4 | Contar una historia
+main = principal #adj
+  id: en-a2-0391
+villain = villano #s
+  id: en-a2-0392
+chase = perseguir #v
+  id: en-a2-0393
+hide = esconderse #v
+  id: en-a2-0394
+rescue = rescatar #v
+  id: en-a2-0395
+fight = pelear, luchar #v
+  id: en-a2-0396
+trap = atrapar, trampa #v
+  id: en-a2-0397
+
+-- en-a2-series-l5 | Dar tu opinión
+waste = desperdicio, perder (tiempo) #s
+  id: en-a2-0398
+hilarious = muy gracioso #adj
+  id: en-a2-0399
+brilliant = genial, brillante #adj
+  id: en-a2-0400
+dull = aburrido, sin gracia #adj
+  id: en-a2-0401
+rate = calificar #v
+  id: en-a2-0402
+star = estrella #s
+  id: en-a2-0403
+
+== en-a2-naturaleza | A2 | Naturaleza y animales | Habla de animales, paisajes y de lo que pasa si...
+
+-- en-a2-naturaleza-l1 | En la finca
+cow = vaca #s
+  id: en-a2-0404
+horse = caballo #s
+  id: en-a2-0405
+pig = cerdo #s
+  id: en-a2-0406
+sheep, sheep = oveja #s
+  id: en-a2-0407
+  n: Sheep no cambia en plural: one sheep, two sheep.
+rabbit = conejo #s
+  id: en-a2-0408
+mouse, mice = ratón #s
+  id: en-a2-0409
+snake = serpiente #s
+  id: en-a2-0410
+spider = araña #s
+  id: en-a2-0411
+
+-- en-a2-naturaleza-l2 | Animales salvajes
+monkey = mono #s
+  id: en-a2-0412
+bear = oso #s
+  id: en-a2-0413
+wolf, wolves = lobo #s
+  id: en-a2-0414
+whale = ballena #s
+  id: en-a2-0415
+shark = tiburón #s
+  id: en-a2-0416
+frog = rana #s
+  id: en-a2-0417
+turtle = tortuga #s
+  id: en-a2-0418
+eagle = águila #s
+  id: en-a2-0419
+
+-- en-a2-naturaleza-l3 | Plantas y paisajes
+tree = árbol #s
+  id: en-a2-0420
+flower = flor #s
+  id: en-a2-0421
+grass = pasto, césped #s
+  id: en-a2-0422
+  inc: sí
+leaf, leaves = hoja (de planta) #s
+  id: en-a2-0423
+seed = semilla #s
+  id: en-a2-0424
+field = campo (de cultivo, de juego) #s
+  id: en-a2-0425
+valley = valle #s
+  id: en-a2-0426
+rock = roca #s
+  id: en-a2-0427
+
+-- en-a2-naturaleza-l4 | Fenómenos y peligros
+earthquake = terremoto #s
+  id: en-a2-0428
+flood = inundación #s
+  id: en-a2-0429
+lightning = relámpago, rayo #s
+  id: en-a2-0430
+  inc: sí
+thunder = trueno #s
+  id: en-a2-0431
+  inc: sí
+wave = ola #s
+  id: en-a2-0432
+sand = arena #s
+  id: en-a2-0433
+  inc: sí
+damage = daño #s
+  id: en-a2-0434
+  inc: sí
+danger = peligro #s
+  id: en-a2-0435
+
+-- en-a2-naturaleza-l5 | Si pasa esto, pasa aquello
+melt = derretirse #v
+  id: en-a2-0436
+boil = hervir #v
+  id: en-a2-0437
+heat = calentar, calor #v
+  id: en-a2-0438
+float = flotar #v
+  id: en-a2-0439
+mix = mezclar #v
+  id: en-a2-0440
+add = agregar, añadir #v
+  id: en-a2-0441
+as soon as = en cuanto, tan pronto como #expr
+  id: en-a2-0442
