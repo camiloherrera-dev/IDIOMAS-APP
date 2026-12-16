@@ -1,0 +1,191 @@
+@@ NEW
+== en-a1-comida | A1 | Comida y restaurante | Pide comida y habla de lo que te gusta comer.
+
+-- en-a1-comida-l1 | Qué comemos
+bread = pan #s
+  inc: sí
+rice = arroz #s
+  inc: sí
+chicken = pollo #s
+  inc: sí
+meat = carne #s
+  inc: sí
+fish = pescado, pez #s
+  n: Como comida es incontable: I eat fish.
+egg = huevo #s
+cheese = queso #s
+  inc: sí
+soup = sopa #s
+
+-- en-a1-comida-l2 | Frutas y verduras
+apple = manzana #s
+orange = naranja #s
+  n: Orange también es el color naranja.
+potato = papa #s
+tomato = tomate #s
+  n: En Estados Unidos suena «tomeito».
+vegetable = verdura #s
+  n: Trampa de pronunciación: suena «vé-ye-ta-bol», con solo tres sílabas.
+bean = fríjol #s
+onion = cebolla #s
+corn = maíz #s
+  inc: sí
+
+-- en-a1-comida-l3 | Bebidas y dulces
+water = agua #s
+  inc: sí
+juice = jugo #s
+  inc: sí
+milk = leche #s
+  inc: sí
+sugar = azúcar #s
+  inc: sí
+cake = pastel, torta #s
+cookie = galleta #s
+ice cream = helado #s
+  inc: sí
+chocolate = chocolate #s
+  inc: sí
+  ipa: ˈtʃɔklət
+  n: Trampa de pronunciación: suena «chó-klet», con dos sílabas.
+
+-- en-a1-comida-l4 | En el restaurante
+see = ver #v
+menu = carta, menú #s
+  ipa: ˈmɛnju
+waiter = mesero #s
+order = pedir (comida) #v
+check = cuenta #s
+  n: En Estados Unidos la cuenta es the check; en inglés británico, the bill.
+tip = propina #s
+hungry = con hambre #adj
+thirsty = con sed #adj
+
+-- en-a1-comida-l5 | A la mesa
+like = querer (cortés), gustar #v
+  pat: + noun / + -ing
+  n: I'd like es una forma cortés de pedir; I want suena más directo.
+want = querer #v
+  pat: + noun / + to + inf.
+cup = taza #s
+bottle = botella #s
+plate = plato #s
+bowl = tazón, plato hondo #s
+fork = tenedor #s
+knife, knives = cuchillo #s
+  n: La k no se pronuncia: suena «naif».
+spoon = cuchara #s
+
+== en-a1-compras | A1 | Compras, ropa y colores | Compra ropa y pregunta precios.
+
+-- en-a1-compras-l1 | La ropa
+shirt = camisa #s
+pants = pantalón #s
+  n: Siempre va en plural: my pants are new. Es inglés de EE. UU.; en inglés británico, trousers.
+dress = vestido #s
+skirt = falda #s
+shoe = zapato #s
+jacket = chaqueta #s
+hat = sombrero, gorro #s
+sock = media, calcetín #s
+
+-- en-a1-compras-l2 | Los colores
+red = rojo #adj
+blue = azul #adj
+green = verde #adj
+yellow = amarillo #adj
+black = negro #adj
+white = blanco #adj
+brown = café, marrón #adj
+gray = gris #adj
+  uk: grey
+
+-- en-a1-compras-l3 | En la tienda
+store = tienda #s
+  n: En EE. UU. se dice store; shop es más británico.
+buy = comprar #v
+sell = vender #v
+price = precio #s
+dollar = dólar #s
+cheap = barato #adj
+  n: No significa «chapa» ni «feo»: es barato.
+expensive = caro #adj
+size = talla, tamaño #s
+money = plata, dinero #s
+  inc: sí
+
+-- en-a1-compras-l4 | Pagar y probarse
+pay = pagar #v
+  pat: + for
+cash = efectivo #s
+  inc: sí
+card = tarjeta #s
+change = cambio, vueltas #s
+  inc: sí
+sale = rebaja, oferta #s
+  n: On sale = en oferta.
+try on = probarse #v
+wear = llevar puesto, usar (ropa) #v
+give = dar #v
+
+-- en-a1-compras-l5 | Tallas y gustos
+large = grande (talla) #adj
+  ff: sí
+  n: No significa «largo». Largo es long.
+medium = mediano #adj
+tight = apretado, ajustado #adj
+loose = suelto, holgado #adj
+favorite = favorito #adj
+  uk: favourite
+same = mismo, igual #adj
+
+== en-a1-ciudad | A1 | La ciudad y las direcciones | Pregunta y da indicaciones para llegar.
+
+-- en-a1-ciudad-l1 | Lugares de la ciudad
+street = calle #s
+corner = esquina #s
+building = edificio #s
+church = iglesia #s
+library = biblioteca #s
+  ff: sí
+  n: No es «librería». La librería es bookstore.
+post office = oficina de correos #s
+market = mercado #s
+
+-- en-a1-ciudad-l2 | Indicaciones
+left = izquierda #adj
+straight = derecho, recto #adv
+turn = girar, doblar #v
+block = cuadra #s
+cross = cruzar #v
+stop = parar, detenerse #v
+follow = seguir #v
+traffic light = semáforo #s
+
+-- en-a1-ciudad-l3 | Distancia
+far = lejos #adv
+away = lejos, a distancia #adv
+mile = milla #s
+map = mapa #s
+address = dirección (de un lugar) #s
+  n: No significa «discurso»: es la dirección de una casa o de un correo.
+way = camino, manera #s
+lost = perdido #adj
+
+-- en-a1-ciudad-l4 | Pedir ayuda
+get = llegar, conseguir, obtener #v
+think = pensar, creer #v
+sure = seguro #adj
+maybe = tal vez #adv
+ahead = adelante #adv
+easy = fácil #adj
+hard = difícil, duro #adj
+
+-- en-a1-ciudad-l5 | Fuera de la ciudad
+beach = playa #s
+mountain = montaña #s
+river = río #s
+bridge = puente #s
+road = carretera, camino #s
+lake = lago #s
+sea = mar #s

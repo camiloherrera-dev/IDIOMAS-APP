@@ -651,3 +651,310 @@ need = necesitar #v
   id: en-a1-0263
 stand = estar de pie, pararse #v
   id: en-a1-0264
+
+== en-a1-comida | A1 | Comida y restaurante | Pide comida y habla de lo que te gusta comer.
+
+-- en-a1-comida-l1 | Qué comemos
+bread = pan #s
+  id: en-a1-0265
+  inc: sí
+rice = arroz #s
+  id: en-a1-0266
+  inc: sí
+chicken = pollo #s
+  id: en-a1-0267
+  inc: sí
+meat = carne #s
+  id: en-a1-0268
+  inc: sí
+fish = pescado, pez #s
+  id: en-a1-0269
+  n: Como comida es incontable: I eat fish.
+egg = huevo #s
+  id: en-a1-0270
+cheese = queso #s
+  id: en-a1-0271
+  inc: sí
+soup = sopa #s
+  id: en-a1-0272
+
+-- en-a1-comida-l2 | Frutas y verduras
+apple = manzana #s
+  id: en-a1-0273
+orange = naranja #s
+  id: en-a1-0274
+  n: Orange también es el color naranja.
+potato = papa #s
+  id: en-a1-0275
+tomato = tomate #s
+  id: en-a1-0276
+  n: En Estados Unidos suena «tomeito».
+vegetable = verdura #s
+  id: en-a1-0277
+  n: Trampa de pronunciación: suena «vé-ye-ta-bol», con solo tres sílabas.
+bean = fríjol #s
+  id: en-a1-0278
+onion = cebolla #s
+  id: en-a1-0279
+corn = maíz #s
+  id: en-a1-0280
+  inc: sí
+
+-- en-a1-comida-l3 | Bebidas y dulces
+water = agua #s
+  id: en-a1-0281
+  inc: sí
+juice = jugo #s
+  id: en-a1-0282
+  inc: sí
+milk = leche #s
+  id: en-a1-0283
+  inc: sí
+sugar = azúcar #s
+  id: en-a1-0284
+  inc: sí
+cake = pastel, torta #s
+  id: en-a1-0285
+cookie = galleta #s
+  id: en-a1-0286
+ice cream = helado #s
+  id: en-a1-0287
+  inc: sí
+chocolate = chocolate #s
+  id: en-a1-0288
+  inc: sí
+  ipa: ˈtʃɔklət
+  n: Trampa de pronunciación: suena «chó-klet», con dos sílabas.
+
+-- en-a1-comida-l4 | En el restaurante
+see = ver #v
+  id: en-a1-0289
+menu = carta, menú #s
+  id: en-a1-0290
+  ipa: ˈmɛnju
+waiter = mesero #s
+  id: en-a1-0291
+order = pedir (comida) #v
+  id: en-a1-0292
+check = cuenta #s
+  id: en-a1-0293
+  n: En Estados Unidos la cuenta es the check; en inglés británico, the bill.
+tip = propina #s
+  id: en-a1-0294
+hungry = con hambre #adj
+  id: en-a1-0295
+thirsty = con sed #adj
+  id: en-a1-0296
+
+-- en-a1-comida-l5 | A la mesa
+like = querer (cortés), gustar #v
+  id: en-a1-0297
+  pat: + noun / + -ing
+  n: I'd like es una forma cortés de pedir; I want suena más directo.
+want = querer #v
+  id: en-a1-0298
+  pat: + noun / + to + inf.
+cup = taza #s
+  id: en-a1-0299
+bottle = botella #s
+  id: en-a1-0300
+plate = plato #s
+  id: en-a1-0301
+bowl = tazón, plato hondo #s
+  id: en-a1-0302
+fork = tenedor #s
+  id: en-a1-0303
+knife, knives = cuchillo #s
+  id: en-a1-0304
+  n: La k no se pronuncia: suena «naif».
+spoon = cuchara #s
+  id: en-a1-0305
+
+== en-a1-compras | A1 | Compras, ropa y colores | Compra ropa y pregunta precios.
+
+-- en-a1-compras-l1 | La ropa
+shirt = camisa #s
+  id: en-a1-0306
+pants = pantalón #s
+  id: en-a1-0307
+  n: Siempre va en plural: my pants are new. Es inglés de EE. UU.; en inglés británico, trousers.
+dress = vestido #s
+  id: en-a1-0308
+skirt = falda #s
+  id: en-a1-0309
+shoe = zapato #s
+  id: en-a1-0310
+jacket = chaqueta #s
+  id: en-a1-0311
+hat = sombrero, gorro #s
+  id: en-a1-0312
+sock = media, calcetín #s
+  id: en-a1-0313
+
+-- en-a1-compras-l2 | Los colores
+red = rojo #adj
+  id: en-a1-0314
+blue = azul #adj
+  id: en-a1-0315
+green = verde #adj
+  id: en-a1-0316
+yellow = amarillo #adj
+  id: en-a1-0317
+black = negro #adj
+  id: en-a1-0318
+white = blanco #adj
+  id: en-a1-0319
+brown = café, marrón #adj
+  id: en-a1-0320
+gray = gris #adj
+  id: en-a1-0321
+  uk: grey
+
+-- en-a1-compras-l3 | En la tienda
+store = tienda #s
+  id: en-a1-0322
+  n: En EE. UU. se dice store; shop es más británico.
+buy = comprar #v
+  id: en-a1-0323
+sell = vender #v
+  id: en-a1-0324
+price = precio #s
+  id: en-a1-0325
+dollar = dólar #s
+  id: en-a1-0326
+cheap = barato #adj
+  id: en-a1-0327
+  n: No significa «chapa» ni «feo»: es barato.
+expensive = caro #adj
+  id: en-a1-0328
+size = talla, tamaño #s
+  id: en-a1-0329
+money = plata, dinero #s
+  id: en-a1-0330
+  inc: sí
+
+-- en-a1-compras-l4 | Pagar y probarse
+pay = pagar #v
+  id: en-a1-0331
+  pat: + for
+cash = efectivo #s
+  id: en-a1-0332
+  inc: sí
+card = tarjeta #s
+  id: en-a1-0333
+change = cambio, vueltas #s
+  id: en-a1-0334
+  inc: sí
+sale = rebaja, oferta #s
+  id: en-a1-0335
+  n: On sale = en oferta.
+try on = probarse #v
+  id: en-a1-0336
+wear = llevar puesto, usar (ropa) #v
+  id: en-a1-0337
+give = dar #v
+  id: en-a1-0338
+
+-- en-a1-compras-l5 | Tallas y gustos
+large = grande (talla) #adj
+  id: en-a1-0339
+  ff: sí
+  n: No significa «largo». Largo es long.
+medium = mediano #adj
+  id: en-a1-0340
+tight = apretado, ajustado #adj
+  id: en-a1-0341
+loose = suelto, holgado #adj
+  id: en-a1-0342
+favorite = favorito #adj
+  id: en-a1-0343
+  uk: favourite
+same = mismo, igual #adj
+  id: en-a1-0344
+
+== en-a1-ciudad | A1 | La ciudad y las direcciones | Pregunta y da indicaciones para llegar.
+
+-- en-a1-ciudad-l1 | Lugares de la ciudad
+street = calle #s
+  id: en-a1-0345
+corner = esquina #s
+  id: en-a1-0346
+building = edificio #s
+  id: en-a1-0347
+church = iglesia #s
+  id: en-a1-0348
+library = biblioteca #s
+  id: en-a1-0349
+  ff: sí
+  n: No es «librería». La librería es bookstore.
+post office = oficina de correos #s
+  id: en-a1-0350
+market = mercado #s
+  id: en-a1-0351
+
+-- en-a1-ciudad-l2 | Indicaciones
+left = izquierda #adj
+  id: en-a1-0352
+straight = derecho, recto #adv
+  id: en-a1-0353
+turn = girar, doblar #v
+  id: en-a1-0354
+block = cuadra #s
+  id: en-a1-0355
+cross = cruzar #v
+  id: en-a1-0356
+stop = parar, detenerse #v
+  id: en-a1-0357
+follow = seguir #v
+  id: en-a1-0358
+traffic light = semáforo #s
+  id: en-a1-0359
+
+-- en-a1-ciudad-l3 | Distancia
+far = lejos #adv
+  id: en-a1-0360
+away = lejos, a distancia #adv
+  id: en-a1-0361
+mile = milla #s
+  id: en-a1-0362
+map = mapa #s
+  id: en-a1-0363
+address = dirección (de un lugar) #s
+  id: en-a1-0364
+  n: No significa «discurso»: es la dirección de una casa o de un correo.
+way = camino, manera #s
+  id: en-a1-0365
+lost = perdido #adj
+  id: en-a1-0366
+
+-- en-a1-ciudad-l4 | Pedir ayuda
+get = llegar, conseguir, obtener #v
+  id: en-a1-0367
+think = pensar, creer #v
+  id: en-a1-0368
+sure = seguro #adj
+  id: en-a1-0369
+maybe = tal vez #adv
+  id: en-a1-0370
+ahead = adelante #adv
+  id: en-a1-0371
+easy = fácil #adj
+  id: en-a1-0372
+hard = difícil, duro #adj
+  id: en-a1-0373
+
+-- en-a1-ciudad-l5 | Fuera de la ciudad
+beach = playa #s
+  id: en-a1-0374
+mountain = montaña #s
+  id: en-a1-0375
+river = río #s
+  id: en-a1-0376
+bridge = puente #s
+  id: en-a1-0377
+road = carretera, camino #s
+  id: en-a1-0378
+lake = lago #s
+  id: en-a1-0379
+sea = mar #s
+  id: en-a1-0380
