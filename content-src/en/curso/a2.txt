@@ -541,3 +541,282 @@ exit = salida #s
   id: en-a2-0220
   ff: sí
   n: Exit no es «éxito» (eso es success). Es la salida de un lugar.
+
+== en-a2-salud | A2 | Salud y deporte | Habla de enfermedades, ejercicio y consejos para cuidarte.
+
+-- en-a2-salud-l1 | Me siento mal
+flu = gripa, influenza #s
+  id: en-a2-0221
+throat = garganta #s
+  id: en-a2-0222
+  n: Se escribe con ou pero suena «zróut». Sore throat es «dolor de garganta».
+sneeze = estornudar #v
+  id: en-a2-0223
+dizzy = mareado #adj
+  id: en-a2-0224
+burn = quemadura, quemar #v
+  id: en-a2-0225
+cut = cortada, cortar #v
+  id: en-a2-0226
+toothache = dolor de muela #s
+  id: en-a2-0227
+  ipa: ˈtuθˌeɪk
+
+-- en-a2-salud-l2 | En el consultorio
+prescription = fórmula médica, receta #s
+  id: en-a2-0228
+bandage = venda, curita #s
+  id: en-a2-0229
+syrup = jarabe #s
+  id: en-a2-0230
+injury = lesión, herida #s
+  id: en-a2-0231
+blood = sangre #s
+  id: en-a2-0232
+  n: Se escribe con oo pero suena «blad».
+bone = hueso #s
+  id: en-a2-0233
+
+-- en-a2-salud-l3 | Hacer deporte
+gym = gimnasio #s
+  id: en-a2-0234
+workout = rutina de ejercicio #s
+  id: en-a2-0235
+lift = levantar (pesas) #v
+  id: en-a2-0236
+stretch = estirar #v
+  id: en-a2-0237
+warm up = calentar (antes de hacer ejercicio) #v
+  id: en-a2-0238
+coach = entrenador #s
+  id: en-a2-0239
+score = marcar, anotar #v
+  id: en-a2-0240
+goal = gol, meta #s
+  id: en-a2-0241
+
+-- en-a2-salud-l4 | Hábitos saludables
+snack = merienda, algo para picar #s
+  id: en-a2-0242
+junk food = comida chatarra #s
+  id: en-a2-0243
+  inc: sí
+fat = gordo, graso #adj
+  id: en-a2-0244
+skip = saltarse, omitir #v
+  id: en-a2-0245
+smoke = fumar #v
+  id: en-a2-0246
+weight = peso #s
+  id: en-a2-0247
+fit = en forma #adj
+  id: en-a2-0248
+
+-- en-a2-salud-l5 | Dar consejos
+suggest = sugerir #v
+  id: en-a2-0249
+  pat: + -ing
+avoid = evitar #v
+  id: en-a2-0250
+  pat: + -ing
+plenty of = mucho, de sobra #expr
+  id: en-a2-0251
+take care = cuidarse #v
+  id: en-a2-0252
+get well = mejorarse #v
+  id: en-a2-0253
+worry = preocuparse #v
+  id: en-a2-0254
+
+== en-a2-tecnologia | A2 | Tecnología cotidiana | Habla del celular, del computador y de lo que haces con ellos.
+
+-- en-a2-tecnologia-l1 | Redes y mensajes
+post = publicar #v
+  id: en-a2-0255
+share = compartir #v
+  id: en-a2-0256
+upload = subir (un archivo) #v
+  id: en-a2-0257
+scroll = deslizar la pantalla #v
+  id: en-a2-0258
+link = enlace #s
+  id: en-a2-0259
+screenshot = captura de pantalla #s
+  id: en-a2-0260
+text = escribir un mensaje de texto #v
+  id: en-a2-0261
+update = actualizar #v
+  id: en-a2-0262
+
+-- en-a2-tecnologia-l2 | Cuando algo falla
+crash = fallar, colgarse #v
+  id: en-a2-0263
+restart = reiniciar #v
+  id: en-a2-0264
+delete = borrar, eliminar #v
+  id: en-a2-0265
+Wi-Fi = wifi #s
+  id: en-a2-0266
+stuck = atascado, trabado #adj
+  id: en-a2-0267
+backup = copia de seguridad #s
+  id: en-a2-0268
+reset = restablecer #v
+  id: en-a2-0269
+
+-- en-a2-tecnologia-l3 | Verbos con to o con -ing
+give up = rendirse, dejar de #v
+  id: en-a2-0270
+  pat: + -ing
+manage = lograr #v
+  id: en-a2-0271
+  pat: + to + inf.
+refuse = negarse #v
+  id: en-a2-0272
+  ipa: rɪˈfjuz
+  pat: + to + inf.
+afford = poder pagar #v
+  id: en-a2-0273
+  pat: + to + inf.
+agree = estar de acuerdo, aceptar #v
+  id: en-a2-0274
+  pat: + to + inf.
+pretend = fingir #v
+  id: en-a2-0275
+expect = esperar (que algo pase) #v
+  id: en-a2-0276
+  pat: + to + inf.
+
+-- en-a2-tecnologia-l4 | Para qué sirve
+tool = herramienta #s
+  id: en-a2-0277
+device = aparato, dispositivo #s
+  id: en-a2-0278
+button = botón #s
+  id: en-a2-0279
+remote control = control remoto #s
+  id: en-a2-0280
+switch = interruptor, cambiar #s
+  id: en-a2-0281
+turn up = subir (el volumen) #v
+  id: en-a2-0282
+turn down = bajar (el volumen) #v
+  id: en-a2-0283
+
+-- en-a2-tecnologia-l5 | Pasos en la pantalla
+touch = tocar #v
+  id: en-a2-0284
+press = presionar #v
+  id: en-a2-0285
+type = escribir (en el teclado) #v
+  id: en-a2-0286
+tap = tocar ligeramente, dar un toque #v
+  id: en-a2-0287
+drag = arrastrar #v
+  id: en-a2-0288
+paste = pegar #v
+  id: en-a2-0289
+print = imprimir #v
+  id: en-a2-0290
+
+== en-a2-ciudad | A2 | Mudarse y vivir en la ciudad | Busca apartamento, describe tu barrio y habla de cantidades.
+
+-- en-a2-ciudad-l1 | Buscar apartamento
+landlord = dueño del apartamento, arrendador #s
+  id: en-a2-0291
+furnished = amoblado #adj
+  id: en-a2-0292
+neighborhood = barrio, vecindario #s
+  id: en-a2-0293
+roommate = compañero de apartamento #s
+  id: en-a2-0294
+move in = mudarse a (un lugar) #v
+  id: en-a2-0295
+move out = mudarse de (un lugar) #v
+  id: en-a2-0296
+safe = seguro #adj
+  id: en-a2-0297
+downtown = centro de la ciudad #s
+  id: en-a2-0298
+
+-- en-a2-ciudad-l2 | En la casa nueva
+furniture = muebles #s
+  id: en-a2-0299
+  inc: sí
+closet = clóset, armario #s
+  id: en-a2-0300
+curtain = cortina #s
+  id: en-a2-0301
+carpet = alfombra #s
+  id: en-a2-0302
+  ff: sí
+  n: Carpet no es «carpeta». La carpeta es folder.
+sink = lavamanos, lavaplatos #s
+  id: en-a2-0303
+oven = horno #s
+  id: en-a2-0304
+stove = estufa #s
+  id: en-a2-0305
+laundry = ropa para lavar, lavandería #s
+  id: en-a2-0306
+  inc: sí
+trash = basura #s
+  id: en-a2-0307
+  inc: sí
+
+-- en-a2-ciudad-l3 | En la ciudad
+skyscraper = rascacielos #s
+  id: en-a2-0308
+sidewalk = andén, acera #s
+  id: en-a2-0309
+traffic jam = trancón #s
+  id: en-a2-0310
+parking lot = parqueadero #s
+  id: en-a2-0311
+bus stop = parada de bus #s
+  id: en-a2-0312
+fountain = fuente #s
+  id: en-a2-0313
+playground = parque infantil #s
+  id: en-a2-0314
+gas station = estación de gasolina #s
+  id: en-a2-0315
+
+-- en-a2-ciudad-l4 | Cantidades
+amount = cantidad #s
+  id: en-a2-0316
+whole = entero, todo #adj
+  id: en-a2-0317
+none = ninguno #pron
+  id: en-a2-0318
+extra = extra, adicional #adj
+  id: en-a2-0319
+bit = poco, pedacito #s
+  id: en-a2-0320
+piece = pedazo, pieza #s
+  id: en-a2-0321
+slice = tajada, rebanada #s
+  id: en-a2-0322
+pair = par #s
+  id: en-a2-0323
+
+-- en-a2-ciudad-l5 | Hacerse a un barrio nuevo
+shop = tienda, comprar (ir de compras) #s
+  id: en-a2-0324
+settle in = acomodarse, instalarse #v
+  id: en-a2-0325
+make friends = hacer amigos #expr
+  id: en-a2-0326
+get lost = perderse #v
+  id: en-a2-0327
+introduce = presentar (a alguien) #v
+  id: en-a2-0328
+  ff: sí
+  n: Introduce no es «introducir». Para meter algo se dice put in o insert.
+knock = tocar a la puerta #v
+  id: en-a2-0329
+  n: La k no se pronuncia: suena «nok».
+greet = saludar #v
+  id: en-a2-0330
+guest = invitado, huésped #s
+  id: en-a2-0331
