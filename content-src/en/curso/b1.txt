@@ -2485,3 +2485,835 @@ unforgettable = inolvidable #adj
   id: en-b1-0560
   def: so good that you will always remember it
   col: an unforgettable night
+
+== en-b1-ciencia | B1 | Ciencia cotidiana | Explica cómo funcionan las cosas y saca conclusiones.
+
+-- en-b1-ciencia-l1 | Experimentos
+experiment = experimento #s
+  id: en-b1-0561
+  def: a test to find out if an idea is true
+  col: do an experiment
+laboratory = laboratorio #s
+  id: en-b1-0562
+  def: a room where scientists do tests
+  col: work in a laboratory
+scientist = científico #s
+  id: en-b1-0563
+  def: a person who studies science
+  col: a famous scientist
+theory = teoría #s
+  id: en-b1-0564
+  def: an idea that explains how something works
+  col: a new theory
+measure = medir #v
+  id: en-b1-0565
+  def: to find the size or amount of something
+  col: measure the length
+observe = observar #v
+  id: en-b1-0566
+  def: to watch something carefully
+  col: observe the stars
+analyze = analizar #v
+  id: en-b1-0567
+  def: to study something in detail
+  col: analyze the data
+microscope = microscopio #s
+  id: en-b1-0568
+  def: a tool that makes very small things look big
+  col: look through a microscope
+
+-- en-b1-ciencia-l2 | Materia
+liquid = líquido #s
+  id: en-b1-0569
+  def: a thing like water that is not solid or gas
+  col: a clear liquid
+solid = sólido #adj
+  id: en-b1-0570
+  def: hard, not liquid or gas
+  col: solid ice
+metal = metal #s
+  id: en-b1-0571
+  def: a hard material like iron or gold
+  col: made of metal
+temperature = temperatura #s
+  id: en-b1-0572
+  def: how hot or cold something is
+  col: a high temperature
+pressure = presión #s
+  id: en-b1-0573
+  def: a force that pushes on something
+  col: under pressure
+surface = superficie #s
+  id: en-b1-0574
+  def: the top or outside part of something
+  col: the surface of the water
+freeze = congelar(se) #v
+  id: en-b1-0575
+  def: to become ice because it is very cold
+  col: water freezes at zero
+gas = gas #s
+  id: en-b1-0576
+  def: a thing like air that is not solid or liquid
+  col: a natural gas
+oxygen = oxígeno #s
+  id: en-b1-0577
+  def: the gas in the air that we need to breathe
+  col: lack of oxygen
+  inc: sí
+
+-- en-b1-ciencia-l3 | El cuerpo humano
+brain = cerebro #s
+  id: en-b1-0578
+  def: the part of the head that controls thoughts
+  col: use your brain
+muscle = músculo #s
+  id: en-b1-0579
+  def: a part of the body that makes it move
+  col: strong muscles
+lung = pulmón #s
+  id: en-b1-0580
+  def: one of two parts inside the chest that you breathe with
+  col: healthy lungs
+skin = piel #s
+  id: en-b1-0581
+  def: the outside part of your body
+  col: dry skin
+  inc: sí
+cell = célula #s
+  id: en-b1-0582
+  def: the smallest living part of a body
+  col: a blood cell
+organ = órgano #s
+  id: en-b1-0583
+  def: a part of the body with a job, like the heart
+  col: an internal organ
+breathe = respirar #v
+  id: en-b1-0584
+  def: to take air in and out
+  col: breathe deeply
+digest = digerir #v
+  id: en-b1-0585
+  def: to change food in the stomach so that the body can use it
+  col: digest food
+
+-- en-b1-ciencia-l4 | Máquinas y aparatos
+engine = motor #s
+  id: en-b1-0586
+  def: the part of a car that makes it move
+  col: start the engine
+machine = máquina #s
+  id: en-b1-0587
+  def: a thing with moving parts that does a job
+  col: a washing machine
+robot = robot #s
+  id: en-b1-0588
+  def: a machine that can do tasks by itself
+  col: a robot in a factory
+sensor = sensor #s
+  id: en-b1-0589
+  def: a device that notices light, heat or movement
+  col: a motion sensor
+microwave = microondas #s
+  id: en-b1-0590
+  def: an oven that cooks food very fast
+  col: heat food in the microwave
+magnet = imán #s
+  id: en-b1-0591
+  def: a piece of metal that pulls other metal
+  col: a strong magnet
+wire = alambre, cable fino #s
+  id: en-b1-0592
+  def: a thin piece of metal that carries electricity
+  col: a copper wire
+lens = lente #s
+  id: en-b1-0593
+  def: a curved piece of glass in glasses or cameras
+  col: a camera lens
+
+-- en-b1-ciencia-l5 | Qué pasa si...
+evaporate = evaporarse #v
+  id: en-b1-0594
+  def: to change from liquid to gas
+  col: water evaporates
+expand = expandirse #v
+  id: en-b1-0595
+  def: to become bigger
+  col: metal expands in the heat
+dissolve = disolverse #v
+  id: en-b1-0596
+  def: to mix completely into a liquid
+  col: sugar dissolves in tea
+shrink = encogerse #v
+  id: en-b1-0597
+  def: to become smaller
+  col: clothes shrink in hot water
+rust = oxidarse, óxido #v
+  id: en-b1-0598
+  def: to become covered with a red-brown layer, like old iron
+  col: iron rusts in the rain
+absorb = absorber #v
+  id: en-b1-0599
+  def: to take in a liquid or a gas
+  col: plants absorb water
+react = reaccionar #v
+  id: en-b1-0600
+  def: to change when mixed with something else
+  col: react to heat
+
+-- en-b1-ciencia-l6 | Sacar conclusiones
+obviously = obviamente #adv
+  id: en-b1-0601
+  def: in a way that is easy to see
+  col: obviously, he is tired
+apparently = al parecer #adv
+  id: en-b1-0602
+  def: as it seems from what you hear
+  col: apparently, it is closed
+seem = parecer #v
+  id: en-b1-0603
+  def: to look or sound like something
+  col: it seems true
+appear = aparecer, parecer #v
+  id: en-b1-0604
+  def: to seem, or to come into view
+  col: appear to be happy
+clue = pista #s
+  id: en-b1-0605
+  def: a sign that helps you find an answer
+  col: look for a clue
+conclusion = conclusión #s
+  id: en-b1-0606
+  def: an opinion that you decide after thinking
+  col: come to a conclusion
+assume = suponer #v
+  id: en-b1-0607
+  def: to think something is true without checking
+  col: assume that he knows
+logical = lógico #adj
+  id: en-b1-0608
+  def: following clear and sensible thinking
+  col: a logical answer
+
+== en-b1-reuniones | B1 | Reuniones y trabajo en equipo | Participa en una reunión y habla de reglas y errores.
+
+-- en-b1-reuniones-l1 | La reunión
+agenda = agenda, orden del día #s
+  id: en-b1-0609
+  def: a list of things to talk about at a meeting
+  col: on the agenda
+minutes = acta (de reunión) #s
+  id: en-b1-0610
+  def: a written record of what was said at a meeting
+  col: take the minutes
+attendee = asistente #s
+  id: en-b1-0611
+  def: a person who is at a meeting
+  col: a list of attendees
+proposal = propuesta #s
+  id: en-b1-0612
+  def: a plan that you offer to others
+  col: make a proposal
+topic = tema #s
+  id: en-b1-0613
+  def: a subject that people talk about
+  col: a hot topic
+presentation = presentación #s
+  id: en-b1-0614
+  def: a talk that shows information to a group
+  col: give a presentation
+projector = proyector #s
+  id: en-b1-0615
+  def: a machine that shows pictures on a wall
+  col: turn on the projector
+
+-- en-b1-reuniones-l2 | Trabajar en equipo
+teamwork = trabajo en equipo #s
+  id: en-b1-0616
+  def: the work of people who work well together
+  col: good teamwork
+  inc: sí
+cooperate = cooperar #v
+  id: en-b1-0617
+  def: to work together to reach a goal
+  col: cooperate with others
+collaborate = colaborar #v
+  id: en-b1-0618
+  def: to work with someone on a project
+  col: collaborate on a project
+leader = líder #s
+  id: en-b1-0619
+  def: a person who guides a group
+  col: a team leader
+member = miembro #s
+  id: en-b1-0620
+  def: a person who belongs to a group
+  col: a team member
+role = papel, función #s
+  id: en-b1-0621
+  def: the job that someone has in a group
+  col: an important role
+responsibility = responsabilidad #s
+  id: en-b1-0622
+  def: a duty that you must do
+  col: take responsibility
+delegate = delegar #v
+  id: en-b1-0623
+  def: to give a task to another person
+  col: delegate work
+
+-- en-b1-reuniones-l3 | Reglas y permisos
+permission = permiso #s
+  id: en-b1-0624
+  def: the right to do something
+  col: ask for permission
+  inc: sí
+require = exigir, requerir #v
+  id: en-b1-0625
+  def: to need something, or to say that it is necessary
+  col: require a passport
+compulsory = obligatorio #adj
+  id: en-b1-0626
+  def: something that you must do
+  col: compulsory training
+optional = opcional #adj
+  id: en-b1-0627
+  def: something that you can choose to do or not
+  col: an optional class
+regulation = norma, reglamento #s
+  id: en-b1-0628
+  def: an official rule
+  col: safety regulations
+policy = política (de una empresa) #s
+  id: en-b1-0629
+  def: a plan or rule of a company or government
+  col: a company policy
+guideline = pauta, directriz #s
+  id: en-b1-0630
+  def: a rule that tells you how to do something
+  col: follow the guidelines
+prohibited = prohibido #adj
+  id: en-b1-0631
+  def: not allowed
+  col: smoking is prohibited
+obey = obedecer #v
+  id: en-b1-0632
+  def: to do what a rule or a person says
+  col: obey the rules
+
+-- en-b1-reuniones-l4 | Conflictos en el trabajo
+conflict = conflicto #s
+  id: en-b1-0633
+  def: a serious disagreement between people
+  col: a conflict at work
+misunderstanding = malentendido #s
+  id: en-b1-0634
+  def: a mistake in understanding what someone says
+  col: a small misunderstanding
+workload = carga de trabajo #s
+  id: en-b1-0635
+  def: the amount of work that a person has
+  col: a heavy workload
+solution = solución #s
+  id: en-b1-0636
+  def: an answer to a problem
+  col: find a solution
+compromise = acuerdo, ceder #s
+  id: en-b1-0637
+  def: an agreement where each side gives up something
+  col: reach a compromise
+cooperation = cooperación #s
+  id: en-b1-0638
+  def: the act of working together
+  col: with your cooperation
+  inc: sí
+tension = tensión #s
+  id: en-b1-0639
+  def: a feeling of stress between people
+  col: tension in the office
+  inc: sí
+
+-- en-b1-reuniones-l5 | Lamentar y reprochar
+excuse = excusa, disculpa #s
+  id: en-b1-0640
+  ipa: ɪkˈskjus
+  def: a reason that you give for a mistake
+  col: make an excuse
+fault = culpa #s
+  id: en-b1-0641
+  def: responsibility for something bad
+  col: it is my fault
+responsible = responsable #adj
+  id: en-b1-0642
+  def: having a duty, or being the cause of something
+  col: responsible for the project
+guilty = culpable #adj
+  id: en-b1-0643
+  def: feeling bad because you did something wrong
+  col: feel guilty
+hindsight = en retrospectiva #s
+  id: en-b1-0644
+  def: understanding a situation after it has happened
+  col: with hindsight
+  inc: sí
+learn from = aprender de #v
+  id: en-b1-0645
+  def: to get knowledge from a mistake or an example
+  col: learn from your mistakes
+make up for = compensar #v
+  id: en-b1-0646
+  def: to do something good to repair a bad thing
+  col: make up for lost time
+should have = debería haber #expr
+  id: en-b1-0647
+  def: used to say that a past action was a mistake
+  col: I should have called
+might have = podría haber, quizás haya #expr
+  id: en-b1-0648
+  def: used to say that something was possible in the past
+  col: he might have forgotten
+
+-- en-b1-reuniones-l6 | Verbos de oficina
+get back to = responder más tarde a #v
+  id: en-b1-0649
+  def: to answer someone after some time
+  col: get back to you soon
+follow up = dar seguimiento #v
+  id: en-b1-0650
+  def: to do something more about a matter
+  col: follow up on an email
+look into = investigar, revisar #v
+  id: en-b1-0651
+  def: to try to find facts about a problem
+  col: look into a complaint
+carry out = llevar a cabo #v
+  id: en-b1-0652
+  def: to do or complete a plan
+  col: carry out a plan
+set up = organizar, montar #v
+  id: en-b1-0653
+  def: to arrange or start something
+  col: set up a meeting
+run into = encontrarse con (un problema) #v
+  id: en-b1-0654
+  def: to meet by chance, or to find a problem
+  col: run into trouble
+call off = cancelar #v
+  id: en-b1-0655
+  def: to decide that something will not happen
+  col: call off a meeting
+
+== en-b1-opinar | B1 | Opinar y dar razones | Defiende una idea y habla de temas de debate.
+
+-- en-b1-opinar-l1 | Dar tu punto de vista
+disagree = no estar de acuerdo #v
+  id: en-b1-0656
+  def: to have a different opinion
+  col: I disagree with you
+believe = creer #v
+  id: en-b1-0657
+  def: to think that something is true
+  col: I believe that
+point of view = punto de vista #s
+  id: en-b1-0658
+  def: the way that you think about something
+  col: from my point of view
+personally = personalmente #adv
+  id: en-b1-0659
+  def: for me, in my own opinion
+  col: personally, I prefer tea
+honestly = sinceramente #adv
+  id: en-b1-0660
+  def: to tell the truth
+  col: honestly, I do not know
+in my view = en mi opinión #expr
+  id: en-b1-0661
+  def: used to give your opinion
+  col: in my view, it is wrong
+as far as I know = que yo sepa #expr
+  id: en-b1-0662
+  def: used to say what you know
+  col: as far as I know, he left
+
+-- en-b1-opinar-l2 | Conectores
+however = sin embargo #adv
+  id: en-b1-0663
+  def: used to show a different idea
+  col: however, I think
+although = aunque #conj
+  id: en-b1-0664
+  def: used to show a contrast
+  col: although it was cold
+because of = a causa de #prep
+  id: en-b1-0665
+  def: used to give the cause of something
+  col: because of the rain
+in order to = para (con el fin de) #expr
+  id: en-b1-0666
+  def: used to say why you do something
+  col: in order to win
+so that = para que #conj
+  id: en-b1-0667
+  def: used to give a purpose
+  col: so that you can see
+as a result = como resultado #expr
+  id: en-b1-0668
+  def: used to show the result of something
+  col: as a result, we lost
+on the other hand = por otro lado #expr
+  id: en-b1-0669
+  def: used to give a different point
+  col: on the other hand, it is cheap
+in spite of = a pesar de #prep
+  id: en-b1-0670
+  def: used to say that something happened even though
+  col: in spite of the rain
+
+-- en-b1-opinar-l3 | Ventajas y desventajas
+advantage = ventaja #s
+  id: en-b1-0671
+  def: something good about a situation
+  col: a big advantage
+disadvantage = desventaja #s
+  id: en-b1-0672
+  def: something bad about a situation
+  col: a clear disadvantage
+drawback = inconveniente #s
+  id: en-b1-0673
+  def: a problem that makes something less good
+  col: the only drawback
+reason = razón, motivo #s
+  id: en-b1-0674
+  def: why something happens or is done
+  col: the main reason
+cause = causa, causar #s
+  id: en-b1-0675
+  def: a thing that makes something happen
+  col: the cause of the problem
+effect = efecto #s
+  id: en-b1-0676
+  def: a change that is the result of something
+  col: a side effect
+pros and cons = pros y contras #expr
+  id: en-b1-0677
+  def: the good and bad points of something
+  col: weigh the pros and cons
+benefit = beneficio #s
+  id: en-b1-0678
+  def: a good result from something
+  col: a health benefit
+
+-- en-b1-opinar-l4 | Temas de debate
+debate = debate, debatir #s
+  id: en-b1-0679
+  def: a formal talk where people give different views
+  col: a public debate
+issue = tema, problema #s
+  id: en-b1-0680
+  def: an important subject that people discuss
+  col: an important issue
+controversial = polémico #adj
+  id: en-b1-0681
+  def: causing a lot of disagreement
+  col: a controversial idea
+ban = prohibir, prohibición #v
+  id: en-b1-0682
+  def: to say officially that something is not allowed
+  col: ban plastic bags
+rights = derechos #s
+  id: en-b1-0683
+  def: what the law says that you can do
+  col: human rights
+freedom = libertad #s
+  id: en-b1-0684
+  def: the power to do what you want
+  col: freedom of speech
+  inc: sí
+equality = igualdad #s
+  id: en-b1-0685
+  def: the same rights for everyone
+  col: equality for women
+  inc: sí
+justice = justicia #s
+  id: en-b1-0686
+  def: fair treatment of people
+  col: fight for justice
+  inc: sí
+
+-- en-b1-opinar-l5 | Confirmar y reforzar
+surely = seguramente #adv
+  id: en-b1-0687
+  def: used when you are almost sure
+  col: surely you know
+indeed = de hecho, en efecto #adv
+  id: en-b1-0688
+  def: used to say that something is true
+  col: very good indeed
+exactly = exactamente #adv
+  id: en-b1-0689
+  def: in every way, with no difference
+  col: exactly right
+absolutely = absolutamente #adv
+  id: en-b1-0690
+  def: completely
+  col: absolutely sure
+totally = totalmente #adv
+  id: en-b1-0691
+  def: in every way
+  col: totally different
+good point = buen punto #expr
+  id: en-b1-0692
+  def: used to say that someone's idea is good
+  col: that is a good point
+I see what you mean = entiendo lo que dices #expr
+  id: en-b1-0693
+  def: used to say you understand
+  col: yes, I see what you mean
+tag question = pregunta de confirmación #s
+  id: en-b1-0694
+  def: a short question at the end of a sentence
+  col: ask a tag question
+
+-- en-b1-opinar-l6 | Matizar
+rather = bastante #adv
+  id: en-b1-0695
+  def: more than a little
+  col: rather difficult
+quite = bastante #adv
+  id: en-b1-0696
+  def: fairly, a little
+  col: quite good
+fairly = bastante, razonablemente #adv
+  id: en-b1-0697
+  def: not very, but more than a little
+  col: fairly easy
+slightly = ligeramente #adv
+  id: en-b1-0698
+  def: a little
+  col: slightly different
+extremely = extremadamente #adv
+  id: en-b1-0699
+  def: very, very
+  col: extremely tired
+somewhat = algo, un poco #adv
+  id: en-b1-0700
+  def: a little
+  col: somewhat surprised
+mostly = en su mayoría #adv
+  id: en-b1-0701
+  def: in most cases
+  col: mostly sunny
+mainly = principalmente #adv
+  id: en-b1-0702
+  def: more than anything else
+  col: mainly for students
+
+== en-b1-metas | B1 | Metas y futuro | Habla de tus planes, tus sueños y tu futuro.
+
+-- en-b1-metas-l1 | Metas y ambiciones
+ambition = ambición #s
+  id: en-b1-0703
+  def: a strong wish to be successful
+  col: a great ambition
+aim = objetivo, apuntar #s
+  id: en-b1-0704
+  def: what you want to do or get
+  col: the main aim
+target = meta, objetivo #s
+  id: en-b1-0705
+  def: a result that you are trying to reach
+  col: reach a target
+achieve = lograr #v
+  id: en-b1-0706
+  def: to succeed in doing something
+  col: achieve a goal
+succeed = tener éxito #v
+  id: en-b1-0707
+  def: to do what you wanted to do
+  col: succeed in life
+determined = decidido, resuelto #adj
+  id: en-b1-0708
+  def: having made a strong decision to do something
+  col: determined to win
+motivated = motivado #adj
+  id: en-b1-0709
+  def: wanting to do something with energy
+  col: highly motivated
+mission = misión #s
+  id: en-b1-0710
+  def: an important task or purpose
+  col: a clear mission
+
+-- en-b1-metas-l2 | Carrera profesional
+promotion = ascenso #s
+  id: en-b1-0711
+  def: a move to a better job in a company
+  col: get a promotion
+qualification = título, calificación #s
+  id: en-b1-0712
+  def: a degree or exam that shows you can do something
+  col: a teaching qualification
+training = capacitación #s
+  id: en-b1-0713
+  def: the process of learning how to do a job
+  col: job training
+  inc: sí
+experience = experiencia #s
+  id: en-b1-0714
+  def: knowledge from doing something
+  col: work experience
+  inc: sí
+expert = experto #s
+  id: en-b1-0715
+  def: a person who knows a lot about something
+  col: an expert in computers
+candidate = candidato #s
+  id: en-b1-0716
+  def: a person who is trying to get a job
+  col: a strong candidate
+career path = trayectoria profesional #s
+  id: en-b1-0717
+  def: the series of jobs that a person has
+  col: choose a career path
+
+-- en-b1-metas-l3 | Planes de vida
+settle down = establecerse #v
+  id: en-b1-0718
+  def: to start a quiet life in one place
+  col: settle down in a city
+start a family = formar una familia #expr
+  id: en-b1-0719
+  def: to have children
+  col: start a family soon
+move abroad = mudarse al extranjero #expr
+  id: en-b1-0720
+  def: to go and live in another country
+  col: move abroad for work
+save up = ahorrar (para algo) #v
+  id: en-b1-0721
+  def: to keep money for something special
+  col: save up for a car
+get married = casarse #expr
+  id: en-b1-0722
+  def: to become husband and wife
+  col: get married next year
+gap year = año sabático #s
+  id: en-b1-0723
+  def: a year between school and university to travel or work
+  col: take a gap year
+pursue = perseguir, dedicarse a #v
+  id: en-b1-0724
+  def: to try to achieve something
+  col: pursue a dream
+long-term = a largo plazo #adj
+  id: en-b1-0725
+  def: lasting for a long time
+  col: a long-term plan
+
+-- en-b1-metas-l4 | El mundo del mañana
+artificial intelligence = inteligencia artificial #s
+  id: en-b1-0726
+  def: computer systems that can think like people
+  col: develop artificial intelligence
+  inc: sí
+self-driving = autónomo (sin conductor) #adj
+  id: en-b1-0727
+  ipa: ˌsɛlfˈdraɪvɪŋ
+  def: able to drive without a person
+  col: a self-driving car
+space = espacio #s
+  id: en-b1-0728
+  def: the area outside the Earth
+  col: travel to space
+  inc: sí
+planet = planeta #s
+  id: en-b1-0729
+  def: a big round object that goes around a star
+  col: save the planet
+virtual reality = realidad virtual #s
+  id: en-b1-0730
+  def: a computer world that feels real
+  col: a virtual reality game
+  inc: sí
+automatic = automático #adj
+  id: en-b1-0731
+  def: working by itself
+  col: an automatic door
+innovation = innovación #s
+  id: en-b1-0732
+  def: a new idea or a new way of doing something
+  col: a technical innovation
+breakthrough = avance importante #s
+  id: en-b1-0733
+  def: an important discovery
+  col: a medical breakthrough
+
+-- en-b1-metas-l5 | Hablar del futuro
+in the near future = en un futuro cercano #expr
+  id: en-b1-0734
+  def: soon, not far away in time
+  col: in the near future, we will travel
+in the long run = a la larga #expr
+  id: en-b1-0735
+  def: after a long time
+  col: in the long run, it will be cheaper
+from now on = de ahora en adelante #expr
+  id: en-b1-0736
+  def: starting now and continuing
+  col: from now on, I will study
+by the end of = para finales de #expr
+  id: en-b1-0737
+  def: before or at the last part of a period
+  col: by the end of the year
+sooner or later = tarde o temprano #expr
+  id: en-b1-0738
+  def: at some time in the future
+  col: sooner or later, you will know
+one day = algún día #expr
+  id: en-b1-0739
+  def: at some time in the future
+  col: one day, I will travel
+next decade = la próxima década #expr
+  id: en-b1-0740
+  def: the ten years after this one
+  col: in the next decade
+at this time next year = a esta hora el año que viene #expr
+  id: en-b1-0741
+  def: at the same time one year from now
+  col: at this time next year, I will be working
+
+-- en-b1-metas-l6 | Esfuerzo y progreso
+prepare = preparar(se) #v
+  id: en-b1-0742
+  def: to get ready for something
+  col: prepare for an exam
+commitment = compromiso #s
+  id: en-b1-0743
+  def: a promise to do something
+  col: a strong commitment
+discipline = disciplina #s
+  id: en-b1-0744
+  def: the ability to control yourself and work hard
+  col: show discipline
+  inc: sí
+persistent = persistente #adj
+  id: en-b1-0745
+  def: not giving up
+  col: be persistent
+progress = progreso #s
+  id: en-b1-0746
+  ipa: ˈprɑɡrɛs
+  def: improvement over time
+  col: make progress
+  inc: sí
+obstacle = obstáculo #s
+  id: en-b1-0747
+  def: something that stops you from doing something
+  col: overcome an obstacle
+overcome = superar #v
+  id: en-b1-0748
+  def: to deal with a problem and win
+  col: overcome fear
+sacrifice = sacrificio, sacrificar #s
+  id: en-b1-0749
+  def: giving up something important for another thing
+  col: make a sacrifice
