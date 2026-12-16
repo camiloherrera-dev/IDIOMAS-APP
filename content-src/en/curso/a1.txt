@@ -1240,3 +1240,188 @@ guide = guía #s
   id: en-a1-0492
 view = vista #s
   id: en-a1-0493
+
+== en-a1-salud | A1 | El cuerpo y la salud | Di qué te duele y qué consejos dar.
+
+-- en-a1-salud-l1 | El cuerpo
+head = cabeza #s
+  id: en-a1-0494
+hand = mano #s
+  id: en-a1-0495
+arm = brazo #s
+  id: en-a1-0496
+leg = pierna #s
+  id: en-a1-0497
+foot, feet = pie #s
+  id: en-a1-0498
+back = espalda #s
+  id: en-a1-0499
+  n: Back también significa «de vuelta» (come back).
+stomach = estómago, barriga #s
+  id: en-a1-0500
+  n: Trampa de pronunciación: suena «stómak».
+neck = cuello #s
+  id: en-a1-0501
+
+-- en-a1-salud-l2 | Más partes del cuerpo
+mouth = boca #s
+  id: en-a1-0502
+nose = nariz #s
+  id: en-a1-0503
+ear = oreja, oído #s
+  id: en-a1-0504
+tooth, teeth = diente #s
+  id: en-a1-0505
+finger = dedo (de la mano) #s
+  id: en-a1-0506
+knee = rodilla #s
+  id: en-a1-0507
+  n: La k no se pronuncia: suena «ni».
+shoulder = hombro #s
+  id: en-a1-0508
+heart = corazón #s
+  id: en-a1-0509
+  n: Se escribe con ea pero suena «jart».
+
+-- en-a1-salud-l3 | ¿Qué te pasa?
+hurt = doler, lastimar #v
+  id: en-a1-0510
+pain = dolor #s
+  id: en-a1-0511
+headache = dolor de cabeza #s
+  id: en-a1-0512
+stomachache = dolor de estómago #s
+  id: en-a1-0513
+  ipa: ˈstʌməkˌeɪk
+fever = fiebre #s
+  id: en-a1-0514
+cough = tos #s
+  id: en-a1-0515
+  ipa: kɔf
+  n: Se escribe con ough pero suena «cof».
+sick = enfermo #adj
+  id: en-a1-0516
+  n: En EE. UU. sick es «enfermo»; ill es más británico.
+
+-- en-a1-salud-l4 | Con el médico
+medicine = medicina, medicamento #s
+  id: en-a1-0517
+  n: Suena con tres sílabas: «mé-di-sin», no «medicina».
+pill = pastilla #s
+  id: en-a1-0518
+appointment = cita (con el médico) #s
+  id: en-a1-0519
+  n: No uses date para una cita médica: date es una cita romántica.
+health = salud #s
+  id: en-a1-0520
+  inc: sí
+healthy = sano, saludable #adj
+  id: en-a1-0521
+rest = descansar; descanso #v
+  id: en-a1-0522
+feel = sentir, sentirse #v
+  id: en-a1-0523
+
+-- en-a1-salud-l5 | Consejos
+advice = consejo, consejos #s
+  id: en-a1-0524
+  inc: sí
+  n: Es incontable: some advice (no *advices*). Un consejo = a piece of advice.
+careful = cuidadoso #adj
+  id: en-a1-0525
+  n: Be careful! = ¡Ten cuidado!
+soon = pronto #adv
+  id: en-a1-0526
+better = mejor (de salud o calidad) #adj
+  id: en-a1-0527
+worse = peor #adj
+  id: en-a1-0528
+
+== en-a1-ayer | A1 | Lo que hice ayer | Cuenta lo que pasó ayer y la semana pasada.
+
+-- en-a1-ayer-l1 | Verbos regulares nuevos
+move = mudarse, mover #v
+  id: en-a1-0529
+laugh = reír #v
+  id: en-a1-0530
+  ipa: læf
+  n: Se escribe con augh pero suena «laf».
+smile = sonreír #v
+  id: en-a1-0531
+cry = llorar #v
+  id: en-a1-0532
+happen = pasar, suceder #v
+  id: en-a1-0533
+try = intentar, probar #v
+  id: en-a1-0534
+
+-- en-a1-ayer-l2 | Cuándo pasó
+yesterday = ayer #adv
+  id: en-a1-0535
+ago = hace (tiempo) #adv
+  id: en-a1-0536
+  n: Va después: two days ago (hace dos días).
+later = más tarde #adv
+  id: en-a1-0537
+tonight = esta noche #adv
+  id: en-a1-0538
+wedding = boda #s
+  id: en-a1-0539
+gift = regalo #s
+  id: en-a1-0540
+  ff: sí
+  n: No significa «veneno» (como gift en alemán). Es un regalo.
+story = historia, cuento #s
+  id: en-a1-0541
+dream = sueño (al dormir), sueño #s
+  id: en-a1-0542
+
+-- en-a1-ayer-l3 | Verbos irregulares nuevos
+make = hacer, fabricar #v
+  id: en-a1-0543
+hear = oír #v
+  id: en-a1-0544
+forget = olvidar #v
+  id: en-a1-0545
+break = romper, romperse #v
+  id: en-a1-0546
+begin = empezar #v
+  id: en-a1-0547
+teach = enseñar #v
+  id: en-a1-0548
+send = enviar, mandar #v
+  id: en-a1-0549
+keep = guardar, quedarse con #v
+  id: en-a1-0550
+
+-- en-a1-ayer-l4 | Contar una anécdota
+suddenly = de repente #adv
+  id: en-a1-0551
+finally = por fin, finalmente #adv
+  id: en-a1-0552
+  n: No significa «finalmente» solo como conclusión: también es «por fin».
+together = juntos #adv
+  id: en-a1-0553
+alone = solo, sola #adj
+  id: en-a1-0554
+  n: Alone es «sin compañía»; only es «solamente».
+lucky = afortunado, con suerte #adj
+  id: en-a1-0555
+remember = recordar #v
+  id: en-a1-0556
+
+-- en-a1-ayer-l5 | Cómo estuvo
+great = genial, estupendo #adj
+  id: en-a1-0557
+awful = horrible, pésimo #adj
+  id: en-a1-0558
+wonderful = maravilloso #adj
+  id: en-a1-0559
+amazing = increíble, asombroso #adj
+  id: en-a1-0560
+excited = emocionado #adj
+  id: en-a1-0561
+  n: Excited es «emocionado»; exciting es «emocionante».
+afraid = asustado #adj
+  id: en-a1-0562
+  pat: + of
