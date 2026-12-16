@@ -1877,3 +1877,611 @@ attend = asistir a #v
   id: en-b1-0423
   def: to go to an event or a place
   col: attend a meeting
+
+== en-b1-cultura | B1 | Cultura y tradiciones | Habla de fiestas, arte, comida típica y buenos modales.
+
+-- en-b1-cultura-l1 | Tradiciones
+tradition = tradición #s
+  id: en-b1-0424
+  def: a custom that people have kept for a long time
+  col: a family tradition
+custom = costumbre #s
+  id: en-b1-0425
+  def: a usual way of doing things in a country or group
+  col: a local custom
+ceremony = ceremonia #s
+  id: en-b1-0426
+  def: a formal event for an important day
+  col: a wedding ceremony
+parade = desfile #s
+  id: en-b1-0427
+  def: a line of people who walk or drive through the street for an event
+  col: watch a parade
+costume = disfraz, traje típico #s
+  id: en-b1-0428
+  def: clothes that a person wears for a party or a show
+  col: wear a costume
+heritage = patrimonio, herencia cultural #s
+  id: en-b1-0429
+  def: the culture and the buildings that come from the past
+  col: cultural heritage
+  inc: sí
+ancestor = antepasado #s
+  id: en-b1-0430
+  def: a person in your family who lived long ago
+  col: our ancestors
+belief = creencia #s
+  id: en-b1-0431
+  def: something that you think is true
+  col: a strong belief
+
+-- en-b1-cultura-l2 | Religión y fe
+religion = religión #s
+  id: en-b1-0432
+  def: a system of faith in a god or gods
+  col: practice a religion
+pray = rezar #v
+  id: en-b1-0433
+  def: to speak to God
+  col: pray for peace
+temple = templo #s
+  id: en-b1-0434
+  def: a building where people go to worship
+  col: visit a temple
+cathedral = catedral #s
+  id: en-b1-0435
+  def: a very big and important church
+  col: an old cathedral
+priest = sacerdote #s
+  id: en-b1-0436
+  def: a religious leader in some churches
+  col: a Catholic priest
+saint = santo #s
+  id: en-b1-0437
+  def: a very good person respected by a church
+  col: a patron saint
+holy = sagrado, santo #adj
+  id: en-b1-0438
+  def: connected with God or a religion
+  col: a holy place
+faith = fe #s
+  id: en-b1-0439
+  def: strong belief in God or in someone
+  col: lose your faith
+  inc: sí
+
+-- en-b1-cultura-l3 | Arte
+painting = pintura, cuadro #s
+  id: en-b1-0440
+  def: a picture made with paint
+  col: a famous painting
+sculpture = escultura #s
+  id: en-b1-0441
+  def: a work of art made from stone, metal or wood
+  col: a bronze sculpture
+gallery = galería #s
+  id: en-b1-0442
+  def: a place where art is shown
+  col: an art gallery
+exhibition = exposición #s
+  id: en-b1-0443
+  def: a public show of art or other things
+  col: visit an exhibition
+artist = artista #s
+  id: en-b1-0444
+  def: a person who makes art
+  col: a young artist
+masterpiece = obra maestra #s
+  id: en-b1-0445
+  def: a work of art that is extremely good
+  col: a true masterpiece
+portrait = retrato #s
+  id: en-b1-0446
+  def: a picture of a person
+  col: paint a portrait
+craft = artesanía #s
+  id: en-b1-0447
+  def: a skill of making things by hand
+  col: traditional crafts
+
+-- en-b1-cultura-l4 | Comida típica
+cuisine = cocina (estilo de cocinar) #s
+  id: en-b1-0448
+  def: a style of cooking from a country or region
+  col: Italian cuisine
+  inc: sí
+flavor = sabor #s
+  id: en-b1-0449
+  def: the taste of food
+  col: a strong flavor
+traditional = tradicional #adj
+  id: en-b1-0450
+  def: following old customs
+  col: traditional food
+local = local #adj
+  id: en-b1-0451
+  def: from the place where you are
+  col: local products
+delicious = delicioso #adj
+  id: en-b1-0452
+  def: tasting very good
+  col: a delicious dish
+homemade = casero #adj
+  id: en-b1-0453
+  def: made at home
+  col: homemade bread
+appetizer = entrada, aperitivo #s
+  id: en-b1-0454
+  def: a small dish that you eat before the main meal
+  col: order an appetizer
+main course = plato principal #s
+  id: en-b1-0455
+  def: the biggest dish of a meal
+  col: the main course
+
+-- en-b1-cultura-l5 | La sociedad y el the
+society = sociedad #s
+  id: en-b1-0456
+  def: all the people who live together in a country or area
+  col: modern society
+  inc: sí
+culture = cultura #s
+  id: en-b1-0457
+  def: the ideas and customs of a group of people
+  col: a different culture
+history = historia #s
+  id: en-b1-0458
+  def: the study of the past
+  col: ancient history
+  inc: sí
+education = educación #s
+  id: en-b1-0459
+  def: the process of learning at school
+  col: a good education
+  inc: sí
+tourism = turismo #s
+  id: en-b1-0460
+  def: the business of visiting places for fun
+  col: the tourism industry
+  inc: sí
+politics = política #s
+  id: en-b1-0461
+  def: the work of governing a country
+  col: local politics
+  inc: sí
+science = ciencia #s
+  id: en-b1-0462
+  def: the study of the natural world
+  col: modern science
+  inc: sí
+prison = cárcel #s
+  id: en-b1-0463
+  def: a place where criminals are kept
+  col: go to prison
+
+-- en-b1-cultura-l6 | Buenos modales
+manners = modales #s
+  id: en-b1-0464
+  def: polite ways of behaving
+  col: good manners
+respect = respeto, respetar #s
+  id: en-b1-0465
+  def: a feeling of admiration for someone
+  col: show respect
+bow = hacer una reverencia #v
+  id: en-b1-0466
+  ipa: baʊ
+  def: to bend your body forward to show respect
+  col: bow to the king
+offend = ofender #v
+  id: en-b1-0467
+  def: to make someone feel angry or hurt
+  col: offend someone
+formal = formal #adj
+  id: en-b1-0468
+  def: serious and correct, not relaxed
+  col: formal clothes
+casual = informal, casual #adj
+  id: en-b1-0469
+  def: relaxed and not formal
+  col: casual clothes
+etiquette = etiqueta, protocolo #s
+  id: en-b1-0470
+  def: the rules of polite behavior
+  col: business etiquette
+  inc: sí
+
+== en-b1-noticias | B1 | Noticias | Cuenta lo que dijo alguien y habla de lo que pasa en el mundo.
+
+-- en-b1-noticias-l1 | Los medios
+newspaper = periódico #s
+  id: en-b1-0471
+  def: papers with news that are printed every day
+  col: read a newspaper
+headline = titular #s
+  id: en-b1-0472
+  def: the title of a news story
+  col: a big headline
+journalist = periodista #s
+  id: en-b1-0473
+  def: a person who writes or reports the news
+  col: a young journalist
+article = artículo #s
+  id: en-b1-0474
+  def: a piece of writing in a newspaper or a website
+  col: read an article
+reporter = reportero #s
+  id: en-b1-0475
+  def: a person who finds and tells news stories
+  col: a TV reporter
+media = medios de comunicación #s
+  id: en-b1-0476
+  def: newspapers, television and the internet
+  col: the social media
+  inc: sí
+broadcast = transmitir, transmisión #v
+  id: en-b1-0477
+  def: to send a program on TV or radio
+  col: broadcast live
+magazine = revista #s
+  id: en-b1-0478
+  def: a thin book with articles and pictures
+  col: a fashion magazine
+
+-- en-b1-noticias-l2 | Tipos de noticia
+election = elección #s
+  id: en-b1-0479
+  def: a time when people vote to choose a leader
+  col: win an election
+scandal = escándalo #s
+  id: en-b1-0480
+  def: a shocking event that makes people angry
+  col: a political scandal
+crime = crimen #s
+  id: en-b1-0481
+  def: an action that is against the law
+  col: commit a crime
+economy = economía #s
+  id: en-b1-0482
+  def: the system of money and business of a country
+  col: a strong economy
+breaking news = noticia de última hora #s
+  id: en-b1-0483
+  def: news that has just happened
+  col: watch the breaking news
+  inc: sí
+rumor = rumor #s
+  id: en-b1-0484
+  def: a story that people tell but may not be true
+  col: spread a rumor
+vote = votar, voto #v
+  id: en-b1-0485
+  def: to choose someone in an election
+  col: vote for a mayor
+
+-- en-b1-noticias-l3 | Verbos para contar
+announce = anunciar #v
+  id: en-b1-0486
+  def: to tell something to many people in an official way
+  col: announce the results
+admit = admitir #v
+  id: en-b1-0487
+  def: to say that something is true, often something bad
+  col: admit a mistake
+deny = negar #v
+  id: en-b1-0488
+  def: to say that something is not true
+  col: deny the truth
+explain = explicar #v
+  id: en-b1-0489
+  def: to make something clear to someone
+  col: explain the reason
+mention = mencionar #v
+  id: en-b1-0490
+  def: to speak about something for a short time
+  col: mention a name
+insist = insistir #v
+  id: en-b1-0491
+  def: to say again and again that something is true
+  col: insist on paying
+whisper = susurrar #v
+  id: en-b1-0492
+  def: to speak very quietly
+  col: whisper a secret
+
+-- en-b1-noticias-l4 | Sucesos
+disaster = desastre #s
+  id: en-b1-0493
+  def: a sudden event that causes a lot of damage
+  col: a natural disaster
+victim = víctima #s
+  id: en-b1-0494
+  def: a person who is hurt or killed
+  col: a victim of a crime
+survivor = sobreviviente #s
+  id: en-b1-0495
+  def: a person who lives after a very bad event
+  col: the only survivor
+evacuate = evacuar #v
+  id: en-b1-0496
+  def: to move people away from a place of danger
+  col: evacuate the building
+injured = herido #adj
+  id: en-b1-0497
+  def: hurt in an accident or attack
+  col: badly injured
+collapse = derrumbarse #v
+  id: en-b1-0498
+  def: to fall down suddenly
+  col: the bridge collapsed
+outbreak = brote #s
+  id: en-b1-0499
+  def: the sudden start of a disease or a fight
+  col: an outbreak of flu
+wildfire = incendio forestal #s
+  id: en-b1-0500
+  def: a big fire in a forest or field
+  col: a wildfire in the hills
+
+-- en-b1-noticias-l5 | Reportar lo dicho
+according to = según #prep
+  id: en-b1-0501
+  def: as said by someone or shown by a text
+  col: according to the news
+wonder = preguntarse #v
+  id: en-b1-0502
+  def: to want to know something
+  col: I wonder why
+point out = señalar #v
+  id: en-b1-0503
+  def: to tell someone a fact
+  col: point out a mistake
+let someone know = avisar a alguien #expr
+  id: en-b1-0504
+  def: to tell someone about something
+  col: let me know
+source = fuente #s
+  id: en-b1-0505
+  def: a person or a place that gives information
+  col: a reliable source
+confirm = confirmar #v
+  id: en-b1-0506
+  def: to say that something is true
+  col: confirm a reservation
+
+-- en-b1-noticias-l6 | Opinar sobre las noticias
+biased = parcial, sesgado #adj
+  id: en-b1-0507
+  def: not fair because it favors one side
+  col: a biased report
+accurate = preciso, exacto #adj
+  id: en-b1-0508
+  def: correct and true in every detail
+  col: accurate information
+misleading = engañoso #adj
+  id: en-b1-0509
+  def: giving a wrong idea
+  col: a misleading headline
+exaggerate = exagerar #v
+  id: en-b1-0510
+  def: to say that something is bigger or worse than it is
+  col: exaggerate the problem
+evidence = prueba, evidencia #s
+  id: en-b1-0511
+  def: facts that show that something is true
+  col: strong evidence
+  inc: sí
+fact = hecho, dato #s
+  id: en-b1-0512
+  def: something that is true
+  col: a well-known fact
+opinion = opinión #s
+  id: en-b1-0513
+  def: what you think about something
+  col: in my opinion
+official = oficial #adj
+  id: en-b1-0514
+  def: coming from an authority
+  col: an official statement
+
+== en-b1-libros | B1 | Libros, cine y música | Cuenta una historia y da tu opinión sobre una obra.
+
+-- en-b1-libros-l1 | Libros
+novel = novela #s
+  id: en-b1-0515
+  def: a long story that is not real
+  col: write a novel
+author = autor #s
+  id: en-b1-0516
+  def: a person who writes a book
+  col: a famous author
+chapter = capítulo #s
+  id: en-b1-0517
+  def: one of the main parts of a book
+  col: the first chapter
+bestseller = éxito de ventas #s
+  id: en-b1-0518
+  def: a book that sells very well
+  col: a bestseller
+fiction = ficción #s
+  id: en-b1-0519
+  def: stories that are not real
+  col: science fiction
+  inc: sí
+biography = biografía #s
+  id: en-b1-0520
+  def: the story of a person's life written by someone else
+  col: read a biography
+poetry = poesía #s
+  id: en-b1-0521
+  def: poems as a type of writing
+  col: write poetry
+  inc: sí
+publisher = editorial #s
+  id: en-b1-0522
+  def: a company that prints books
+  col: a book publisher
+
+-- en-b1-libros-l2 | Cine
+director = director (de cine) #s
+  id: en-b1-0523
+  def: the person who controls how a film is made
+  col: a film director
+actor = actor #s
+  id: en-b1-0524
+  def: a man who plays a role in a film
+  col: a famous actor
+actress = actriz #s
+  id: en-b1-0525
+  def: a woman who plays a role in a film
+  col: a young actress
+sequel = secuela #s
+  id: en-b1-0526
+  def: a film or book that continues a story
+  col: a sequel to the movie
+subtitle = subtítulo #s
+  id: en-b1-0527
+  def: words at the bottom of a screen that show what people say
+  col: watch with subtitles
+trailer = tráiler #s
+  id: en-b1-0528
+  def: a short video that advertises a film
+  col: watch the trailer
+soundtrack = banda sonora #s
+  id: en-b1-0529
+  def: the music of a film
+  col: a great soundtrack
+
+-- en-b1-libros-l3 | Música
+lyrics = letra (de canción) #s
+  id: en-b1-0530
+  def: the words of a song
+  col: learn the lyrics
+  inc: sí
+album = álbum #s
+  id: en-b1-0531
+  def: a collection of songs on one record
+  col: release an album
+composer = compositor #s
+  id: en-b1-0532
+  def: a person who writes music
+  col: a famous composer
+orchestra = orquesta #s
+  id: en-b1-0533
+  def: a large group of musicians who play together
+  col: a symphony orchestra
+melody = melodía #s
+  id: en-b1-0534
+  def: a group of notes that make a tune
+  col: a sweet melody
+rhythm = ritmo #s
+  id: en-b1-0535
+  def: a strong pattern of sounds in music
+  col: a fast rhythm
+instrument = instrumento #s
+  id: en-b1-0536
+  def: a thing that you play to make music
+  col: play an instrument
+choir = coro #s
+  id: en-b1-0537
+  def: a group of people who sing together
+  col: sing in a choir
+
+-- en-b1-libros-l4 | Géneros y estilos
+thriller = película de suspenso #s
+  id: en-b1-0538
+  def: an exciting story about crime or danger
+  col: a psychological thriller
+mystery = misterio #s
+  id: en-b1-0539
+  def: a story or event that is hard to explain
+  col: a murder mystery
+adventure = aventura #s
+  id: en-b1-0540
+  def: an exciting and unusual experience
+  col: an adventure story
+horror = terror #s
+  id: en-b1-0541
+  def: a type of story that is made to scare you
+  col: a horror film
+  inc: sí
+romance = romance #s
+  id: en-b1-0542
+  def: a love story
+  col: a romance novel
+predictable = predecible #adj
+  id: en-b1-0543
+  def: easy to know before it happens
+  col: a predictable ending
+moving = conmovedor #adj
+  id: en-b1-0544
+  def: making you feel strong emotions
+  col: a moving story
+gripping = absorbente, que atrapa #adj
+  id: en-b1-0545
+  def: so exciting that you cannot stop reading or watching
+  col: a gripping plot
+
+-- en-b1-libros-l5 | Contar una historia
+once upon a time = érase una vez #expr
+  id: en-b1-0546
+  def: words that start a story for children
+  col: once upon a time, there was a king
+after a while = después de un rato #expr
+  id: en-b1-0547
+  def: some time later
+  col: after a while, he left
+all of a sudden = de repente #expr
+  id: en-b1-0548
+  def: very quickly and without warning
+  col: all of a sudden, it rained
+long ago = hace mucho tiempo #expr
+  id: en-b1-0549
+  def: a very long time in the past
+  col: long ago, in a small town
+at the start = al comienzo #expr
+  id: en-b1-0550
+  def: in the first part
+  col: at the start of the film
+at the end = al final #expr
+  id: en-b1-0551
+  def: in the last part
+  col: at the end of the book
+while = mientras #conj
+  id: en-b1-0552
+  def: during the time that something else happens
+  col: while I was reading
+as = mientras, cuando #conj
+  id: en-b1-0553
+  def: at the same time as something else
+  col: as I walked home
+
+-- en-b1-libros-l6 | Dar tu opinión
+recommend = recomendar #v
+  id: en-b1-0554
+  def: to say that something is good
+  col: highly recommend
+review = reseña, reseñar #s
+  id: en-b1-0555
+  def: a text that gives opinions about a book or film
+  col: write a review
+entertaining = entretenido #adj
+  id: en-b1-0556
+  def: interesting and fun
+  col: an entertaining film
+overrated = sobrevalorado #adj
+  id: en-b1-0557
+  def: thought to be better than it really is
+  col: an overrated movie
+impressive = impresionante #adj
+  id: en-b1-0558
+  def: making you admire something
+  col: an impressive performance
+disappointing = decepcionante #adj
+  id: en-b1-0559
+  def: not as good as you hoped
+  col: a disappointing end
+unforgettable = inolvidable #adj
+  id: en-b1-0560
+  def: so good that you will always remember it
+  col: an unforgettable night
