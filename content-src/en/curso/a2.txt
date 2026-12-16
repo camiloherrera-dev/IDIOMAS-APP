@@ -272,3 +272,272 @@ land = aterrizar #v
   id: en-a2-0108
 take off = despegar #v
   id: en-a2-0109
+
+== en-a2-trabajo | A2 | Trabajo y estudio | Habla de tu trabajo, tus estudios y lo que tienes que hacer.
+
+-- en-a2-trabajo-l1 | Profesiones
+lawyer = abogado, abogada #s
+  id: en-a2-0110
+farmer = agricultor, campesino #s
+  id: en-a2-0111
+manager = gerente, jefe de área #s
+  id: en-a2-0112
+worker = trabajador, obrero #s
+  id: en-a2-0113
+firefighter = bombero, bombera #s
+  id: en-a2-0114
+plumber = plomero #s
+  id: en-a2-0115
+carpenter = carpintero #s
+  id: en-a2-0116
+
+-- en-a2-trabajo-l2 | En la oficina
+meeting = reunión #s
+  id: en-a2-0117
+report = informe #s
+  id: en-a2-0118
+task = tarea (de trabajo) #s
+  id: en-a2-0119
+printer = impresora #s
+  id: en-a2-0120
+file = archivo #s
+  id: en-a2-0121
+copy = copiar, copia #v
+  id: en-a2-0122
+sign = firmar #v
+  id: en-a2-0123
+screen = pantalla #s
+  id: en-a2-0124
+password = contraseña #s
+  id: en-a2-0125
+
+-- en-a2-trabajo-l3 | Reglas y obligaciones
+rule = regla, norma #s
+  id: en-a2-0126
+law = ley #s
+  id: en-a2-0127
+allowed = permitido #adj
+  id: en-a2-0128
+  pat: + to
+fix = arreglar, reparar #v
+  id: en-a2-0129
+fill out = llenar (un formulario) #v
+  id: en-a2-0130
+form = formulario #s
+  id: en-a2-0131
+serve = atender, servir #v
+  id: en-a2-0132
+
+-- en-a2-trabajo-l4 | Estudiar
+course = curso #s
+  id: en-a2-0133
+textbook = libro de texto #s
+  id: en-a2-0134
+note = apunte, nota #s
+  id: en-a2-0135
+essay = ensayo, redacción #s
+  id: en-a2-0136
+test = prueba, examen corto #s
+  id: en-a2-0137
+research = investigación #s
+  id: en-a2-0138
+  inc: sí
+skill = habilidad #s
+  id: en-a2-0139
+improve = mejorar #v
+  id: en-a2-0140
+
+-- en-a2-trabajo-l5 | Buscar empleo
+full-time = de tiempo completo #adj
+  id: en-a2-0141
+part-time = de medio tiempo #adj
+  id: en-a2-0142
+resume = hoja de vida #s
+  id: en-a2-0143
+  ipa: ˈrɛzəˌmeɪ
+shift = turno #s
+  id: en-a2-0144
+overtime = horas extras #s
+  id: en-a2-0145
+  inc: sí
+fire = despedir #v
+  id: en-a2-0146
+unemployed = desempleado #adj
+  id: en-a2-0147
+
+== en-a2-compras | A2 | Comparar y comprar en línea | Compara productos y compra por internet.
+
+-- en-a2-compras-l1 | Comprar en línea
+online = en línea #adv
+  id: en-a2-0148
+website = sitio web #s
+  id: en-a2-0149
+delivery = entrega, domicilio #s
+  id: en-a2-0150
+package = paquete #s
+  id: en-a2-0151
+cart = carrito #s
+  id: en-a2-0152
+click = hacer clic #v
+  id: en-a2-0153
+download = descargar #v
+  id: en-a2-0154
+search = buscar (en internet) #v
+  id: en-a2-0155
+
+-- en-a2-compras-l2 | Calidad y precio
+quality = calidad #s
+  id: en-a2-0156
+brand = marca #s
+  id: en-a2-0157
+discount = descuento #s
+  id: en-a2-0158
+offer = oferta, ofrecer #s
+  id: en-a2-0159
+receipt = recibo, factura de compra #s
+  id: en-a2-0160
+  n: La p no se pronuncia: suena «risít».
+worth = que vale la pena #adj
+  id: en-a2-0161
+warranty = garantía #s
+  id: en-a2-0162
+fake = falso, de imitación #adj
+  id: en-a2-0163
+
+-- en-a2-compras-l3 | Cómo son las cosas
+heavy = pesado #adj
+  id: en-a2-0164
+thin = delgado, fino #adj
+  id: en-a2-0165
+wide = ancho #adj
+  id: en-a2-0166
+strong = fuerte #adj
+  id: en-a2-0167
+weak = débil #adj
+  id: en-a2-0168
+soft = suave, blando #adj
+  id: en-a2-0169
+comfortable = cómodo #adj
+  id: en-a2-0170
+  n: Trampa de pronunciación: suena «cómfterbol», con tres sílabas.
+useful = útil #adj
+  id: en-a2-0171
+
+-- en-a2-compras-l4 | Aparatos
+laptop = computador portátil #s
+  id: en-a2-0172
+charger = cargador #s
+  id: en-a2-0173
+battery = batería, pila #s
+  id: en-a2-0174
+headphones = audífonos #s
+  id: en-a2-0175
+speaker = parlante #s
+  id: en-a2-0176
+keyboard = teclado #s
+  id: en-a2-0177
+app = aplicación (del celular) #s
+  id: en-a2-0178
+
+-- en-a2-compras-l5 | Verbos frasales con aparatos
+turn on = encender #v
+  id: en-a2-0179
+turn off = apagar #v
+  id: en-a2-0180
+plug in = conectar (a la corriente) #v
+  id: en-a2-0181
+log in = iniciar sesión #v
+  id: en-a2-0182
+look for = buscar #v
+  id: en-a2-0183
+find out = enterarse, averiguar #v
+  id: en-a2-0184
+pick up = recoger, contestar #v
+  id: en-a2-0185
+
+== en-a2-viajes | A2 | Viajes y hoteles | Reserva un cuarto, pide cosas con cortesía y resuelve problemas de viaje.
+
+-- en-a2-viajes-l1 | En el hotel
+front desk = recepción #s
+  id: en-a2-0186
+towel = toalla #s
+  id: en-a2-0187
+pillow = almohada #s
+  id: en-a2-0188
+blanket = cobija, manta #s
+  id: en-a2-0189
+soap = jabón #s
+  id: en-a2-0190
+bill = cuenta, factura #s
+  id: en-a2-0191
+noisy = ruidoso #adj
+  id: en-a2-0192
+heater = calefacción, calentador #s
+  id: en-a2-0193
+
+-- en-a2-viajes-l2 | Pedir con cortesía
+mind = importar, molestar #v
+  id: en-a2-0194
+  n: Do you mind if I sit? (¿le molesta si me siento?). Para decir que sí se puede: No, not at all.
+certainly = por supuesto, claro que sí #adv
+  id: en-a2-0195
+of course = claro, por supuesto #expr
+  id: en-a2-0196
+unfortunately = desafortunadamente #adv
+  id: en-a2-0197
+pardon = perdón, ¿cómo dijo? #interj
+  id: en-a2-0198
+hold on = esperar un momento #v
+  id: en-a2-0199
+
+-- en-a2-viajes-l3 | Problemas en el viaje
+steal = robar #v
+  id: en-a2-0200
+complain = quejarse #v
+  id: en-a2-0201
+leak = gotear, tener una fuga #v
+  id: en-a2-0202
+noise = ruido #s
+  id: en-a2-0203
+dirty = sucio #adj
+  id: en-a2-0204
+crowded = lleno de gente #adj
+  id: en-a2-0205
+missing = perdido, que falta #adj
+  id: en-a2-0206
+mistake = error #s
+  id: en-a2-0207
+
+-- en-a2-viajes-l4 | En el aeropuerto
+customs = aduana #s
+  id: en-a2-0208
+security = seguridad, control de seguridad #s
+  id: en-a2-0209
+boarding pass = pase de abordar #s
+  id: en-a2-0210
+carry-on = equipaje de mano #s
+  id: en-a2-0211
+  ipa: ˈkæriˌɑn
+passenger = pasajero #s
+  id: en-a2-0212
+layover = escala #s
+  id: en-a2-0213
+line = fila, cola #s
+  id: en-a2-0214
+  n: En EE. UU. se dice line, no queue.
+
+-- en-a2-viajes-l5 | De paseo
+castle = castillo #s
+  id: en-a2-0215
+square = plaza #s
+  id: en-a2-0216
+postcard = postal #s
+  id: en-a2-0217
+crowd = multitud #s
+  id: en-a2-0218
+entrance = entrada #s
+  id: en-a2-0219
+exit = salida #s
+  id: en-a2-0220
+  ff: sí
+  n: Exit no es «éxito» (eso es success). Es la salida de un lugar.
