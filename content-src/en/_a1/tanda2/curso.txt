@@ -1,0 +1,209 @@
+@@ NEW
+== en-a1-numeros | A1 | Números, hora y fechas | Cuenta, di la hora y las fechas.
+
+-- en-a1-numeros-l1 | Del 1 al 8
+one = uno #num
+  n: Se escribe «one» pero suena «uan».
+two = dos #num
+three = tres #num
+four = cuatro #num
+five = cinco #num
+six = seis #num
+seven = siete #num
+eight = ocho #num
+
+-- en-a1-numeros-l2 | Del 9 al 16
+nine = nueve #num
+ten = diez #num
+eleven = once #num
+twelve = doce #num
+thirteen = trece #num
+  n: Acento en la última sílaba (thir-TEEN). Ojo: thirty lleva el acento al principio (THIR-ty).
+fourteen = catorce #num
+fifteen = quince #num
+sixteen = dieciséis #num
+
+-- en-a1-numeros-l3 | Del 17 al 100
+seventeen = diecisiete #num
+eighteen = dieciocho #num
+nineteen = diecinueve #num
+twenty = veinte #num
+thirty = treinta #num
+forty = cuarenta #num
+  n: Forty se escribe sin u, pero fourteen sí la lleva.
+fifty = cincuenta #num
+hundred = cien #num
+
+-- en-a1-numeros-l4 | Más números y ordinales
+sixty = sesenta #num
+seventy = setenta #num
+eighty = ochenta #num
+ninety = noventa #num
+thousand = mil #num
+zero = cero #num
+first = primero #adj
+second = segundo #adj
+third = tercero #adj
+
+-- en-a1-numeros-l5 | Los días
+Monday = lunes #s
+Tuesday = martes #s
+Wednesday = miércoles #s
+  n: Se escribe Wed-nes-day, pero suena «uenzdei».
+Thursday = jueves #s
+Friday = viernes #s
+Saturday = sábado #s
+Sunday = domingo #s
+today = hoy #adv
+tomorrow = mañana (el día siguiente) #adv
+
+-- en-a1-numeros-l6 | Enero a junio
+January = enero #s
+February = febrero #s
+March = marzo #s
+April = abril #s
+May = mayo #s
+June = junio #s
+month = mes #s
+week = semana #s
+
+-- en-a1-numeros-l7 | Julio a diciembre
+July = julio #s
+August = agosto #s
+September = septiembre #s
+October = octubre #s
+November = noviembre #s
+December = diciembre #s
+year = año #s
+date = fecha #s
+  n: Date también es una «cita» romántica.
+
+-- en-a1-numeros-l8 | La hora
+day = día #s
+time = hora, tiempo, vez #s
+  n: What time is it? = ¿Qué hora es?
+hour = hora (60 minutos) #s
+minute = minuto #s
+  ipa: ˈmɪnɪt
+o'clock = en punto #adv
+half = mitad, media #s
+quarter = cuarto #s
+past = y (pasado de la hora) #prep
+birthday = cumpleaños #s
+
+== en-a1-rutina | A1 | Rutina diaria | Cuenta tu rutina y con qué frecuencia haces las cosas.
+
+-- en-a1-rutina-l1 | Por la mañana
+wake up = despertarse #v
+get up = levantarse #v
+breakfast = desayuno #s
+coffee = café (la bebida) #s
+  inc: sí
+tea = té #s
+  inc: sí
+eat = comer #v
+drink = beber, tomar #v
+take = tomar, llevar #v
+
+-- en-a1-rutina-l2 | Ir y venir
+shower = ducha #s
+  n: Take a shower = ducharse.
+go = ir #v
+come = venir, llegar #v
+start = empezar #v
+finish = terminar #v
+lunch = almuerzo #s
+dinner = comida de la noche, cena #s
+school = escuela, colegio #s
+
+-- en-a1-rutina-l3 | En casa
+read = leer #v
+  ipa: rid
+watch = mirar, ver (televisión) #v
+clean = limpiar #v
+cook = cocinar #v
+wash = lavar #v
+sleep = dormir #v
+bed = cama #s
+homework = tarea #s
+  inc: sí
+
+-- en-a1-rutina-l4 | ¿Cada cuánto?
+always = siempre #adv
+usually = normalmente #adv
+  n: Suena «yúyuali».
+often = a menudo, con frecuencia #adv
+sometimes = a veces #adv
+never = nunca #adv
+early = temprano #adv
+late = tarde (con retraso) #adv
+  n: «La tarde» (parte del día) es afternoon.
+once = una vez #adv
+  ff: sí
+  n: No significa «once» (eso es eleven).
+
+-- en-a1-rutina-l5 | Con otras personas
+call = llamar (por teléfono) #v
+talk = hablar, conversar #v
+  pat: + about
+ask = preguntar, pedir #v
+tell = decir, contar #v
+listen = escuchar #v
+  pat: + to
+wait = esperar #v
+walk = caminar #v
+
+== en-a1-casa | A1 | La casa | Describe tu casa y dónde están las cosas.
+
+-- en-a1-casa-l1 | Las habitaciones
+house = casa #s
+apartment = apartamento #s
+room = cuarto, habitación #s
+kitchen = cocina #s
+bathroom = baño #s
+bedroom = dormitorio, cuarto #s
+living room = sala #s
+garden = jardín #s
+door = puerta #s
+
+-- en-a1-casa-l2 | Los muebles
+table = mesa #s
+chair = silla #s
+window = ventana #s
+wall = pared #s
+floor = piso, suelo #s
+lamp = lámpara #s
+desk = escritorio #s
+shelf, shelves = estante #s
+
+-- en-a1-casa-l3 | Cosas de la casa
+fridge = nevera #s
+mirror = espejo #s
+picture = cuadro, foto, imagen #s
+clock = reloj de pared #s
+light = luz #s
+stairs = escaleras #s
+box = caja #s
+thing = cosa #s
+
+-- en-a1-casa-l4 | ¿Dónde está?
+next to = al lado de, junto a #prep
+between = entre #prep
+behind = detrás de #prep
+in front of = delante de, frente a #prep
+above = encima de, arriba de #prep
+inside = adentro, dentro de #prep
+outside = afuera, fuera de #prep
+
+-- en-a1-casa-l5 | Dentro de la casa
+open = abrir #v
+close = cerrar #v
+  ipa: kloʊz
+  n: Como verbo suena /kloʊz/. El adjetivo close (cercano) suena /kloʊs/.
+sit = sentarse #v
+put = poner #v
+find = encontrar #v
+look = mirar #v
+  pat: + at
+need = necesitar #v
+stand = estar de pie, pararse #v

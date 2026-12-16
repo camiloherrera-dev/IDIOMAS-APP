@@ -1,0 +1,653 @@
+
+== en-a1-hola | A1 | Hola | Saluda, preséntate y deletrea tu nombre.
+
+-- en-a1-hola-l1 | Saludos
+hello = hola #interj
+  id: en-a1-0001
+hi = hola (informal) #interj
+  id: en-a1-0002
+good = bueno, buen #adj
+  id: en-a1-0003
+  n: Good morning (hasta el mediodía), good afternoon (de tarde), good evening (al llegar de noche) y good night (al despedirte o irte a dormir).
+morning = mañana (parte del día) #s
+  id: en-a1-0004
+  n: «Mañana» como día siguiente es tomorrow, no morning.
+afternoon = tarde #s
+  id: en-a1-0005
+evening = tarde-noche #s
+  id: en-a1-0006
+night = noche #s
+  id: en-a1-0007
+goodbye = adiós #interj
+  id: en-a1-0008
+bye = chao #interj
+  id: en-a1-0009
+
+-- en-a1-hola-l2 | Presentarse
+name = nombre #s
+  id: en-a1-0010
+meet = conocer (a alguien), encontrarse #v
+  id: en-a1-0011
+nice = agradable, simpático #adj
+  id: en-a1-0012
+please = por favor #interj
+  id: en-a1-0013
+thanks = gracias #interj
+  id: en-a1-0014
+sorry = perdón, lo siento #interj
+  id: en-a1-0015
+welcome = bienvenido #adj
+  id: en-a1-0016
+  n: You're welcome significa «de nada».
+fine = bien #adj
+  id: en-a1-0017
+  n: I'm fine = estoy bien.
+
+-- en-a1-hola-l3 | Personas
+friend = amigo, amiga #s
+  id: en-a1-0018
+man, men = hombre #s
+  id: en-a1-0019
+woman, women = mujer #s
+  id: en-a1-0020
+boy = niño, chico #s
+  id: en-a1-0021
+girl = niña, chica #s
+  id: en-a1-0022
+excuse me = disculpe, con permiso #expr
+  id: en-a1-0023
+  ipa: ɪkˈskjuz mi
+again = otra vez, de nuevo #adv
+  id: en-a1-0024
+here = aquí #adv
+  id: en-a1-0025
+
+-- en-a1-hola-l4 | Deletrear
+spell = deletrear, escribir letra por letra #v
+  id: en-a1-0026
+letter = letra #s
+  id: en-a1-0027
+  n: También significa «carta», pero aquí es una letra del alfabeto.
+say = decir #v
+  id: en-a1-0028
+write = escribir #v
+  id: en-a1-0029
+word = palabra #s
+  id: en-a1-0030
+slow = lento, despacio #adj
+  id: en-a1-0031
+understand = entender #v
+  id: en-a1-0032
+mean = significar, querer decir #v
+  id: en-a1-0033
+
+-- en-a1-hola-l5 | Lo básico
+English = inglés #s
+  id: en-a1-0034
+  n: Los idiomas y las nacionalidades van siempre con mayúscula.
+Spanish = español #s
+  id: en-a1-0035
+speak = hablar #v
+  id: en-a1-0036
+know = saber, conocer (a una persona) #v
+  id: en-a1-0037
+help = ayudar #v
+  id: en-a1-0038
+question = pregunta #s
+  id: en-a1-0039
+answer = respuesta #s
+  id: en-a1-0040
+
+== en-a1-paises | A1 | Personas y países | Di de dónde eres, dónde vives y a qué te dedicas.
+
+-- en-a1-paises-l1 | ¿Dónde vives?
+country = país #s
+  id: en-a1-0041
+city = ciudad #s
+  id: en-a1-0042
+town = pueblo, ciudad pequeña #s
+  id: en-a1-0043
+live = vivir #v
+  id: en-a1-0044
+  ipa: lɪv
+  pat: + in
+  n: Como verbo suena /lɪv/ («liv»). El adjetivo live (en vivo) suena distinto.
+world = mundo #s
+  id: en-a1-0045
+home = casa, hogar #s
+  id: en-a1-0046
+  n: Se dice at home (en casa) y go home (ir a casa, sin to).
+born = nacido #adj
+  id: en-a1-0047
+  n: Se usa con was o were: I was born in Cali.
+
+-- en-a1-paises-l2 | Trabajo y estudios
+job = trabajo, empleo #s
+  id: en-a1-0048
+work = trabajar #v
+  id: en-a1-0049
+student = estudiante #s
+  id: en-a1-0050
+teacher = profesor, profesora #s
+  id: en-a1-0051
+engineer = ingeniero, ingeniera #s
+  id: en-a1-0052
+  n: El acento va en la última sílaba: en-ji-NIR.
+nurse = enfermero, enfermera #s
+  id: en-a1-0053
+office = oficina #s
+  id: en-a1-0054
+company = empresa #s
+  id: en-a1-0055
+
+-- en-a1-paises-l3 | Cómo estás
+married = casado #adj
+  id: en-a1-0056
+  pat: + to
+single = soltero #adj
+  id: en-a1-0057
+  n: Single también significa «sencillo» o «de ida».
+old = viejo, mayor #adj
+  id: en-a1-0058
+young = joven #adj
+  id: en-a1-0059
+busy = ocupado #adj
+  id: en-a1-0060
+happy = feliz, contento #adj
+  id: en-a1-0061
+sad = triste #adj
+  id: en-a1-0062
+tired = cansado #adj
+  id: en-a1-0063
+
+-- en-a1-paises-l4 | Mis cosas
+book = libro #s
+  id: en-a1-0064
+pen = bolígrafo #s
+  id: en-a1-0065
+bag = bolso, bolsa #s
+  id: en-a1-0066
+key = llave #s
+  id: en-a1-0067
+phone = teléfono, celular #s
+  id: en-a1-0068
+notebook = cuaderno #s
+  id: en-a1-0069
+wallet = billetera #s
+  id: en-a1-0070
+paper = papel #s
+  id: en-a1-0071
+  inc: sí
+
+-- en-a1-paises-l5 | Cómo es
+new = nuevo #adj
+  id: en-a1-0072
+big = grande #adj
+  id: en-a1-0073
+small = pequeño #adj
+  id: en-a1-0074
+bad = malo #adj
+  id: en-a1-0075
+beautiful = hermoso, bonito #adj
+  id: en-a1-0076
+right = correcto #adj
+  id: en-a1-0077
+  n: Right también significa «derecha».
+wrong = incorrecto, equivocado #adj
+  id: en-a1-0078
+
+== en-a1-familia | A1 | Familia y descripciones | Habla de tu familia y describe a las personas.
+
+-- en-a1-familia-l1 | Mi familia
+mother = madre #s
+  id: en-a1-0079
+father = padre #s
+  id: en-a1-0080
+mom = mamá #s
+  id: en-a1-0081
+  uk: mum
+dad = papá #s
+  id: en-a1-0082
+parent = padre o madre #s
+  id: en-a1-0083
+  ff: sí
+  n: Parents son «los padres». Los «parientes» son relatives.
+brother = hermano #s
+  id: en-a1-0084
+sister = hermana #s
+  id: en-a1-0085
+child, children = niño, hijo #s
+  id: en-a1-0086
+  n: Child sirve para «hijo» sin decir si es varón o mujer.
+
+-- en-a1-familia-l2 | Más familia
+son = hijo (varón) #s
+  id: en-a1-0087
+daughter = hija #s
+  id: en-a1-0088
+wife, wives = esposa #s
+  id: en-a1-0089
+husband = esposo #s
+  id: en-a1-0090
+grandmother = abuela #s
+  id: en-a1-0091
+grandfather = abuelo #s
+  id: en-a1-0092
+uncle = tío #s
+  id: en-a1-0093
+aunt = tía #s
+  id: en-a1-0094
+
+-- en-a1-familia-l3 | Parientes y mascotas
+cousin = primo, prima #s
+  id: en-a1-0095
+relative = pariente #s
+  id: en-a1-0096
+  ff: sí
+  n: No significa «relativo». Es un miembro de tu familia.
+baby, babies = bebé #s
+  id: en-a1-0097
+twin = gemelo, gemela #s
+  id: en-a1-0098
+dog = perro #s
+  id: en-a1-0099
+cat = gato #s
+  id: en-a1-0100
+bird = pájaro, ave #s
+  id: en-a1-0101
+pet = mascota #s
+  id: en-a1-0102
+
+-- en-a1-familia-l4 | Cómo se ven
+tall = alto #adj
+  id: en-a1-0103
+short = bajo, corto #adj
+  id: en-a1-0104
+long = largo #adj
+  id: en-a1-0105
+hair = pelo, cabello #s
+  id: en-a1-0106
+  inc: sí
+eye = ojo #s
+  id: en-a1-0107
+face = cara, rostro #s
+  id: en-a1-0108
+dark = oscuro #adj
+  id: en-a1-0109
+glasses = gafas, lentes #s
+  id: en-a1-0110
+  n: Siempre va en plural: my glasses are new.
+
+-- en-a1-familia-l5 | Cómo son
+funny = gracioso, divertido #adj
+  id: en-a1-0111
+  n: No significa «raro» (eso es strange).
+kind = amable #adj
+  id: en-a1-0112
+friendly = amistoso, simpático #adj
+  id: en-a1-0113
+smart = inteligente, listo #adj
+  id: en-a1-0114
+shy = tímido #adj
+  id: en-a1-0115
+quiet = callado, tranquilo #adj
+  id: en-a1-0116
+lazy = perezoso #adj
+  id: en-a1-0117
+really = muy, de verdad #adv
+  id: en-a1-0118
+
+== en-a1-numeros | A1 | Números, hora y fechas | Cuenta, di la hora y las fechas.
+
+-- en-a1-numeros-l1 | Del 1 al 8
+one = uno #num
+  id: en-a1-0119
+  n: Se escribe «one» pero suena «uan».
+two = dos #num
+  id: en-a1-0120
+three = tres #num
+  id: en-a1-0121
+four = cuatro #num
+  id: en-a1-0122
+five = cinco #num
+  id: en-a1-0123
+six = seis #num
+  id: en-a1-0124
+seven = siete #num
+  id: en-a1-0125
+eight = ocho #num
+  id: en-a1-0126
+
+-- en-a1-numeros-l2 | Del 9 al 16
+nine = nueve #num
+  id: en-a1-0127
+ten = diez #num
+  id: en-a1-0128
+eleven = once #num
+  id: en-a1-0129
+twelve = doce #num
+  id: en-a1-0130
+thirteen = trece #num
+  id: en-a1-0131
+  n: Acento en la última sílaba (thir-TEEN). Ojo: thirty lleva el acento al principio (THIR-ty).
+fourteen = catorce #num
+  id: en-a1-0132
+fifteen = quince #num
+  id: en-a1-0133
+sixteen = dieciséis #num
+  id: en-a1-0134
+
+-- en-a1-numeros-l3 | Del 17 al 100
+seventeen = diecisiete #num
+  id: en-a1-0135
+eighteen = dieciocho #num
+  id: en-a1-0136
+nineteen = diecinueve #num
+  id: en-a1-0137
+twenty = veinte #num
+  id: en-a1-0138
+thirty = treinta #num
+  id: en-a1-0139
+forty = cuarenta #num
+  id: en-a1-0140
+  n: Forty se escribe sin u, pero fourteen sí la lleva.
+fifty = cincuenta #num
+  id: en-a1-0141
+hundred = cien #num
+  id: en-a1-0142
+
+-- en-a1-numeros-l4 | Más números y ordinales
+sixty = sesenta #num
+  id: en-a1-0143
+seventy = setenta #num
+  id: en-a1-0144
+eighty = ochenta #num
+  id: en-a1-0145
+ninety = noventa #num
+  id: en-a1-0146
+thousand = mil #num
+  id: en-a1-0147
+zero = cero #num
+  id: en-a1-0148
+first = primero #adj
+  id: en-a1-0149
+second = segundo #adj
+  id: en-a1-0150
+third = tercero #adj
+  id: en-a1-0151
+
+-- en-a1-numeros-l5 | Los días
+Monday = lunes #s
+  id: en-a1-0152
+Tuesday = martes #s
+  id: en-a1-0153
+Wednesday = miércoles #s
+  id: en-a1-0154
+  n: Se escribe Wed-nes-day, pero suena «uenzdei».
+Thursday = jueves #s
+  id: en-a1-0155
+Friday = viernes #s
+  id: en-a1-0156
+Saturday = sábado #s
+  id: en-a1-0157
+Sunday = domingo #s
+  id: en-a1-0158
+today = hoy #adv
+  id: en-a1-0159
+tomorrow = mañana (el día siguiente) #adv
+  id: en-a1-0160
+
+-- en-a1-numeros-l6 | Enero a junio
+January = enero #s
+  id: en-a1-0161
+February = febrero #s
+  id: en-a1-0162
+March = marzo #s
+  id: en-a1-0163
+April = abril #s
+  id: en-a1-0164
+May = mayo #s
+  id: en-a1-0165
+June = junio #s
+  id: en-a1-0166
+month = mes #s
+  id: en-a1-0167
+week = semana #s
+  id: en-a1-0168
+
+-- en-a1-numeros-l7 | Julio a diciembre
+July = julio #s
+  id: en-a1-0169
+August = agosto #s
+  id: en-a1-0170
+September = septiembre #s
+  id: en-a1-0171
+October = octubre #s
+  id: en-a1-0172
+November = noviembre #s
+  id: en-a1-0173
+December = diciembre #s
+  id: en-a1-0174
+year = año #s
+  id: en-a1-0175
+date = fecha #s
+  id: en-a1-0176
+  n: Date también es una «cita» romántica.
+
+-- en-a1-numeros-l8 | La hora
+day = día #s
+  id: en-a1-0177
+time = hora, tiempo, vez #s
+  id: en-a1-0178
+  n: What time is it? = ¿Qué hora es?
+hour = hora (60 minutos) #s
+  id: en-a1-0179
+minute = minuto #s
+  id: en-a1-0180
+  ipa: ˈmɪnɪt
+o'clock = en punto #adv
+  id: en-a1-0181
+half = mitad, media #s
+  id: en-a1-0182
+quarter = cuarto #s
+  id: en-a1-0183
+past = y (pasado de la hora) #prep
+  id: en-a1-0184
+birthday = cumpleaños #s
+  id: en-a1-0185
+
+== en-a1-rutina | A1 | Rutina diaria | Cuenta tu rutina y con qué frecuencia haces las cosas.
+
+-- en-a1-rutina-l1 | Por la mañana
+wake up = despertarse #v
+  id: en-a1-0186
+get up = levantarse #v
+  id: en-a1-0187
+breakfast = desayuno #s
+  id: en-a1-0188
+coffee = café (la bebida) #s
+  id: en-a1-0189
+  inc: sí
+tea = té #s
+  id: en-a1-0190
+  inc: sí
+eat = comer #v
+  id: en-a1-0191
+drink = beber, tomar #v
+  id: en-a1-0192
+take = tomar, llevar #v
+  id: en-a1-0193
+
+-- en-a1-rutina-l2 | Ir y venir
+shower = ducha #s
+  id: en-a1-0194
+  n: Take a shower = ducharse.
+go = ir #v
+  id: en-a1-0195
+come = venir, llegar #v
+  id: en-a1-0196
+start = empezar #v
+  id: en-a1-0197
+finish = terminar #v
+  id: en-a1-0198
+lunch = almuerzo #s
+  id: en-a1-0199
+dinner = comida de la noche, cena #s
+  id: en-a1-0200
+school = escuela, colegio #s
+  id: en-a1-0201
+
+-- en-a1-rutina-l3 | En casa
+read = leer #v
+  id: en-a1-0202
+  ipa: rid
+watch = mirar, ver (televisión) #v
+  id: en-a1-0203
+clean = limpiar #v
+  id: en-a1-0204
+cook = cocinar #v
+  id: en-a1-0205
+wash = lavar #v
+  id: en-a1-0206
+sleep = dormir #v
+  id: en-a1-0207
+bed = cama #s
+  id: en-a1-0208
+homework = tarea #s
+  id: en-a1-0209
+  inc: sí
+
+-- en-a1-rutina-l4 | ¿Cada cuánto?
+always = siempre #adv
+  id: en-a1-0210
+usually = normalmente #adv
+  id: en-a1-0211
+  n: Suena «yúyuali».
+often = a menudo, con frecuencia #adv
+  id: en-a1-0212
+sometimes = a veces #adv
+  id: en-a1-0213
+never = nunca #adv
+  id: en-a1-0214
+early = temprano #adv
+  id: en-a1-0215
+late = tarde (con retraso) #adv
+  id: en-a1-0216
+  n: «La tarde» (parte del día) es afternoon.
+once = una vez #adv
+  id: en-a1-0217
+  ff: sí
+  n: No significa «once» (eso es eleven).
+
+-- en-a1-rutina-l5 | Con otras personas
+call = llamar (por teléfono) #v
+  id: en-a1-0218
+talk = hablar, conversar #v
+  id: en-a1-0219
+  pat: + about
+ask = preguntar, pedir #v
+  id: en-a1-0220
+tell = decir, contar #v
+  id: en-a1-0221
+listen = escuchar #v
+  id: en-a1-0222
+  pat: + to
+wait = esperar #v
+  id: en-a1-0223
+walk = caminar #v
+  id: en-a1-0224
+
+== en-a1-casa | A1 | La casa | Describe tu casa y dónde están las cosas.
+
+-- en-a1-casa-l1 | Las habitaciones
+house = casa #s
+  id: en-a1-0225
+apartment = apartamento #s
+  id: en-a1-0226
+room = cuarto, habitación #s
+  id: en-a1-0227
+kitchen = cocina #s
+  id: en-a1-0228
+bathroom = baño #s
+  id: en-a1-0229
+bedroom = dormitorio, cuarto #s
+  id: en-a1-0230
+living room = sala #s
+  id: en-a1-0231
+garden = jardín #s
+  id: en-a1-0232
+door = puerta #s
+  id: en-a1-0233
+
+-- en-a1-casa-l2 | Los muebles
+table = mesa #s
+  id: en-a1-0234
+chair = silla #s
+  id: en-a1-0235
+window = ventana #s
+  id: en-a1-0236
+wall = pared #s
+  id: en-a1-0237
+floor = piso, suelo #s
+  id: en-a1-0238
+lamp = lámpara #s
+  id: en-a1-0239
+desk = escritorio #s
+  id: en-a1-0240
+shelf, shelves = estante #s
+  id: en-a1-0241
+
+-- en-a1-casa-l3 | Cosas de la casa
+fridge = nevera #s
+  id: en-a1-0242
+mirror = espejo #s
+  id: en-a1-0243
+picture = cuadro, foto, imagen #s
+  id: en-a1-0244
+clock = reloj de pared #s
+  id: en-a1-0245
+light = luz #s
+  id: en-a1-0246
+stairs = escaleras #s
+  id: en-a1-0247
+box = caja #s
+  id: en-a1-0248
+thing = cosa #s
+  id: en-a1-0249
+
+-- en-a1-casa-l4 | ¿Dónde está?
+next to = al lado de, junto a #prep
+  id: en-a1-0250
+between = entre #prep
+  id: en-a1-0251
+behind = detrás de #prep
+  id: en-a1-0252
+in front of = delante de, frente a #prep
+  id: en-a1-0253
+above = encima de, arriba de #prep
+  id: en-a1-0254
+inside = adentro, dentro de #prep
+  id: en-a1-0255
+outside = afuera, fuera de #prep
+  id: en-a1-0256
+
+-- en-a1-casa-l5 | Dentro de la casa
+open = abrir #v
+  id: en-a1-0257
+close = cerrar #v
+  id: en-a1-0258
+  ipa: kloʊz
+  n: Como verbo suena /kloʊz/. El adjetivo close (cercano) suena /kloʊs/.
+sit = sentarse #v
+  id: en-a1-0259
+put = poner #v
+  id: en-a1-0260
+find = encontrar #v
+  id: en-a1-0261
+look = mirar #v
+  id: en-a1-0262
+  pat: + at
+need = necesitar #v
+  id: en-a1-0263
+stand = estar de pie, pararse #v
+  id: en-a1-0264
