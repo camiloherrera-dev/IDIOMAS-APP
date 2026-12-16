@@ -1,0 +1,274 @@
+
+== en-a2-historia | A2 | Mi historia | Cuenta cómo creciste y qué cambios ha tenido tu vida.
+
+-- en-a2-historia-l1 | Cuando era niño
+childhood = infancia #s
+  id: en-a2-0001
+kid = niño, niña (informal) #s
+  id: en-a2-0002
+toy = juguete #s
+  id: en-a2-0003
+neighbor = vecino, vecina #s
+  id: en-a2-0004
+village = pueblo #s
+  id: en-a2-0005
+farm = finca, granja #s
+  id: en-a2-0006
+grow up = crecer #v
+  id: en-a2-0007
+teenager = adolescente #s
+  id: en-a2-0008
+
+-- en-a2-historia-l2 | En la escuela
+subject = materia, asignatura #s
+  id: en-a2-0009
+  ipa: ˈsʌbdʒɪkt
+exam = examen #s
+  id: en-a2-0010
+pass = aprobar, pasar #v
+  id: en-a2-0011
+fail = reprobar, fallar #v
+  id: en-a2-0012
+college = universidad (en EE. UU.) #s
+  id: en-a2-0013
+  ff: sí
+  n: Cuidado: college no es «colegio». El colegio es school.
+graduate = graduarse #v
+  id: en-a2-0014
+  ipa: ˈɡrædʒuˌeɪt
+lesson = clase, lección #s
+  id: en-a2-0015
+grade = nota, calificación #s
+  id: en-a2-0016
+
+-- en-a2-historia-l3 | Cambios de vida
+marry = casarse con #v
+  id: en-a2-0017
+  n: Se dice marry her, sin with. Y get married para «casarse» en general.
+fall in love = enamorarse #v
+  id: en-a2-0018
+quit = dejar, renunciar a #v
+  id: en-a2-0019
+retire = jubilarse #v
+  id: en-a2-0020
+die = morir #v
+  id: en-a2-0021
+become = llegar a ser, volverse #v
+  id: en-a2-0022
+
+-- en-a2-historia-l4 | Primeros trabajos
+career = carrera profesional, trayectoria #s
+  id: en-a2-0023
+  ff: sí
+  n: Career no es la carrera universitaria (eso es degree o major): es la vida profesional.
+boss = jefe, jefa #s
+  id: en-a2-0024
+coworker = compañero de trabajo #s
+  id: en-a2-0025
+hire = contratar #v
+  id: en-a2-0026
+earn = ganar (dinero) #v
+  id: en-a2-0027
+apply = solicitar, postularse #v
+  id: en-a2-0028
+  pat: + for
+  n: Apply for a job es «postularse a un trabajo»; no significa «aplicar» un método.
+customer = cliente #s
+  id: en-a2-0029
+
+-- en-a2-historia-l5 | Cómo se cuenta una historia
+at first = al principio #expr
+  id: en-a2-0030
+in the end = al final #expr
+  id: en-a2-0031
+recently = hace poco, recientemente #adv
+  id: en-a2-0032
+nowadays = hoy en día #adv
+  id: en-a2-0033
+anymore = ya no, más #adv
+  id: en-a2-0034
+age = edad #s
+  id: en-a2-0035
+century = siglo #s
+  id: en-a2-0036
+  n: Se pronuncia «sénchuri».
+
+== en-a2-experiencias | A2 | Experiencias | Cuenta lo que has hecho y lo que nunca has hecho.
+
+-- en-a2-experiencias-l1 | ¿Alguna vez?
+ever = alguna vez #adv
+  id: en-a2-0037
+already = ya #adv
+  id: en-a2-0038
+yet = todavía, aún #adv
+  id: en-a2-0039
+  n: Yet va al final: I haven't finished yet. Ya (en una pregunta) también es yet.
+twice = dos veces #adv
+  id: en-a2-0040
+so far = hasta ahora #expr
+  id: en-a2-0041
+lately = últimamente #adv
+  id: en-a2-0042
+
+-- en-a2-experiencias-l2 | Lugares que visité
+abroad = en el extranjero #adv
+  id: en-a2-0043
+island = isla #s
+  id: en-a2-0044
+  n: La s no se pronuncia: suena «áilend».
+waterfall = cascada #s
+  id: en-a2-0045
+cave = cueva #s
+  id: en-a2-0046
+forest = bosque #s
+  id: en-a2-0047
+hill = colina, loma #s
+  id: en-a2-0048
+wild = salvaje, silvestre #adj
+  id: en-a2-0049
+path = camino, sendero #s
+  id: en-a2-0050
+
+-- en-a2-experiencias-l3 | Comidas nuevas
+taste = probar, saber a #v
+  id: en-a2-0051
+spicy = picante #adj
+  id: en-a2-0052
+sweet = dulce #adj
+  id: en-a2-0053
+salty = salado #adj
+  id: en-a2-0054
+fresh = fresco #adj
+  id: en-a2-0055
+raw = crudo #adj
+  id: en-a2-0056
+bitter = amargo #adj
+  id: en-a2-0057
+
+-- en-a2-experiencias-l4 | Cosas que he hecho
+build = construir #v
+  id: en-a2-0058
+paint = pintar #v
+  id: en-a2-0059
+dive = bucear #v
+  id: en-a2-0060
+  formas: dove dived
+camp = acampar #v
+  id: en-a2-0061
+hike = caminar por la montaña, hacer senderismo #v
+  id: en-a2-0062
+grow = cultivar, crecer #v
+  id: en-a2-0063
+save = ahorrar, guardar, salvar #v
+  id: en-a2-0064
+join = unirse a #v
+  id: en-a2-0065
+
+-- en-a2-experiencias-l5 | Cómo me sentí
+proud = orgulloso #adj
+  id: en-a2-0066
+  pat: + of
+scared = asustado #adj
+  id: en-a2-0067
+worried = preocupado #adj
+  id: en-a2-0068
+glad = contento, feliz #adj
+  id: en-a2-0069
+embarrassed = avergonzado #adj
+  id: en-a2-0070
+  ff: sí
+  n: Embarrassed no es «embarazada». Embarazada es pregnant.
+angry = enojado, bravo #adj
+  id: en-a2-0071
+upset = molesto, disgustado #adj
+  id: en-a2-0072
+lonely = solo (que siente soledad) #adj
+  id: en-a2-0073
+
+== en-a2-planes | A2 | Planes y fines de semana | Habla de tus planes, de lo que podría pasar y de tu fin de semana.
+
+-- en-a2-planes-l1 | Mis planes
+hope = esperar, tener esperanza #v
+  id: en-a2-0074
+probably = probablemente #adv
+  id: en-a2-0075
+perhaps = quizás, tal vez #adv
+  id: en-a2-0076
+definitely = definitivamente, sin duda #adv
+  id: en-a2-0077
+promise = prometer #v
+  id: en-a2-0078
+look forward to = tener ganas de, esperar con ilusión #v
+  id: en-a2-0079
+  pat: + -ing
+  n: Después de to va un verbo en -ing: I look forward to seeing you.
+
+-- en-a2-planes-l2 | El fin de semana
+sleep in = dormir hasta tarde #v
+  id: en-a2-0080
+stay in = quedarse en casa #v
+  id: en-a2-0081
+go out = salir #v
+  id: en-a2-0082
+hang out = pasar el rato #v
+  id: en-a2-0083
+mall = centro comercial #s
+  id: en-a2-0084
+nap = siesta #s
+  id: en-a2-0085
+chat = charlar, chatear #v
+  id: en-a2-0086
+errand = diligencia, mandado #s
+  id: en-a2-0087
+
+-- en-a2-planes-l3 | Preparar la agenda
+schedule = horario, agenda #s
+  id: en-a2-0088
+  n: En EE. UU. se dice «skédyul».
+match = partido (de fútbol, tenis) #s
+  id: en-a2-0089
+deadline = fecha límite #s
+  id: en-a2-0090
+ready = listo #adj
+  id: en-a2-0091
+pack = empacar #v
+  id: en-a2-0092
+borrow = pedir prestado #v
+  id: en-a2-0093
+lend = prestar #v
+  id: en-a2-0094
+rent = alquilar, arrendar #v
+  id: en-a2-0095
+
+-- en-a2-planes-l4 | ¿Qué tiempo hará?
+forecast = pronóstico #s
+  id: en-a2-0096
+chance = posibilidad, oportunidad #s
+  id: en-a2-0097
+wet = mojado #adj
+  id: en-a2-0098
+dry = seco #adj
+  id: en-a2-0099
+freezing = muy frío, helado #adj
+  id: en-a2-0100
+fog = niebla #s
+  id: en-a2-0101
+
+-- en-a2-planes-l5 | Un viaje planeado
+luggage = equipaje #s
+  id: en-a2-0102
+  inc: sí
+journey = viaje (largo) #s
+  id: en-a2-0103
+route = ruta #s
+  id: en-a2-0104
+driver = conductor #s
+  id: en-a2-0105
+board = abordar #v
+  id: en-a2-0106
+fare = tarifa, pasaje (precio) #s
+  id: en-a2-0107
+land = aterrizar #v
+  id: en-a2-0108
+take off = despegar #v
+  id: en-a2-0109
