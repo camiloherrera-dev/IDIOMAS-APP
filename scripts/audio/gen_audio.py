@@ -47,6 +47,8 @@ def keys_for(lang, level):
         return plain, voiced
 
     def add(t):
+        # en inglés las preguntas de A1 y A2 están en español (no se leen con voz inglesa)
+        if lang == 'en' and isinstance(t, str) and re.search('[¿¡áéíóúñ]', t): return
         if isinstance(t, str) and t.strip(): plain.add(norm(t))
 
     for term in json.load(open(f'{content}/vocab/{level}.json', encoding='utf-8')):
@@ -122,13 +124,16 @@ def kid(lang, key):
 # decimales y las unidades, y qué grafías equivalentes se igualan (Whisper escribe cifras, el texto lleva letras)
 # al rescatar, las palabras y frases muy cortas se verifican dentro de una frase portadora («Eu digo oi.»): Whisper
 # alucina con un audio de una sola palabra aunque esté bien dicho, y con una frase normal casi no se equivoca
-CARRIER = {'pt': 'Eu digo'}
-NUM = {'de': 'de', 'pt': 'pt_BR'}
-KOMMA = {'de': ' komma ', 'pt': ' vírgula '}
+CARRIER = {'pt': 'Eu digo', 'en': 'I say'}
+NUM = {'de': 'de', 'pt': 'pt_BR', 'en': 'en'}
+KOMMA = {'de': ' komma ', 'pt': ' vírgula ', 'en': ' point '}
 
 
 def number_words(t, lang):
     from num2words import num2words
+    if lang == 'en':  # decimales con punto; los miles ya vienen sin coma
+        return re.sub(r'\d+(\.\d+)?', lambda m: num2words(float(m[0]) if '.' in m[0] else int(m[0]), lang='en').replace('-', ' ').replace(',', ''), t)
+
     def rep(m):
         a, _, b = m.group(0).replace('.', '').partition(',')
         w = num2words(int(a), lang=NUM[lang])
@@ -144,6 +149,16 @@ def letters(t, lang):
     elif lang == 'pt':
         t = re.sub(r'r\$\s*(\d[\d.,]*)', r'\1 reais', t).replace('%', ' por cento ').replace('€', ' euros ')
         t = re.sub(r'\b(\d{1,2})\s*h\s*(\d{2})?\b', lambda m: f'{m[1]} horas' + (f' {m[2]}' if m[2] else ''), t)
+    elif lang == 'en':
+        # Whisper escribe cifras, símbolos y a veces la ortografía británica: se igualan con el texto en letras
+        t = re.sub(r'\$\s*(\d[\d,.]*)', r'\1 dollars', t).replace('%', ' percent ').replace('€', ' euros ')
+        t = re.sub(r'\b(\d{1,2}):(\d{2})\b', r'\1 \2', t)
+        t = re.sub(r'(?<=\d),(?=\d{3}\b)', '', t)  # 1,000 = 1000
+        t = re.sub(r'\b(\d+)(st|nd|rd|th)\b', r'\1', t)
+        t = re.sub(r'\b(ok|okay)\b', 'ok', t)
+        for uk, us in (('colour', 'color'), ('favourite', 'favorite'), ('centre', 'center'), ('realise', 'realize'),
+                       ('organise', 'organize'), ('neighbour', 'neighbor'), ('grey', 'gray'), ('mum', 'mom')):
+            t = t.replace(uk, us)
     t = number_words(t, lang).replace('ß', 'ss')  # después de los números: «dreißig» también lleva ß
     if lang == 'de':
         # Whisper escribe 100 y 1000 en cifras: «einhundert» y «hundert» son lo mismo
@@ -218,7 +233,7 @@ def main():
     engines = {}
 
     kokoro = load_cfg(lang).get('engine') == 'kokoro'
-    LANG_CODE = {'pt': 'pt-br'}  # código de espeak-ng de Kokoro
+    LANG_CODE = {'pt': 'pt-br', 'en': 'en-us'}  # código de espeak-ng de Kokoro
 
     def tts_for(name, noise):
         if kokoro: noise = None  # Kokoro no tiene variantes de ruido: un solo motor para todas las voces
