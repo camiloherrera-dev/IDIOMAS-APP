@@ -1,4 +1,16 @@
-import { Crown, BookOpenText, Check, Compass, Ear, Exam, LockSimple, PuzzlePiece, Repeat, Star } from '@phosphor-icons/react';
+import {
+  Crown,
+  BookOpenText,
+  Check,
+  Compass,
+  Ear,
+  Exam,
+  Lightning,
+  LockSimple,
+  PuzzlePiece,
+  Repeat,
+  Star,
+} from '@phosphor-icons/react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
@@ -9,6 +21,7 @@ import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { Segmented } from '@/components/ui/Segmented';
 import { flattenLessons, isUnlocked, levelsOf, nextLesson } from '@/core/lessons';
 import { placementLevels } from '@/core/exams';
+import { sweepPendingLevels } from '@/core/sweep';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useStudyState } from '@/hooks/useStudyState';
 import { useLiveQuery } from 'dexie-react-hooks';
@@ -44,6 +57,8 @@ export function PathPage() {
     async () => new Set((await db.achievements.toArray()).filter((a) => a.id.startsWith('boss:')).map((a) => a.id.slice(5))),
     [],
   );
+
+  const sweeps = useLiveQuery(async (): Promise<string[]> => (lang ? sweepPendingLevels(lang.id) : []), [lang?.id]);
 
   useEffect(() => {
     if (ready) currentRef.current?.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
@@ -85,6 +100,15 @@ export function PathPage() {
               </Link>
             )}
           </div>
+          {sweeps?.includes(level) && (
+            <Link
+              to={`/barrido/${level}`}
+              className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-semibold text-accent"
+            >
+              <Lightning size={16} weight="bold" />
+              Te falta el repaso rápido de {levelName(level)}
+            </Link>
+          )}
           {placementLevels(content).length > 0 && (
             <Link to="/ubicacion" className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-medium text-ink-2">
               <Compass size={16} weight="bold" />

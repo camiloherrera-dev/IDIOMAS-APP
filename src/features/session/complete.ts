@@ -1,6 +1,7 @@
 import { toast } from 'sonner';
 import { evaluateAchievements, recordActivity, XP } from '@/core/gamification';
 import { addKnownTerms, addTermsToDeck } from '@/core/srs';
+import { startSweep } from '@/core/sweep';
 import type { LanguageContent, Lesson } from '@/core/types';
 import { db } from '@/db';
 import { languages } from '@/languages';
@@ -78,7 +79,14 @@ export async function afterReviewSession() {
  * Prueba de nivel aprobada: marca completas todas las lecciones del nivel y mete sus
  * palabras al mazo como ya sabidas (se comprueban poco a poco en las semanas siguientes).
  */
-export async function completeLevelTest(langId: string, content: LanguageContent, level: string, summary: SessionSummary) {
+export async function completeLevelTest(
+  langId: string,
+  content: LanguageContent,
+  level: string,
+  summary: SessionSummary,
+  /** false: las palabras no entran todas al mazo; se decide una por una en el repaso rápido (`/barrido/:nivel`) */
+  addWords = true,
+) {
   const lessons = content.units.filter((u) => u.level === level).flatMap((u) => u.lessons);
   const now = Date.now();
   const done = new Set((await db.lessonProgress.where('langId').equals(langId).toArray()).map((p) => p.lessonId));
@@ -87,7 +95,10 @@ export async function completeLevelTest(langId: string, content: LanguageContent
       .filter((l) => !done.has(l.id))
       .map((l, i) => ({ lessonId: l.id, langId, status: 'completed' as const, bestScore: 0, completedAt: now + i })),
   );
-  const words = await addKnownTerms(langId, [...new Set(lessons.flatMap((l) => l.vocab))], new Date(), db, content.legacy);
+  const words = addWords
+    ? await addKnownTerms(langId, [...new Set(lessons.flatMap((l) => l.vocab))], new Date(), db, content.legacy)
+    : 0;
+  if (!addWords) await startSweep(langId, level);
   await recordActivity(langId, { xp: summary.xp, ms: summary.ms, answered: summary.answered, correct: summary.correctFirstTry });
   await announceAchievements();
   return { lessons: lessons.length, words };

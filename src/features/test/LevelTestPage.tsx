@@ -45,7 +45,7 @@ export function LevelTestPage() {
         level={level}
         mode={sim ? 'sim' : 'test'}
         heading={sim ? `Simulacro de ${name}` : `Prueba de ${name}`}
-        reward={`Si apruebas, ${name} queda completo y sus palabras entran al repaso como sabidas.`}
+        reward={`Si apruebas, ${name} queda completo y haces un repaso rápido de sus palabras.`}
         onDone={async (score, summary) => {
           const pct = `${Math.round(score.total * 100)} %`;
           if (sim) {
@@ -59,12 +59,13 @@ export function LevelTestPage() {
             };
           }
           if (score.passed) {
-            const r = await completeLevelTest(lang.id, content, level, summary);
+            // con banco de ítems las palabras no entran todas al mazo: se decide una por una en el repaso rápido (plan 6.4)
+            const r = await completeLevelTest(lang.id, content, level, summary, false);
             return {
               title: `${name} superado`,
-              subtitle: `Sacaste ${pct}. Marcamos ${r.lessons} lecciones como completas y ${r.words} palabras entraron al repaso como sabidas: irán saliendo en las próximas tres semanas para comprobarlas.`,
-              primary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
-              secondary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+              subtitle: `Sacaste ${pct}. Marcamos ${r.lessons} lecciones como completas. Falta un paso: un repaso rápido de las palabras del nivel, para que solo entren al repaso las que de verdad no sabes.`,
+              primary: { label: 'Hacer el repaso rápido', onClick: () => navigate(`/barrido/${level}`, { replace: true }) },
+              secondary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
             };
           }
           await completePractice(lang.id, summary, 'test');
