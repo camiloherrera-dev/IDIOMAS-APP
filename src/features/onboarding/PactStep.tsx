@@ -99,13 +99,13 @@ export function PactStep({ onDone }: { onDone: () => void }) {
                 <p className="leading-snug font-bold">{c.title}</p>
                 <p className="text-sm leading-snug text-ink-2">{c.text}</p>
                 {i === 1 && (
-                  <ul className="mt-2 flex gap-1.5" aria-label="Rangos: de Madera a Jade">
+                  <ul className="mt-2 flex gap-1 min-[400px]:gap-1.5" aria-label="Rangos: de Madera a Jade">
                     {RANKS.map((r) => (
                       <li
                         key={r.es}
                         title={r.es}
                         lang="zh"
-                        className="flex size-8 items-center justify-center rounded-[0.6rem] border-2 font-[family-name:var(--font-han)] text-[0.95rem] font-bold"
+                        className="flex size-7 items-center justify-center rounded-[0.55rem] border-2 font-[family-name:var(--font-han)] text-[0.85rem] font-bold min-[400px]:size-8 min-[400px]:rounded-[0.6rem] min-[400px]:text-[0.95rem]"
                         style={{ background: r.bg, borderColor: r.bd, color: r.fg }}
                       >
                         {r.zh}
@@ -120,33 +120,36 @@ export function PactStep({ onDone }: { onDone: () => void }) {
 
         {/* zona de sellado: la mascota salta desde su sitio y estampa */}
         <div className="mt-3 flex items-center gap-3 border-t border-dashed border-line pt-3">
-          {done ? (
-            <img
-              src={ASSET('mascot-happy.webp')}
-              alt=""
-              width={104}
-              height={106}
-              className="pact-pop relative z-10 h-[6.6rem] w-[6.5rem] shrink-0 object-contain"
-            />
-          ) : (
-            // cuerpo y pies por separado: los pies se esconden dentro del cuerpo mientras sella
-            <div
-              ref={mascotRef}
-              aria-hidden
-              className={cn('pact-mascot relative z-10 h-[6.25rem] w-[5.3rem] shrink-0', phase === 'stamping' && 'pact-go')}
-              style={{ '--dx': `${jump.dx}px`, '--dy': `${jump.dy}px` } as CSSProperties}
-            >
-              <div className="pact-x">
-                <span className="pact-shadow" />
-                <div className="pact-y">
-                  <div className="pact-body">
-                    <img className="pact-feet" src={ASSET('mascot-feet.webp')} alt="" width={85} height={100} />
-                    <img src={ASSET('mascot-body.webp')} alt="" width={85} height={100} />
+          {/* hueco fijo del tamaño de la pose de celebración: al cambiar de pose no se mueve la zona del sello */}
+          <div className="relative z-10 flex h-[6.6rem] w-[6.5rem] shrink-0 items-end justify-center">
+            {done ? (
+              <img
+                src={ASSET('mascot-happy.webp')}
+                alt=""
+                width={104}
+                height={106}
+                className="pact-pop h-[6.6rem] w-[6.5rem] object-contain"
+              />
+            ) : (
+              // cuerpo y pies por separado: los pies se esconden dentro del cuerpo mientras sella
+              <div
+                ref={mascotRef}
+                aria-hidden
+                className={cn('pact-mascot relative h-[6.25rem] w-[5.3rem]', phase === 'stamping' && 'pact-go')}
+                style={{ '--dx': `${jump.dx}px`, '--dy': `${jump.dy}px` } as CSSProperties}
+              >
+                <div className="pact-x">
+                  <span className="pact-shadow" />
+                  <div className="pact-y">
+                    <div className="pact-body">
+                      <img className="pact-feet" src={ASSET('mascot-feet.webp')} alt="" width={85} height={100} />
+                      <img src={ASSET('mascot-body.webp')} alt="" width={85} height={100} />
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          )}
+            )}
+          </div>
           <div className="relative flex flex-1 justify-center">
             <button
               ref={zoneRef}
