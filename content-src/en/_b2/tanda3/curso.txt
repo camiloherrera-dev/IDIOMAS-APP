@@ -1,0 +1,723 @@
+@@ NEW
+== en-b2-medios | B2 | Medios, publicidad y consumo | Habla de las noticias, la publicidad, las compras y la fama.
+
+-- en-b2-medios-l1 | Prensa y noticias
+coverage = cobertura (en los medios) #s
+  def: the way that newspapers and TV report an event
+  col: good media coverage
+  inc: sí
+editorial = editorial #s
+  def: an article in a newspaper that gives the opinion of the editor
+  col: write an editorial
+tabloid = periódico sensacionalista #s
+  def: a newspaper with small pages, short stories and many pictures
+  col: a tabloid newspaper
+censorship = censura #s
+  def: the act of stopping people from reading or seeing certain things
+  col: government censorship
+  inc: sí
+columnist = columnista #s
+  def: a person who writes a regular article in a newspaper
+  col: a newspaper columnist
+propaganda = propaganda #s
+  def: information that is often false and is used to win support for an idea
+  col: political propaganda
+  inc: sí
+correspondent = corresponsal #s
+  def: a journalist who reports from a foreign country
+  col: a foreign correspondent
+bulletin = boletín informativo #s
+  def: a short news report on the radio or on TV
+  col: a news bulletin
+
+-- en-b2-medios-l2 | Publicidad
+commercial = comercial, anuncio de TV #s
+  def: an advertisement on TV or radio
+  col: a TV commercial
+endorse = respaldar, promocionar (un producto) #v
+  def: to say in public that you like a product, so that others will buy it
+  col: endorse a product
+slogan = eslogan #s
+  def: a short phrase that is easy to remember and is used in advertising
+  col: a good slogan
+sponsor = patrocinador; patrocinar #s
+  def: a company that pays for an event or a program in return for advertising
+  col: the main sponsor
+billboard = valla publicitaria #s
+  def: a very large sign by the road with an advertisement
+  col: a huge billboard
+jingle = tonadilla publicitaria #s
+  def: a short song used in an advertisement
+  col: a catchy jingle
+publicity = publicidad, difusión #s
+  def: attention that the media give to a person or a product
+  col: bad publicity
+  inc: sí
+testimonial = testimonio (de un cliente) #s
+  def: a statement from a customer that says that a product is good
+  col: a customer testimonial
+
+-- en-b2-medios-l3 | Consumo
+consumerism = consumismo #s
+  def: the idea that buying and owning things is very important
+  col: a culture of consumerism
+  inc: sí
+materialistic = materialista #adj
+  def: caring too much about money and things
+  col: a materialistic society
+extravagant = derrochador; extravagante #adj
+  def: spending too much money or costing too much
+  col: an extravagant gift
+frugal = frugal, ahorrativo #adj
+  def: careful about how much money you spend
+  col: a frugal lifestyle
+warranty = garantía #s
+  def: a written promise from a company to repair a product if it breaks
+  col: a two-year warranty
+retailer = minorista, tienda #s
+  def: a person or a company that sells things to the public
+  col: an online retailer
+shopaholic = comprador compulsivo #s
+  def: a person who loves shopping and cannot stop
+  col: a confirmed shopaholic
+  ipa: ˌʃɑpəˈhɔlɪk
+overspend = gastar de más #v
+  def: to spend more money than you can afford
+  col: overspend on holidays
+  formas: overspent overspent
+
+-- en-b2-medios-l4 | Fama y entretenimiento
+celebrity = celebridad #s
+  def: a famous person, especially in entertainment or sport
+  col: a TV celebrity
+subscription = suscripción #s
+  def: an amount of money that you pay regularly to get a service
+  col: a monthly subscription
+binge-watch = ver series de un tirón #v
+  def: to watch many episodes of a TV show, one after another
+  col: binge-watch a series
+  ipa: ˈbɪndʒ ˌwɑtʃ
+fame = fama #s
+  def: the state of being known by many people
+  col: rise to fame
+  inc: sí
+stardom = estrellato #s
+  def: the state of being a very famous performer
+  col: rise to stardom
+  inc: sí
+fan base = base de seguidores #s
+  def: the group of people who like a singer or a team very much
+  col: a loyal fan base
+spotlight = foco de atención #s
+  def: public attention
+  col: in the spotlight
+trending = de moda (en redes) #adj
+  def: being talked about by many people online
+  col: a trending topic
+
+-- en-b2-medios-l5 | Verbos académicos: describir y transmitir
+comprise = comprender, constar de #v
+  def: to be made of different parts
+  col: comprise ten chapters
+constitute = constituir #v
+  def: to be or to form something
+  col: constitute a risk
+undergo = someterse a, experimentar #v
+  def: to experience a change or a difficult process
+  col: undergo a change
+  formas: underwent undergone
+convey = transmitir, comunicar #v
+  def: to make an idea or a feeling known
+  col: convey a message
+transmit = transmitir (emitir) #v
+  def: to send out a signal, a program or a message
+  col: transmit a signal
+depict = retratar, describir #v
+  def: to show or describe someone or something in a picture or in words
+  col: depict a scene
+portray = retratar, representar #v
+  def: to show someone or something in a certain way
+  col: portray a hero
+
+-- en-b2-medios-l6 | Adverbios académicos
+primarily = principalmente #adv
+  def: mainly
+  col: primarily because of
+predominantly = predominantemente #adv
+  def: mostly
+  col: predominantly young
+consequently = por consiguiente #adv
+  def: as a result
+  col: and consequently
+accordingly = en consecuencia #adv
+  def: in a way that is right for the situation
+  col: act accordingly
+ultimately = en última instancia #adv
+  def: after everything has been considered
+  col: ultimately responsible
+virtually = prácticamente #adv
+  def: almost
+  col: virtually impossible
+namely = a saber, es decir #adv
+  def: used to introduce more information about what you just said
+  col: namely the cost
+
+-- en-b2-medios-l7 | Adjetivos académicos
+ultimate = último, definitivo #adj
+  def: the best or the most important of its kind
+  col: the ultimate goal
+notorious = famoso (por algo malo) #adj
+  def: well known for something bad
+  col: notorious for
+subtle = sutil #adj
+  def: not obvious; difficult to notice
+  col: a subtle difference
+  ipa: ˈsʌtl
+explicit = explícito #adj
+  def: clear and direct; not hidden
+  col: an explicit message
+trivial = trivial #adj
+  def: not important
+  col: a trivial matter
+skeptical = escéptico #adj
+  def: not ready to believe what people tell you
+  col: skeptical about
+vivid = vívido, intenso #adj
+  def: very clear and strong, like a picture in your mind
+  col: a vivid description
+
+-- en-b2-medios-l8 | Sustantivos académicos
+stereotype = estereotipo #s
+  def: a fixed idea about a group of people that is often wrong
+  col: a negative stereotype
+bias = sesgo, parcialidad #s
+  def: an unfair preference for or against someone or something
+  col: a media bias
+hype = bombo publicitario #s
+  def: a lot of advertising that makes people expect too much
+  col: a lot of hype
+  inc: sí
+scrutiny = escrutinio #s
+  def: a very careful look at something
+  col: under scrutiny
+  inc: sí
+credibility = credibilidad #s
+  def: the quality of being believed and trusted
+  col: lose credibility
+  inc: sí
+outlet = medio de comunicación; punto de venta #s
+  def: a newspaper, a TV channel or a website that gives news
+  col: a news outlet
+readership = número de lectores #s
+  def: the people who read a newspaper or a magazine
+  col: a large readership
+
+-- en-b2-medios-l9 | Colocaciones
+hit the headlines = ser noticia #expr
+  def: to become an important news story
+  col: hit the headlines
+  ipa: hɪt ðə ˈhɛdˌlaɪnz
+word of mouth = el boca a boca #expr
+  def: information that people tell each other
+  col: spread by word of mouth
+  ipa: ˈwɜrd əv ˈmaʊθ
+brand loyalty = lealtad a la marca #s
+  def: the habit of always buying the same brand
+  col: build brand loyalty
+  inc: sí
+live beyond one's means = vivir por encima de sus posibilidades #expr
+  def: to spend more money than you earn
+  col: live beyond your means
+  ipa: lɪv bɪˈjɑnd wʌnz ˈminz
+peer influence = influencia de los pares #s
+  def: the effect that friends of the same age have on you
+  col: strong peer influence
+  inc: sí
+a mass audience = una audiencia masiva #s
+  def: a very large group of viewers or readers
+  col: reach a mass audience
+spread rapidly = propagarse rápidamente #expr
+  def: to move quickly to many people or places
+  col: the news spread rapidly
+  formas: spread spread
+value for money = buena relación calidad-precio #expr
+  def: worth the price that you pay
+  col: good value for money
+  inc: sí
+
+== en-b2-viajes | B2 | Viajes, cultura y migración | Habla del turismo, las tradiciones, los idiomas y la vida en otro país.
+
+-- en-b2-viajes-l1 | Turismo
+itinerary = itinerario #s
+  def: a plan of a trip with the places and the times
+  col: plan an itinerary
+sightseeing = turismo, visitas turísticas #s
+  def: the activity of visiting famous places
+  col: go sightseeing
+  inc: sí
+accommodation = alojamiento #s
+  def: a place where you can stay
+  col: book accommodation
+  inc: sí
+mass tourism = turismo masivo #s
+  def: a type of tourism with very large numbers of visitors
+  col: the cost of mass tourism
+  inc: sí
+ecotourism = ecoturismo #s
+  def: tourism that tries not to harm nature
+  col: a form of ecotourism
+  inc: sí
+  ipa: ˈiːkoʊˌtʊrɪzəm
+souvenir = recuerdo (de viaje) #s
+  def: something that you buy to remember a place
+  col: buy a souvenir
+peak season = temporada alta #s
+  def: the time of the year with the most tourists
+  col: in the peak season
+backpacker = mochilero #s
+  def: a person who travels cheaply and carries a bag on the back
+  col: a young backpacker
+
+-- en-b2-viajes-l2 | Cultura y tradiciones
+festival = festival, fiesta #s
+  def: a special event with music, food or dancing
+  col: a music festival
+multicultural = multicultural #adj
+  def: having people from many different cultures
+  col: a multicultural city
+assimilate = asimilar(se) #v
+  def: to become part of a new group or culture
+  col: assimilate into a society
+pilgrimage = peregrinación #s
+  def: a journey to a holy place
+  col: go on a pilgrimage
+indigenous = indígena #adj
+  def: belonging to the place where it is found
+  col: indigenous peoples
+ethnic = étnico #adj
+  def: connected to a group of people with the same culture
+  col: an ethnic minority
+native = nativo, local #adj
+  def: born in a place; living there from the beginning
+  col: a native speaker
+folklore = folclor #s
+  def: the old stories and customs of a group of people
+  col: local folklore
+  inc: sí
+
+-- en-b2-viajes-l3 | Idiomas y comunicación
+bilingual = bilingüe #adj
+  def: able to speak two languages well
+  col: a bilingual child
+fluent = fluido #adj
+  def: able to speak a language easily and well
+  col: fluent in English
+dialect = dialecto #s
+  def: a form of a language that people speak in one part of a country
+  col: a local dialect
+interpreter = intérprete #s
+  def: a person who translates speech from one language to another
+  col: work as an interpreter
+slang = jerga, argot #s
+  def: very informal words that are used by a certain group
+  col: teenage slang
+  inc: sí
+jargon = jerga técnica #s
+  def: special words that only people in a job understand
+  col: legal jargon
+  inc: sí
+proverb = proverbio #s
+  def: a short, well-known sentence that gives advice
+  col: an old proverb
+subtitles = subtítulos #s
+  def: words at the bottom of a film that translate what people say
+  col: a film with subtitles
+
+-- en-b2-viajes-l4 | Emigrar y vivir fuera
+immigrant = inmigrante #s
+  def: a person who comes to live in a country from another one
+  col: an illegal immigrant
+emigrate = emigrar #v
+  def: to leave your country to live in another one
+  col: emigrate to Canada
+refugee = refugiado #s
+  def: a person who has to leave a country because of war or danger
+  col: a political refugee
+expatriate = expatriado #s
+  def: a person who lives outside his or her own country
+  col: an expatriate community
+integrate = integrar(se) #v
+  def: to become part of a group and be accepted
+  col: integrate into a community
+diversity = diversidad #s
+  def: a range of different types of people or things
+  col: cultural diversity
+  inc: sí
+homesick = con nostalgia del hogar #adj
+  def: sad because you are away from home
+  col: feel homesick
+migrate = migrar #v
+  def: to move from one place to another, often to find work
+  col: migrate to the cities
+
+-- en-b2-viajes-l5 | Verbos académicos: cultura y cambio
+foster = fomentar #v
+  def: to help something to develop
+  col: foster understanding
+cherish = apreciar, atesorar #v
+  def: to love and take care of something that is important to you
+  col: cherish a memory
+embrace = adoptar, abrazar (una idea) #v
+  def: to accept a new idea or way of life with enthusiasm
+  col: embrace a new culture
+blend = mezclar(se) #v
+  def: to mix two things so that they become one
+  col: blend in
+cling = aferrarse #v
+  def: to hold on tightly to something
+  col: cling to traditions
+  formas: clung clung
+revive = revivir, recuperar #v
+  def: to make something popular or strong again
+  col: revive a tradition
+abolish = abolir #v
+  def: to officially end a law or a system
+  col: abolish a rule
+
+-- en-b2-viajes-l6 | Adjetivos académicos: lugares y costumbres
+authentic = auténtico #adj
+  def: real; not copied
+  col: authentic food
+exotic = exótico #adj
+  def: unusual and exciting because it comes from a far country
+  col: an exotic place
+remote = remoto, aislado #adj
+  def: far from towns and other places
+  col: a remote village
+vibrant = vibrante #adj
+  def: full of life and energy
+  col: a vibrant city
+picturesque = pintoresco #adj
+  def: pretty in a way that looks like a picture
+  col: a picturesque village
+  ipa: ˌpɪktʃəˈrɛsk
+ancient = antiguo #adj
+  def: very old
+  col: an ancient city
+bustling = bullicioso #adj
+  def: full of people who are busy
+  col: a bustling market
+
+-- en-b2-viajes-l7 | Sustantivos académicos: herencia
+ritual = ritual #s
+  def: a set of actions that people always do in the same way
+  col: a religious ritual
+ceremony = ceremonia #s
+  def: a formal public event
+  col: a wedding ceremony
+ancestor = antepasado #s
+  def: a person in your family who lived a long time before you
+  col: our ancestors
+descendant = descendiente #s
+  def: a person whose family comes from someone who lived long ago
+  col: a descendant of slaves
+legacy = legado #s
+  def: something that remains from the past
+  col: a lasting legacy
+monument = monumento #s
+  def: a building or a statue that people make to remember a person or an event
+  col: a national monument
+landscape = paisaje #s
+  def: everything you can see in an area of land
+  col: a beautiful landscape
+
+-- en-b2-viajes-l8 | Conectores académicos
+notably = en particular #adv
+  def: especially
+  col: notably in the north
+regardless = sin importar, a pesar de todo #adv
+  def: despite problems or differences
+  col: regardless of age
+moreover = además #adv
+  def: used to add a stronger point
+  col: moreover, it is cheap
+furthermore = asimismo, además #adv
+  def: used to add more information to what you have said
+  col: furthermore, we need to
+albeit = aunque #conj
+  def: although
+  col: albeit slowly
+indeed = de hecho #adv
+  def: used to add strength to what you have said
+  col: indeed, it is true
+thereby = con ello, de ese modo #adv
+  def: used to show a result of what you have just said
+  col: thereby saving time
+
+-- en-b2-viajes-l9 | Colocaciones
+broaden one's horizons = ampliar los horizontes #expr
+  def: to learn new things and have new experiences
+  col: broaden your horizons
+off the beaten track = fuera de las rutas habituales #expr
+  def: far from the places most people go
+  col: a village off the beaten track
+preserve traditions = preservar las tradiciones #expr
+  def: to keep old customs alive
+  col: preserve local traditions
+cultural exchange = intercambio cultural #s
+  def: the sharing of ideas and ways of life between countries
+  col: a cultural exchange program
+adapt to = adaptarse a #expr
+  def: to change so that you can live well in a new situation
+  col: adapt to a new culture
+a melting pot = un crisol de culturas #s
+  def: a place where people of many cultures live together
+  col: a melting pot of cultures
+get by in a language = defenderse en un idioma #expr
+  def: to manage with a little knowledge of a language
+  col: get by in Spanish
+make a good impression = causar una buena impresión #expr
+  def: to make people think well of you
+  col: make a good impression on
+
+== en-b2-relaciones | B2 | Relaciones, emociones y conflictos | Habla de los vínculos, los sentimientos, las discusiones y el carácter.
+
+-- en-b2-relaciones-l1 | Vínculos
+companion = compañero, acompañante #s
+  def: a person who spends a lot of time with you
+  col: a faithful companion
+rival = rival #s
+  def: a person who tries to be better than you
+  col: a business rival
+sibling = hermano o hermana #s
+  def: a brother or a sister
+  col: a younger sibling
+bond = vínculo #s
+  def: a strong connection between people
+  col: a strong bond
+loyalty = lealtad #s
+  def: the quality of staying faithful to a person or a group
+  col: show loyalty
+  inc: sí
+flirt = coquetear #v
+  def: to behave in a way that shows that you like someone romantically
+  col: flirt with someone
+intimate = íntimo #adj
+  def: very close and personal
+  col: an intimate friend
+soulmate = alma gemela #s
+  def: a person who is perfect for you as a partner or as a friend
+  col: find your soulmate
+  ipa: ˈsoʊlˌmeɪt
+
+-- en-b2-relaciones-l2 | Emociones
+resentment = resentimiento #s
+  def: a bitter feeling about something unfair
+  col: feel resentment
+  inc: sí
+jealousy = celos #s
+  def: an unhappy feeling because you want what someone else has
+  col: a feeling of jealousy
+  inc: sí
+grief = dolor, duelo #s
+  def: a very strong sadness, especially when someone dies
+  col: overcome with grief
+  inc: sí
+guilt = culpa #s
+  def: an unhappy feeling because you did something wrong
+  col: feel guilt
+  inc: sí
+relief = alivio #s
+  def: a happy feeling when something bad did not happen
+  col: a sigh of relief
+  inc: sí
+pride = orgullo #s
+  def: a feeling of being very pleased with what you or others have done
+  col: take pride in
+  inc: sí
+frustration = frustración #s
+  def: an annoyed feeling when you cannot do what you want
+  col: a sense of frustration
+  inc: sí
+envy = envidia #s
+  def: a feeling of wanting what another person has
+  col: green with envy
+  inc: sí
+
+-- en-b2-relaciones-l3 | Conflictos
+dispute = disputa, conflicto #s
+  def: a serious argument
+  col: a dispute over money
+grudge = rencor #s
+  def: a feeling of anger toward someone because of something bad that they did
+  col: hold a grudge
+reconcile = reconciliar(se) #v
+  def: to become friends again after an argument
+  col: reconcile with
+insult = insulto; insultar #s
+  def: a rude word or action that hurts someone
+  col: a terrible insult
+betray = traicionar #v
+  def: to hurt someone who trusts you
+  col: betray a friend
+confront = enfrentar #v
+  def: to speak to someone about a problem in a direct way
+  col: confront a problem
+tolerate = tolerar #v
+  def: to accept something that you do not like
+  col: tolerate bad behavior
+resent = resentir, molestarse por #v
+  def: to feel angry about something that seems unfair
+  col: resent a decision
+
+-- en-b2-relaciones-l4 | Carácter y comportamiento
+sensitive = sensible #adj
+  def: easily upset or hurt
+  col: a sensitive person
+humble = humilde #adj
+  def: not thinking that you are better than other people
+  col: a humble man
+arrogant = arrogante #adj
+  def: thinking that you are better than other people
+  col: an arrogant manager
+mature = maduro #adj
+  def: behaving in a sensible adult way
+  col: mature for her age
+supportive = que apoya #adj
+  def: giving help and encouragement
+  col: a supportive friend
+considerate = considerado #adj
+  def: careful not to upset other people
+  col: a considerate neighbor
+outgoing = extrovertido #adj
+  def: friendly and happy to meet new people
+  col: an outgoing person
+possessive = posesivo #adj
+  def: wanting all of someone's attention and love
+  col: a possessive partner
+
+-- en-b2-relaciones-l5 | Verbos académicos: relaciones
+nurture = cultivar, nutrir #v
+  def: to take care of something so that it grows
+  col: nurture a friendship
+undermine = socavar #v
+  def: to make something weaker little by little
+  col: undermine trust
+strain = tensar, poner a prueba #v
+  def: to put a relationship under pressure
+  col: strain a relationship
+mend = reparar, arreglar #v
+  def: to make something good again
+  col: mend a friendship
+soothe = calmar #v
+  def: to make someone feel calm
+  col: soothe a child
+vent = desahogar (la rabia) #v
+  def: to let your anger out
+  col: vent your anger
+bond with = crear un vínculo con #expr
+  def: to form a close connection with someone
+  col: bond with a baby
+
+-- en-b2-relaciones-l6 | Adjetivos académicos: actitud
+insecure = inseguro #adj
+  def: not confident about yourself
+  col: feel insecure
+ambivalent = ambivalente #adj
+  def: having two opposite feelings about something
+  col: ambivalent about
+affectionate = cariñoso #adj
+  def: showing love in a gentle way
+  col: an affectionate child
+hostile = hostil #adj
+  def: unfriendly and ready to fight
+  col: a hostile reaction
+sincere = sincero #adj
+  def: honest and true
+  col: a sincere apology
+genuine = genuino, sincero #adj
+  def: real; not pretending
+  col: genuine interest
+bitter = amargo, resentido #adj
+  def: angry and unhappy about something that happened
+  col: a bitter argument
+
+-- en-b2-relaciones-l7 | Sustantivos académicos: relaciones
+empathy = empatía #s
+  def: the ability to understand how another person feels
+  col: show empathy
+  inc: sí
+intimacy = intimidad #s
+  def: a very close relationship
+  col: emotional intimacy
+  inc: sí
+compromise = compromiso, acuerdo #s
+  def: an agreement in which each side accepts less than it wanted
+  col: reach a compromise
+boundary = límite #s
+  def: a line that you do not want others to cross
+  col: set boundaries
+grievance = queja, agravio #s
+  def: a feeling that you have been treated in an unfair way
+  col: a long-standing grievance
+rapport = buena relación, afinidad #s
+  def: a friendly relationship in which people understand each other
+  col: build rapport
+  inc: sí
+  ipa: ræˈpɔr
+solidarity = solidaridad #s
+  def: support between people who have the same aims
+  col: show solidarity
+  inc: sí
+
+-- en-b2-relaciones-l8 | Adverbios académicos: manera
+reluctantly = a regañadientes #adv
+  def: in a way that shows that you do not want to do something
+  col: agree reluctantly
+genuinely = genuinamente #adv
+  def: in a real and honest way
+  col: genuinely sorry
+deliberately = deliberadamente #adv
+  def: on purpose
+  col: deliberately ignore
+passionately = apasionadamente #adv
+  def: in a way that shows very strong feelings
+  col: argue passionately
+inevitably = inevitablemente #adv
+  def: in a way that cannot be avoided
+  col: inevitably lead to
+accidentally = sin querer #adv
+  def: not on purpose
+  col: accidentally break
+gradually = gradualmente #adv
+  def: slowly, in small stages
+  col: gradually improve
+
+-- en-b2-relaciones-l9 | Colocaciones
+get on someone's nerves = irritar a alguien #expr
+  def: to make someone feel annoyed
+  col: get on your nerves
+fall out with = pelearse con #expr
+  def: to stop being friends after an argument
+  col: fall out with a friend
+  formas: fell out fallen out
+see eye to eye = estar de acuerdo #expr
+  def: to agree with someone
+  col: see eye to eye on
+lose one's temper = perder los estribos #expr
+  def: to become very angry suddenly
+  col: lose your temper
+burst into tears = echarse a llorar #expr
+  def: to suddenly start to cry
+  col: burst into tears
+  formas: burst burst
+let someone down = decepcionar a alguien #expr
+  def: to disappoint someone by not doing what you promised
+  col: let a friend down
+  formas: let let
+take it personally = tomarlo como algo personal #expr
+  def: to feel hurt by something that was not meant for you
+  col: do not take it personally
+give someone the cold shoulder = ignorar a alguien con frialdad #expr
+  def: to treat someone in an unfriendly way on purpose
+  col: give someone the cold shoulder
