@@ -11,6 +11,7 @@ import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
 import { languages } from '@/languages';
 import { isIOS, isStandalone } from '@/app/InstallBanner';
+import { PactStep } from './PactStep';
 
 const GOALS = [
   { n: 1, label: 'Suave', detail: 'Unos 5 minutos al día' },
@@ -29,7 +30,9 @@ export function OnboardingPage() {
   const [name, setName] = useState('');
   const [langs, setLangs] = useState<string[]>([]);
   const [goal, setGoal] = useState(3);
-  const steps = showInstall ? 4 : 3;
+  // el último paso siempre es el pacto: se sella para entrar
+  const steps = showInstall ? 5 : 4;
+  const pactStep = steps - 1;
 
   const finish = async () => {
     await db.profile.put({
@@ -46,7 +49,7 @@ export function OnboardingPage() {
     navigate('/', { replace: true });
   };
 
-  const next = () => (step + 1 < steps ? setStep(step + 1) : void finish());
+  const next = () => step + 1 < steps && setStep(step + 1);
   const canNext = step === 1 ? langs.length > 0 : true;
 
   // al iniciar sesión en un dispositivo nuevo, el perfil llega de la cuenta: no hace falta la bienvenida
@@ -75,7 +78,7 @@ export function OnboardingPage() {
       <AnimatePresence mode="wait" initial={false}>
         <motion.div
           key={step}
-          className="flex flex-1 flex-col pt-10"
+          className={cn('flex flex-1 flex-col', step === pactStep ? 'pt-4' : 'pt-10')}
           initial={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateX(20px)' }}
           animate={reduce ? { opacity: 1 } : { opacity: 1, transform: 'translateX(0px)' }}
           exit={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateX(-12px)', transition: { duration: 0.12 } }}
@@ -178,7 +181,9 @@ export function OnboardingPage() {
             </>
           )}
 
-          {step === 3 && (
+          {step === pactStep && <PactStep onDone={() => void finish()} />}
+
+          {step === 3 && step !== pactStep && (
             <>
               <h1 className="text-[2rem] leading-tight font-bold tracking-tight">Instálala en tu iPhone</h1>
               <p className="mt-2 text-ink-2">
@@ -203,11 +208,13 @@ export function OnboardingPage() {
         </motion.div>
       </AnimatePresence>
 
-      <div className="pt-6 pb-2">
-        <Button size="lg" onClick={next} disabled={!canNext}>
-          {step + 1 < steps ? 'Continuar' : 'Empezar'}
-        </Button>
-      </div>
+      {step !== pactStep && (
+        <div className="pt-6 pb-2">
+          <Button size="lg" onClick={next} disabled={!canNext}>
+            Continuar
+          </Button>
+        </div>
+      )}
     </div>
   );
 }

@@ -416,6 +416,13 @@ export function playWrong() {
   tone(220, 0, 0.22, 0.07, 'triangle');
 }
 
+/** golpe seco de un sello de madera sobre el papel */
+export function playStamp() {
+  tone(92, 0, 0.16, 0.22, 'sine');
+  tone(180, 0, 0.07, 0.1, 'triangle');
+  tone(1400, 0, 0.03, 0.025, 'square');
+}
+
 export function playComplete() {
   [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.09, 0.22, 0.07));
 }

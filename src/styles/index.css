@@ -384,3 +384,146 @@
 .font-hk-cjk {
   font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'Noto Sans SC', serif;
 }
+
+/*
+ * Pacto de la bienvenida (src/features/onboarding/PactStep.tsx): el sello de madera es una tira de
+ * 12 cuadros prerenderizados en 3D (public/hanko/stamp-strip.webp). Cae inclinado mostrando la cara
+ * entintada, se endereza al golpear, aprieta y se va. Dura 1,35 s; el golpe es a los 430 ms.
+ */
+.pact-zone-empty {
+  border: 2px dashed color-mix(in oklab, var(--c-ink-3) 55%, transparent);
+  background: color-mix(in oklab, var(--c-sunken) 60%, transparent);
+  animation: pact-breathe 2.2s ease-in-out infinite;
+}
+.pact-zone-inked {
+  border: 2px solid transparent;
+}
+.pact-stamp {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 15rem;
+  height: 15rem;
+  /* el pie del sello (centro de la base) queda sobre el centro de la zona */
+  margin: -9.7rem 0 0 -7.5rem;
+  background-repeat: no-repeat;
+  background-size: 1200% 100%;
+  pointer-events: none;
+  transform-origin: 50% 74%;
+  will-change: transform, background-position;
+  z-index: 5;
+  animation:
+    pact-stamp-move 1350ms both,
+    pact-stamp-frames 1350ms both;
+}
+.pact-shadow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8rem;
+  height: 7rem;
+  margin: -2.6rem 0 0 -4rem;
+  border-radius: 1.6rem;
+  background: oklch(0.2 0.02 50 / 0.3);
+  filter: blur(12px);
+  pointer-events: none;
+  z-index: 4;
+  animation: pact-shadow 1350ms both;
+}
+.pact-shake {
+  animation: pact-shake 260ms 430ms both;
+}
+.pact-ink {
+  animation: pact-ink 240ms ease-out both;
+}
+.pact-pop {
+  animation: pact-pop 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes pact-breathe {
+  50% {
+    border-color: var(--hk-seal, #d63f2c);
+    background: color-mix(in oklab, var(--hk-seal, #d63f2c) 7%, transparent);
+  }
+}
+@keyframes pact-stamp-move {
+  0% {
+    transform: translate3d(-1.5rem, -34rem, 0) scale(1.45) rotate(-9deg);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.45);
+  }
+  32% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+    animation-timing-function: ease-out;
+  }
+  37% {
+    transform: translate3d(0, 0.2rem, 0) scale(1.05, 0.93) rotate(0deg);
+  }
+  45%,
+  60% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.7, 0.2);
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(3rem, -36rem, 0) scale(1.4) rotate(11deg);
+    opacity: 0;
+  }
+}
+@keyframes pact-stamp-frames {
+  0% {
+    background-position-x: 0%;
+    animation-timing-function: steps(11, end);
+  }
+  32%,
+  60% {
+    background-position-x: 100%;
+    animation-timing-function: steps(7, end);
+  }
+  100% {
+    background-position-x: 36.3636%;
+  }
+}
+@keyframes pact-shadow {
+  0%,
+  20% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+  32%,
+  60% {
+    opacity: 1;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+@keyframes pact-shake {
+  0% {
+    transform: translateY(0);
+  }
+  25% {
+    transform: translateY(5px) rotate(-0.4deg);
+  }
+  55% {
+    transform: translateY(-2px) rotate(0.3deg);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@keyframes pact-ink {
+  from {
+    opacity: 0;
+    filter: saturate(1.5) brightness(0.92);
+  }
+}
+@keyframes pact-pop {
+  0% {
+    transform: scale(0.6) translateY(10px);
+    opacity: 0;
+  }
+}

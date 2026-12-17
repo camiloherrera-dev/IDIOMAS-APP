@@ -28,13 +28,16 @@ export async function onboard(page: Page, langName: string) {
   await shot(page, '02-idiomas');
   await page.getByRole('button', { name: 'Continuar' }).click();
   await page.getByRole('radio', { name: /Normal/ }).click();
-  // en iPhone hay un paso extra con instrucciones de instalación
-  for (let i = 0; i < 2; i++) {
-    const btn = page.getByRole('button', { name: /^(Continuar|Empezar)$/ });
-    const label = await btn.textContent();
-    await btn.click();
-    if (label === 'Empezar') break;
+  // en iPhone hay un paso extra con instrucciones de instalación antes del pacto
+  const sealBtn = page.getByRole('button', { name: 'Sellar el pacto' });
+  for (let i = 0; i < 2 && !(await sealBtn.isVisible()); i++) {
+    await page.getByRole('button', { name: 'Continuar' }).click();
+    await page.waitForTimeout(350);
   }
+  // el pacto se sella tocando; el botón para entrar aparece al terminar la animación
+  await sealBtn.click();
+  await shot(page, '02b-pacto');
+  await page.getByRole('button', { name: 'Empezar', exact: true }).click();
   await expect(page.getByRole('heading', { name: /Camilo/ })).toBeVisible();
 }
 
