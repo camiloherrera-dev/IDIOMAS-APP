@@ -1,16 +1,16 @@
 ---
 title: Condicionales mixtos
-summary: If we had acted earlier, we would be safe now
+summary: If we had started earlier, we would be safe now
 level: B2
 order: 417
 ---
 
 ## La regla
 Un **condicional mixto** mezcla un pasado con un resultado en el presente (o al revés):
-- **Pasado → presente**: **if + pasado perfecto, would + verbo**: *If we had acted earlier, the climate would be better now*.
+- **Pasado → presente**: **if + pasado perfecto, would + verbo**: *If we had started earlier, the climate would be better now*.
 - **Presente → pasado**: **if + pasado, would have + participio**: *If I were rich, I would have bought an electric car*.
 - El primer verbo dice lo que **no pasó** y el segundo dice el efecto **hoy**.
-En español: «si hubiéramos actuado antes, el clima sería mejor hoy».
+En español: «si hubiéramos empezado antes, el clima sería mejor hoy».
 
 ## Ejemplos
 

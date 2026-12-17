@@ -2759,3 +2759,818 @@ give someone the cold shoulder = ignorar a alguien con frialdad #expr
   id: en-b2-0598
   def: to treat someone in an unfriendly way on purpose
   col: give someone the cold shoulder
+
+== en-b2-historias | B2 | Contar historias y anécdotas | Habla de relatos, recuerdos, sucesos y giros inesperados.
+
+-- en-b2-historias-l1 | Cómo se cuenta una historia
+anecdote = anécdota #s
+  id: en-b2-0599
+  def: a short, funny story about something that happened
+  col: tell an anecdote
+twist = giro inesperado #s
+  id: en-b2-0600
+  def: a surprising change in a story
+  col: a twist in the story
+suspense = suspenso #s
+  id: en-b2-0601
+  def: the feeling of waiting to know what will happen
+  col: a film full of suspense
+  inc: sí
+narrator = narrador #s
+  id: en-b2-0602
+  def: the person who tells a story
+  col: the narrator of the story
+flashback = escena retrospectiva #s
+  id: en-b2-0603
+  def: a part of a story that goes back to an earlier time
+  col: a scene in flashback
+climax = clímax #s
+  id: en-b2-0604
+  def: the most exciting part of a story
+  col: reach a climax
+legend = leyenda #s
+  id: en-b2-0605
+  def: an old story that may not be true
+  col: an ancient legend
+myth = mito #s
+  id: en-b2-0606
+  def: an old story about gods or heroes
+  col: a Greek myth
+
+-- en-b2-historias-l2 | Recordar
+recall = recordar #v
+  id: en-b2-0607
+  def: to remember something
+  col: recall a memory
+recollect = recordar, rememorar #v
+  id: en-b2-0608
+  def: to remember something with some effort
+  col: recollect the details
+reminisce = rememorar #v
+  id: en-b2-0609
+  def: to talk about happy things from the past
+  col: reminisce about the old days
+nostalgia = nostalgia #s
+  id: en-b2-0610
+  def: a happy and sad feeling about the past
+  col: feel nostalgia
+  inc: sí
+memoir = memorias #s
+  id: en-b2-0611
+  def: a book that someone writes about his or her own life
+  col: write a memoir
+fable = fábula #s
+  id: en-b2-0612
+  def: a short story with a lesson, often about animals
+  col: a fable about a fox
+haunt = perseguir, atormentar #v
+  id: en-b2-0613
+  def: to stay in your mind in a way that makes you sad
+  col: haunt you for years
+blur = difuminar(se) #v
+  id: en-b2-0614
+  def: to become less clear
+  col: the details blur
+
+-- en-b2-historias-l3 | Sucesos
+unfold = desarrollarse #v
+  id: en-b2-0615
+  def: to happen in a certain order
+  col: as the story unfolds
+occur = ocurrir #v
+  id: en-b2-0616
+  def: to happen
+  col: occur by chance
+  formas: occurred occurred
+arise = surgir #v
+  id: en-b2-0617
+  def: to start to exist or to happen
+  col: a problem arises
+  formas: arose arisen
+vanish = desaparecer #v
+  id: en-b2-0618
+  def: to suddenly disappear
+  col: vanish without a trace
+stumble = tropezar #v
+  id: en-b2-0619
+  def: to hit your foot on something and almost fall
+  col: stumble on a stone
+wander = vagar #v
+  id: en-b2-0620
+  def: to walk slowly with no clear aim
+  col: wander through the streets
+flee = huir #v
+  id: en-b2-0621
+  def: to leave a place quickly because of danger
+  col: flee from danger
+  formas: fled fled
+ambush = emboscada #s
+  id: en-b2-0622
+  def: a surprise attack from a hidden place
+  col: a sudden ambush
+
+-- en-b2-historias-l4 | Describir sucesos
+coincidence = coincidencia #s
+  id: en-b2-0623
+  def: when two things happen together by chance
+  col: by pure coincidence
+fortunate = afortunado #adj
+  id: en-b2-0624
+  def: lucky
+  col: a fortunate escape
+mysterious = misterioso #adj
+  id: en-b2-0625
+  def: strange and difficult to explain
+  col: a mysterious noise
+bizarre = extraño, raro #adj
+  id: en-b2-0626
+  def: very strange
+  col: a bizarre story
+dramatic = dramático #adj
+  id: en-b2-0627
+  def: sudden and very big
+  col: a dramatic change
+thrilling = emocionante #adj
+  id: en-b2-0628
+  def: very exciting
+  col: a thrilling adventure
+astonishing = asombroso #adj
+  id: en-b2-0629
+  def: very surprising
+  col: an astonishing result
+eerie = inquietante #adj
+  id: en-b2-0630
+  def: strange and a little frightening
+  col: an eerie silence
+  ipa: ˈɪri
+
+-- en-b2-historias-l5 | Adverbios de tiempo
+afterwards = después #adv
+  id: en-b2-0631
+  def: at a later time
+  col: soon afterwards
+initially = al principio #adv
+  id: en-b2-0632
+  def: at the beginning
+  col: initially, I was afraid
+previously = previamente #adv
+  id: en-b2-0633
+  def: before
+  col: previously unknown
+simultaneously = simultáneamente #adv
+  id: en-b2-0634
+  def: at the same time
+  col: happen simultaneously
+momentarily = por un momento #adv
+  id: en-b2-0635
+  def: for a very short time
+  col: momentarily confused
+instantly = al instante #adv
+  id: en-b2-0636
+  def: immediately
+  col: instantly recognize
+promptly = con prontitud #adv
+  id: en-b2-0637
+  def: quickly and without delay
+  col: reply promptly
+
+-- en-b2-historias-l6 | Verbos académicos: narrar
+narrate = narrar #v
+  id: en-b2-0638
+  def: to tell a story
+  col: narrate a story
+recount = relatar #v
+  id: en-b2-0639
+  def: to tell what happened
+  col: recount an event
+evoke = evocar #v
+  id: en-b2-0640
+  def: to bring a feeling or a memory into your mind
+  col: evoke a memory
+unravel = desentrañar #v
+  id: en-b2-0641
+  def: to understand a difficult problem or mystery
+  col: unravel a mystery
+linger = permanecer #v
+  id: en-b2-0642
+  def: to stay for a long time
+  col: a smell lingers
+resurface = reaparecer #v
+  id: en-b2-0643
+  def: to appear again after a long time
+  col: old memories resurface
+
+-- en-b2-historias-l7 | Adjetivos académicos: tono
+tragic = trágico #adj
+  id: en-b2-0644
+  def: very sad and terrible
+  col: a tragic accident
+heroic = heroico #adj
+  id: en-b2-0645
+  def: very brave
+  col: a heroic act
+ironic = irónico #adj
+  id: en-b2-0646
+  def: strange because it is the opposite of what you expect
+  col: it is ironic that
+humorous = humorístico #adj
+  id: en-b2-0647
+  def: funny
+  col: a humorous story
+haunting = inolvidable, que persigue #adj
+  id: en-b2-0648
+  def: sad and beautiful in a way that you remember
+  col: a haunting song
+nostalgic = nostálgico #adj
+  id: en-b2-0649
+  def: feeling happy and sad about the past
+  col: feel nostalgic
+
+-- en-b2-historias-l8 | Sustantivos académicos: relato
+protagonist = protagonista #s
+  id: en-b2-0650
+  def: the main character in a story
+  col: the protagonist of the film
+ordeal = calvario #s
+  id: en-b2-0651
+  def: a very difficult experience
+  col: a terrible ordeal
+episode = episodio #s
+  id: en-b2-0652
+  def: one part of a story or of a TV series
+  col: the last episode
+incident = incidente #s
+  id: en-b2-0653
+  def: something that happens, often something bad
+  col: a strange incident
+aftermath = secuelas, consecuencias #s
+  id: en-b2-0654
+  def: the time after something bad has happened
+  col: in the aftermath of the storm
+  inc: sí
+tale = relato, cuento #s
+  id: en-b2-0655
+  def: a story
+  col: a fairy tale
+saga = saga #s
+  id: en-b2-0656
+  def: a long story about a family or about many events
+  col: a family saga
+
+-- en-b2-historias-l9 | Colocaciones
+come to think of it = ahora que lo pienso #expr
+  id: en-b2-0657
+  def: used when you suddenly remember something
+  col: come to think of it
+by chance = por casualidad #expr
+  id: en-b2-0658
+  def: without planning
+  col: meet by chance
+out of the blue = de repente, sin avisar #expr
+  id: en-b2-0659
+  def: suddenly and without warning
+  col: call out of the blue
+to make matters worse = para empeorar las cosas #expr
+  id: en-b2-0660
+  def: used to add another bad thing
+  col: to make matters worse
+as luck would have it = por suerte #expr
+  id: en-b2-0661
+  def: used to say that something happened by chance
+  col: as luck would have it
+look back on = recordar, mirar atrás #expr
+  id: en-b2-0662
+  def: to think about the past
+  col: look back on your childhood
+it turns out that = resulta que #expr
+  id: en-b2-0663
+  def: used to give a surprising fact
+  col: it turns out that
+tell a story = contar una historia #expr
+  id: en-b2-0664
+  def: to give an account of events
+  col: tell a story
+
+== en-b2-oficina | B2 | Inglés en el trabajo | Habla de correos formales, reuniones, llamadas y registro formal.
+
+-- en-b2-oficina-l1 | Correos formales
+enclose = adjuntar #v
+  id: en-b2-0665
+  def: to send something in the same envelope or email
+  col: enclose a copy
+inquire = preguntar, consultar #v
+  id: en-b2-0666
+  def: to ask for information
+  col: inquire about a price
+inconvenience = inconveniente, molestia #s
+  id: en-b2-0667
+  def: a small problem or trouble
+  col: sorry for the inconvenience
+quotation = cotización #s
+  id: en-b2-0668
+  def: a statement of how much a job will cost
+  col: ask for a quotation
+invoice = factura #s
+  id: en-b2-0669
+  def: a document that shows what you must pay
+  col: send an invoice
+tentative = provisional #adj
+  id: en-b2-0670
+  def: not certain or not final
+  col: a tentative plan
+feasible = factible #adj
+  id: en-b2-0671
+  def: possible and likely to work
+  col: a feasible plan
+urgent = urgente #adj
+  id: en-b2-0672
+  def: needing attention at once
+  col: an urgent message
+
+-- en-b2-oficina-l2 | Reuniones y gestión
+postpone = aplazar #v
+  id: en-b2-0673
+  def: to move to a later time
+  col: postpone a meeting
+negotiate = negociar #v
+  id: en-b2-0674
+  def: to talk in order to reach an agreement
+  col: negotiate a price
+appoint = nombrar, designar #v
+  id: en-b2-0675
+  def: to choose someone for a job
+  col: appoint a manager
+reimburse = reembolsar #v
+  id: en-b2-0676
+  def: to give money back to someone
+  col: reimburse the costs
+procedure = procedimiento #s
+  id: en-b2-0677
+  def: the correct way to do something
+  col: follow the procedure
+supplier = proveedor #s
+  id: en-b2-0678
+  def: a company that sells things to other companies
+  col: a local supplier
+shipment = envío #s
+  id: en-b2-0679
+  def: a load of goods that are sent together
+  col: a large shipment
+inventory = inventario #s
+  id: en-b2-0680
+  def: a list of all the things in a place
+  col: check the inventory
+
+-- en-b2-oficina-l3 | Lenguaje formal
+regarding = con respecto a #prep
+  id: en-b2-0681
+  def: about
+  col: regarding your message
+hereby = por la presente #adv
+  id: en-b2-0682
+  def: used in formal documents to say that something is done by this document
+  col: I hereby confirm
+cordially = cordialmente #adv
+  id: en-b2-0683
+  def: in a friendly and polite way
+  col: cordially invited
+prompt = puntual, rápido #adj
+  id: en-b2-0684
+  def: done quickly and on time
+  col: a prompt reply
+courteous = cortés #adj
+  id: en-b2-0685
+  def: polite and showing respect
+  col: a courteous reply
+concise = conciso #adj
+  id: en-b2-0686
+  def: short but with all the important information
+  col: a concise report
+undersigned = el abajo firmante #s
+  id: en-b2-0687
+  def: the person who signs a formal document
+  col: the undersigned
+  ipa: ʌnˈdɜrˌsaɪnd
+
+-- en-b2-oficina-l4 | Teléfono
+extension = extensión (teléfono) #s
+  id: en-b2-0688
+  def: an extra phone line inside a big office
+  col: extension number
+switchboard = centralita #s
+  id: en-b2-0689
+  def: the place in a company where calls arrive
+  col: the company switchboard
+receptionist = recepcionista #s
+  id: en-b2-0690
+  def: a person who welcomes visitors and answers calls
+  col: ask the receptionist
+hold the line = esperar en la línea #expr
+  id: en-b2-0691
+  def: to wait on the phone
+  col: please hold the line
+put someone through = comunicar a alguien #expr
+  id: en-b2-0692
+  def: to connect someone on the phone
+  col: put me through to
+call back = devolver la llamada #expr
+  id: en-b2-0693
+  def: to phone again
+  col: call back later
+
+-- en-b2-oficina-l5 | Verbos académicos: gestión
+coordinate = coordinar #v
+  id: en-b2-0694
+  def: to organize the parts of a job so that they work together
+  col: coordinate a team
+monitor = supervisar, vigilar #v
+  id: en-b2-0695
+  def: to watch something carefully over time
+  col: monitor progress
+streamline = simplificar, agilizar #v
+  id: en-b2-0696
+  def: to make a process simpler and faster
+  col: streamline the process
+finalize = finalizar #v
+  id: en-b2-0697
+  def: to make a plan or a decision final
+  col: finalize a contract
+
+-- en-b2-oficina-l6 | Adjetivos académicos: trabajo
+efficient = eficiente #adj
+  id: en-b2-0698
+  def: working well without wasting time
+  col: an efficient worker
+proactive = proactivo #adj
+  id: en-b2-0699
+  def: acting before problems happen
+  col: a proactive approach
+accountable = responsable (ante otros) #adj
+  id: en-b2-0700
+  def: responsible for what you do
+  col: be held accountable
+transparent = transparente #adj
+  id: en-b2-0701
+  def: open and honest, with nothing hidden
+  col: a transparent process
+competent = competente #adj
+  id: en-b2-0702
+  def: able to do something well
+  col: a competent manager
+diplomatic = diplomático #adj
+  id: en-b2-0703
+  def: careful not to upset people
+  col: a diplomatic answer
+meticulous = meticuloso #adj
+  id: en-b2-0704
+  def: very careful about details
+  col: a meticulous worker
+
+-- en-b2-oficina-l7 | Sustantivos académicos: proyectos
+deliverable = entregable #s
+  id: en-b2-0705
+  def: something that you must produce in a project
+  col: the main deliverable
+stakeholder = parte interesada #s
+  id: en-b2-0706
+  def: a person or a group that has an interest in a project
+  col: an important stakeholder
+milestone = hito #s
+  id: en-b2-0707
+  def: an important point in a project
+  col: reach a milestone
+workflow = flujo de trabajo #s
+  id: en-b2-0708
+  def: the order of the steps in a job
+  col: improve the workflow
+bottleneck = cuello de botella #s
+  id: en-b2-0709
+  def: a point where work slows down
+  col: a bottleneck in production
+feedback = retroalimentación #s
+  id: en-b2-0710
+  def: comments about how well you did something
+  col: give feedback
+  inc: sí
+expertise = experiencia, pericia #s
+  id: en-b2-0711
+  def: special skill or knowledge
+  col: technical expertise
+  inc: sí
+
+-- en-b2-oficina-l8 | Registro formal: verbos
+commence = comenzar #v
+  id: en-b2-0712
+  def: to begin (formal)
+  col: commence work
+inform = informar #v
+  id: en-b2-0713
+  def: to tell someone about something (formal)
+  col: inform the staff
+reside = residir #v
+  id: en-b2-0714
+  def: to live in a place (formal)
+  col: reside in Canada
+notify = notificar #v
+  id: en-b2-0715
+  def: to tell someone officially about something
+  col: notify the staff
+
+-- en-b2-oficina-l9 | Colocaciones
+get back to someone = responder a alguien más tarde #expr
+  id: en-b2-0716
+  def: to reply to someone later
+  col: get back to you
+bear in mind = tener en cuenta #expr
+  id: en-b2-0717
+  def: to remember something when you decide
+  col: bear in mind that
+follow up on = dar seguimiento a #expr
+  id: en-b2-0718
+  def: to do more about something that you started
+  col: follow up on an email
+in advance = con anticipación #expr
+  id: en-b2-0719
+  def: before something happens
+  col: thank you in advance
+on behalf of = en nombre de #expr
+  id: en-b2-0720
+  def: as a representative of someone
+  col: on behalf of the team
+keep someone posted = mantener informado a alguien #expr
+  id: en-b2-0721
+  def: to give someone the latest news
+  col: keep me posted
+at your earliest convenience = a la brevedad #expr
+  id: en-b2-0722
+  def: as soon as you can
+  col: reply at your earliest convenience
+look forward to hearing from you = espero su respuesta #expr
+  id: en-b2-0723
+  def: a polite way to end a formal message
+  col: I look forward to hearing from you
+
+== en-b2-debate | B2 | Debatir y convencer | Habla de argumentos, posturas, matices y conectores para opinar.
+
+-- en-b2-debate-l1 | Argumentos
+reasoning = razonamiento #s
+  id: en-b2-0724
+  def: the process of thinking about something in a logical way
+  col: clear reasoning
+  inc: sí
+rebuttal = refutación #s
+  id: en-b2-0725
+  def: a reply that shows that an argument is wrong
+  col: a strong rebuttal
+counterargument = contraargumento #s
+  id: en-b2-0726
+  def: an argument against another argument
+  col: make a counterargument
+  ipa: ˈkaʊntərˌɑrɡjəmənt
+valid = válido #adj
+  id: en-b2-0727
+  def: reasonable and acceptable
+  col: a valid point
+fallacy = falacia #s
+  id: en-b2-0728
+  def: a belief that is wrong because the reasoning is bad
+  col: a common fallacy
+flawed = defectuoso #adj
+  id: en-b2-0729
+  def: having a mistake or a weak point
+  col: a flawed argument
+subjective = subjetivo #adj
+  id: en-b2-0730
+  def: based on feelings and not on facts
+  col: a subjective opinion
+assertion = afirmación #s
+  id: en-b2-0731
+  def: a statement that says that something is true
+  col: a bold assertion
+
+-- en-b2-debate-l2 | Posturas
+outweigh = superar en importancia #v
+  id: en-b2-0732
+  def: to be more important than something else
+  col: the benefits outweigh the risks
+oppose = oponerse a #v
+  id: en-b2-0733
+  def: to disagree with something and try to stop it
+  col: oppose a plan
+concede = conceder, admitir #v
+  id: en-b2-0734
+  def: to admit that something is true
+  col: concede a point
+premise = premisa #s
+  id: en-b2-0735
+  def: an idea that you use as the base for an argument
+  col: a false premise
+refute = refutar #v
+  id: en-b2-0736
+  def: to show that something is wrong
+  col: refute a claim
+stance = postura #s
+  id: en-b2-0737
+  def: your opinion on a subject
+  col: take a firm stance
+rhetoric = retórica #s
+  id: en-b2-0738
+  def: clever language that is used to persuade
+  col: political rhetoric
+  inc: sí
+dilemma = dilema #s
+  id: en-b2-0739
+  def: a difficult choice between two things
+  col: face a dilemma
+
+-- en-b2-debate-l3 | Adverbios de actitud
+admittedly = es cierto que #adv
+  id: en-b2-0740
+  def: used when you accept that something is true
+  col: admittedly, it is expensive
+arguably = posiblemente #adv
+  id: en-b2-0741
+  def: used when you think that you can give a good reason for what you say
+  col: arguably the best
+undeniably = innegablemente #adv
+  id: en-b2-0742
+  def: in a way that nobody can say is false
+  col: undeniably true
+presumably = presumiblemente #adv
+  id: en-b2-0743
+  def: used to say that you think something is probably true
+  col: presumably, he knows
+allegedly = supuestamente #adv
+  id: en-b2-0744
+  def: used when someone says that something is true but it is not proved
+  col: allegedly stolen
+firmly = firmemente #adv
+  id: en-b2-0745
+  def: in a strong and certain way
+  col: firmly believe
+ostensibly = aparentemente #adv
+  id: en-b2-0746
+  def: used when the real reason is different from the one that people say
+  col: ostensibly for safety
+
+-- en-b2-debate-l4 | Adjetivos de persuasión
+compelling = convincente, irresistible #adj
+  id: en-b2-0747
+  def: so strong that you must believe it
+  col: a compelling argument
+persuasive = persuasivo #adj
+  id: en-b2-0748
+  def: able to make people believe or do something
+  col: a persuasive speaker
+plausible = plausible #adj
+  id: en-b2-0749
+  def: reasonable and possible to believe
+  col: a plausible reason
+adamant = inflexible, firme #adj
+  id: en-b2-0750
+  def: refusing to change your opinion
+  col: adamant that
+reluctant = reacio #adj
+  id: en-b2-0751
+  def: not wanting to do something
+  col: reluctant to agree
+far-fetched = inverosímil #adj
+  id: en-b2-0752
+  def: very difficult to believe
+  col: a far-fetched idea
+  ipa: ˈfɑr ˈfɛtʃt
+sweeping = generalizador, radical #adj
+  id: en-b2-0753
+  def: too general or too wide
+  col: a sweeping statement
+one-sided = parcial, unilateral #adj
+  id: en-b2-0754
+  def: showing only one point of view
+  col: a one-sided report
+
+-- en-b2-debate-l5 | Verbos académicos: debatir
+contend = sostener #v
+  id: en-b2-0755
+  def: to say that something is true
+  col: contend that
+uphold = defender, mantener #v
+  id: en-b2-0756
+  def: to support a decision or a principle
+  col: uphold a principle
+  formas: upheld upheld
+counter = contrarrestar #v
+  id: en-b2-0757
+  def: to reply to an argument with another one
+  col: counter a claim
+reaffirm = reafirmar #v
+  id: en-b2-0758
+  def: to say again that something is true
+  col: reaffirm a commitment
+
+-- en-b2-debate-l6 | Sustantivos académicos: decisiones
+consensus = consenso #s
+  id: en-b2-0759
+  def: an agreement among all the people in a group
+  col: reach a consensus
+viewpoint = punto de vista #s
+  id: en-b2-0760
+  def: a way of thinking about a subject
+  col: from my viewpoint
+rationale = fundamento, razón de ser #s
+  id: en-b2-0761
+  def: the reasons for a decision
+  col: the rationale behind
+merit = mérito, ventaja #s
+  id: en-b2-0762
+  def: a good quality
+  col: the merits of the plan
+verdict = veredicto #s
+  id: en-b2-0763
+  def: a final decision after thinking about the facts
+  col: the final verdict
+trade-off = compensación, equilibrio #s
+  id: en-b2-0764
+  def: a balance between two things that you cannot have together
+  col: a trade-off between cost and quality
+
+-- en-b2-debate-l7 | Conectores de contraste y concesión
+conversely = por el contrario #adv
+  id: en-b2-0765
+  def: in the opposite way
+  col: conversely, some argue
+notwithstanding = no obstante #prep
+  id: en-b2-0766
+  def: in spite of (formal)
+  col: notwithstanding the cost
+whilst = mientras que (formal) #conj
+  id: en-b2-0767
+  def: while
+  col: whilst some agree
+thus = así, por lo tanto #adv
+  id: en-b2-0768
+  def: as a result of this
+  col: thus, we must act
+besides = además, por otro lado #adv
+  id: en-b2-0769
+  def: also; used to add a point
+  col: besides, it is cheap
+
+-- en-b2-debate-l8 | Adverbios de grado
+substantially = sustancialmente #adv
+  id: en-b2-0770
+  def: by a large amount
+  col: differ substantially
+markedly = notablemente #adv
+  id: en-b2-0771
+  def: in a way that is easy to see
+  col: markedly different
+deeply = profundamente #adv
+  id: en-b2-0772
+  def: very much
+  col: deeply concerned
+fundamentally = fundamentalmente #adv
+  id: en-b2-0773
+  def: in the most basic way
+  col: fundamentally wrong
+partially = parcialmente #adv
+  id: en-b2-0774
+  def: not completely
+  col: partially true
+largely = en gran parte #adv
+  id: en-b2-0775
+  def: mostly
+  col: largely because of
+entirely = enteramente #adv
+  id: en-b2-0776
+  def: completely
+  col: entirely different
+
+-- en-b2-debate-l9 | Colocaciones
+weigh up the pros and cons = sopesar pros y contras #expr
+  id: en-b2-0777
+  def: to think about the good and bad sides
+  col: weigh up the pros and cons
+make a case for = argumentar a favor de #expr
+  id: en-b2-0778
+  def: to give reasons why something is right
+  col: make a case for change
+draw a conclusion = sacar una conclusión #expr
+  id: en-b2-0779
+  def: to decide something after thinking about the facts
+  col: draw a conclusion
+take into account = tener en cuenta #expr
+  id: en-b2-0780
+  def: to consider something when you decide
+  col: take into account
+be in favor of = estar a favor de #expr
+  id: en-b2-0781
+  def: to support something
+  col: be in favor of a plan
+play devil's advocate = hacer de abogado del diablo #expr
+  id: en-b2-0782
+  def: to argue against something to test the idea
+  col: play devil's advocate
+beyond doubt = sin lugar a dudas #expr
+  id: en-b2-0783
+  def: certain
+  col: proved beyond doubt

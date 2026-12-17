@@ -106,6 +106,19 @@ describe('curso de inglés', () => {
     expect(content.vocab.find((x) => x.term === 'sensible')?.extra?.falseFriend).toBe(true);
   });
 
+  it('B2: tiene sus 12 unidades, lecciones con 4 o más palabras y cada ficha trae definición y colocación', () => {
+    const units = content.units.filter((u) => u.level === 'B2');
+    expect(units).toHaveLength(12);
+    for (const u of units)
+      for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
+    const b2 = content.vocab.filter((x) => x.level === 'B2');
+    expect(b2.length).toBeGreaterThan(0);
+    for (const t of b2) {
+      expect(t.extra?.def, t.term).toBeTruthy();
+      expect(t.extra?.collocation, t.term).toBeTruthy();
+    }
+  });
+
   it('A2: verbos frasales y falsos amigos quedan bien en la ficha', () => {
     const find = (t: string) => content.vocab.find((x) => x.term === t);
     expect(find('grow up')?.id).toMatch(/^en-a2-\d{4}$/);
