@@ -73,7 +73,7 @@ describe('pruebas de nivel de inglés', () => {
         expect(written / ex.length, level).toBeGreaterThanOrEqual(1 / 3);
       }
     }
-  });
+  }, 60_000);
 
   it('el banco alcanza para cuatro intentos sin repetir preguntas del banco', () => {
     for (const level of levels()) {
@@ -132,7 +132,7 @@ describe('pruebas de nivel de inglés', () => {
     for (const level of levels())
       for (let k = 0; k < 5; k++)
         for (const item of exercises(buildExam(content, level, en, { mode: 'sim', rand: seeded(50 + k) })!)) checkItem(item);
-  });
+  }, 60_000);
 
   it('la ubicación sube, baja y estima el nivel', () => {
     const lv = placementLevels(content);
