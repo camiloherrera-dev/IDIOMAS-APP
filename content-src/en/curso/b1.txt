@@ -1237,6 +1237,41 @@ unlikely = poco probable #adj
   def: probably not going to happen
   col: very unlikely
 
+-- en-b1-habitos-l9 | Verbos de acción
+prevent = evitar, prevenir #v
+  id: en-b1-0750
+  def: to stop something from happening
+  col: prevent accidents
+remove = quitar, retirar #v
+  id: en-b1-0751
+  def: to take something away from a place
+  col: remove a stain
+push = empujar #v
+  id: en-b1-0752
+  def: to press something to make it move away from you
+  col: push the door
+pull = jalar, tirar de #v
+  id: en-b1-0753
+  def: to take something toward you
+  col: pull a chair
+drop = dejar caer, soltar #v
+  id: en-b1-0754
+  def: to let something fall
+  col: drop a glass
+raise = levantar, subir; criar #v
+  id: en-b1-0755
+  def: to move something up, or to bring up a child
+  col: raise your hand
+rise = subir, aumentar #v
+  id: en-b1-0756
+  def: to go up or become higher
+  col: prices rise
+tend = tender a, soler #v
+  id: en-b1-0757
+  def: to usually do or be something
+  col: tend to forget
+  pat: + to
+
 == en-b1-internet | B1 | Internet y redes | Habla de redes sociales, seguridad y tecnología.
 
 -- en-b1-internet-l1 | Redes sociales
@@ -1462,6 +1497,42 @@ sympathetic = comprensivo #adj
   def: showing that you understand other people's feelings
   col: a sympathetic friend
   n: Sympathetic no es «simpático». Simpático se dice nice o friendly.
+
+-- en-b1-internet-l7 | Web, contacto y conocimiento
+web = red, telaraña #s
+  id: en-b1-0758
+  def: the internet, or a net made by a spider
+  col: surf the web
+reference = referencia #s
+  id: en-b1-0759
+  def: a mention of something, or a note about where you found it
+  col: a reference to the book
+contact = contacto #s
+  id: en-b1-0760
+  def: communication with a person, or a person you know
+  col: stay in contact
+  inc: sí
+presence = presencia #s
+  id: en-b1-0761
+  def: the fact of being in a place
+  col: a strong presence
+knowledge = conocimiento #s
+  id: en-b1-0762
+  def: what you know about something
+  col: general knowledge
+  inc: sí
+detail = detalle #s
+  id: en-b1-0763
+  def: a small fact or a small part of something
+  col: a small detail
+speech = discurso #s
+  id: en-b1-0764
+  def: a talk that a person gives to a group
+  col: give a speech
+shot = disparo; foto; tiro #s
+  id: en-b1-0765
+  def: the act of firing a gun, or a photo, or an attempt
+  col: take a shot
 
 == en-b1-ambiente | B1 | Medio ambiente | Habla de los problemas del planeta y de lo que podemos hacer.
 
@@ -1878,6 +1949,30 @@ attend = asistir a #v
   def: to go to an event or a place
   col: attend a meeting
 
+-- en-b1-comunidad-l9 | Más palabras útiles
+stuff = cosas #s
+  id: en-b1-0766
+  def: things, when you do not say exactly which
+  col: my stuff
+  inc: sí
+marriage = matrimonio #s
+  id: en-b1-0767
+  def: the legal relation of two people who are husband and wife
+  col: a happy marriage
+vehicle = vehículo #s
+  id: en-b1-0768
+  ipa: ˈviəkəl
+  def: a machine, like a car or a bus, that carries people or things
+  col: an electric vehicle
+term = plazo, término #s
+  id: en-b1-0769
+  def: a word or phrase, or a period of time
+  col: in the long term
+lie = mentira; mentir #s
+  id: en-b1-0770
+  def: something that you say that you know is not true
+  col: tell a lie
+
 == en-b1-cultura | B1 | Cultura y tradiciones | Habla de fiestas, arte, comida típica y buenos modales.
 
 -- en-b1-cultura-l1 | Tradiciones
@@ -2284,6 +2379,82 @@ official = oficial #adj
   def: coming from an authority
   col: an official statement
 
+-- en-b1-noticias-l9 | Palabras de las noticias
+kill = matar #v
+  id: en-b1-0771
+  def: to make a person or animal die
+  col: kill a fly
+shoot = disparar #v
+  id: en-b1-0772
+  def: to fire a gun at something
+  col: shoot at a target
+army = ejército #s
+  id: en-b1-0773
+  def: a large group of soldiers
+  col: join the army
+race = carrera; raza #s
+  id: en-b1-0774
+  def: a competition to see who is fastest
+  col: win a race
+winner = ganador #s
+  id: en-b1-0775
+  def: the person who wins
+  col: the winner of the prize
+partner = pareja, socio #s
+  id: en-b1-0776
+  def: a person you do something with, or share a life or a business with
+  col: a business partner
+disease = enfermedad #s
+  id: en-b1-0777
+  def: an illness of the body of a person, animal or plant
+  col: a serious disease
+lack = falta #s
+  id: en-b1-0778
+  def: the state of not having enough of something
+  col: a lack of time
+  inc: sí
+
+-- en-b1-noticias-l10 | Cifras y cambios
+major = importante, grande #adj
+  id: en-b1-0788
+  ff: sí
+  n: Falso amigo: «major» no es «mayor» (de edad). Es «importante» o «grande».
+  def: very important or very large
+  col: a major problem
+former = anterior, ex #adj
+  id: en-b1-0789
+  def: from an earlier time
+  col: the former president
+average = promedio, normal #s
+  id: en-b1-0790
+  def: the usual amount, or the number you get when you add and divide
+  col: above average
+current = actual #adj
+  id: en-b1-0791
+  ff: sí
+  n: Falso amigo: «current» significa «actual», no «corriente» como en «agua corriente».
+  def: happening or being used now
+  col: the current situation
+growth = crecimiento #s
+  id: en-b1-0792
+  def: the process of getting bigger
+  col: economic growth
+  inc: sí
+billion = mil millones #num
+  id: en-b1-0793
+  ff: sí
+  n: Falso amigo: «billion» son mil millones, no un billón. Un billón es «a trillion».
+  def: one thousand million
+  col: a billion people
+youth = juventud, joven #s
+  id: en-b1-0794
+  def: the time when a person is young, or young people
+  col: in my youth
+surprise = sorpresa #s
+  id: en-b1-0795
+  def: something that you did not expect
+  col: a big surprise
+
 == en-b1-libros | B1 | Libros, cine y música | Cuenta una historia y da tu opinión sobre una obra.
 
 -- en-b1-libros-l1 | Libros
@@ -2485,6 +2656,24 @@ unforgettable = inolvidable #adj
   id: en-b1-0560
   def: so good that you will always remember it
   col: an unforgettable night
+
+-- en-b1-libros-l9 | Palabras de cuentos
+forever = para siempre #adv
+  id: en-b1-0796
+  def: for all time
+  col: last forever
+evil = malvado, maldad #adj
+  id: en-b1-0797
+  def: very bad and cruel
+  col: an evil man
+iron = hierro, plancha #s
+  id: en-b1-0798
+  def: a hard gray metal, or a tool for smoothing clothes
+  col: made of iron
+roll = rodar; rollo #v
+  id: en-b1-0799
+  def: to move by turning over and over
+  col: roll a ball
 
 == en-b1-ciencia | B1 | Ciencia cotidiana | Explica cómo funcionan las cosas y saca conclusiones.
 
@@ -3106,6 +3295,48 @@ mainly = principalmente #adv
   id: en-b1-0702
   def: more than anything else
   col: mainly for students
+
+-- en-b1-opinar-l9 | Verbos y palabras para opinar
+realize = darse cuenta #v
+  id: en-b1-0779
+  ff: sí
+  n: Falso amigo: «realize» no es «realizar». Significa «darse cuenta». Realizar se dice «carry out» o «do».
+  def: to understand something that you did not know before
+  col: realize your mistake
+appreciate = agradecer, valorar #v
+  id: en-b1-0780
+  def: to be thankful for something, or to understand its value
+  col: appreciate your help
+prove = demostrar, probar #v
+  id: en-b1-0781
+  def: to show that something is true
+  col: prove a point
+treat = tratar #v
+  id: en-b1-0782
+  def: to behave toward someone in a certain way
+  col: treat people well
+shut = cerrar #v
+  id: en-b1-0783
+  def: to close something
+  col: shut the window
+concern = preocupación #s
+  id: en-b1-0784
+  def: a worry, or something that is important to you
+  col: a major concern
+response = respuesta #s
+  id: en-b1-0785
+  def: something that you say or do as an answer
+  col: a quick response
+reaction = reacción #s
+  id: en-b1-0786
+  def: what you feel or do because of something
+  col: a strong reaction
+increase = aumento; aumentar #s
+  id: en-b1-0787
+  ipa: ˈɪnkris
+  n: Como verbo se acentúa al final: «to increase» /ɪnˈkris/.
+  def: a rise in size, number or amount
+  col: an increase in prices
 
 == en-b1-metas | B1 | Metas y futuro | Habla de tus planes, tus sueños y tu futuro.
 

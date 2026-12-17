@@ -93,6 +93,25 @@ century = siglo #s
   id: en-a2-0036
   n: Se pronuncia «sénchuri».
 
+-- en-a2-historia-l8 | Vida, suerte y miedo
+death = muerte #s
+  id: en-a2-0514
+birth = nacimiento #s
+  id: en-a2-0515
+loss = pérdida #s
+  id: en-a2-0516
+luck = suerte #s
+  id: en-a2-0517
+  inc: sí
+fear = miedo #s
+  id: en-a2-0518
+truth = verdad #s
+  id: en-a2-0519
+choice = elección, opción #s
+  id: en-a2-0520
+effort = esfuerzo #s
+  id: en-a2-0521
+
 == en-a2-experiencias | A2 | Experiencias | Cuenta lo que has hecho y lo que nunca has hecho.
 
 -- en-a2-experiencias-l1 | ¿Alguna vez?
@@ -184,6 +203,25 @@ upset = molesto, disgustado #adj
   id: en-a2-0072
 lonely = solo (que siente soledad) #adj
   id: en-a2-0073
+
+-- en-a2-experiencias-l8 | Verbos para contar tu vida
+spend = gastar; pasar (tiempo) #v
+  id: en-a2-0522
+choose = elegir #v
+  id: en-a2-0523
+reach = llegar a, alcanzar #v
+  id: en-a2-0524
+remain = quedarse, permanecer #v
+  id: en-a2-0525
+lead = dirigir, guiar #v
+  id: en-a2-0526
+  ipa: lid
+wish = desear #v
+  id: en-a2-0527
+gain = ganar, obtener #v
+  id: en-a2-0528
+enter = entrar en #v
+  id: en-a2-0529
 
 == en-a2-planes | A2 | Planes y fines de semana | Habla de tus planes, de lo que podría pasar y de tu fin de semana.
 
@@ -365,6 +403,41 @@ fire = despedir #v
 unemployed = desempleado #adj
   id: en-a2-0147
 
+-- en-a2-trabajo-l8 | Trabajo y logros
+level = nivel #s
+  id: en-a2-0530
+staff = personal, empleados #s
+  id: en-a2-0531
+  inc: sí
+mark = nota, marca #s
+  id: en-a2-0532
+success = éxito #s
+  id: en-a2-0533
+failure = fracaso #s
+  id: en-a2-0534
+request = petición, solicitud #s
+  id: en-a2-0535
+list = lista #s
+  id: en-a2-0536
+
+-- en-a2-trabajo-l9 | Adjetivos de todos los días
+able = capaz #adj
+  id: en-a2-0537
+own = propio #adj
+  id: en-a2-0538
+due = debido, pendiente #adj
+  id: en-a2-0539
+entire = entero #adj
+  id: en-a2-0540
+various = varios, diversos #adj
+  id: en-a2-0541
+proper = adecuado, correcto #adj
+  id: en-a2-0542
+true = verdadero, cierto #adj
+  id: en-a2-0543
+clear = claro #adj
+  id: en-a2-0544
+
 == en-a2-compras | A2 | Comparar y comprar en línea | Compara productos y compra por internet.
 
 -- en-a2-compras-l1 | Comprar en línea
@@ -455,6 +528,47 @@ find out = enterarse, averiguar #v
 pick up = recoger, contestar #v
   id: en-a2-0185
 
+-- en-a2-compras-l8 | Dinero y cantidad
+demand = demanda, exigencia #s
+  id: en-a2-0545
+supply = suministro, oferta #s
+  id: en-a2-0546
+fund = fondo #s
+  id: en-a2-0547
+option = opción #s
+  id: en-a2-0548
+balance = saldo, equilibrio #s
+  id: en-a2-0549
+scale = escala #s
+  id: en-a2-0550
+aid = ayuda #s
+  id: en-a2-0551
+  inc: sí
+couple = pareja; un par #s
+  id: en-a2-0552
+
+-- en-a2-compras-l9 | Ropa, negocios y fuerza
+clothes = ropa #s
+  id: en-a2-0599
+  ipa: kloʊz
+  inc: sí
+  n: Siempre va en plural: «clothes». Una prenda es «a piece of clothing».
+business = negocio, empresa #s
+  id: en-a2-0600
+power = poder, energía, fuerza #s
+  id: en-a2-0601
+  inc: sí
+matter = asunto; importar #s
+  id: en-a2-0602
+strange = extraño, raro #adj
+  id: en-a2-0603
+bright = brillante, claro #adj
+  id: en-a2-0604
+difficult = difícil #adj
+  id: en-a2-0605
+alive = vivo #adj
+  id: en-a2-0606
+
 == en-a2-viajes | A2 | Viajes y hoteles | Reserva un cuarto, pide cosas con cortesía y resuelve problemas de viaje.
 
 -- en-a2-viajes-l1 | En el hotel
@@ -541,6 +655,63 @@ exit = salida #s
   id: en-a2-0220
   ff: sí
   n: Exit no es «éxito» (eso es success). Es la salida de un lugar.
+
+-- en-a2-viajes-l8 | Adverbios en -ly
+quickly = rápidamente #adv
+  id: en-a2-0553
+especially = especialmente #adv
+  id: en-a2-0554
+completely = completamente #adv
+  id: en-a2-0555
+immediately = inmediatamente #adv
+  id: en-a2-0556
+directly = directamente #adv
+  id: en-a2-0557
+clearly = claramente #adv
+  id: en-a2-0558
+currently = actualmente #adv
+  id: en-a2-0559
+nearly = casi #adv
+  id: en-a2-0560
+
+-- en-a2-viajes-l9 | Velocidad y distancia
+speed = velocidad #s
+  id: en-a2-0561
+distance = distancia #s
+  id: en-a2-0562
+length = largo, longitud #s
+  id: en-a2-0563
+track = pista, vía #s
+  id: en-a2-0564
+ship = barco #s
+  id: en-a2-0565
+safety = seguridad #s
+  id: en-a2-0566
+  inc: sí
+peace = paz #s
+  id: en-a2-0567
+  inc: sí
+beauty = belleza #s
+  id: en-a2-0568
+  inc: sí
+
+-- en-a2-viajes-l10 | Vacaciones y pasos
+holiday = día festivo, vacaciones #s
+  id: en-a2-0607
+step = paso #s
+  id: en-a2-0608
+sound = sonido; sonar #s
+  id: en-a2-0609
+round = redondo #adj
+  id: en-a2-0610
+sort = tipo, clase #s
+  id: en-a2-0611
+middle = medio, mitad #s
+  id: en-a2-0612
+plus = más (suma) #conj
+  id: en-a2-0613
+except = excepto, salvo #prep
+  id: en-a2-0614
 
 == en-a2-salud | A2 | Salud y deporte | Habla de enfermedades, ejercicio y consejos para cuidarte.
 
@@ -719,6 +890,20 @@ paste = pegar #v
 print = imprimir #v
   id: en-a2-0290
 
+-- en-a2-tecnologia-l8 | Más adjetivos útiles
+simple = sencillo #adj
+  id: en-a2-0569
+quick = rápido #adj
+  id: en-a2-0570
+private = privado #adj
+  id: en-a2-0571
+common = común #adj
+  id: en-a2-0572
+recent = reciente #adj
+  id: en-a2-0573
+daily = diario #adj
+  id: en-a2-0574
+
 == en-a2-ciudad | A2 | Mudarse y vivir en la ciudad | Busca apartamento, describe tu barrio y habla de cantidades.
 
 -- en-a2-ciudad-l1 | Buscar apartamento
@@ -820,6 +1005,26 @@ greet = saludar #v
   id: en-a2-0330
 guest = invitado, huésped #s
   id: en-a2-0331
+
+-- en-a2-ciudad-l8 | Materiales y formas
+ground = suelo, tierra #s
+  id: en-a2-0575
+edge = borde, orilla #s
+  id: en-a2-0576
+shape = forma #s
+  id: en-a2-0577
+stone = piedra #s
+  id: en-a2-0578
+wood = madera #s
+  id: en-a2-0579
+  inc: sí
+glass = vidrio, vaso #s
+  id: en-a2-0580
+ring = anillo #s
+  id: en-a2-0581
+gold = oro #s
+  id: en-a2-0582
+  inc: sí
 
 == en-a2-fiestas | A2 | Fiestas e invitaciones | Invita, acepta, rechaza y disfruta una fiesta.
 
@@ -994,6 +1199,24 @@ rate = calificar #v
   id: en-a2-0402
 star = estrella #s
   id: en-a2-0403
+
+-- en-a2-series-l8 | Cómo describir lo que ves
+weird = raro, extraño #adj
+  id: en-a2-0583
+crazy = loco #adj
+  id: en-a2-0584
+stupid = tonto #adj
+  id: en-a2-0585
+rich = rico (con dinero) #adj
+  id: en-a2-0586
+tough = duro, difícil #adj
+  id: en-a2-0587
+huge = enorme #adj
+  id: en-a2-0588
+deep = profundo #adj
+  id: en-a2-0589
+rare = poco común, raro #adj
+  id: en-a2-0590
 
 == en-a2-naturaleza | A2 | Naturaleza y animales | Habla de animales, paisajes y de lo que pasa si...
 
@@ -1267,3 +1490,21 @@ by the way = por cierto #expr
   id: en-a2-0512
 talk later = hablamos luego #expr
   id: en-a2-0513
+
+-- en-a2-comunicar-l8 | Matices al hablar
+even = incluso, hasta #adv
+  id: en-a2-0591
+still = todavía, aún #adv
+  id: en-a2-0592
+such = tal, tan #det
+  id: en-a2-0593
+almost = casi #adv
+  id: en-a2-0594
+pretty = bastante; bonito #adv
+  id: en-a2-0595
+instead = en cambio, en lugar de eso #adv
+  id: en-a2-0596
+anyway = de todas formas #adv
+  id: en-a2-0597
+simply = simplemente #adv
+  id: en-a2-0598
