@@ -1,0 +1,751 @@
+@@ NEW
+== en-b2-salud | B2 | Salud y bienestar | Habla de la dieta, de las enfermedades, de la salud pública y de la mente.
+
+-- en-b2-salud-l1 | Comer bien
+nutrient = nutriente #s
+  def: a substance in food that helps the body to live and grow
+  col: an essential nutrient
+obesity = obesidad #s
+  def: the state of being very overweight
+  col: childhood obesity
+  inc: sí
+sedentary = sedentario #adj
+  def: spending a lot of time sitting down
+  col: a sedentary lifestyle
+balanced diet = dieta equilibrada #s
+  def: food that has the right amounts of all the things your body needs
+  col: eat a balanced diet
+processed food = comida procesada #s
+  def: food that a factory has changed or prepared
+  col: avoid processed food
+  inc: sí
+intake = consumo, ingesta #s
+  def: the amount of food or drink that you take into your body
+  col: reduce your sugar intake
+  inc: sí
+wholegrain = integral #adj
+  ipa: ˈhoʊlˌɡreɪn
+  def: made with the whole seed of the plant, not only the white part
+  col: wholegrain bread
+protein = proteína #s
+  def: a substance in meat, fish, eggs and beans that builds the body
+  col: rich in protein
+
+-- en-b2-salud-l2 | Enfermedad y tratamiento
+side effect = efecto secundario #s
+  def: a bad effect that a medicine has, besides its main one
+  col: have a side effect
+chronic = crónico #adj
+  ipa: ˈkrɑnɪk
+  def: lasting for a long time or happening again and again
+  col: a chronic disease
+epidemic = epidemia #s
+  def: a large number of cases of a disease in a short time
+  col: a flu epidemic
+infection = infección #s
+  def: an illness caused by germs
+  col: an ear infection
+cure = cura; curar #s
+  def: a medicine or a treatment that makes a sick person well
+  col: find a cure
+specialist = especialista #s
+  def: a doctor or an expert who knows a lot about one subject
+  col: see a specialist
+allergy = alergia #s
+  ipa: ˈælərdʒi
+  def: a bad reaction of the body to something like pollen or food
+  col: a food allergy
+dose = dosis #s
+  def: the amount of medicine that you take at one time
+  col: a daily dose
+
+-- en-b2-salud-l3 | Salud pública
+healthcare = atención médica, sistema de salud #s
+  def: the services that look after people's health
+  col: free healthcare
+  inc: sí
+life expectancy = esperanza de vida #s
+  def: the number of years that a person is likely to live
+  col: a high life expectancy
+ageing population = población que envejece #s
+  uk: aging population
+  ipa: ˈeɪdʒɪŋ ˌpɑpjəˈleɪʃən
+  def: a country in which more and more people are old
+  col: deal with an ageing population
+preventive = preventivo #adj
+  def: done to stop a problem before it starts
+  col: preventive medicine
+hygiene = higiene #s
+  ipa: ˈhaɪdʒin
+  def: the practice of keeping yourself and your things clean
+  col: personal hygiene
+  inc: sí
+mortality = mortalidad #s
+  def: the number of deaths in a group or a time
+  col: a low mortality rate
+  inc: sí
+medical insurance = seguro médico #s
+  def: an agreement in which you pay money so that the company pays for your treatment
+  col: buy medical insurance
+  inc: sí
+waiting list = lista de espera #s
+  def: a list of people who must wait for something
+  col: be on a waiting list
+
+-- en-b2-salud-l4 | La mente y el bienestar
+anxiety = ansiedad #s
+  def: a strong feeling of worry or fear
+  col: suffer from anxiety
+  inc: sí
+wellbeing = bienestar #s
+  def: the state of being healthy and happy
+  col: mental wellbeing
+  inc: sí
+resilience = resiliencia #s
+  def: the ability to feel better quickly after a hard time
+  col: build resilience
+  inc: sí
+sleep deprivation = privación de sueño #s
+  def: a lack of sleep
+  col: suffer from sleep deprivation
+  inc: sí
+mindfulness = atención plena #s
+  ipa: ˈmaɪndfəlnəs
+  def: a way of paying attention to the present moment
+  col: practice mindfulness
+  inc: sí
+therapy = terapia #s
+  def: a way of treating an illness or a problem, often by talking
+  col: go to therapy
+cope with = sobrellevar, hacer frente a #v
+  def: to deal with something difficult
+  col: cope with stress
+  pat: + with
+depression = depresión #s
+  def: a mental state of deep sadness that lasts a long time
+  col: suffer from depression
+  inc: sí
+
+-- en-b2-salud-l5 | Causa y efecto
+consequence = consecuencia #s
+  def: a result of something that happened before
+  col: a serious consequence
+contribute = contribuir #v
+  def: to help to make something happen
+  col: contribute to the problem
+  pat: + to
+diminish = disminuir, reducir #v
+  def: to become smaller or less important
+  col: diminish the risk
+erode = erosionar, desgastar #v
+  def: to wear away slowly
+  col: erode trust
+provoke = provocar #v
+  def: to cause a strong reaction
+  col: provoke anger
+induce = inducir, provocar #v
+  def: to cause something to happen
+  col: induce sleep
+impair = dañar, deteriorar #v
+  def: to make something less good or less able to work
+  col: impair vision
+
+-- en-b2-salud-l6 | Estudios y cálculos
+estimate = estimar, calcular #v
+  ipa: ˈɛstəˌmeɪt
+  def: to guess an amount from the facts that you have
+  col: estimate the cost
+assume = suponer #v
+  ff: sí
+  n: Cuidado: «assume» es «suponer», no «asumir una responsabilidad» (eso es «take on» o «accept»).
+  def: to think that something is true without proof
+  col: assume the worst
+verify = verificar, comprobar #v
+  def: to check that something is true
+  col: verify the facts
+conclude = concluir #v
+  def: to decide that something is true after you think about the facts
+  col: conclude that
+deduce = deducir #v
+  def: to find an answer from the facts that you know
+  col: deduce the cause
+infer = inferir #v
+  def: to form an opinion from facts, even if nobody says it directly
+  col: infer from the evidence
+speculate = especular #v
+  def: to guess about something when you do not know the facts
+  col: speculate about the future
+
+-- en-b2-salud-l7 | Adjetivos de grado
+vulnerable = vulnerable #adj
+  def: easy to hurt or to attack
+  col: vulnerable to disease
+intense = intenso #adj
+  def: very strong or extreme
+  col: intense pain
+adequate = suficiente, adecuado #adj
+  def: good enough or enough in amount
+  col: adequate sleep
+comprehensive = completo, exhaustivo #adj
+  def: including everything that is important
+  col: a comprehensive guide
+thorough = minucioso, exhaustivo #adj
+  ipa: ˈθɜroʊ
+  def: done with great care and with all the details
+  col: a thorough check
+stable = estable #adj
+  def: not likely to change or to fall
+  col: a stable condition
+rigid = rígido #adj
+  def: not able to bend or to change
+  col: a rigid rule
+
+-- en-b2-salud-l8 | Verbos de proceso
+concentrate = concentrarse #v
+  def: to give all your attention to one thing
+  col: concentrate on work
+  pat: + on
+expose = exponer, exponer a #v
+  def: to show something that is usually hidden, or to put a person in a danger
+  col: be exposed to danger
+isolate = aislar #v
+  def: to keep one thing away from others
+  col: isolate the problem
+intervene = intervenir #v
+  def: to come into a situation in order to change it
+  col: intervene in a fight
+interact = interactuar #v
+  def: to talk or work with other people or things
+  col: interact with others
+compensate = compensar #v
+  def: to give something to balance a loss or a bad thing
+  col: compensate for the loss
+  pat: + for
+overcome = superar, vencer #v
+  def: to deal with a problem and win
+  col: overcome a fear
+
+-- en-b2-salud-l9 | Colocaciones de salud
+lead a healthy lifestyle = llevar un estilo de vida saludable #expr
+  ipa: lid ə ˈhɛlθi ˈlaɪfˌstaɪl
+  def: to live in a way that keeps you well
+  col: lead a healthy lifestyle every day
+take regular exercise = hacer ejercicio con regularidad #expr
+  def: to do sport or activity often
+  col: take regular exercise to stay fit
+be prone to = ser propenso a #expr
+  def: to be likely to suffer from something
+  col: be prone to headaches
+have a detrimental effect on = tener un efecto perjudicial en #expr
+  def: to do harm to something
+  col: have a detrimental effect on health
+raise awareness of = crear conciencia sobre #expr
+  def: to make people know about a problem
+  col: raise awareness of the risks
+under pressure = bajo presión #expr
+  def: feeling forced to do something or to hurry
+  col: work under pressure
+a matter of life and death = cuestión de vida o muerte #expr
+  def: a very serious situation
+  col: It is a matter of life and death.
+in the long run = a la larga #expr
+  def: after a long time
+  col: cheaper in the long run
+
+== en-b2-ciudades | B2 | Ciudades, vivienda y transporte | Habla de la vida urbana, de la vivienda y de cómo nos movemos.
+
+-- en-b2-ciudades-l1 | La ciudad y sus zonas
+outskirts = afueras #s
+  def: the parts of a city that are far from the center
+  col: on the outskirts of the city
+infrastructure = infraestructura #s
+  def: the basic systems of a country or a city, like roads and electricity
+  col: invest in infrastructure
+  inc: sí
+amenities = servicios, comodidades #s
+  def: useful places or things that make life in a place more pleasant
+  col: local amenities
+housing = vivienda #s
+  def: houses and flats where people live
+  col: affordable housing
+  inc: sí
+mortgage = hipoteca #s
+  ipa: ˈmɔrɡɪdʒ
+  def: money that you borrow from a bank to buy a house
+  col: pay off a mortgage
+flat = apartamento, plano #s
+  def: a set of rooms to live in, on one floor of a building
+  col: rent a flat
+urbanization = urbanización, crecimiento de las ciudades #s
+  uk: urbanisation
+  def: the growth of towns and cities
+  col: rapid urbanization
+  inc: sí
+cycle lane = ciclovía #s
+  def: a part of the road for bicycles only
+  col: build a cycle lane
+
+-- en-b2-ciudades-l2 | Moverse por la ciudad
+overcrowding = hacinamiento, exceso de gente #s
+  def: a situation in which there are too many people in a place
+  col: overcrowding on trains
+  inc: sí
+homelessness = falta de vivienda #s
+  def: the state of having no home
+  col: reduce homelessness
+  inc: sí
+slum = barrio marginal #s
+  def: a poor and crowded part of a city
+  col: live in a slum
+noise pollution = contaminación acústica #s
+  def: too much loud noise in a place
+  col: reduce noise pollution
+  inc: sí
+crime rate = tasa de criminalidad #s
+  def: the number of crimes in a place
+  col: a low crime rate
+gentrification = aburguesamiento (gentrificación) #s
+  ipa: ˌdʒɛntrəfəˈkeɪʃən
+  def: the process in which rich people move to a poor area and prices go up
+  col: the gentrification of a district
+  inc: sí
+urban sprawl = expansión urbana descontrolada #s
+  def: the spread of a city into the land around it
+  col: stop urban sprawl
+  inc: sí
+poverty = pobreza #s
+  def: the state of being very poor
+  col: live in poverty
+  inc: sí
+
+-- en-b2-ciudades-l3 | Planificar la ciudad
+zoning = zonificación #s
+  def: the rules about what can be built in each part of a city
+  col: zoning laws
+  inc: sí
+green space = zona verde #s
+  def: a park or a field in a city
+  col: protect green spaces
+renovate = renovar, reformar #v
+  def: to repair and improve an old building
+  col: renovate an old house
+demolish = demoler #v
+  ipa: dɪˈmɑlɪʃ
+  def: to destroy a building
+  col: demolish a wall
+density = densidad #s
+  def: the number of people or things in a space
+  col: high population density
+  inc: sí
+landmark = lugar emblemático, hito #s
+  def: a famous building or place that people can easily recognize
+  col: a famous landmark
+municipal = municipal #adj
+  def: about the government of a town or a city
+  col: a municipal library
+plaza = plaza #s
+  def: an open square in a town
+  col: a busy plaza
+
+-- en-b2-ciudades-l4 | Problemas del barrio
+litter = basura en la calle #s
+  def: rubbish that people leave in public places
+  col: pick up litter
+  inc: sí
+graffiti = grafiti #s
+  ipa: ɡrəˈfiti
+  def: words or pictures painted on walls in public places
+  col: clean off graffiti
+  inc: sí
+vandalism = vandalismo #s
+  def: the crime of breaking or damaging things in public
+  col: an act of vandalism
+  inc: sí
+nuisance = molestia, fastidio #s
+  ipa: ˈnusəns
+  def: a person or a thing that annoys you
+  col: a public nuisance
+ordinance = ordenanza #s
+  def: a rule made by a city government
+  col: a city ordinance
+petition = petición, recolección de firmas #s
+  def: a paper that many people sign to ask for a change
+  col: sign a petition
+curfew = toque de queda #s
+  ipa: ˈkɜrˌfju
+  def: a rule that people must be at home after a certain time
+  col: impose a curfew
+pothole = bache #s
+  def: a hole in the surface of a road
+  col: fix a pothole
+
+-- en-b2-ciudades-l5 | Estructura y normas
+foundation = base, fundamento; fundación #s
+  def: the base of a building, or the basic idea of something
+  col: the foundation of a house
+mechanism = mecanismo #s
+  def: a way of working, or a part of a machine
+  col: a defense mechanism
+sequence = secuencia, orden #s
+  def: a number of things that come one after another
+  col: a sequence of events
+proportion = proporción #s
+  def: a part of a whole, or the relation between two amounts
+  col: a large proportion of
+norm = norma #s
+  def: a usual way of behaving in a group
+  col: a social norm
+index = índice #s
+  def: a list that shows where to find information, or a number that shows change
+  col: an alphabetical index
+phenomenon = fenómeno #s
+  ipa: fɪˈnɑməˌnɑn
+  def: something that happens or exists in nature or society, often a surprising thing
+  col: a natural phenomenon
+  formas: phenomena
+
+-- en-b2-ciudades-l6 | Verbos de uso y cambio
+incorporate = incorporar #v
+  def: to include something as a part of a whole
+  col: incorporate new ideas
+exploit = explotar, aprovechar #v
+  def: to use something well, or to use a person unfairly
+  col: exploit resources
+distribute = distribuir, repartir #v
+  def: to give out something to many people or places
+  col: distribute food
+accommodate = alojar, dar cabida a #v
+  def: to have enough space for someone or something
+  col: accommodate guests
+reinforce = reforzar #v
+  def: to make something stronger
+  col: reinforce a wall
+accumulate = acumular #v
+  def: to get more and more of something over time
+  col: accumulate wealth
+abandon = abandonar #v
+  def: to leave something and not come back
+  col: abandon a plan
+
+-- en-b2-ciudades-l7 | Adjetivos de variedad
+diverse = diverso #adj
+  def: made of many different kinds
+  col: a diverse population
+distinct = distinto, claro #adj
+  def: clearly different or easy to see
+  col: a distinct difference
+dynamic = dinámico #adj
+  def: full of energy and change
+  col: a dynamic city
+immense = inmenso #adj
+  def: extremely large
+  col: an immense building
+external = externo #adj
+  def: coming from outside
+  col: external factors
+identical = idéntico #adj
+  def: exactly the same
+  col: identical twins
+parallel = paralelo #adj
+  def: going in the same direction and always at the same distance
+  col: parallel lines
+
+-- en-b2-ciudades-l8 | Conectores
+whereas = mientras que #conj
+  def: used to show that two facts are different
+  col: some like it, whereas others do not
+whereby = por el cual, mediante el cual #conj
+  def: by which, used for a system or a rule
+  col: a system whereby people pay less
+hence = por eso, de ahí #adv
+  def: for this reason
+  col: hence the name
+nevertheless = sin embargo, no obstante #adv
+  ipa: ˌnɛvərðəˈlɛs
+  def: in spite of that
+  col: nevertheless, it works
+nonetheless = no obstante #adv
+  ipa: ˌnʌnðəˈlɛs
+  def: in spite of that, in a more formal way
+  col: nonetheless, we must try
+likewise = asimismo, igualmente #adv
+  def: in the same way
+  col: do likewise
+merely = meramente, solo #adv
+  def: only, and nothing more
+  col: merely a guess
+
+-- en-b2-ciudades-l9 | Colocaciones de ciudad
+ease congestion = aliviar la congestión #expr
+  def: to make traffic less heavy
+  col: ease congestion in the center
+densely populated = densamente poblado #expr
+  def: having a lot of people in a small area
+  col: a densely populated area
+quality of life = calidad de vida #expr
+  def: how good life is for a person in a place
+  col: improve the quality of life
+get stuck in traffic = quedar atascado en el tráfico #expr
+  def: to be unable to move because of many cars
+  col: get stuck in traffic on Monday
+on the outskirts of = en las afueras de #expr
+  def: in the outer part of a city
+  col: on the outskirts of Bogotá
+the cost of living = el costo de vida #expr
+  def: how much money people need for their daily needs
+  col: the cost of living is rising
+a sense of community = un sentido de comunidad #expr
+  def: a feeling of belonging to a group of people who live near
+  col: create a sense of community
+public spending = gasto público #expr
+  def: the money that a government spends
+  col: cut public spending
+
+== en-b2-ambiente | B2 | Medio ambiente y clima | Habla del cambio climático, de la naturaleza y de las soluciones.
+
+-- en-b2-ambiente-l1 | El clima que cambia
+greenhouse gas = gas de efecto invernadero #s
+  def: a gas, like carbon dioxide, that keeps the heat on the earth
+  col: reduce greenhouse gases
+emissions = emisiones #s
+  def: gases that go into the air, for example from cars and factories
+  col: carbon emissions
+carbon footprint = huella de carbono #s
+  def: the amount of carbon dioxide that a person or a company produces
+  col: reduce your carbon footprint
+fossil fuel = combustible fósil #s
+  def: oil, gas or coal, used to make energy
+  col: burn fossil fuels
+sea level = nivel del mar #s
+  def: the height of the sea's surface
+  col: rising sea levels
+glacier = glaciar #s
+  ipa: ˈɡleɪʃər
+  def: a very large mass of ice that moves slowly
+  col: a melting glacier
+heatwave = ola de calor #s
+  ipa: ˈhitˌweɪv
+  def: a period of very hot weather
+  col: survive a heatwave
+ice cap = casquete de hielo #s
+  def: a large area of ice at the top or bottom of the earth
+  col: a polar ice cap
+
+-- en-b2-ambiente-l2 | Naturaleza en peligro
+biodiversity = biodiversidad #s
+  def: the variety of plants and animals in a place
+  col: protect biodiversity
+  inc: sí
+ecosystem = ecosistema #s
+  def: all the living things in a place and how they depend on each other
+  col: a fragile ecosystem
+conservation = conservación #s
+  def: the protection of nature
+  col: wildlife conservation
+  inc: sí
+coral reef = arrecife de coral #s
+  def: a line of rock made by tiny sea animals
+  col: a coral reef in danger
+poaching = caza furtiva #s
+  def: hunting animals illegally
+  col: stop poaching
+  inc: sí
+predator = depredador #s
+  def: an animal that hunts and eats other animals
+  col: a natural predator
+nature reserve = reserva natural #s
+  def: a large area where animals and plants are protected
+  col: visit a nature reserve
+  uk: nature reserve
+prey = presa #s
+  def: an animal that is hunted by another
+  col: easy prey
+  inc: sí
+
+-- en-b2-ambiente-l3 | Residuos y contaminación
+contaminate = contaminar #v
+  def: to make something dirty or dangerous with chemicals or waste
+  col: contaminate the water
+sewage = aguas residuales #s
+  ipa: ˈsuɪdʒ
+  def: the dirty water and waste that goes down the drain
+  col: untreated sewage
+  inc: sí
+toxic = tóxico #adj
+  ipa: ˈtɑksɪk
+  def: poisonous
+  col: toxic waste
+smog = smog #s
+  def: dirty air that is a mix of smoke and fog
+  col: thick smog
+  inc: sí
+single-use = de un solo uso #adj
+  ipa: ˈsɪŋɡəl ˈjus
+  def: made to be used only once
+  col: single-use plastic
+incinerate = incinerar #v
+  def: to burn something until nothing is left
+  col: incinerate waste
+dump = vertedero; tirar #s
+  def: a place where people leave their rubbish
+  col: a rubbish dump
+pesticide = pesticida #s
+  def: a chemical that kills insects that harm plants
+  col: use pesticides on crops
+
+-- en-b2-ambiente-l4 | Soluciones sostenibles
+sustainable = sostenible #adj
+  def: able to continue without harming the environment
+  col: sustainable energy
+carbon tax = impuesto al carbono #s
+  def: a tax on companies that produce carbon dioxide
+  col: introduce a carbon tax
+eco-friendly = ecológico, amigable con el ambiente #adj
+  ipa: ˌiːkoʊ ˈfrɛndli
+  def: not harmful to the environment
+  col: eco-friendly products
+offset = compensar (emisiones) #v
+  def: to balance a bad effect with a good one
+  col: offset emissions
+curb = frenar, limitar #v
+  def: to control something and keep it small
+  col: curb pollution
+hydrogen = hidrógeno #s
+  def: the lightest gas, which can be used as fuel
+  col: hydrogen fuel
+  inc: sí
+biofuel = biocombustible #s
+  ipa: ˈbaɪoʊˌfjuəl
+  def: fuel that is made from plants
+  col: use biofuel
+insulation = aislamiento #s
+  def: material that keeps heat or cold from escaping
+  col: add insulation to the roof
+  inc: sí
+
+-- en-b2-ambiente-l5 | Posturas y valores
+advocate = defender, abogar por #v
+  ipa: ˈædvəˌkeɪt
+  def: to say in public that you support something
+  col: advocate change
+ethic = ética, principio moral #s
+  def: a belief about what is right or wrong
+  col: a strong work ethic
+ideology = ideología #s
+  def: a set of ideas and beliefs of a group
+  col: a political ideology
+controversy = polémica, controversia #s
+  ipa: ˈkɑntrəˌvɜrsi
+  def: a public argument about something that many people disagree on
+  col: cause controversy
+legitimate = legítimo #adj
+  ipa: lɪˈdʒɪtəmət
+  def: fair, reasonable, or allowed by law
+  col: a legitimate concern
+convention = convención, costumbre #s
+  def: a usual way of doing things, or a large meeting
+  col: social conventions
+objective = objetivo #s
+  def: something that you plan to achieve
+  col: the main objective
+
+-- en-b2-ambiente-l6 | Metas y obstáculos
+barrier = barrera #s
+  def: something that stops people from doing or getting something
+  col: a language barrier
+prospect = perspectiva, posibilidad #s
+  def: the chance that something good will happen in the future
+  col: a bright prospect
+priority = prioridad #s
+  def: something that is more important than other things
+  col: a top priority
+motive = motivo #s
+  def: the reason why a person does something
+  col: a clear motive
+implication = consecuencia, implicación #s
+  def: a possible effect or result of an action
+  col: serious implications
+hypothesis = hipótesis #s
+  ipa: haɪˈpɑθəsɪs
+  def: an idea that you test to see if it is true
+  col: test a hypothesis
+  formas: hypotheses
+equivalent = equivalente #adj
+  def: equal in value, size or meaning
+  col: an equivalent amount
+
+-- en-b2-ambiente-l7 | Verbos de argumentar
+assert = afirmar, sostener #v
+  def: to say firmly that something is true
+  col: assert your rights
+acknowledge = reconocer #v
+  def: to accept that something is true
+  col: acknowledge a mistake
+contradict = contradecir #v
+  def: to say the opposite of what someone said
+  col: contradict a statement
+justify = justificar #v
+  def: to show that something is right or reasonable
+  col: justify a decision
+emphasize = enfatizar, destacar #v
+  def: to show that something is very important
+  col: emphasize the need
+attribute = atribuir #v
+  ipa: əˈtrɪbjut
+  def: to say that something is caused by something else
+  col: attribute success to hard work
+  pat: + to
+validate = validar #v
+  def: to prove that something is correct or acceptable
+  col: validate the results
+
+-- en-b2-ambiente-l8 | Verbos de actuar
+conduct = llevar a cabo, realizar #v
+  ipa: kənˈdʌkt
+  def: to organize and do something, such as a test or a survey
+  col: conduct a survey
+initiate = iniciar, empezar #v
+  def: to make something start
+  col: initiate a project
+participate = participar #v
+  def: to take part in something
+  col: participate in a discussion
+  pat: + in
+prevail = prevalecer #v
+  def: to win or to be the strongest
+  col: common sense prevailed
+resolve = resolver #v
+  def: to find a solution to a problem
+  col: resolve a conflict
+violate = violar, infringir #v
+  def: to break a law or a rule
+  col: violate the rules
+anticipate = anticipar, prever #v
+  def: to expect something and get ready for it
+  col: anticipate problems
+
+-- en-b2-ambiente-l9 | Colocaciones de ambiente
+tackle climate change = hacer frente al cambio climático #expr
+  def: to try to solve the problem of the changing climate
+  col: tackle climate change together
+take measures = tomar medidas #expr
+  def: to do things to solve a problem
+  col: take measures against pollution
+reduce emissions = reducir las emisiones #expr
+  def: to put less gas into the air
+  col: reduce emissions by half
+have an impact on = tener un impacto en #expr
+  def: to have an effect on something
+  col: have an impact on nature
+on a large scale = a gran escala #expr
+  def: in a big way, with many people or things
+  col: recycling on a large scale
+be under threat = estar amenazado #expr
+  def: to be in danger
+  col: be under threat of extinction
+environmentally friendly = respetuoso con el ambiente #expr
+  def: not harmful to nature
+  col: an environmentally friendly car
+future generations = generaciones futuras #expr
+  def: the people who will live after us
+  col: protect the planet for future generations
