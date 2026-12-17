@@ -20,7 +20,6 @@ const en: LanguagePack = {
   wordSeparator: ' ',
   features: { conjugation: false, gender: false, romanization: null },
   // en preparación: no se muestra en la app publicada hasta que A1 esté completo (ver src/languages/index.ts)
-  draft: true,
   theme: {
     accent: 'oklch(0.48 0.12 290)',
     accentDark: 'oklch(0.75 0.11 290)',
