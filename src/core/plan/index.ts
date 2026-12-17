@@ -20,7 +20,10 @@ import type { LanguagePack } from '@/core/types';
 /** SHA-256 de 'hanko:' + código (sin guiones, en mayúsculas) */
 export const UNLOCK_HASHES: string[] = ['69022dd8aa9e832bde94cdbb3616f55c0fc23b6a60bd9bd64f3eafd181c15e07'];
 
-export const TRIAL_LESSONS_PER_DAY = 3;
+/** tope alto, solo contra abusos: el límite real de la prueba es el nivel */
+export const TRIAL_LESSONS_PER_DAY = 8;
+/** la Ruta avisa del tope solo cuando quedan pocas lecciones nuevas */
+export const TRIAL_CAP_NOTICE = 2;
 
 const DEMO_KEY = 'hanko-demo';
 const env = import.meta.env as Record<string, string | undefined>;

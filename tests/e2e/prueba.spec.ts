@@ -45,7 +45,8 @@ test('versión de prueba: solo el primer nivel, tope diario y funciones bloquead
 
   // ruta: el primer nivel abierto, el segundo con el aviso de versión completa
   await page.goto('/ruta');
-  await expect(page.getByTestId('trial-cap')).toContainText('quedan 3 lecciones nuevas');
+  // con el tope lejos no hay aviso en la ruta
+  await expect(page.getByTestId('trial-cap')).toHaveCount(0);
   await expect(page.getByText(/Prueba de ubicación/)).toHaveCount(0);
   await shot(page, 'prueba-02-ruta');
   await page.getByRole('radiogroup', { name: 'Nivel' }).getByRole('radio').nth(1).click();
@@ -74,7 +75,12 @@ test('versión de prueba: solo el primer nivel, tope diario y funciones bloquead
 
   // tope diario: con 3 lecciones hechas hoy, una lección nueva queda para mañana
   await page.goto('/ruta');
-  await seedLessonsToday(page, 3);
+  // cerca del tope aparece el aviso, y al llegar la lección nueva queda para mañana
+  await seedLessonsToday(page, 6);
+  await page.reload(); // la escritura directa en IndexedDB no avisa a la app
+  await expect(page.getByTestId('trial-cap')).toContainText('quedan 2 lecciones nuevas');
+  await seedLessonsToday(page, 8);
+  await page.reload(); // la escritura directa en IndexedDB no avisa a la app
   await expect(page.getByTestId('trial-cap')).toContainText('mañana sigues');
   await page.goto('/');
   await page.getByRole('button', { name: 'Empezar la primera lección' }).click();
@@ -113,7 +119,7 @@ for (const l of LANGS) {
     await expect(page.locator('footer').getByRole('button').first()).toBeVisible();
 
     await page.goto('/ruta');
-    await expect(page.getByTestId('trial-cap')).toBeVisible();
+    await expect(page.getByTestId('trial-cap')).toHaveCount(0);
     // un idioma con un solo nivel publicado (portugués, por ahora) no tiene selector de nivel
     const levels = page.getByRole('radiogroup', { name: 'Nivel' });
     if (await levels.count()) {

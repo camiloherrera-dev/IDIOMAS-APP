@@ -20,8 +20,8 @@ export function TrialCard({ firstLevel, className }: { firstLevel?: string; clas
         <span className="min-w-0 flex-1">
           <span className="block font-semibold">Versión de prueba</span>
           <span className="block text-sm text-ink-3">
-            {firstLevel ? `${firstLevel} abierto` : 'Primer nivel abierto'} · {TRIAL_LESSONS_PER_DAY} lecciones nuevas al día.
-            Toca si tienes un código.
+            {firstLevel ? `${firstLevel} abierto` : 'Primer nivel abierto'} · hasta {TRIAL_LESSONS_PER_DAY} lecciones nuevas al
+            día. Toca si tienes un código.
           </span>
         </span>
         <CaretRight size={18} weight="bold" className="shrink-0 text-ink-3" />

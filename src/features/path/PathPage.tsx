@@ -1,4 +1,4 @@
-import { levelLocked, TRIAL_LESSONS_PER_DAY } from '@/core/plan';
+import { levelLocked, TRIAL_CAP_NOTICE, TRIAL_LESSONS_PER_DAY } from '@/core/plan';
 import { TrialLock } from '@/features/trial/TrialLock';
 import { useTrial } from '@/hooks/useTrial';
 import {
@@ -134,7 +134,7 @@ export function PathPage() {
         </div>
       )}
 
-      {capLeft !== undefined && !locked && (
+      {capLeft !== undefined && capLeft <= TRIAL_CAP_NOTICE && !locked && (
         <p className="mx-5 mt-3 rounded-[0.9rem] bg-sunken px-4 py-2.5 text-sm text-ink-2 lg:max-w-xl" data-testid="trial-cap">
           <span className="font-semibold text-ink">Versión de prueba.</span>{' '}
           {capLeft > 0
