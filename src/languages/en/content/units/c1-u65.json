@@ -888,6 +888,36 @@
      ],
      "answer": 0,
      "tr": "Dos personas hablan de un conflicto político."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "My thesis has a long bibliography and many footnotes."
+      },
+      {
+       "s": "F",
+       "text": "Did you write an abstract?"
+      },
+      {
+       "s": "M",
+       "text": "Not yet. I will summarize the main points tomorrow."
+      },
+      {
+       "s": "F",
+       "text": "Be candid with your lecturer. Ask for a tutorial if you need help."
+      }
+     ],
+     "question": "What has the man not written yet?",
+     "options": [
+      "The abstract",
+      "The bibliography",
+      "The footnotes",
+      "The introduction"
+     ],
+     "answer": 0,
+     "tr": "Dos estudiantes hablan de una tesis."
     }
    ]
   },

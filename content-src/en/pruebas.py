@@ -1,7 +1,7 @@
 """
 Banco de ítems de las pruebas de nivel, la ubicación y los simulacros (PLAN_CURSO_INGLES.md, sección 6).
 
-Fuente: content-src/en/pruebas/{a1,a2,b1,b2}.txt. Salida: src/languages/en/content/exams/{nivel}.json.
+Fuente: content-src/en/pruebas/{a1,a2,b1,b2,c1}.txt. Salida: src/languages/en/content/exams/{nivel}.json.
 Las palabras se comprueban contra todo lo enseñado hasta el nivel de la prueba (más base, cognados y nombres).
 
 Formato (una sección por tipo de tarea; la primera opción es la correcta, la app las baraja):
@@ -47,6 +47,7 @@ MIN = {
     'A2': {'gramatica': 32, 'hueco': 16, 'vocabulario': 20, 'error': 8, 'aviso': 8, 'lectura': 4},
     'B1': {'gramatica': 32, 'hueco': 16, 'vocabulario': 20, 'error': 8, 'forma': 8, 'aviso': 8, 'lectura': 8},
     'B2': {'gramatica': 32, 'hueco': 16, 'vocabulario': 20, 'error': 8, 'forma': 8, 'transformacion': 8, 'lectura': 8},
+    'C1': {'gramatica': 32, 'hueco': 16, 'vocabulario': 20, 'error': 8, 'forma': 8, 'transformacion': 8, 'lectura': 8},
 }
 
 

@@ -1353,8 +1353,7 @@
       "It can help for a few days, but it is not a long-term solution",
       "It is the best way to meet demand for years",
       "It is too expensive to buy at all",
-      "It has already run out",
-      "It should be burned at once"
+      "It has already run out"
      ],
      "answer": 0,
      "tr": "Dos técnicos hablan de la presión sobre la red eléctrica."
@@ -1406,6 +1405,36 @@
      ],
      "answer": 0,
      "tr": "Dos amigos hablan del precio de la electricidad."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "The reservoir is low and the dam is old. We should retrofit it."
+      },
+      {
+       "s": "F",
+       "text": "It is a big undertaking, but we can harness more water if we do."
+      },
+      {
+       "s": "M",
+       "text": "And the city must conserve water until then."
+      },
+      {
+       "s": "F",
+       "text": "Yes, and nobody should squander it."
+      }
+     ],
+     "question": "What does the man want to do with the dam?",
+     "options": [
+      "Retrofit it",
+      "Close it",
+      "Sell it",
+      "Build a new one"
+     ],
+     "answer": 0,
+     "tr": "Dos técnicos hablan de una presa vieja."
     }
    ]
   },

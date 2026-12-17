@@ -1314,6 +1314,36 @@
      ],
      "answer": 0,
      "tr": "Dos personas hablan de un volcán inactivo."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "This herd is very large. They feed on grass all day."
+      },
+      {
+       "s": "M",
+       "text": "And look at the swarm over there. They pollinate the flowers."
+      },
+      {
+       "s": "F",
+       "text": "Without them, many plants would die out."
+      },
+      {
+       "s": "M",
+       "text": "That is why we must restore this place."
+      }
+     ],
+     "question": "Why does the man want to restore the place?",
+     "options": [
+      "Because many plants could die out without the insects",
+      "Because the herd is too large",
+      "Because the grass is dry",
+      "Because the lizards are sick"
+     ],
+     "answer": 0,
+     "tr": "Dos personas hablan de los animales y las plantas de un lugar."
     }
    ]
   },

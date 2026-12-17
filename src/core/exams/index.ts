@@ -334,9 +334,11 @@ export function buildExam(
   // 5) escritura cerrada: dictado, corregir el error, formación de palabras, transformación, ordenar con palabras de sobra
   const writing = [
     ...dictations(2),
-    ...take(of('error'), 'error', level === 'B2' ? 2 : 2).map(fromItem),
-    ...(level === 'B1' || level === 'B2' ? take(of('forma'), 'forma', 2).map(fromItem) : []),
-    ...(level === 'B2' ? take(of('transformacion'), 'trans', 2).map(fromItem) : sentenceEx('order', 2).map((data) => ({ data }))),
+    ...take(of('error'), 'error', 2).map(fromItem),
+    ...(level === 'B1' || level === 'B2' || level === 'C1' ? take(of('forma'), 'forma', 2).map(fromItem) : []),
+    ...(level === 'B2' || level === 'C1'
+      ? take(of('transformacion'), 'trans', 2).map(fromItem)
+      : sentenceEx('order', 2).map((data) => ({ data }))),
   ];
 
   const sections = [

@@ -392,6 +392,36 @@
      ],
      "answer": 0,
      "tr": "Un profesor da un ejemplo y se desvía del tema."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Excuse me, could you recap the last point?"
+      },
+      {
+       "s": "M",
+       "text": "Of course. The key point is that a cue helps you recall a fact. As we saw last week, practice also helps."
+      },
+      {
+       "s": "F",
+       "text": "Thank you. Should I flag it in my notes?"
+      },
+      {
+       "s": "M",
+       "text": "Yes, and bear in mind that this will be on the exam."
+      }
+     ],
+     "question": "What does the student ask the lecturer?",
+     "options": [
+      "To recap the last point",
+      "To cancel the exam",
+      "To give a handout",
+      "To change the topic"
+     ],
+     "answer": 0,
+     "tr": "Una estudiante pide a su profesor que repita un punto."
     }
    ]
   },

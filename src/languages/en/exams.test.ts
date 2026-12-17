@@ -53,8 +53,8 @@ function checkItem(item: { key: string; data: Record<string, unknown> & { type: 
 }
 
 describe('pruebas de nivel de inglés', () => {
-  it('hay banco de A1 a B2', () => {
-    expect(levels().sort()).toEqual(['A1', 'A2', 'B1', 'B2']);
+  it('hay banco de A1 a C1', () => {
+    expect(levels().sort()).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
   });
 
   it('20 pruebas por nivel: ejercicios válidos, una sola respuesta correcta y las cinco partes', () => {
@@ -128,6 +128,7 @@ describe('pruebas de nivel de inglés', () => {
     expect(ids('A2')).toEqual(['notice', 'read', 'mc', 'open', 'write', 'listen']);
     expect(ids('B1')).toEqual(['notice', 'read', 'mc', 'open', 'write', 'listen']);
     expect(ids('B2')).toEqual(['mc', 'open', 'form', 'trans', 'read', 'listen']);
+    expect(ids('C1')).toEqual(['mc', 'open', 'form', 'trans', 'read', 'listen']);
     for (const level of levels())
       for (let k = 0; k < 5; k++)
         for (const item of exercises(buildExam(content, level, en, { mode: 'sim', rand: seeded(50 + k) })!)) checkItem(item);
@@ -135,7 +136,7 @@ describe('pruebas de nivel de inglés', () => {
 
   it('la ubicación sube, baja y estima el nivel', () => {
     const lv = placementLevels(content);
-    expect(lv).toEqual(['A1', 'A2', 'B1', 'B2']);
+    expect(lv).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
     expect(nextPlacementLevel(lv, 'B1', 0.75)).toBe('B2');
     expect(nextPlacementLevel(lv, 'B1', 0.49)).toBe('A2');
     expect(nextPlacementLevel(lv, 'B1', 0.6)).toBe('B1');
@@ -149,11 +150,11 @@ describe('pruebas de nivel de inglés', () => {
     ).toEqual({ level: 'B2', top: false });
     expect(
       placementEstimate(lv, [
-        { level: 'B1', score: 0.9 },
         { level: 'B2', score: 0.9 },
-        { level: 'B2', score: 0.8 },
+        { level: 'C1', score: 0.9 },
+        { level: 'C1', score: 0.8 },
       ]),
-    ).toEqual({ level: 'B2', top: true });
+    ).toEqual({ level: 'C1', top: true });
     expect(
       placementEstimate(lv, [
         { level: 'B1', score: 0.3 },

@@ -1174,6 +1174,36 @@
      ],
      "answer": 0,
      "tr": "Dos investigadores hablan de una beca."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "The system must be able to work at scale. It is a real-world application."
+      },
+      {
+       "s": "M",
+       "text": "The accuracy is high, but there is a trade-off between speed and cost."
+      },
+      {
+       "s": "F",
+       "text": "Then let us consolidate the results and write a publication."
+      },
+      {
+       "s": "M",
+       "text": "Good. That would push the boundaries of our field."
+      }
+     ],
+     "question": "What do they want to do with the results?",
+     "options": [
+      "Write a publication",
+      "Hide them",
+      "Sell the system",
+      "Train a new model"
+     ],
+     "answer": 0,
+     "tr": "Dos ingenieros hablan de un sistema de IA."
     }
    ]
   },

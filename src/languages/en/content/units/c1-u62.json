@@ -1337,6 +1337,36 @@
      ],
      "answer": 0,
      "tr": "Dos personas hablan de un poeta poco conocido."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "The emperor wore a gold crown. It is in the next room."
+      },
+      {
+       "s": "M",
+       "text": "And the sword? Was it a weapon of the nobles?"
+      },
+      {
+       "s": "F",
+       "text": "Yes, a knight used it in a battle against the rebels."
+      },
+      {
+       "s": "M",
+       "text": "I would like to see it. Is it intact?"
+      }
+     ],
+     "question": "What does the man want to see?",
+     "options": [
+      "The sword",
+      "The tomb",
+      "The crown",
+      "The pottery"
+     ],
+     "answer": 0,
+     "tr": "Dos personas hablan de objetos de un museo."
     }
    ]
   },
