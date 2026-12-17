@@ -143,6 +143,8 @@ export interface DailyStatRow {
   missions?: string[];
   /** ese día se cumplió la meta (lecciones + repaso al día) */
   goalMet?: boolean;
+  /** ese día se terminó la cola de repaso (con al menos una tarjeta repasada) */
+  reviewsCleared?: boolean;
   /** un escudo protegió la racha de meta ese día */
   shielded?: boolean;
   /** semana (lunes YYYY-MM-DD) cuyo reto se reclamó este día */

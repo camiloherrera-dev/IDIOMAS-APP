@@ -1,3 +1,4 @@
+import { markReviewsCleared } from '@/core/gamification/actions';
 import { toast } from 'sonner';
 import { evaluateAchievements, recordActivity, XP } from '@/core/gamification';
 import { addKnownTerms, addTermsToDeck } from '@/core/srs';
@@ -51,7 +52,8 @@ export async function completeLesson(
     ms: summary.ms,
     answered: summary.answered,
     correct: summary.correctFirstTry,
-    counts: perfect ? { lesson: 1, perfect: 1 } : { lesson: 1 },
+    // newLesson: primera vez que se completa (cuenta para la racha); repetir una lección no
+    counts: { lesson: 1, ...(perfect ? { perfect: 1 } : {}), ...(prev ? {} : { newLesson: 1 }) },
   });
   await announceAchievements();
   return { xp, newWords };
@@ -70,7 +72,9 @@ export async function completePractice(langId: string, summary: SessionSummary, 
   return { xp: summary.xp, newWords: 0 };
 }
 
-export async function afterReviewSession() {
+/** al terminar un repaso; `clearedLang`: la cola del día quedó vacía en ese idioma (cuenta para la racha) */
+export async function afterReviewSession(clearedLang?: string) {
+  if (clearedLang) await markReviewsCleared(clearedLang);
   await announceAchievements();
 }
 

@@ -231,6 +231,12 @@ export function TodayPage() {
                   El congelador de esta semana salvó tu racha.
                 </p>
               )}
+              {!state.streak.activeToday && (
+                <p className="mt-4 flex items-start gap-2 text-sm text-ink-2">
+                  <Flame size={16} weight="fill" className="mt-0.5 shrink-0 text-ink-3" />
+                  Para que hoy cuente en tu racha: haz una lección nueva, cumple la meta o termina el repaso.
+                </p>
+              )}
               {next?.lesson.kind === 'vocab' && <StudyLoadNotice load={load} className="mt-4" />}
               <Button size="lg" className="mt-5" onClick={() => navigate(primary.to)}>
                 <Tx k={primary.label} vars={primary.vars} />

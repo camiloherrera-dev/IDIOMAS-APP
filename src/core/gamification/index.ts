@@ -73,6 +73,19 @@ export async function recordActivity(langId: string, delta: Partial<Activity>, n
 /** suma 1 (o n) a un contador de actividad del día, sin XP */
 export const countActivity = (langId: string, key: string, n = 1) => recordActivity(langId, { counts: { [key]: n } });
 
+/**
+ * Desde este día, un día cuenta para la racha solo si hubo esfuerzo real: una lección nueva,
+ * la meta del día cumplida o la cola de repaso terminada. Antes contaba cualquier XP; esos días
+ * se respetan para no romper rachas que ya existían.
+ */
+export const STREAK_RULE_SINCE = '2026-12-17';
+
+/** ¿este día (de un idioma) suma a la racha? */
+export function streakDay(r: DailyStatRow): boolean {
+  if (r.goalMet || r.reviewsCleared || (r.counts?.newLesson ?? 0) > 0) return true;
+  return r.date < STREAK_RULE_SINCE && r.xp > 0;
+}
+
 export interface StreakInfo {
   current: number;
   best: number;
@@ -131,7 +144,7 @@ export function computeStreak(activeDays: Iterable<string>, today = new Date()):
 export async function getStreak(now = new Date(), database: LingoDB = db): Promise<StreakInfo> {
   const rows = await database.dailyStats.toArray();
   return computeStreak(
-    rows.filter((r) => r.xp > 0).map((r) => r.date),
+    rows.filter(streakDay).map((r) => r.date),
     now,
   );
 }

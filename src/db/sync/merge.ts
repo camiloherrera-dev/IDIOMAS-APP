@@ -93,14 +93,39 @@ const pickLesson = (a: LessonProgressRow, b: LessonProgressRow): LessonProgressR
   completedAt: Math.min(a.completedAt, b.completedAt),
 });
 
-const pickStat = (a: DailyStatRow, b: DailyStatRow): DailyStatRow => ({
-  ...a,
-  xp: Math.max(a.xp, b.xp),
-  ms: Math.max(a.ms, b.ms),
-  reviews: Math.max(a.reviews, b.reviews),
-  answered: Math.max(a.answered, b.answered),
-  correct: Math.max(a.correct, b.correct),
-});
+function mergeCounts(a?: Record<string, number>, b?: Record<string, number>) {
+  if (!a && !b) return undefined;
+  const out: Record<string, number> = { ...a };
+  for (const [k, v] of Object.entries(b ?? {})) out[k] = Math.max(out[k] ?? 0, v);
+  return out;
+}
+
+const pickStat = (a: DailyStatRow, b: DailyStatRow): DailyStatRow => {
+  const out: DailyStatRow = {
+    ...a,
+    ...b,
+    xp: Math.max(a.xp, b.xp),
+    ms: Math.max(a.ms, b.ms),
+    reviews: Math.max(a.reviews, b.reviews),
+    answered: Math.max(a.answered, b.answered),
+    correct: Math.max(a.correct, b.correct),
+  };
+  // las marcas del día se suman: si un dispositivo cumplió la meta o terminó el repaso, cuenta
+  const counts = mergeCounts(a.counts, b.counts);
+  if (counts) out.counts = counts;
+  else delete out.counts;
+  for (const flag of ['goalMet', 'shielded', 'reviewsCleared'] as const) {
+    if (a[flag] || b[flag]) out[flag] = true;
+    else delete out[flag];
+  }
+  const missions = [...new Set([...(a.missions ?? []), ...(b.missions ?? [])])].sort();
+  if (missions.length) out.missions = missions;
+  else delete out.missions;
+  const weekly = [a.weekly, b.weekly].filter(Boolean).sort().at(-1);
+  if (weekly) out.weekly = weekly;
+  else delete out.weekly;
+  return out;
+};
 
 const pickCustomTerm = (x: CustomTermRow, y: CustomTermRow): CustomTermRow =>
   (editedAt(y) || y.createdAt) > (editedAt(x) || x.createdAt) ? y : x;

@@ -28,6 +28,13 @@ export async function markGoalMet(langId: string, now = new Date(), database: Li
   await patchDay(langId, dayKey(now), { goalMet: true }, database);
 }
 
+/** guarda que hoy se terminó la cola de repaso (cuenta para la racha) */
+export async function markReviewsCleared(langId: string, now = new Date(), database: LingoDB = db) {
+  const cur = await database.dailyStats.get(`${dayKey(now)}:${langId}`);
+  if (cur?.reviewsCleared) return;
+  await patchDay(langId, dayKey(now), { reviewsCleared: true }, database);
+}
+
 /** reclama una misión: suma su XP, y el extra si con esta quedan las tres */
 export async function claimMission(langId: string, id: string, total: number, now = new Date(), database: LingoDB = db) {
   const key = `${dayKey(now)}:${langId}`;
