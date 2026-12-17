@@ -5,6 +5,7 @@ import { Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-r
 import { Toaster } from 'sonner';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { TodayPage } from '@/features/today/TodayPage';
+import { TrialGate } from '@/features/trial/TrialGate';
 import { useAccount } from '@/core/account/store';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useApplyTheme } from '@/hooks/useTheme';
@@ -114,19 +115,82 @@ export function App() {
                 <Route path="palabras" element={<DictionaryPage />} />
                 <Route path="ajustes" element={<SettingsPage />} />
                 <Route path="lecturas" element={<ReadingsPage />} />
-                <Route path="caracteres" element={<AlbumPage />} />
+                <Route
+                  path="caracteres"
+                  element={
+                    <TrialGate rule="feature" feature="caracteres">
+                      <AlbumPage />
+                    </TrialGate>
+                  }
+                />
               </Route>
-              <Route path="leccion/:lessonId" element={<LessonRoute />} />
+              <Route
+                path="leccion/:lessonId"
+                element={
+                  <TrialGate rule="lesson">
+                    <LessonRoute />
+                  </TrialGate>
+                }
+              />
               <Route path="repasar/sesion" element={<ReviewSession />} />
               <Route path="repasar/libre" element={<ReviewSession free />} />
               <Route path="practica" element={<PracticePage />} />
-              <Route path="lecturas/:id" element={<ReadingSessionPage />} />
-              <Route path="prueba/:level" element={<LevelTestPage />} />
-              <Route path="ubicacion" element={<PlacementPage />} />
-              <Route path="barrido/:level" element={<SweepPage />} />
-              <Route path="jefe/:unitId" element={<BossPage />} />
-              <Route path="ascenso" element={<AscensionPage />} />
-              <Route path="escritura" element={<HandwritingPage />} />
+              <Route
+                path="lecturas/:id"
+                element={
+                  <TrialGate rule="reading">
+                    <ReadingSessionPage />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="prueba/:level"
+                element={
+                  <TrialGate rule="level">
+                    <LevelTestPage />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="ubicacion"
+                element={
+                  <TrialGate rule="feature" feature="ubicacion">
+                    <PlacementPage />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="barrido/:level"
+                element={
+                  <TrialGate rule="level">
+                    <SweepPage />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="jefe/:unitId"
+                element={
+                  <TrialGate rule="unit">
+                    <BossPage />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="ascenso"
+                element={
+                  <TrialGate rule="feature" feature="ascenso">
+                    <AscensionPage />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="escritura"
+                element={
+                  <TrialGate rule="feature" feature="escritura">
+                    <HandwritingPage />
+                  </TrialGate>
+                }
+              />
               <Route path="refuerzo/:skill" element={<SkillPage />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />

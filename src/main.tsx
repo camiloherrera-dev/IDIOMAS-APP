@@ -8,12 +8,14 @@ import { BrowserRouter } from 'react-router';
 import { registerSW } from 'virtual:pwa-register';
 import { z } from 'zod';
 import { App } from './app/App';
+import { initDemoFlag } from './core/plan';
 import { unlockSpeechOnFirstGesture } from './core/audio';
 import { startAutoSync } from './db/sync';
 
 // la CSP no permite eval: zod valida sin compilar funciones (si no, deja avisos en la consola)
 z.config({ jitless: true });
 
+initDemoFlag();
 registerSW({ immediate: true });
 
 // tras un despliegue nuevo, una pestaña abierta puede pedir trozos que ya no existen: se recarga una vez.

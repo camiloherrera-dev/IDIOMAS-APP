@@ -1,3 +1,4 @@
+import { effectiveCardKinds, isTrial } from '@/core/plan';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { dayKey } from '@/core/gamification';
 import { WEEKLY_DAYS, dailyMissions, goalStreak, mondayOf, shieldNeeded, weekDays } from '@/core/gamification/missions';
@@ -27,7 +28,7 @@ export function useGame(
       db.achievements.toArray(),
     ]);
     const today = rows.find((r) => r.key === `${dayKey(now)}:${langId}`);
-    const kinds = profile.cardKinds ?? [];
+    const kinds = effectiveCardKinds(profile.cardKinds, isTrial(profile));
     const missions = dailyMissions(
       {
         langId,

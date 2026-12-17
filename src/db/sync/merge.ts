@@ -71,7 +71,10 @@ function pickProfile(a: Profile, b: Profile): Profile {
   // gana el perfil editado más recientemente; los idiomas se unen
   const [newer, older] = profileTime(b) > profileTime(a) ? [b, a] : [a, b];
   const langs = [...new Set([...newer.langs, ...older.langs])];
-  return { ...newer, langs, onboarded: newer.onboarded || older.onboarded };
+  const out: Profile = { ...newer, langs, onboarded: newer.onboarded || older.onboarded };
+  // la versión completa desbloqueada en un dispositivo vale en todos
+  if (newer.plan === 'full' || older.plan === 'full') out.plan = 'full';
+  return out;
 }
 
 /** momento de la última edición local de una fila (lo pone el motor de sincronización) */

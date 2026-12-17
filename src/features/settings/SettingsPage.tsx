@@ -1,3 +1,5 @@
+import { effectiveCardKinds, isTrial } from '@/core/plan';
+import { TrialCard } from '@/features/trial/TrialCard';
 import { ArrowLeft, DownloadSimple, ShieldCheck, Trash, UploadSimple, Warning } from '@phosphor-icons/react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router';
@@ -63,7 +65,8 @@ export function SettingsPage() {
 
   if (!profile) return <ScreenSkeleton />;
   const lang = getLanguage(profile.activeLang) ?? languages[0];
-  const kinds: CardKind[] = profile.cardKinds ?? [];
+  const trial = isTrial(profile);
+  const kinds: CardKind[] = effectiveCardKinds(profile.cardKinds, trial);
   const goal = profile.goals?.[lang.id];
 
   return (
@@ -76,6 +79,12 @@ export function SettingsPage() {
       {/* en escritorio los grupos se reparten en dos columnas */}
       <div className="flex flex-col gap-7 px-5 pb-6 lg:block lg:columns-2 lg:gap-x-6 lg:[&>section]:mb-7 lg:[&>section]:break-inside-avoid">
         <h1 className="text-[2rem] leading-tight font-bold tracking-tight lg:mb-6 lg:pt-3 lg:[column-span:all]">Ajustes</h1>
+
+        {trial && (
+          <Group title="Tu versión">
+            <TrialCard firstLevel={lang.levels[0]?.name} />
+          </Group>
+        )}
 
         <Group title="Tú">
           <label className="flex flex-col gap-1.5 px-4 py-3.5">
@@ -208,16 +217,21 @@ export function SettingsPage() {
         </Group>
 
         <Group title="Tarjetas de repaso">
+          {trial && (
+            <p className="px-4 py-3 text-sm text-ink-2">Las tarjetas de escucha y de escritura llegan con la versión completa.</p>
+          )}
           <Switch
             checked={kinds.includes('listen')}
-            onChange={(on) => void updateProfile({ cardKinds: on ? [...kinds, 'listen'] : kinds.filter((k) => k !== 'listen') })}
+            onChange={(on) =>
+              !trial && void updateProfile({ cardKinds: on ? [...kinds, 'listen'] : kinds.filter((k) => k !== 'listen') })
+            }
             label="Tarjetas de escucha"
             description="Oyes la palabra sin verla y recuerdas qué significa."
           />
           <Switch
             checked={kinds.includes('produce')}
             onChange={(on) =>
-              void updateProfile({ cardKinds: on ? [...kinds, 'produce'] : kinds.filter((k) => k !== 'produce') })
+              !trial && void updateProfile({ cardKinds: on ? [...kinds, 'produce'] : kinds.filter((k) => k !== 'produce') })
             }
             label="Tarjetas de escritura"
             description="Ves el significado y escribes la palabra. Cuesta más y fija más."

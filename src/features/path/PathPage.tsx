@@ -1,3 +1,6 @@
+import { levelLocked, TRIAL_LESSONS_PER_DAY } from '@/core/plan';
+import { TrialLock } from '@/features/trial/TrialLock';
+import { useTrial } from '@/hooks/useTrial';
 import {
   Crown,
   BookOpenText,
@@ -51,6 +54,7 @@ export function PathPage() {
   const reduce = useReducedMotion();
   const currentRef = useRef<HTMLDivElement & HTMLLIElement>(null);
   const desk = useDesktop();
+  const trial = useTrial() ?? false;
   const ready = Boolean(content && state);
   const [picked, setPicked] = useState<string | null>(null);
   const bosses = useLiveQuery(
@@ -76,6 +80,8 @@ export function PathPage() {
   const levelName = (id: string) => lang.levels.find((l) => l.id === id)?.name ?? id;
   const levelRefs = all.filter((r) => r.lesson.level === level);
   const levelDone = levelRefs.filter((r) => state.completed.has(r.lesson.id)).length;
+  const locked = levelLocked(lang, level, trial);
+  const capLeft = trial ? Math.max(0, TRIAL_LESSONS_PER_DAY - state.lessonsToday) : undefined;
 
   return (
     <div>
@@ -87,20 +93,30 @@ export function PathPage() {
             label="Nivel"
             value={level}
             onChange={setPicked}
-            options={levels.map((l) => ({ value: l, label: levelName(l) }))}
+            options={levels.map((l) => ({
+              value: l,
+              label: levelLocked(lang, l, trial) ? (
+                <span className="inline-flex items-center gap-1">
+                  {levelName(l)}
+                  <LockSimple size={13} weight="fill" aria-label="bloqueado" />
+                </span>
+              ) : (
+                levelName(l)
+              ),
+            }))}
           />
           <div className="mt-3 flex items-center justify-between gap-3 px-1">
             <p className="text-sm text-ink-2 tabular-nums">
               {levelDone} de {levelRefs.length} lecciones
             </p>
-            {levelDone < levelRefs.length && (
+            {levelDone < levelRefs.length && !locked && (
               <Link to={`/prueba/${level}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
                 <Exam size={16} weight="bold" />
                 Ya lo sé: hacer la prueba
               </Link>
             )}
           </div>
-          {sweeps?.includes(level) && (
+          {sweeps?.includes(level) && !locked && (
             <Link
               to={`/barrido/${level}`}
               className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-semibold text-accent"
@@ -109,7 +125,7 @@ export function PathPage() {
               Te falta el repaso rápido de {levelName(level)}
             </Link>
           )}
-          {placementLevels(content).length > 0 && (
+          {placementLevels(content).length > 0 && !trial && (
             <Link to="/ubicacion" className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-medium text-ink-2">
               <Compass size={16} weight="bold" />
               ¿No sabes por dónde empezar? Prueba de ubicación
@@ -118,8 +134,25 @@ export function PathPage() {
         </div>
       )}
 
+      {capLeft !== undefined && !locked && (
+        <p className="mx-5 mt-3 rounded-[0.9rem] bg-sunken px-4 py-2.5 text-sm text-ink-2 lg:max-w-xl" data-testid="trial-cap">
+          <span className="font-semibold text-ink">Versión de prueba.</span>{' '}
+          {capLeft > 0
+            ? `Hoy te ${capLeft === 1 ? 'queda 1 lección nueva' : `quedan ${capLeft} lecciones nuevas`}.`
+            : 'Ya hiciste las lecciones nuevas de hoy; mañana sigues.'}
+        </p>
+      )}
+
+      {locked && (
+        <TrialLock
+          title={`${levelName(level)} está en la versión completa`}
+          body={`La versión de prueba incluye ${levelName(levels[0])} completo. Aquí seguirían ${levelRefs.length} lecciones más.`}
+        />
+      )}
+
       <div className="mt-4 flex flex-col gap-10 px-5 pb-6">
         {content.units.map((unit, ui) => {
+          if (locked) return null;
           if (levels.length > 1 && unit.level !== level) return null;
           const refs = all.filter((r) => r.unitIndex === ui);
           const doneCount = refs.filter((r) => state.completed.has(r.lesson.id)).length;

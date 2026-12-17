@@ -1,4 +1,6 @@
-import { BookOpenText, CaretRight, CheckCircle, Timer } from '@phosphor-icons/react';
+import { levelLocked } from '@/core/plan';
+import { useTrial } from '@/hooks/useTrial';
+import { BookOpenText, CaretRight, CheckCircle, LockSimple, Timer } from '@phosphor-icons/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
@@ -20,6 +22,7 @@ export function ReadingsPage() {
   const state = useStudyState(lang?.id, profile);
 
   const all = useMemo(() => (content ? readingsOf(content) : []), [content]);
+  const trial = useTrial() ?? false;
 
   if (!lang || !content) return <ScreenSkeleton />;
 
@@ -70,7 +73,11 @@ export function ReadingsPage() {
                             {r.exercises.some((e) => e.type === 'compose') && ' · escritura'}
                           </span>
                         </span>
-                        <CaretRight size={18} weight="bold" className="text-ink-3" />
+                        {levelLocked(lang, g.id, trial) ? (
+                          <LockSimple size={18} weight="fill" className="text-ink-3" aria-label="Versión completa" />
+                        ) : (
+                          <CaretRight size={18} weight="bold" className="text-ink-3" />
+                        )}
                       </Link>
                     </li>
                   ))}

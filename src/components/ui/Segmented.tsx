@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'motion/react';
-import { useId } from 'react';
+import { useId, type ReactNode } from 'react';
 import { cn } from './cn';
 
 /** control segmentado tipo iOS */
@@ -12,7 +12,7 @@ export function Segmented<T extends string>({
 }: {
   value: T;
   onChange: (v: T) => void;
-  options: { value: T; label: string }[];
+  options: { value: T; label: ReactNode }[];
   label: string;
   className?: string;
 }) {
