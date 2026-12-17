@@ -1,0 +1,897 @@
+
+== en-c1-ciencia | C1 | Ciencia e investigación | Habla de cómo se investiga, qué se mide y cuánto se puede afirmar.
+
+-- en-c1-ciencia-l1 | El método científico
+variable = variable #s
+  id: en-c1-0001
+  def: a thing in an experiment that can change
+  col: control a variable
+control group = grupo de control #s
+  id: en-c1-0002
+  def: the people or things in an experiment that are not changed
+  col: compare with the control group
+finding = hallazgo, resultado #s
+  id: en-c1-0003
+  def: a result that a study gives
+  col: the main finding
+replicate = replicar #v
+  id: en-c1-0004
+  def: to do an experiment again in the same way
+  col: replicate a study
+peer review = revisión por pares #s
+  id: en-c1-0005
+  def: the check of a study by other experts before it is published
+  col: pass peer review
+  inc: sí
+researcher = investigador, investigadora #s
+  id: en-c1-0006
+  def: a person whose job is to study something in detail
+  col: a team of researchers
+discovery = descubrimiento #s
+  id: en-c1-0007
+  def: something new that you find or learn
+  col: a major discovery
+assumption = suposición, supuesto #s
+  id: en-c1-0008
+  def: something that you think is true without checking it
+  col: a false assumption
+
+-- en-c1-ciencia-l2 | Medir y comparar
+survey = encuesta #s
+  id: en-c1-0009
+  def: a set of questions asked to many people
+  col: carry out a survey
+questionnaire = cuestionario #s
+  id: en-c1-0010
+  def: a list of questions that people fill in
+  col: fill in a questionnaire
+quantitative = cuantitativo #adj
+  id: en-c1-0011
+  def: about numbers and how much there is
+  col: quantitative data
+qualitative = cualitativo #adj
+  id: en-c1-0012
+  def: about qualities and opinions, not numbers
+  col: qualitative research
+correlation = correlación #s
+  id: en-c1-0013
+  def: a connection between two things that change together
+  col: a strong correlation
+outlier = valor atípico #s
+  id: en-c1-0014
+  def: a result that is very different from all the others
+  col: remove an outlier
+probability = probabilidad #s
+  id: en-c1-0015
+  def: how likely it is that something will happen
+  col: a high probability
+margin of error = margen de error #s
+  id: en-c1-0016
+  def: the number that shows how far a result may be from the truth
+  col: a small margin of error
+
+-- en-c1-ciencia-l3 | Valorar los resultados
+limitation = limitación #s
+  id: en-c1-0017
+  def: a weak point that limits what you can say
+  col: a major limitation
+robust = sólido, robusto #adj
+  id: en-c1-0018
+  def: strong and not easy to break or disprove
+  col: a robust result
+consistent with = coherente con #expr
+  id: en-c1-0019
+  def: agreeing with something and not in conflict with it
+  col: results consistent with the theory
+anomaly = anomalía #s
+  id: en-c1-0020
+  def: something that is different from what is normal or expected
+  col: a statistical anomaly
+inconclusive = no concluyente #adj
+  id: en-c1-0021
+  def: not giving a clear answer
+  col: inconclusive evidence
+validity = validez #s
+  id: en-c1-0022
+  def: how true and correct a result is
+  col: the validity of the results
+  inc: sí
+precise = preciso, exacto #adj
+  id: en-c1-0023
+  def: exact and correct in every detail
+  col: a precise measurement
+empirical = empírico #adj
+  id: en-c1-0024
+  def: based on what you see and measure, not on ideas alone
+  col: empirical evidence
+
+-- en-c1-ciencia-l4 | En el laboratorio
+specimen = espécimen, muestra #s
+  id: en-c1-0025
+  def: one example of an animal, plant or material that is studied
+  col: a rare specimen
+particle = partícula #s
+  id: en-c1-0026
+  def: a very small piece of something
+  col: a tiny particle
+molecule = molécula #s
+  id: en-c1-0027
+  def: the smallest unit of a substance, made of atoms
+  col: a water molecule
+trial = ensayo, prueba #s
+  id: en-c1-0028
+  def: a test to see if something works, often with many people
+  col: a clinical trial
+funding = financiamiento #s
+  id: en-c1-0029
+  def: money that is given for a project
+  col: secure funding
+  inc: sí
+journal = revista académica #s
+  id: en-c1-0030
+  def: a magazine with studies and articles for experts
+  col: a scientific journal
+scholar = académico, estudioso #s
+  id: en-c1-0031
+  def: a person who studies a subject at a high level
+  col: a leading scholar
+academic = académico #adj
+  id: en-c1-0032
+  def: about education and studying, especially at a university
+  col: academic research
+
+-- en-c1-ciencia-l5 | Rigor académico
+rigorous = riguroso #adj
+  id: en-c1-0033
+  def: done with great care and attention to every detail
+  col: a rigorous test
+coherent = coherente #adj
+  id: en-c1-0034
+  def: clear, logical and easy to follow
+  col: a coherent argument
+ambiguous = ambiguo #adj
+  id: en-c1-0035
+  def: having more than one possible meaning
+  col: an ambiguous result
+intrinsic = intrínseco #adj
+  id: en-c1-0036
+  def: being a natural part of something
+  col: intrinsic value
+concurrent = simultáneo #adj
+  id: en-c1-0037
+  def: happening at the same time
+  col: concurrent studies
+preliminary = preliminar #adj
+  id: en-c1-0038
+  def: coming before the main part and giving a first idea
+  col: preliminary results
+negligible = insignificante, despreciable #adj
+  id: en-c1-0039
+  def: so small that it does not matter
+  col: a negligible effect
+
+-- en-c1-ciencia-l6 | Verbos de la investigación
+postulate = postular, plantear #v
+  id: en-c1-0040
+  def: to suggest an idea as the starting point of a theory
+  col: postulate a theory
+scrutinize = escudriñar, examinar con lupa #v
+  id: en-c1-0041
+  def: to look at something very carefully
+  col: scrutinize the data
+  uk: scrutinise
+substantiate = fundamentar, probar #v
+  id: en-c1-0042
+  def: to show with evidence that something is true
+  col: substantiate a claim
+corroborate = corroborar #v
+  id: en-c1-0043
+  def: to give more evidence that something is true
+  col: corroborate the findings
+refine = refinar, perfeccionar #v
+  id: en-c1-0044
+  def: to make something better by small changes
+  col: refine a method
+compile = recopilar, compilar #v
+  id: en-c1-0045
+  def: to collect information and put it together
+  col: compile a report
+presume = suponer, presumir #v
+  id: en-c1-0046
+  def: to think that something is true without being sure
+  col: presume innocent
+
+-- en-c1-ciencia-l7 | Matices y precisión
+nuance = matiz #s
+  id: en-c1-0047
+  def: a very small difference in meaning or feeling
+  col: a subtle nuance
+discrepancy = discrepancia #s
+  id: en-c1-0048
+  def: a difference between two things that should be the same
+  col: a discrepancy in the data
+pertinent = pertinente #adj
+  id: en-c1-0049
+  def: connected with the subject in a clear way
+  col: a pertinent question
+exhaustive = exhaustivo #adj
+  id: en-c1-0050
+  def: including everything, with nothing left out
+  col: an exhaustive search
+cumulative = acumulativo #adj
+  id: en-c1-0051
+  def: growing as more things are added
+  col: a cumulative effect
+arbitrary = arbitrario #adj
+  id: en-c1-0052
+  def: based on chance and not on a reason
+  col: an arbitrary decision
+superficial = superficial #adj
+  id: en-c1-0053
+  def: not deep and looking only at the surface
+  col: a superficial analysis
+
+-- en-c1-ciencia-l8 | Ideas de fondo
+paradigm = paradigma #s
+  id: en-c1-0054
+  def: a model or main way of thinking about something
+  col: a paradigm shift
+parameter = parámetro #s
+  id: en-c1-0055
+  def: a limit or a fixed factor that defines how something works
+  col: set the parameters
+domain = ámbito, dominio #s
+  id: en-c1-0056
+  def: an area of knowledge or activity
+  col: in the public domain
+ratio = proporción, razón #s
+  id: en-c1-0057
+  def: the relation between two numbers
+  col: a ratio of two to one
+integral = fundamental, esencial #adj
+  id: en-c1-0058
+  def: being a necessary part of something
+  col: an integral part
+finite = finito, limitado #adj
+  id: en-c1-0059
+  def: having an end or a limit
+  col: a finite number
+implicit = implícito #adj
+  id: en-c1-0060
+  def: suggested but not said in a direct way
+  col: an implicit assumption
+
+-- en-c1-ciencia-l9 | Colocaciones de ciencia
+carry out research = hacer una investigación #expr
+  id: en-c1-0061
+  def: to do a study in a planned way
+  col: carry out research on cancer
+collect data = recopilar datos #expr
+  id: en-c1-0062
+  def: to gather facts and numbers
+  col: collect data from patients
+conduct an experiment = realizar un experimento #expr
+  id: en-c1-0063
+  ipa: kənˈdʌkt ən ɪkˈspɛrəmənt
+  def: to do a test to learn something
+  col: conduct an experiment in a lab
+statistically significant = estadísticamente significativo #expr
+  id: en-c1-0064
+  def: too big to be only chance
+  col: a statistically significant result
+a growing body of evidence = un conjunto creciente de pruebas #expr
+  id: en-c1-0065
+  def: more and more facts that show something
+  col: a growing body of evidence suggests
+shed light on = aclarar, arrojar luz sobre #expr
+  id: en-c1-0066
+  def: to help people understand something better
+  col: shed light on the causes
+to a large extent = en gran medida #expr
+  id: en-c1-0067
+  def: mostly, but not completely
+  col: to a large extent true
+rule out = descartar #expr
+  id: en-c1-0068
+  def: to decide that something is not possible
+  col: rule out other causes
+
+== en-c1-gobierno | C1 | Gobierno, ley y sociedad | Habla de cómo se gobierna, qué pasa con los delitos y cómo se vive en sociedad.
+
+-- en-c1-gobierno-l1 | Cómo se gobierna
+bureaucracy = burocracia #s
+  id: en-c1-0069
+  def: a system with many rules and many steps to do something
+  col: a slow bureaucracy
+taxpayer = contribuyente #s
+  id: en-c1-0070
+  def: a person who pays tax to the government
+  col: money from taxpayers
+parliament = parlamento #s
+  id: en-c1-0071
+  def: the group of people who make the laws of a country
+  col: a vote in parliament
+ballot = papeleta de voto, votación #s
+  id: en-c1-0072
+  def: a secret vote, or the paper you vote on
+  col: a secret ballot
+turnout = participación (electoral) #s
+  id: en-c1-0073
+  def: the number of people who go to vote
+  col: a high turnout
+coalition = coalición #s
+  id: en-c1-0074
+  def: a government made up of several parties
+  col: a coalition government
+lawmaker = legislador #s
+  id: en-c1-0075
+  def: a person who helps to make the laws of a country
+  col: a group of lawmakers
+elect = elegir (por voto) #v
+  id: en-c1-0076
+  def: to choose someone by voting
+  col: elect a president
+
+-- en-c1-gobierno-l2 | Delito y castigo
+offender = infractor, delincuente #s
+  id: en-c1-0077
+  def: a person who breaks the law
+  col: a young offender
+sentence = condena, sentencia #s
+  id: en-c1-0078
+  def: the punishment that a judge gives
+  col: a long sentence
+deterrent = elemento disuasorio #s
+  id: en-c1-0079
+  def: something that makes people not want to do something
+  col: act as a deterrent
+juvenile = menor de edad, juvenil #adj
+  id: en-c1-0080
+  def: young, or for young people
+  col: juvenile crime
+reoffend = reincidir #v
+  id: en-c1-0081
+  def: to break the law again
+  col: likely to reoffend
+community service = trabajo comunitario #s
+  id: en-c1-0082
+  def: work for the public that a person does instead of prison
+  col: do community service
+  inc: sí
+crime prevention = prevención del delito #s
+  id: en-c1-0083
+  def: actions that stop crime before it happens
+  col: a crime prevention program
+  inc: sí
+punishment = castigo #s
+  id: en-c1-0084
+  def: something bad that is done to a person who broke the rules
+  col: a harsh punishment
+
+-- en-c1-gobierno-l3 | Desigualdad y sociedad
+welfare = asistencia social, bienestar social #s
+  id: en-c1-0085
+  def: money and help that the government gives to people in need
+  col: the welfare system
+  inc: sí
+social mobility = movilidad social #s
+  id: en-c1-0086
+  def: the chance to move up to a better social level
+  col: improve social mobility
+  inc: sí
+gender equality = igualdad de género #s
+  id: en-c1-0087
+  def: the idea that men and women should have the same rights
+  col: promote gender equality
+  inc: sí
+wealth = riqueza #s
+  id: en-c1-0088
+  def: a large amount of money or things that you own
+  col: the wealth of a nation
+  inc: sí
+unfair = injusto #adj
+  id: en-c1-0089
+  def: not treating everyone in the same way
+  col: an unfair system
+equal = igual #adj
+  id: en-c1-0090
+  def: the same in size, rights or value
+  col: equal rights
+disadvantaged = en desventaja, desfavorecido #adj
+  id: en-c1-0091
+  def: in a worse position than others because of money or social level
+  col: a disadvantaged area
+
+-- en-c1-gobierno-l4 | Derechos y deberes
+human rights = derechos humanos #s
+  id: en-c1-0092
+  def: the basic rights that every person should have
+  col: protect human rights
+  inc: sí
+freedom of speech = libertad de expresión #s
+  id: en-c1-0093
+  def: the right to say what you think
+  col: defend freedom of speech
+  inc: sí
+enforce = hacer cumplir #v
+  id: en-c1-0094
+  def: to make people obey a law
+  col: enforce the law
+comply with = acatar, cumplir con #expr
+  id: en-c1-0095
+  def: to do what a rule or law says
+  col: comply with the rules
+rally = manifestación, mitin #s
+  id: en-c1-0096
+  def: a large public meeting to support an idea
+  col: a political rally
+boycott = boicot, boicotear #s
+  id: en-c1-0097
+  def: a refusal to buy or use something as a protest
+  col: a boycott of the products
+asylum = asilo #s
+  id: en-c1-0098
+  def: protection that a country gives to people who leave their own country
+  col: seek asylum
+  inc: sí
+oppress = oprimir #v
+  id: en-c1-0099
+  def: to treat people in a cruel and unfair way
+  col: oppress a minority
+
+-- en-c1-gobierno-l5 | Poder y control
+compel = obligar, forzar #v
+  id: en-c1-0100
+  def: to force someone to do something
+  col: feel compelled to act
+curtail = recortar, restringir #v
+  id: en-c1-0101
+  def: to make something shorter or smaller
+  col: curtail the right to protest
+dismantle = desmantelar #v
+  id: en-c1-0102
+  def: to take something apart or end it step by step
+  col: dismantle a system
+relinquish = renunciar a, ceder #v
+  id: en-c1-0103
+  def: to give up power or a right
+  col: relinquish control
+stipulate = estipular #v
+  id: en-c1-0104
+  def: to say clearly what is needed
+  col: the law stipulates that
+safeguard = salvaguardar, proteger #v
+  id: en-c1-0105
+  def: to protect something from harm
+  col: safeguard the rights of workers
+circumvent = eludir, sortear #v
+  id: en-c1-0106
+  def: to find a way around a rule
+  col: circumvent the law
+
+-- en-c1-gobierno-l6 | Efectos y consecuencias
+exacerbate = agravar, empeorar #v
+  id: en-c1-0107
+  def: to make a bad situation worse
+  col: exacerbate the problem
+mitigate = mitigar, atenuar #v
+  id: en-c1-0108
+  def: to make something less serious
+  col: mitigate the risk
+alleviate = aliviar #v
+  id: en-c1-0109
+  def: to make a problem or pain less bad
+  col: alleviate poverty
+hinder = obstaculizar, dificultar #v
+  id: en-c1-0110
+  def: to make it hard for someone to do something
+  col: hinder progress
+perpetuate = perpetuar #v
+  id: en-c1-0111
+  def: to make something continue for a long time
+  col: perpetuate inequality
+repercussion = repercusión, consecuencia #s
+  id: en-c1-0112
+  def: an indirect and often bad result of an action
+  col: serious repercussions
+backlash = reacción negativa #s
+  id: en-c1-0113
+  def: a strong and angry reaction against a change
+  col: a public backlash
+
+-- en-c1-gobierno-l7 | Adjetivos de peso
+impartial = imparcial #adj
+  id: en-c1-0114
+  def: not taking sides
+  col: an impartial judge
+indispensable = indispensable #adj
+  id: en-c1-0115
+  def: so important that you cannot do without it
+  col: an indispensable tool
+pivotal = fundamental, decisivo #adj
+  id: en-c1-0116
+  def: very important because other things depend on it
+  col: play a pivotal role
+profound = profundo #adj
+  id: en-c1-0117
+  def: very strong or very deep
+  col: a profound change
+unprecedented = sin precedentes #adj
+  id: en-c1-0118
+  def: never done or known before
+  col: an unprecedented crisis
+tangible = tangible, concreto #adj
+  id: en-c1-0119
+  def: clear enough to be seen or measured
+  col: tangible results
+viable = viable #adj
+  id: en-c1-0120
+  def: able to work well
+  col: a viable plan
+
+-- en-c1-gobierno-l8 | Verbos de fondo
+oversight = supervisión #s
+  id: en-c1-0121
+  def: the act of watching a process to make sure it is done well
+  col: government oversight
+  inc: sí
+warrant = justificar, merecer #v
+  id: en-c1-0122
+  def: to be a good reason for something
+  col: warrant attention
+preclude = impedir, excluir #v
+  id: en-c1-0123
+  def: to make something impossible
+  col: preclude a deal
+entail = implicar, conllevar #v
+  id: en-c1-0124
+  def: to make something necessary as a result
+  col: entail a risk
+encompass = abarcar #v
+  id: en-c1-0125
+  def: to include many different things
+  col: encompass many subjects
+embody = encarnar #v
+  id: en-c1-0126
+  def: to be a clear example of an idea
+  col: embody the spirit of the team
+underscore = subrayar #v
+  id: en-c1-0127
+  def: to show that something is important
+  col: underscore the need for change
+
+-- en-c1-gobierno-l9 | Colocaciones de sociedad
+pass a law = aprobar una ley #expr
+  id: en-c1-0128
+  def: to make a new law official by a vote
+  col: pass a law against smoking
+impose restrictions = imponer restricciones #expr
+  id: en-c1-0129
+  def: to make rules that limit what people can do
+  col: impose restrictions on travel
+serve a sentence = cumplir una condena #expr
+  id: en-c1-0130
+  def: to spend the time in prison that a judge gave
+  col: serve a sentence of five years
+break the law = infringir la ley #expr
+  id: en-c1-0131
+  def: to do something that the law does not allow
+  col: break the law and pay a fine
+the gap between rich and poor = la brecha entre ricos y pobres #expr
+  id: en-c1-0132
+  def: the big difference in money between two groups
+  col: widen the gap between rich and poor
+a burden on taxpayers = una carga para los contribuyentes #expr
+  id: en-c1-0133
+  def: a cost that the people who pay taxes must carry
+  col: a heavy burden on taxpayers
+take responsibility for = asumir la responsabilidad de #expr
+  id: en-c1-0134
+  def: to accept that something is your fault or your job
+  col: take responsibility for your actions
+public opinion = opinión pública #expr
+  id: en-c1-0135
+  def: what most people think about something
+  col: public opinion is changing
+
+== en-c1-globalizacion | C1 | Globalización y desarrollo | Habla del comercio mundial, de la ayuda entre países y de cómo se produce el alimento.
+
+-- en-c1-globalizacion-l1 | El comercio mundial
+tariff = arancel #s
+  id: en-c1-0136
+  def: a tax that a country puts on goods from other countries
+  col: a tariff on steel
+supply chain = cadena de suministro #s
+  id: en-c1-0137
+  def: all the steps that take a product from the maker to the buyer
+  col: a global supply chain
+cargo = carga, cargamento #s
+  id: en-c1-0138
+  def: the goods that a ship or plane carries
+  col: a cargo of oil
+merchant = comerciante #s
+  id: en-c1-0139
+  def: a person who buys and sells goods in large amounts
+  col: a wine merchant
+currency = moneda, divisa #s
+  id: en-c1-0140
+  def: the money that a country uses
+  col: a foreign currency
+exchange rate = tipo de cambio #s
+  id: en-c1-0141
+  def: the price of one money in another money
+  col: a high exchange rate
+surplus = excedente, superávit #s
+  id: en-c1-0142
+  def: an amount that is more than you need
+  col: a trade surplus
+bailout = rescate financiero #s
+  id: en-c1-0143
+  def: money that is given to save a company or a country
+  col: a bank bailout
+
+-- en-c1-globalizacion-l2 | El desarrollo
+developing country = país en desarrollo #s
+  id: en-c1-0144
+  def: a poor country that is trying to grow its economy
+  col: a developing country
+foreign aid = ayuda exterior #s
+  id: en-c1-0145
+  def: money and help that rich countries give to poor ones
+  col: receive foreign aid
+  inc: sí
+economic growth = crecimiento económico #s
+  id: en-c1-0146
+  def: the rise in the amount that a country makes and sells
+  col: strong economic growth
+  inc: sí
+GDP = PIB #s
+  id: en-c1-0147
+  def: the total value of all that a country makes in a year
+  col: GDP per person
+  ipa: dʒiː diː piː
+living standards = nivel de vida #s
+  id: en-c1-0148
+  def: the level of money and comfort that people have
+  col: raise living standards
+sanitation = saneamiento #s
+  id: en-c1-0149
+  def: the systems that keep water and streets clean
+  col: poor sanitation
+  inc: sí
+poverty line = línea de pobreza #s
+  id: en-c1-0150
+  def: the lowest income that a person needs to live in a decent way
+  col: live below the poverty line
+debt relief = alivio de la deuda #s
+  id: en-c1-0151
+  def: the act of cancelling or reducing the money that a country owes
+  col: ask for debt relief
+  inc: sí
+
+-- en-c1-globalizacion-l3 | Diplomacia
+treaty = tratado #s
+  id: en-c1-0152
+  def: a written agreement between countries
+  col: sign a treaty
+sovereignty = soberanía #s
+  id: en-c1-0153
+  def: the power of a country to govern itself
+  col: national sovereignty
+  inc: sí
+ceasefire = alto el fuego #s
+  id: en-c1-0154
+  def: an agreement to stop fighting for a time
+  col: agree to a ceasefire
+summit = cumbre #s
+  id: en-c1-0155
+  def: an important meeting of the leaders of countries
+  col: a summit of world leaders
+mediate = mediar #v
+  id: en-c1-0156
+  def: to help two sides to reach an agreement
+  col: mediate between the two sides
+alliance = alianza #s
+  id: en-c1-0157
+  def: an agreement between countries to help each other
+  col: form an alliance
+concession = concesión #s
+  id: en-c1-0158
+  def: something that you agree to give in order to end an argument
+  col: make a concession
+ultimatum = ultimátum #s
+  id: en-c1-0159
+  def: a final demand that carries a threat if it is not met
+  col: give an ultimatum
+
+-- en-c1-globalizacion-l4 | Campo y alimentos
+rural exodus = éxodo rural #s
+  id: en-c1-0160
+  def: the movement of many people from villages to cities
+  col: a rural exodus
+subsistence = subsistencia #s
+  id: en-c1-0161
+  def: the state of having only just enough food or money to live
+  col: subsistence farming
+  inc: sí
+crop yield = rendimiento de la cosecha #s
+  id: en-c1-0162
+  def: the amount of food that a field gives
+  col: increase crop yields
+famine = hambruna #s
+  id: en-c1-0163
+  def: a time when many people have no food
+  col: a terrible famine
+food security = seguridad alimentaria #s
+  id: en-c1-0164
+  def: the state of having enough food at all times
+  col: improve food security
+  inc: sí
+livestock = ganado #s
+  id: en-c1-0165
+  def: animals that are kept on a farm
+  col: raise livestock
+  inc: sí
+harvest = cosecha #s
+  id: en-c1-0166
+  def: the time when crops are picked, or the crops themselves
+  col: a good harvest
+fertilizer = fertilizante #s
+  id: en-c1-0167
+  def: a substance that makes plants grow better
+  col: use fertilizer
+
+-- en-c1-globalizacion-l5 | Verbos de respaldo y trámite
+bolster = reforzar, impulsar #v
+  id: en-c1-0168
+  def: to make something stronger
+  col: bolster confidence
+ascertain = averiguar, determinar #v
+  id: en-c1-0169
+  def: to find out something with certainty
+  col: ascertain the facts
+expedite = agilizar, acelerar #v
+  id: en-c1-0170
+  def: to make a process faster
+  col: expedite the process
+withstand = resistir, soportar #v
+  id: en-c1-0171
+  def: to survive something difficult without damage
+  col: withstand pressure
+elaborate = elaborar, ampliar #v
+  id: en-c1-0172
+  def: to give more details about something
+  col: elaborate on a point
+proliferate = proliferar #v
+  id: en-c1-0173
+  def: to increase quickly in number
+  col: proliferate across the world
+redundant = redundante, innecesario #adj
+  id: en-c1-0174
+  def: no longer needed
+  col: a redundant step
+
+-- en-c1-globalizacion-l6 | Ideas abstractas
+versatile = versátil #adj
+  id: en-c1-0175
+  def: able to do many different things
+  col: a versatile tool
+pitfall = escollo, trampa #s
+  id: en-c1-0176
+  def: a hidden danger or problem
+  col: a common pitfall
+crux = punto clave, quid #s
+  id: en-c1-0177
+  def: the most important part of a problem
+  col: the crux of the matter
+paradox = paradoja #s
+  id: en-c1-0178
+  def: a situation with two parts that seem not to fit
+  col: a strange paradox
+threshold = umbral #s
+  id: en-c1-0179
+  def: the point at which something starts to happen
+  col: reach a threshold
+trajectory = trayectoria #s
+  id: en-c1-0180
+  def: the path of development of something
+  col: an upward trajectory
+windfall = ganancia inesperada #s
+  id: en-c1-0181
+  def: an amount of money that you get by luck
+  col: a windfall for the company
+
+-- en-c1-globalizacion-l7 | Diferencias y cambios
+disparity = disparidad #s
+  id: en-c1-0182
+  def: a big difference between two things
+  col: a disparity in income
+disproportionate = desproporcionado #adj
+  id: en-c1-0183
+  def: too large or too small when compared with something else
+  col: a disproportionate effect
+deteriorate = deteriorarse #v
+  id: en-c1-0184
+  def: to become worse
+  col: deteriorate quickly
+diverge = divergir #v
+  id: en-c1-0185
+  def: to separate and go in different directions
+  col: diverge from the plan
+imminent = inminente #adj
+  id: en-c1-0186
+  def: about to happen very soon
+  col: an imminent threat
+prevalent = extendido, frecuente #adj
+  id: en-c1-0187
+  def: common in a certain place or time
+  col: a prevalent view
+volatile = volátil, inestable #adj
+  id: en-c1-0188
+  def: likely to change quickly and without warning
+  col: a volatile market
+
+-- en-c1-globalizacion-l8 | Mercados y economías
+lucrative = lucrativo, rentable #adj
+  id: en-c1-0189
+  def: producing a lot of money
+  col: a lucrative business
+resilient = resistente, resiliente #adj
+  id: en-c1-0190
+  def: able to recover quickly from problems
+  col: a resilient economy
+stagnant = estancado #adj
+  id: en-c1-0191
+  def: not growing or changing
+  col: a stagnant economy
+stringent = estricto, riguroso #adj
+  id: en-c1-0192
+  def: very strict and hard to follow
+  col: stringent rules
+turbulent = turbulento, agitado #adj
+  id: en-c1-0193
+  def: full of sudden changes and trouble
+  col: a turbulent period
+hamper = entorpecer, obstaculizar #v
+  id: en-c1-0194
+  def: to make it hard to move or to do something
+  col: hamper growth
+impede = impedir, estorbar #v
+  id: en-c1-0195
+  def: to make progress slower or harder
+  col: impede development
+
+-- en-c1-globalizacion-l9 | Colocaciones de globalización
+bridge the gap = acortar la brecha #expr
+  id: en-c1-0196
+  def: to reduce the difference between two things
+  col: bridge the gap between rich and poor
+a global village = una aldea global #expr
+  id: en-c1-0197
+  def: the idea that the world is small because people are connected
+  col: live in a global village
+lift out of poverty = sacar de la pobreza #expr
+  id: en-c1-0198
+  def: to help people to stop being poor
+  col: lift millions out of poverty
+trade barriers = barreras comerciales #expr
+  id: en-c1-0199
+  def: rules and taxes that make trade between countries harder
+  col: remove trade barriers
+mutual benefit = beneficio mutuo #expr
+  id: en-c1-0200
+  def: a good result for both sides
+  col: for mutual benefit
+at the expense of = a costa de #expr
+  id: en-c1-0201
+  def: harming someone or something to get a result
+  col: grow at the expense of nature
+in the wake of = a raíz de, tras #expr
+  id: en-c1-0202
+  def: soon after something and as a result of it
+  col: in the wake of the crisis
+a double-edged sword = un arma de doble filo #expr
+  id: en-c1-0203
+  ipa: ə ˈdʌbəl ɛdʒd sɔrd
+  def: something with good and bad effects
+  col: Fame is a double-edged sword.
