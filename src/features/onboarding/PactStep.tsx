@@ -8,10 +8,11 @@ import { RANKS } from '@/core/gamification/ranks';
 const ASSET = (name: string) => `${import.meta.env.BASE_URL}hanko/${name}`;
 
 /** momentos de la animación (ms): el sello cae, golpea, se queda un instante y se va */
-export const STAMP_IMPACT_MS = 560;
+export const STAMP_IMPACT_MS = 600;
 /** el sello empieza a levantarse: ahí se descubre la marca */
-export const STAMP_LIFT_MS = 840;
-export const STAMP_TOTAL_MS = 1300;
+export const STAMP_LIFT_MS = 880;
+/** vuelve a su sitio y le salen los pies (igual que la duración de las animaciones .pact-go en index.css) */
+export const STAMP_TOTAL_MS = 1650;
 
 type Phase = 'idle' | 'stamping' | 'done';
 
@@ -29,22 +30,22 @@ const CLAUSES: { title: string; text: string }[] = [
 
 /**
  * Último paso de la bienvenida: el pacto. La persona lo sella tocando la pantalla:
- * la mascota (que es un sello, con la base entintada) salta a la zona, estampa la marca roja de Hanko,
- * vuelve a su sitio y celebra. Solo entonces aparece el botón para entrar.
+ * la mascota (que es un sello, con la base entintada) esconde los pies, salta a la zona, estampa la marca
+ * roja de Hanko, vuelve a su sitio, le salen los pies y celebra. Solo entonces aparece el botón para entrar.
  */
 export function PactStep({ onDone }: { onDone: () => void }) {
   const reduce = useReducedMotion();
   const [phase, setPhase] = useState<Phase>('idle');
   const [inked, setInked] = useState(false);
   const timers = useRef<number[]>([]);
-  const mascotRef = useRef<HTMLImageElement>(null);
+  const mascotRef = useRef<HTMLDivElement>(null);
   const zoneRef = useRef<HTMLButtonElement>(null);
   /** salto de la mascota hasta la zona (px), medido al tocar */
   const [jump, setJump] = useState({ dx: 0, dy: 0 });
 
   useEffect(() => {
     // las imágenes de la animación se piden antes del toque para que no haya salto
-    for (const f of ['imprint.webp', 'mascot-happy.webp']) new Image().src = ASSET(f);
+    for (const f of ['imprint.webp', 'mascot-happy.webp', 'mascot-body.webp', 'mascot-feet.webp']) new Image().src = ASSET(f);
     const t = timers.current;
     return () => t.forEach((id) => window.clearTimeout(id));
   }, []);
@@ -59,8 +60,8 @@ export function PactStep({ onDone }: { onDone: () => void }) {
     const m = mascotRef.current?.getBoundingClientRect();
     const z = zoneRef.current?.getBoundingClientRect();
     if (m && z) {
-      // los pies quedan un poco por debajo del centro de la zona: la base tapa la marca
-      setJump({ dx: z.left + z.width / 2 - (m.left + m.width / 2), dy: z.top + z.height * 0.62 - (m.top + m.height * 0.9) });
+      // la base del cuerpo (sin pies, al 86,8 % de la altura) cae un poco por debajo del centro de la zona
+      setJump({ dx: z.left + z.width / 2 - (m.left + m.width / 2), dy: z.top + z.height * 0.6 - (m.top + m.height * 0.868) });
     }
     setPhase('stamping');
     timers.current.push(
@@ -119,20 +120,33 @@ export function PactStep({ onDone }: { onDone: () => void }) {
 
         {/* zona de sellado: la mascota salta desde su sitio y estampa */}
         <div className="mt-3 flex items-center gap-3 border-t border-dashed border-line pt-3">
-          <img
-            ref={mascotRef}
-            key={done ? 'happy' : 'front'}
-            src={ASSET(done ? 'mascot-happy.webp' : 'mascot-front.webp')}
-            alt=""
-            width={done ? 104 : 85}
-            height={done ? 106 : 100}
-            className={cn(
-              'relative z-10 shrink-0 object-contain',
-              done ? 'pact-pop h-[6.6rem] w-[6.5rem]' : 'h-[6.25rem] w-[5.3rem]',
-              phase === 'stamping' && 'pact-hop',
-            )}
-            style={{ '--dx': `${jump.dx}px`, '--dy': `${jump.dy}px` } as CSSProperties}
-          />
+          {done ? (
+            <img
+              src={ASSET('mascot-happy.webp')}
+              alt=""
+              width={104}
+              height={106}
+              className="pact-pop relative z-10 h-[6.6rem] w-[6.5rem] shrink-0 object-contain"
+            />
+          ) : (
+            // cuerpo y pies por separado: los pies se esconden dentro del cuerpo mientras sella
+            <div
+              ref={mascotRef}
+              aria-hidden
+              className={cn('pact-mascot relative z-10 h-[6.25rem] w-[5.3rem] shrink-0', phase === 'stamping' && 'pact-go')}
+              style={{ '--dx': `${jump.dx}px`, '--dy': `${jump.dy}px` } as CSSProperties}
+            >
+              <div className="pact-x">
+                <span className="pact-shadow" />
+                <div className="pact-y">
+                  <div className="pact-body">
+                    <img className="pact-feet" src={ASSET('mascot-feet.webp')} alt="" width={85} height={100} />
+                    <img src={ASSET('mascot-body.webp')} alt="" width={85} height={100} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
           <div className="relative flex flex-1 justify-center">
             <button
               ref={zoneRef}

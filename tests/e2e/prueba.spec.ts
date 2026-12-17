@@ -91,6 +91,53 @@ test('versión de prueba: solo el primer nivel, tope diario y funciones bloquead
   expect(errors.filter((e) => !IGNORED_ERRORS.test(e))).toEqual([]);
 });
 
+const LANGS = [
+  { name: 'Chino', first: 'HSK1', second: 'HSK2', extra: ['/escritura', '/caracteres'] },
+  { name: 'Alemán', first: 'A1', second: 'A2', extra: [] },
+  { name: 'Portugués', first: 'A1', second: 'A2', extra: [] },
+  { name: 'Inglés', first: 'A1', second: 'A2', extra: [] },
+];
+
+for (const l of LANGS) {
+  test(`versión de prueba en ${l.name}: primer nivel abierto, el resto bloqueado`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+    await page.goto('/?demo=1');
+    await onboard(page, l.name);
+    await expect(page.getByTestId('trial-card')).toBeVisible();
+
+    // la primera lección abre y se puede responder
+    await page.getByRole('button', { name: 'Empezar la primera lección' }).click();
+    await expect(page.getByTestId('trial-lock')).toHaveCount(0);
+    await expect(page.locator('footer').getByRole('button').first()).toBeVisible();
+
+    await page.goto('/ruta');
+    await expect(page.getByTestId('trial-cap')).toBeVisible();
+    // un idioma con un solo nivel publicado (portugués, por ahora) no tiene selector de nivel
+    const levels = page.getByRole('radiogroup', { name: 'Nivel' });
+    if (await levels.count()) {
+      await levels.getByRole('radio').nth(1).click();
+      await expect(page.getByTestId('trial-lock')).toBeVisible();
+    }
+
+    await page.goto(`/prueba/${l.first}`);
+    await expect(page.getByTestId('trial-lock')).toHaveCount(0);
+    for (const path of [`/prueba/${l.second}`, `/prueba/${l.first}?simulacro=1`, '/ascenso', ...l.extra]) {
+      await page.goto(path);
+      await expect(page.getByTestId('trial-lock'), path).toBeVisible();
+    }
+    // las lecturas del primer nivel abren; las de los demás llevan candado
+    await page.goto('/lecturas');
+    const open = page.locator('a[href^="/lecturas/"]').first();
+    if (await open.count()) {
+      await open.click();
+      await expect(page.getByTestId('trial-lock')).toHaveCount(0);
+    }
+    expect(errors.filter((e) => !IGNORED_ERRORS.test(e))).toEqual([]);
+  });
+}
+
 test('versión de prueba: un código válido abre la versión completa', async ({ page }) => {
   const code = process.env.E2E_UNLOCK_CODE;
   test.skip(!code, 'sin E2E_UNLOCK_CODE (los códigos no están en el repo)');
