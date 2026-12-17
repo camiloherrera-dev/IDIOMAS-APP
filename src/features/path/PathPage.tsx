@@ -1,4 +1,4 @@
-import { Crown, BookOpenText, Check, Ear, Exam, LockSimple, PuzzlePiece, Repeat, Star } from '@phosphor-icons/react';
+import { Crown, BookOpenText, Check, Compass, Ear, Exam, LockSimple, PuzzlePiece, Repeat, Star } from '@phosphor-icons/react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
@@ -8,6 +8,7 @@ import { cn } from '@/components/ui/cn';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { Segmented } from '@/components/ui/Segmented';
 import { flattenLessons, isUnlocked, levelsOf, nextLesson } from '@/core/lessons';
+import { placementLevels } from '@/core/exams';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useStudyState } from '@/hooks/useStudyState';
 import { useLiveQuery } from 'dexie-react-hooks';
@@ -84,6 +85,12 @@ export function PathPage() {
               </Link>
             )}
           </div>
+          {placementLevels(content).length > 0 && (
+            <Link to="/ubicacion" className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-medium text-ink-2">
+              <Compass size={16} weight="bold" />
+              ¿No sabes por dónde empezar? Prueba de ubicación
+            </Link>
+          )}
         </div>
       )}
 

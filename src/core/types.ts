@@ -1,6 +1,7 @@
 import type { ComponentType, LazyExoticComponent } from 'react';
 import type { ZodType } from 'zod';
 import type { ExerciseData, Term, Unit } from './schema';
+import type { ExamBank } from './exams';
 
 export type { Example, ExerciseData, Lesson, Sentence, Term, Unit } from './schema';
 
@@ -22,6 +23,8 @@ export interface LanguageContent {
   legacy?: Record<string, string>;
   /** ids de lecciones de versiones anteriores → id actual (para conservar el progreso) */
   legacyLessons?: Record<string, string>;
+  /** banco de las pruebas de nivel por nivel (core/exams); sin banco se usa la prueba generada */
+  exams?: Record<string, ExamBank>;
 }
 
 export interface CheckResult {

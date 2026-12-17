@@ -14,6 +14,7 @@ import { db } from '@/db';
 import { useRank } from '@/hooks/useRank';
 import { getLanguage } from '@/languages';
 import { useContentStore } from '@/stores/content';
+import { hasExam } from '@/core/exams';
 
 type Rank = NonNullable<ReturnType<typeof useRank>>;
 
@@ -126,7 +127,15 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
         <HkStat value={stats?.words ?? 0} label="palabras" />
       </dl>
 
-      {rank && <RanksSheet open={routeOpen} onClose={() => setRouteOpen(false)} rank={rank} lang={lang} />}
+      {rank && (
+        <RanksSheet
+          strict={Boolean(content && rank?.nextLevel && hasExam(content, rank.nextLevel.id))}
+          open={routeOpen}
+          onClose={() => setRouteOpen(false)}
+          rank={rank}
+          lang={lang}
+        />
+      )}
     </div>
   );
 }
@@ -211,7 +220,20 @@ function useLangStats(langId: string | undefined) {
 }
 
 /** «Ver rangos»: la ruta de sellos del idioma, con lo que falta para el siguiente y las clases */
-function RanksSheet({ open, onClose, rank, lang }: { open: boolean; onClose: () => void; rank: Rank; lang: LanguagePack }) {
+function RanksSheet({
+  open,
+  onClose,
+  rank,
+  lang,
+  strict,
+}: {
+  open: boolean;
+  onClose: () => void;
+  rank: Rank;
+  lang: LanguagePack;
+  /** la prueba de ascenso es la exigente con banco (80 % y 65 % por parte) */
+  strict?: boolean;
+}) {
   const navigate = useNavigate();
   const reached = new Map(rank.history.map((h) => [h.n, h]));
   return (
@@ -251,7 +273,7 @@ function RanksSheet({ open, onClose, rank, lang }: { open: boolean; onClose: () 
             <p className="text-sm font-semibold text-[var(--hk-ink)]">Siguiente sello: {rank.nextRank.es}</p>
             <p className="mt-0.5 text-sm text-[var(--hk-muted)]">
               {rank.canAscend
-                ? `Terminaste ${shortLevel(rank.nextLevel.name)}. Aprueba la prueba de ascenso con 70 % o más.`
+                ? `Terminaste ${shortLevel(rank.nextLevel.name)}. Aprueba la prueba de ascenso con ${strict ? '80 % en total y 65 % en cada parte' : '70 % o más'}.`
                 : `Termina las lecciones de ${shortLevel(rank.nextLevel.name)} (${rank.lessons.done} de ${rank.lessons.total}) y aprueba la prueba de ascenso.`}
             </p>
             {rank.canAscend && (

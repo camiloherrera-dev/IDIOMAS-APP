@@ -20,7 +20,9 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
   const rate = ctx.prefs.voiceRate;
 
   const count = useRef(0);
+  const limit = data.maxPlays;
   const play = useCallback(() => {
+    if (limit && count.current >= limit) return;
     setPlaying(true);
     count.current += 1;
     setPlays(count.current);
@@ -32,17 +34,19 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
         onEnd: () => setPlaying(false),
       },
     );
-  }, [data, lang.locale, rate]);
+  }, [data, lang.locale, rate, limit]);
 
   // intento de reproducción automática (iOS puede exigir un toque)
+  // con límite de escuchas (pruebas) no se reproduce solo: en iOS el audio sin toque puede no sonar y gastaría una escucha
   useEffect(() => {
     count.current = 0;
-    play();
-  }, [play]);
+    if (!limit) play();
+  }, [play, limit]);
 
   const checked = status === 'checked';
   // a la tercera escucha aparece el texto, como subtítulo
-  const subtitle = checked || plays >= SUBTITLE_AFTER;
+  const subtitle = checked || (!limit && plays >= SUBTITLE_AFTER);
+  const exhausted = Boolean(limit && plays >= limit);
   return (
     <div className="flex flex-col gap-5">
       <ExerciseHeading>Escucha el diálogo</ExerciseHeading>
@@ -51,7 +55,7 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
         <button
           type="button"
           onClick={play}
-          disabled={!ttsSupported()}
+          disabled={!ttsSupported() || (exhausted && !checked) || (Boolean(limit) && playing)}
           aria-label="Escuchar el diálogo"
           className={cn(
             'pressable inline-flex size-16 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent disabled:bg-sunken disabled:text-ink-3',
@@ -63,11 +67,15 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
         <p className="text-sm text-ink-2">
           {checked
             ? 'Vuelve a escucharlo leyendo el texto.'
-            : subtitle
-              ? 'Ya puedes leer lo que dicen.'
-              : plays > 1
-                ? 'En el examen real suena una sola vez. A la tercera escucha aparece el texto.'
-                : 'La pregunta se oye al final.'}
+            : limit
+              ? exhausted
+                ? 'Ya no quedan escuchas: responde con lo que oíste.'
+                : `${plays === 0 ? 'Toca para escuchar. ' : ''}Se puede escuchar ${limit === 1 ? 'una sola vez' : `${limit} veces`}. Llevas ${plays}.`
+              : subtitle
+                ? 'Ya puedes leer lo que dicen.'
+                : plays > 1
+                  ? 'En el examen real suena una sola vez. A la tercera escucha aparece el texto.'
+                  : 'La pregunta se oye al final.'}
         </p>
       </div>
 

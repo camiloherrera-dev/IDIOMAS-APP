@@ -1,4 +1,4 @@
-import { ArrowCounterClockwise, CheckCircle, Lightning, WarningCircle, X, XCircle } from '@phosphor-icons/react';
+import { ArrowCounterClockwise, CheckCircle, Lightning, Timer, WarningCircle, X, XCircle } from '@phosphor-icons/react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
@@ -25,6 +25,21 @@ export interface SessionSummary {
   correctFirstTry: number;
   ms: number;
   bestCombo: number;
+  /** modo examen: cada ejercicio con su resultado (los que se quedaron sin responder por tiempo, como fallados) */
+  answers?: { key: string; correct: boolean }[];
+}
+
+/**
+ * Modo examen (pruebas de nivel, simulacros y ubicación): no se corrige cada pregunta ni se repiten los
+ * errores, y cada parte tiene su tiempo; al acabarse, lo que falta de la parte cuenta como fallado.
+ */
+export interface ExamMode {
+  /** clave del ejercicio → parte */
+  partOf: Record<string, string>;
+  /** clave de la portada de sección → parte */
+  sectionPart: Record<string, string>;
+  /** parte → segundos */
+  seconds: Record<string, number>;
 }
 
 interface Props {
@@ -33,6 +48,7 @@ interface Props {
   items: SessionItem[];
   onFinish: (summary: SessionSummary) => void;
   onExit: () => void;
+  exam?: ExamMode;
 }
 
 interface QueueEntry {
@@ -40,7 +56,7 @@ interface QueueEntry {
   retry: boolean;
 }
 
-export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props) {
+export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: Props) {
   const profile = useProfile();
   const reduce = useReducedMotion();
   const [queue, setQueue] = useState<QueueEntry[]>(() => items.map((item) => ({ item, retry: false })));
@@ -51,6 +67,10 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
   const [confirmExit, setConfirmExit] = useState(false);
   const stats = useRef({ xp: 0, answered: 0, correctFirstTry: 0, combo: 0, bestCombo: 0, start: Date.now() });
   const finished = useRef(false);
+  const examAnswers = useRef(new Map<string, boolean>());
+  // modo examen: fin de la parte en curso (ms) y reloj para la cuenta atrás
+  const deadlines = useRef(new Map<string, number>());
+  const [now, setNow] = useState(() => Date.now());
 
   const entry = queue[pos];
 
@@ -88,14 +108,20 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
     finished.current = true;
     stopSpeaking();
     const s = stats.current;
+    const answers = exam
+      ? items.flatMap((it) =>
+          it.kind === 'exercise' ? [{ key: it.key, correct: examAnswers.current.get(it.key) ?? false }] : [],
+        )
+      : undefined;
     onFinish({
       xp: s.xp,
-      answered: s.answered,
-      correctFirstTry: s.correctFirstTry,
+      answered: exam ? (answers?.length ?? 0) : s.answered,
+      correctFirstTry: exam ? (answers?.filter((a) => a.correct).length ?? 0) : s.correctFirstTry,
       ms: Date.now() - s.start,
       bestCombo: s.bestCombo,
+      ...(answers ? { answers } : {}),
     });
-  }, [onFinish]);
+  }, [onFinish, exam, items]);
 
   const advance = useCallback(() => {
     setAnswer(null);
@@ -110,6 +136,21 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
       const given = override !== undefined ? override : answer;
       if (override !== undefined) setAnswer(override);
       const r = plugin.check(parsed.data, given, ctx);
+      if (exam) {
+        // examen: se guarda y se sigue, sin decir si estaba bien
+        examAnswers.current.set(entry.item.key, r.correct);
+        const s = stats.current;
+        s.answered++;
+        if (r.correct) {
+          s.correctFirstTry++;
+          s.xp += XP.exerciseCorrect;
+        }
+        setDone((d) => new Set(d).add(entry.item.key));
+        setAnswer(null);
+        if (pos + 1 >= queue.length) finish();
+        else setPos((p) => p + 1);
+        return;
+      }
       setResult(r);
 
       const skill = entry.item.data.skill;
@@ -134,8 +175,39 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
         else setDone((d) => new Set(d).add(key));
       }
     },
-    [entry, plugin, parsed, result, answer, ctx, prefs.sounds, lang.id],
+    [entry, plugin, parsed, result, answer, ctx, prefs.sounds, lang.id, exam, pos, queue.length, finish],
   );
+
+  // ---- modo examen: tiempo por parte
+  const part =
+    exam && entry ? (entry.item.kind === 'exercise' ? exam.partOf[entry.item.key] : exam.sectionPart[entry.item.key]) : undefined;
+  useEffect(() => {
+    if (!exam || !part || entry?.item.kind !== 'exercise' || deadlines.current.has(part)) return;
+    deadlines.current.set(part, Date.now() + (exam.seconds[part] ?? 600) * 1000);
+    setNow(Date.now()); // que el reloj salga ya, sin esperar al siguiente tic
+  }, [exam, part, entry]);
+  useEffect(() => {
+    if (!exam) return;
+    const id = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(id);
+  }, [exam]);
+  const deadline = part ? deadlines.current.get(part) : undefined;
+  const left = deadline ? Math.max(0, Math.ceil((deadline - now) / 1000)) : undefined;
+  useEffect(() => {
+    if (!exam || !part || left !== 0) return;
+    // se acabó el tiempo de la parte: lo que falta cuenta como fallado y se pasa a la siguiente
+    let next = pos;
+    while (next < queue.length) {
+      const it = queue[next].item;
+      const p = it.kind === 'exercise' ? exam.partOf[it.key] : exam.sectionPart[it.key];
+      if (p !== part) break;
+      if (it.kind === 'exercise' && !examAnswers.current.has(it.key)) examAnswers.current.set(it.key, false);
+      next++;
+    }
+    setAnswer(null);
+    if (next >= queue.length) finish();
+    else setPos(next);
+  }, [exam, part, left, pos, queue, finish]);
 
   // Enter = comprobar / continuar (los inputs manejan su propio Enter)
   useEffect(() => {
@@ -187,7 +259,23 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
             transition={{ duration: reduce ? 0 : 0.4, ease: [0.23, 1, 0.32, 1] }}
           />
         </div>
-        <ComboBadge combo={stats.current.combo} />
+        {exam ? (
+          left !== undefined && (
+            <span
+              className={cn(
+                'flex items-center gap-1 rounded-full px-2.5 py-1 text-sm font-semibold tabular-nums',
+                left <= 30 ? 'bg-bad-soft text-bad' : 'bg-sunken text-ink-2',
+              )}
+              role="timer"
+              aria-label={`Quedan ${Math.floor(left / 60)} minutos y ${left % 60} segundos de esta parte`}
+            >
+              <Timer size={16} weight="bold" />
+              {Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}
+            </span>
+          )
+        ) : (
+          <ComboBadge combo={stats.current.combo} />
+        )}
         {help.button}
       </header>
 
@@ -268,7 +356,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
               <p className="flex h-14 items-center justify-center text-sm text-ink-3">Toca una palabra y luego su pareja</p>
             ) : (
               <Button size="lg" disabled={answer === null} onClick={() => check()}>
-                <Tx k="Comprobar" />
+                <Tx k={exam ? 'Siguiente' : 'Comprobar'} />
               </Button>
             )}
           </div>
@@ -276,8 +364,16 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit }: Props)
       </footer>
 
       {help.sheet}
-      <Sheet open={confirmExit} onClose={() => setConfirmExit(false)} title="¿Salir de la sesión?">
-        <p className="px-2 pb-5 text-ink-2">Lo que llevas de esta sesión no se guardará.</p>
+      <Sheet
+        open={confirmExit}
+        onClose={() => setConfirmExit(false)}
+        title={exam ? '¿Salir de la prueba?' : '¿Salir de la sesión?'}
+      >
+        <p className="px-2 pb-5 text-ink-2">
+          {exam
+            ? 'La prueba no se guardará y, si es una prueba de nivel, cuenta como un intento.'
+            : 'Lo que llevas de esta sesión no se guardará.'}
+        </p>
         <div className="grid gap-2.5 pb-2">
           <Button size="lg" onClick={() => setConfirmExit(false)}>
             Seguir estudiando

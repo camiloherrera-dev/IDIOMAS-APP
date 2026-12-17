@@ -12,7 +12,9 @@ import { Mascot } from '@/components/hanko/Mascot';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
+import { hasExam } from '@/core/exams';
 import { announceAchievements, completePractice } from '../session/complete';
+import { ExamFlow } from './ExamFlow';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
 import { SessionSummaryView } from '../session/SessionSummaryView';
 
@@ -169,8 +171,44 @@ export function AscensionPage() {
     );
   }
 
-  if (!items) return <ScreenSkeleton />;
   const to = rank.rank + 1;
+  // idioma con banco de ítems: la prueba de ascenso es la misma prueba de nivel exigente (plan 6.1)
+  if (hasExam(content, rank.nextLevel.id)) {
+    const nextRank = rank.nextRank;
+    const level = rank.nextLevel;
+    return (
+      <ExamFlow
+        lang={lang}
+        content={content}
+        level={level.id}
+        mode="test"
+        heading={`Prueba de ascenso: Sello de ${nextRank.es}`}
+        reward={`Si apruebas, asciendes al Sello de ${nextRank.es}.`}
+        onDone={async (score, summary) => {
+          await recordSimulacro(lang.id, level.id, score.total);
+          await completePractice(lang.id, summary, 'test');
+          const from = rank.index;
+          const ascended = score.passed && (await ascend(lang.id, to, undefined, from));
+          if (ascended) await announceAchievements();
+          if (ascended || score.passed) {
+            return {
+              title: `Sello de ${nextRank.es}`,
+              subtitle: `Aprobaste la prueba de ${level.name} con ${Math.round(score.total * 100)} %.`,
+              primary: { label: 'Ver mi rango', onClick: () => navigate('/perfil', { replace: true }) },
+              secondary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+            };
+          }
+          return {
+            title: 'Todavía no',
+            subtitle: `Sacaste ${Math.round(score.total * 100)} %. Hace falta 80 % en total y 65 % en cada parte. Repasa lo que fallaste: podrás repetirla en 24 horas, con otras preguntas.`,
+            primary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+            secondary: { label: 'Ver mi rango', onClick: () => navigate('/perfil', { replace: true }) },
+          };
+        }}
+      />
+    );
+  }
+  if (!items) return <ScreenSkeleton />;
 
   if (!started) {
     return (

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { examBankSchema } from '../exams';
 import { guideFrontmatterSchema, termSchema, unitSchema } from '../schema';
 import type { Guide, LanguageContent } from '../types';
 import { idFromPath, parseFrontmatter } from './frontmatter';
@@ -11,6 +12,8 @@ export interface ContentSources {
   grammar: Loader<string>;
   legacy?: () => Promise<unknown>;
   legacyLessons?: () => Promise<unknown>;
+  /** banco de las pruebas de nivel (un archivo por nivel) */
+  exams?: Loader<unknown>;
 }
 
 const byPath = <T>(loader: Loader<T>) =>
@@ -22,12 +25,13 @@ const byPath = <T>(loader: Loader<T>) =>
 
 /** carga perezosa + validación del contenido de un paquete de idioma */
 export async function buildContent(sources: ContentSources): Promise<LanguageContent> {
-  const [units, vocab, grammar, legacy, legacyLessons] = await Promise.all([
+  const [units, vocab, grammar, legacy, legacyLessons, exams] = await Promise.all([
     byPath(sources.units),
     byPath(sources.vocab),
     byPath(sources.grammar),
     sources.legacy?.() ?? Promise.resolve(undefined),
     sources.legacyLessons?.() ?? Promise.resolve(undefined),
+    sources.exams ? byPath(sources.exams) : Promise.resolve([]),
   ]);
 
   const guides: Guide[] = grammar.map(([path, raw]) => {
@@ -43,5 +47,15 @@ export async function buildContent(sources: ContentSources): Promise<LanguageCon
     guides,
     legacy: legacy ? z.record(z.string(), z.string()).parse(legacy) : undefined,
     legacyLessons: legacyLessons ? z.record(z.string(), z.string()).parse(legacyLessons) : undefined,
+    ...(exams.length
+      ? {
+          exams: Object.fromEntries(
+            exams.map(([, raw]) => {
+              const bank = examBankSchema.parse(raw);
+              return [bank.level, bank];
+            }),
+          ),
+        }
+      : {}),
   };
 }

@@ -1,0 +1,2549 @@
+{
+ "level": "B1",
+ "items": [
+  {
+   "id": "en-x-b1-gram-9d18d196",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "When I got to the station, the train _____.",
+    "targetPrompt": true,
+    "reveal": "When I got to the station, the train had already left.",
+    "options": [
+     "had already left",
+     "already leaves",
+     "has already left",
+     "is already leaving"
+    ],
+    "answer": 0
+   },
+   "guide": "pasado-perfecto",
+   "tr": "Cuando llegué a la estación, el tren ya se había ido."
+  },
+  {
+   "id": "en-x-b1-gram-93eee726",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "She was tired because she _____ all day.",
+    "targetPrompt": true,
+    "reveal": "She was tired because she had been working all day.",
+    "options": [
+     "had been working",
+     "has been working",
+     "had worked since",
+     "was worked"
+    ],
+    "answer": 0
+   },
+   "guide": "pasado-perfecto",
+   "tr": "Estaba cansada porque había estado trabajando todo el día."
+  },
+  {
+   "id": "en-x-b1-gram-42d91c12",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I _____ English for six years, and I still make mistakes.",
+    "targetPrompt": true,
+    "reveal": "I have been studying English for six years, and I still make mistakes.",
+    "options": [
+     "have been studying",
+     "am studying",
+     "study",
+     "was studying"
+    ],
+    "answer": 0
+   },
+   "guide": "perfecto-continuo",
+   "tr": "Llevo seis años estudiando inglés y todavía cometo errores."
+  },
+  {
+   "id": "en-x-b1-gram-3c957b1a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "We've lived in this house _____ we got married.",
+    "targetPrompt": true,
+    "reveal": "We've lived in this house since we got married.",
+    "options": [
+     "since",
+     "for",
+     "from",
+     "during"
+    ],
+    "answer": 0
+   },
+   "guide": "perfecto-for-since",
+   "tr": "Vivimos en esta casa desde que nos casamos."
+  },
+  {
+   "id": "en-x-b1-gram-0ceeb552",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "If I _____ more money, I would travel around the world.",
+    "targetPrompt": true,
+    "reveal": "If I had more money, I would travel around the world.",
+    "options": [
+     "had",
+     "have",
+     "would have",
+     "will have"
+    ],
+    "answer": 0
+   },
+   "guide": "segundo-condicional",
+   "tr": "Si tuviera más dinero, viajaría por el mundo."
+  },
+  {
+   "id": "en-x-b1-gram-5bb59714",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "If I were you, I _____ that job.",
+    "targetPrompt": true,
+    "reveal": "If I were you, I would take that job.",
+    "options": [
+     "would take",
+     "will take",
+     "take",
+     "would took"
+    ],
+    "answer": 0
+   },
+   "guide": "segundo-condicional",
+   "tr": "Yo que tú, aceptaría ese trabajo."
+  },
+  {
+   "id": "en-x-b1-gram-107cd97e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "If she had studied harder, she _____ the exam.",
+    "targetPrompt": true,
+    "reveal": "If she had studied harder, she would have passed the exam.",
+    "options": [
+     "would have passed",
+     "would pass",
+     "had passed",
+     "will have passed"
+    ],
+    "answer": 0
+   },
+   "guide": "tercer-condicional",
+   "tr": "Si hubiera estudiado más, habría aprobado el examen."
+  },
+  {
+   "id": "en-x-b1-gram-3cae6c8e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "If we _____ earlier, we wouldn't have missed the flight.",
+    "targetPrompt": true,
+    "reveal": "If we had left earlier, we wouldn't have missed the flight.",
+    "options": [
+     "had left",
+     "left",
+     "would leave",
+     "have left"
+    ],
+    "answer": 0
+   },
+   "guide": "tercer-condicional",
+   "tr": "Si hubiéramos salido antes, no habríamos perdido el vuelo."
+  },
+  {
+   "id": "en-x-b1-gram-8cee6a51",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "This bridge _____ in 1890.",
+    "targetPrompt": true,
+    "reveal": "This bridge was built in 1890.",
+    "options": [
+     "was built",
+     "built",
+     "has built",
+     "was build"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-simple",
+   "tr": "Este puente se construyó en 1890."
+  },
+  {
+   "id": "en-x-b1-gram-92f02830",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "English _____ in many countries.",
+    "targetPrompt": true,
+    "reveal": "English is spoken in many countries.",
+    "options": [
+     "is spoken",
+     "speaks",
+     "is speaking",
+     "spoken"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-simple",
+   "tr": "El inglés se habla en muchos países."
+  },
+  {
+   "id": "en-x-b1-gram-a4a2de8b",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The work must _____ by Friday.",
+    "targetPrompt": true,
+    "reveal": "The work must be finished by Friday.",
+    "options": [
+     "be finished",
+     "finish",
+     "finished",
+     "be finishing"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-modales",
+   "tr": "El trabajo tiene que estar terminado el viernes."
+  },
+  {
+   "id": "en-x-b1-gram-a9da198e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "She asked me where I _____.",
+    "targetPrompt": true,
+    "reveal": "She asked me where I lived.",
+    "options": [
+     "lived",
+     "do live",
+     "did I live",
+     "live I"
+    ],
+    "answer": 0
+   },
+   "guide": "estilo-indirecto-preguntas",
+   "tr": "Me preguntó dónde vivía."
+  },
+  {
+   "id": "en-x-b1-gram-a940225a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "He told me that he _____ tired.",
+    "targetPrompt": true,
+    "reveal": "He told me that he was tired.",
+    "options": [
+     "was",
+     "is being",
+     "has",
+     "were"
+    ],
+    "answer": 0
+   },
+   "guide": "estilo-indirecto",
+   "tr": "Me dijo que estaba cansado."
+  },
+  {
+   "id": "en-x-b1-gram-3b50026d",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "She said she _____ call me the next day.",
+    "targetPrompt": true,
+    "reveal": "She said she would call me the next day.",
+    "options": [
+     "would",
+     "will to",
+     "can to",
+     "shall to"
+    ],
+    "answer": 0
+   },
+   "guide": "estilo-indirecto",
+   "tr": "Dijo que me llamaría al día siguiente."
+  },
+  {
+   "id": "en-x-b1-gram-69940f77",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The woman _____ lives next door is a doctor.",
+    "targetPrompt": true,
+    "reveal": "The woman who lives next door is a doctor.",
+    "options": [
+     "who",
+     "which",
+     "whose",
+     "what"
+    ],
+    "answer": 0
+   },
+   "guide": "relativos",
+   "tr": "La mujer que vive al lado es médica."
+  },
+  {
+   "id": "en-x-b1-gram-231d43e6",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "That's the restaurant _____ we had our first date.",
+    "targetPrompt": true,
+    "reveal": "That's the restaurant where we had our first date.",
+    "options": [
+     "where",
+     "which",
+     "who",
+     "when it"
+    ],
+    "answer": 0
+   },
+   "guide": "relativos",
+   "tr": "Ese es el restaurante donde tuvimos nuestra primera cita."
+  },
+  {
+   "id": "en-x-b1-gram-cbc2277c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I have a friend _____ brother plays for the national team.",
+    "targetPrompt": true,
+    "reveal": "I have a friend whose brother plays for the national team.",
+    "options": [
+     "whose",
+     "who",
+     "who's",
+     "that his"
+    ],
+    "answer": 0
+   },
+   "guide": "relativos",
+   "tr": "Tengo un amigo cuyo hermano juega en la selección."
+  },
+  {
+   "id": "en-x-b1-gram-e73dd3b9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "You're coming to the party, _____?",
+    "targetPrompt": true,
+    "reveal": "You're coming to the party, aren't you?",
+    "options": [
+     "aren't you",
+     "don't you",
+     "isn't it",
+     "are you"
+    ],
+    "answer": 0
+   },
+   "guide": "question-tags",
+   "tr": "Vas a venir a la fiesta, ¿cierto?"
+  },
+  {
+   "id": "en-x-b1-gram-56118c27",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "She can't swim, _____?",
+    "targetPrompt": true,
+    "reveal": "She can't swim, can she?",
+    "options": [
+     "can she",
+     "can't she",
+     "does she",
+     "doesn't she"
+    ],
+    "answer": 0
+   },
+   "guide": "question-tags",
+   "tr": "Ella no sabe nadar, ¿verdad?"
+  },
+  {
+   "id": "en-x-b1-gram-be6bff48",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "My parents _____ me go out on school nights.",
+    "targetPrompt": true,
+    "reveal": "My parents didn't let me go out on school nights.",
+    "options": [
+     "didn't let",
+     "didn't allow",
+     "didn't make to",
+     "didn't permit"
+    ],
+    "answer": 0
+   },
+   "guide": "make-let",
+   "tr": "Mis papás no me dejaban salir las noches de colegio."
+  },
+  {
+   "id": "en-x-b1-gram-47f8dafe",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The teacher made us _____ the work again.",
+    "targetPrompt": true,
+    "reveal": "The teacher made us do the work again.",
+    "options": [
+     "do",
+     "to do",
+     "doing",
+     "did"
+    ],
+    "answer": 0
+   },
+   "guide": "make-let",
+   "tr": "La profesora nos hizo repetir el trabajo."
+  },
+  {
+   "id": "en-x-b1-gram-d4a1740c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "He isn't old _____ to drive.",
+    "targetPrompt": true,
+    "reveal": "He isn't old enough to drive.",
+    "options": [
+     "enough",
+     "too",
+     "very",
+     "so"
+    ],
+    "answer": 0
+   },
+   "guide": "too-enough",
+   "tr": "No tiene edad suficiente para manejar."
+  },
+  {
+   "id": "en-x-b1-gram-e5d463b7",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "This soup is _____ hot to eat.",
+    "targetPrompt": true,
+    "reveal": "This soup is too hot to eat.",
+    "options": [
+     "too",
+     "enough",
+     "very much",
+     "so much"
+    ],
+    "answer": 0
+   },
+   "guide": "too-enough",
+   "tr": "Esta sopa está demasiado caliente para comérsela."
+  },
+  {
+   "id": "en-x-b1-gram-e80441bd",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "She _____ be at home. The lights are on.",
+    "targetPrompt": true,
+    "reveal": "She must be at home. The lights are on.",
+    "options": [
+     "must",
+     "can't",
+     "has",
+     "ought"
+    ],
+    "answer": 0
+   },
+   "guide": "deduccion",
+   "tr": "Debe de estar en casa. Las luces están prendidas."
+  },
+  {
+   "id": "en-x-b1-gram-d2d2e6b2",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "That _____ be Tom. He's in Brazil this week.",
+    "targetPrompt": true,
+    "reveal": "That can't be Tom. He's in Brazil this week.",
+    "options": [
+     "can't",
+     "mustn't",
+     "isn't able",
+     "doesn't"
+    ],
+    "answer": 0
+   },
+   "guide": "deduccion",
+   "tr": "Ese no puede ser Tom. Está en Brasil esta semana."
+  },
+  {
+   "id": "en-x-b1-gram-9167b2db",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I _____ studied more. The exam was really hard.",
+    "targetPrompt": true,
+    "reveal": "I should have studied more. The exam was really hard.",
+    "options": [
+     "should have",
+     "should",
+     "must",
+     "should had"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-pasado",
+   "tr": "Debí haber estudiado más. El examen fue muy difícil."
+  },
+  {
+   "id": "en-x-b1-gram-c552f2c4",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "You _____ have told me! I would have helped you.",
+    "targetPrompt": true,
+    "reveal": "You could have told me! I would have helped you.",
+    "options": [
+     "could",
+     "can",
+     "must to",
+     "should to"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-pasado",
+   "tr": "¡Me podrías haber dicho! Te habría ayudado."
+  },
+  {
+   "id": "en-x-b1-gram-e9f0c6e5",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ I use your phone for a minute?",
+    "targetPrompt": true,
+    "reveal": "May I use your phone for a minute?",
+    "options": [
+     "May",
+     "Must",
+     "Need",
+     "Will"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-permiso",
+   "tr": "¿Puedo usar tu teléfono un minuto?"
+  },
+  {
+   "id": "en-x-b1-gram-fd746da1",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "This time tomorrow I _____ on a beach in Cartagena.",
+    "targetPrompt": true,
+    "reveal": "This time tomorrow I will be lying on a beach in Cartagena.",
+    "options": [
+     "will be lying",
+     "will lying",
+     "am lying",
+     "lie"
+    ],
+    "answer": 0
+   },
+   "guide": "futuro-continuo",
+   "tr": "Mañana a esta hora estaré tumbado en una playa de Cartagena."
+  },
+  {
+   "id": "en-x-b1-gram-91a54781",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I think it _____ rain tomorrow. The sky is very grey.",
+    "targetPrompt": true,
+    "reveal": "I think it is likely to rain tomorrow. The sky is very grey.",
+    "options": [
+     "is likely to",
+     "is likely",
+     "likely will to",
+     "is like to"
+    ],
+    "answer": 0
+   },
+   "guide": "predicciones",
+   "tr": "Creo que es probable que llueva mañana. El cielo está muy gris."
+  },
+  {
+   "id": "en-x-b1-gram-2c39cd41",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "When I was a child, my grandmother _____ tell us stories every night.",
+    "targetPrompt": true,
+    "reveal": "When I was a child, my grandmother would tell us stories every night.",
+    "options": [
+     "would",
+     "used",
+     "was",
+     "had"
+    ],
+    "answer": 0
+   },
+   "guide": "would-habitos",
+   "tr": "Cuando yo era niño, mi abuela nos contaba cuentos todas las noches."
+  },
+  {
+   "id": "en-x-b1-gram-4ac99a66",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I'm not used to _____ up so early.",
+    "targetPrompt": true,
+    "reveal": "I'm not used to getting up so early.",
+    "options": [
+     "getting",
+     "get",
+     "got",
+     "have got"
+    ],
+    "answer": 0
+   },
+   "guide": "be-used-to",
+   "tr": "No estoy acostumbrado a levantarme tan temprano."
+  },
+  {
+   "id": "en-x-b1-gram-f218fd6a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I was walking home when I _____ an old friend.",
+    "targetPrompt": true,
+    "reveal": "I was walking home when I met an old friend.",
+    "options": [
+     "met",
+     "was meeting",
+     "had meet",
+     "have met"
+    ],
+    "answer": 0
+   },
+   "guide": "tiempos-narrativos",
+   "tr": "Iba caminando a casa cuando me encontré con un viejo amigo."
+  },
+  {
+   "id": "en-x-b1-gram-39434579",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ is not always easy.",
+    "targetPrompt": true,
+    "reveal": "Life is not always easy.",
+    "options": [
+     "Life",
+     "The life",
+     "A life",
+     "The lives"
+    ],
+    "answer": 0
+   },
+   "guide": "articulos-the",
+   "tr": "La vida no siempre es fácil."
+  },
+  {
+   "id": "en-x-b1-gram-870482b9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I didn't go out _____ the rain.",
+    "targetPrompt": true,
+    "reveal": "I didn't go out because of the rain.",
+    "options": [
+     "because of",
+     "because",
+     "although",
+     "so"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-razon",
+   "tr": "No salí por la lluvia."
+  },
+  {
+   "id": "en-x-b1-gram-5566c2d9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I stayed at home _____ I was sick.",
+    "targetPrompt": true,
+    "reveal": "I stayed at home because I was sick.",
+    "options": [
+     "because",
+     "because of",
+     "so",
+     "despite"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-razon",
+   "tr": "Me quedé en casa porque estaba enfermo."
+  },
+  {
+   "id": "en-x-b1-gram-b80b213f",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ of my friends came to the party. Everybody was busy.",
+    "targetPrompt": true,
+    "reveal": "None of my friends came to the party. Everybody was busy.",
+    "options": [
+     "None",
+     "No",
+     "Nothing",
+     "Nobody"
+    ],
+    "answer": 0
+   },
+   "guide": "cuantificadores-2",
+   "tr": "Ninguno de mis amigos vino a la fiesta. Todos estaban ocupados."
+  },
+  {
+   "id": "en-x-b1-gram-ec7a3f3d",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "There were _____ people at the concert that we couldn't move.",
+    "targetPrompt": true,
+    "reveal": "There were so many people at the concert that we couldn't move.",
+    "options": [
+     "so many",
+     "such",
+     "so much",
+     "too much"
+    ],
+    "answer": 0
+   },
+   "guide": "too-enough",
+   "tr": "Había tanta gente en el concierto que no nos podíamos mover."
+  },
+  {
+   "id": "en-x-b1-gram-ae8ba079",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "By the time we arrived, the film _____.",
+    "targetPrompt": true,
+    "reveal": "By the time we arrived, the film had started.",
+    "options": [
+     "had started",
+     "has started",
+     "is started",
+     "was start"
+    ],
+    "answer": 0
+   },
+   "guide": "pasado-perfecto",
+   "tr": "Para cuando llegamos, la película ya había empezado."
+  },
+  {
+   "id": "en-x-b1-gram-0ff4c7cc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The new hospital _____ next year.",
+    "targetPrompt": true,
+    "reveal": "The new hospital will be opened next year.",
+    "options": [
+     "will be opened",
+     "will open it",
+     "is opening it",
+     "will be open it"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-modales",
+   "tr": "El nuevo hospital se inaugurará el año que viene."
+  },
+  {
+   "id": "en-x-b1-gram-2ace9cd9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "He asked me if I _____ help him.",
+    "targetPrompt": true,
+    "reveal": "He asked me if I could help him.",
+    "options": [
+     "could",
+     "can to",
+     "would to",
+     "did"
+    ],
+    "answer": 0
+   },
+   "guide": "estilo-indirecto-preguntas",
+   "tr": "Me preguntó si podía ayudarlo."
+  },
+  {
+   "id": "en-x-b1-gram-74289554",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I wish I _____ speak French.",
+    "targetPrompt": true,
+    "reveal": "I wish I could speak French.",
+    "options": [
+     "could",
+     "can",
+     "would can",
+     "will"
+    ],
+    "answer": 0
+   },
+   "guide": "segundo-condicional",
+   "tr": "Ojalá supiera hablar francés."
+  },
+  {
+   "id": "en-x-b1-huec-3ec88607",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "I've been waiting ___ two hours!",
+    "answers": [
+     "for"
+    ],
+    "solution": "I've been waiting for two hours!"
+   },
+   "guide": "perfecto-for-since",
+   "tr": "¡Llevo dos horas esperando!"
+  },
+  {
+   "id": "en-x-b1-huec-5b6bb12d",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "If I ___ you, I'd call her.",
+    "answers": [
+     "were",
+     "was"
+    ],
+    "solution": "If I were you, I'd call her."
+   },
+   "guide": "segundo-condicional",
+   "tr": "Yo que tú, la llamaría."
+  },
+  {
+   "id": "en-x-b1-huec-d9bff37f",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "The thief ___ arrested last night.",
+    "answers": [
+     "was"
+    ],
+    "solution": "The thief was arrested last night."
+   },
+   "guide": "pasiva-simple",
+   "tr": "El ladrón fue arrestado anoche."
+  },
+  {
+   "id": "en-x-b1-huec-3c9eb25b",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "The man ___ car was stolen called the police.",
+    "answers": [
+     "whose"
+    ],
+    "solution": "The man whose car was stolen called the police."
+   },
+   "guide": "relativos",
+   "tr": "El hombre al que le robaron el carro llamó a la policía."
+  },
+  {
+   "id": "en-x-b1-huec-eed3f901",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "She told me she ___ been to Paris before.",
+    "answers": [
+     "had"
+    ],
+    "solution": "She told me she had been to Paris before."
+   },
+   "guide": "estilo-indirecto",
+   "tr": "Me dijo que había estado en París antes."
+  },
+  {
+   "id": "en-x-b1-huec-e61b0edc",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "It's a nice day, ___ it?",
+    "answers": [
+     "isn't"
+    ],
+    "solution": "It's a nice day, isn't it?"
+   },
+   "guide": "question-tags",
+   "tr": "Hace un día bonito, ¿no?"
+  },
+  {
+   "id": "en-x-b1-huec-1dc6d21e",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "My boss made ___ work on Saturday.",
+    "answers": [
+     "me",
+     "us",
+     "him",
+     "her",
+     "them"
+    ],
+    "solution": "My boss made me work on Saturday."
+   },
+   "guide": "make-let",
+   "tr": "Mi jefe me hizo trabajar el sábado."
+  },
+  {
+   "id": "en-x-b1-huec-b2ab4ef1",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "The water isn't warm ___ to swim.",
+    "answers": [
+     "enough"
+    ],
+    "solution": "The water isn't warm enough to swim."
+   },
+   "guide": "too-enough",
+   "tr": "El agua no está suficientemente caliente para nadar."
+  },
+  {
+   "id": "en-x-b1-huec-c67d310d",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "He ___ have left already. His coat isn't here.",
+    "answers": [
+     "must"
+    ],
+    "solution": "He must have left already. His coat isn't here."
+   },
+   "guide": "deduccion",
+   "tr": "Debe de haberse ido ya. Su abrigo no está."
+  },
+  {
+   "id": "en-x-b1-huec-125b1771",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "You ___ have bought me a present! It wasn't necessary.",
+    "answers": [
+     "shouldn't",
+     "needn't"
+    ],
+    "solution": "You shouldn't have bought me a present! It wasn't necessary."
+   },
+   "guide": "modales-pasado",
+   "tr": "¡No tenías que comprarme un regalo! No era necesario."
+  },
+  {
+   "id": "en-x-b1-huec-d36e8749",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "I ___ never seen snow before I went to Canada.",
+    "answers": [
+     "had"
+    ],
+    "solution": "I had never seen snow before I went to Canada."
+   },
+   "guide": "pasado-perfecto",
+   "tr": "Nunca había visto nieve antes de ir a Canadá."
+  },
+  {
+   "id": "en-x-b1-huec-986809c0",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "When I lived in Lima, I ___ to walk by the sea every evening.",
+    "answers": [
+     "used"
+    ],
+    "solution": "When I lived in Lima, I used to walk by the sea every evening."
+   },
+   "guide": "would-habitos",
+   "tr": "Cuando vivía en Lima, caminaba junto al mar todas las tardes."
+  },
+  {
+   "id": "en-x-b1-huec-064ca0ce",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "I'm not used ___ working at night.",
+    "answers": [
+     "to"
+    ],
+    "solution": "I'm not used to working at night."
+   },
+   "guide": "be-used-to",
+   "tr": "No estoy acostumbrado a trabajar de noche."
+  },
+  {
+   "id": "en-x-b1-huec-0678467e",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "We stayed inside ___ of the storm.",
+    "answers": [
+     "because"
+    ],
+    "solution": "We stayed inside because of the storm."
+   },
+   "guide": "conectores-razon",
+   "tr": "Nos quedamos adentro por la tormenta."
+  },
+  {
+   "id": "en-x-b1-huec-88554ce0",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "If it hadn't rained, we ___ have gone to the beach.",
+    "answers": [
+     "would",
+     "could",
+     "might"
+    ],
+    "solution": "If it hadn't rained, we would have gone to the beach."
+   },
+   "guide": "tercer-condicional",
+   "tr": "Si no hubiera llovido, habríamos ido a la playa."
+  },
+  {
+   "id": "en-x-b1-huec-a2a5d2c0",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "She asked me ___ I wanted some coffee.",
+    "answers": [
+     "if",
+     "whether"
+    ],
+    "solution": "She asked me if I wanted some coffee."
+   },
+   "guide": "estilo-indirecto-preguntas",
+   "tr": "Me preguntó si quería café."
+  },
+  {
+   "id": "en-x-b1-huec-bd2d119e",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Both of my brothers ___ married.",
+    "answers": [
+     "are"
+    ],
+    "solution": "Both of my brothers are married."
+   },
+   "guide": "cuantificadores-2",
+   "tr": "Mis dos hermanos están casados."
+  },
+  {
+   "id": "en-x-b1-huec-b4405b37",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "This time next week I'll ___ flying to London.",
+    "answers": [
+     "be"
+    ],
+    "solution": "This time next week I'll be flying to London."
+   },
+   "guide": "futuro-continuo",
+   "tr": "La semana que viene a esta hora estaré volando a Londres."
+  },
+  {
+   "id": "en-x-b1-huec-0a930fba",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "The car needs ___ be repaired.",
+    "answers": [
+     "to"
+    ],
+    "solution": "The car needs to be repaired."
+   },
+   "guide": "pasiva-modales",
+   "tr": "Hay que reparar el carro."
+  },
+  {
+   "id": "en-x-b1-voca-a3356c8e",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I'm _____ working in a bank, but I want to change jobs.",
+    "targetPrompt": true,
+    "reveal": "I'm currently working in a bank, but I want to change jobs.",
+    "options": [
+     "currently",
+     "actually",
+     "eventually",
+     "lately"
+    ],
+    "answer": 0
+   },
+   "tr": "Ahora mismo trabajo en un banco, pero quiero cambiar de trabajo."
+  },
+  {
+   "id": "en-x-b1-voca-b974cba8",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "He _____ the meeting because he was sick.",
+    "targetPrompt": true,
+    "reveal": "He missed the meeting because he was sick.",
+    "options": [
+     "missed",
+     "lost",
+     "failed",
+     "left out"
+    ],
+    "answer": 0
+   },
+   "tr": "Faltó a la reunión porque estaba enfermo."
+  },
+  {
+   "id": "en-x-b1-voca-8441430f",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Can you _____ me to buy milk on the way home?",
+    "targetPrompt": true,
+    "reveal": "Can you remind me to buy milk on the way home?",
+    "options": [
+     "remind",
+     "remember",
+     "recall",
+     "memorize"
+    ],
+    "answer": 0
+   },
+   "tr": "¿Me recuerdas comprar leche camino a casa?"
+  },
+  {
+   "id": "en-x-b1-voca-03c37271",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The new law will _____ thousands of families.",
+    "targetPrompt": true,
+    "reveal": "The new law will affect thousands of families.",
+    "options": [
+     "affect",
+     "effect",
+     "infect",
+     "defect"
+    ],
+    "answer": 0
+   },
+   "tr": "La nueva ley afectará a miles de familias."
+  },
+  {
+   "id": "en-x-b1-voca-d11dd7ba",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "My sister is very _____: she never spends money on things she doesn't need.",
+    "targetPrompt": true,
+    "reveal": "My sister is very sensible: she never spends money on things she doesn't need.",
+    "options": [
+     "sensible",
+     "sensitive",
+     "nervous",
+     "funny"
+    ],
+    "answer": 0
+   },
+   "tr": "Mi hermana es muy sensata: nunca gasta dinero en cosas que no necesita."
+  },
+  {
+   "id": "en-x-b1-voca-edd19bdd",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I'm really _____ to see you again after so many years!",
+    "targetPrompt": true,
+    "reveal": "I'm really glad to see you again after so many years!",
+    "options": [
+     "glad",
+     "bored",
+     "boring",
+     "interesting"
+    ],
+    "answer": 0
+   },
+   "tr": "¡Me alegra mucho verte después de tantos años!"
+  },
+  {
+   "id": "en-x-b1-voca-efcc03b4",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "They _____ a lot of money on clothes.",
+    "targetPrompt": true,
+    "reveal": "They spend a lot of money on clothes.",
+    "options": [
+     "spend",
+     "pass",
+     "waste on",
+     "expend"
+    ],
+    "answer": 0
+   },
+   "tr": "Gastan mucho dinero en ropa."
+  },
+  {
+   "id": "en-x-b1-voca-35b4058a",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Please _____ attention to the instructions.",
+    "targetPrompt": true,
+    "reveal": "Please pay attention to the instructions.",
+    "options": [
+     "pay",
+     "give",
+     "make",
+     "put"
+    ],
+    "answer": 0
+   },
+   "tr": "Por favor presten atención a las instrucciones."
+  },
+  {
+   "id": "en-x-b1-voca-66b9d5a6",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The company has to _____ costs this year.",
+    "targetPrompt": true,
+    "reveal": "The company has to cut costs this year.",
+    "options": [
+     "cut",
+     "short",
+     "low",
+     "break"
+    ],
+    "answer": 0
+   },
+   "tr": "La empresa tiene que recortar costos este año."
+  },
+  {
+   "id": "en-x-b1-voca-ef67ac8c",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I couldn't _____ the noise any longer, so I moved.",
+    "targetPrompt": true,
+    "reveal": "I couldn't stand the noise any longer, so I moved.",
+    "options": [
+     "stand",
+     "support",
+     "carry",
+     "hold on"
+    ],
+    "answer": 0
+   },
+   "tr": "No aguantaba más el ruido, así que me mudé."
+  },
+  {
+   "id": "en-x-b1-voca-65c7cc72",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "We need to _____ a solution before Monday.",
+    "targetPrompt": true,
+    "reveal": "We need to come up with a solution before Monday.",
+    "options": [
+     "come up with",
+     "come across",
+     "come out",
+     "come over"
+    ],
+    "answer": 0
+   },
+   "tr": "Tenemos que encontrar una solución antes del lunes."
+  },
+  {
+   "id": "en-x-b1-voca-6b3f70ec",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "They _____ off the match until next week because of the rain.",
+    "targetPrompt": true,
+    "reveal": "They put off the match until next week because of the rain.",
+    "options": [
+     "put",
+     "took",
+     "gave",
+     "turned"
+    ],
+    "answer": 0
+   },
+   "tr": "Aplazaron el partido hasta la próxima semana por la lluvia."
+  },
+  {
+   "id": "en-x-b1-trad-2cd1ec7d",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "En realidad, no me gusta mucho el fútbol.",
+    "options": [
+     "Actually, I don't really like football.",
+     "Currently, I don't really like football.",
+     "In reality, I'm not liking football much.",
+     "Actually, I don't like very much football."
+    ],
+    "answer": 0
+   },
+   "tr": "Actually, I don't really like football."
+  },
+  {
+   "id": "en-x-b1-trad-4c79ef12",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Mi hermana asiste a la universidad.",
+    "options": [
+     "My sister attends the university.",
+     "My sister assists the university.",
+     "My sister assists to the university.",
+     "My sister attends to the university."
+    ],
+    "answer": 0
+   },
+   "tr": "My sister attends the university."
+  },
+  {
+   "id": "en-x-b1-trad-c4e7c673",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Discutimos por dinero.",
+    "options": [
+     "We argued about money.",
+     "We discussed about money.",
+     "We argued for money.",
+     "We discussed for money."
+    ],
+    "answer": 0
+   },
+   "tr": "We argued about money."
+  },
+  {
+   "id": "en-x-b1-trad-2d57a0db",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Él es muy simpático.",
+    "options": [
+     "He's very nice.",
+     "He's very sympathetic.",
+     "He's very nice person.",
+     "He's very sympathy."
+    ],
+    "answer": 0
+   },
+   "tr": "He's very nice."
+  },
+  {
+   "id": "en-x-b1-trad-2b01ea07",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Se me olvidó la contraseña.",
+    "options": [
+     "I forgot my password.",
+     "It forgot me the password.",
+     "I forgot me the password.",
+     "I was forgotten the password."
+    ],
+    "answer": 0
+   },
+   "tr": "I forgot my password."
+  },
+  {
+   "id": "en-x-b1-trad-d43a7b18",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Llegué a casa a las diez.",
+    "options": [
+     "I got home at ten.",
+     "I arrived to home at ten.",
+     "I got to home at ten.",
+     "I arrived at home to ten."
+    ],
+    "answer": 0
+   },
+   "tr": "I got home at ten."
+  },
+  {
+   "id": "en-x-b1-trad-01dd37a8",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Hace tres años que no la veo.",
+    "options": [
+     "I haven't seen her for three years.",
+     "I don't see her since three years.",
+     "It's three years that I don't see her.",
+     "I haven't seen her since three years."
+    ],
+    "answer": 0
+   },
+   "tr": "I haven't seen her for three years."
+  },
+  {
+   "id": "en-x-b1-trad-a330471c",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Mi jefe me hizo trabajar el domingo.",
+    "options": [
+     "My boss made me work on Sunday.",
+     "My boss made me to work on Sunday.",
+     "My boss did me work on Sunday.",
+     "My boss let me to work on Sunday."
+    ],
+    "answer": 0
+   },
+   "tr": "My boss made me work on Sunday."
+  },
+  {
+   "id": "en-x-b1-trad-e30e4e1d",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Prefiero quedarme en casa.",
+    "options": [
+     "I'd rather stay at home.",
+     "I prefer stay at home.",
+     "I'd rather to stay at home.",
+     "I prefer that I stay at home."
+    ],
+    "answer": 0
+   },
+   "tr": "I'd rather stay at home."
+  },
+  {
+   "id": "en-x-b1-trad-ca690f7a",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Llevo dos semanas con este resfriado.",
+    "options": [
+     "I've had this cold for two weeks.",
+     "I have this cold since two weeks.",
+     "I'm having this cold for two weeks.",
+     "I had this cold since two weeks."
+    ],
+    "answer": 0
+   },
+   "tr": "I've had this cold for two weeks."
+  },
+  {
+   "id": "en-x-b1-trad-6641b766",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Es la mejor película que he visto.",
+    "options": [
+     "It's the best film I've ever seen.",
+     "It's the best film I ever saw it.",
+     "It's the better film I've seen.",
+     "Is the best film that I have seen ever."
+    ],
+    "answer": 0
+   },
+   "tr": "It's the best film I've ever seen."
+  },
+  {
+   "id": "en-x-b1-trad-d7633da6",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "No sé qué hacer.",
+    "options": [
+     "I don't know what to do.",
+     "I don't know what do.",
+     "I don't know what doing.",
+     "I don't know what I to do."
+    ],
+    "answer": 0
+   },
+   "tr": "I don't know what to do."
+  },
+  {
+   "id": "en-x-b1-erro-6c7c831d",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "I didn't used to like vegetables.",
+    "answers": [
+     "I didn't use to like vegetables.",
+     "didn't use"
+    ],
+    "solution": "I didn't use to like vegetables."
+   },
+   "guide": "would-habitos",
+   "tr": "Antes no me gustaban las verduras."
+  },
+  {
+   "id": "en-x-b1-erro-3ac5c646",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "She asked me where did I live.",
+    "answers": [
+     "She asked me where I lived.",
+     "I lived"
+    ],
+    "solution": "She asked me where I lived."
+   },
+   "guide": "estilo-indirecto-preguntas",
+   "tr": "Me preguntó dónde vivía."
+  },
+  {
+   "id": "en-x-b1-erro-eb565aef",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "If I would have more time, I would learn to play the piano.",
+    "answers": [
+     "If I had more time, I would learn to play the piano.",
+     "had"
+    ],
+    "solution": "If I had more time, I would learn to play the piano."
+   },
+   "guide": "segundo-condicional",
+   "tr": "Si tuviera más tiempo, aprendería a tocar el piano."
+  },
+  {
+   "id": "en-x-b1-erro-4d352b5a",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "I've lived here since ten years.",
+    "answers": [
+     "I've lived here for ten years.",
+     "for"
+    ],
+    "solution": "I've lived here for ten years."
+   },
+   "guide": "perfecto-for-since",
+   "tr": "Vivo aquí desde hace diez años."
+  },
+  {
+   "id": "en-x-b1-erro-f18b6341",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "The man which helped me was very kind.",
+    "answers": [
+     "The man who helped me was very kind.",
+     "The man that helped me was very kind.",
+     "who",
+     "that"
+    ],
+    "solution": "The man who helped me was very kind."
+   },
+   "guide": "relativos",
+   "tr": "El hombre que me ayudó fue muy amable."
+  },
+  {
+   "id": "en-x-b1-erro-98b909f6",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "The letter was send last week.",
+    "answers": [
+     "The letter was sent last week.",
+     "was sent"
+    ],
+    "solution": "The letter was sent last week."
+   },
+   "guide": "pasiva-simple",
+   "tr": "La carta se envió la semana pasada."
+  },
+  {
+   "id": "en-x-b1-erro-5b4f899f",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "My parents didn't let me to go out late.",
+    "answers": [
+     "My parents didn't let me go out late.",
+     "go"
+    ],
+    "solution": "My parents didn't let me go out late."
+   },
+   "guide": "make-let",
+   "tr": "Mis papás no me dejaban salir tarde."
+  },
+  {
+   "id": "en-x-b1-erro-139f8f16",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "I'm not used to get up early.",
+    "answers": [
+     "I'm not used to getting up early.",
+     "getting"
+    ],
+    "solution": "I'm not used to getting up early."
+   },
+   "guide": "be-used-to",
+   "tr": "No estoy acostumbrado a levantarme temprano."
+  },
+  {
+   "id": "en-x-b1-erro-e862715b",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "He's not enough old to vote.",
+    "answers": [
+     "He's not old enough to vote.",
+     "old enough"
+    ],
+    "solution": "He's not old enough to vote."
+   },
+   "guide": "too-enough",
+   "tr": "No tiene edad suficiente para votar."
+  },
+  {
+   "id": "en-x-b1-erro-4aa57fc6",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "When I arrived, they already left.",
+    "answers": [
+     "When I arrived, they had already left.",
+     "had already left"
+    ],
+    "solution": "When I arrived, they had already left."
+   },
+   "guide": "pasado-perfecto",
+   "tr": "Cuando llegué, ya se habían ido."
+  },
+  {
+   "id": "en-x-b1-erro-5067bb39",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "She must be tired yesterday after the trip.",
+    "answers": [
+     "She must have been tired yesterday after the trip.",
+     "must have been"
+    ],
+    "solution": "She must have been tired yesterday after the trip."
+   },
+   "guide": "deduccion",
+   "tr": "Debía de estar cansada ayer después del viaje."
+  },
+  {
+   "id": "en-x-b1-erro-5daa95b5",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "I couldn't sleep because of the noise was terrible.",
+    "answers": [
+     "I couldn't sleep because the noise was terrible.",
+     "the noise was"
+    ],
+    "solution": "I couldn't sleep because the noise was terrible."
+   },
+   "guide": "conectores-razon",
+   "tr": "No pude dormir porque el ruido era terrible."
+  },
+  {
+   "id": "en-x-b1-form-a06826b0",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "The ___ of the new hospital took three years.",
+    "keyword": "BUILD",
+    "answers": [
+     "building"
+    ],
+    "solution": "The building of the new hospital took three years."
+   },
+   "tr": "La construcción del nuevo hospital tardó tres años."
+  },
+  {
+   "id": "en-x-b1-form-54fd0ad0",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "There's a big ___ between the two cities.",
+    "keyword": "DIFFERENT",
+    "answers": [
+     "difference"
+    ],
+    "solution": "There's a big difference between the two cities."
+   },
+   "tr": "Hay una gran diferencia entre las dos ciudades."
+  },
+  {
+   "id": "en-x-b1-form-fa4af657",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Her ___ in the competition surprised everyone.",
+    "keyword": "SUCCEED",
+    "answers": [
+     "success"
+    ],
+    "solution": "Her success in the competition surprised everyone."
+   },
+   "tr": "Su éxito en la competencia sorprendió a todos."
+  },
+  {
+   "id": "en-x-b1-form-f21d65c4",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "We need to find a ___ to this problem.",
+    "keyword": "SOLVE",
+    "answers": [
+     "solution"
+    ],
+    "solution": "We need to find a solution to this problem."
+   },
+   "tr": "Tenemos que encontrar una solución a este problema."
+  },
+  {
+   "id": "en-x-b1-form-c7468600",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "The city is ___ beautiful in the spring.",
+    "keyword": "SPECIAL",
+    "answers": [
+     "especially"
+    ],
+    "solution": "The city is especially beautiful in the spring."
+   },
+   "tr": "La ciudad es especialmente bonita en primavera."
+  },
+  {
+   "id": "en-x-b1-form-d835ab4a",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Thank you for your ___. You helped me a lot.",
+    "keyword": "KIND",
+    "answers": [
+     "kindness"
+    ],
+    "solution": "Thank you for your kindness. You helped me a lot."
+   },
+   "tr": "Gracias por tu amabilidad. Me ayudaste mucho."
+  },
+  {
+   "id": "en-x-b1-form-ad1be160",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "The ___ of the river is about 100 meters.",
+    "keyword": "WIDE",
+    "answers": [
+     "width"
+    ],
+    "solution": "The width of the river is about 100 meters."
+   },
+   "tr": "El ancho del río es de unos 100 metros."
+  },
+  {
+   "id": "en-x-b1-form-653bb911",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "He made a very ___ mistake: he left the door open all night.",
+    "keyword": "CARE",
+    "answers": [
+     "careless"
+    ],
+    "solution": "He made a very careless mistake: he left the door open all night."
+   },
+   "tr": "Cometió un error muy descuidado: dejó la puerta abierta toda la noche."
+  },
+  {
+   "id": "en-x-b1-form-c4891aee",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "The ___ of the film was very sad.",
+    "keyword": "END",
+    "answers": [
+     "ending"
+    ],
+    "solution": "The ending of the film was very sad."
+   },
+   "tr": "El final de la película fue muy triste."
+  },
+  {
+   "id": "en-x-b1-form-42f4c14f",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "He drives very ___. I'm always afraid in his car.",
+    "keyword": "CARE",
+    "answers": [
+     "carelessly"
+    ],
+    "solution": "He drives very carelessly. I'm always afraid in his car."
+   },
+   "tr": "Maneja con mucho descuido. Siempre tengo miedo en su carro."
+  },
+  {
+   "id": "en-x-b1-form-d08a84b5",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "I can't make a ___ about which job to take.",
+    "keyword": "DECIDE",
+    "answers": [
+     "decision"
+    ],
+    "solution": "I can't make a decision about which job to take."
+   },
+   "tr": "No logro tomar una decisión sobre qué trabajo aceptar."
+  },
+  {
+   "id": "en-x-b1-form-33cd66be",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "The test was ___ easy. Everybody passed.",
+    "keyword": "SURPRISE",
+    "answers": [
+     "surprisingly"
+    ],
+    "solution": "The test was surprisingly easy. Everybody passed."
+   },
+   "tr": "La prueba fue sorprendentemente fácil. Todos aprobaron."
+  },
+  {
+   "id": "en-x-b1-form-e88b6b49",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "She gave an ___ talk about her life in Africa.",
+    "keyword": "INTEREST",
+    "answers": [
+     "interesting"
+    ],
+    "solution": "She gave an interesting talk about her life in Africa."
+   },
+   "tr": "Dio una charla interesante sobre su vida en África."
+  },
+  {
+   "id": "en-x-b1-form-6d49e02a",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "His ___ to help was a surprise.",
+    "keyword": "REFUSE",
+    "answers": [
+     "refusal"
+    ],
+    "solution": "His refusal to help was a surprise."
+   },
+   "tr": "Su negativa a ayudar fue una sorpresa."
+  },
+  {
+   "id": "en-x-b1-avis-03410661",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "What will happen on Thursday?",
+    "prompt": "Dear residents, the water will be turned off on Thursday from 9 a.m. to 2 p.m. because of repairs. We are sorry for any problems this may cause.",
+    "targetPrompt": true,
+    "options": [
+     "There will be no water for part of the day",
+     "The building will be closed",
+     "Residents have to pay for repairs",
+     "The water will be off all day"
+    ],
+    "answer": 0
+   },
+   "tr": "Estimados residentes: el agua se cortará el jueves de 9 a. m. a 2 p. m. por reparaciones. Disculpen las molestias."
+  },
+  {
+   "id": "en-x-b1-avis-3f8fe31c",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "What does Kate want Sam to do?",
+    "prompt": "Hi Sam, I'm running late, sorry! Go in and order for me: something without meat, please. I'll be there in fifteen minutes. Kate",
+    "targetPrompt": true,
+    "options": [
+     "Order vegetarian food for her",
+     "Wait outside for her",
+     "Order meat for her",
+     "Cancel the dinner"
+    ],
+    "answer": 0
+   },
+   "tr": "Hola, Sam: voy tarde, ¡perdón! Entra y pide por mí: algo sin carne, por favor. Llego en quince minutos. Kate"
+  },
+  {
+   "id": "en-x-b1-avis-e33a3c92",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "What is true about the lessons?",
+    "prompt": "Free guitar lessons for people who have never played, every Saturday at the community center. Bring your own guitar. No need to book.",
+    "targetPrompt": true,
+    "options": [
+     "You don't have to reserve a place",
+     "They are for very good players",
+     "The center lends you a guitar",
+     "They cost very little"
+    ],
+    "answer": 0
+   },
+   "tr": "Clases de guitarra gratis para principiantes todos los sábados en el centro comunitario. Traiga su propia guitarra. No hace falta reservar."
+  },
+  {
+   "id": "en-x-b1-avis-8428b202",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "What does the notice say about clothes?",
+    "prompt": "Customers are asked not to try on more than three things at a time.",
+    "targetPrompt": true,
+    "options": [
+     "You can't try on more than three at once",
+     "You can't buy more than three",
+     "Three of them are free",
+     "You can only return three"
+    ],
+    "answer": 0
+   },
+   "tr": "Se ruega a los clientes no probarse más de tres prendas a la vez."
+  },
+  {
+   "id": "en-x-b1-avis-492fb719",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Why is the writer sending the message?",
+    "prompt": "Mom, Lucas has invited me to stay at his place tonight. His parents will be there. Is that OK? I'll be back tomorrow after lunch.",
+    "targetPrompt": true,
+    "options": [
+     "To ask for permission",
+     "To say he is lost",
+     "To invite his mom",
+     "To cancel a lunch"
+    ],
+    "answer": 0
+   },
+   "tr": "Mamá, Lucas me invitó a quedarme en su casa esta noche. Sus papás van a estar. ¿Me dejas? Vuelvo mañana después del almuerzo."
+  },
+  {
+   "id": "en-x-b1-avis-52aff010",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "What should you not do?",
+    "prompt": "This medicine may make you very tired. Do not drive after taking it.",
+    "targetPrompt": true,
+    "options": [
+     "Drive after you take the medicine",
+     "Take the medicine at night",
+     "Sleep after you take it",
+     "Take it with food"
+    ],
+    "answer": 0
+   },
+   "tr": "Este medicamento puede dar sueño. No maneje después de tomarlo."
+  },
+  {
+   "id": "en-x-b1-avis-d16fef6d",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "When will the train leave?",
+    "prompt": "The 7:15 train to Medellín is running 20 minutes late. We apologize for the delay.",
+    "targetPrompt": true,
+    "options": [
+     "At about 7:35",
+     "At 7:15",
+     "At 7:55",
+     "It won't leave today"
+    ],
+    "answer": 0
+   },
+   "tr": "El tren de las 7:15 a Medellín va 20 minutos retrasado. Disculpen la demora."
+  },
+  {
+   "id": "en-x-b1-avis-86097ab2",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Who can apply?",
+    "prompt": "Job offer: part-time waiter in a hotel. Mornings only. Must speak English. Experience is not necessary.",
+    "targetPrompt": true,
+    "options": [
+     "Someone who speaks English and has no experience",
+     "Only people with experience",
+     "Someone who wants to work at night",
+     "Only full-time workers"
+    ],
+    "answer": 0
+   },
+   "tr": "Oferta de empleo: mesero a medio tiempo en un hotel. Solo mañanas. Debe hablar inglés. No se requiere experiencia."
+  },
+  {
+   "id": "en-x-b1-avis-777f27be",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Why has the meeting been moved?",
+    "prompt": "Hi everyone! The meeting has been moved from Room 4 to the main hall because more people are coming. Same time.",
+    "targetPrompt": true,
+    "options": [
+     "More people are coming than expected",
+     "Room 4 is being repaired",
+     "The time has changed",
+     "The main hall is free"
+    ],
+    "answer": 0
+   },
+   "tr": "¡Hola a todos! La reunión se pasó del salón 4 al salón principal porque viene más gente. A la misma hora."
+  },
+  {
+   "id": "en-x-b1-avis-24bfd4f0",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "What should you do with the ticket?",
+    "prompt": "Please keep your ticket. You will need it to leave the parking lot.",
+    "targetPrompt": true,
+    "options": [
+     "Keep it to get out later",
+     "Give it to the driver",
+     "Leave it in the car",
+     "Throw it away"
+    ],
+    "answer": 0
+   },
+   "tr": "Conserve su tiquete. Lo necesitará para salir del parqueadero."
+  }
+ ],
+ "texts": [
+  {
+   "id": "en-x-b1-lect-93241a69",
+   "title": "Aprender a los cuarenta",
+   "text": "When Sandra turned forty, she decided to do something she had always wanted: learn to play the piano. Her friends thought it was a strange idea. \"Why now?\" they asked. \"Isn't it too late?\" Sandra had heard the same question many times, but she didn't let it stop her.\nShe found a teacher who gives lessons to adults, and she practiced for half an hour every evening after work. The first months were hard. Her fingers didn't do what she wanted, and she often compared herself with children who learned much faster.\nBut after a year, something changed. She played a short piece at a small concert for her teacher's students, and her family was there to listen. \"I was so nervous that I couldn't keep my hands still,\" she says, \"but when I finished, my son was crying. He told me he was proud of me.\" Sandra now believes that age is less important than patience.",
+   "tr": "Cuando Sandra cumplió cuarenta años, decidió hacer algo que siempre había querido: aprender a tocar piano. Sus amigos pensaron que era una idea extraña. «¿Por qué ahora?», le preguntaban. «¿No es muy tarde?». Sandra había oído la misma pregunta muchas veces, pero no dejó que eso la detuviera. Encontró una profesora que da clases a adultos y practicaba media hora todas las noches después del trabajo. Los primeros meses fueron frustrantes. Sus dedos no hacían lo que ella quería y a menudo se comparaba con niños que aprendían mucho más rápido. Pero después de un año algo cambió. Tocó una pieza corta en un pequeño concierto para los estudiantes de su profesora, y su familia estaba allí para escuchar. «Estaba tan nerviosa que no podía tener las manos quietas», dice, «pero cuando terminé, mi hijo estaba llorando. Me dijo que estaba orgulloso de mí». Ahora Sandra cree que la edad importa menos que la paciencia.",
+   "words": 157,
+   "questions": [
+    {
+     "question": "How did Sandra's friends react to her idea?",
+     "options": [
+      "They thought she was too old",
+      "They wanted to learn with her",
+      "They found her a teacher",
+      "They gave her a piano"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What was difficult in the first months?",
+     "options": [
+      "Her progress was slow",
+      "She couldn't find time to practice",
+      "Her teacher was too strict",
+      "She didn't like the music"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "How did Sandra feel before she played at the concert?",
+     "options": [
+      "Very nervous",
+      "Bored",
+      "Sure of herself",
+      "Sad"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What is the main idea of the text?",
+     "options": [
+      "Patience matters more than age when you learn",
+      "Children learn music faster than adults",
+      "The piano is the easiest instrument to learn",
+      "You should start learning music as a child"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-abc1b687",
+   "title": "La ciudad sin carros",
+   "text": "Five years ago, the center of a small European city was full of cars. Traffic was terrible, the air was dirty and the shops were losing customers to a big mall outside the town. Then the city council made a bold decision: cars were banned from the old center.\nMany people who had shops were furious at first. They were sure that nobody would come if they couldn't park outside. But the council built free car parks at the edge of the center and a bus that runs every five minutes. Wide sidewalks, trees and places to sit replaced the places to park.\nToday the streets are busy again, especially on weekends. People walk, ride bikes and sit in the new cafés. Sales in the center have gone up, and the air is cleaner. Not everyone is happy, though: some older people say it is now harder to visit their doctors, and the bus is crowded at rush hour.",
+   "tr": "Hace cinco años, el centro de una pequeña ciudad europea estaba lleno de carros. El tráfico era terrible, el aire estaba sucio y las tiendas perdían clientes frente a un gran centro comercial a las afueras. Entonces el concejo tomó una decisión audaz: se prohibieron los carros en el centro antiguo. Al principio, muchos dueños de tiendas estaban furiosos. Estaban seguros de que nadie vendría si no podía parquear al frente. Pero el concejo construyó parqueaderos gratis en el borde del centro y un bus que pasa cada cinco minutos. Andenes anchos, árboles y bancas reemplazaron los espacios de parqueo. Hoy las calles están llenas otra vez, sobre todo los fines de semana. La gente camina, anda en bicicleta y se sienta en los nuevos cafés. Las ventas en el centro han subido y el aire está más limpio. Sin embargo, no todos están contentos: algunas personas mayores dicen que ahora es más difícil ir al médico, y el bus va lleno en las horas pico.",
+   "words": 159,
+   "questions": [
+    {
+     "question": "Why were shops in the center losing customers?",
+     "options": [
+      "People preferred the mall outside the town",
+      "The shops were too expensive",
+      "There were no buses",
+      "The center was closed on weekends"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Why were the people who had shops angry at first?",
+     "options": [
+      "They thought customers would stop coming",
+      "They had to pay for the new car parks",
+      "They were not allowed to open on weekends",
+      "The council closed their shops"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What replaced the places to park?",
+     "options": [
+      "Sidewalks, trees and places to sit",
+      "New shops",
+      "A bus station",
+      "A mall"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Which problem does the text mention?",
+     "options": [
+      "Some older people find it harder to get around",
+      "Sales have gone down",
+      "The air is dirtier than before",
+      "The streets are empty"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-ce608752",
+   "title": "Un error que salió bien",
+   "text": "In 1928, a scientist called Alexander Fleming went on holiday and left some dishes with bacteria in his laboratory. When he came back, he saw something strange: a green mold had grown on one of the dishes, and around it the bacteria had died.\nMany scientists would have thrown the dish away, but Fleming was curious. He studied the mold and discovered that it produced a substance that could kill bacteria. He called it penicillin. However, it was very difficult to produce in large amounts, and for more than ten years few people paid attention to it.\nDuring the Second World War, other scientists found a way to produce penicillin in large quantities, and it saved the lives of thousands of soldiers. Fleming later said that he had not invented penicillin: nature had made it, and he had only found it by accident.",
+   "tr": "En 1928, un científico llamado Alexander Fleming se fue de vacaciones y dejó unos platos con bacterias en su laboratorio. Cuando volvió, notó algo extraño: había crecido moho en uno de los platos y, alrededor de él, las bacterias habían muerto. Muchos científicos habrían botado el plato, pero Fleming tenía curiosidad. Estudió el moho y descubrió que producía una sustancia que podía matar bacterias. La llamó penicilina. Sin embargo, era muy difícil producirla en grandes cantidades y durante más de diez años poca gente le prestó atención. Durante la Segunda Guerra Mundial, otros científicos encontraron la forma de producir penicilina en grandes cantidades, y salvó la vida de miles de soldados. Fleming dijo después que él no había inventado la penicilina: la naturaleza la había hecho y él solo la había encontrado por casualidad.",
+   "words": 142,
+   "questions": [
+    {
+     "question": "What did Fleming notice when he came back?",
+     "options": [
+      "The bacteria near the green mold had died",
+      "His laboratory was dirty",
+      "Someone had thrown away his dishes",
+      "The green mold had died"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did Fleming do that other scientists might not have done?",
+     "options": [
+      "He studied the strange dish",
+      "He went on holiday",
+      "He threw the dish away",
+      "He invented a new machine"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Why didn't penicillin become popular immediately?",
+     "options": [
+      "It was hard to make a lot of it",
+      "It didn't kill bacteria",
+      "Fleming kept it secret",
+      "It was too dangerous"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "According to Fleming, how was penicillin found?",
+     "options": [
+      "By chance",
+      "After years of work",
+      "By other scientists",
+      "During the war"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-69f1c316",
+   "title": "¿Trabajar desde casa?",
+   "text": "Since 2020, many people around the world have started working from home, at least some days a week. For many, the advantages are clear: no time is lost traveling, they can organize their own day and they spend more time with their families.\nHowever, working from home also has disadvantages. Some people find it difficult to separate work from free time, and they end up working longer hours. Others feel lonely and miss chatting with their colleagues. Young workers say it is harder to learn from people with more experience when everyone is at home.\nBecause of this, many companies now offer a mixed model: employees go to the office two or three days a week and work from home on the other days. Experts believe this may be the best of both worlds, but they agree that it only works if managers trust their teams.",
+   "tr": "Desde 2020, muchas personas en el mundo empezaron a trabajar desde casa, al menos algunos días a la semana. Para muchos, las ventajas son claras: no pierden tiempo en desplazamientos, pueden organizar su propio día y pasan más tiempo con su familia. Sin embargo, trabajar desde casa también tiene desventajas. A algunas personas les cuesta separar el trabajo del tiempo libre y terminan trabajando más horas. Otras se sienten solas y extrañan conversar con sus compañeros. Los trabajadores jóvenes dicen que es más difícil aprender de personas con más experiencia cuando todos están en casa. Por eso, muchas empresas ofrecen ahora un modelo mixto: los empleados van a la oficina dos o tres días a la semana y trabajan desde casa los demás días. Los expertos creen que puede ser lo mejor de los dos mundos, pero coinciden en que solo funciona si los jefes confían en sus equipos.",
+   "words": 145,
+   "questions": [
+    {
+     "question": "Which is an advantage of working from home, according to the text?",
+     "options": [
+      "You don't waste time traveling",
+      "You earn more money",
+      "You have more meetings",
+      "You learn faster from colleagues"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What problem do young workers mention?",
+     "options": [
+      "It is harder to learn from colleagues with more experience",
+      "They work fewer hours",
+      "They spend too much time with their families",
+      "They can't organize their day"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What is the \"mixed model\"?",
+     "options": [
+      "Some days in the office and some at home",
+      "Working at home and in a café",
+      "Working only in the office",
+      "Working at night and in the morning"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "According to experts, what does the mixed model need?",
+     "options": [
+      "Managers who trust their teams",
+      "More office space",
+      "Younger workers",
+      "Longer working hours"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-9287bef8",
+   "title": "El voluntariado de Felipe",
+   "text": "Last summer, Felipe spent two months working as a volunteer in a small school in the mountains of Peru. He had just finished university and wanted to do something useful before looking for a job. He taught English and art to children between eight and twelve years old.\nLife there was very different from his life in Bogotá. There was electricity only a few hours a day, the internet hardly worked and he had to walk forty minutes to get to the school. At first he found it hard, but the people in the village were so friendly that he soon felt at home.\nFelipe says the experience changed the way he sees the world. \"I went there to teach, but I learned more than I taught,\" he explains. \"The children had very little, but they were happy and curious about everything.\" Now he works for a charity that supports rural schools in Colombia.",
+   "tr": "El verano pasado, Felipe pasó dos meses trabajando como voluntario en una pequeña escuela en las montañas de Perú. Acababa de terminar la universidad y quería hacer algo útil antes de buscar trabajo. Enseñaba inglés y arte a niños de entre ocho y doce años. La vida allí era muy distinta de su vida en Bogotá. Había electricidad solo unas horas al día, el internet casi no funcionaba y tenía que caminar cuarenta minutos para llegar a la escuela. Al principio le pareció difícil, pero la gente del pueblo era tan acogedora que pronto se sintió en casa. Felipe dice que la experiencia cambió su forma de ver el mundo. «Fui a enseñar, pero aprendí más de lo que enseñé», explica. «Los niños tenían muy poco, pero eran felices y sentían curiosidad por todo». Ahora trabaja para una organización benéfica que apoya escuelas rurales en Colombia.",
+   "words": 154,
+   "questions": [
+    {
+     "question": "Why did Felipe go to Peru?",
+     "options": [
+      "He wanted to do something useful before working",
+      "He couldn't find a job in Bogotá",
+      "His university sent him there",
+      "He wanted to learn Spanish"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What was one difficulty in the village?",
+     "options": [
+      "The internet hardly worked",
+      "The people were not friendly",
+      "The school was far from the mountains",
+      "The children didn't want to learn"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What does Felipe mean when he says he \"learned more than he taught\"?",
+     "options": [
+      "The experience taught him a lot about life",
+      "The children taught him English",
+      "He didn't teach very much",
+      "He took classes in the village"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What does Felipe do now?",
+     "options": [
+      "He works for an organization that helps rural schools",
+      "He teaches in Peru",
+      "He is looking for a job",
+      "He studies at university"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-3ec3d37f",
+   "title": "La abuela en las redes",
+   "text": "My grandmother is seventy-eight, and until last year she had never used a smartphone. When my cousin moved to Canada, she decided she wanted to see his face, not only hear his voice. So she asked me to teach her.\nThe first lessons were a disaster. She pressed everything twice, she was afraid of breaking the phone and she forgot her password every few days. I had to write instructions on paper in big letters. But she didn't give up. Every afternoon she practiced on her own, and she called me whenever she got stuck.\nNow she makes video calls to Canada every Sunday, she shares recipes in a family group and she even sends funny pictures to her friends. Last month she showed her neighbor, who is eighty, how to use a phone. \"If I can do it, anyone can,\" she told her.",
+   "tr": "Mi abuela tiene setenta y ocho años y hasta el año pasado nunca había usado un teléfono inteligente. Cuando mi primo se mudó a Canadá, decidió que quería verle la cara, no solo oír su voz. Así que me pidió que le enseñara. Las primeras clases fueron un desastre. Presionaba todo dos veces, tenía miedo de dañar el teléfono y olvidaba la contraseña cada pocos días. Tuve que escribir instrucciones en papel con letras grandes. Pero no se rindió. Todas las tardes practicaba sola y me llamaba cada vez que se quedaba atascada. Ahora hace videollamadas a Canadá todos los domingos, comparte recetas en un grupo familiar e incluso les manda fotos chistosas a sus amigas. El mes pasado le enseñó a su vecina, que tiene ochenta, a usar un teléfono. «Si yo puedo, cualquiera puede», le dijo.",
+   "words": 144,
+   "questions": [
+    {
+     "question": "Why did the grandmother want to learn to use a smartphone?",
+     "options": [
+      "To see a person in her family who lives in Canada",
+      "Because her friends had one",
+      "To find recipes",
+      "Because her old phone was broken"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did the writer do to help her?",
+     "options": [
+      "Wrote instructions on paper",
+      "Bought her a new phone",
+      "Took her to a class",
+      "Called her every evening"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What shows that the grandmother didn't give up?",
+     "options": [
+      "She practiced every afternoon on her own",
+      "She asked her neighbor for help",
+      "She changed her password",
+      "She stopped using the phone"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did she do last month?",
+     "options": [
+      "She taught another person to use a phone",
+      "She visited Canada",
+      "She broke her phone",
+      "She joined a computer class"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-b19f356a",
+   "title": "Dormir bien",
+   "text": "Scientists say that adults need between seven and nine hours of sleep a night, but many people sleep much less. One reason is the use of phones and computers late at night. The blue light from screens tells the brain that it is still day, which makes it harder to sleep.\nLack of sleep has more effects than just feeling tired. People who sleep badly for a long time are more likely to get sick, they find it harder to think clearly and they make more mistakes at work. Some studies have also found a link between poor sleep and weight gain.\nExperts give some simple advice: go to bed and get up at the same time every day, avoid coffee in the afternoon and leave your phone outside the bedroom. \"Sleep is not lost time,\" says one doctor. \"It's when the body repairs itself.\"",
+   "tr": "Los científicos dicen que los adultos necesitan entre siete y nueve horas de sueño por noche, pero mucha gente duerme bastante menos. Una razón es el uso de teléfonos y computadores tarde en la noche. La luz azul de las pantallas le dice al cerebro que todavía es de día, lo que hace más difícil dormir. La falta de sueño tiene más efectos que sentirse cansado. Las personas que duermen mal durante mucho tiempo tienen más probabilidades de enfermarse, les cuesta más pensar con claridad y cometen más errores en el trabajo. Algunos estudios también han encontrado una relación entre dormir mal y subir de peso. Los expertos dan algunos consejos sencillos: acostarse y levantarse a la misma hora todos los días, evitar el café en la tarde y dejar el teléfono fuera de la habitación. «El sueño no es tiempo perdido», dice un médico. «Es cuando el cuerpo se repara».",
+   "words": 145,
+   "questions": [
+    {
+     "question": "Why do screens make it harder to sleep?",
+     "options": [
+      "Their light makes the brain think it is day",
+      "They are too loud",
+      "People read bad news on them",
+      "They make the room hot"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Which effect of poor sleep is NOT mentioned?",
+     "options": [
+      "Losing your memory completely",
+      "Getting sick more often",
+      "Making more mistakes at work",
+      "Gaining weight"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What advice do experts give?",
+     "options": [
+      "Keep the same sleeping times every day",
+      "Drink coffee in the afternoon so you don't feel tired",
+      "Use your phone to relax before bed",
+      "Sleep more on weekends"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What does the doctor mean by \"Sleep is not lost time\"?",
+     "options": [
+      "The body does important work while we sleep",
+      "We should sleep less and work more",
+      "People waste time in bed",
+      "Sleep is more important than food"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "en-x-b1-lect-f947dee9",
+   "title": "Un pueblo que se salvó",
+   "text": "Twenty years ago, the small town of San Rafael was dying. The young people had left for the cities, the school had only eight students and most of the houses were empty. Then a group of neighbors had an idea: they would turn the old coffee farms into a place for tourists.\nAt first nobody believed in the plan. The banks didn't want to lend them money, so the neighbors repaired the houses with their own hands and opened small hotels in their homes. They also taught young people to work as guides, so that visitors could walk to the waterfalls and learn how coffee is grown.\nToday San Rafael receives thousands of visitors a year. Some young people have come back to work in tourism, and the school has more than a hundred students. However, not everything is perfect: prices have gone up, and some older people say the town is too noisy on weekends.",
+   "tr": "Hace veinte años, el pequeño pueblo de San Rafael se estaba muriendo. Los jóvenes se habían ido a las ciudades, la escuela tenía solo ocho estudiantes y la mayoría de las casas estaban vacías. Entonces un grupo de vecinos tuvo una idea: convertir las viejas fincas de café en un lugar para turistas. Al principio nadie creía en el plan. Los bancos no les querían prestar dinero, así que los vecinos arreglaron las casas con sus propias manos y abrieron pequeños hoteles en sus hogares. También les enseñaron a los jóvenes a trabajar como guías, para que los visitantes pudieran caminar hasta las cascadas y aprender cómo se cultiva el café. Hoy San Rafael recibe miles de visitantes al año. Algunos jóvenes han vuelto a trabajar en turismo y la escuela tiene más de cien estudiantes. Sin embargo, no todo es perfecto: los precios han subido y algunas personas mayores dicen que el pueblo es demasiado ruidoso los fines de semana.",
+   "words": 156,
+   "questions": [
+    {
+     "question": "What was the problem in San Rafael twenty years ago?",
+     "options": [
+      "Young people had moved away",
+      "There were too many tourists",
+      "The coffee farms were too busy",
+      "The school was too small for all the children"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "How did the neighbors get the houses ready?",
+     "options": [
+      "They repaired them themselves",
+      "The banks paid for the work",
+      "The government sent workers",
+      "They sold them to hotels"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What do the young guides do?",
+     "options": [
+      "Take visitors to see the waterfalls and the coffee",
+      "Teach at the school",
+      "Work in the banks",
+      "Build new hotels"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Which problem is mentioned at the end?",
+     "options": [
+      "Prices are higher than before",
+      "The school has closed",
+      "Tourists have stopped coming",
+      "Young people have left again"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

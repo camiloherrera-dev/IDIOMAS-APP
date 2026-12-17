@@ -1,0 +1,177 @@
+import { beforeAll, describe, expect, it } from 'vitest';
+import { buildContent } from '@/core/content/build';
+import {
+  buildExam,
+  buildPlacementBlock,
+  nextPlacementLevel,
+  placementEstimate,
+  placementLevels,
+  scoreExam,
+  type ExamPlan,
+} from '@/core/exams';
+import { CORE_PLUGINS } from '@/core/exercises';
+import { seeded } from '@/core/lessons/random';
+import type { LanguageContent } from '@/core/types';
+import en from './language.config';
+
+let content: LanguageContent;
+const plugins = new Map([...CORE_PLUGINS, ...(en.exercises ?? [])].map((p) => [p.type, p]));
+const ctx = () => ({ lang: en, content, prefs: { voiceRate: 1, sounds: false, showPinyin: false } });
+
+beforeAll(async () => {
+  content = await buildContent({
+    units: import.meta.glob('./content/units/*.json', { import: 'default' }),
+    vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
+    grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+    exams: import.meta.glob('./content/exams/*.json', { import: 'default' }),
+  });
+});
+
+const exercises = (plan: ExamPlan) => plan.items.flatMap((i) => (i.kind === 'exercise' ? [i] : []));
+const levels = () => Object.keys(content.exams ?? {});
+
+/** comprueba un ejercicio: formato válido, opciones distintas y que la respuesta marcada sea la única correcta */
+function checkItem(item: { key: string; data: Record<string, unknown> & { type: string } }) {
+  const plugin = plugins.get(item.data.type);
+  expect(plugin, item.key).toBeDefined();
+  const parsed = plugin!.schema.safeParse(item.data);
+  expect(parsed.success, `${item.key}: ${JSON.stringify(item.data).slice(0, 200)}`).toBe(true);
+  const d = item.data as { options?: string[]; answer?: number; answers?: string[] };
+  if (Array.isArray(d.options) && typeof d.answer === 'number') {
+    expect(new Set(d.options.map((o) => o.toLowerCase().trim())).size, `${item.key}: ${d.options.join(' | ')}`).toBe(
+      d.options.length,
+    );
+    // con el corrector, solo la opción marcada da correcto
+    const right = d.options.map((_, i) => plugin!.check(parsed.data, i, ctx()).correct);
+    expect(right.filter(Boolean).length, item.key).toBe(1);
+    expect(right[d.answer], item.key).toBe(true);
+  }
+  if (Array.isArray(d.answers)) {
+    // la primera respuesta aceptada pasa el corrector
+    expect(plugin!.check(parsed.data, d.answers[0], ctx()).correct, `${item.key}: ${d.answers[0]}`).toBe(true);
+  }
+}
+
+describe('pruebas de nivel de inglés', () => {
+  it('hay banco de A1 a B2', () => {
+    expect(levels().sort()).toEqual(['A1', 'A2', 'B1', 'B2']);
+  });
+
+  it('20 pruebas por nivel: ejercicios válidos, una sola respuesta correcta y las cinco partes', () => {
+    for (const level of levels()) {
+      for (let k = 0; k < 20; k++) {
+        const plan = buildExam(content, level, en, { attempt: k, rand: seeded(100 + k) })!;
+        expect(
+          plan.parts.map((p) => p.id),
+          level,
+        ).toEqual(['vocab', 'grammar', 'reading', 'listening', 'writing']);
+        const ex = exercises(plan);
+        expect(ex.length, level).toBeGreaterThanOrEqual(level === 'A1' || level === 'A2' ? 42 : 48);
+        for (const item of ex) checkItem(item);
+        // al menos un tercio se responde escribiendo
+        const written = ex.filter((i) => ['gap-write', 'translate-write', 'word-order'].includes(i.data.type)).length;
+        expect(written / ex.length, level).toBeGreaterThanOrEqual(1 / 3);
+      }
+    }
+  });
+
+  it('el banco alcanza para cuatro intentos sin repetir preguntas del banco', () => {
+    for (const level of levels()) {
+      const seen = new Set<string>();
+      for (let k = 0; k < 4; k++) {
+        const plan = buildExam(content, level, en, { attempt: k, rand: seeded(7) })!;
+        // las del banco se reconocen por el texto que muestran (las generadas del curso cambian solas)
+        const fromBank = Object.values(plan.questions).filter((q) => ['grammar', 'reading'].includes(q.part));
+        for (const q of fromBank) {
+          const id = `${q.part}|${q.prompt}|${q.solution}`;
+          expect(seen.has(id), `${level} intento ${k + 1}: ${q.prompt}`).toBe(false);
+          seen.add(id);
+        }
+      }
+    }
+  });
+
+  it('con 79 % no se aprueba; con 80 % y una parte bajo 65 % tampoco', () => {
+    const plan = buildExam(content, 'B1', en, { rand: seeded(1) })!;
+    const keys = Object.keys(plan.questions);
+    // 79 %: falla una de cada cinco preguntas en todas las partes (y algo más), sin que ninguna parte baje del 65 %
+    const n = Math.floor(keys.length * 0.79);
+    const wrong = new Set(keys.filter((_, i) => i % 5 === 4));
+    for (const k of keys) if (keys.length - wrong.size > n && !wrong.has(k) && plan.questions[k].part === 'vocab') wrong.add(k);
+    const s79 = scoreExam(
+      plan,
+      keys.map((key) => ({ key, correct: !wrong.has(key) })),
+    );
+    expect(s79.total).toBeLessThan(0.8);
+    expect(s79.weak).toEqual([]);
+    expect(s79.passed).toBe(false);
+    // todo bien menos la escucha entera: más de 80 % en total pero una parte en 0 %
+    const noListening = keys.map((key) => ({ key, correct: plan.questions[key].part !== 'listening' }));
+    const s = scoreExam(plan, noListening);
+    expect(s.total).toBeGreaterThanOrEqual(0.8);
+    expect(s.weak).toEqual(['listening']);
+    expect(s.passed).toBe(false);
+    // todo bien: aprueba
+    expect(
+      scoreExam(
+        plan,
+        keys.map((key) => ({ key, correct: true })),
+      ).passed,
+    ).toBe(true);
+    // sin responder (se acabó el tiempo): cuenta como fallado
+    expect(scoreExam(plan, []).total).toBe(0);
+  });
+
+  it('los simulacros tienen la forma del examen de Cambridge del nivel', () => {
+    const ids = (level: string) => buildExam(content, level, en, { mode: 'sim', rand: seeded(3) })!.parts.map((p) => p.id);
+    expect(ids('A1')).toEqual(['notice', 'read', 'mc', 'open', 'write', 'listen']);
+    expect(ids('A2')).toEqual(['notice', 'read', 'mc', 'open', 'write', 'listen']);
+    expect(ids('B1')).toEqual(['notice', 'read', 'mc', 'open', 'write', 'listen']);
+    expect(ids('B2')).toEqual(['mc', 'open', 'form', 'trans', 'read', 'listen']);
+    for (const level of levels())
+      for (let k = 0; k < 5; k++)
+        for (const item of exercises(buildExam(content, level, en, { mode: 'sim', rand: seeded(50 + k) })!)) checkItem(item);
+  });
+
+  it('la ubicación sube, baja y estima el nivel', () => {
+    const lv = placementLevels(content);
+    expect(lv).toEqual(['A1', 'A2', 'B1', 'B2']);
+    expect(nextPlacementLevel(lv, 'B1', 0.75)).toBe('B2');
+    expect(nextPlacementLevel(lv, 'B1', 0.49)).toBe('A2');
+    expect(nextPlacementLevel(lv, 'B1', 0.6)).toBe('B1');
+    expect(nextPlacementLevel(lv, 'A1', 0.1)).toBe('A1');
+    expect(
+      placementEstimate(lv, [
+        { level: 'B1', score: 0.8 },
+        { level: 'B2', score: 0.6 },
+        { level: 'B2', score: 0.7 },
+      ]),
+    ).toEqual({ level: 'B2', top: false });
+    expect(
+      placementEstimate(lv, [
+        { level: 'B1', score: 0.9 },
+        { level: 'B2', score: 0.9 },
+        { level: 'B2', score: 0.8 },
+      ]),
+    ).toEqual({ level: 'B2', top: true });
+    expect(
+      placementEstimate(lv, [
+        { level: 'B1', score: 0.3 },
+        { level: 'A2', score: 0.3 },
+        { level: 'A1', score: 0.4 },
+      ]),
+    ).toEqual({ level: 'A1', top: false });
+    expect(
+      placementEstimate(lv, [
+        { level: 'B1', score: 0.3 },
+        { level: 'A2', score: 0.8 },
+        { level: 'B1', score: 0.4 },
+      ]),
+    ).toEqual({ level: 'A2', top: false });
+    for (const level of lv) {
+      const block = buildPlacementBlock(content, level, en, 1, seeded(9))!;
+      expect(exercises(block).length, level).toBe(12);
+      for (const item of exercises(block)) checkItem(item);
+    }
+  });
+});

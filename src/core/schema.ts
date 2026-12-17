@@ -147,6 +147,8 @@ export const dialogueSchema = z.object({
   answer: z.number().int().nonnegative(),
   /** de qué va, en español: se muestra al comprobar */
   tr: z.string().optional(),
+  /** pruebas: cuántas veces se puede escuchar (sin subtítulo antes de responder) */
+  maxPlays: z.number().int().positive().optional(),
 });
 
 /**
@@ -168,6 +170,27 @@ export const readingSchema = z.object({
   /** límite de tiempo en segundos (desde HSK 3) */
   seconds: z.number().positive().optional(),
 });
+
+/**
+ * Escribir la respuesta exacta (pruebas de nivel): una palabra en el hueco `___`, la forma de una palabra
+ * (`keyword`), la segunda frase de una transformación (`lead` + `keyword`), la frase corregida o, con
+ * `audioText`, un dictado. Sin tolerancia de erratas: la ortografía cuenta.
+ */
+export const gapWriteSchema = z
+  .object({
+    type: z.literal('gap-write'),
+    instruction: z.string().min(1),
+    lead: z.string().optional(),
+    text: z.string().optional(),
+    keyword: z.string().optional(),
+    audioText: z.string().optional(),
+    /** cuántas veces se puede escuchar el dictado (sin límite si falta) */
+    maxPlays: z.number().int().positive().optional(),
+    answers: z.array(z.string().min(1)).min(1),
+    /** la frase completa y correcta, para el resultado */
+    solution: z.string().optional(),
+  })
+  .refine((d) => d.text || d.audioText, { message: 'falta text o audioText' });
 
 /**
  * Escribir un texto corto con palabras obligatorias y un mínimo de longitud: `minChars`
@@ -196,6 +219,7 @@ export const coreExerciseSchemas = {
   'word-order': wordOrderSchema,
   'match-pairs': matchPairsSchema,
   dialogue: dialogueSchema,
+  'gap-write': gapWriteSchema,
 } as const;
 
 export type Example = z.infer<typeof exampleSchema>;
@@ -208,6 +232,7 @@ export type MultipleChoiceData = z.infer<typeof multipleChoiceSchema>;
 export type ListenChooseData = z.infer<typeof listenChooseSchema>;
 export type TranslateWriteData = z.infer<typeof translateWriteSchema>;
 export type WordOrderData = z.infer<typeof wordOrderSchema>;
+export type GapWriteData = z.infer<typeof gapWriteSchema>;
 export type MatchPairsData = z.infer<typeof matchPairsSchema>;
 export type DialogueData = z.infer<typeof dialogueSchema>;
 export type ReadingData = z.infer<typeof readingSchema>;

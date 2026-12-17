@@ -100,7 +100,14 @@ function withAnswer(correct: string, wrong: string[], rand: Rand) {
  * distractores: primero de la misma categoría gramatical y luego del resto del pozo.
  * Con `hard` (pruebas y simulacros) se eligen los más parecidos a la respuesta.
  */
-function pickDistractors(target: Term, pool: Term[], n: number, rand: Rand, by: (t: Term) => string, hard = false): Term[] {
+export function pickDistractors(
+  target: Term,
+  pool: Term[],
+  n: number,
+  rand: Rand,
+  by: (t: Term) => string,
+  hard = false,
+): Term[] {
   if (hard) {
     const seenHard = new Set([by(target), meaningOf(target), target.term]);
     const cands = pool.filter((t) => t.id !== target.id && t.term !== target.term && !sameSense(target, t));
@@ -200,7 +207,7 @@ function matchPairs(terms: Term[], rand: Rand): ExerciseData | undefined {
 
 export type SentenceKind = 'cloze' | 'meaning' | 'listen' | 'order' | 'dictation';
 
-interface SentenceCtx {
+export interface SentenceCtx {
   lang: LanguagePack;
   /** otras frases (para distractores de traducción) */
   others: Sentence[];
@@ -314,14 +321,14 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
   return { type: 'word-order', prompt: s.tr, audioText: plain, words, distractors: extra };
 }
 
-interface ContentIndex {
+export interface ContentIndex {
   byLevel: Map<string, Term[]>;
   sentencesByLevel: Map<string, Sentence[]>;
 }
 
 const indexCache = new WeakMap<LanguageContent, ContentIndex>();
 
-function indexOf(content: LanguageContent): ContentIndex {
+export function contentIndex(content: LanguageContent): ContentIndex {
   const cached = indexCache.get(content);
   if (cached) return cached;
   const terms = termMap(content);
@@ -347,7 +354,7 @@ function indexOf(content: LanguageContent): ContentIndex {
 
 /** palabras que se enseñan en un nivel (según las lecciones de la ruta) */
 export function termsOfLevel(content: LanguageContent, level: string): Term[] {
-  return indexOf(content).byLevel.get(level) ?? [];
+  return contentIndex(content).byLevel.get(level) ?? [];
 }
 
 const READING_LEVELS = 2;
@@ -412,7 +419,7 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
   const { lang } = opts;
   const rand = opts.rand ?? Math.random;
   const terms = termMap(content);
-  const index = indexOf(content);
+  const index = contentIndex(content);
   const levelTerms = index.byLevel.get(lesson.level) ?? [];
   const levelSentences = index.sentencesByLevel.get(lesson.level) ?? [];
   const showReading = showsReading(content, lesson.level, lang);
@@ -583,7 +590,7 @@ export function buildLevelTest(
   lang: LanguagePack,
   rand: Rand = Math.random,
 ): SessionItem[] {
-  const index = indexOf(content);
+  const index = contentIndex(content);
   const words = index.byLevel.get(level) ?? [];
   const sentences = index.sentencesByLevel.get(level) ?? [];
   if (words.length < 8) return [];
@@ -684,7 +691,7 @@ export function buildSkillSession(
   );
   const ctx: SentenceCtx = {
     lang,
-    others: sentences.length >= 3 ? sentences : (indexOf(content).sentencesByLevel.get(level) ?? []),
+    others: sentences.length >= 3 ? sentences : (contentIndex(content).sentencesByLevel.get(level) ?? []),
     fillers: [...lessons.flatMap((l) => l.choices), ...focusWords],
     showReading: showsReading(content, level, lang),
     rand,

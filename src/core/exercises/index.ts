@@ -1,6 +1,7 @@
 import type { ExercisePlugin, LanguagePack } from '../types';
 import { composePlugin } from './Compose';
 import { dialoguePlugin } from './Dialogue';
+import { gapWritePlugin } from './GapWrite';
 import { listenChoosePlugin } from './ListenChoose';
 import { matchPairsPlugin } from './MatchPairs';
 import { multipleChoicePlugin } from './MultipleChoice';
@@ -17,6 +18,7 @@ export const CORE_PLUGINS: ExercisePlugin<any>[] = [
   dialoguePlugin,
   readingPlugin,
   composePlugin,
+  gapWritePlugin,
 ];
 
 const core = new Map(CORE_PLUGINS.map((p) => [p.type, p]));

@@ -12,8 +12,9 @@ con la regla de cognados del portugués):
   cognados.txt              cognados transparentes: se aceptan en las frases sin tarjeta (decisión 4 del plan)
   irregulares.txt           verbos irregulares (pasado y participio): lematización y fichas
   nombres.txt               nombres propios
+  pruebas/{nivel}.txt       banco de las pruebas de nivel, la ubicación y los simulacros (ver pruebas.py)
 
-Escribe src/languages/en/content/{vocab,units,grammar}/, legacy.json y legacy-lessons.json.
+Escribe src/languages/en/content/{vocab,units,grammar,exams}/, legacy.json y legacy-lessons.json.
 
 Uso: python3 content-src/en/build.py [--report] [--strict] [--cobertura] [--borrador]
   --report     muestra los avisos (palabras fuera de nivel, lecciones con pocas frases)
@@ -402,6 +403,14 @@ for lv in LEVELS:
         stats[f'lecturas {lv}'] += 1
 
 
+# ---------------------------------------------------------------- banco de las pruebas de nivel (pruebas.py)
+import pruebas
+exam_banks = pruebas.parse(lambda name: src('pruebas', name), LEVELS, lx, warnings, errors, cognates_used,
+                           lambda gid: gid in guides_out or os.path.exists(os.path.join(OUT, 'grammar', f'{gid}.md')))
+for lv, bank in exam_banks.items():
+    stats[f'prueba {lv}'] = len(bank['items']) + sum(len(t['questions']) for t in bank['texts'])
+
+
 # ---------------------------------------------------------------- escribir
 def clean(t):
     d = {k: v for k, v in t.items() if not k.startswith('_')}
@@ -432,6 +441,8 @@ for lv in LEVELS:
     if own: dump(os.path.join(OUT, 'vocab', f'{lv.lower()}.json'), own)
 os.makedirs(os.path.join(OUT, 'grammar'), exist_ok=True)
 for gid, md in guides_out.items(): open(os.path.join(OUT, 'grammar', f'{gid}.md'), 'w', encoding='utf-8').write(md)
+for old in glob.glob(os.path.join(OUT, 'exams', '*.json')): os.remove(old)
+for lv, bank in exam_banks.items(): dump(os.path.join(OUT, 'exams', f'{lv.lower()}.json'), bank)
 guide_title = {}
 for p in glob.glob(os.path.join(OUT, 'grammar', '*.md')):
     fm = re.search(r'^title:\s*(.+)$', open(p, encoding='utf-8').read(), re.M)

@@ -8,7 +8,9 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
+import { hasExam } from '@/core/exams';
 import { completeLevelTest, completePractice } from '../session/complete';
+import { ExamFlow } from './ExamFlow';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
 import { SessionSummaryView } from '../session/SessionSummaryView';
 
@@ -27,12 +29,58 @@ export function LevelTestPage() {
   const [started, setStarted] = useState(false);
   const [result, setResult] = useState<{ summary: SessionSummary; passed: boolean; words: number; lessons: number } | null>(null);
 
+  const banked = Boolean(content && hasExam(content, level));
   useEffect(() => {
-    if (lang && content && !items) setItems(buildLevelTest(content, level, lang));
-  }, [lang, content, level, items]);
+    if (lang && content && !items && !banked) setItems(buildLevelTest(content, level, lang));
+  }, [lang, content, level, items, banked]);
+
+  const name = lang?.levels.find((l) => l.id === level)?.name ?? level;
+  // idioma con banco de ítems (inglés): prueba exigente por partes (PLAN_CURSO_INGLES.md, 6.3 y 6.5)
+  if (lang && content && banked) {
+    return (
+      <ExamFlow
+        key={`${level}-${sim}`}
+        lang={lang}
+        content={content}
+        level={level}
+        mode={sim ? 'sim' : 'test'}
+        heading={sim ? `Simulacro de ${name}` : `Prueba de ${name}`}
+        reward={`Si apruebas, ${name} queda completo y sus palabras entran al repaso como sabidas.`}
+        onDone={async (score, summary) => {
+          const pct = `${Math.round(score.total * 100)} %`;
+          if (sim) {
+            await recordSimulacro(lang.id, level, score.total);
+            await completePractice(lang.id, summary, 'test');
+            return {
+              title: pct,
+              subtitle: `Simulacro de ${name}. ${score.passed ? 'Vas por encima de la referencia.' : 'Todavía por debajo de la referencia.'} Tu ruta y tu mazo no cambiaron.`,
+              primary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+              secondary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
+            };
+          }
+          if (score.passed) {
+            const r = await completeLevelTest(lang.id, content, level, summary);
+            return {
+              title: `${name} superado`,
+              subtitle: `Sacaste ${pct}. Marcamos ${r.lessons} lecciones como completas y ${r.words} palabras entraron al repaso como sabidas: irán saliendo en las próximas tres semanas para comprobarlas.`,
+              primary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
+              secondary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+            };
+          }
+          await completePractice(lang.id, summary, 'test');
+          const low = score.byPart.filter((p) => score.weak.includes(p.id)).map((p) => p.title.toLowerCase());
+          return {
+            title: 'Todavía no',
+            subtitle: `Sacaste ${pct}. ${low.length ? `Quedaron por debajo del 65 %: ${low.join(', ')}. ` : ''}Puedes estudiar el nivel o repetir la prueba en 24 horas, con otras preguntas.`,
+            primary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
+            secondary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+          };
+        }}
+      />
+    );
+  }
 
   if (!lang || !content || !items) return <ScreenSkeleton />;
-  const name = lang.levels.find((l) => l.id === level)?.name ?? level;
 
   if (items.length === 0) {
     return (

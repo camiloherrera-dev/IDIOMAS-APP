@@ -50,6 +50,7 @@ const en: LanguagePack = {
       grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
       legacy: () => import('./content/legacy.json').then((m) => m.default),
       legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
+      exams: import.meta.glob('./content/exams/*.json', { import: 'default' }),
     }),
   wordGrammar: englishWordGrammar,
   introFacts: (t) => englishWordGrammar(t)?.facts ?? [],

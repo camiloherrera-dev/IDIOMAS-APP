@@ -24,7 +24,7 @@ if r.returncode: fail('test_lemas.py falla')
 # integrarla en una copia sin curso: ids definitivos, fichas con sus campos y unidad con todos los tipos de lección
 tmp = tempfile.mkdtemp(prefix='en-gen-')
 try:
-    shutil.copytree(EN, os.path.join(tmp, 'content-src', 'en'), ignore=shutil.ignore_patterns('curso', 'frases', 'gramatica', 'escucha',
+    shutil.copytree(EN, os.path.join(tmp, 'content-src', 'en'), ignore=shutil.ignore_patterns('curso', 'frases', 'gramatica', 'escucha', 'pruebas',
                                                                                                 'lecturas', 'referencia', '__pycache__'))
     # el CMUdict (fuera de git) llena el AFI que falta; sin él la prueba sigue, sin comprobar ese AFI
     has_cmu = os.path.exists(os.path.join(EN, 'referencia', 'cmudict.dict'))
