@@ -12,8 +12,8 @@ export function IntroCard({ term, lang }: { term: Term; lang: LanguagePack }) {
   const rate = profile?.voiceRate ?? 0.9;
 
   useEffect(() => {
-    speak(term.term, lang.locale, { rate });
-  }, [term.term, lang.locale, rate]);
+    speak(term.term, lang.locale, { rate, reading: term.reading });
+  }, [term.term, term.reading, lang.locale, rate]);
 
   const example = term.examples[0];
   const facts = lang.introFacts?.(term) ?? [];
@@ -23,7 +23,7 @@ export function IntroCard({ term, lang }: { term: Term; lang: LanguagePack }) {
 
       <div className="card flex flex-col items-center gap-5 px-6 pt-10 pb-8 text-center">
         <TermText lang={lang} term={term} size="xl" />
-        <SpeakButton text={term.term} locale={lang.locale} size="md" />
+        <SpeakButton text={term.term} reading={term.reading} locale={lang.locale} size="md" />
         <div>
           <p className="text-2xl font-semibold tracking-tight">{term.meaning.es}</p>
           {term.pos && <p className="mt-1 text-sm text-ink-3">{term.pos}</p>}

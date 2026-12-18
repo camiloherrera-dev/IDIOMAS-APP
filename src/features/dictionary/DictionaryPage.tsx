@@ -488,7 +488,7 @@ function TermDetail({
         {card && card.lapses > 0 && <span className="text-ink-3">{card.lapses} fallos</span>}
       </p>
       <div className="flex items-center gap-4">
-        <SpeakButton text={entry.term} locale={lang.locale} />
+        <SpeakButton text={entry.term} reading={entry.reading} locale={lang.locale} />
         <TermText lang={lang} term={entry} size="lg" />
       </div>
       <div>

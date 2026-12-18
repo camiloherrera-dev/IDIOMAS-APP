@@ -189,6 +189,13 @@ describe('audio pregrabado', () => {
     expect(audio.clipUrl('今天 [比] 昨天 冷。', 'zh-CN')).toBe('/audio/zh/abc1234569.mp3');
   });
 
+  it('un carácter con varias lecturas suena con la que se enseña; si no hay audio de esa lectura, el general', async () => {
+    const { audio } = await loadClips({ 还: 'abc0000001', '还|rhuán': 'abc0000002' });
+    expect(audio.clipUrl('还', 'zh-CN', 1, 'huán')).toBe('/audio/zh/abc0000002.mp3');
+    expect(audio.clipUrl('还', 'zh-CN', 1, 'hái')).toBe('/audio/zh/abc0000001.mp3');
+    expect(audio.clipUrl('还', 'zh-CN')).toBe('/audio/zh/abc0000001.mp3');
+  });
+
   it('en alemán los espacios importan: solo se quitan los corchetes y los espacios repetidos', async () => {
     const { audio } = await loadClips({ 'Ich rufe dich an.': 'abc1234570', 'der Tisch': 'abc1234571' }, 'de-DE');
     expect(audio.clipKey('Ich [rufe] dich  [an].', 'de-DE')).toBe('Ich rufe dich an.');

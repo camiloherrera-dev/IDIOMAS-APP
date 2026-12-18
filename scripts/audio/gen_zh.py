@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Genera el audio pregrabado del chino (Kokoro v1.1-zh, voces variadas) para los niveles HSK pedidos.
 
+Versión 3 (dic 2026): el texto se convierte a fonemas con misaki (la misma preparación con la que se
+entrenó Kokoro v1.1-zh): aplica los cambios de tono (不是 bú shì, 你好 ní hǎo, 一个 yí gè, 有点儿) y usa
+el pinyin del curso para las palabras del vocabulario (银行 yín háng, 还 huán...). Antes se usaba el
+léxico de sherpa-onnx, que lee cada carácter con su tono de diccionario y sonaba poco natural.
+
 Uso:  python3 -I scripts/audio/gen_zh.py MODELO_DIR [--check ASR_DIR] [opciones] 2 [3 4 ...]
 Opciones: --out DIR (por defecto public/audio/zh), --shard I/N (solo la parte I de N, para repartir el
 trabajo), --failed ARCHIVO (lista de fallos), --rescue (más intentos solo para los fallidos), --prune
@@ -18,6 +23,7 @@ el conjunto varía. En los diálogos, el hablante F (|p1.15) usa una voz femenin
 import glob, hashlib, json, os, re, subprocess, sys, tempfile
 import numpy as np
 import sherpa_onnx, soundfile as sf
+import onnxruntime as ort
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 CONTENT = os.path.join(ROOT, 'src/languages/zh/content')
@@ -55,12 +61,22 @@ def keys_for(level):
                 for t in ex.get('turns', []) or []:
                     if t.get('s') in PITCH:
                         variants.add(f"{norm(t['text'])}|p{PITCH[t['s']]}")
+    # caracteres que el curso enseña con varias lecturas (还 hái / huán): un audio por lectura, «还|rhuán»
+    readings = {}
+    for f in sorted(glob.glob(f'{CONTENT}/vocab/hsk*.json')):
+        for t in json.load(open(f, encoding='utf-8')):
+            if len(t['term']) == 1 and t.get('reading'):
+                readings.setdefault(t['term'], set()).add(t['reading'].strip())
+    for t in json.load(open(f'{CONTENT}/vocab/hsk{level}.json', encoding='utf-8')):
+        if len(t['term']) == 1 and len(readings.get(t['term'], ())) > 1:
+            variants.add(f"{t['term']}|r{t['reading'].strip()}")
     return texts, variants
 
 
 def kid(key):
-    # 'k2:' cambia los nombres respecto a la voz anterior: así los celulares no reusan audios viejos de la caché
-    return hashlib.sha1(('k1:' + key).encode('utf-8')).hexdigest()[:10]
+    # el prefijo cambia los nombres respecto a la versión anterior: así los celulares no reusan audios viejos
+    # de la caché (un año). k3: fonemas con misaki y cambios de tono
+    return hashlib.sha1(('k3:' + key).encode('utf-8')).hexdigest()[:10]
 
 
 def voice_order(key):
@@ -86,6 +102,80 @@ def voice_for(key):
     h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
     pool = FEM if p == str(PITCH['F']) else MAS if p == str(PITCH['M']) else FEM + MAS
     return pool[h % len(pool)]
+
+
+def tone_of(reading):
+    import unicodedata
+    for ch in unicodedata.normalize('NFD', reading):
+        if ch in '\u0304\u0301\u030c\u0300':
+            return '\u0304\u0301\u030c\u0300'.index(ch) + 1
+    return 5
+
+
+class Audio:
+    def __init__(self, samples, sample_rate):
+        self.samples, self.sample_rate = samples, sample_rate
+
+
+class Kokoro:
+    """Kokoro v1.1-zh con los fonemas de misaki (en vez del léxico de sherpa-onnx)"""
+
+    def __init__(self, d, threads):
+        import logging
+        import jieba
+        from misaki import zh
+        from pypinyin import load_phrases_dict, load_single_dict, pinyin
+        jieba.setLogLevel(logging.ERROR)
+        phrases, self.single = {}, {}
+        # pinyin del curso: las palabras del vocabulario suenan como las enseña la app (polifónicos)
+        for f in sorted(glob.glob(f'{CONTENT}/vocab/hsk*.json')):  # orden por nivel: gana el primero
+            for t in json.load(open(f, encoding='utf-8')):
+                w, r = t['term'], (t.get('reading') or '').split()
+                if not re.fullmatch(r'[一-鿿]+', w) or len(r) != len(w):
+                    continue
+                if len(w) > 1:
+                    phrases.setdefault(w, [[x] for x in r])
+                    jieba.add_word(w)
+                else:
+                    self.single.setdefault(w, []).append((t.get('level') or 'HSK9', r[0]))
+        for w, opts in self.single.items():
+            low = min(lv for lv, _ in opts)
+            cands = [x for lv, x in opts if lv == low]
+            common = pinyin(w)[0][0]
+            self.single[w] = common if common in cands else cands[0]
+        load_phrases_dict(phrases)
+        self._load_single, self._pinyin = load_single_dict, pinyin
+        self.g2p = zh.ZHG2P(version='1.1')
+        self.tok = {}
+        for line in open(f'{d}/tokens.txt', encoding='utf-8'):
+            a = line.rstrip('\n').rsplit(' ', 1)
+            self.tok[a[0] or ' '] = int(a[1])
+        self.voices = np.fromfile(f'{d}/voices.bin', dtype=np.float32).reshape(-1, 510, 1, 256)
+        so = ort.SessionOptions()
+        so.intra_op_num_threads = threads
+        self.sess = ort.InferenceSession(f'{d}/model.onnx', so, providers=['CPUExecutionProvider'])
+
+    def phonemes(self, text, reading=None):
+        c = text.rstrip('。')
+        if reading or c in self.single:  # palabra de un carácter: con la lectura que enseña el curso
+            from pypinyin.constants import PINYIN_DICT
+            old = PINYIN_DICT.get(ord(c))
+            self._load_single({ord(c): reading or self.single[c]})
+            try:
+                ps = self.g2p(text)[0]
+                # el ajuste de tonos trata 得, 地, 着... como partículas átonas: solas, con el tono de su lectura
+                return re.sub(r'[1-5]', str(tone_of(reading or self.single[c])), ps, count=1)
+            finally:
+                if old is None: PINYIN_DICT.pop(ord(c), None)
+                else: PINYIN_DICT[ord(c)] = old
+        return self.g2p(text)[0]
+
+    def generate(self, text, sid, speed, reading=None):
+        ids = [self.tok[ch] for ch in self.phonemes(text, reading) if ch in self.tok][:508]
+        out = self.sess.run(None, {'tokens': np.array([[0] + ids + [0]], np.int64),
+                                   'style': self.voices[sid, len(ids)].reshape(1, 256),
+                                   'speed': np.array([speed], np.float32)})[0]
+        return Audio(out.astype(np.float32), 24000)
 
 
 def opt(args, name, default=None):
@@ -131,9 +221,17 @@ def main():
                     prev, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, prev + (x != y))
             return d[-1]
 
-        def clean(text, samples, sr):
-            want = syl(text)
-            return edits(want, syl(hear(samples, sr))) <= (0 if len(want) <= 8 else 1)
+        def plain(r):
+            import unicodedata
+            r = r.replace('ü', 'v').replace('Ü', 'v')
+            return ''.join(ch for ch in unicodedata.normalize('NFD', r) if not unicodedata.combining(ch)).lower()
+
+        def clean(text, samples, sr, reading=None):
+            heard = hear(samples, sr)
+            if reading:  # el reconocedor escribe 还 aunque oiga huán: vale el carácter mismo o un homófono de la lectura
+                return re.sub(r'[^一-鿿]', '', heard) == text or syl(heard) == [plain(reading)]
+            # todas las sílabas, sin margen: antes las frases largas podían pasar con una sílaba de más o de menos
+            return edits(syl(text), syl(heard)) == 0
 
     keys = set()
     for lv in levels:
@@ -141,14 +239,7 @@ def main():
     if shard:  # reparto por posición en la lista ordenada: partes de tamaño parecido
         i, n = map(int, shard.split('/'))
         keys = {k for j, k in enumerate(sorted(keys)) if j % n == i}
-    d = f'{model}/kokoro-multi-lang-v1_1'
-    tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(
-        model=sherpa_onnx.OfflineTtsModelConfig(
-            kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=f'{d}/model.onnx', voices=f'{d}/voices.bin', tokens=f'{d}/tokens.txt',
-                                                           data_dir=f'{d}/espeak-ng-data', dict_dir=f'{d}/dict',
-                                                           lexicon=f'{d}/lexicon-us-en.txt,{d}/lexicon-zh.txt'),
-            num_threads=threads),
-        rule_fsts=f'{d}/date-zh.fst,{d}/number-zh.fst'))
+    tts = Kokoro(f'{model}/kokoro-multi-lang-v1_1', threads)
     os.makedirs(OUT, exist_ok=True)
     mpath = f'{OUT}/manifest.json'
     manifest = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {}  # se suma a lo que ya hay
@@ -161,6 +252,7 @@ def main():
     failed = json.load(open(fpath, encoding='utf-8')) if os.path.exists(fpath) else {}
     for i, key in enumerate(todo, 1):
         text, _, p = key.partition('|p')
+        text, _, reading = text.partition('|r')
         mp3 = f'{OUT}/{kid(key)}.mp3'
         if os.path.exists(mp3):
             manifest[key] = kid(key)
@@ -168,9 +260,9 @@ def main():
         if key in failed and not rescue: continue
         chosen = None
         for sid, speed, suf in (rescue_order(key) if (rec and rescue) else voice_order(key) if rec else [(voice_for(key), BASE_SPEED, '')]):
-            a = tts.generate(text + suf, sid=sid, speed=speed)
+            a = tts.generate(text + suf, sid=sid, speed=speed, reading=reading or None)
             if chosen is None: chosen = a  # por si ninguna sale limpia, no se usa (se omite), pero se conserva el 1.º
-            if rec is None or clean(text, a.samples, a.sample_rate):
+            if rec is None or clean(text, a.samples, a.sample_rate, reading or None):
                 chosen = a
                 break
         else:

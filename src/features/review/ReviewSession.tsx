@@ -223,7 +223,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   const flip = useCallback(() => {
     if (flipped || !card || !lang || !term) return;
     setFlipped(true);
-    if (kind !== 'listen') speak(term.term, lang.locale, { rate });
+    if (kind !== 'listen') speak(term.term, lang.locale, { rate, reading: term.reading });
   }, [flipped, card, lang, term, kind, rate]);
 
   const submitTyped = useCallback(() => {
@@ -249,7 +249,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     setTypedResult(r);
     setSuggested(suggestGrade(r, Date.now() - shownAt.current));
     setFlipped(true);
-    speak(term.term, lang.locale, { rate });
+    speak(term.term, lang.locale, { rate, reading: term.reading });
   }, [term, lang, flipped, typed, rate, kind, content]);
 
   const reset = () => {
@@ -661,7 +661,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                 </p>
               )}
               <TermText lang={lang} term={term} size="lg" />
-              <SpeakButton text={term.term} locale={lang.locale} />
+              <SpeakButton text={term.term} reading={term.reading} locale={lang.locale} />
               <p className="text-2xl font-semibold tracking-tight">{term.meaning.es}</p>
               {typedResult?.feedback && <p className="text-sm text-ink-2">{typedResult.feedback}</p>}
               {example && (

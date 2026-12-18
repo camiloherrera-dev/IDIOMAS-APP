@@ -12,13 +12,15 @@ interface Props {
   label?: string;
   /** velocidad relativa a la del perfil (p. ej. 0.7 para "lento") */
   slow?: boolean;
+  /** lectura de la palabra, para los caracteres con varias (还 hái / huán) */
+  reading?: string;
 }
 
 // sm es visualmente compacto pero su área táctil llega a 44px con el pseudo-elemento
 const SIZES = { sm: "size-9 relative after:absolute after:-inset-1 after:content-['']", md: 'size-11', lg: 'size-16' } as const;
 const ICON = { sm: 18, md: 22, lg: 30 } as const;
 
-export function SpeakButton({ text, locale, size = 'md', className, label = 'Escuchar', slow }: Props) {
+export function SpeakButton({ text, locale, size = 'md', className, label = 'Escuchar', slow, reading }: Props) {
   const profile = useProfile();
   const [playing, setPlaying] = useState(false);
   const supported = ttsSupported();
@@ -34,7 +36,7 @@ export function SpeakButton({ text, locale, size = 'md', className, label = 'Esc
         e.stopPropagation();
         setPlaying(true);
         const rate = (profile?.voiceRate ?? 0.9) * (slow ? 0.7 : 1);
-        speak(text, locale, { rate, onEnd: () => setPlaying(false) });
+        speak(text, locale, { rate, reading, onEnd: () => setPlaying(false) });
       }}
       className={cn(
         'pressable inline-flex shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent',

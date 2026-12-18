@@ -98,6 +98,8 @@ export interface SpeakOptions {
   onStart?: () => void;
   /** no arrancó en 2,5 s: casi siempre, el navegador exige un toque (iOS) */
   onBlocked?: () => void;
+  /** lectura de la palabra (p. ej. «huán» para 还): en caracteres con varias lecturas suena la que se enseña */
+  reading?: string;
 }
 
 /** enunciados vivos: evita que Chrome los recolecte antes de terminar (y no avise el final) */
@@ -272,11 +274,16 @@ export async function prefetchAudio(texts: (string | undefined)[], locale: strin
 /** ¿hay audio pregrabado para este texto? (sirve aunque el navegador no tenga voz para el idioma) */
 export const hasClip = (text: string, locale: string) => clipUrl(text, locale) !== undefined;
 
-/** URL del audio pregrabado para un texto (y tono, para las voces de los diálogos), si existe */
-export function clipUrl(text: string, locale: string, pitch = 1): string | undefined {
+/**
+ * URL del audio pregrabado para un texto (y tono, para las voces de los diálogos), si existe.
+ * Con `reading`, primero busca el audio de esa lectura (`还|rhuán`): los caracteres con varias lecturas tienen uno por cada una.
+ */
+export function clipUrl(text: string, locale: string, pitch = 1, reading?: string): string | undefined {
   const lang = langOf(locale);
   const clean = clipKey(text, locale);
-  const id = manifests.get(lang)?.[pitch === 1 ? clean : `${clean}|p${pitch}`];
+  const m = manifests.get(lang);
+  const id =
+    (reading && pitch === 1 ? m?.[`${clean}|r${reading.trim()}`] : undefined) ?? m?.[pitch === 1 ? clean : `${clean}|p${pitch}`];
   return id ? `${clipBase()}/${lang}/${id}.mp3` : undefined;
 }
 
@@ -335,7 +342,7 @@ function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: (
 
 export function speak(text: string, locale: string, { rate = 0.9, ...opts }: SpeakOptions = {}): void {
   void preloadAudio(locale);
-  const url = clipUrl(text, locale);
+  const url = clipUrl(text, locale, 1, opts.reading);
   const tts = () => {
     if (!ttsSupported() || !text.trim()) {
       opts.onEnd?.();
