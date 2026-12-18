@@ -7,7 +7,7 @@ import { Mascot } from '@/components/hanko/Mascot';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { Sheet } from '@/components/ui/Sheet';
-import { computeStreak } from '@/core/gamification';
+import { computeStreak, streakDay } from '@/core/gamification';
 import { CLASSES, RANKS, materialLabel, titleTarget } from '@/core/gamification/ranks';
 import type { LanguagePack } from '@/core/types';
 import { db } from '@/db';
@@ -213,7 +213,7 @@ function useLangStats(langId: string | undefined) {
       db.lessonProgress.where('langId').equals(langId).count(),
       db.cards.where('langId').equals(langId).toArray(),
     ]);
-    const streak = computeStreak(days.filter((d) => d.xp > 0).map((d) => d.date)).current;
+    const streak = computeStreak(days.filter(streakDay).map((d) => d.date)).current;
     const words = new Set(cards.filter((c) => c.kind !== 'hand').map((c) => c.termId)).size;
     return { streak, lessons, words };
   }, [langId]);
