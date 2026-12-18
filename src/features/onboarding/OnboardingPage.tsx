@@ -6,10 +6,14 @@ import { LangBadge } from '@/components/LangBadge';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { IconButton } from '@/components/ui/IconButton';
-import { db, DEFAULT_PROFILE, requestPersistence } from '@/db';
+import { Segmented } from '@/components/ui/Segmented';
+import { AUTO_PALETTE } from '@/core/palettes';
+import { db, DEFAULT_PROFILE, requestPersistence, type ThemePref } from '@/db';
+import { useApplyTheme } from '@/hooks/useTheme';
+import { PaletteGrid } from '@/features/settings/PalettePicker';
 import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
-import { languages } from '@/languages';
+import { getLanguage, languages } from '@/languages';
 import { isIOS, isStandalone } from '@/app/InstallBanner';
 import { PactStep } from './PactStep';
 
@@ -30,9 +34,14 @@ export function OnboardingPage() {
   const [name, setName] = useState('');
   const [langs, setLangs] = useState<string[]>([]);
   const [goal, setGoal] = useState(3);
-  // el último paso siempre es el pacto: se sella para entrar
-  const steps = showInstall ? 5 : 4;
+  const [palette, setPalette] = useState(AUTO_PALETTE);
+  const [theme, setTheme] = useState<ThemePref>('system');
+  // pasos: 0 nombre · 1 idiomas · 2 tema · 3 meta · (4 instalar en iPhone) · último, el pacto (se sella para entrar)
+  const steps = showInstall ? 6 : 5;
   const pactStep = steps - 1;
+  const firstLang = getLanguage(langs[0]) ?? languages[0];
+  // la bienvenida se ve con el tema que se va eligiendo (desde el paso del tema; antes, el de siempre)
+  useApplyTheme(theme, firstLang, step >= 2 ? palette : undefined);
 
   const finish = async () => {
     await db.profile.put({
@@ -41,6 +50,8 @@ export function OnboardingPage() {
       langs,
       activeLang: langs[0],
       dailyLessons: goal,
+      palette,
+      theme,
       onboarded: true,
       createdAt: Date.now(),
       updatedAt: Date.now(),
@@ -151,6 +162,28 @@ export function OnboardingPage() {
 
           {step === 2 && (
             <>
+              <h1 className="text-[2rem] leading-tight font-bold tracking-tight">Elige tu tema</h1>
+              <p className="mt-2 text-ink-2">Colores para estudiar a gusto. Puedes cambiarlos cuando quieras en Ajustes.</p>
+              <div className="mt-6">
+                <Segmented<ThemePref>
+                  label="Modo"
+                  value={theme}
+                  onChange={setTheme}
+                  options={[
+                    { value: 'system', label: 'Como el teléfono' },
+                    { value: 'light', label: 'Claro' },
+                    { value: 'dark', label: 'Oscuro' },
+                  ]}
+                />
+              </div>
+              <div className="mt-5 pb-2">
+                <PaletteGrid value={palette} lang={firstLang} onChange={setPalette} />
+              </div>
+            </>
+          )}
+
+          {step === 3 && (
+            <>
               <h1 className="text-[2rem] leading-tight font-bold tracking-tight">Tu meta diaria</h1>
               <p className="mt-2 text-ink-2">
                 Lecciones nuevas al día, más tu repaso. Lo importante es la constancia; puedes cambiarla luego.
@@ -183,7 +216,7 @@ export function OnboardingPage() {
 
           {step === pactStep && <PactStep onDone={() => void finish()} />}
 
-          {step === 3 && step !== pactStep && (
+          {step === 4 && step !== pactStep && (
             <>
               <h1 className="text-[2rem] leading-tight font-bold tracking-tight">Instálala en tu iPhone</h1>
               <p className="mt-2 text-ink-2">

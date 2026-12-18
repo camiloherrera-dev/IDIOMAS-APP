@@ -17,7 +17,7 @@ async function seedLessonsToday(page: import('@playwright/test').Page, n: number
               langId: 'de',
               status: 'completed',
               bestScore: 1,
-              completedAt: now - (i + 1) * 60_000,
+              completedAt: now - (i + 1) * 1000, // segundos, no minutos: cerca de la medianoche caerían en el día anterior
               _ts: now,
             });
           }

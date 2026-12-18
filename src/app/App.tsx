@@ -69,6 +69,10 @@ const ReviewSession = lazy(() =>
 );
 const AccountPage = lazy(() => import('@/features/account/AccountPage').then((m) => ({ default: m.AccountPage })));
 const AccountConflict = lazy(() => import('@/features/account/AccountConflict').then((m) => ({ default: m.AccountConflict })));
+// solo en desarrollo: ver la pantalla de ascenso sin pasar la prueba (/_demo/ascenso/2)
+const RankUpDemo = import.meta.env.DEV
+  ? lazy(() => import('@/features/test/RankUpDemo').then((m) => ({ default: m.RankUpDemo })))
+  : null;
 const SettingsPage = lazy(() =>
   import('@/features/settings/SettingsPage').then((m) => ({
     default: m.SettingsPage,
@@ -192,6 +196,7 @@ export function App() {
                 }
               />
               <Route path="refuerzo/:skill" element={<SkillPage />} />
+              {RankUpDemo && <Route path="_demo/ascenso/:to" element={<RankUpDemo />} />}
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

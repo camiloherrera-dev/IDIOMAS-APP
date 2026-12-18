@@ -418,7 +418,7 @@
  * La mascota del pacto, por capas: la X y la Y van por separado para que el salto sea una parábola,
  * el cuerpo se estira, se aplasta y gira al apretar el sello, y los pies se esconden dentro del cuerpo
  * al despegar (la base entintada queda como cara del sello) y vuelven a salir al regresar.
- * Duración total: STAMP_TOTAL_MS en PactStep.tsx (1650 ms); impacto al 36 % (600 ms).
+ * Duración total: STAMP_TOTAL_MS en SealStamp.tsx (1650 ms); impacto al 36 % (600 ms).
  */
 .pact-mascot {
   --feet-in: -12%;

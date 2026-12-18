@@ -1,20 +1,10 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
-import { useReducedMotion } from 'motion/react';
+import { useRef, useState } from 'react';
+import { SealStamp, hankoAsset, type SealStampHandle, type StampPhase } from '@/components/hanko/SealStamp';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
-import { playStamp } from '@/core/audio';
 import { RANKS } from '@/core/gamification/ranks';
 
-const ASSET = (name: string) => `${import.meta.env.BASE_URL}hanko/${name}`;
-
-/** momentos de la animación (ms): el sello cae, golpea, se queda un instante y se va */
-export const STAMP_IMPACT_MS = 600;
-/** el sello empieza a levantarse: ahí se descubre la marca */
-export const STAMP_LIFT_MS = 880;
-/** vuelve a su sitio y le salen los pies (igual que la duración de las animaciones .pact-go en index.css) */
-export const STAMP_TOTAL_MS = 1650;
-
-type Phase = 'idle' | 'stamping' | 'done';
+export { STAMP_IMPACT_MS, STAMP_LIFT_MS, STAMP_TOTAL_MS } from '@/components/hanko/SealStamp';
 
 const CLAUSES: { title: string; text: string }[] = [
   {
@@ -34,49 +24,9 @@ const CLAUSES: { title: string; text: string }[] = [
  * roja de Hanko, vuelve a su sitio, le salen los pies y celebra. Solo entonces aparece el botón para entrar.
  */
 export function PactStep({ onDone }: { onDone: () => void }) {
-  const reduce = useReducedMotion();
-  const [phase, setPhase] = useState<Phase>('idle');
-  const [inked, setInked] = useState(false);
-  const timers = useRef<number[]>([]);
-  const mascotRef = useRef<HTMLDivElement>(null);
-  const zoneRef = useRef<HTMLButtonElement>(null);
-  /** salto de la mascota hasta la zona (px), medido al tocar */
-  const [jump, setJump] = useState({ dx: 0, dy: 0 });
-
-  useEffect(() => {
-    // las imágenes de la animación se piden antes del toque para que no haya salto
-    for (const f of ['imprint.webp', 'mascot-happy.webp', 'mascot-body.webp', 'mascot-feet.webp']) new Image().src = ASSET(f);
-    const t = timers.current;
-    return () => t.forEach((id) => window.clearTimeout(id));
-  }, []);
-
-  const seal = () => {
-    if (phase !== 'idle') return;
-    if (reduce) {
-      setInked(true);
-      setPhase('done');
-      return;
-    }
-    const m = mascotRef.current?.getBoundingClientRect();
-    const z = zoneRef.current?.getBoundingClientRect();
-    if (m && z) {
-      // la base del cuerpo (sin pies, al 86,8 % de la altura) cae un poco por debajo del centro de la zona
-      setJump({ dx: z.left + z.width / 2 - (m.left + m.width / 2), dy: z.top + z.height * 0.6 - (m.top + m.height * 0.868) });
-    }
-    setPhase('stamping');
-    timers.current.push(
-      window.setTimeout(() => {
-        playStamp();
-        try {
-          navigator.vibrate?.([18, 30, 12]);
-        } catch {
-          /* sin vibración */
-        }
-      }, STAMP_IMPACT_MS),
-      window.setTimeout(() => setInked(true), STAMP_LIFT_MS),
-      window.setTimeout(() => setPhase('done'), STAMP_TOTAL_MS),
-    );
-  };
+  const [phase, setPhase] = useState<StampPhase>('idle');
+  const stamp = useRef<SealStampHandle>(null);
+  const seal = () => stamp.current?.seal();
 
   const done = phase === 'done';
 
@@ -119,66 +69,21 @@ export function PactStep({ onDone }: { onDone: () => void }) {
         </ol>
 
         {/* zona de sellado: la mascota salta desde su sitio y estampa */}
-        <div className="mt-3 flex items-center gap-3 border-t border-dashed border-line pt-3">
-          {/* hueco fijo del tamaño de la pose de celebración: al cambiar de pose no se mueve la zona del sello */}
-          <div className="relative z-10 flex h-[6.6rem] w-[6.5rem] shrink-0 items-end justify-center">
-            {done ? (
-              <img
-                src={ASSET('mascot-happy.webp')}
-                alt=""
-                width={104}
-                height={106}
-                className="pact-pop h-[6.6rem] w-[6.5rem] object-contain"
-              />
-            ) : (
-              // cuerpo y pies por separado: los pies se esconden dentro del cuerpo mientras sella
-              <div
-                ref={mascotRef}
-                aria-hidden
-                className={cn('pact-mascot relative h-[6.25rem] w-[5.3rem]', phase === 'stamping' && 'pact-go')}
-                style={{ '--dx': `${jump.dx}px`, '--dy': `${jump.dy}px` } as CSSProperties}
-              >
-                <div className="pact-x">
-                  <span className="pact-shadow" />
-                  <div className="pact-y">
-                    <div className="pact-body">
-                      <img className="pact-feet" src={ASSET('mascot-feet.webp')} alt="" width={85} height={100} />
-                      <img src={ASSET('mascot-body.webp')} alt="" width={85} height={100} />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            )}
-          </div>
-          <div className="relative flex flex-1 justify-center">
-            <button
-              ref={zoneRef}
-              type="button"
-              disabled={phase !== 'idle'}
-              aria-label="Sellar el pacto"
-              className={cn(
-                'pact-zone relative flex size-[6.75rem] items-center justify-center rounded-[1.1rem] text-center',
-                inked ? 'pact-zone-inked' : 'pact-zone-empty pressable',
-              )}
-            >
-              {inked ? (
-                <img
-                  src={ASSET('imprint.webp')}
-                  alt="Sello de Hanko"
-                  width={96}
-                  height={96}
-                  className={cn('size-24 -rotate-6', !reduce && 'pact-ink')}
-                />
-              ) : phase === 'stamping' ? null : (
-                <span className="px-2 text-[0.8rem] leading-snug font-semibold text-ink-3">
-                  Toca aquí
-                  <br />
-                  para sellar
-                </span>
-              )}
-            </button>
-          </div>
-        </div>
+        <SealStamp
+          ref={stamp}
+          className="mt-3 border-t border-dashed border-line pt-3"
+          imprintSrc={hankoAsset('imprint.webp')}
+          imprintAlt="Sello de Hanko"
+          zoneLabel="Sellar el pacto"
+          prompt={
+            <>
+              Toca aquí
+              <br />
+              para sellar
+            </>
+          }
+          onPhase={setPhase}
+        />
       </div>
 
       <p className="mt-3 text-center text-sm text-ink-2" aria-live="polite">

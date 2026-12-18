@@ -27,6 +27,10 @@ export async function onboard(page: Page, langName: string) {
   await page.getByRole('button', { name: new RegExp(langName) }).click();
   await shot(page, '02-idiomas');
   await page.getByRole('button', { name: 'Continuar' }).click();
+  // paso del tema: se deja el que viene (Automática, como el teléfono)
+  await expect(page.getByRole('heading', { name: 'Elige tu tema' })).toBeVisible();
+  await shot(page, '02a-tema');
+  await page.getByRole('button', { name: 'Continuar' }).click();
   await page.getByRole('radio', { name: /Normal/ }).click();
   // en iPhone hay un paso extra con instrucciones de instalación antes del pacto
   const sealBtn = page.getByRole('button', { name: 'Sellar el pacto' });

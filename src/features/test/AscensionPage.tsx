@@ -1,20 +1,18 @@
 import { Crown, LockSimple, Sparkle } from '@phosphor-icons/react';
-import { motion, useReducedMotion } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { ascend, recordSimulacro } from '@/core/gamification/actions';
-import { ASCENT_SCORE, CLASSES, RANKS, title } from '@/core/gamification/ranks';
-import { HankoSeal } from '@/components/hanko/HankoSeal';
-import { Mascot } from '@/components/hanko/Mascot';
+import { ASCENT_SCORE } from '@/core/gamification/ranks';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
 import { hasExam } from '@/core/exams';
 import { announceAchievements, completePractice } from '../session/complete';
 import { ExamFlow } from './ExamFlow';
+import { RankUp } from './RankUp';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
 import { SessionSummaryView } from '../session/SessionSummaryView';
 
@@ -23,7 +21,6 @@ export function AscensionPage() {
   const { lang, content } = useActiveLanguage();
   const rank = useRank(lang, content);
   const navigate = useNavigate();
-  const reduce = useReducedMotion();
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [started, setStarted] = useState(false);
   const [result, setResult] = useState<{
@@ -34,6 +31,8 @@ export function AscensionPage() {
     to: number;
     /** clase con la que se ascendió */
     from: number;
+    /** nombre del nivel aprobado (se guarda: tras ascender, el «nivel siguiente» ya es otro) */
+    level?: string;
   } | null>(null);
 
   const level = rank?.nextLevel?.id;
@@ -44,45 +43,19 @@ export function AscensionPage() {
   if (!lang || !content || !rank) return <ScreenSkeleton />;
 
   if (result?.ascended) {
-    const r = RANKS[result.to];
-    const t = title(result.to, 0, lang.id);
-    const prev = title(result.to - 1, result.from, lang.id);
     return (
-      <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col items-center justify-center px-6 text-center">
-        <motion.div
-          initial={reduce ? false : { scale: 0.6, opacity: 0, rotate: -12 }}
-          animate={{ scale: 1, opacity: 1, rotate: 0 }}
-          transition={{ type: 'spring', stiffness: 160, damping: 14 }}
-          className="hanko relative"
-        >
-          <Mascot rank={result.to} size={120} mood="happy" pose="wave" />
-          <HankoSeal size={64} className="absolute -right-12 bottom-0" />
-        </motion.div>
-        <motion.div initial={reduce ? false : { y: 16, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.35 }}>
-          <p className="mt-8 text-sm font-semibold tracking-[0.2em] text-accent uppercase">Ascenso</p>
-          <h1 className="font-hk-serif mt-2 text-4xl font-bold tracking-tight">Sello de {r.es}</h1>
-          {lang.id in { zh: 1, de: 1, pt: 1, en: 1 } && (
-            <p className="mt-1 text-lg text-ink-3">{lang.id === 'zh' ? `${r.zh}印` : r[lang.id as 'de' | 'pt' | 'en']}</p>
-          )}
-          <p className="mx-auto mt-6 max-w-[34ch] text-ink-2">
-            {result.score === undefined
-              ? 'Dominaste lo que enseña el curso y ascendiste como '
-              : `Aprobaste la prueba de ${rank.nextLevel?.name ?? 'nivel'} con ${Math.round(result.score * 100)} % y ascendiste como `}
-            <strong className="text-ink">{prev.es}</strong>. Queda guardado en tu perfil.
-          </p>
-          <p className="mx-auto mt-3 max-w-[34ch] text-sm text-ink-3">
-            Ahora eres <strong className="text-ink-2">{t.es}</strong>
-            {t.target && <> ({t.target})</>}. Nueva meta: {CLASSES[CLASSES.length - 1].es} de {r.es}, con el XP que ganes en este
-            rango.
-          </p>
-        </motion.div>
-        <Button size="lg" className="mt-8 w-full" onClick={() => navigate('/perfil', { replace: true })}>
-          Ver mi rango
-        </Button>
-        <Button size="lg" variant="ghost" className="mt-2 w-full" onClick={() => navigate('/', { replace: true })}>
-          Ir a Hoy
-        </Button>
-      </div>
+      <RankUp
+        lang={lang}
+        to={result.to}
+        from={result.from}
+        reason={
+          result.score === undefined
+            ? 'Dominaste lo que enseña el curso'
+            : `Aprobaste la prueba de ${result.level ?? rank.nextLevel?.name ?? 'nivel'} con ${Math.round(result.score * 100)} %`
+        }
+        onProfile={() => navigate('/perfil', { replace: true })}
+        onToday={() => navigate('/', { replace: true })}
+      />
     );
   }
 
@@ -189,7 +162,10 @@ export function AscensionPage() {
           await completePractice(lang.id, summary, 'test');
           const from = rank.index;
           const ascended = score.passed && (await ascend(lang.id, to, undefined, from));
-          if (ascended) await announceAchievements();
+          if (ascended) {
+            await announceAchievements();
+            setResult({ ascended, to, from, score: score.total, level: level.name });
+          }
           if (ascended || score.passed) {
             return {
               title: `Sello de ${nextRank.es}`,
@@ -247,7 +223,7 @@ export function AscensionPage() {
           const from = rank.index;
           const ascended = score >= ASCENT_SCORE && (await ascend(lang.id, to, undefined, from));
           if (ascended) await announceAchievements();
-          setResult({ summary, score, ascended, to, from });
+          setResult({ summary, score, ascended, to, from, level: rank.nextLevel?.name });
         })();
       }}
     />
