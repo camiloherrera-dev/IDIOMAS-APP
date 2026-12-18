@@ -8,9 +8,11 @@
  *   GOOGLE_CLIENT_ID      opcional: activa "Continuar con Google"
  *   GOOGLE_CLIENT_SECRET  opcional
  *   ALLOWED_ORIGINS       opcional: otros orígenes permitidos, separados por coma
+ *   SMTP_USER, SMTP_PASS  opcional: correo para recuperar la contraseña (ver mail.ts)
  */
 import { betterAuth, type BetterAuthOptions } from 'better-auth';
 import { getPool } from './db.js';
+import { mailEnabled, sendPasswordReset } from './mail.js';
 
 const env = (name: string) => process.env[name]?.trim() || undefined;
 
@@ -49,7 +51,20 @@ export function authOptions(): BetterAuthOptions {
       ...extraOrigins,
       ...(dev ? ['http://localhost:*', 'http://127.0.0.1:*'] : []),
     ],
-    emailAndPassword: { enabled: true, minPasswordLength: 8, maxPasswordLength: 128, autoSignIn: true },
+    emailAndPassword: {
+      enabled: true,
+      minPasswordLength: 8,
+      maxPasswordLength: 128,
+      autoSignIn: true,
+      // recuperar la contraseña: enlace por correo que vale una hora y cierra las demás sesiones al usarse
+      sendResetPassword: mailEnabled()
+        ? async ({ user, url }) => {
+            await sendPasswordReset(user.email, user.name, url);
+          }
+        : undefined,
+      resetPasswordTokenExpiresIn: 60 * 60,
+      revokeSessionsOnPasswordReset: true,
+    },
     socialProviders: googleEnabled()
       ? { google: { clientId: env('GOOGLE_CLIENT_ID')!, clientSecret: env('GOOGLE_CLIENT_SECRET')!, prompt: 'select_account' } }
       : {},
@@ -69,6 +84,9 @@ export function authOptions(): BetterAuthOptions {
         '/sign-up/email': { window: 60 * 60, max: 5 },
         '/change-password': { window: 60, max: 5 },
         '/delete-user': { window: 60, max: 5 },
+        // pocos correos por hora y por IP, para que nadie llene buzones ajenos
+        '/request-password-reset': { window: 60 * 60, max: 5 },
+        '/reset-password': { window: 60, max: 10 },
       },
     },
     advanced: { ipAddress: { ipAddressHeaders: ['x-real-ip', 'x-forwarded-for'] } },

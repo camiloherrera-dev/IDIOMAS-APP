@@ -5,7 +5,8 @@
  *   npm run build && npm run serve:full          → http://localhost:4174
  *
  * Variables opcionales: PORT, PGLITE_DIR (carpeta para que los datos persistan),
- * DATABASE_URL (para usar una base real en vez de PGlite).
+ * DATABASE_URL (para usar una base real en vez de PGlite), MAIL_OUTBOX (archivo donde se guardan los correos
+ * en vez de enviarlos; por defecto uno en la carpeta temporal).
  */
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
@@ -26,6 +27,9 @@ if (!process.env.DATABASE_URL) {
 }
 process.env.BETTER_AUTH_SECRET ??= 'solo-para-desarrollo-local-0123456789abcdef';
 process.env.BETTER_AUTH_URL ??= `http://localhost:${PORT}`;
+// los correos (recuperar contraseña) no se envían: quedan en este archivo, una línea JSON por correo
+process.env.MAIL_OUTBOX ??= join((await import('node:os')).tmpdir(), `hanko-correos-${PORT}.jsonl`);
+console.log(`correos de prueba en ${process.env.MAIL_OUTBOX}`);
 
 type Handler = (request: Request) => Response | Promise<Response>;
 type Mod = Partial<Record<'GET' | 'POST' | 'DELETE' | 'OPTIONS', Handler>>;

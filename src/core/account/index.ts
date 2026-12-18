@@ -35,6 +35,8 @@ function explain(error: { code?: string; message?: string; status?: number } | n
     INVALID_EMAIL: 'Ese correo no es válido.',
     INVALID_PASSWORD: 'La contraseña no es correcta.',
     SESSION_EXPIRED: 'Por seguridad, vuelve a iniciar sesión y repite la acción.',
+    INVALID_TOKEN: 'El enlace venció o ya se usó. Pide uno nuevo.',
+    RESET_PASSWORD_DISABLED: 'La recuperación de contraseña no está disponible todavía.',
   };
   if (map[code]) return map[code];
   if (error?.status === 429) return 'Demasiados intentos. Espera un minuto.';
@@ -71,7 +73,7 @@ async function enter(user: AccountUser, database: LingoDB = db) {
 
 /** consulta el servidor y la sesión. Se llama una vez al abrir la app. */
 export async function initAccount(database: LingoDB = db): Promise<void> {
-  let config: { accounts?: boolean; google?: boolean } | null = null;
+  let config: { accounts?: boolean; google?: boolean; reset?: boolean } | null = null;
   try {
     const res = await fetch(`${BASE}api/config`, { credentials: 'same-origin' });
     if (res.ok && res.headers.get('content-type')?.includes('json')) config = await res.json();
@@ -92,7 +94,7 @@ export async function initAccount(database: LingoDB = db): Promise<void> {
     useAccount.setState({ status: 'unavailable', user: null });
     return;
   }
-  useAccount.setState({ google: Boolean(config.google) });
+  useAccount.setState({ google: Boolean(config.google), reset: Boolean(config.reset) });
   try {
     const { data } = await auth().getSession();
     if (data?.user) await enter({ id: data.user.id, name: data.user.name, email: data.user.email }, database);
@@ -119,6 +121,22 @@ export async function signIn(email: string, password: string): Promise<Result> {
   if (error || !data?.user) return { ok: false, error: explain(error) };
   await enter({ id: data.user.id, name: data.user.name, email: data.user.email });
   return { ok: true };
+}
+
+/**
+ * pide el correo para elegir una contraseña nueva. Responde lo mismo exista o no la cuenta
+ * (no revela qué correos están registrados). El enlace lleva a /restablecer?token=…
+ */
+export async function requestPasswordReset(email: string): Promise<Result> {
+  const redirectTo = new URL(`${BASE}restablecer`, origin()).toString();
+  const { error } = await auth().requestPasswordReset({ email: email.trim(), redirectTo });
+  return error ? { ok: false, error: explain(error) } : { ok: true };
+}
+
+/** cambia la contraseña con el token del correo; cierra las demás sesiones */
+export async function resetPassword(token: string, newPassword: string): Promise<Result> {
+  const { error } = await auth().resetPassword({ token, newPassword });
+  return error ? { ok: false, error: explain(error) } : { ok: true };
 }
 
 /** redirige a Google; al volver, initAccount encuentra la sesión */

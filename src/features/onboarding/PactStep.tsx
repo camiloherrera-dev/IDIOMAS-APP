@@ -14,7 +14,7 @@ const CLAUSES: { title: string; text: string }[] = [
   { title: 'Ganas sellos y subes de rango', text: 'Un sello nuevo por cada nivel que apruebas.' },
   {
     title: 'La meta es el examen',
-    text: 'Niveles oficiales, con pruebas y simulacros.',
+    text: 'Los niveles de los exámenes oficiales, con pruebas y simulacros.',
   },
 ];
 

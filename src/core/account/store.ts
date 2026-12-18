@@ -14,8 +14,16 @@ interface AccountStore {
   user: AccountUser | null;
   /** el servidor ofrece "Continuar con Google" */
   google: boolean;
+  /** el servidor puede enviar correos para recuperar la contraseña */
+  reset: boolean;
   /** sin conexión: se muestra la cuenta guardada y se sincroniza al volver */
   offline: boolean;
 }
 
-export const useAccount = create<AccountStore>(() => ({ status: 'loading', user: null, google: false, offline: false }));
+export const useAccount = create<AccountStore>(() => ({
+  status: 'loading',
+  user: null,
+  google: false,
+  reset: false,
+  offline: false,
+}));

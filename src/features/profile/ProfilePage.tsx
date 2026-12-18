@@ -1,4 +1,4 @@
-import { BookBookmark, CaretRight, ChatsCircle, GearSix, type Icon } from '@phosphor-icons/react';
+import { CaretRight, ChatsCircle, GearSix, Info, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
@@ -99,8 +99,8 @@ export function ProfilePage() {
   const forecastCard = <Forecast buckets={data.fc} />;
   const links = (
     <ul className="card mb-2 divide-y divide-line overflow-hidden">
-      <LinkRow to="/palabras" icon={BookBookmark} label="Vocabulario" />
       <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
+      <LinkRow to="/creditos" icon={Info} label="Créditos y licencias" />
       <li>
         <button
           type="button"

@@ -26,6 +26,7 @@ import {
   deleteAccount,
   importLegacyCode,
   replaceDeviceData,
+  requestPasswordReset,
   signIn,
   signInWithGoogle,
   signOut,
@@ -62,7 +63,8 @@ function useAfterAuth() {
 }
 
 function AuthForms() {
-  const { google } = useAccount();
+  const { google, reset } = useAccount();
+  const [forgot, setForgot] = useState(false);
   const profile = useProfile();
   const afterAuth = useAfterAuth();
   const [params] = useSearchParams();
@@ -134,11 +136,21 @@ function AuthForms() {
           autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
           hint={mode === 'signup' ? 'Mínimo 8 caracteres.' : undefined}
         />
+        {mode === 'signin' && reset && (
+          <button
+            type="button"
+            onClick={() => setForgot(true)}
+            className="-mt-1 self-start text-sm font-semibold text-accent hover:underline"
+          >
+            ¿Olvidaste tu contraseña?
+          </button>
+        )}
         <FormError>{error}</FormError>
         <Button size="lg" type="submit" disabled={busy}>
           {busy ? 'Un momento…' : mode === 'signin' ? 'Iniciar sesión' : 'Crear cuenta'}
         </Button>
       </form>
+      <ForgotSheet open={forgot} onClose={() => setForgot(false)} initialEmail={email} />
 
       {google && (
         <>
@@ -164,6 +176,70 @@ function AuthForms() {
         Si ya usabas la app sin cuenta, tu progreso de este dispositivo se combina con el de la cuenta al entrar.
       </p>
     </div>
+  );
+}
+
+/** pide el enlace para elegir una contraseña nueva */
+function ForgotSheet({ open, onClose, initialEmail }: { open: boolean; onClose: () => void; initialEmail: string }) {
+  const [email, setEmail] = useState(initialEmail);
+  const [busy, setBusy] = useState(false);
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (open) {
+      setEmail(initialEmail);
+      setSent(false);
+      setError(null);
+    }
+  }, [open, initialEmail]);
+
+  return (
+    <Sheet open={open} onClose={onClose} title="Recuperar contraseña">
+      {sent ? (
+        <div className="px-5 pt-1 pb-5">
+          <p className="text-[0.95rem] leading-relaxed text-ink-2" role="status">
+            Si hay una cuenta con <strong className="text-ink">{email.trim()}</strong>, te enviamos un correo con un enlace para
+            elegir una contraseña nueva. Vale una hora. Si no llega en unos minutos, revisa la carpeta de spam.
+          </p>
+          <Button size="lg" className="mt-5 w-full" onClick={onClose}>
+            Entendido
+          </Button>
+        </div>
+      ) : (
+        <form
+          className="flex flex-col gap-4 px-5 pt-1 pb-5"
+          onSubmit={async (e) => {
+            e.preventDefault();
+            setError(null);
+            setBusy(true);
+            const r = await requestPasswordReset(email);
+            setBusy(false);
+            if (r.ok) setSent(true);
+            else setError(r.error);
+          }}
+        >
+          <p className="text-[0.95rem] leading-relaxed text-ink-2">
+            Escribe el correo de tu cuenta y te enviamos un enlace para elegir una contraseña nueva.
+          </p>
+          <Field
+            label="Correo"
+            type="email"
+            required
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            autoComplete="email"
+            inputMode="email"
+            autoCapitalize="off"
+            spellCheck={false}
+          />
+          <FormError>{error}</FormError>
+          <Button size="lg" type="submit" disabled={busy || !email.trim()}>
+            {busy ? 'Enviando…' : 'Enviar enlace'}
+          </Button>
+        </form>
+      )}
+    </Sheet>
   );
 }
 

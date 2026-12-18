@@ -68,11 +68,15 @@ const ReviewSession = lazy(() =>
   })),
 );
 const AccountPage = lazy(() => import('@/features/account/AccountPage').then((m) => ({ default: m.AccountPage })));
+const ResetPasswordPage = lazy(() =>
+  import('@/features/account/ResetPasswordPage').then((m) => ({ default: m.ResetPasswordPage })),
+);
 const AccountConflict = lazy(() => import('@/features/account/AccountConflict').then((m) => ({ default: m.AccountConflict })));
 // solo en desarrollo: ver la pantalla de ascenso sin pasar la prueba (/_demo/ascenso/2)
 const RankUpDemo = import.meta.env.DEV
   ? lazy(() => import('@/features/test/RankUpDemo').then((m) => ({ default: m.RankUpDemo })))
   : null;
+const CreditsPage = lazy(() => import('@/features/profile/CreditsPage').then((m) => ({ default: m.CreditsPage })));
 const SettingsPage = lazy(() =>
   import('@/features/settings/SettingsPage').then((m) => ({
     default: m.SettingsPage,
@@ -107,6 +111,7 @@ export function App() {
           <Routes>
             <Route path="/bienvenida" element={<OnboardingPage />} />
             <Route path="/cuenta" element={<AccountPage />} />
+            <Route path="/restablecer" element={<ResetPasswordPage />} />
             <Route element={<RequireOnboarding />}>
               <Route element={<AppShell />}>
                 <Route index element={<TodayPage />} />
@@ -118,6 +123,7 @@ export function App() {
                 <Route path="perfil" element={<ProfilePage />} />
                 <Route path="palabras" element={<DictionaryPage />} />
                 <Route path="ajustes" element={<SettingsPage />} />
+                <Route path="creditos" element={<CreditsPage />} />
                 <Route path="lecturas" element={<ReadingsPage />} />
                 <Route
                   path="caracteres"
