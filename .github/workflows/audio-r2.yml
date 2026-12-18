@@ -39,7 +39,8 @@ jobs:
         if: env.HAS_KEYS == 'true'
       - name: Instalar rclone
         if: env.HAS_KEYS == 'true'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone && rclone version
+        # la de apt (1.60) recibe «501 Not Implemented» de R2 en cada archivo: va la versión oficial
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash && rclone version
       - name: Subir audios nuevos o cambiados
         if: env.HAS_KEYS == 'true'
         env:
@@ -50,3 +51,20 @@ jobs:
           RCLONE_CONFIG_R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           LANGS: ${{ github.event.inputs.langs || '' }}
         run: node scripts/audio/subir-r2.mjs $LANGS
+      - name: Comprobar que se pueden descargar
+        if: env.HAS_KEYS == 'true'
+        env:
+          BASE: https://pub-7d4fe642ef444042be2a69c79f9b7e25.r2.dev/audio
+          LANGS: ${{ github.event.inputs.langs || 'de en pt zh' }}
+        # el flujo no debe salir en verde si los audios no están: prueba 3 al azar de cada idioma
+        run: |
+          fail=0
+          for l in $LANGS; do
+            [ -f "public/audio/$l/manifest.json" ] || continue
+            for id in $(node -e "const m=require('./public/audio/$l/manifest.json');const v=Object.values(m);for(let i=0;i<3;i++)console.log(v[Math.floor(Math.random()*v.length)])"); do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/$l/$id.mp3")
+              echo "$l/$id.mp3 → $code"
+              [ "$code" = 200 ] || fail=1
+            done
+          done
+          exit $fail
