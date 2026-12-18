@@ -191,6 +191,12 @@ export function clipKey(text: string, locale: string): string {
   return text.replace(/[[\]]/g, '').replace(/\s+/g, ' ').trim();
 }
 const audioBase = () => `${(import.meta.env?.BASE_URL as string | undefined) ?? '/'}audio`;
+/**
+ * de dónde salen los MP3. Por defecto, de la propia app (public/audio). Con VITE_AUDIO_BASE (p. ej. el bucket
+ * de Cloudflare R2: https://pub-xxxx.r2.dev/audio) salen de ahí y la compilación no los incluye; las listas
+ * (manifest.json) siguen yendo con la app. El bucket necesita CORS para los orígenes de la app.
+ */
+const clipBase = () => (import.meta.env?.VITE_AUDIO_BASE as string | undefined)?.replace(/\/+$/, '') || audioBase();
 
 /** baja (una vez) la lista de audios pregrabados del idioma; sin ella se usa la voz del navegador */
 export function preloadAudio(locale: string): Promise<void> {
@@ -271,7 +277,7 @@ export function clipUrl(text: string, locale: string, pitch = 1): string | undef
   const lang = langOf(locale);
   const clean = clipKey(text, locale);
   const id = manifests.get(lang)?.[pitch === 1 ? clean : `${clean}|p${pitch}`];
-  return id ? `${audioBase()}/${lang}/${id}.mp3` : undefined;
+  return id ? `${clipBase()}/${lang}/${id}.mp3` : undefined;
 }
 
 /** reproduce varios audios seguidos; si uno no carga, `fallback` lee todo con la voz del navegador */

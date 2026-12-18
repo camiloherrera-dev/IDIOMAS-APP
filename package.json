@@ -18,7 +18,8 @@
     "test:e2e": "playwright test",
     "serve:full": "tsx scripts/dev-server.ts",
     "test:e2e:cuentas": "playwright test -c playwright.cuentas.config.ts",
-    "unlock-code": "tsx scripts/unlock-code.ts"
+    "unlock-code": "tsx scripts/unlock-code.ts",
+    "audio:subir": "rclone copy public/audio r2:hanko-audio/audio --include \"*.mp3\" --transfers 32 --checkers 32 --s3-no-check-bucket --header-upload \"Cache-Control: public, max-age=31536000, immutable\" --progress"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",

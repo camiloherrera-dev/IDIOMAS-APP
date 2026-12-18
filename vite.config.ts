@@ -1,9 +1,40 @@
 /// <reference types="vitest/config" />
 import { fileURLToPath, URL } from 'node:url';
-import { defineConfig } from 'vite';
+import { readdir, rm } from 'node:fs/promises';
+import { join } from 'node:path';
+import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
+
+/**
+ * Con VITE_AUDIO_BASE los MP3 se sirven desde otro sitio (Cloudflare R2): se quitan de la compilación para que
+ * cada despliegue no cargue ~280 MB de audio. Las listas manifest.json se quedan (la app las lee de aquí).
+ */
+function audioOutside(): Plugin {
+  let external = false;
+  let outDir = 'dist';
+  return {
+    name: 'audio-fuera',
+    apply: 'build',
+    configResolved(config) {
+      external = Boolean(config.env.VITE_AUDIO_BASE);
+      outDir = config.build.outDir;
+    },
+    async closeBundle() {
+      if (!external) return;
+      let n = 0;
+      const dir = join(outDir, 'audio');
+      const files = await readdir(dir, { recursive: true }).catch(() => [] as string[]);
+      for (const f of files) {
+        if (!f.endsWith('.mp3')) continue;
+        await rm(join(dir, f));
+        n++;
+      }
+      this.info(`audio externo (VITE_AUDIO_BASE): ${n} MP3 fuera de la compilación`);
+    },
+  };
+}
 
 // En GitHub Pages la app vive en /IDIOMAS-APP/; en local y Vercel, en la raíz.
 const base = process.env.BASE_PATH ?? '/';
@@ -12,6 +43,7 @@ export default defineConfig({
   base,
   plugins: [
     react(),
+    audioOutside(),
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
