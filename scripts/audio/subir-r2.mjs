@@ -33,7 +33,8 @@ if (missing.length) {
   process.exit(1);
 }
 
-const check = spawnSync('rclone', ['version'], { stdio: 'ignore', shell: process.platform === 'win32' });
+// sin shell: en Windows la shell parte los argumentos con espacios (como el Cache-Control)
+const check = spawnSync('rclone', ['version'], { stdio: 'ignore' });
 if (check.status !== 0) {
   console.error('No encuentro rclone. En Windows: winget install Rclone.Rclone (y abre otra terminal).');
   process.exit(1);
@@ -66,7 +67,7 @@ for (const lang of langs) {
     '-v',
   ];
   if (dryRun) flags.push('--dry-run');
-  const r = spawnSync('rclone', flags, { stdio: 'inherit', shell: process.platform === 'win32' });
+  const r = spawnSync('rclone', flags, { stdio: 'inherit' });
   if (r.status !== 0) {
     console.error(`Falló la subida de ${lang}.`);
     process.exit(r.status ?? 1);
