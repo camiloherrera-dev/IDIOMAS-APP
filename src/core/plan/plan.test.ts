@@ -21,10 +21,17 @@ describe('versión de prueba', () => {
   it('apagada por defecto; con la variable global aplica a los perfiles nuevos', () => {
     const nuevo = { createdAt: since + 1000 };
     const viejo = { createdAt: since - 1000 };
-    expect(isTrial(nuevo, { demo: false, global: false, since })).toBe(false);
-    expect(isTrial(nuevo, { demo: false, global: true, since })).toBe(true);
-    expect(isTrial(viejo, { demo: false, global: true, since })).toBe(false);
-    expect(isTrial({ ...nuevo, plan: 'full' as const }, { demo: false, global: true, since })).toBe(false);
+    expect(isTrial(nuevo, { demo: false, edition: false, global: false, since })).toBe(false);
+    expect(isTrial(nuevo, { demo: false, edition: false, global: true, since })).toBe(true);
+    expect(isTrial(viejo, { demo: false, edition: false, global: true, since })).toBe(false);
+    expect(isTrial({ ...nuevo, plan: 'full' as const }, { demo: false, edition: false, global: true, since })).toBe(false);
+  });
+
+  it('la compilación del enlace de demo pone a todos en prueba, salvo con un código', () => {
+    const viejo = { createdAt: 0 };
+    expect(isTrial(viejo, { demo: false, edition: true, global: false })).toBe(true);
+    expect(isTrial({ ...viejo, plan: 'full' as const }, { demo: false, edition: true })).toBe(false);
+    expect(isTrial(viejo, { demo: false, edition: false, global: false })).toBe(false);
   });
 
   it('el enlace de demo la activa en el dispositivo, y ?demo=0 la quita', () => {

@@ -6,7 +6,9 @@
  * la escritura a mano, el álbum de caracteres y las tarjetas de escuchar y escribir (dictado).
  *
  * Quién está en prueba:
- * - Con la variable VITE_TRIAL=1 (en Vercel), todos los perfiles creados desde TRIAL_SINCE.
+ * - Con VITE_TRIAL=demo, todos: es la compilación del enlace de demo (un segundo proyecto de Vercel
+ *   con el mismo repo). Ver «Enlace de demo» en .env.example.
+ * - Con VITE_TRIAL=1 (en Vercel), todos los perfiles creados desde TRIAL_SINCE.
  *   Los perfiles anteriores quedan con la versión completa.
  * - En cualquier caso, quien abra la app con `?demo=1` (queda guardado en ese dispositivo):
  *   sirve para mostrar la demo sin cambiar nada para los demás. `?demo=0` lo quita.
@@ -28,6 +30,8 @@ export const TRIAL_CAP_NOTICE = 2;
 const DEMO_KEY = 'hanko-demo';
 const env = import.meta.env as Record<string, string | undefined>;
 const TRIAL_GLOBAL = env.VITE_TRIAL === '1';
+/** esta compilación es el enlace de demo: todo perfil empieza en la versión de prueba */
+export const DEMO_EDITION = env.VITE_TRIAL === 'demo';
 const TRIAL_SINCE = Date.parse(env.VITE_TRIAL_SINCE ?? '2026-12-18T00:00:00Z');
 /** enlace o correo para pedir la versión completa (opcional) */
 export const CONTACT_URL = env.VITE_CONTACT_URL || undefined;
@@ -54,6 +58,7 @@ export function initDemoFlag(search = typeof location === 'undefined' ? '' : loc
 
 export interface TrialOptions {
   demo?: boolean;
+  edition?: boolean;
   global?: boolean;
   since?: number;
 }
@@ -63,6 +68,7 @@ export function isTrial(profile: Pick<Profile, 'plan' | 'createdAt'> | undefined
   const demo = o.demo ?? readDemoFlag();
   if (demo) return true;
   if (!profile || profile.plan === 'full') return false;
+  if (o.edition ?? DEMO_EDITION) return true;
   if (!(o.global ?? TRIAL_GLOBAL)) return false;
   return profile.createdAt >= (o.since ?? TRIAL_SINCE);
 }
