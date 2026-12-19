@@ -583,7 +583,7 @@ export interface ReadingSet {
 export function readingsOf(content: LanguageContent, level?: string): ReadingSet[] {
   return flattenLessons(content)
     .map((r) => r.lesson)
-    .filter((l) => l.kind === 'reading' && (!level || l.level === level))
+    .filter((l) => l.kind === 'reading' && l.exercises.some((e) => e.type === 'reading') && (!level || l.level === level))
     .map((l) => {
       const text = String(l.exercises.find((e) => e.type === 'reading')?.text ?? '');
       return {

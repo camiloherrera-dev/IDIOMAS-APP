@@ -66,6 +66,15 @@ export async function answerCurrent(page: Page) {
     return;
   }
 
+  const blanks = main.locator('[data-blank]');
+  if (await blanks.count()) {
+    for (let i = 0; i < (await blanks.count()); i++) {
+      await blanks.nth(i).click();
+      await main.locator(`[data-option="${i}"]`).click();
+    }
+    return;
+  }
+
   const options = main.getByRole('group', { name: 'Opciones' }).getByRole('button');
   if (await options.count()) return options.first().click();
 

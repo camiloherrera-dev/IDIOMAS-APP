@@ -222,7 +222,28 @@ export const composeSchema = z
   })
   .refine((d) => d.minChars != null || d.minWords != null, { message: 'falta minChars o minWords' });
 
+/**
+ * Texto con huecos numerados `{1}`, `{2}`… y un recuadro de opciones A, B, C… (lectura del examen, partes 1 y 3):
+ * cada hueco se rellena con una opción distinta. Puede haber opciones de sobra.
+ */
+export const clozeBoxSchema = z
+  .object({
+    type: z.literal('cloze-box'),
+    instruction: z.string().min(1),
+    text: z.string().min(1),
+    options: z.array(z.string().min(1)).min(2).max(8),
+    /** índice de la opción correcta de cada hueco, en orden */
+    answers: z.array(z.number().int().nonnegative()).min(1),
+    /** el texto completo en español, para el resultado */
+    tr: z.string().optional(),
+  })
+  .refine((d) => new Set(d.answers).size === d.answers.length && d.answers.every((a) => a < d.options.length), {
+    message: 'respuestas repetidas o fuera de rango',
+  })
+  .refine((d) => d.answers.every((_, i) => d.text.includes(`{${i + 1}}`)), { message: 'faltan huecos {n} en el texto' });
+
 export const coreExerciseSchemas = {
+  'cloze-box': clozeBoxSchema,
   reading: readingSchema,
   compose: composeSchema,
   'multiple-choice': multipleChoiceSchema,
@@ -234,6 +255,7 @@ export const coreExerciseSchemas = {
   'gap-write': gapWriteSchema,
 } as const;
 
+export type ClozeBoxData = z.infer<typeof clozeBoxSchema>;
 export type Example = z.infer<typeof exampleSchema>;
 export type Sentence = z.infer<typeof sentenceSchema>;
 export type Term = z.infer<typeof termSchema>;

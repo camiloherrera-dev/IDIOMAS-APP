@@ -369,7 +369,7 @@ for lv in LEVELS:
             for e in exs:
                 for tx in [x['text'] for x in e['turns']] + [e['question']] + e['options']:
                     check_level_text(tx, lv, f"escucha/h{lv}.txt [{b['head'][0]}]")
-            exams_l[lv].append({'title': b['head'][0], 'exercises': exs, 'n': len(exams_l[lv]) + 1})
+            exams_l[lv].append({'title': b['head'][0], 'exercises': exs, 'n': len(exams_l[lv]) + 1, 'kind': 'listening', 'prefix': 'x'})
         else:
             listening[lv].append({'title': b['head'][0], 'exercises': exs, 'n': len(listening[lv]) + 1})
 
@@ -459,6 +459,56 @@ for lv in LEVELS:
         readings[lv].append({'title': f'Lectura: {title}', 'exercises': exs, 'n': len(readings[lv]) + 1, 'chars': chars, 'words': words})
         stats[f'lecturas h{lv}'] += 1
 
+# examen de lectura y escritura (HSK 4): cloze con recuadro y frases con una palabra dada
+LETTERS = 'ABCDEFGH'
+rw_exams = collections.defaultdict(lambda: {'lectura': [], 'escritura': []})
+for lv in LEVELS:
+    for b in read_blocks(os.path.join(HERE, 'examen', f'h{lv}.txt')):
+        title, part = b['head'][0], (b['head'][1] if len(b['head']) > 1 else '')
+        where = f'examen/h{lv}.txt [{title}]'
+        exs, cur = [], {}
+        def flush():
+            global cur
+            if not cur: return
+            if 'T' in cur:
+                opts = [o.strip() for o in cur.get('O', '').split('/')]
+                ans = [LETTERS.index(x) for x in cur.get('A', '').split()]
+                ex = {'type': 'cloze-box', 'instruction': cur['I'], 'text': '\n'.join(cur['T']), 'options': opts, 'answers': ans}
+                if cur.get('tr'): ex['tr'] = cur['tr']
+                for tx in cur['T'] + opts: check_level_text(tx, lv, where)
+                exs.append(ex)
+            for w in cur.get('W', []):
+                f = [x.strip() for x in w.split('|')]
+                if len(f) != 3: errors.append(f'{where}: W: necesita 3 campos'); continue
+                if f[0] not in f[1]: errors.append(f'{where}: el modelo no usa «{f[0]}»')
+                check_level_text(f[1], lv, where)
+                exs.append({'type': 'compose', 'prompt': f'Escribe una frase con «{f[0]}»', 'must': [f[0]], 'minChars': 6, 'model': f[1], 'modelTr': f[2]})
+            for w in cur.get('P', []):
+                f = [x.strip() for x in w.split('|')]
+                if len(f) != 4: errors.append(f'{where}: P: necesita 4 campos'); continue
+                check_level_text(f[1], lv, where)
+                if sum(1 for ch in f[1] if is_han(ch)) < int(f[3]): errors.append(f'{where}: el modelo es más corto que el mínimo')
+                exs.append({'type': 'compose', 'prompt': f[0], 'must': [], 'minChars': int(f[3]), 'model': f[1], 'modelTr': f[2]})
+            cur = {}
+        for line in b['lines'] + ['']:
+            line = line.strip()
+            if not line or line.startswith('#'):
+                if not line: flush()
+                continue
+            tag, _, rest = line.partition(' ')
+            rest = rest.strip()
+            if tag == 'I:': cur['I'] = rest
+            elif tag == 'T:': cur.setdefault('T', []).append(rest)
+            elif tag == 'O:': cur['O'] = rest
+            elif tag == 'A:': cur['A'] = rest
+            elif tag == '=': cur['tr'] = rest
+            elif tag == 'W:': cur.setdefault('W', []).append(rest)
+            elif tag == 'P:': cur.setdefault('P', []).append(rest)
+            else: errors.append(f'{where}: línea no reconocida: {line}')
+        if part not in ('lectura', 'escritura'): errors.append(f'{where}: falta lectura o escritura'); continue
+        lst = rw_exams[lv][part]
+        lst.append({'title': title, 'exercises': exs, 'n': len(lst) + 1, 'kind': 'reading', 'prefix': 'xr' if part == 'lectura' else 'xw'})
+
 # ---------------------------------------------------------------- escribir
 def clean(t): return {k: v for k, v in t.items() if not k.startswith('_')}
 def dump(path, data):
@@ -488,8 +538,14 @@ for lv in LEVELS:
     g_at, l_at = spread(grammar[lv], len(units)), spread(listening[lv], len(units))
     # exámenes de escucha: repartidos desde el final del primer tercio del nivel
     x_at = collections.defaultdict(list)
-    for i, x in enumerate(exams_l[lv]):
-        x_at[len(units) // 3 + int((i + 0.5) * (len(units) - len(units) // 3) / len(exams_l[lv]))].append(x)
+    # intercalados: escucha, lectura, escucha, escritura…
+    pools = [list(exams_l[lv]), list(rw_exams[lv]['lectura']), list(rw_exams[lv]['escritura'])]
+    all_x = []
+    while any(pools):
+        for pl in pools:
+            if pl: all_x.append(pl.pop(0))
+    for i, x in enumerate(all_x):
+        x_at[len(units) // 3 + int((i + 0.5) * (len(units) - len(units) // 3) / len(all_x))].append(x)
     # cada lectura va en la primera unidad (pasado el primer tercio del nivel) en la que casi todas
     # sus palabras ya se enseñaron; las pocas que falten se consultan tocándolas en el texto
     unit_of_word = {w['term']: ui for ui, u in enumerate(units) for ws in u['vocab_lessons'] for w in ws}
@@ -528,7 +584,7 @@ for lv in LEVELS:
             add('listening', l['title'], lid=f"zh-h{lv}-e{l['n']}", exercises=l['exercises'])
             lesson_key['e:' + l['title']] = lessons[-1]['id']
         for l in x_at.get(ui, []):
-            add('listening', l['title'], lid=f"zh-h{lv}-x{l['n']}", exercises=l['exercises'])
+            add(l['kind'], l['title'], lid=f"zh-h{lv}-{l['prefix']}{l['n']}", exercises=l['exercises'])
         for r in r_at.get(ui, []):
             add('reading', r['title'], lid=f"zh-h{lv}-r{r['n']}", exercises=r['exercises'])
         add('review', f"Repaso: {u['title']}", lid=f"{u['id']}-rep")

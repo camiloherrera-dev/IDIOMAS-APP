@@ -161,6 +161,145 @@
    ]
   },
   {
+   "id": "zh-h4-x4",
+   "unit": "zh-h4-u44",
+   "title": "Examen de escucha 4",
+   "level": "HSK4",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "喂，我已经到楼下了，你什么时候下来？"
+      },
+      {
+       "s": "F",
+       "text": "再等我五分钟，我还没换好衣服。"
+      }
+     ],
+     "question": "女的在做什么？",
+     "options": [
+      "换衣服",
+      "打车",
+      "吃早饭"
+     ],
+     "answer": 0,
+     "tr": "Oye, ya estoy abajo, ¿cuándo bajas? / Espérame cinco minutos más, todavía no me he cambiado.",
+     "maxPlays": 1,
+     "questionFirst": true
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "这个月的水电费怎么这么多？"
+      },
+      {
+       "s": "M",
+       "text": "前几天天气太热，空调一直开着。"
+      }
+     ],
+     "question": "水电费为什么多？",
+     "options": [
+      "一直开空调",
+      "房子变大了",
+      "家里人多了"
+     ],
+     "answer": 0,
+     "tr": "¿Por qué la factura de agua y luz es tan alta este mes? / Hizo mucho calor estos días y el aire acondicionado estuvo siempre encendido.",
+     "maxPlays": 1,
+     "questionFirst": true
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "你看过那部新电影了吗？"
+      },
+      {
+       "s": "F",
+       "text": "看过了，故事不错，就是时间太长，看到最后我都困了。"
+      }
+     ],
+     "question": "女的觉得那部电影怎么样？",
+     "options": [
+      "故事好但太长",
+      "非常无聊",
+      "演员不好"
+     ],
+     "answer": 0,
+     "tr": "¿Has visto la película nueva? / Sí, la historia es buena, pero es demasiado larga y al final ya tenía sueño.",
+     "maxPlays": 1,
+     "questionFirst": true
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "先生，您的行李太重了，需要多付一百块钱。"
+      },
+      {
+       "s": "M",
+       "text": "能不能把这个包拿出来，放在手里？"
+      }
+     ],
+     "question": "男的想怎么办？",
+     "options": [
+      "把一个包拿在手里",
+      "多付一百块钱",
+      "不坐这个航班"
+     ],
+     "answer": 0,
+     "tr": "Señor, su equipaje pesa demasiado y debe pagar cien yuanes más. / ¿Puedo sacar esta bolsa y llevarla en la mano?",
+     "maxPlays": 1,
+     "questionFirst": true
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "小时候，我很怕在别人面前说话，一站起来就紧张。后来，老师让我每天在班上讲一个小故事。开始的时候，我讲得很不好，但是老师总是鼓励我。半年以后，我不但不怕了，还当上了班里的小老师。"
+      }
+     ],
+     "question": "后来“我”有什么变化？",
+     "options": [
+      "不再怕说话",
+      "更喜欢安静",
+      "讲故事越来越少"
+     ],
+     "answer": 0,
+     "tr": "De niño me daba miedo hablar delante de los demás y me ponía nervioso al levantarme. Luego la profesora me pidió contar un cuento cada día. Al principio lo hacía mal, pero ella siempre me animaba. Medio año después ya no tenía miedo y hasta fui «pequeño profesor» de la clase.",
+     "maxPlays": 1,
+     "questionFirst": true
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "各位乘客请注意，由于天气原因，飞往上海的航班将推迟两个小时起飞。请您不要离开机场，注意听广播。对给您带来的不便，我们表示抱歉。"
+      }
+     ],
+     "question": "这段话是什么意思？",
+     "options": [
+      "航班要晚两个小时起飞",
+      "航班取消了",
+      "乘客可以马上上飞机"
+     ],
+     "answer": 0,
+     "tr": "Atención, pasajeros: por el tiempo, el vuelo a Shanghái saldrá con dos horas de retraso. No se alejen del aeropuerto y estén atentos al aviso por megafonía. Lamentamos las molestias.",
+     "maxPlays": 1,
+     "questionFirst": true
+    }
+   ]
+  },
+  {
    "id": "zh-h4-u44-rep",
    "unit": "zh-h4-u44",
    "title": "Repaso: Ideas, cambios y resultados III",

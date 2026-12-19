@@ -104,141 +104,69 @@
    ]
   },
   {
-   "id": "zh-h4-x3",
+   "id": "zh-h4-xw2",
    "unit": "zh-h4-u34",
-   "title": "Examen de escucha 3",
+   "title": "Examen de escritura 2",
    "level": "HSK4",
-   "kind": "listening",
+   "kind": "reading",
    "exercises": [
     {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "M",
-       "text": "我的护照找不到了，怎么办？"
-      },
-      {
-       "s": "F",
-       "text": "别着急，再仔细找找，是不是放在包里了？"
-      }
+     "type": "compose",
+     "prompt": "Escribe una frase con «终于»",
+     "must": [
+      "终于"
      ],
-     "question": "女的建议男的做什么？",
-     "options": [
-      "再找一找",
-      "去买新的",
-      "给朋友打电话"
-     ],
-     "answer": 0,
-     "tr": "No encuentro mi pasaporte, ¿qué hago? / Tranquilo, busca con más cuidado, ¿no lo habrás dejado en el bolso?",
-     "maxPlays": 1,
-     "questionFirst": true
+     "minChars": 6,
+     "model": "我找了很久，终于找到了那本书。",
+     "modelTr": "Busqué mucho y por fin encontré ese libro."
     },
     {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "F",
-       "text": "这个周末你有什么打算？"
-      },
-      {
-       "s": "M",
-       "text": "本来想去爬山，可是我腿有点儿疼，可能在家休息。"
-      }
+     "type": "compose",
+     "prompt": "Escribe una frase con «附近»",
+     "must": [
+      "附近"
      ],
-     "question": "男的周末可能做什么？",
-     "options": [
-      "在家休息",
-      "去爬山",
-      "去看医生"
-     ],
-     "answer": 0,
-     "tr": "¿Qué planes tienes para el fin de semana? / Quería ir a la montaña, pero me duele un poco la pierna; quizá me quede en casa descansando.",
-     "maxPlays": 1,
-     "questionFirst": true
+     "minChars": 6,
+     "model": "我家附近有一家很不错的饭馆。",
+     "modelTr": "Cerca de mi casa hay un restaurante bastante bueno."
     },
     {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "M",
-       "text": "你的汉语越来越好了！"
-      },
-      {
-       "s": "F",
-       "text": "哪里，我每天坚持听广播，慢慢就听懂多了。"
-      }
+     "type": "compose",
+     "prompt": "Escribe una frase con «如果»",
+     "must": [
+      "如果"
      ],
-     "question": "女的是怎么提高汉语的？",
-     "options": [
-      "每天听广播",
-      "每天写日记",
-      "和朋友聊天"
-     ],
-     "answer": 0,
-     "tr": "¡Tu chino es cada vez mejor! / Qué va, escucho la radio todos los días y poco a poco entiendo más.",
-     "maxPlays": 1,
-     "questionFirst": true
+     "minChars": 6,
+     "model": "如果明天天气好，我们就去爬山。",
+     "modelTr": "Si mañana hace buen tiempo, iremos a la montaña."
     },
     {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "F",
-       "text": "师傅，这儿离银行还有多远？"
-      },
-      {
-       "s": "M",
-       "text": "不远了，再往前走五分钟，过了红绿灯就到了。"
-      }
+     "type": "compose",
+     "prompt": "Escribe una frase con «比如»",
+     "must": [
+      "比如"
      ],
-     "question": "女的现在要做什么？",
-     "options": [
-      "继续往前走",
-      "坐地铁",
-      "往回走"
-     ],
-     "answer": 0,
-     "tr": "Perdone, ¿cuánto falta para el banco? / Ya no queda mucho: cinco minutos más hacia delante y, pasado el semáforo, llega.",
-     "maxPlays": 1,
-     "questionFirst": true
+     "minChars": 6,
+     "model": "我喜欢很多运动，比如游泳和跑步。",
+     "modelTr": "Me gustan muchos deportes, por ejemplo nadar y correr."
     },
     {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "N",
-       "text": "我家楼下有一家小书店，卖书的是一位老人。他从来不打折，但是每个来买书的人，他都会认真地问：“你喜欢哪种书？”然后给你介绍几本。很多人说，这家书店比大书店更有意思，因为在这里，买书不只是买东西，还是和老人聊天的机会。"
-      }
+     "type": "compose",
+     "prompt": "Escribe una frase con «认真»",
+     "must": [
+      "认真"
      ],
-     "question": "人们为什么喜欢这家书店？",
-     "options": [
-      "能和老人聊天",
-      "书特别便宜",
-      "书店很大"
-     ],
-     "answer": 0,
-     "tr": "Debajo de mi casa hay una pequeña librería atendida por un anciano. Nunca hace descuentos, pero a cada cliente le pregunta qué libros le gustan y le recomienda algunos. Mucha gente dice que es más interesante que las grandes librerías, porque aquí comprar libros es también una ocasión de charlar con el anciano.",
-     "maxPlays": 1,
-     "questionFirst": true
+     "minChars": 6,
+     "model": "他学习汉语非常认真。",
+     "modelTr": "Estudia chino con mucha aplicación."
     },
     {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "N",
-       "text": "为了保护环境，我们城市从下个月开始，不再免费提供塑料袋。去超市购物的时候，如果需要袋子，每个要付五毛钱。有人觉得麻烦，但是更多的人表示支持，因为他们发现，自己带袋子既省钱，又环保。"
-      }
-     ],
-     "question": "下个月开始，超市会有什么变化？",
-     "options": [
-      "袋子要收钱",
-      "不能用袋子",
-      "东西更便宜"
-     ],
-     "answer": 0,
-     "tr": "Para proteger el medio ambiente, desde el mes que viene nuestra ciudad dejará de dar bolsas de plástico gratis: cada bolsa costará cincuenta céntimos. A algunos les parece un fastidio, pero más gente lo apoya porque llevar la propia bolsa ahorra dinero y es ecológico.",
-     "maxPlays": 1,
-     "questionFirst": true
+     "type": "compose",
+     "prompt": "Escribe un texto de al menos 80 caracteres: cuenta el viaje que más recuerdas.",
+     "must": [],
+     "minChars": 80,
+     "model": "去年夏天，我和家人一起去了北京旅游。我们先坐飞机到那里，然后参观了很多有名的地方，比如长城和公园。北京的面条很好吃，我每天都吃了很多。最难忘的是晚上，我们在公园里骑自行车，风吹在脸上很舒服。那次旅行让我觉得和家人在一起的时间特别重要，我希望以后还有机会再去一次。",
+     "modelTr": "El verano pasado viajé a Pekín con mi familia. Fuimos en avión y visitamos muchos sitios famosos, como la Gran Muralla y el parque. Los fideos de Pekín estaban riquísimos y comía muchos cada día. Lo más inolvidable fue la noche en que montamos en bicicleta por el parque, con el viento en la cara. Aquel viaje me hizo ver lo importante que es el tiempo en familia, y espero volver algún día."
     }
    ]
   },

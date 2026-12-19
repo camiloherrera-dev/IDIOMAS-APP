@@ -1,4 +1,5 @@
 import type { ExercisePlugin, LanguagePack } from '../types';
+import { clozeBoxPlugin } from './ClozeBox';
 import { composePlugin } from './Compose';
 import { dialoguePlugin } from './Dialogue';
 import { gapWritePlugin } from './GapWrite';
@@ -19,6 +20,7 @@ export const CORE_PLUGINS: ExercisePlugin<any>[] = [
   readingPlugin,
   composePlugin,
   gapWritePlugin,
+  clozeBoxPlugin,
 ];
 
 const core = new Map(CORE_PLUGINS.map((p) => [p.type, p]));

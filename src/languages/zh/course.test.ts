@@ -50,6 +50,28 @@ describe('curso de chino', () => {
     });
   });
 
+  it('los exámenes de lectura y escritura de HSK 4: respuestas válidas y repartidos', () => {
+    const rs = flattenLessons(content).filter((r) => /^zh-h4-xr\d+$/.test(r.lesson.id));
+    const ws = flattenLessons(content).filter((r) => /^zh-h4-xw\d+$/.test(r.lesson.id));
+    expect(rs).toHaveLength(3);
+    expect(ws).toHaveLength(2);
+    rs.forEach((r) => {
+      expect(r.lesson.exercises.map((e) => e.type)).toEqual(['cloze-box', 'cloze-box']);
+      r.lesson.exercises.forEach((e) => {
+        const p = plugins.get('cloze-box')!;
+        expect(p.check(e, e.answers, {} as never).correct).toBe(true);
+        expect(p.check(e, [...(e.answers as number[])].reverse(), {} as never).correct).toBe(
+          (e.answers as number[]).length === 1,
+        );
+      });
+    });
+    ws.forEach((r) => {
+      expect(r.lesson.exercises).toHaveLength(6);
+      expect(r.lesson.exercises.every((e) => e.type === 'compose')).toBe(true);
+      expect((r.lesson.exercises[5] as unknown as { minChars: number }).minChars).toBe(80);
+    });
+  });
+
   it('cubre las listas oficiales HSK 1 a 4', () => {
     const sizes = ['HSK1', 'HSK2', 'HSK3', 'HSK4'].map((lv) => termsOfLevel(content, lv).length);
     expect(sizes[0]).toBeGreaterThanOrEqual(300);
@@ -70,7 +92,8 @@ describe('curso de chino', () => {
       const items = buildLessonSession(ref.lesson, content, { introduce: true, lang: zh, rand: seeded(3) });
       const exercises = items.filter((i) => i.kind === 'exercise');
       // una lectura son sus preguntas y la tarea de escritura
-      if (exercises.length < (ref.lesson.kind === 'reading' ? 3 : 4)) empty.push(`${ref.lesson.id} (${exercises.length})`);
+      if (exercises.length < (/-x[rw]\d+$/.test(ref.lesson.id) ? 2 : ref.lesson.kind === 'reading' ? 3 : 4))
+        empty.push(`${ref.lesson.id} (${exercises.length})`);
       for (const item of exercises) {
         if (item.kind !== 'exercise') continue;
         const plugin = plugins.get(item.data.type);
