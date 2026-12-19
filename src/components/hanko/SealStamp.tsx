@@ -1,4 +1,3 @@
-import { useReducedMotion } from 'motion/react';
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { cn } from '@/components/ui/cn';
 import { playStamp } from '@/core/audio';
@@ -40,7 +39,8 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
   { imprintSrc, imprintAlt, zoneLabel, prompt, autoStartMs, onPhase, className },
   ref,
 ) {
-  const reduce = useReducedMotion();
+  // Se anima siempre, aunque el sistema pida reducir movimiento (en Windows, «Efectos de animación» apagados lo
+  // activa y en escritorio no se veía nada): son escenas cortas de celebración y deben verse en todos lados.
   const [phase, setPhaseState] = useState<StampPhase>('idle');
   const [inked, setInked] = useState(false);
   const timers = useRef<number[]>([]);
@@ -68,11 +68,6 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
 
   const seal = () => {
     if (phaseRef.current !== 'idle') return;
-    if (reduce) {
-      setInked(true);
-      setPhase('done');
-      return;
-    }
     const m = mascotRef.current?.getBoundingClientRect();
     const z = zoneRef.current?.getBoundingClientRect();
     if (m && z) {
@@ -151,13 +146,7 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
           )}
         >
           {inked ? (
-            <img
-              src={imprintSrc}
-              alt={imprintAlt}
-              width={96}
-              height={96}
-              className={cn('size-24 -rotate-6', !reduce && 'pact-ink')}
-            />
+            <img src={imprintSrc} alt={imprintAlt} width={96} height={96} className="pact-ink size-24 -rotate-6" />
           ) : phase === 'stamping' || !prompt ? null : (
             <span className="px-2 text-[0.8rem] leading-snug font-semibold text-ink-3">{prompt}</span>
           )}

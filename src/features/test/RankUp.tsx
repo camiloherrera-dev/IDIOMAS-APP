@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from 'motion/react';
+import { motion } from 'motion/react';
 import { useState } from 'react';
 import { SealStamp, hankoAsset, type StampPhase } from '@/components/hanko/SealStamp';
 import { Button } from '@/components/ui/Button';
@@ -28,7 +28,8 @@ export function RankUp({
   onProfile: () => void;
   onToday: () => void;
 }) {
-  const reduce = useReducedMotion();
+  // como el sello: siempre animado, también con «reducir movimiento» (ver SealStamp)
+  const reduce = false;
   const [phase, setPhase] = useState<StampPhase>('idle');
   const done = phase === 'done';
   const r = RANKS[Math.min(to, RANKS.length - 1)];
