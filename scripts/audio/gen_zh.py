@@ -53,6 +53,10 @@ def strings(o, out):
 def keys_for(level):
     texts, variants = set(), set()
     strings(json.load(open(f'{CONTENT}/vocab/hsk{level}.json', encoding='utf-8')), texts)
+    # palabras sueltas fuera de la lista HSK (西班牙语, 英语...), con su nivel
+    extra = f'{CONTENT}/vocab/extra.json'
+    if os.path.exists(extra):
+        strings([t for t in json.load(open(extra, encoding='utf-8')) if t.get('level') == f'HSK{level}'], texts)
     for f in sorted(glob.glob(f'{CONTENT}/units/h{level}-*.json')):
         d = json.load(open(f, encoding='utf-8'))
         strings(d, texts)
@@ -171,7 +175,10 @@ class Kokoro:
         return self.g2p(text)[0]
 
     def generate(self, text, sid, speed, reading=None):
-        ids = [self.tok[ch] for ch in self.phonemes(text, reading) if ch in self.tok][:508]
+        return self.generate_ph(self.phonemes(text, reading), sid, speed)
+
+    def generate_ph(self, ph, sid, speed):
+        ids = [self.tok[ch] for ch in ph if ch in self.tok][:508]
         out = self.sess.run(None, {'tokens': np.array([[0] + ids + [0]], np.int64),
                                    'style': self.voices[sid, len(ids)].reshape(1, 256),
                                    'speed': np.array([speed], np.float32)})[0]
@@ -194,6 +201,8 @@ def main():
     OUT = os.path.abspath(opt(args, '--out', OUT))
     shard = opt(args, '--shard')
     FAILED = opt(args, '--failed', '/tmp/gen_failed.json')
+    # --have DIR: los MP3 que ya están en DIR (p. ej. public/audio/zh) cuentan como hechos y no se copian
+    have = opt(args, '--have')
     prune = '--prune' in args
     if prune: args.remove('--prune')
     threads = min(4, os.cpu_count() or 2)
@@ -226,6 +235,36 @@ def main():
             r = r.replace('ü', 'v').replace('Ü', 'v')
             return ''.join(ch for ch in unicodedata.normalize('NFD', r) if not unicodedata.combining(ch)).lower()
 
+        from pypinyin import Style
+        from pypinyin.contrib.tone_convert import to_tone3
+
+        def tone3(t): return lazy_pinyin(t, style=Style.TONE3, neutral_tone_with_five=True)
+
+        def mono(text, reading):
+            """
+            Palabras de un carácter: Kokoro casi siempre mete un sonido antes de una sílaba suelta («yī xuě»).
+            Se generan versiones hasta que el reconocedor oiga, al final, la sílaba con su tono; se corta lo de
+            antes y se comprueba que lo que queda sea solo esa sílaba con ese tono.
+            """
+            want = to_tone3(reading or tts.single.get(text) or lazy_pinyin(text, style=Style.TONE)[0], neutral_tone_with_five=True)
+            base = tts.phonemes(text, reading).rstrip('.')
+            sr = 24000
+            pad = lambda x: np.concatenate([np.zeros(int(0.4 * sr), np.float32), x, np.zeros(int(0.5 * sr), np.float32)])
+            for speed in (0.9, 0.8, 1.0):
+                for suf in ('', '.', '!'):
+                    for sid in FEM + MAS:
+                        a = pad(tts.generate_ph(base + suf, sid, speed).samples)
+                        st = rec.create_stream(); st.accept_waveform(sr, a); rec.decode_stream(st)
+                        toks = [(t, ts) for t, ts in zip(st.result.tokens, st.result.timestamps) if re.fullmatch(r'[\u4e00-\u9fff]', t)]
+                        if not toks or tone3(toks[-1][0])[0] != want: continue
+                        cut = a[max(0, int((toks[-1][1] - 0.05) * sr)):]
+                        nz = np.nonzero(np.abs(cut) > 0.02 * np.abs(cut).max())[0]
+                        cut = cut[max(0, nz[0] - int(0.02 * sr)): nz[-1] + int(0.08 * sr)]
+                        fade = min(len(cut), int(0.01 * sr)); cut[:fade] *= np.linspace(0, 1, fade, dtype=np.float32)
+                        h = re.sub(r'[^\u4e00-\u9fff]', '', hear(pad(cut), sr))
+                        if len(h) == 1 and tone3(h)[0] == want: return Audio(cut, sr)
+            return None
+
         def clean(text, samples, sr, reading=None):
             heard = hear(samples, sr)
             if reading:  # el reconocedor escribe 还 aunque oiga huán: vale el carácter mismo o un homófono de la lectura
@@ -244,17 +283,18 @@ def main():
     mpath = f'{OUT}/manifest.json'
     manifest = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {}  # se suma a lo que ya hay
     todo = sorted(keys)
+    done = lambda k: os.path.exists(f'{OUT}/{kid(k)}.mp3') or bool(have and os.path.exists(f'{have}/{kid(k)}.mp3'))
     if rescue:  # solo los que fallaron antes
         old = json.load(open(FAILED, encoding='utf-8')) if os.path.exists(FAILED) else {}
-        todo = [k for k in todo if k in old] + [k for k in todo if os.path.exists(f'{OUT}/{kid(k)}.mp3')]
-    print(f'{len(todo)} claves, {sum(1 for k in todo if os.path.exists(f"{OUT}/{kid(k)}.mp3"))} ya hechas', flush=True)
+        todo = [k for k in todo if k in old] + [k for k in todo if done(k)]
+    print(f'{len(todo)} claves, {sum(1 for k in todo if done(k))} ya hechas', flush=True)
     fpath = FAILED
     failed = json.load(open(fpath, encoding='utf-8')) if os.path.exists(fpath) else {}
     for i, key in enumerate(todo, 1):
         text, _, p = key.partition('|p')
         text, _, reading = text.partition('|r')
         mp3 = f'{OUT}/{kid(key)}.mp3'
-        if os.path.exists(mp3):
+        if done(key):
             manifest[key] = kid(key)
             continue
         if key in failed and not rescue: continue
@@ -266,9 +306,12 @@ def main():
                 chosen = a
                 break
         else:
-            failed[key] = True
-            json.dump(failed, open(fpath, 'w', encoding='utf-8'), ensure_ascii=False)
-            continue
+            # el recorte de sílabas sueltas es caro: solo en la pasada de rescate
+            chosen = mono(text, reading or None) if rec and rescue and len(text) == 1 else None
+            if chosen is None:
+                failed[key] = True
+                json.dump(failed, open(fpath, 'w', encoding='utf-8'), ensure_ascii=False)
+                continue
         a = chosen
         manifest[key] = kid(key)
         failed.pop(key, None)

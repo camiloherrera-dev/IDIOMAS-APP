@@ -340,8 +340,31 @@ function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: (
   next();
 }
 
-export function speak(text: string, locale: string, { rate = 0.9, ...opts }: SpeakOptions = {}): void {
-  void preloadAudio(locale);
+/**
+ * Si la lista de audios del idioma todavía se está bajando (al abrir la app o la primera tarjeta), la espera un
+ * momento antes de decidir: si no, esa primera palabra sonaba con la voz del navegador aunque tuviera audio.
+ */
+const MANIFEST_WAIT = 1500;
+function whenManifest(locale: string, then: () => void): void {
+  const lang = langOf(locale);
+  const p = preloadAudio(locale);
+  if (manifests.has(lang) || !PRERECORDED.has(lang)) return then();
+  const my = generation;
+  let done = false;
+  const go = () => {
+    if (done || my !== generation) return;
+    done = true;
+    then();
+  };
+  void p.then(go);
+  setTimeout(go, MANIFEST_WAIT);
+}
+
+export function speak(text: string, locale: string, opts: SpeakOptions = {}): void {
+  whenManifest(locale, () => speakNow(text, locale, opts));
+}
+
+function speakNow(text: string, locale: string, { rate = 0.9, ...opts }: SpeakOptions): void {
   const url = clipUrl(text, locale, 1, opts.reading);
   const tts = () => {
     if (!ttsSupported() || !text.trim()) {
@@ -364,8 +387,11 @@ export interface SpeechPart {
 }
 
 /** lee varias partes seguidas (p. ej. los turnos de un diálogo, alternando el tono de voz) */
-export function speakSequence(parts: SpeechPart[], locale: string, { rate = 0.9, ...opts }: SpeakOptions = {}): void {
-  void preloadAudio(locale);
+export function speakSequence(parts: SpeechPart[], locale: string, opts: SpeakOptions = {}): void {
+  whenManifest(locale, () => speakSequenceNow(parts, locale, opts));
+}
+
+function speakSequenceNow(parts: SpeechPart[], locale: string, { rate = 0.9, ...opts }: SpeakOptions): void {
   const tts = () => {
     if (!ttsSupported() || parts.length === 0) {
       opts.onEnd?.();

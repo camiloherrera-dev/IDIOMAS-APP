@@ -189,6 +189,21 @@ describe('audio pregrabado', () => {
     expect(audio.clipUrl('今天 [比] 昨天 冷。', 'zh-CN')).toBe('/audio/zh/abc1234569.mp3');
   });
 
+  it('si la lista de audios aún se está bajando, la espera antes de usar la voz del navegador', async () => {
+    FakeAudio.instances = [];
+    const synth = fakeSynth({ voices: [{ name: 'Tingting', lang: 'zh-CN' }] });
+    vi.stubGlobal('Audio', FakeAudio);
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(() => new Promise((res) => setTimeout(() => res({ ok: true, json: async () => ({ 雪: 'abc0000003' }) }), 400))),
+    );
+    const audio = await load(synth);
+    audio.speak('雪', 'zh-CN');
+    await vi.advanceTimersByTimeAsync(600);
+    expect(FakeAudio.instances[0]?.played).toEqual(['/audio/zh/abc0000003.mp3']);
+    expect(synth.spoken).toHaveLength(0);
+  });
+
   it('un carácter con varias lecturas suena con la que se enseña; si no hay audio de esa lectura, el general', async () => {
     const { audio } = await loadClips({ 还: 'abc0000001', '还|rhuán': 'abc0000002' });
     expect(audio.clipUrl('还', 'zh-CN', 1, 'huán')).toBe('/audio/zh/abc0000002.mp3');

@@ -72,9 +72,9 @@ jobs:
           ASR=models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
           OUT=parte-${{ matrix.shard }}
           python3 -I scripts/audio/gen_zh.py models --check "$ASR" --out "$OUT" --failed "$OUT/failed.json" \
-            --shard ${{ matrix.shard }}/$SHARDS $LEVELS
+            --have public/audio/zh --shard ${{ matrix.shard }}/$SHARDS $LEVELS
           python3 -I scripts/audio/gen_zh.py models --check "$ASR" --out "$OUT" --failed "$OUT/failed.json" \
-            --shard ${{ matrix.shard }}/$SHARDS --rescue $LEVELS
+            --have public/audio/zh --shard ${{ matrix.shard }}/$SHARDS --rescue $LEVELS
 
       - uses: actions/upload-artifact@v4
         with:
