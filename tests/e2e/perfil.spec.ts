@@ -56,7 +56,7 @@ test('con todos los niveles del curso, el siguiente sello es de maestría', asyn
         r.onsuccess = () => {
           const tx = r.result.transaction('achievements', 'readwrite');
           const s = tx.objectStore('achievements');
-          for (let n = 1; n <= 4; n++) s.put({ id: `rank:zh:${n}`, unlockedAt: Date.now() - 86400000 * (10 - n), cls: 4 });
+          for (let n = 1; n <= 5; n++) s.put({ id: `rank:zh:${n}`, unlockedAt: Date.now() - 86400000 * (10 - n), cls: 4 });
           tx.oncomplete = () => ok();
           tx.onerror = () => ko(tx.error);
         };
@@ -64,16 +64,16 @@ test('con todos los niveles del curso, el siguiente sello es de maestría', asyn
   );
   await page.goto('/perfil');
   const card = page.getByRole('region', { name: 'Tu rango' });
-  await expect(card.getByText('Sello de Plata · 银印')).toBeVisible();
+  await expect(card.getByText('Sello de Oro · 金印')).toBeVisible();
   await expect(card.getByText(/Maestría del curso/)).toBeVisible();
   await page.getByRole('button', { name: 'Ver rangos' }).click();
   const sheet = page.getByRole('dialog', { name: /Rangos/ });
-  await expect(sheet.getByText('Siguiente sello: Oro (maestría)')).toBeVisible();
-  await expect(sheet.getByText(/Simulacro de HSK 4 con 80 %/)).toBeVisible();
+  await expect(sheet.getByText('Siguiente sello: Jade (maestría)')).toBeVisible();
+  await expect(sheet.getByText(/jefes de unidad/).first()).toBeVisible();
   await expect(sheet.getByRole('button', { name: /Sellar/ })).toHaveCount(0);
   await page.screenshot({ path: 'test-results/maestria-rangos.png' });
 
   await page.goto('/ascenso');
-  await expect(page.getByRole('heading', { name: 'Sello de Oro (maestría)' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sello de Jade (maestría)' })).toBeVisible();
   await page.screenshot({ path: 'test-results/maestria-ascenso.png' });
 });

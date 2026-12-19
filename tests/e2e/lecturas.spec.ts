@@ -16,7 +16,7 @@ test('lecturas, escritura, subtítulo de audio y ajuste de pinyin', async ({ pag
     'aria-current',
     'page',
   );
-  await expect(page.getByText('con tiempo')).toHaveCount(2);
+  await expect(page.getByText('con tiempo')).toHaveCount(3);
   await shot(page, 'lec-01-lista');
 
   // lectura de HSK 1: pinyin a la vista, palabra con significado al tocarla, sin límite de tiempo
