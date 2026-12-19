@@ -31,4 +31,9 @@ order: 330
 孩子们高兴极了。 | Los niños están felicísimos.
 我饿坏了，快吃饭吧。 | Me muero de hambre, comamos ya.
 他最近忙得很。 | Últimamente está ocupadísimo.
+今天累极了。 | Hoy estoy agotadísimo.
+这个电影好看极了。 | Esta película es buenísima.
+我饿坏了。 | Estoy muerto de hambre.
+今天的菜好吃得很。 | La comida de hoy está riquísima.
+他的房间干净得很。 | Su habitación está limpísima.
 ```

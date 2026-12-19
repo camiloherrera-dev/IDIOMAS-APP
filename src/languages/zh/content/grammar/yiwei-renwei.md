@@ -34,4 +34,8 @@ Pista: tras **一共** siempre viene una cantidad.
 我一般七点起床。 | Normalmente me levanto a las siete.
 我以为你不来了。 | Pensé que ya no venías.
 一直往前走，就能看见银行。 | Sigue todo derecho y verás el banco.
+我以为他不在家，其实他在睡觉。 | Pensé que no estaba en casa, pero estaba durmiendo.
+他一直在等你的电话。 | Lleva todo el rato esperando tu llamada.
+这些苹果一共二十块钱。 | Estas manzanas cuestan veinte yuanes en total.
+周末我一般在家看书。 | Los fines de semana normalmente leo en casa.
 ```

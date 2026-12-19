@@ -33,4 +33,8 @@ Primero el propósito, luego la acción. Para la causa se usa 因为.
 他对我很好。 | Es muy bueno conmigo.
 向左走，就能看见图书馆。 | Camina hacia la izquierda y verás la biblioteca.
 根据天气预报，明天有雨。 | Según el pronóstico, mañana llueve.
+关于这件事，我什么都不知道。 | De este asunto no sé nada.
+为了身体健康，他每天跑步。 | Por su salud, corre todos los días.
+他向老师借了一本书。 | Le pidió prestado un libro al profesor.
+除了周末，我每天都上班。 | Excepto los fines de semana, trabajo todos los días.
 ```

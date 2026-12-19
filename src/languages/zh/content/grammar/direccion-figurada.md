@@ -34,4 +34,8 @@ order: 327
 请你说下去，我在听。 | Sigue hablando, te escucho.
 天气热起来了。 | Empezó a hacer calor.
 这个办法是他想出来的。 | Esta idea se le ocurrió a él.
+天气慢慢热起来了。 | El tiempo se va poniendo caluroso.
+这件事我想起来了。 | Ya me acuerdo de este asunto.
+大家都安静下来了。 | Todos se quedaron en silencio.
+孩子一看到蛋糕就高兴起来了。 | El niño se alegró al ver el pastel.
 ```

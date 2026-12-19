@@ -36,4 +36,9 @@ Se mete **得** (se puede) o **不** (no se puede) entre el verbo y su resultado
 这么多菜，我们吃得完吗？ | Tanta comida, ¿sí nos la alcanzamos a comer?
 我昨天没听懂老师的话。 | Ayer no entendí lo que dijo el profesor.
 太远了，我看不清楚。 | Está muy lejos, no veo bien.
+这么多字，我写不完。 | Con tantos caracteres, no me da tiempo a escribirlos todos.
+你说什么？我听不清楚。 | ¿Qué dices? No te oigo bien.
+这个箱子太大，我拿不动。 | Esta caja es demasiado grande, no puedo con ella.
+黑板上的字，你看得见吗？ | ¿Ves lo que hay escrito en la pizarra?
+他的话我听得懂。 | Entiendo lo que dice.
 ```

@@ -40,4 +40,9 @@ En 让: el que **actúa** es quien va **después** de 让. En 被: el que actúa
 蛋糕被弟弟吃完了。 | La torta se la comió mi hermano menor.
 医生让我多休息。 | El médico me dijo que descansara más.
 我的手机被我弟弟用坏了。 | Mi hermano menor me dañó el celular de tanto usarlo.
+妈妈叫我早点儿睡觉。 | Mi madre me dijo que me acostara pronto.
+老师让我们回家写作业。 | La profesora nos mandó hacer la tarea en casa.
+我的书被朋友借走了。 | Un amigo se llevó prestado mi libro.
+他被老师叫到办公室去了。 | El profesor lo llamó al despacho.
+爸爸不让我玩儿电脑游戏。 | Papá no me deja jugar a videojuegos.
 ```

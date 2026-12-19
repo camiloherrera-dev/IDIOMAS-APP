@@ -33,4 +33,9 @@ order: 322
 你不用担心，我没事。 | No tienes que preocuparte, estoy bien.
 我愿意帮你。 | Estoy dispuesto a ayudarte.
 学外语应该多听多说。 | Para aprender un idioma hay que escuchar y hablar mucho.
+你必须带护照才能上飞机。 | Tienes que llevar el pasaporte para subir al avión.
+这个问题我们得想一想。 | Este problema tenemos que pensarlo.
+你病了，不用来上班了。 | Estás enfermo, no hace falta que vengas a trabajar.
+学汉语需要很多时间。 | Aprender chino necesita mucho tiempo.
+你愿意和我们一起去吗？ | ¿Te apetece ir con nosotros?
 ```

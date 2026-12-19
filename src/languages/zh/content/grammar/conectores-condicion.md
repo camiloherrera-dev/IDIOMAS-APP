@@ -31,4 +31,9 @@ Mira la segunda mitad: si lleva **才**, la primera es 只有; si lleva **就**,
 只要你努力，就一定能学好。 | Con tal de que te esfuerces, seguro lo aprendes bien.
 如果有问题，可以给我打电话。 | Si hay algún problema, puedes llamarme.
 只有他同意，我们才能去。 | Solo si él está de acuerdo podemos ir.
+如果你有问题，就问老师。 | Si tienes dudas, pregunta al profesor.
+只要努力，就一定能学好。 | Con esfuerzo, seguro que lo aprendes bien.
+只有多练习，才能说好汉语。 | Solo practicando mucho hablarás bien chino.
+如果我是你，我就去试试。 | Si yo fuera tú, lo probaría.
+只要你喜欢，我就买给你。 | Mientras te guste, te lo compro.
 ```

@@ -32,4 +32,8 @@ En afirmativo se usa 都; en negativo, 都 o 也. El interrogativo va **antes** 
 谁也不知道他去哪儿了。 | Nadie sabe adónde se fue.
 你想吃什么就吃什么。 | Come lo que quieras.
 谁想去谁去。 | Que vaya el que quiera.
+什么都可以，我都喜欢吃。 | Cualquier cosa vale, me gusta todo.
+我哪儿也不想去。 | No quiero ir a ninguna parte.
+你怎么说都对。 | Digas lo que digas, tienes razón.
+今天太累了，我什么都不想做。 | Hoy estoy agotado, no quiero hacer nada.
 ```

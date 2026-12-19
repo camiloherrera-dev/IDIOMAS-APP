@@ -25,4 +25,9 @@ En una pregunta indirecta va 还是: 我不知道他是今天来**还是**明天
 我不知道他今天来还是明天来。 | No sé si viene hoy o mañana.
 我们今天去还是明天去？ | ¿Vamos hoy o mañana?
 你给我打电话或者发邮件都可以。 | Puedes llamarme o escribirme un correo, cualquiera de las dos.
+你可以坐火车，或者坐飞机。 | Puedes ir en tren o en avión.
+星期六或者星期天，我都可以。 | Sábado o domingo, me va bien.
+你是学生还是老师？ | ¿Eres estudiante o profesor?
+我们明天去还是后天去？ | ¿Vamos mañana o pasado?
+咖啡或者茶都可以。 | Café o té, cualquiera vale.
 ```

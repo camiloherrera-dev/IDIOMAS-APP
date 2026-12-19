@@ -31,4 +31,9 @@ order: 319
 我才学了三个月汉语。 | Apenas llevo tres meses estudiando chino.
 电影八点开始，他七点就到了。 | La película empezaba a las ocho y él llegó ya a las siete.
 他一到家就给我打了电话。 | Apenas llegó a casa me llamó.
+他八点上课，七点就到了。 | Su clase es a las ocho y llegó a las siete.
+我昨天十二点才睡。 | Ayer no me dormí hasta las doce.
+她才二十岁，就买房子了。 | Tiene solo veinte años y ya compró una casa.
+等了一个小时，他才来。 | Esperé una hora hasta que llegó.
+一看就知道是谁做的。 | Con solo mirar se sabe quién lo hizo.
 ```

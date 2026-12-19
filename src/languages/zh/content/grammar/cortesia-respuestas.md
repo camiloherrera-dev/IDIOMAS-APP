@@ -34,4 +34,8 @@ order: 316
 你怎么了？没事，我有点儿累。 | ¿Qué te pasa? / Nada, estoy un poco cansado.
 欢迎你来我家玩儿！ | ¡Bienvenido a mi casa!
 对不起，我把你的杯子打坏了。 | Perdón, te rompí el vaso.
+不好意思，我来晚了。 | Perdón por llegar tarde.
+没关系，我也刚到。 | No pasa nada, yo también acabo de llegar.
+欢迎你来中国！ | ¡Bienvenido a China!
+对不起，我不知道你在休息。 | Lo siento, no sabía que estabas descansando.
 ```

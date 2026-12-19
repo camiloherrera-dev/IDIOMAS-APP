@@ -30,4 +30,9 @@ En la escucha, la respuesta correcta suele ser lo que va dentro de 不是…吗:
 我们不是说好了吗？ | ¿No habíamos quedado en eso?
 他不是去北京了吗？怎么还在这儿？ | ¿No se había ido a Beijing? ¿Cómo es que sigue aquí?
 你不是不喜欢喝咖啡吗？ | ¿No era que no te gustaba el café?
+你不是会开车吗？怎么不开？ | ¿No sabías conducir? ¿Por qué no conduces?
+他不是昨天就走了吗？ | ¿No se fue ya ayer?
+这不是你的书吗？ | ¿Este no es tu libro?
+你不是说不来吗？ | ¿No dijiste que no venías?
+今天不是星期天吗？ | ¿Hoy no es domingo?
 ```

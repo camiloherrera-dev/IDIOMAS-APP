@@ -32,4 +32,9 @@ Cuando preguntan «¿qué hace **primero**?» o «¿qué hace **después**?», l
 除了汉语以外，我还会说英语。 | Además de chino, también hablo inglés.
 我们先去银行，再去超市。 | Primero vamos al banco y después al supermercado.
 他今天又迟到了。 | Hoy volvió a llegar tarde.
+我们先吃饭，然后去看电影。 | Primero comemos y luego vamos al cine.
+他一边走路，一边听音乐。 | Camina escuchando música.
+这件衣服又便宜又好看。 | Esta ropa es barata y bonita.
+除了汉语，他还会说英语。 | Además de chino, también habla inglés.
+今天不但下雨，而且很冷。 | Hoy no solo llueve, también hace frío.
 ```
