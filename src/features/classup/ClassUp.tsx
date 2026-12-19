@@ -8,12 +8,18 @@ import { CLASSES, RANKS, title } from '@/core/gamification/ranks';
 const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR', en: 'en-US' };
 const EASE_OUT = [0.23, 1, 0.32, 1] as const;
 
-/** cuándo cae el accesorio y cuándo toca a la mascota (s) */
+/**
+ * Tiempos (s). El accesorio cae con aceleración, toca la mascota en LAND_AT, da un saltito y se queda quieto:
+ * fotogramas fijos en vez de resorte, para que no tiemble medio píxel al asentarse.
+ */
 const DROP_AT = 0.45;
-const DROP_S = 0.7;
-const LAND_AT = DROP_AT + DROP_S * 0.25;
+const DROP_S = 0.62;
+/** fracción de DROP_S en la que toca (fin de la caída) y en la que llega arriba el saltito */
+const HIT = 0.55;
+const HOP = 0.78;
+const LAND_AT = DROP_AT + DROP_S * HIT;
 /** duración total hasta mostrar el texto y el botón (ms) */
-export const CLASS_UP_TOTAL_MS = Math.round((DROP_AT + DROP_S) * 1000) + 150;
+export const CLASS_UP_TOTAL_MS = Math.round((DROP_AT + DROP_S) * 1000) + 200;
 
 /**
  * Subida de clase: tarjeta sobre la pantalla con la mascota del perfil. El accesorio de la clase nueva cae
@@ -86,7 +92,7 @@ export function ClassUp({
         aria-labelledby={titleId}
         className="card relative w-full max-w-sm overflow-hidden px-5 pt-6 pb-5 text-center"
         initial={reduce ? false : { opacity: 0, transform: 'scale(0.94)' }}
-        animate={{ opacity: 1, transform: 'scale(1)' }}
+        animate={{ opacity: 1, transform: 'scale(1)', transitionEnd: { transform: 'none' } }}
         transition={{ duration: 0.3, ease: EASE_OUT }}
       >
         <p className="text-sm font-semibold tracking-[0.2em] text-accent uppercase">Nueva clase</p>
@@ -103,37 +109,43 @@ export function ClassUp({
               transition={{ duration: 0.6, delay: LAND_AT, times: [0, 0.2, 1], ease: 'easeOut' }}
             />
           )}
-          {/* la mascota se aplasta un poco cuando le cae el accesorio */}
+          {/* la mascota se aplasta un poco cuando le cae el accesorio; los accesorios van dentro para aplastarse con ella */}
           <motion.div
+            className="relative"
             style={{ transformOrigin: '50% 100%' }}
-            animate={reduce ? undefined : { scaleY: [1, 1, 0.93, 1.02, 1], scaleX: [1, 1, 1.04, 0.99, 1] }}
-            transition={{ duration: 0.45, delay: LAND_AT - 0.05, times: [0, 0.05, 0.35, 0.7, 1] }}
+            animate={reduce ? undefined : { scaleY: [1, 0.93, 1.02, 1], scaleX: [1, 1.04, 0.99, 1] }}
+            transition={{ duration: 0.4, delay: LAND_AT, times: [0, 0.3, 0.65, 1], ease: 'easeOut' }}
           >
             <Mascot rank={r} size={136} mood="happy" />
-          </motion.div>
-          {from > 0 && !reduce && (
+            {from > 0 && !reduce && (
+              <motion.div
+                className="absolute inset-0"
+                initial={{ opacity: 1 }}
+                animate={{ opacity: 0 }}
+                transition={{ duration: 0.3, delay: 0.15 }}
+              >
+                <MascotAccessory cls={from} size={136} />
+              </motion.div>
+            )}
             <motion.div
               className="absolute inset-0"
-              initial={{ opacity: 1 }}
-              animate={{ opacity: 0, transform: 'translateY(6px)' }}
-              transition={{ duration: 0.3, delay: 0.15 }}
+              data-testid="class-up-accessory"
+              initial={reduce ? false : { opacity: 0, y: -150, rotate: -14 }}
+              animate={reduce ? { opacity: 1, y: 0, rotate: 0 } : { opacity: 1, y: [-150, 0, -6, 0], rotate: [-14, 2, -1, 0] }}
+              transition={{
+                // cada propiedad lleva su propio retraso: el de fuera no se hereda
+                y: {
+                  duration: DROP_S,
+                  delay: DROP_AT,
+                  times: [0, HIT, HOP, 1],
+                  ease: ['easeIn', 'easeOut', 'easeIn'],
+                },
+                rotate: { duration: DROP_S, delay: DROP_AT, times: [0, HIT, HOP, 1], ease: 'easeOut' },
+                opacity: { duration: 0.1, delay: DROP_AT },
+              }}
             >
-              <MascotAccessory cls={from} size={136} />
+              <MascotAccessory cls={cls} size={136} />
             </motion.div>
-          )}
-          <motion.div
-            className="absolute inset-0"
-            data-testid="class-up-accessory"
-            initial={reduce ? false : { opacity: 0, y: -150, rotate: -14 }}
-            animate={{ opacity: 1, y: 0, rotate: 0 }}
-            transition={{
-              // cada propiedad lleva su propio retraso: el de fuera no se hereda
-              y: { type: 'spring', duration: DROP_S, bounce: 0.45, delay: DROP_AT },
-              rotate: { type: 'spring', duration: DROP_S, bounce: 0.3, delay: DROP_AT },
-              opacity: { duration: 0.12, delay: DROP_AT },
-            }}
-          >
-            <MascotAccessory cls={cls} size={136} />
           </motion.div>
         </div>
 
