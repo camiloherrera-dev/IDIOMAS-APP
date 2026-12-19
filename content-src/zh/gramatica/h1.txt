@@ -24,6 +24,11 @@ t: 是 y 有
 我[没有]手机。| No tengo celular.
 她[是]我的朋友。| Ella es mi amiga.
 你[有]时间吗？| ¿Tienes tiempo?
+他[是]我的朋友。| Es mi amigo.
+我[有]一个哥哥。| Tengo un hermano mayor.
+这里[有]很多人。| Aquí hay mucha gente.
+她不[是]老师。| Ella no es profesora.
+这[是]什么？| ¿Qué es esto?
 
 == pregunta-ma | keep
 c: 吗 呢 吧 的 了 不
@@ -33,6 +38,10 @@ t: Preguntas con 吗
 他是中国人[吗]？| ¿Él es chino?
 你有时间[吗]？| ¿Tienes tiempo?
 你会说汉语[吗]？| ¿Sabes hablar chino?
+你喝茶[吗]？| ¿Bebes té?
+他是你的朋友[吗]？| ¿Es tu amigo?
+今天天气好[吗]？| ¿Hace buen tiempo hoy?
+你家有五口人[吗]？| ¿Sois cinco en tu familia?
 
 == numeros | keep
 c: 一 二 两 三 十 百 几 多少
@@ -43,6 +52,11 @@ t: Números
 这个[多少]钱？| ¿Cuánto cuesta esto?
 这本书三[十]块。| Este libro cuesta treinta yuanes.
 我有一[百]块钱。| Tengo cien yuanes.
+我家有[三]口人。| En mi casa somos tres.
+她今年[二十]岁。| Ella tiene veinte años.
+桌子上有[十]本书。| Hay diez libros sobre la mesa.
+这个杯子[一百]块钱。| Este vaso cuesta cien yuanes.
+我买了[四]个苹果。| Compré cuatro manzanas.
 
 == clasificadores | keep
 c: 个 本 件 只 口 块 些
@@ -53,6 +67,11 @@ t: Clasificadores
 我家有一[只]猫。| En mi casa hay un gato.
 我家有四[口]人。| En mi familia somos cuatro.
 这个苹果三[块]钱。| Esta manzana cuesta tres yuanes.
+我有一[只]猫。| Tengo un gato.
+他买了两[本]书。| Compró dos libros.
+这[件]衣服很好看。| Esta prenda es muy bonita.
+我想喝一[杯]茶。| Quiero tomar una taza de té.
+桌子上有三[个]杯子。| Hay tres vasos sobre la mesa.
 
 == de-posesion | La partícula 的 | Cómo decir «mi», «tu», «de…» y describir cosas con 的.
 > ## Poseedor + 的 + cosa
@@ -79,6 +98,10 @@ t: 的: de quién es
 这个杯子是我[的]。| Este vaso es mío.
 他是我哥哥[的]朋友。| Él es amigo de mi hermano mayor.
 我喜欢大[的]。| Me gusta el grande.
+这是我[的]手机。| Este es mi móvil.
+他[的]妈妈是医生。| Su madre es médica.
+这是谁[的]书？| ¿De quién es este libro?
+我[的]朋友很多。| Tengo muchos amigos.
 
 == bu-mei | Negar: 不 y 没 | 不 niega lo habitual y lo futuro; 没 niega lo que pasó y el verbo 有.
 > ## Dos «no» distintos
@@ -104,6 +127,9 @@ t: 不 o 没
 今天[不]冷。| Hoy no hace frío.
 我今天[没]吃早饭。| Hoy no desayuné.
 明天我[不]工作。| Mañana no trabajo.
+我[没]有钱。| No tengo dinero.
+他[不]看电视。| Él no ve la tele.
+我[没]看电视。| No vi la tele.
 
 == zai-lugar | 在: estar en y hacer algo en | 在 como verbo (estar en) y como preposición antes del verbo.
 > ## 在 = estar en
@@ -133,6 +159,11 @@ t: 在: dónde
 杯子[里][有]水。| En el vaso hay agua.
 我妈妈[在]医院工作。| Mi mamá trabaja en el hospital.
 你住[在]哪儿？| ¿Dónde vives?
+我[在]学校学习汉语。| Estudio chino en la escuela.
+他[在]商店买东西。| Compra cosas en la tienda.
+我的书[在]桌子上。| Mi libro está sobre la mesa.
+妈妈[在]家做饭。| Mi madre cocina en casa.
+你[在]哪儿工作？| ¿Dónde trabajas?
 
 == adjetivos-hen | Adjetivos: 很, 太, 真, 非常 | En chino no se dice «ser + adjetivo»: se dice 很 + adjetivo.
 > ## Sin 是
@@ -164,6 +195,11 @@ t: 很 + adjetivo
 这个菜[很]好吃。| Este plato está muy rico.
 今天[有点儿]冷。| Hoy hace un poco de frío.
 我的学校[不]大。| Mi escuela no es grande.
+今天[很]热。| Hoy hace mucho calor.
+这个[太]贵了。| Esto es demasiado caro.
+他[非常]高兴。| Está muy contento.
+她[真]漂亮！| ¡Qué guapa es!
+这个苹果[很]大。| Esta manzana es muy grande.
 
 == interrogativos | Preguntar con 什么, 谁, 哪儿, 几, 怎么 | La palabra interrogativa va en el mismo lugar que la respuesta.
 > ## La regla de oro
@@ -196,6 +232,10 @@ t: Palabras para preguntar
 这个字[怎么]写？| ¿Cómo se escribe este carácter?
 今天天气[怎么样]？| ¿Cómo está el clima hoy?
 你要[哪个]？| ¿Cuál quieres?
+这是[谁]的杯子？| ¿De quién es este vaso?
+你[怎么]去学校？| ¿Cómo vas a la escuela?
+你家在[哪儿]？| ¿Dónde está tu casa?
+你有[几]个孩子？| ¿Cuántos hijos tienes?
 
 == ye-dou | 也 y 都 | «También» y «todos» van siempre antes del verbo.
 > ## Posición fija
@@ -225,6 +265,11 @@ t: 也 y 都
 他们[都]不在家。| Ninguno de ellos está en casa.
 我[和]他是朋友。| Él y yo somos amigos.
 我爸爸妈妈[都]是医生。| Mi papá y mi mamá son ambos médicos.
+我[也]喝茶。| Yo también tomo té.
+我们[都]是学生。| Todos somos estudiantes.
+他[也]不去。| Él tampoco va.
+我和他[都]喜欢吃苹果。| A él y a mí nos gustan las manzanas.
+他们[都]在家。| Todos están en casa.
 
 == verbos-modales | Querer, saber y poder: 想, 要, 会, 能, 可以 | Cinco verbos que van antes de otro verbo.
 > ## Antes del verbo principal
@@ -253,6 +298,11 @@ t: 想, 要, 会, 能, 可以
 我[可以]坐这儿吗？| ¿Puedo sentarme aquí?
 上课的时候[不要]说话。| No hablen durante la clase.
 我不[会]开车。| No sé manejar.
+我[会]说汉语。| Sé hablar chino.
+你[能]来吗？| ¿Puedes venir?
+我[想]吃苹果。| Quiero comer una manzana.
+这里[可以]坐吗？| ¿Se puede sentar aquí?
+我[要]去商店。| Voy a ir a la tienda.
 
 == le-basico | 了: hecho y cambio | 了 marca una acción ya realizada o una situación nueva.
 > ## 了 no es «pasado»
@@ -284,6 +334,11 @@ t: 了
 我昨天[没]去学校。| Ayer no fui a la escuela.
 他今年二十岁[了]。| Ya tiene veinte años.
 我喝[了]两杯茶。| Me tomé dos tazas de té.
+我吃[了]饭。| Ya comí.
+他买[了]一个杯子。| Compró un vaso.
+天冷[了]。| Ha hecho frío.
+我看[了]一个电影。| Vi una película.
+我昨天去[了]商店。| Ayer fui a la tienda.
 
 == hora-fecha | La hora y la fecha | De lo grande a lo pequeño, y siempre antes del verbo.
 > ## Orden: de mayor a menor
@@ -319,6 +374,11 @@ t: Hora y fecha
 现在是三点二十[分]。| Son las tres y veinte.
 我明天上午十[点]有课。| Mañana a las diez de la mañana tengo clase.
 我学了一[年]汉语。| Estudié chino un año.
+现在九[点]。| Ahora son las nueve.
+今天是十月五[号]。| Hoy es cinco de octubre.
+明天[星期]几？| ¿Qué día de la semana es mañana?
+我下午三[点]回家。| Vuelvo a casa a las tres de la tarde.
+他八[点][半]上班。| Entra a trabajar a las ocho y media.
 
 == ne-ba | Las partículas 呢 y 吧 | ¿Y tú?, sugerencias y suposiciones.
 > ## 呢: «¿y…?»
@@ -340,6 +400,11 @@ t: 呢 y 吧
 我想喝茶，你[呢]？| Yo quiero té, ¿y tú?
 你休息一下[吧]。| Descansa un rato.
 你是学生[吗]？| ¿Eres estudiante?
+请坐[吧]。| Siéntese, por favor.
+我们回家[吧]。| Vámonos a casa.
+他在哪儿[呢]？| ¿Dónde está él?
+你吃什么[呢]？| ¿Y tú qué comes?
+我们吃饭[吧]。| Vamos a comer.
 
 == posicion-you | Dónde está: 上, 下, 里, 外, 前, 后 | Las palabras de posición van después del objeto, y «hay» se dice con 有.
 > ## La posición va detrás
@@ -374,6 +439,11 @@ t: 上, 下, 里, 外, 前, 后
 商店在学校[外]边。| La tienda está fuera de la escuela.
 医院[后]边[有]一个饭店。| Detrás del hospital hay un restaurante.
 学校[前]边[是]一个书店。| Delante de la escuela hay una librería.
+杯子在桌子[上]。| El vaso está sobre la mesa.
+我家[前]边有一个商店。| Delante de mi casa hay una tienda.
+杯子[里]有茶。| Dentro del vaso hay té.
+他在学校[里]。| Está en la escuela.
+学校[后]边是医院。| Detrás de la escuela está el hospital.
 
 == pregunta-vbuv | Preguntar sin 吗: 是不是, 有没有, 好不好 | Se repite el verbo con 不 en medio.
 > ## Verbo + 不 + verbo
@@ -408,6 +478,11 @@ t: 是不是, 有没有
 他会[不]会说汉语？| ¿Él sabe hablar chino o no?
 我们去看电影，好[不]好？| Vamos a cine, ¿te parece?
 你家有[没]有狗？| ¿En tu casa hay perro o no?
+你喝[不]喝茶？| ¿Bebes té o no?
+他有[没]有钱？| ¿Tiene dinero o no?
+你去[不]去学校？| ¿Vas a la escuela o no?
+你认识[不]认识他？| ¿Lo conoces o no?
+这个好[不]好？| ¿Está bien esto?
 
 == verbos-serie | Dos verbos seguidos: 去商店买东西 | Ir a un sitio a hacer algo, o hacer algo de cierta manera.
 > ## Ir a… para…
@@ -439,6 +514,10 @@ t: 去 + lugar + verbo
 我们[去]饭店吃饭吧。| Vamos a comer al restaurante.
 他[开车]去公司。| Va a la empresa en carro.
 我想[回]家睡觉。| Quiero volver a casa a dormir.
+他[坐]出租车去学校。| Va a la escuela en taxi.
+我[来]你家看你。| Vengo a tu casa a verte.
+他们[回]家吃饭。| Vuelven a casa a comer.
+我想[去]中国学汉语。| Quiero ir a China a estudiar chino.
 
 == verbos-separables | Verbos que traen su objeto: 睡觉, 上课, 看病 | Son verbo + objeto: no admiten otro objeto y se pueden separar.
 > ## Un verbo que ya tiene objeto
@@ -469,6 +548,11 @@ t: 睡觉, 上课, 看病
 我今天[上]了四个小时的[课]。| Hoy tuve cuatro horas de clase.
 他在和老师[说话]。| Está hablando con el profesor.
 孩子九点[睡觉]。| El niño se duerme a las nueve.
+我今天晚上十点[睡觉]。| Esta noche me acuesto a las diez.
+他们[上课]了。| Ya han empezado la clase.
+我明天[上班]。| Mañana trabajo.
+他[生病]了。| Se puso enfermo.
+我们八点[下课]。| Salimos de clase a las ocho.
 
 == zhengzai-accion | Ahora mismo: 在, 正在 y 呢 | Tres formas de decir que algo está pasando en este momento.
 > ## Estar haciendo algo
@@ -502,6 +586,11 @@ t: 在, 正在, 呢
 孩子们[在]睡觉[呢]。| Los niños están durmiendo.
 我[没]在看电视，我在学习。| No estoy viendo tele, estoy estudiando.
 老师[正在]上课。| El profesor está dando clase.
+他[在]看书[呢]。| Está leyendo.
+我[正在]打电话。| Estoy hablando por teléfono.
+妈妈[在]做饭。| Mi madre está cocinando.
+他们[正在]吃饭呢。| Están comiendo.
+你[在]做什么？| ¿Qué estás haciendo?
 
 == dos-objetos-basico | Dar algo a alguien: 给, 问, 叫 | Primero la persona, después la cosa.
 > ## Verbo + persona + cosa
@@ -525,6 +614,11 @@ t: 给, 问, 叫
 请[给]我一杯水。| Por favor deme un vaso de agua.
 大家都[叫]他小王。| Todos le dicen Xiao Wang.
 老师[问]我叫什么名字。| El profesor me preguntó cómo me llamo.
+他[给]我一本书。| Me dio un libro.
+我[问]老师一个问题。| Le hago una pregunta al profesor.
+爸爸[给]我五十块钱。| Mi padre me da cincuenta yuanes.
+同学们[叫]他小明。| Los compañeros lo llaman Xiao Ming.
+我[给]妈妈打电话。| Llamo por teléfono a mi madre.
 
 == yixia-zai | 一下 y 再: «un momento» y «otra vez» | 一下 suaviza una petición; 再 repite algo que aún no ha pasado.
 > ## Verbo + 一下
@@ -547,3 +641,9 @@ t: 一下, 再
 请[再]说一下。| Por favor dilo otra vez.
 今天太晚了，明天[再]来吧。| Hoy ya es muy tarde, vuelve mañana.
 我想[再]喝一杯茶。| Quiero tomar otra taza de té.
+请写[一下]你的名字。| Escriba su nombre un momento, por favor.
+明天我们[再]见。| Hasta mañana (nos vemos de nuevo).
+你[再]吃一个吧。| Come otro más.
+我想问[一下]。| Quisiera preguntar una cosa.
+我想看[一下]。| Quiero echar un vistazo.
+

@@ -33,4 +33,9 @@ Todos con **不**: 不想, 不会, 不能. Ojo: lo contrario de 要 (querer) sue
 我可以坐这儿吗？ | Wǒ kěyǐ zuò zhèr ma? | ¿Puedo sentarme aquí?
 上课的时候不要说话。 | Shàngkè de shíhou búyào shuōhuà. | No hablen durante la clase.
 我不会开车。 | Wǒ bú huì kāichē. | No sé manejar.
+我会说汉语。 | Wǒ huì shuō Hànyǔ. | Sé hablar chino.
+你能来吗？ | Nǐ néng lái ma? | ¿Puedes venir?
+我想吃苹果。 | Wǒ xiǎng chī píngguǒ. | Quiero comer una manzana.
+这里可以坐吗？ | Zhèlǐ kěyǐ zuò ma? | ¿Se puede sentar aquí?
+我要去商店。 | Wǒ yào qù shāngdiàn. | Voy a ir a la tienda.
 ```

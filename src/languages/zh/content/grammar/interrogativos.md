@@ -37,4 +37,8 @@ En chino la pregunta **no cambia el orden**: se pone la palabra interrogativa ju
 这个字怎么写？ | Zhège zì zěnme xiě? | ¿Cómo se escribe este carácter?
 今天天气怎么样？ | Jīntiān tiānqì zěnmeyàng? | ¿Cómo está el clima hoy?
 你要哪个？ | Nǐ yào nǎge? | ¿Cuál quieres?
+这是谁的杯子？ | Zhè shì shéi de bēizi? | ¿De quién es este vaso?
+你怎么去学校？ | Nǐ zěnme qù xuéxiào? | ¿Cómo vas a la escuela?
+你家在哪儿？ | Nǐ jiā zài nǎr? | ¿Dónde está tu casa?
+你有几个孩子？ | Nǐ yǒu jǐ gè háizi? | ¿Cuántos hijos tienes?
 ```

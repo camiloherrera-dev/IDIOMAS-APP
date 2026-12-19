@@ -39,7 +39,7 @@ Todos van al **principio** de la frase o justo después del sujeto.
 一般来说，北方人喜欢吃面条儿。 | Por lo general, a la gente del norte le gustan los fideos.
 对孩子来说，玩儿比学习更有意思。 | Para los niños, jugar es más divertido que estudiar.
 对他来说，这个工作很容易。 | Para él, este trabajo es fácil.
-这个菜看起来很好吃。 | Este plato parece muy rico.
+这件衣服看起来很贵。 | Esta ropa parece muy cara.
 他看上去很累。 | Parece cansado.
 在我看来，这样做不太好。 | A mi parecer, no está bien hacerlo así.
 ```

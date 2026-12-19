@@ -22,6 +22,15 @@ Negación: **没(在)** → 我**没在**看电视.
 
 **V1 + 着 + V2**: la primera es el «modo» de la segunda → 她笑**着**说 (dijo sonriendo), 我走**着**去 (voy caminando).
 
+## No lo confundas con el punto de HSK 1
+
+| | Qué marca | Ejemplo |
+| --- | --- | --- |
+| 在 / 正在 (HSK 1) | la acción **está ocurriendo ahora** | 我**在**吃饭 |
+| 着 (HSK 2) | un **estado que dura**: hay algo así o así | 门开**着** · 桌子上放**着**书 |
+
+Con 着 no hay movimiento en curso: la puerta no «se está abriendo», **está abierta**.
+
 ## Ejemplos
 
 ```ejemplos

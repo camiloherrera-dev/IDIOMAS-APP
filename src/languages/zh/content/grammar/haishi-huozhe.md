@@ -16,6 +16,13 @@ En una pregunta indirecta va 还是: 我不知道他是今天来**还是**明天
 
 **还是…吧** = «mejor…» (decisión). **或者…或者…** = «o bien… o bien…».
 
+## Repaso de HSK 2
+
+- **还是** pregunta (la respuesta es una de las opciones): 你喝茶**还是**咖啡？
+- **或者** afirma (cualquiera de las opciones sirve): 茶**或者**咖啡都可以.
+
+Si cabe «¿…o…?» con signos de pregunta, es 还是; si es una frase afirmativa, es 或者.
+
 ## Ejemplos
 
 ```ejemplos

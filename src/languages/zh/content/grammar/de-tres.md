@@ -35,6 +35,6 @@ En el examen aparecen en las preguntas de completar y de ordenar la frase.
 我买的咖啡很好喝。 | Wǒ mǎi de kāfēi hěn hǎo hē. | El café que compré está muy rico.
 他的汉语很好。 | Tā de Hànyǔ hěn hǎo. | Su chino es muy bueno.
 他说得很快。 | Tā shuō dé hěn kuài. | Habla muy rápido.
-这是我的书。 | Zhè shì wǒ de shū. | Este es mi libro.
+那是他的书。 | Nà shì tā de shū. | Ese es su libro.
 他们慢慢地走。 | Tāmen màn màn dì zǒu. | Caminan despacio.
 ```

@@ -39,4 +39,9 @@ Se repite el verbo: 去 / 不去. 有 / 没有.
 他会不会说汉语？ | Tā huì bú huì shuō Hànyǔ? | ¿Él sabe hablar chino o no?
 我们去看电影，好不好？ | Wǒmen qù kàn diànyǐng, hǎo bù hǎo? | Vamos a cine, ¿te parece?
 你家有没有狗？ | Nǐ jiā yǒu méi yǒu gǒu? | ¿En tu casa hay perro o no?
+你喝不喝茶？ | Nǐ hē bù hē chá? | ¿Bebes té o no?
+他有没有钱？ | Tā yǒu méi yǒu qián? | ¿Tiene dinero o no?
+你去不去学校？ | Nǐ qù bú qù xuéxiào? | ¿Vas a la escuela o no?
+你认识不认识他？ | Nǐ rènshi bú rènshi tā? | ¿Lo conoces o no?
+这个好不好？ | Zhège hǎo bù hǎo? | ¿Está bien esto?
 ```

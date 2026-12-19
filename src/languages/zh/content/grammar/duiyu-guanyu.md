@@ -27,6 +27,15 @@ order: 418
 
 Siempre lleva un proceso (发展, 提高, 增加, 变化) y la segunda parte describe un cambio paralelo.
 
+## Frente a 对 y 关于 de HSK 3
+
+| | HSK 3 | HSK 4 |
+| --- | --- | --- |
+| actitud hacia algo | **对**我很好 | **对于**这个问题，大家的看法不同 |
+| tema | **关于**这件事，我不知道 | **关于**环境保护的文章 |
+
+**对于** es más formal y suele ir al principio de la frase como «en cuanto a». **关于** también puede ir delante de un nombre: 一本**关于**历史的书.
+
 ## Ejemplos
 
 ```ejemplos

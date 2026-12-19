@@ -26,4 +26,9 @@ Cuando crees saber la respuesta: 你是中国人**吧**？ (eres chino, ¿cierto
 我想喝茶，你呢？ | Wǒ xiǎng hē chá, nǐ ne? | Yo quiero té, ¿y tú?
 你休息一下吧。 | Nǐ xiūxi yíxià ba. | Descansa un rato.
 你是学生吗？ | Nǐ shì xuéshēng ma? | ¿Eres estudiante?
+请坐吧。 | Qǐng zuò ba. | Siéntese, por favor.
+我们回家吧。 | Wǒmen huí jiā ba. | Vámonos a casa.
+他在哪儿呢？ | Tā zài nǎr ne? | ¿Dónde está él?
+你吃什么呢？ | Nǐ chī shénme ne? | ¿Y tú qué comes?
+我们吃饭吧。 | Wǒmen chī fàn ba. | Vamos a comer.
 ```

@@ -25,6 +25,10 @@ order: 416
 
 **差点儿 + verbo** = «casi…» (no pasó): 我**差点儿**迟到. Con algo indeseado, 差点儿 y 差点儿没 significan lo mismo: 差点儿(没)摔倒 = casi me caigo.
 
+## Frente a 只好 de HSK 3
+
+**只好** (H3) = «no queda otra» en una situación concreta: 没有车了，我们**只好**走路. **不得不** (H4) añade presión de fuera: obligación, reglas o circunstancias: 由于下雨，我们**不得不**取消活动. Ambos pueden ir en la misma frase, pero 不得不 suena más firme.
+
 ## Ejemplos
 
 ```ejemplos

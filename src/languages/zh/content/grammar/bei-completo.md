@@ -27,7 +27,7 @@ Igual que con 把: un resultado, 了, o un complemento. ✗ 他被批评 → ✓
 ## Ejemplos
 
 ```ejemplos
-我的自行车被人骑走了。 | Alguien se llevó mi bicicleta.
+我的书包被人拿走了。 | Alguien se llevó mi mochila.
 杯子被他不小心打坏了。 | Él rompió el vaso sin querer.
 窗户被风吹开了。 | El viento abrió la ventana.
 那本书被朋友借走了。 | Un amigo se llevó prestado ese libro.

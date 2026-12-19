@@ -33,7 +33,7 @@ Lo negado va **antes** del verbo. ✗ 他没说一句话也.
 我一块钱也没有。 | No tengo ni un yuan.
 他一点儿都不喜欢运动。 | No le gusta nada el deporte.
 我一点儿也不想吃。 | No tengo nada de ganas de comer.
-他一句话也没说。 | No dijo ni una palabra.
+我一次也没去过。 | No he ido ni una sola vez.
 屋子里一个人也没有。 | No hay nadie en la habitación.
 这件事我一点儿也不知道。 | De esto no sé absolutamente nada.
 他一分钱也没有。 | No tiene ni un yuan.

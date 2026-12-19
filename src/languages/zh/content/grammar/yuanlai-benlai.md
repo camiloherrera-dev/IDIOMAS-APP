@@ -28,6 +28,13 @@ order: 424
 - **按时**: cumpliendo el horario fijado (**按时**上班).
 - **准时**: a la hora exacta (飞机**准时**起飞).
 
+## 本来 y 原来
+
+- **本来** (H3): lo que se pensaba o debía ser, y luego cambió: 我**本来**想去，后来没去.
+- **原来** (H4): «resulta que», o cómo era antes: **原来**是你！ · 我**原来**住在郊区.
+
+Si algo se descubre de golpe, es 原来; si un plan cambió, 本来.
+
 ## Ejemplos
 
 ```ejemplos

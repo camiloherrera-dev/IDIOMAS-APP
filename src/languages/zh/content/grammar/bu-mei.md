@@ -30,4 +30,7 @@ order: 117
 今天不冷。 | Jīntiān bù lěng. | Hoy no hace frío.
 我今天没吃早饭。 | Wǒ jīntiān méi chī zǎofàn. | Hoy no desayuné.
 明天我不工作。 | Míngtiān wǒ bù gōngzuò. | Mañana no trabajo.
+我没有钱。 | Wǒ méi yǒu qián. | No tengo dinero.
+他不看电视。 | Tā bú kàn diànshì. | Él no ve la tele.
+我没看电视。 | Wǒ méi kàn diànshì. | No vi la tele.
 ```

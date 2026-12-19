@@ -40,4 +40,9 @@ La duración (两个小时, 五分钟) va **después** del verbo: 我学习了**
 现在是三点二十分。 | Xiànzài shì sān diǎn èr shí fēn. | Son las tres y veinte.
 我明天上午十点有课。 | Wǒ míngtiān shàngwǔ shí diǎn yǒu kè. | Mañana a las diez de la mañana tengo clase.
 我学了一年汉语。 | Wǒ xué le yì nián Hànyǔ. | Estudié chino un año.
+现在九点。 | Xiànzài jiǔ diǎn. | Ahora son las nueve.
+今天是十月五号。 | Jīntiān shì shí yuè wǔ hào. | Hoy es cinco de octubre.
+明天星期几？ | Míngtiān xīngqī jǐ? | ¿Qué día de la semana es mañana?
+我下午三点回家。 | Wǒ xiàwǔ sān diǎn huí jiā. | Vuelvo a casa a las tres de la tarde.
+他八点半上班。 | Tā bā diǎn bàn shàngbān. | Entra a trabajar a las ocho y media.
 ```

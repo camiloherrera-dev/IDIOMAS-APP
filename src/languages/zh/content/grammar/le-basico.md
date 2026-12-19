@@ -36,4 +36,9 @@ No se usa 了 con hábitos (我每天喝茶) ni con 是, 有, 在 o verbos de se
 我昨天没去学校。 | Wǒ zuótiān méi qù xuéxiào. | Ayer no fui a la escuela.
 他今年二十岁了。 | Tā jīnnián èr shí suì le. | Ya tiene veinte años.
 我喝了两杯茶。 | Wǒ hē le liǎng bēi chá. | Me tomé dos tazas de té.
+我吃了饭。 | Wǒ chī le fàn. | Ya comí.
+他买了一个杯子。 | Tā mǎi le yí gè bēizi. | Compró un vaso.
+天冷了。 | Tiān lěng le. | Ha hecho frío.
+我看了一个电影。 | Wǒ kàn le yí gè diànyǐng. | Vi una película.
+我昨天去了商店。 | Wǒ zuótiān qù le shāngdiàn. | Ayer fui a la tienda.
 ```

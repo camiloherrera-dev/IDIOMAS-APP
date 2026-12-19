@@ -39,4 +39,9 @@ Con 有 la cosa es nueva o indefinida (一本书); con 在 ya se sabe de cuál s
 商店在学校外边。 | Shāngdiàn zài xuéxiào wài biān. | La tienda está fuera de la escuela.
 医院后边有一个饭店。 | Yīyuàn hòu biān yǒu yí gè fàndiàn. | Detrás del hospital hay un restaurante.
 学校前边是一个书店。 | Xuéxiào qián biān shì yí gè shūdiàn. | Delante de la escuela hay una librería.
+杯子在桌子上。 | Bēizi zài zhuōzi shàng. | El vaso está sobre la mesa.
+我家前边有一个商店。 | Wǒ jiā qián biān yǒu yí gè shāngdiàn. | Delante de mi casa hay una tienda.
+杯子里有茶。 | Bēizi lǐ yǒu chá. | Dentro del vaso hay té.
+他在学校里。 | Tā zài xuéxiào lǐ. | Está en la escuela.
+学校后边是医院。 | Xuéxiào hòu biān shì yīyuàn. | Detrás de la escuela está el hospital.
 ```

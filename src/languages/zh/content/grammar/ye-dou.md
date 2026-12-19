@@ -34,4 +34,9 @@ Si aparecen los dos, el orden es **也 + 都**: 他们**也都**是老师.
 他们都不在家。 | Tāmen dōu bú zài jiā. | Ninguno de ellos está en casa.
 我和他是朋友。 | Wǒ hé tā shì péngyou. | Él y yo somos amigos.
 我爸爸妈妈都是医生。 | Wǒ bàba māma dōu shì yīshēng. | Mi papá y mi mamá son ambos médicos.
+我也喝茶。 | Wǒ yě hē chá. | Yo también tomo té.
+我们都是学生。 | Wǒmen dōu shì xuéshēng. | Todos somos estudiantes.
+他也不去。 | Tā yě bú qù. | Él tampoco va.
+我和他都喜欢吃苹果。 | Wǒ hé tā dōu xǐhuan chī píngguǒ. | A él y a mí nos gustan las manzanas.
+他们都在家。 | Tāmen dōu zài jiā. | Todos están en casa.
 ```
