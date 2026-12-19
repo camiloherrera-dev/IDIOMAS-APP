@@ -33,4 +33,9 @@ Si estoy **dentro**: 请**进来**. Si estoy **afuera** contigo: 我们**进去*
 你过来一下。 | Nǐ guòlái yíxià. | Ven acá un momento.
 我在楼上，你上来吧。 | Wǒ zài lóu shàng, nǐ shànglái ba. | Estoy arriba, sube.
 我想回去休息。 | Wǒ xiǎng huíqù xiūxi. | Quiero volver a descansar.
+他回来了。 | Tā huílái le. | Ha vuelto.
+请进来。 | Qǐng jìnlái. | Pasa, por favor.
+他们出去了。 | Tāmen chūqù le. | Han salido.
+你下来吧，我在楼下等你。 | Nǐ xiàlái ba, wǒ zài lóu xià děng nǐ. | Baja, te espero abajo.
+我上去看看。 | Wǒ shàngqù kàn kàn. | Subo a echar un vistazo.
 ```

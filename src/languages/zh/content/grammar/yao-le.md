@@ -30,4 +30,9 @@ Si dices cuándo, usa **就要…了**, no 快要: 明天**就要**开学**了**
 他已经回家了。 | Tā yǐjīng huí jiā le. | Ya volvió a casa.
 我家就在学校旁边。 | Wǒ jiā jiù zài xuéxiào pángbiān. | Mi casa queda justo al lado de la escuela.
 飞机快要到了。 | Fēijī kuàiyào dào le. | El avión ya casi llega.
+火车要开了。 | Huǒchē yào kāi le. | El tren está a punto de salir.
+我们快到了。 | Wǒmen kuài dào le. | Ya casi llegamos.
+电影快要开始了。 | Diànyǐng kuàiyào kāishǐ le. | La película está a punto de empezar.
+我就要去北京了。 | Wǒ jiùyào qù Běijīng le. | Pronto me voy a Pekín.
+天快要下雨了。 | Tiān kuàiyào xiàyǔ le. | Está a punto de llover.
 ```

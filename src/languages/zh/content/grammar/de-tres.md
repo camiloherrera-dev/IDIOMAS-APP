@@ -33,4 +33,8 @@ En el examen aparecen en las preguntas de completar y de ordenar la frase.
 你汉语说得真好。 | Nǐ Hànyǔ shuō dé zhēn hǎo. | Hablas chino muy bien.
 他慢慢地走进教室。 | Tā màn màn dì zǒu jìn jiàoshì. | Entró despacio al salón.
 我买的咖啡很好喝。 | Wǒ mǎi de kāfēi hěn hǎo hē. | El café que compré está muy rico.
+他的汉语很好。 | Tā de Hànyǔ hěn hǎo. | Su chino es muy bueno.
+他说得很快。 | Tā shuō dé hěn kuài. | Habla muy rápido.
+这是我的书。 | Zhè shì wǒ de shū. | Este es mi libro.
+他们慢慢地走。 | Tāmen màn màn dì zǒu. | Caminan despacio.
 ```

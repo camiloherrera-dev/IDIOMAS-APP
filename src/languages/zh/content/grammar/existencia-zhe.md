@@ -34,4 +34,9 @@ El lugar va **primero y sin 在**. La cosa es indefinida (一个人, 一只猫).
 她穿着一件红色的衣服。 | Tā chuān zhe yí jiàn hóngsè de yīfu. | Lleva puesta una prenda roja.
 房间里住着两个学生。 | Fángjiān lǐ zhù zhe liǎng gè xuéshēng. | En la habitación viven dos estudiantes.
 他手里拿着一杯咖啡。 | Tā shǒu lǐ ná zhe yì bēi kāfēi. | Lleva un café en la mano.
+路上走着很多人。 | Lùshang zǒu zhe hěn duō rén. | Por la calle camina mucha gente.
+门口站着两个人。 | Ménkǒu zhàn zhe liǎng gè rén. | En la puerta hay dos personas de pie.
+楼下站着很多人。 | Lóu xià zhàn zhe hěn duō rén. | Abajo hay mucha gente de pie.
+书上写着我的名字。 | Shū shàng xiě zhe wǒ de míngzi. | En el libro está escrito mi nombre.
+车里坐着一个女孩儿。 | Chē lǐ zuò zhe yí gè nǚháir. | Dentro del coche está sentada una chica.
 ```

@@ -35,4 +35,9 @@ Delante del adjetivo no van 很, 非常 ni 太: ✗ 他比我很高. Para matiza
 这件衣服比那件贵。 | Zhè jiàn yīfu bǐ nà jiàn guì. | Esta prenda es más cara que aquella.
 他比我大三岁。 | Tā bǐ wǒ dà sān suì. | Me lleva tres años.
 我的包没有你的大。 | Wǒ de bāo méiyǒu nǐ de dà. | Mi bolso no es tan grande como el tuyo.
+哥哥比我高。 | Gēge bǐ wǒ gāo. | Mi hermano mayor es más alto que yo.
+这个比那个贵。 | Zhège bǐ nàge guì. | Este es más caro que aquel.
+我没有他跑得快。 | Wǒ méiyǒu tā pǎo dé kuài. | No corro tan rápido como él.
+坐飞机比坐火车快。 | Zuò fēijī bǐ zuò huǒchē kuài. | El avión es más rápido que el tren.
+弟弟比我小三岁。 | Dìdi bǐ wǒ xiǎo sān suì. | Mi hermano menor es tres años menor que yo.
 ```

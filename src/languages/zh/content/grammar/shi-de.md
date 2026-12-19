@@ -35,4 +35,9 @@ Los dos sabemos que algo **ya ocurrió**; quiero precisar **cuándo, dónde, có
 这件衣服是在网上买的。 | Zhè jiàn yīfu shì zài wǎngshang mǎi de. | Esta ropa la compré por internet.
 我们是在北京认识的。 | Wǒmen shì zài Běijīng rènshi de. | Nos conocimos en Beijing.
 我不是一个人来的。 | Wǒ bú shì yí gè rén lái de. | No vine solo.
+我是坐飞机来的。 | Wǒ shì zuò fēijī lái de. | Vine en avión.
+他是昨天到的。 | Tā shì zuótiān dào de. | Llegó ayer.
+你是在哪儿学汉语的？ | Nǐ shì zài nǎr xué Hànyǔ de? | ¿Dónde aprendiste chino?
+这个是他做的。 | Zhège shì tā zuò de. | Esto lo hizo él.
+我们是在商店认识的。 | Wǒmen shì zài shāngdiàn rènshi de. | Nos conocimos en una tienda.
 ```

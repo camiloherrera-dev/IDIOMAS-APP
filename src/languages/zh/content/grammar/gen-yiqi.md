@@ -28,4 +28,9 @@ Como verbo, 给 = dar: 请**给**我一杯水.
 朋友给我买了一杯咖啡。 | Péngyou gěi wǒ mǎi le yì bēi kāfēi. | Un amigo me compró un café.
 你想跟我们一起去吗？ | Nǐ xiǎng gēn wǒmen yìqǐ qù ma? | ¿Quieres ir con nosotros?
 王老师教我们汉语。 | Wánglǎoshī jiāo wǒmen Hànyǔ. | El profesor Wang nos enseña chino.
+我跟妈妈去商店。 | Wǒ gēn māma qù shāngdiàn. | Voy a la tienda con mi madre.
+我和朋友一起吃饭。 | Wǒ hé péngyou yìqǐ chī fàn. | Como con mis amigos.
+他给我打电话了。 | Tā gěi wǒ dǎdiànhuà le. | Me llamó por teléfono.
+你对我真好。 | Nǐ duì wǒ zhēn hǎo. | Eres muy bueno conmigo.
+我想跟你一起去。 | Wǒ xiǎng gēn nǐ yìqǐ qù. | Quiero ir contigo.
 ```

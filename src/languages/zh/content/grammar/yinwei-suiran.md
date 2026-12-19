@@ -30,4 +30,9 @@ Si las dos partes comparten sujeto, va antes o después de 因为/虽然: 他**�
 虽然汉字很多，但是很有意思。 | Suīrán Hànzì hěn duō, dànshì hěn yǒuyìsi. | Aunque los caracteres son muchos, son muy interesantes.
 因为太贵了，所以我没买。 | Yīnwèi tài guì le, suǒyǐ wǒ méi mǎi. | Como era demasiado caro, no lo compré.
 他很忙，但是每天都运动。 | Tā hěn máng, dànshì měi tiān dōu yùndòng. | Está muy ocupado, pero hace ejercicio todos los días.
+因为我生病了，所以没去上班。 | Yīnwèi wǒ shēngbìng le, suǒyǐ méi qù shàngbān. | Como estaba enfermo, no fui a trabajar.
+虽然他很忙，但是每天都学汉语。 | Suīrán tā hěn máng, dànshì měi tiān dōu xué Hànyǔ. | Aunque está muy ocupado, estudia chino todos los días.
+因为天气很好，所以我们去玩儿了。 | Yīnwèi tiānqì hěn hǎo, suǒyǐ wǒmen qù wánér le. | Como hacía buen tiempo, salimos a divertirnos.
+虽然这个菜很贵，但是很好吃。 | Suīrán zhège cài hěn guì, dànshì hěn hǎochī. | Aunque este plato es caro, está muy rico.
+因为他不在，所以我没见到他。 | Yīnwèi tā bú zài, suǒyǐ wǒ méi jiàn dào tā. | Como no estaba, no pude verlo.
 ```

@@ -30,4 +30,9 @@ El adjetivo repetido ya es intenso: no lleva 很. ✗ 很高高兴兴.
 星期天我想在家休息休息。 | Xīngqītiān wǒ xiǎng zài jiā xiūxīxiūxī. | El domingo quiero descansar en casa.
 孩子们高高兴兴地去上学了。 | Háizi men gāogāoxìngxìng dì qù shàngxué le. | Los niños se fueron muy contentos a la escuela.
 她的眼睛大大的，很漂亮。 | Tā de yǎnjing dàdà de, hěn piàoliang. | Tiene los ojos grandotes, muy bonitos.
+我们休息休息吧。 | Wǒmen xiūxīxiūxī ba. | Descansemos un poco.
+你听听这个歌。 | Nǐ tīngtīng zhège gē. | Escucha un poco esta canción.
+让我想想。 | Ràng wǒ xiǎngxiǎng. | Déjame pensarlo.
+他高高兴兴地回家了。 | Tā gāogāoxìngxìng dì huí jiā le. | Volvió a casa muy contento.
+请你等等我。 | Qǐng nǐ děngděng wǒ. | Espérame un momento, por favor.
 ```

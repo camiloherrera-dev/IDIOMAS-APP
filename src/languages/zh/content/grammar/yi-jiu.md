@@ -31,4 +31,9 @@ Cada sujeto va **antes** de 一 y de 就: 妈妈**一**回来，我们**就**吃
 妈妈一回来，我们就吃饭。 | Māma yì huílái, wǒmen jiù chī fàn. | En cuanto vuelva mamá, comemos.
 天气一冷，我就生病。 | Tiānqì yì lěng, wǒ jiù shēngbìng. | Cada vez que hace frío me enfermo.
 弟弟一上车就睡觉。 | Dìdi yí shàng chē jiù shuìjiào. | Mi hermano se duerme apenas sube al carro.
+他一到家就吃饭。 | Tā yí dào jiā jiù chī fàn. | En cuanto llega a casa, come.
+我一看就懂了。 | Wǒ yí kàn jiù dǒng le. | Con solo mirar lo entendí.
+她一下班就回家。 | Tā yí xiàbān jiù huí jiā. | En cuanto sale del trabajo, vuelve a casa.
+我一喝咖啡就睡不着。 | Wǒ yì hē kāfēi jiù shuì bù zhe. | Si tomo café, no puedo dormir.
+孩子一看见妈妈就笑了。 | Háizi yí kànjiàn māma jiù xiào le. | En cuanto el niño vio a su madre, se rió.
 ```

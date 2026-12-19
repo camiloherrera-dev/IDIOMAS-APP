@@ -40,4 +40,9 @@ La negación va en el adjetivo: 说得**不**好. Pregunta: 他说得**怎么样
 这是我的笔。 | Zhè shì wǒ de bǐ. | Este es mi lápiz.
 他高兴地笑了。 | Tā gāoxìng dì xiào le. | Se rió con alegría.
 你昨天睡得怎么样？ | Nǐ zuótiān shuì dé zěnmeyàng? | ¿Qué tal dormiste ayer?
+他唱歌唱得很好。 | Tā chàng gē chàng dé hěn hǎo. | Canta muy bien.
+你说得太快了。 | Nǐ shuō dé tài kuài le. | Hablas demasiado rápido.
+她跑得不快。 | Tā pǎo dé bú kuài. | Ella no corre rápido.
+我昨天睡得很晚。 | Wǒ zuótiān shuì dé hěn wǎn. | Ayer me acosté muy tarde.
+他写字写得很漂亮。 | Tā xiě zì xiě dé hěn piàoliang. | Escribe muy bonito.
 ```

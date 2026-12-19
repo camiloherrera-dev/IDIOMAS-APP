@@ -29,4 +29,9 @@ Aquí 几 no pregunta: la frase no lleva signo de interrogación.
 我在中国住了一年多。 | Wǒ zài Zhōngguó zhù le yì nián duō. | Viví en China algo más de un año.
 我等了他一个多小时。 | Wǒ děng le tā yí gè duō xiǎoshí. | Lo esperé más de una hora.
 昨天来了几十个人。 | Zuótiān lái le jǐ shí gè rén. | Ayer vinieron varias decenas de personas.
+我有几个朋友。 | Wǒ yǒu jǐ gè péngyou. | Tengo unos cuantos amigos.
+我们学校有三千多个学生。 | Wǒmen xuéxiào yǒu sān qiān duō gè xuéshēng. | Nuestra escuela tiene más de tres mil estudiantes.
+他今年二十多岁。 | Tā jīnnián èr shí duō suì. | Tiene unos veinte y pocos años.
+桌子上有几本书。 | Zhuōzi shàng yǒu jǐ běn shū. | Hay unos cuantos libros sobre la mesa.
+这件衣服两百多块。 | Zhè jiàn yīfu liǎng bǎi duō kuài. | Esta ropa cuesta más de doscientos yuanes.
 ```

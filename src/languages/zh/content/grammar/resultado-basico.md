@@ -35,4 +35,9 @@ Una sílaba pegada al verbo dice si la acción **se logró** y cómo:
 他学会开车了。 | Tā xué huì kāichē le. | Ya aprendió a manejar.
 我没听懂，请再说一次。 | Wǒ méi tīng dǒng, qǐng zài shuō yí cì. | No entendí, por favor dilo otra vez.
 你准备好了吗？ | Nǐ zhǔnbèi hǎo le ma? | ¿Ya estás listo?
+你听懂了吗？ | Nǐ tīng dǒng le ma? | ¿Has entendido?
+我做完工作了。 | Wǒ zuò wán gōngzuò le. | Ya terminé el trabajo.
+你写错了。 | Nǐ xiě cuò le. | Has escrito mal.
+我看见他了。 | Wǒ kàn jiàn tā le. | Lo he visto.
+饭做好了。 | Fàn zuò hǎo le. | La comida está lista.
 ```

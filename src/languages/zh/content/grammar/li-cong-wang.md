@@ -30,4 +30,9 @@ order: 215
 机场离这儿远吗？ | Jīchǎng lí zhèr yuǎn ma? | ¿El aeropuerto queda lejos de aquí?
 从我家到公司要半个小时。 | Cóng wǒ jiā dào gōngsī yào bàn gè xiǎoshí. | De mi casa a la empresa hay media hora.
 往右走，药店就在旁边。 | Wǎng yòu zǒu, yàodiàn jiù zài pángbiān. | Camina hacia la derecha; la farmacia está al lado.
+我家离公司很近。 | Wǒ jiā lí gōngsī hěn jìn. | Mi casa está cerca de la empresa.
+从这儿到火车站要二十分钟。 | Cóng zhèr dào huǒchē zhàn yào èr shí fēnzhōng. | De aquí a la estación se tardan veinte minutos.
+请往前走。 | Qǐng wǎng qián zǒu. | Siga hacia delante, por favor.
+从星期一到星期五，我都上班。 | Cóng xīngqī yī dào xīngqī wǔ, wǒ dōu shàngbān. | De lunes a viernes trabajo.
+学校离这儿不远。 | Xuéxiào lí zhèr bù yuǎn. | La escuela no está lejos de aquí.
 ```

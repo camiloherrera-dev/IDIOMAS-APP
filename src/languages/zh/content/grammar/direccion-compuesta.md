@@ -34,4 +34,9 @@ Los sentidos figurados (看起来, 想出来, 说下去) se ven en HSK 3.
 朋友从外面走进来。 | Péngyou cóng wàimiàn zǒu jìnlái. | Un amigo entra desde afuera.
 我们走上去吧。 | Wǒmen zǒu shàngqù ba. | Subamos caminando.
 鸟飞过去了。 | Niǎo fēi guòqù le. | El pájaro pasó volando.
+他从楼上走下来了。 | Tā cóng lóu shàng zǒu xiàlái le. | Bajó desde el piso de arriba.
+孩子从椅子上站起来了。 | Háizi cóng yǐzi shàng zhàn qǐlái le. | El niño se levantó de la silla.
+他买回来了一本书。 | Tā mǎi huílái le yì běn shū. | Volvió con un libro comprado.
+请你拿出来。 | Qǐng nǐ ná chūlái. | Sácalo, por favor.
+他跑进去了。 | Tā pǎo jìnqù le. | Entró corriendo.
 ```

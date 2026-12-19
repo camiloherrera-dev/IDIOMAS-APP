@@ -31,4 +31,9 @@ Negación: **没(在)** → 我**没在**看电视.
 她笑着说：“谢谢！” | Tā xiào zhe shuō:" xièxie!" | Dijo sonriendo: «¡Gracias!».
 外面正在下雨。 | Wàimiàn zhèngzài xiàyǔ. | Afuera está lloviendo.
 他穿着一件白色的衣服。 | Tā chuān zhe yí jiàn báisè de yīfu. | Lleva puesta una prenda blanca.
+他正在看电视。 | Tā zhèngzài kàn diànshì. | Está viendo la tele.
+门开着，你进来吧。 | Mén kāi zhe, nǐ jìnlái ba. | La puerta está abierta, pasa.
+妈妈在做饭呢。 | Māma zài zuòfàn ne. | Mi madre está cocinando.
+她正在跟朋友说话。 | Tā zhèngzài gēn péngyou shuōhuà. | Está hablando con una amiga.
+他手里拿着一个包。 | Tā shǒu lǐ ná zhe yí gè bāo. | Lleva una bolsa en la mano.
 ```
