@@ -9,6 +9,7 @@ import { TrialGate } from '@/features/trial/TrialGate';
 import { useAccount } from '@/core/account/store';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useApplyTheme } from '@/hooks/useTheme';
+import { ClassUpOverlay } from '@/features/classup/ClassUpOverlay';
 import { AppShell } from './AppShell';
 
 // la pantalla Hoy va en el bundle inicial; el resto se carga al navegar
@@ -75,6 +76,10 @@ const AccountConflict = lazy(() => import('@/features/account/AccountConflict').
 // solo en desarrollo: ver la pantalla de ascenso sin pasar la prueba (/_demo/ascenso/2)
 const RankUpDemo = import.meta.env.DEV
   ? lazy(() => import('@/features/test/RankUpDemo').then((m) => ({ default: m.RankUpDemo })))
+  : null;
+// solo en desarrollo: ver la subida de clase (/_demo/clase/2?rango=1)
+const ClassUpDemo = import.meta.env.DEV
+  ? lazy(() => import('@/features/classup/ClassUpDemo').then((m) => ({ default: m.ClassUpDemo })))
   : null;
 const CreditsPage = lazy(() => import('@/features/profile/CreditsPage').then((m) => ({ default: m.CreditsPage })));
 const SettingsPage = lazy(() =>
@@ -203,10 +208,12 @@ export function App() {
               />
               <Route path="refuerzo/:skill" element={<SkillPage />} />
               {RankUpDemo && <Route path="_demo/ascenso/:to" element={<RankUpDemo />} />}
+              {ClassUpDemo && <Route path="_demo/clase/:cls" element={<ClassUpDemo />} />}
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
           {accountStatus === 'conflict' && location.pathname !== '/cuenta' && <AccountConflict />}
+          <ClassUpOverlay />
         </Suspense>
         <Toaster
           position="top-center"

@@ -151,8 +151,12 @@ function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: stri
   return (
     <>
       <div className="relative mx-auto w-fit">
-        <Mascot rank={rank.rank} size={104} mood="happy" />
-        <HankoSeal size={70} className="absolute -right-14 bottom-1" />
+        <Mascot rank={rank.rank} cls={rank.index} size={104} mood="happy" />
+        {/* si la clase lleva algo en la mano derecha (pincel, cincel), el sello se corre para no taparlo */}
+        <HankoSeal
+          size={70}
+          className={cn('absolute bottom-1', [1, 3, 4].includes(rank.index) ? '-right-[4.75rem]' : '-right-14')}
+        />
       </div>
       <p
         className="mx-auto mt-4 w-fit rounded-full border px-3 py-1 text-xs font-semibold"

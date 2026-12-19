@@ -1,11 +1,13 @@
 import { markReviewsCleared } from '@/core/gamification/actions';
 import { toast } from 'sonner';
 import { evaluateAchievements, recordActivity, XP } from '@/core/gamification';
+import { checkClassUp } from '@/core/gamification/classUp';
+import { useClassUp } from '@/stores/classUp';
 import { addKnownTerms, addTermsToDeck } from '@/core/srs';
 import { startSweep } from '@/core/sweep';
 import type { LanguageContent, Lesson } from '@/core/types';
 import { db } from '@/db';
-import { languages } from '@/languages';
+import { getLanguage, languages } from '@/languages';
 import { useContentStore } from '@/stores/content';
 import type { SessionSummary } from './SessionPlayer';
 
@@ -27,6 +29,35 @@ function unitsByLang(): Record<string, LanguageContent['units']> {
 export async function announceAchievements() {
   const fresh = await evaluateAchievements(unitsByLang());
   for (const a of fresh) toast.success(`Logro: ${a.title}`, { description: a.description });
+}
+
+/**
+ * ¿Subiste de clase en este idioma? Si sí, deja pendiente la animación (la muestra `ClassUpOverlay`).
+ * No se llama en las pruebas (de nivel ni de ascenso): si al ascender la clase vuelve a Aprendiz, ahí ya está
+ * la pantalla de ascenso; si no ascendiste, la animación sale al terminar la siguiente sesión.
+ */
+export async function announceClassUp(langId: string) {
+  try {
+    const lang = getLanguage(langId);
+    const entry = useContentStore.getState().byLang[langId];
+    if (!lang || entry?.status !== 'ready') return;
+    const up = await checkClassUp(lang, entry.content);
+    if (up) useClassUp.getState().show(up);
+  } catch {
+    // la animación es un extra: si algo falla, la sesión se guarda igual
+  }
+}
+
+/** tras ascender de rango: logros y la clase del rango nuevo anotada como vista (sin animación de clase) */
+export async function afterAscend(langId: string) {
+  await announceAchievements();
+  try {
+    const lang = getLanguage(langId);
+    const entry = useContentStore.getState().byLang[langId];
+    if (lang && entry?.status === 'ready') await checkClassUp(lang, entry.content, undefined, { silent: true });
+  } catch {
+    // ver announceClassUp
+  }
 }
 
 export async function completeLesson(
@@ -57,6 +88,7 @@ export async function completeLesson(
     counts: { lesson: 1, ...(perfect ? { perfect: 1 } : {}), ...(prev ? {} : { newLesson: 1 }) },
   });
   await announceAchievements();
+  await announceClassUp(langId);
   return { xp, newWords };
 }
 
@@ -70,13 +102,18 @@ export async function completePractice(langId: string, summary: SessionSummary, 
     counts: { [kind]: 1 },
   });
   await announceAchievements();
+  if (kind !== 'test') await announceClassUp(langId);
   return { xp: summary.xp, newWords: 0 };
 }
 
-/** al terminar un repaso; `clearedLang`: la cola del día quedó vacía en ese idioma (cuenta para la racha) */
-export async function afterReviewSession(clearedLang?: string) {
+/**
+ * al terminar un repaso; `clearedLang`: la cola del día quedó vacía en ese idioma (cuenta para la racha);
+ * `langId`: el idioma repasado (para la animación de clase)
+ */
+export async function afterReviewSession(clearedLang?: string, langId = clearedLang) {
   if (clearedLang) await markReviewsCleared(clearedLang);
   await announceAchievements();
+  if (langId) await announceClassUp(langId);
 }
 
 /**

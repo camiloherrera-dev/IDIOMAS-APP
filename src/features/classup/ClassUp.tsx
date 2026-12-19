@@ -1,0 +1,177 @@
+import { motion, useReducedMotion } from 'motion/react';
+import { useEffect, useId, useRef, useState } from 'react';
+import { ACCESSORY_NAMES, Mascot, MascotAccessory } from '@/components/hanko/Mascot';
+import { Button } from '@/components/ui/Button';
+import { cn } from '@/components/ui/cn';
+import { CLASSES, RANKS, title } from '@/core/gamification/ranks';
+
+const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR', en: 'en-US' };
+const EASE_OUT = [0.23, 1, 0.32, 1] as const;
+
+/** cuándo cae el accesorio y cuándo toca a la mascota (s) */
+const DROP_AT = 0.45;
+const DROP_S = 0.7;
+const LAND_AT = DROP_AT + DROP_S * 0.25;
+/** duración total hasta mostrar el texto y el botón (ms) */
+export const CLASS_UP_TOTAL_MS = Math.round((DROP_AT + DROP_S) * 1000) + 150;
+
+/**
+ * Subida de clase: tarjeta sobre la pantalla con la mascota del perfil. El accesorio de la clase nueva cae
+ * desde arriba y queda puesto con un pequeño rebote, con un destello del color de la paleta; luego aparecen
+ * «Ahora eres Escriba de Bambú», el título en el idioma (竹印书吏) y el botón «Seguir».
+ * Con «reducir movimiento» se ve todo quieto desde el principio.
+ */
+export function ClassUp({
+  langId,
+  rank,
+  cls,
+  from,
+  onClose,
+}: {
+  langId: string;
+  rank: number;
+  /** clase nueva */
+  cls: number;
+  /** clase anterior (su accesorio se desvanece) */
+  from: number;
+  onClose: () => void;
+}) {
+  const reduce = !!useReducedMotion();
+  const [done, setDone] = useState(reduce);
+  const btn = useRef<HTMLButtonElement>(null);
+  const titleId = useId();
+  const r = Math.min(rank, RANKS.length - 1);
+  const t = title(r, cls, langId);
+  const next = CLASSES[cls + 1];
+  const gift = ACCESSORY_NAMES[cls];
+
+  useEffect(() => {
+    if (reduce) return;
+    const id = window.setTimeout(() => setDone(true), CLASS_UP_TOTAL_MS);
+    return () => window.clearTimeout(id);
+  }, [reduce]);
+  useEffect(() => {
+    if (done) btn.current?.focus();
+  }, [done]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  // los textos ocupan su sitio desde el principio (invisibles): al aparecer no se mueve la tarjeta
+  const show = (delay = 0) =>
+    reduce
+      ? {}
+      : {
+          initial: { opacity: 0, transform: 'translateY(8px)' },
+          animate: done ? { opacity: 1, transform: 'translateY(0px)' } : { opacity: 0, transform: 'translateY(8px)' },
+          transition: { duration: 0.32, delay: done ? delay : 0, ease: EASE_OUT },
+        };
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center px-5" role="presentation">
+      <motion.div
+        className="absolute inset-0 bg-[oklch(0.2_0.01_60/0.45)]"
+        initial={reduce ? false : { opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.25 }}
+        onClick={done ? onClose : undefined}
+      />
+      <motion.div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby={titleId}
+        className="card relative w-full max-w-sm overflow-hidden px-5 pt-6 pb-5 text-center"
+        initial={reduce ? false : { opacity: 0, transform: 'scale(0.94)' }}
+        animate={{ opacity: 1, transform: 'scale(1)' }}
+        transition={{ duration: 0.3, ease: EASE_OUT }}
+      >
+        <p className="text-sm font-semibold tracking-[0.2em] text-accent uppercase">Nueva clase</p>
+
+        <div className="relative mx-auto mt-3 w-fit" data-testid="class-up-mascot">
+          {/* destello al quedar puesto el accesorio */}
+          {!reduce && (
+            <motion.span
+              aria-hidden
+              className="pointer-events-none absolute top-1/2 left-1/2 size-40 -translate-x-1/2 -translate-y-1/2 rounded-full"
+              style={{ background: 'radial-gradient(circle, var(--c-accent) 0%, transparent 65%)' }}
+              initial={{ opacity: 0, scale: 0.3 }}
+              animate={{ opacity: [0, 0.55, 0], scale: [0.3, 1, 1.35] }}
+              transition={{ duration: 0.6, delay: LAND_AT, times: [0, 0.2, 1], ease: 'easeOut' }}
+            />
+          )}
+          {/* la mascota se aplasta un poco cuando le cae el accesorio */}
+          <motion.div
+            style={{ transformOrigin: '50% 100%' }}
+            animate={reduce ? undefined : { scaleY: [1, 1, 0.93, 1.02, 1], scaleX: [1, 1, 1.04, 0.99, 1] }}
+            transition={{ duration: 0.45, delay: LAND_AT - 0.05, times: [0, 0.05, 0.35, 0.7, 1] }}
+          >
+            <Mascot rank={r} size={136} mood="happy" />
+          </motion.div>
+          {from > 0 && !reduce && (
+            <motion.div
+              className="absolute inset-0"
+              initial={{ opacity: 1 }}
+              animate={{ opacity: 0, transform: 'translateY(6px)' }}
+              transition={{ duration: 0.3, delay: 0.15 }}
+            >
+              <MascotAccessory cls={from} size={136} />
+            </motion.div>
+          )}
+          <motion.div
+            className="absolute inset-0"
+            data-testid="class-up-accessory"
+            initial={reduce ? false : { opacity: 0, y: -150, rotate: -14 }}
+            animate={{ opacity: 1, y: 0, rotate: 0 }}
+            transition={{
+              // cada propiedad lleva su propio retraso: el de fuera no se hereda
+              y: { type: 'spring', duration: DROP_S, bounce: 0.45, delay: DROP_AT },
+              rotate: { type: 'spring', duration: DROP_S, bounce: 0.3, delay: DROP_AT },
+              opacity: { duration: 0.12, delay: DROP_AT },
+            }}
+          >
+            <MascotAccessory cls={cls} size={136} />
+          </motion.div>
+        </div>
+
+        <div aria-live="polite">
+          <motion.h2
+            id={titleId}
+            {...show(0)}
+            className="font-hk-serif mt-4 text-[1.6rem] leading-tight font-bold tracking-tight text-ink"
+          >
+            Ahora eres {t.es}
+          </motion.h2>
+          {t.target && (
+            <motion.p
+              {...show(0.05)}
+              lang={LOCALE[langId]}
+              className={cn('mt-1 text-lg text-ink-3', langId === 'zh' && 'font-hk-cjk')}
+            >
+              {t.target}
+            </motion.p>
+          )}
+          <motion.p {...show(0.1)} className="mx-auto mt-3 max-w-[30ch] text-sm text-ink-2">
+            {gift ? <>Tu mascota estrena {gift}. </> : null}
+            {next ? (
+              <>
+                Sigue sumando XP en este rango para llegar a <strong className="text-ink">{next.es}</strong>.
+              </>
+            ) : (
+              <>Es la clase más alta de este rango.</>
+            )}
+          </motion.p>
+        </div>
+
+        <div className={cn('mt-6 transition-opacity duration-300', done ? 'opacity-100' : 'pointer-events-none opacity-0')}>
+          <Button ref={btn} size="lg" className="w-full" onClick={onClose} disabled={!done}>
+            Seguir
+          </Button>
+        </div>
+      </motion.div>
+    </div>
+  );
+}

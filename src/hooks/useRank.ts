@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { dayKey } from '@/core/gamification';
-import { CLASSES, RANKS, classOf, classThresholds, levelBase, masteryGoal, rankMarkId, title } from '@/core/gamification/ranks';
+import { rankAndClass } from '@/core/gamification/classUp';
+import { CLASSES, RANKS, classOf, classThresholds, levelBase, masteryGoal, title } from '@/core/gamification/ranks';
 import { flattenLessons, levelSize, termsOfLevel } from '@/core/lessons';
 import { coverageOf, termsInDeck } from '@/core/srs';
 import type { LanguageContent, LanguagePack } from '@/core/types';
@@ -10,23 +11,10 @@ import { db } from '@/db';
 export function useRank(lang: LanguagePack | undefined, content: LanguageContent | undefined) {
   return useLiveQuery(async () => {
     if (!lang || !content) return undefined;
-    const [marks, stats, progress] = await Promise.all([
-      db.achievements.where('id').startsWith(`rank:${lang.id}:`).toArray(),
-      db.dailyStats.where('langId').equals(lang.id).toArray(),
+    const [{ rank, xp, c, marks, stats, levels, max }, progress] = await Promise.all([
+      rankAndClass(lang, content),
       db.lessonProgress.where('langId').equals(lang.id).toArray(),
     ]);
-    // niveles del curso: un sello por nivel; los demás hasta Jade son de maestría
-    const levels = Math.min(lang.levels.length, RANKS.length - 1);
-    const max = RANKS.length - 1;
-    let rank = 0;
-    for (let n = 1; n <= max; n++) if (marks.some((m) => m.id === rankMarkId(lang.id, n))) rank = n;
-    const since = rank > 0 ? marks.find((m) => m.id === rankMarkId(lang.id, rank))!.unlockedAt : 0;
-    const sinceDay = since ? dayKey(new Date(since)) : '';
-    const xp = stats.filter((s) => s.date >= sinceDay).reduce((a, s) => a + s.xp, 0);
-    // los umbrales de clase salen del nivel que estudias en este rango
-    const studying = lang.levels[Math.min(rank, levels - 1)];
-    const size = levelSize(content, studying.id, lang);
-    const c = classOf(xp, classThresholds(levelBase(size.lessons, size.exercises)));
 
     // el siguiente ascenso: terminar las lecciones del nivel y aprobar su prueba
     const nextLevel = rank < levels ? lang.levels[rank] : undefined;

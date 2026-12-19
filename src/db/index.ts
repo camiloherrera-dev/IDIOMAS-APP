@@ -155,7 +155,8 @@ export interface DailyStatRow {
 
 /**
  * Logros desbloqueados. También guarda, con ids propios, otras marcas que se sincronizan:
- * `boss:<unidad>` (medalla del jefe), `sim:<idioma>:<nivel>` (último simulacro), `shields` (escudos).
+ * `boss:<unidad>` (medalla del jefe), `sim:<idioma>:<nivel>` (último simulacro), `shields` (escudos),
+ * `class:<idioma>:<rango>` (última clase celebrada).
  */
 export interface AchievementRow {
   id: string;
@@ -165,7 +166,8 @@ export interface AchievementRow {
   best?: number;
   /** escudos disponibles */
   count?: number;
-  /** ascenso (rank:…): índice de la clase que tenías en el rango anterior al ascender (0 = Beast) */
+  /** ascenso (rank:…): índice de la clase que tenías en el rango anterior al ascender (0 = Aprendiz);
+   *  clase (class:<idioma>:<rango>): la última clase ya celebrada con la animación en ese rango */
   cls?: number;
 }
 

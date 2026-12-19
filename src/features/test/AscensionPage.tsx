@@ -10,7 +10,7 @@ import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
 import { hasExam } from '@/core/exams';
-import { announceAchievements, completePractice } from '../session/complete';
+import { afterAscend, completePractice } from '../session/complete';
 import { ExamFlow } from './ExamFlow';
 import { RankUp } from './RankUp';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
@@ -102,7 +102,7 @@ export function AscensionPage() {
                     const from = rank.index;
                     const to = rank.rank + 1;
                     const ascended = await ascend(lang.id, to, undefined, from);
-                    if (ascended) await announceAchievements();
+                    if (ascended) await afterAscend(lang.id);
                     setResult({ ascended, to, from });
                   })()
                 }
@@ -163,7 +163,7 @@ export function AscensionPage() {
           const from = rank.index;
           const ascended = score.passed && (await ascend(lang.id, to, undefined, from));
           if (ascended) {
-            await announceAchievements();
+            await afterAscend(lang.id);
             setResult({ ascended, to, from, score: score.total, level: level.name });
           }
           if (ascended || score.passed) {
@@ -222,7 +222,7 @@ export function AscensionPage() {
           await completePractice(lang.id, summary, 'test');
           const from = rank.index;
           const ascended = score >= ASCENT_SCORE && (await ascend(lang.id, to, undefined, from));
-          if (ascended) await announceAchievements();
+          if (ascended) await afterAscend(lang.id);
           setResult({ summary, score, ascended, to, from, level: rank.nextLevel?.name });
         })();
       }}

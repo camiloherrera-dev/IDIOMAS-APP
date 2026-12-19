@@ -386,7 +386,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   const finished = queue && index >= queue.length && pendingSaves === 0;
   useEffect(() => {
     // en el repaso normal, terminar la cola cuenta para la racha; el repaso libre no
-    if (finished && reviewed > 0) void afterReviewSession(free ? undefined : lang?.id);
+    if (finished && reviewed > 0) void afterReviewSession(free ? undefined : lang?.id, lang?.id);
   }, [finished, reviewed, free, lang?.id]);
 
   if (!lang || !queue || !terms) return <ScreenSkeleton />;

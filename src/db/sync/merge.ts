@@ -133,7 +133,11 @@ const pickStat = (a: DailyStatRow, b: DailyStatRow): DailyStatRow => {
 const pickCustomTerm = (x: CustomTermRow, y: CustomTermRow): CustomTermRow =>
   (editedAt(y) || y.createdAt) > (editedAt(x) || x.createdAt) ? y : x;
 
-const pickAchievement = (x: AchievementRow, y: AchievementRow): AchievementRow => (y.unlockedAt < x.unlockedAt ? y : x);
+const pickAchievement = (x: AchievementRow, y: AchievementRow): AchievementRow => {
+  // última clase celebrada (class:<idioma>:<rango>): gana la más alta, para no repetir la animación en otro dispositivo
+  if (x.id.startsWith('class:')) return (y.cls ?? 0) > (x.cls ?? 0) ? y : x;
+  return y.unlockedAt < x.unlockedAt ? y : x;
+};
 
 function pickSkill(a: SkillRow, b: SkillRow): SkillRow {
   // gana la que más práctica registra; en empate, la editada más tarde
