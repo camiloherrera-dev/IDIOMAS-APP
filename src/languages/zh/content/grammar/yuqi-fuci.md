@@ -39,4 +39,9 @@ Estas palabras no cambian los hechos: dicen **qué siente** quien habla. En la e
 明天的面试你千万别迟到。 | A la entrevista de mañana no vayas a llegar tarde por nada del mundo.
 你究竟想说什么？ | ¿Qué es lo que quieres decir, a fin de cuentas?
 这么简单的题，他竟然做错了。 | Una pregunta tan sencilla, y la hizo mal.
+我没想到他竟然是我的老师。 | No esperaba que resultara ser mi profesor.
+你到底想吃什么？ | ¿Qué es lo que quieres comer, en definitiva?
+他说今天会下雨，果然下了。 | Dijo que hoy llovería, y efectivamente llovió.
+原来你在这儿，我找了你半天。 | Así que estabas aquí, llevo un buen rato buscándote.
+这究竟是怎么回事？ | ¿Qué demonios ha pasado aquí?
 ```

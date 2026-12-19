@@ -37,4 +37,9 @@ order: 422
 我从来没吃过这么辣的菜。 | Nunca había comido un plato tan picante.
 他从来不迟到。 | Nunca llega tarde.
 今天比昨天稍微暖和一点儿。 | Hoy está un poquito más cálido que ayer.
+他往往最后一个离开办公室。 | Suele ser el último en salir de la oficina.
+我偶尔会去看电影。 | De vez en cuando voy al cine.
+我从来没吃过这么好吃的蛋糕。 | Nunca había comido un pastel tan rico.
+这里的夏天十分热。 | El verano aquí es muy caluroso.
+他稍微休息了一下，又开始工作了。 | Descansó un poquito y volvió al trabajo.
 ```

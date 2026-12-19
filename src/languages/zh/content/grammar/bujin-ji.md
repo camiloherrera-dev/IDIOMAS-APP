@@ -32,4 +32,9 @@ Mismo sujeto → va **antes** de 不仅: 他不仅… Sujetos distintos → 不�
 这家饭馆不仅菜好吃，而且价格便宜。 | En este restaurante no solo la comida es rica, sino que los precios son bajos.
 他今天连早饭都没吃。 | Hoy ni siquiera desayunó.
 另外，我还想问一个问题。 | Además, quiero hacer otra pregunta.
+她既聪明又努力，成绩一直很好。 | Es lista y trabajadora, y siempre saca buenas notas.
+他不仅会开车，而且会修车。 | No solo sabe conducir, también sabe arreglar coches.
+这个手机既便宜又好用。 | Este móvil es barato y además funciona bien.
+甚至连小孩子都知道这件事。 | Hasta los niños saben esto.
+天气太热了，甚至晚上也睡不着。 | Hace tanto calor que ni de noche se puede dormir.
 ```

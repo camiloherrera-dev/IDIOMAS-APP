@@ -37,4 +37,9 @@ order: 419
 与城市相比，农村的空气更新鲜。 | Comparado con la ciudad, el aire del campo es más fresco.
 这家店的质量没有那家好。 | La calidad de esta tienda no es tan buena como la de aquella.
 今年冬天比去年更冷。 | Este invierno es aún más frío que el pasado.
+这件衣服不如那件好看。 | Esta ropa no es tan bonita como aquella.
+与其在这儿浪费时间，不如回家休息。 | En vez de perder el tiempo aquí, mejor ve a casa a descansar.
+跟城市相比，农村的生活安静多了。 | Comparada con la ciudad, la vida en el campo es mucho más tranquila.
+他的汉语不如我流利，可是字写得比我好。 | Su chino no es tan fluido como el mío, pero escribe mejor los caracteres.
+与其坐出租车，不如坐地铁，又快又便宜。 | Mejor que el taxi, el metro: rápido y barato.
 ```

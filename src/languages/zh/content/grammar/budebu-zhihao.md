@@ -35,4 +35,9 @@ order: 416
 恐怕他今天来不了了。 | Me temo que hoy ya no puede venir.
 这个办法确实不错。 | Esta solución de verdad está bien.
 从这儿到机场大概要一个小时。 | De aquí al aeropuerto es más o menos una hora.
+他肯定已经回家了。 | Seguro que ya ha vuelto a casa.
+明天也许会下雪。 | Quizá mañana nieve.
+太晚了，我们只好打车回去。 | Es muy tarde, no queda otra que volver en taxi.
+我恐怕明天不能来上课了。 | Me temo que mañana no podré venir a clase.
+火车晚点了，我不得不等一个小时。 | El tren se retrasó y tuve que esperar una hora.
 ```

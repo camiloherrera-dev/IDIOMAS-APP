@@ -29,4 +29,9 @@ order: 410
 虽然工资不高，但是他很喜欢这份工作。 | Aunque el sueldo no es alto, le gusta mucho este trabajo.
 即使你不说，我也知道。 | Aunque no lo digas, lo sé.
 尽管遇到了很多困难，他们还是成功了。 | A pesar de encontrar muchas dificultades, lo lograron.
+尽管天气很冷，他还是坚持跑步。 | Aunque hace mucho frío, sigue corriendo.
+即使你不同意，我也要试一试。 | Aunque no estés de acuerdo, voy a intentarlo.
+虽然这件衣服很贵，但是质量不太好。 | Aunque esta ropa es cara, la calidad no es muy buena.
+尽管他说得很清楚，我还是没听懂。 | Aunque lo explicó con claridad, aun así no entendí.
+即使再忙，我也会陪孩子吃晚饭。 | Por muy ocupado que esté, ceno con mis hijos.
 ```

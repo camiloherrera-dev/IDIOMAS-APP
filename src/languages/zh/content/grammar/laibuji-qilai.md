@@ -42,4 +42,9 @@ order: 423
 不管多难，你都要坚持下去。 | Por difícil que sea, tienes que seguir adelante.
 这个办法是谁想出来的？ | ¿A quién se le ocurrió esta solución?
 请把你的地址写下来。 | Por favor anota tu dirección.
+别着急，时间还来得及。 | No te preocupes, aún hay tiempo.
+再不走就来不及了。 | Si no nos vamos ya, no llegaremos a tiempo.
+这个房间太热，我真是受不了。 | Esta habitación es demasiado calurosa, no lo soporto.
+他说着说着就笑起来了。 | Mientras hablaba, se echó a reír.
+你要坚持下去，不要放弃。 | Tienes que seguir adelante, no te rindas.
 ```

@@ -40,4 +40,8 @@ En lectura HSK 4 aparecen equivalentes escritos de palabras cotidianas:
 我无法回答这个问题。 | No tengo cómo responder esta pregunta.
 朋友之间应该互相尊重。 | Entre amigos debe haber respeto mutuo.
 你能否把详细情况告诉我？ | ¿Podrías contarme la situación en detalle?
+请告诉我你是否愿意参加。 | Dime, por favor, si quieres participar.
+我想知道这件事能否成功。 | Quiero saber si esto saldrá bien.
+他仍然住在老房子里。 | Todavía vive en la casa vieja.
+会议将在明天上午九点开始。 | La reunión comenzará mañana a las nueve de la mañana.
 ```

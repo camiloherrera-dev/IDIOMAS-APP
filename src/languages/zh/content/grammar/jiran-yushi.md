@@ -30,4 +30,9 @@ order: 412
 既然大家都同意，我们就这样做吧。 | Ya que todos están de acuerdo, hagámoslo así.
 由于工作太忙，他没有时间锻炼。 | Por estar tan ocupado en el trabajo, no tiene tiempo para hacer ejercicio.
 他没赶上公交车，于是打车去了公司。 | No alcanzó el bus, así que se fue en taxi a la empresa.
+既然你已经决定了，我就不再说什么了。 | Ya que lo has decidido, no diré nada más.
+由于天气不好，航班因此晚点了。 | Por el mal tiempo, el vuelo se retrasó.
+既然大家都同意，我们就开始吧。 | Ya que todos están de acuerdo, empecemos.
+他生病了，于是请了一天假。 | Se puso enfermo y por eso pidió un día libre.
+由于堵车，会议因此晚开始了半个小时。 | Por el atasco, la reunión empezó media hora tarde.
 ```

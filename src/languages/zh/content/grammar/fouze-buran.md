@@ -37,4 +37,9 @@ Une dos ideas que contrastan o se complementan (formal): 这里冬天很冷，**
 你要按时吃药，否则病好不了。 | Tienes que tomar la medicina a tiempo; de lo contrario no te vas a curar.
 我想去旅行，不过最近没有时间。 | Quiero viajar, solo que últimamente no tengo tiempo.
 他说要来，却一直没来。 | Dijo que venía, pero nunca llegó.
+你得多穿点儿，否则会感冒的。 | Abrígate más, si no te resfriarás.
+这个方法不错，不过有点儿贵。 | Este método está bien, pero es algo caro.
+他很聪明，然而不太努力。 | Es muy listo, sin embargo no se esfuerza mucho.
+大家都很累，他却一点儿也不累。 | Todos estaban cansados, pero él no lo estaba nada.
+你必须按时吃药，否则病不会好。 | Tienes que tomar la medicina a su hora, si no, no te curarás.
 ```

@@ -38,4 +38,9 @@ Siempre lleva un proceso (发展, 提高, 增加, 变化) y la segunda parte des
 根据调查，多数人支持这个计划。 | Según la encuesta, la mayoría apoya este plan.
 作为老师，他对学生非常负责。 | Como profesor, es muy responsable con sus estudiantes.
 为了保护环境，我们应该少用塑料袋。 | Para proteger el ambiente, deberíamos usar menos bolsas plásticas.
+关于这个问题，我想听听你的意见。 | Sobre este asunto, quiero oír tu opinión.
+根据天气预报，明天有大雨。 | Según el pronóstico, mañana habrá lluvia fuerte.
+通过手机，我们可以和世界各地的人聊天。 | Con el móvil podemos chatear con gente de todo el mundo.
+随着经济的发展，人们的生活越来越好。 | Con el desarrollo económico, la vida de la gente mejora cada vez más.
+按照要求，每个人都要写一篇文章。 | Según lo exigido, cada persona debe escribir un texto.
 ```

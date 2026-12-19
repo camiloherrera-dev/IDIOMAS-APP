@@ -30,4 +30,9 @@ La primera parte **tiene que ser abierta**: una palabra interrogativa (谁, 什�
 无论遇到什么困难，都不要放弃。 | Encuentres la dificultad que encuentres, no te rindas.
 不管是谁，都要按照规定做。 | Sea quien sea, tiene que actuar según la norma.
 无论做什么事，他都很认真。 | Haga lo que haga, lo hace con seriedad.
+无论遇到什么困难，我们都不会放弃。 | Sea cual sea la dificultad, no nos rendiremos.
+不管你同意不同意，我都要去。 | Estés de acuerdo o no, voy a ir.
+无论你去还是不去，都要提前告诉我。 | Vayas o no, avísame con tiempo.
+不管多晚，他都会等你。 | Por tarde que sea, te esperará.
+无论在哪儿，他都会给家里打电话。 | Esté donde esté, siempre llama a casa.
 ```

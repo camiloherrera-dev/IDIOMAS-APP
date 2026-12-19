@@ -34,4 +34,9 @@ En textos, **使 / 让 + 人 / 我们** + emoción suele llevar a la pregunta «
 比赛被推迟到下个星期了。 | El partido fue aplazado para la semana que viene.
 多读书能使人增长知识。 | Leer más hace que uno gane conocimientos.
 晚饭由我来做吧。 | De la cena me encargo yo.
+这个好消息使我非常高兴。 | Esta buena noticia me alegró muchísimo.
+这次旅行让我了解了很多中国文化。 | Este viaje me permitió conocer mucho de la cultura china.
+他的话令大家很感动。 | Sus palabras conmovieron a todos.
+这件事由我负责。 | De este asunto me encargo yo.
+比赛的结果使大家很失望。 | El resultado del partido decepcionó a todos.
 ```
