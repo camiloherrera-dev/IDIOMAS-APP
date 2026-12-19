@@ -206,15 +206,15 @@ describe('curso de chino', () => {
 });
 
 describe('lecturas, escritura y lecciones estables', () => {
-  it('hay lecturas en los cuatro niveles y desde HSK 3 llevan límite de tiempo', () => {
-    for (const level of ['HSK1', 'HSK2', 'HSK3', 'HSK4']) {
+  it('hay lecturas en los cinco niveles y desde HSK 3 llevan límite de tiempo', () => {
+    for (const level of ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5']) {
       const sets = readingsOf(content, level);
       expect(sets.length, level).toBeGreaterThanOrEqual(6);
       for (const set of sets) {
         const qs = set.exercises.filter((e) => e.type === 'reading');
         expect(qs.length, set.id).toBeGreaterThanOrEqual(2);
         expect(
-          qs.every((q) => Boolean(q.seconds) === (level === 'HSK3' || level === 'HSK4')),
+          qs.every((q) => Boolean(q.seconds) === (level === 'HSK3' || level === 'HSK4' || level === 'HSK5')),
           `${set.id}: tiempo`,
         ).toBe(true);
         expect(set.exercises.filter((e) => e.type === 'compose').length, set.id).toBe(1);
