@@ -163,6 +163,73 @@
    ]
   },
   {
+   "id": "zh-h5-xw1",
+   "unit": "zh-h5-u28",
+   "title": "Examen de escritura 1",
+   "level": "HSK5",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «坚持»",
+     "must": [
+      "坚持"
+     ],
+     "minChars": 6,
+     "model": "他坚持每天早上跑步，已经三年了。",
+     "modelTr": "Corre cada mañana sin faltar, ya van tres años."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «其实»",
+     "must": [
+      "其实"
+     ],
+     "minChars": 6,
+     "model": "其实这个问题并不难，只要认真想一想就明白了。",
+     "modelTr": "En realidad el problema no es difícil; basta pensarlo con atención."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «影响»",
+     "must": [
+      "影响"
+     ],
+     "minChars": 6,
+     "model": "睡眠不足会影响一个人的健康。",
+     "modelTr": "La falta de sueño afecta la salud."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «机会»",
+     "must": [
+      "机会"
+     ],
+     "minChars": 6,
+     "model": "这次比赛给了我一个很好的机会。",
+     "modelTr": "Esta competición me dio una gran oportunidad."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «重新»",
+     "must": [
+      "重新"
+     ],
+     "minChars": 6,
+     "model": "他决定重新开始，再努力一次。",
+     "modelTr": "Decidió empezar de nuevo y esforzarse otra vez."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe un texto de al menos 80 caracteres: cuenta una dificultad que superaste y qué aprendiste.",
+     "must": [],
+     "minChars": 80,
+     "model": "去年我刚到中国的时候，听不懂别人说话，也不敢开口。我很着急，甚至想放弃。后来我每天坚持听广播，还主动和同学聊天。慢慢地，我的汉语进步了很多，也认识了很多朋友。这次经历让我明白，只要不放弃，困难就一定能克服。",
+     "modelTr": "El año pasado, al llegar a China, no entendía lo que decían y no me atrevía a hablar. Estaba agobiado y hasta quise rendirme. Luego escuché la radio a diario y hablé con mis compañeros. Poco a poco mi chino mejoró mucho y conocí a mucha gente. Esta experiencia me enseñó que, si no te rindes, las dificultades se superan."
+    }
+   ]
+  },
+  {
    "id": "zh-h5-u28-rep",
    "unit": "zh-h5-u28",
    "title": "Repaso: Lugares y direcciones II",

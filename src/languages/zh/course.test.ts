@@ -34,69 +34,71 @@ beforeAll(async () => {
 });
 
 describe('curso de chino', () => {
-  it('los exámenes de escucha de HSK 4: una sola escucha, pregunta a la vista y repartidos tras el primer tercio', () => {
-    const exams = flattenLessons(content).filter((r) => /^zh-h4-x\d+$/.test(r.lesson.id));
-    expect(exams).toHaveLength(4);
-    const units = content.units.filter((u) => u.level === 'HSK4');
-    exams.forEach((r) => {
-      expect(r.lesson.kind).toBe('listening');
-      expect(r.lesson.exercises).toHaveLength(6);
-      r.lesson.exercises.forEach((e) => {
-        expect(e.type).toBe('dialogue');
-        expect(e.maxPlays).toBe(1);
-        expect(e.questionFirst).toBe(true);
-        expect((e.options as string[]).length).toBe(3);
-      });
-      expect(units.findIndex((u) => u.id === r.lesson.unit)).toBeGreaterThanOrEqual(Math.floor(units.length / 3));
-    });
-  });
-
-  it('los exámenes de lectura y escritura de HSK 4: respuestas válidas y repartidos', () => {
-    const rs = flattenLessons(content).filter((r) => /^zh-h4-xr\d+$/.test(r.lesson.id));
-    const ws = flattenLessons(content).filter((r) => /^zh-h4-xw\d+$/.test(r.lesson.id));
-    expect(rs).toHaveLength(3);
-    expect(ws).toHaveLength(2);
-    rs.forEach((r) => {
-      expect(r.lesson.exercises.map((e) => e.type)).toEqual(['cloze-box', 'cloze-box']);
-      r.lesson.exercises.forEach((e) => {
-        const p = plugins.get('cloze-box')!;
-        expect(p.check(e, e.answers, {} as never).correct).toBe(true);
-        expect(p.check(e, [...(e.answers as number[])].reverse(), {} as never).correct).toBe(
-          (e.answers as number[]).length === 1,
-        );
+  for (const lv of [4, 5]) {
+    it(`los exámenes de escucha de HSK ${lv}: una sola escucha, pregunta a la vista y repartidos tras el primer tercio`, () => {
+      const exams = flattenLessons(content).filter((r) => new RegExp(`^zh-h${lv}-x\\d+$`).test(r.lesson.id));
+      expect(exams).toHaveLength(4);
+      const units = content.units.filter((u) => u.level === `HSK${lv}`);
+      exams.forEach((r) => {
+        expect(r.lesson.kind).toBe('listening');
+        expect(r.lesson.exercises).toHaveLength(6);
+        r.lesson.exercises.forEach((e) => {
+          expect(e.type).toBe('dialogue');
+          expect(e.maxPlays).toBe(1);
+          expect(e.questionFirst).toBe(true);
+          expect((e.options as string[]).length).toBe(3);
+        });
+        expect(units.findIndex((u) => u.id === r.lesson.unit)).toBeGreaterThanOrEqual(Math.floor(units.length / 3));
       });
     });
-    ws.forEach((r) => {
-      expect(r.lesson.exercises).toHaveLength(6);
-      expect(r.lesson.exercises.every((e) => e.type === 'compose')).toBe(true);
-      expect((r.lesson.exercises[5] as unknown as { minChars: number }).minChars).toBe(80);
-    });
-  });
 
-  it('el simulacro de HSK 4 sigue el formato del examen: escucha, cloze y comprensión', () => {
-    expect(hasFormatSim(content, 'HSK4')).toBe(true);
-    expect(hasFormatSim(content, 'HSK3')).toBe(false);
-    const plan = buildExam(content, 'HSK4', zh, { mode: 'sim', rand: seeded(5) })!;
-    expect(plan.parts.map((p) => p.id)).toEqual(['escucha', 'lectura1', 'lectura2']);
-    const count = (id: string) => Object.values(plan.questions).filter((q) => q.part === id).length;
-    expect(count('escucha')).toBe(24);
-    expect(count('lectura1')).toBe(6);
-    expect(count('lectura2')).toBeGreaterThan(5);
-    expect(buildExam(content, 'HSK4', zh, { mode: 'test' })).toBeNull();
-  });
-
-  it('los exámenes orales de HSK 4: 3 lecciones de leer y responder en voz alta', () => {
-    const os = flattenLessons(content).filter((r) => /^zh-h4-xo\d+$/.test(r.lesson.id));
-    expect(os).toHaveLength(3);
-    const p = plugins.get('speak-record')!;
-    os.forEach((r) => {
-      expect(r.lesson.exercises.map((e) => e.mode)).toEqual(['read', 'read', 'read', 'answer', 'answer']);
-      r.lesson.exercises.forEach((e) => {
-        expect(p.check(e, 'ok', {} as never).correct).toBe(true);
-        expect(p.check(e, 'again', {} as never).correct).toBe(false);
+    it(`los exámenes de lectura y escritura de HSK ${lv}: respuestas válidas y repartidos`, () => {
+      const rs = flattenLessons(content).filter((r) => new RegExp(`^zh-h${lv}-xr\\d+$`).test(r.lesson.id));
+      const ws = flattenLessons(content).filter((r) => new RegExp(`^zh-h${lv}-xw\\d+$`).test(r.lesson.id));
+      expect(rs).toHaveLength(3);
+      expect(ws).toHaveLength(2);
+      rs.forEach((r) => {
+        expect(r.lesson.exercises.map((e) => e.type)).toEqual(['cloze-box', 'cloze-box']);
+        r.lesson.exercises.forEach((e) => {
+          const p = plugins.get('cloze-box')!;
+          expect(p.check(e, e.answers, {} as never).correct).toBe(true);
+          expect(p.check(e, [...(e.answers as number[])].reverse(), {} as never).correct).toBe(
+            (e.answers as number[]).length === 1,
+          );
+        });
+      });
+      ws.forEach((r) => {
+        expect(r.lesson.exercises).toHaveLength(6);
+        expect(r.lesson.exercises.every((e) => e.type === 'compose')).toBe(true);
+        expect((r.lesson.exercises[5] as unknown as { minChars: number }).minChars).toBe(80);
       });
     });
-  });
+
+    it(`el simulacro de HSK ${lv} sigue el formato del examen: escucha, cloze y comprensión`, () => {
+      expect(hasFormatSim(content, `HSK${lv}`)).toBe(true);
+      expect(hasFormatSim(content, 'HSK3')).toBe(false);
+      const plan = buildExam(content, `HSK${lv}`, zh, { mode: 'sim', rand: seeded(5) })!;
+      expect(plan.parts.map((p) => p.id)).toEqual(['escucha', 'lectura1', 'lectura2']);
+      const count = (id: string) => Object.values(plan.questions).filter((q) => q.part === id).length;
+      expect(count('escucha')).toBe(24);
+      expect(count('lectura1')).toBe(6);
+      expect(count('lectura2')).toBeGreaterThan(5);
+      expect(buildExam(content, `HSK${lv}`, zh, { mode: 'test' })).toBeNull();
+    });
+
+    it(`los exámenes orales de HSK ${lv}: 3 lecciones de leer y responder en voz alta`, () => {
+      const os = flattenLessons(content).filter((r) => new RegExp(`^zh-h${lv}-xo\\d+$`).test(r.lesson.id));
+      expect(os).toHaveLength(3);
+      const p = plugins.get('speak-record')!;
+      os.forEach((r) => {
+        expect(r.lesson.exercises.map((e) => e.mode)).toEqual(['read', 'read', 'read', 'answer', 'answer']);
+        r.lesson.exercises.forEach((e) => {
+          expect(p.check(e, 'ok', {} as never).correct).toBe(true);
+          expect(p.check(e, 'again', {} as never).correct).toBe(false);
+        });
+      });
+    });
+  }
 
   it('cubre las listas oficiales HSK 1 a 5', () => {
     const sizes = ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5'].map((lv) => termsOfLevel(content, lv).length);

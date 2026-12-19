@@ -143,6 +143,73 @@
    ]
   },
   {
+   "id": "zh-h5-xw2",
+   "unit": "zh-h5-u41",
+   "title": "Examen de escritura 2",
+   "level": "HSK5",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «通过»",
+     "must": [
+      "通过"
+     ],
+     "minChars": 6,
+     "model": "通过这次活动，我认识了很多新朋友。",
+     "modelTr": "Gracias a esta actividad conocí a muchos amigos nuevos."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «愿意»",
+     "must": [
+      "愿意"
+     ],
+     "minChars": 6,
+     "model": "只要你愿意，我随时可以帮你。",
+     "modelTr": "Si quieres, puedo ayudarte en cualquier momento."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «尽量»",
+     "must": [
+      "尽量"
+     ],
+     "minChars": 6,
+     "model": "明天请你尽量早一点儿来。",
+     "modelTr": "Mañana intenta venir lo más temprano posible."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «经验»",
+     "must": [
+      "经验"
+     ],
+     "minChars": 6,
+     "model": "他有丰富的工作经验。",
+     "modelTr": "Tiene mucha experiencia laboral."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «比较»",
+     "must": [
+      "比较"
+     ],
+     "minChars": 6,
+     "model": "我觉得这件衣服比较适合你。",
+     "modelTr": "Creo que esta prenda te queda bastante bien."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe un texto de al menos 80 caracteres: ¿qué es para ti un buen amigo?",
+     "must": [],
+     "minChars": 80,
+     "model": "我觉得好朋友应该互相信任，也要互相帮助。当我遇到困难的时候，他会主动来问我需要什么帮助。当他有好消息的时候，我也会为他高兴。我们不一定每天见面，但是我知道，只要我需要，他一定会在我身边。这样的朋友是最珍贵的。",
+     "modelTr": "Creo que un buen amigo debe confiar y ayudar. Cuando tengo un problema, él pregunta qué necesito; cuando él tiene buenas noticias, yo me alegro. No nos vemos a diario, pero sé que, si lo necesito, estará a mi lado. Ese tipo de amigo es el más valioso."
+    }
+   ]
+  },
+  {
    "id": "zh-h5-u41-rep",
    "unit": "zh-h5-u41",
    "title": "Repaso: Sociedad y vida pública II",
