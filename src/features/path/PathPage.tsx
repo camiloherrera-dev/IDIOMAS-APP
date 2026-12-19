@@ -183,7 +183,7 @@ export function PathPage() {
                       Leer la guía
                     </Link>
                   )}
-                  {refs.length > 0 && doneCount === refs.length && (
+                  {unit.boss && refs.length > 0 && doneCount === refs.length && (
                     <Link
                       to={`/jefe/${unit.id}`}
                       className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"

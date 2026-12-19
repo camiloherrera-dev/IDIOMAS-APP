@@ -102,7 +102,7 @@ async function masteryState(
           .filter((r) => course.some((lv) => lv.id === r.lesson.level))
           .map((r) => r.lesson.unit),
       ),
-    ];
+    ].filter((id) => content.units.find((u) => u.id === id)?.boss !== false);
     const won = new Set((await db.achievements.where('id').startsWith('boss:').toArray()).map((a) => a.id.slice(5)));
     const beaten = units.filter((u) => won.has(u)).length;
     reqs.push({

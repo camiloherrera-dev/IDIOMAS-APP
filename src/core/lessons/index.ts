@@ -50,9 +50,12 @@ export function nextLesson(content: LanguageContent, completed: Set<string>, las
 
 /** desbloqueada si la anterior está completada o si es la primera de su nivel (se puede entrar a cualquier nivel) */
 export function isUnlocked(ref: LessonRef, all: LessonRef[], completed: Set<string>): boolean {
-  if (ref.order === 0) return true;
-  const prev = all[ref.order - 1];
-  return completed.has(prev.lesson.id) || prev.lesson.level !== ref.lesson.level;
+  // las lecciones opcionales (repaso de gramática) están siempre abiertas y no bloquean a las siguientes
+  if (ref.order === 0 || ref.lesson.optional) return true;
+  let i = ref.order - 1;
+  while (i > 0 && all[i].lesson.optional && all[i].lesson.level === ref.lesson.level) i--;
+  const prev = all[i];
+  return completed.has(prev.lesson.id) || prev.lesson.level !== ref.lesson.level || Boolean(prev.lesson.optional);
 }
 
 const termCache = new WeakMap<LanguageContent, Map<string, Term>>();
@@ -371,6 +374,13 @@ function tag(data: ExerciseData | undefined, skill: string | undefined): Exercis
   return [skill ? { ...data, skill } : data];
 }
 
+/** una frase al azar de cada punto (`skill`); las que no tienen punto se quedan */
+export function onePerSkill(sentences: Sentence[], rand: Rand): Sentence[] {
+  const groups = new Map<string, Sentence[]>();
+  for (const s of sentences) groups.set(s.skill ?? s.text, [...(groups.get(s.skill ?? s.text) ?? []), s]);
+  return [...groups.values()].map((g) => g[Math.floor(rand() * g.length)]);
+}
+
 function sentenceItems(
   sentences: Sentence[],
   kinds: SentenceKind[][],
@@ -390,7 +400,7 @@ function sentenceItems(
       // prueba los tipos de la ronda en orden rotado hasta que uno sea posible
       const start = (i + r) % round.length;
       for (let k = 0; k < round.length; k++) {
-        const [data] = tag(sentenceExercise(round[(start + k) % round.length], s, ctx), skill);
+        const [data] = tag(sentenceExercise(round[(start + k) % round.length], s, ctx), s.skill ?? skill);
         if (data) {
           out.push({ kind: 'exercise', key: `${keyPrefix}-s${i}-r${r}`, data });
           break;
@@ -511,8 +521,19 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
             ['cloze', 'meaning'],
             ['order', 'listen', 'dictation'],
           ];
-    const limit = lesson.kind === 'grammar' ? 14 : 8;
-    items.push(...sentenceItems(lesson.sentences, rounds, ctx, lesson.skill, lesson.id, limit));
+    const limit = lesson.questions ?? (lesson.kind === 'grammar' ? 14 : 8);
+    // repaso de varios puntos: una sola frase por punto, distinta cada vez
+    const chosen = lesson.sampleBySkill ? onePerSkill(lesson.sentences, rand) : lesson.sentences;
+    items.push(
+      ...sentenceItems(
+        chosen,
+        lesson.sampleBySkill ? [['cloze', 'order', 'meaning']] : rounds,
+        ctx,
+        lesson.skill,
+        lesson.id,
+        limit,
+      ),
+    );
   }
 
   lesson.exercises.forEach((data, i) =>

@@ -37,6 +37,8 @@ export const sentenceSchema = z.object({
   text: z.string().min(1),
   tr: z.string().min(1),
   reading: z.string().optional(),
+  /** punto de gramática que practica esta frase (en un repaso que mezcla varios puntos) */
+  skill: z.string().optional(),
 });
 
 export const lessonSchema = z
@@ -60,6 +62,12 @@ export const lessonSchema = z
     choices: z.array(z.string()).default([]),
     /** punto que practica la lección; alimenta el seguimiento de errores */
     skill: z.string().optional(),
+    /** lección opcional: la siguiente se desbloquea sin haberla hecho */
+    optional: z.boolean().default(false),
+    /** repaso de gramática: en cada sesión se elige una frase por punto (el `skill` de cada frase) */
+    sampleBySkill: z.boolean().default(false),
+    /** cuántas preguntas tiene la sesión de gramática (por defecto 14) */
+    questions: z.number().int().positive().optional(),
   })
   .refine((l) => l.exercises.length > 0 || l.drill || l.sentences.length > 0 || l.kind === 'review', {
     message: 'la lección no tiene ejercicios, frases ni drill',
@@ -70,6 +78,8 @@ export const unitSchema = z.object({
   title: z.string().min(1),
   description: z.string().min(1),
   level: z.string().min(1),
+  /** false en las unidades de repaso: no tienen jefe ni cuentan para los jefes del sello de maestría */
+  boss: z.boolean().default(true),
   lessons: z.array(lessonSchema).min(1),
 });
 

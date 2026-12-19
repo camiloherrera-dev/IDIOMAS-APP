@@ -43,7 +43,7 @@ export function Showcase({
   const locked = ACHIEVEMENTS.filter((a) => !byId.has(a.id));
 
   const bosses = new Set(marks.filter((m) => m.id.startsWith('boss:')).map((m) => m.id.slice(5)));
-  const units = content?.units ?? [];
+  const units = (content?.units ?? []).filter((u) => u.boss);
   const levels = lang.levels
     .map((l) => ({ ...l, units: units.filter((u) => u.level === l.id) }))
     .filter((l) => l.units.length > 0);

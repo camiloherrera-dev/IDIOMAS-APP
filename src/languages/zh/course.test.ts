@@ -89,7 +89,11 @@ describe('curso de chino', () => {
   it('cada nivel empieza desbloqueado y el resto sigue el orden', () => {
     const all = flattenLessons(content);
     const none = new Set<string>();
-    const firstOfH3 = all.find((r) => r.lesson.level === 'HSK3')!;
+    // la unidad 0 (repaso de gramática) es opcional: está abierta y no bloquea la primera lección del nivel
+    const repaso = all.filter((r) => r.lesson.level === 'HSK3' && r.lesson.optional);
+    expect(repaso).toHaveLength(2);
+    repaso.forEach((r) => expect(isUnlocked(r, all, none)).toBe(true));
+    const firstOfH3 = all.find((r) => r.lesson.level === 'HSK3' && !r.lesson.optional)!;
     const secondOfH3 = all[all.indexOf(firstOfH3) + 1];
     expect(isUnlocked(firstOfH3, all, none)).toBe(true);
     expect(isUnlocked(secondOfH3, all, none)).toBe(false);

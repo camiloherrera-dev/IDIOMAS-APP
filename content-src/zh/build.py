@@ -515,6 +515,27 @@ for lv in LEVELS:
         desc = f'{n_words} palabras nuevas' + (f". Gramática: {'; '.join(gtitles)}" if gtitles else '') + '.'
         dump(os.path.join(OUT, 'units', f"h{lv}-u{ui + 1:02d}.json"), {'id': u['id'], 'title': u['title'], 'description': desc, 'level': f'HSK{lv}', 'lessons': lessons})
 
+# Unidad 0 de cada nivel (desde HSK 2): repaso de la gramática de los niveles anteriores, una frase
+# por punto y distinta cada vez. No bloquea nada, no tiene jefe y lo fallado queda como punto débil.
+REPASO_SIN = {'pinyin-tonos', 'saludos'}   # sin frases de estructura que repasar
+for lv in LEVELS:
+    if lv < 2: continue
+    uid = f'zh-h{lv}-u00'
+    lessons = []
+    for k in range(1, lv):
+        pts = [g for g in grammar[k] if g['id'] not in REPASO_SIN and len(g['sentences']) >= 3]
+        sents, chs = [], []
+        for g in pts:
+            n = len(g['sentences'])
+            for q in range(4):
+                s = dict(g['sentences'][q * n // 4]); s['skill'] = g['id']; sents.append(s)
+            chs += g['choices']
+        lessons.append({'id': f'{uid}-g{k}', 'unit': uid, 'title': f'Repaso de gramática: HSK {k}', 'level': f'HSK{lv}', 'kind': 'grammar',
+                        'sentences': sents, 'choices': list(dict.fromkeys(chs))[:80], 'sampleBySkill': True, 'optional': True, 'questions': len(pts)})
+        n_lessons[f'h{lv} repaso-gramatica'] += 1
+    dump(os.path.join(OUT, 'units', f'h{lv}-u00.json'), {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': f'HSK{lv}', 'lessons': lessons,
+         'description': 'Una pregunta por cada punto de gramática de los niveles anteriores. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
+
 # ids del curso anterior → ids actuales
 legacy_src = os.path.join(HERE, 'legacy-terms.json')
 legacy = {}
