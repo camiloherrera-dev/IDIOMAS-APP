@@ -159,6 +159,8 @@ export const dialogueSchema = z.object({
   tr: z.string().optional(),
   /** pruebas: cuántas veces se puede escuchar (sin subtítulo antes de responder) */
   maxPlays: z.number().int().positive().optional(),
+  /** como el cuadernillo del examen: la pregunta se ve desde el principio y no se lee en voz alta */
+  questionFirst: z.boolean().optional(),
 });
 
 /**

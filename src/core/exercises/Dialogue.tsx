@@ -27,7 +27,10 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
     count.current += 1;
     setPlays(count.current);
     speakSequence(
-      [...data.turns.map((t) => ({ text: t.text, pitch: PITCH[t.s] })), { text: data.question, pitch: 1 }],
+      [
+        ...data.turns.map((t) => ({ text: t.text, pitch: PITCH[t.s] })),
+        ...(data.questionFirst ? [] : [{ text: data.question, pitch: 1 }]),
+      ],
       lang.locale,
       {
         rate: replayRate(rate, count.current),
@@ -70,7 +73,7 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
             : limit
               ? exhausted
                 ? 'Ya no quedan escuchas: responde con lo que oíste.'
-                : `${plays === 0 ? 'Toca para escuchar. ' : ''}Se puede escuchar ${limit === 1 ? 'una sola vez' : `${limit} veces`}. Llevas ${plays}.`
+                : `${plays === 0 ? (data.questionFirst ? 'Lee la pregunta y las opciones, y toca para escuchar. ' : 'Toca para escuchar. ') : ''}Se puede escuchar ${limit === 1 ? 'una sola vez' : `${limit} veces`}. Llevas ${plays}.`
               : subtitle
                 ? 'Ya puedes leer lo que dicen.'
                 : plays > 1
@@ -98,7 +101,7 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
         className={cn(
           'font-semibold',
           lang.script === 'hanzi' ? 'font-han text-xl' : 'text-lg',
-          !checked && plays < 1 && 'invisible',
+          !checked && plays < 1 && !data.questionFirst && 'invisible',
         )}
       >
         {data.question}

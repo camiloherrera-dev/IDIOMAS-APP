@@ -33,6 +33,23 @@ beforeAll(async () => {
 });
 
 describe('curso de chino', () => {
+  it('los exámenes de escucha de HSK 4: una sola escucha, pregunta a la vista y repartidos tras el primer tercio', () => {
+    const exams = flattenLessons(content).filter((r) => /^zh-h4-x\d+$/.test(r.lesson.id));
+    expect(exams).toHaveLength(4);
+    const units = content.units.filter((u) => u.level === 'HSK4');
+    exams.forEach((r) => {
+      expect(r.lesson.kind).toBe('listening');
+      expect(r.lesson.exercises).toHaveLength(6);
+      r.lesson.exercises.forEach((e) => {
+        expect(e.type).toBe('dialogue');
+        expect(e.maxPlays).toBe(1);
+        expect(e.questionFirst).toBe(true);
+        expect((e.options as string[]).length).toBe(3);
+      });
+      expect(units.findIndex((u) => u.id === r.lesson.unit)).toBeGreaterThanOrEqual(Math.floor(units.length / 3));
+    });
+  });
+
   it('cubre las listas oficiales HSK 1 a 4', () => {
     const sizes = ['HSK1', 'HSK2', 'HSK3', 'HSK4'].map((lv) => termsOfLevel(content, lv).length);
     expect(sizes[0]).toBeGreaterThanOrEqual(300);

@@ -334,7 +334,15 @@ for lv in LEVELS:
             guides_out[gid] = md
         grammar[lv].append({'id': gid, 'title': lesson_title or (title if not keep else gid), 'sentences': [s for s, _ in sents], 'choices': list(dict.fromkeys(choices)), 'keep': keep})
 
+def check_level_text(text, lv, where):
+    """avisa de palabras fuera del nivel en un texto suelto (escucha de examen)"""
+    for kind, w in max_match(text):
+        if kind != 'w' or not is_han(w[0]) or w in NAMES: continue
+        if w not in LEX: warnings.append(f'{where}: «{w}» no está en ninguna lista ({text[:20]})')
+        elif LEX[w] > lv: warnings.append(f'{where}: «{w}» es de HSK {LEX[w]} ({text[:20]})')
+
 listening = collections.defaultdict(list)   # nivel → lecciones de escucha
+exams_l = collections.defaultdict(list)      # nivel → lecciones de examen de escucha
 for lv in LEVELS:
     for b in read_blocks(os.path.join(HERE, 'escucha', f'h{lv}.txt')):
         exs, cur = [], None
@@ -355,7 +363,15 @@ for lv in LEVELS:
             elif tag == '=': cur['tr'] = rest
             elif tag == '~': cur['skill'] = rest
             else: errors.append(f'escucha/h{lv}.txt: línea no reconocida: {line}')
-        listening[lv].append({'title': b['head'][0], 'exercises': exs, 'n': len(listening[lv]) + 1})
+        if len(b['head']) > 1 and b['head'][1] == 'examen':
+            # examen: una sola escucha, la pregunta a la vista desde el principio (como el cuadernillo)
+            for e in exs: e['maxPlays'] = 1; e['questionFirst'] = True
+            for e in exs:
+                for tx in [x['text'] for x in e['turns']] + [e['question']] + e['options']:
+                    check_level_text(tx, lv, f"escucha/h{lv}.txt [{b['head'][0]}]")
+            exams_l[lv].append({'title': b['head'][0], 'exercises': exs, 'n': len(exams_l[lv]) + 1})
+        else:
+            listening[lv].append({'title': b['head'][0], 'exercises': exs, 'n': len(listening[lv]) + 1})
 
 # ---------------------------------------------------------------- lecturas
 def tokenize_text(text):
@@ -470,6 +486,10 @@ lesson_key = {}
 for lv in LEVELS:
     units = [u for u in course if u['level'] == lv]
     g_at, l_at = spread(grammar[lv], len(units)), spread(listening[lv], len(units))
+    # exámenes de escucha: repartidos desde el final del primer tercio del nivel
+    x_at = collections.defaultdict(list)
+    for i, x in enumerate(exams_l[lv]):
+        x_at[len(units) // 3 + int((i + 0.5) * (len(units) - len(units) // 3) / len(exams_l[lv]))].append(x)
     # cada lectura va en la primera unidad (pasado el primer tercio del nivel) en la que casi todas
     # sus palabras ya se enseñaron; las pocas que falten se consultan tocándolas en el texto
     unit_of_word = {w['term']: ui for ui, u in enumerate(units) for ws in u['vocab_lessons'] for w in ws}
@@ -507,6 +527,8 @@ for lv in LEVELS:
         for l in l_at.get(ui, []):
             add('listening', l['title'], lid=f"zh-h{lv}-e{l['n']}", exercises=l['exercises'])
             lesson_key['e:' + l['title']] = lessons[-1]['id']
+        for l in x_at.get(ui, []):
+            add('listening', l['title'], lid=f"zh-h{lv}-x{l['n']}", exercises=l['exercises'])
         for r in r_at.get(ui, []):
             add('reading', r['title'], lid=f"zh-h{lv}-r{r['n']}", exercises=r['exercises'])
         add('review', f"Repaso: {u['title']}", lid=f"{u['id']}-rep")
