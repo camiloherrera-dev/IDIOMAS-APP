@@ -98,12 +98,21 @@ describe('curso de chino', () => {
     });
   });
 
-  it('cubre las listas oficiales HSK 1 a 4', () => {
-    const sizes = ['HSK1', 'HSK2', 'HSK3', 'HSK4'].map((lv) => termsOfLevel(content, lv).length);
+  it('cubre las listas oficiales HSK 1 a 5', () => {
+    const sizes = ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5'].map((lv) => termsOfLevel(content, lv).length);
     expect(sizes[0]).toBeGreaterThanOrEqual(300);
     expect(sizes[1]).toBeGreaterThanOrEqual(200);
     expect(sizes[2]).toBeGreaterThanOrEqual(500);
     expect(sizes[3]).toBeGreaterThanOrEqual(1000);
+    expect(sizes[4]).toBeGreaterThanOrEqual(1500);
+  });
+
+  it('HSK 5: toda lección de vocabulario tiene al menos 2 frases', () => {
+    const lessons = content.units
+      .flatMap((u) => u.lessons)
+      .filter((l) => l.level === 'HSK5' && l.kind === 'vocab' && l.vocab.length > 0);
+    expect(lessons.length).toBeGreaterThan(150);
+    for (const l of lessons) expect(l.sentences?.length ?? 0, l.id).toBeGreaterThanOrEqual(2);
   });
 
   it('cada palabra de las listas se enseña en alguna lección', () => {

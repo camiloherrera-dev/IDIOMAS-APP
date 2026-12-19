@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 from pinyin_util import syllables, tone_of, toneless
 OUT = os.path.join(HERE, '..', '..', 'src', 'languages', 'zh', 'content')
 REPORT = '--report' in sys.argv
-LEVELS = [1, 2, 3, 4]
+LEVELS = [1, 2, 3, 4, 5]
 LESSON_SIZE = 8
 UNIT_LESSONS = 4
 
@@ -39,7 +39,7 @@ ORDER = ['pro', 'rel', 'per', 'can', 'tie', 'com', 'acc', 'lug', 'est', 'des', '
          'oci', 'emo', 'men', 'abs', 'soc']
 MERGE = {'emo': 'men', 'men': 'emo', 'tec': 'tra', 'tra': 'tec', 'mov': 'acc', 'soc': 'abs', 'pro': 'gra', 'rel': 'per', 'oci': 'tec',
          'cas': 'com', 'cue': 'nat', 'nat': 'cue', 'via': 'lug'}
-ROMAN = ['', ' II', ' III', ' IV', ' V', ' VI']
+ROMAN = ['', ' II', ' III', ' IV', ' V', ' VI', ' VII', ' VIII', ' IX', ' X', ' XI', ' XII']
 errors, warnings = [], []
 
 # ---------------------------------------------------------------- vocabulario

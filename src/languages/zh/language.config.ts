@@ -26,12 +26,14 @@ const zh: LanguagePack = {
     { id: 'HSK2', name: 'HSK 2' },
     { id: 'HSK3', name: 'HSK 3' },
     { id: 'HSK4', name: 'HSK 4' },
+    { id: 'HSK5', name: 'HSK 5' },
   ],
   coverage: [
     { level: 'HSK1', label: 'HSK 1' },
     { level: 'HSK2', label: 'HSK 2' },
     { level: 'HSK3', label: 'HSK 3' },
     { level: 'HSK4', label: 'HSK 4' },
+    { level: 'HSK5', label: 'HSK 5' },
   ],
   answerCheck: {
     diacritics: 'strict',
