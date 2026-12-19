@@ -196,69 +196,51 @@
    ]
   },
   {
-   "id": "zh-h4-xw1",
+   "id": "zh-h4-xo1",
    "unit": "zh-h4-u24",
-   "title": "Examen de escritura 1",
+   "title": "Examen oral 1",
    "level": "HSK4",
-   "kind": "reading",
+   "kind": "listening",
    "exercises": [
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «经常»",
-     "must": [
-      "经常"
-     ],
-     "minChars": 6,
-     "model": "我经常和朋友一起去公园散步。",
-     "modelTr": "Suelo pasear por el parque con mis amigos."
+     "type": "speak-record",
+     "mode": "read",
+     "prompt": "我每天早上七点起床，然后去公园跑步。",
+     "model": "我每天早上七点起床，然后去公园跑步。",
+     "tr": "Me levanto cada día a las siete y luego voy a correr al parque.",
+     "seconds": 20
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «打算»",
-     "must": [
-      "打算"
-     ],
-     "minChars": 6,
-     "model": "周末我打算在家里好好休息一下。",
-     "modelTr": "Este fin de semana pienso descansar bien en casa."
+     "type": "speak-record",
+     "mode": "read",
+     "prompt": "明天要下雨，你出门的时候带上雨伞吧。",
+     "model": "明天要下雨，你出门的时候带上雨伞吧。",
+     "tr": "Mañana va a llover; lleva el paraguas cuando salgas.",
+     "seconds": 20
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «突然»",
-     "must": [
-      "突然"
-     ],
-     "minChars": 6,
-     "model": "我们正在聊天，他突然站了起来。",
-     "modelTr": "Estábamos charlando y de repente se levantó."
+     "type": "speak-record",
+     "mode": "read",
+     "prompt": "这家饭馆的菜不太贵，味道也很不错。",
+     "model": "这家饭馆的菜不太贵，味道也很不错。",
+     "tr": "La comida de este restaurante no es cara y además sabe muy bien.",
+     "seconds": 20
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «担心»",
-     "must": [
-      "担心"
-     ],
-     "minChars": 6,
-     "model": "你不用担心，这个问题很容易解决。",
-     "modelTr": "No te preocupes, este problema se resuelve fácil."
+     "type": "speak-record",
+     "mode": "answer",
+     "prompt": "你周末一般做什么？",
+     "model": "周末我一般在家休息，有时候也会和朋友一起去看电影。",
+     "tr": "¿Qué sueles hacer los fines de semana? — Suelo descansar en casa y a veces voy al cine con amigos.",
+     "seconds": 40
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «满意»",
-     "must": [
-      "满意"
-     ],
-     "minChars": 6,
-     "model": "经理对这次的结果非常满意。",
-     "modelTr": "El director está muy satisfecho con el resultado."
-    },
-    {
-     "type": "compose",
-     "prompt": "Escribe un texto de al menos 80 caracteres: presenta a tu mejor amigo.",
-     "must": [],
-     "minChars": 80,
-     "model": "我最好的朋友叫小明，我们是在大学认识的。他个子很高，爱笑，也很爱运动。每个周末，我们都会一起去打篮球，打完球再去吃饭。他对朋友很认真，我遇到问题的时候，他总是第一个来帮助我。我觉得有这样的朋友是一件很幸福的事情，我也希望自己能成为他的好朋友。",
-     "modelTr": "Mi mejor amigo se llama Xiaoming; nos conocimos en la universidad. Es alto, sonriente y muy deportista. Cada fin de semana jugamos al baloncesto y luego vamos a comer. Se toma en serio la amistad y, cuando tengo un problema, siempre es el primero en ayudarme. Creo que tener un amigo así es una suerte y espero ser también un buen amigo para él."
+     "type": "speak-record",
+     "mode": "answer",
+     "prompt": "你为什么学习汉语？",
+     "model": "因为我想去中国学习，也想和中国人聊天。",
+     "tr": "¿Por qué estudias chino? — Porque quiero estudiar en China y también charlar con chinos.",
+     "seconds": 40
     }
    ]
   },

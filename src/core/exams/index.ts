@@ -92,6 +92,63 @@ export interface ExamPlan {
 
 export const hasExam = (content: LanguageContent, level: string) => Boolean(content.exams?.[level]);
 
+/** lecciones de examen de escucha y de lectura de un nivel (chino: ids `-x1…` y `-xr1…`) */
+const formatLessons = (content: LanguageContent, level: string, re: RegExp) =>
+  flattenLessons(content)
+    .map((r) => r.lesson)
+    .filter((l) => l.level === level && re.test(l.id));
+
+/** ¿hay material para un simulacro con el formato del examen (escucha + lectura)? */
+export const hasFormatSim = (content: LanguageContent, level: string) =>
+  formatLessons(content, level, /-x\d+$/).length > 0 && formatLessons(content, level, /-xr\d+$/).length > 0;
+
+/**
+ * Simulacro con el formato del examen (HSK): escucha de una sola vez con la pregunta a la vista, y lectura
+ * (cloze con recuadro y comprensión de textos). La escritura no se puntúa aquí: no hay corrector automático,
+ * se practica en las lecciones de «Examen de escritura».
+ */
+function buildFormatSim(content: LanguageContent, level: string, rand: Rand): ExamPlan | null {
+  if (!hasFormatSim(content, level)) return null;
+  const listen = formatLessons(content, level, /-x\d+$/).flatMap((l) => l.exercises);
+  const cloze = formatLessons(content, level, /-xr\d+$/).flatMap((l) => l.exercises);
+  const texts = flattenLessons(content)
+    .map((r) => r.lesson)
+    .filter((l) => l.level === level && l.kind === 'reading' && l.exercises.some((e) => e.type === 'reading'));
+  const comprehension = pick(texts, 3, rand).flatMap((l) => l.exercises.filter((e) => e.type === 'reading').slice(0, 4));
+  const part = (id: string, title: string, body: string, perItem: number, ex: ExerciseData[]) => ({
+    part: { id, title, body, seconds: Math.max(120, Math.round((ex.length * perItem) / 30) * 30) },
+    exercises: ex.map((data) => ({ data })),
+  });
+  return assemble(
+    level,
+    'sim',
+    [
+      part(
+        'escucha',
+        '听力 · Escucha',
+        'Como en el examen: cada audio suena una sola vez y la pregunta con sus opciones está a la vista antes de oírlo.',
+        50,
+        listen,
+      ),
+      part(
+        'lectura1',
+        '阅读 · Completar con el recuadro',
+        'Como las partes 1 y 3 de lectura: elige para cada hueco la palabra o la frase del recuadro.',
+        45,
+        cloze,
+      ),
+      part(
+        'lectura2',
+        '阅读 · Comprensión de textos',
+        'Como la parte 2 de lectura: lee el texto y responde.',
+        60,
+        comprehension.map((e) => ({ ...e, seconds: undefined }) as ExerciseData),
+      ),
+    ],
+    rand,
+  );
+}
+
 const BASIC = new Set(['A1', 'A2']);
 
 // ---------------------------------------------------------------- utilidades
@@ -125,6 +182,13 @@ function describe(data: ExerciseData): { prompt: string; solution: string } {
         prompt: [d.lead, d.text ?? 'Dictado', d.keyword ? `(${String(d.keyword)})` : ''].filter(Boolean).join(' · '),
         solution: String(d.solution ?? d.answers?.[0] ?? ''),
       };
+    case 'cloze-box': {
+      const o = (d.options as string[]) ?? [];
+      return {
+        prompt: String(d.instruction),
+        solution: ((d.answers as unknown as number[]) ?? []).map((a, i) => `${i + 1}: ${o[a]}`).join(' · '),
+      };
+    }
     case 'dialogue':
     case 'reading':
       return { prompt: String(d.question), solution: opt };
@@ -280,7 +344,7 @@ export function buildExam(
   opts: { mode?: 'test' | 'sim'; attempt?: number; rand?: Rand } = {},
 ): ExamPlan | null {
   const bank = content.exams?.[level];
-  if (!bank) return null;
+  if (!bank) return opts.mode === 'sim' ? buildFormatSim(content, level, opts.rand ?? Math.random) : null;
   const rand = opts.rand ?? Math.random;
   const mode = opts.mode ?? 'test';
   const attempt = opts.attempt ?? 0;

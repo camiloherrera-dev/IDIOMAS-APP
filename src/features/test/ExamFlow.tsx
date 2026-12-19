@@ -172,7 +172,9 @@ export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }
           <>
             <li>Solo mide cómo vas: no marca lecciones, no cambia tu mazo y no cuenta como intento de la prueba de nivel.</li>
             <li>
-              Como referencia, en los exámenes de Cambridge se aprueba con un {Math.round(SIM_REFERENCE * 100)} % aproximado.
+              {content.exams?.[level]
+                ? `Como referencia, en los exámenes de Cambridge se aprueba con un ${Math.round(SIM_REFERENCE * 100)} % aproximado.`
+                : `Como referencia, el HSK se aprueba con un ${Math.round(SIM_REFERENCE * 100)} % aproximado. La escritura no entra en la nota: se practica en las lecciones «Examen de escritura».`}
             </li>
             <li>Cada parte tiene su tiempo; si se acaba, lo que falte cuenta como error.</li>
           </>

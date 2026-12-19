@@ -1,5 +1,6 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { buildContent } from '@/core/content/build';
+import { buildExam, hasFormatSim } from '@/core/exams';
 import { CORE_PLUGINS } from '@/core/exercises';
 import {
   buildLessonSession,
@@ -69,6 +70,31 @@ describe('curso de chino', () => {
       expect(r.lesson.exercises).toHaveLength(6);
       expect(r.lesson.exercises.every((e) => e.type === 'compose')).toBe(true);
       expect((r.lesson.exercises[5] as unknown as { minChars: number }).minChars).toBe(80);
+    });
+  });
+
+  it('el simulacro de HSK 4 sigue el formato del examen: escucha, cloze y comprensión', () => {
+    expect(hasFormatSim(content, 'HSK4')).toBe(true);
+    expect(hasFormatSim(content, 'HSK3')).toBe(false);
+    const plan = buildExam(content, 'HSK4', zh, { mode: 'sim', rand: seeded(5) })!;
+    expect(plan.parts.map((p) => p.id)).toEqual(['escucha', 'lectura1', 'lectura2']);
+    const count = (id: string) => Object.values(plan.questions).filter((q) => q.part === id).length;
+    expect(count('escucha')).toBe(24);
+    expect(count('lectura1')).toBe(6);
+    expect(count('lectura2')).toBeGreaterThan(5);
+    expect(buildExam(content, 'HSK4', zh, { mode: 'test' })).toBeNull();
+  });
+
+  it('los exámenes orales de HSK 4: 3 lecciones de leer y responder en voz alta', () => {
+    const os = flattenLessons(content).filter((r) => /^zh-h4-xo\d+$/.test(r.lesson.id));
+    expect(os).toHaveLength(3);
+    const p = plugins.get('speak-record')!;
+    os.forEach((r) => {
+      expect(r.lesson.exercises.map((e) => e.mode)).toEqual(['read', 'read', 'read', 'answer', 'answer']);
+      r.lesson.exercises.forEach((e) => {
+        expect(p.check(e, 'ok', {} as never).correct).toBe(true);
+        expect(p.check(e, 'again', {} as never).correct).toBe(false);
+      });
     });
   });
 

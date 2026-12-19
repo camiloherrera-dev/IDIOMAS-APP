@@ -461,7 +461,7 @@ for lv in LEVELS:
 
 # examen de lectura y escritura (HSK 4): cloze con recuadro y frases con una palabra dada
 LETTERS = 'ABCDEFGH'
-rw_exams = collections.defaultdict(lambda: {'lectura': [], 'escritura': []})
+rw_exams = collections.defaultdict(lambda: {'lectura': [], 'escritura': [], 'oral': []})
 for lv in LEVELS:
     for b in read_blocks(os.path.join(HERE, 'examen', f'h{lv}.txt')):
         title, part = b['head'][0], (b['head'][1] if len(b['head']) > 1 else '')
@@ -483,6 +483,13 @@ for lv in LEVELS:
                 if f[0] not in f[1]: errors.append(f'{where}: el modelo no usa «{f[0]}»')
                 check_level_text(f[1], lv, where)
                 exs.append({'type': 'compose', 'prompt': f'Escribe una frase con «{f[0]}»', 'must': [f[0]], 'minChars': 6, 'model': f[1], 'modelTr': f[2]})
+            for w in cur.get('S', []):
+                f = [x.strip() for x in w.split('|')]
+                if f[0] == 'leer' and len(f) == 3: ex = {'type': 'speak-record', 'mode': 'read', 'prompt': f[1], 'model': f[1], 'tr': f[2], 'seconds': 20}
+                elif f[0] == 'responder' and len(f) == 4: ex = {'type': 'speak-record', 'mode': 'answer', 'prompt': f[1], 'model': f[2], 'tr': f[3], 'seconds': 40}
+                else: errors.append(f'{where}: S: mal formado: {w}'); continue
+                check_level_text(ex['prompt'] + ex['model'], lv, where)
+                exs.append(ex)
             for w in cur.get('P', []):
                 f = [x.strip() for x in w.split('|')]
                 if len(f) != 4: errors.append(f'{where}: P: necesita 4 campos'); continue
@@ -504,10 +511,11 @@ for lv in LEVELS:
             elif tag == '=': cur['tr'] = rest
             elif tag == 'W:': cur.setdefault('W', []).append(rest)
             elif tag == 'P:': cur.setdefault('P', []).append(rest)
+            elif tag == 'S:': cur.setdefault('S', []).append(rest)
             else: errors.append(f'{where}: línea no reconocida: {line}')
-        if part not in ('lectura', 'escritura'): errors.append(f'{where}: falta lectura o escritura'); continue
+        if part not in ('lectura', 'escritura', 'oral'): errors.append(f'{where}: falta lectura, escritura u oral'); continue
         lst = rw_exams[lv][part]
-        lst.append({'title': title, 'exercises': exs, 'n': len(lst) + 1, 'kind': 'reading', 'prefix': 'xr' if part == 'lectura' else 'xw'})
+        lst.append({'title': title, 'exercises': exs, 'n': len(lst) + 1, 'kind': 'listening' if part == 'oral' else 'reading', 'prefix': {'lectura': 'xr', 'escritura': 'xw', 'oral': 'xo'}[part]})
 
 # ---------------------------------------------------------------- escribir
 def clean(t): return {k: v for k, v in t.items() if not k.startswith('_')}
@@ -539,7 +547,7 @@ for lv in LEVELS:
     # exámenes de escucha: repartidos desde el final del primer tercio del nivel
     x_at = collections.defaultdict(list)
     # intercalados: escucha, lectura, escucha, escritura…
-    pools = [list(exams_l[lv]), list(rw_exams[lv]['lectura']), list(rw_exams[lv]['escritura'])]
+    pools = [list(exams_l[lv]), list(rw_exams[lv]['lectura']), list(rw_exams[lv]['escritura']), list(rw_exams[lv]['oral'])]
     all_x = []
     while any(pools):
         for pl in pools:

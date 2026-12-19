@@ -104,69 +104,51 @@
    ]
   },
   {
-   "id": "zh-h4-xw2",
+   "id": "zh-h4-xo2",
    "unit": "zh-h4-u34",
-   "title": "Examen de escritura 2",
+   "title": "Examen oral 2",
    "level": "HSK4",
-   "kind": "reading",
+   "kind": "listening",
    "exercises": [
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «终于»",
-     "must": [
-      "终于"
-     ],
-     "minChars": 6,
-     "model": "我找了很久，终于找到了那本书。",
-     "modelTr": "Busqué mucho y por fin encontré ese libro."
+     "type": "speak-record",
+     "mode": "read",
+     "prompt": "对不起，我来晚了，路上的车太多了。",
+     "model": "对不起，我来晚了，路上的车太多了。",
+     "tr": "Perdón por llegar tarde; había demasiados coches en la calle.",
+     "seconds": 20
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «附近»",
-     "must": [
-      "附近"
-     ],
-     "minChars": 6,
-     "model": "我家附近有一家很不错的饭馆。",
-     "modelTr": "Cerca de mi casa hay un restaurante bastante bueno."
+     "type": "speak-record",
+     "mode": "read",
+     "prompt": "如果你有问题，可以给我打电话。",
+     "model": "如果你有问题，可以给我打电话。",
+     "tr": "Si tienes algún problema, puedes llamarme.",
+     "seconds": 20
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «如果»",
-     "must": [
-      "如果"
-     ],
-     "minChars": 6,
-     "model": "如果明天天气好，我们就去爬山。",
-     "modelTr": "Si mañana hace buen tiempo, iremos a la montaña."
+     "type": "speak-record",
+     "mode": "read",
+     "prompt": "他不但会说汉语，而且还会说日语。",
+     "model": "他不但会说汉语，而且还会说日语。",
+     "tr": "No solo habla chino, sino que también habla japonés.",
+     "seconds": 20
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «比如»",
-     "must": [
-      "比如"
-     ],
-     "minChars": 6,
-     "model": "我喜欢很多运动，比如游泳和跑步。",
-     "modelTr": "Me gustan muchos deportes, por ejemplo nadar y correr."
+     "type": "speak-record",
+     "mode": "answer",
+     "prompt": "你最喜欢什么运动？",
+     "model": "我最喜欢游泳，因为游泳对身体很好，我每周都去两次。",
+     "tr": "¿Qué deporte te gusta más? — La natación, porque es buena para la salud; voy dos veces por semana.",
+     "seconds": 40
     },
     {
-     "type": "compose",
-     "prompt": "Escribe una frase con «认真»",
-     "must": [
-      "认真"
-     ],
-     "minChars": 6,
-     "model": "他学习汉语非常认真。",
-     "modelTr": "Estudia chino con mucha aplicación."
-    },
-    {
-     "type": "compose",
-     "prompt": "Escribe un texto de al menos 80 caracteres: cuenta el viaje que más recuerdas.",
-     "must": [],
-     "minChars": 80,
-     "model": "去年夏天，我和家人一起去了北京旅游。我们先坐飞机到那里，然后参观了很多有名的地方，比如长城和公园。北京的面条很好吃，我每天都吃了很多。最难忘的是晚上，我们在公园里骑自行车，风吹在脸上很舒服。那次旅行让我觉得和家人在一起的时间特别重要，我希望以后还有机会再去一次。",
-     "modelTr": "El verano pasado viajé a Pekín con mi familia. Fuimos en avión y visitamos muchos sitios famosos, como la Gran Muralla y el parque. Los fideos de Pekín estaban riquísimos y comía muchos cada día. Lo más inolvidable fue la noche en que montamos en bicicleta por el parque, con el viento en la cara. Aquel viaje me hizo ver lo importante que es el tiempo en familia, y espero volver algún día."
+     "type": "speak-record",
+     "mode": "answer",
+     "prompt": "你住的地方怎么样？",
+     "model": "我住的地方不大，但是很干净，附近还有地铁站，出门很方便。",
+     "tr": "¿Cómo es el lugar donde vives? — No es grande pero está limpio y hay metro cerca; es cómodo.",
+     "seconds": 40
     }
    ]
   },

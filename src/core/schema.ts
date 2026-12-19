@@ -242,7 +242,24 @@ export const clozeBoxSchema = z
   })
   .refine((d) => d.answers.every((_, i) => d.text.includes(`{${i + 1}}`)), { message: 'faltan huecos {n} en el texto' });
 
+/**
+ * Expresión oral (como el HSKK): leer en voz alta una frase o contestar una pregunta, grabándose para
+ * compararse con el modelo. No hay corrector de voz: la persona se valora a sí misma.
+ */
+export const speakRecordSchema = z.object({
+  type: z.literal('speak-record'),
+  mode: z.enum(['read', 'answer']),
+  /** lo que hay que leer o la pregunta, en el idioma meta */
+  prompt: z.string().min(1),
+  /** respuesta modelo (en `read` es el mismo texto) */
+  model: z.string().min(1),
+  tr: z.string().min(1),
+  /** segundos máximos de grabación */
+  seconds: z.number().int().positive().default(30),
+});
+
 export const coreExerciseSchemas = {
+  'speak-record': speakRecordSchema,
   'cloze-box': clozeBoxSchema,
   reading: readingSchema,
   compose: composeSchema,
@@ -255,6 +272,7 @@ export const coreExerciseSchemas = {
   'gap-write': gapWriteSchema,
 } as const;
 
+export type SpeakRecordData = z.infer<typeof speakRecordSchema>;
 export type ClozeBoxData = z.infer<typeof clozeBoxSchema>;
 export type Example = z.infer<typeof exampleSchema>;
 export type Sentence = z.infer<typeof sentenceSchema>;

@@ -282,6 +282,73 @@
    ]
   },
   {
+   "id": "zh-h4-xw2",
+   "unit": "zh-h4-u32",
+   "title": "Examen de escritura 2",
+   "level": "HSK4",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «终于»",
+     "must": [
+      "终于"
+     ],
+     "minChars": 6,
+     "model": "我找了很久，终于找到了那本书。",
+     "modelTr": "Busqué mucho y por fin encontré ese libro."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «附近»",
+     "must": [
+      "附近"
+     ],
+     "minChars": 6,
+     "model": "我家附近有一家很不错的饭馆。",
+     "modelTr": "Cerca de mi casa hay un restaurante bastante bueno."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «如果»",
+     "must": [
+      "如果"
+     ],
+     "minChars": 6,
+     "model": "如果明天天气好，我们就去爬山。",
+     "modelTr": "Si mañana hace buen tiempo, iremos a la montaña."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «比如»",
+     "must": [
+      "比如"
+     ],
+     "minChars": 6,
+     "model": "我喜欢很多运动，比如游泳和跑步。",
+     "modelTr": "Me gustan muchos deportes, por ejemplo nadar y correr."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una frase con «认真»",
+     "must": [
+      "认真"
+     ],
+     "minChars": 6,
+     "model": "他学习汉语非常认真。",
+     "modelTr": "Estudia chino con mucha aplicación."
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe un texto de al menos 80 caracteres: cuenta el viaje que más recuerdas.",
+     "must": [],
+     "minChars": 80,
+     "model": "去年夏天，我和家人一起去了北京旅游。我们先坐飞机到那里，然后参观了很多有名的地方，比如长城和公园。北京的面条很好吃，我每天都吃了很多。最难忘的是晚上，我们在公园里骑自行车，风吹在脸上很舒服。那次旅行让我觉得和家人在一起的时间特别重要，我希望以后还有机会再去一次。",
+     "modelTr": "El verano pasado viajé a Pekín con mi familia. Fuimos en avión y visitamos muchos sitios famosos, como la Gran Muralla y el parque. Los fideos de Pekín estaban riquísimos y comía muchos cada día. Lo más inolvidable fue la noche en que montamos en bicicleta por el parque, con el viento en la cara. Aquel viaje me hizo ver lo importante que es el tiempo en familia, y espero volver algún día."
+    }
+   ]
+  },
+  {
    "id": "zh-h4-r1",
    "unit": "zh-h4-u32",
    "title": "Lectura: Comprar por internet",

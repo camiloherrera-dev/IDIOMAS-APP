@@ -28,7 +28,7 @@ test('misiones, meta de examen, simulacro, álbum, jefe de unidad e interfaz en 
   // el simulacro solo mide
   await page.getByRole('button', { name: 'Hacer un simulacro' }).click();
   await expect(page.getByRole('heading', { name: 'Simulacro de HSK 4' })).toBeVisible();
-  await expect(page.getByText(/no marca lecciones ni cambia tu mazo/)).toBeVisible();
+  await expect(page.getByText(/no marca lecciones/)).toBeVisible();
 
   // álbum de caracteres en la biblioteca
   await page.goto('/caracteres');

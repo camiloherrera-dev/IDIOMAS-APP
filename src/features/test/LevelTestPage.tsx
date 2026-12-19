@@ -8,7 +8,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
-import { hasExam } from '@/core/exams';
+import { hasExam, hasFormatSim } from '@/core/exams';
 import { completeLevelTest, completePractice } from '../session/complete';
 import { ExamFlow } from './ExamFlow';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
@@ -29,7 +29,7 @@ export function LevelTestPage() {
   const [started, setStarted] = useState(false);
   const [result, setResult] = useState<{ summary: SessionSummary; passed: boolean; words: number; lessons: number } | null>(null);
 
-  const banked = Boolean(content && hasExam(content, level));
+  const banked = Boolean(content && (hasExam(content, level) || (sim && hasFormatSim(content, level))));
   useEffect(() => {
     if (lang && content && !items && !banked) setItems(buildLevelTest(content, level, lang));
   }, [lang, content, level, items, banked]);
