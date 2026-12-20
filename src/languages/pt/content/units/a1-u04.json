@@ -326,6 +326,26 @@
       "jantam"
      ]
     }
+   ],
+   "sentences": [
+    {
+     "text": "O [cardápio] é grande.",
+     "tr": "El menú es grande."
+    },
+    {
+     "text": "O [garçom] é muito simpático.",
+     "tr": "El mesero es muy simpático."
+    },
+    {
+     "text": "A [conta], por favor.",
+     "tr": "La cuenta, por favor."
+    }
+   ],
+   "choices": [
+    "cardápio",
+    "garçom",
+    "conta",
+    "sobremesa"
    ]
   },
   {
@@ -492,6 +512,18 @@
       "divide"
      ]
     }
+   ],
+   "sentences": [
+    {
+     "text": "A [sobremesa] é boa.",
+     "tr": "El postre es bueno."
+    }
+   ],
+   "choices": [
+    "cardápio",
+    "garçom",
+    "conta",
+    "sobremesa"
    ]
   }
  ]
