@@ -128,5 +128,5 @@ export async function playLesson(page: Page, done = /Lección (perfecta|completa
     }
     await page.waitForTimeout(320);
   }
-  throw new Error('La lección no terminó');
+  throw new Error(`La lección no terminó: ${page.url()}`);
 }

@@ -185,6 +185,28 @@
      "tr": "1. Es muy aplicado en el trabajo, nunca llega tarde ni sale antes. 2. Debemos valorar el tiempo y no dejar para mañana lo de hoy. 3. Esta actividad es una gran oportunidad para todos. 4. El profesor es exigente con cada alumno. 5. Ante las dificultades no te rindas; busca soluciones."
     },
     {
+     "type": "word-order",
+     "prompt": "请把下面的句子排成一段通顺的话。",
+     "words": [
+      "小李每天早上都要坐一个小时的地铁去上班。",
+      "刚开始，他觉得时间太长，非常累。",
+      "后来他开始在地铁上看书、听音乐。",
+      "现在他反而觉得这一个小时是一天中最轻松的时间。"
+     ],
+     "distractors": []
+    },
+    {
+     "type": "word-order",
+     "prompt": "请把下面的句子排成一段通顺的话。",
+     "words": [
+      "去年夏天，我第一次一个人去外地旅行。",
+      "出发以前，我担心自己会迷路，也怕遇到麻烦。",
+      "没想到路上遇到的人都很热情，帮了我很多忙。",
+      "这次经历让我变得更有信心了。"
+     ],
+     "distractors": []
+    },
+    {
      "type": "cloze-box",
      "instruction": "Parte 3. Elige la frase que encaja en cada hueco.",
      "text": "很多人认为，只要有钱就一定会幸福。{1}，钱只是生活的一部分。有的人收入很高，{2}；有的人收入不高，却过得很快乐。{3}，幸福其实来自家人、朋友和自己喜欢的事情。",

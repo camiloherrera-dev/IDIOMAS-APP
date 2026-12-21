@@ -110,7 +110,13 @@ export const hasFormatSim = (content: LanguageContent, level: string) =>
 function buildFormatSim(content: LanguageContent, level: string, rand: Rand): ExamPlan | null {
   if (!hasFormatSim(content, level)) return null;
   const listen = formatLessons(content, level, /-x\d+$/).flatMap((l) => l.exercises);
-  const cloze = formatLessons(content, level, /-xr\d+$/).flatMap((l) => l.exercises);
+  const readExams = formatLessons(content, level, /-xr\d+$/).flatMap((l) => l.exercises);
+  const cloze = readExams.filter((e) => e.type !== 'word-order');
+  const ordering = pick(
+    readExams.filter((e) => e.type === 'word-order'),
+    4,
+    rand,
+  );
   const texts = flattenLessons(content)
     .map((r) => r.lesson)
     .filter((l) => l.level === level && l.kind === 'reading' && l.exercises.some((e) => e.type === 'reading'));
@@ -137,6 +143,17 @@ function buildFormatSim(content: LanguageContent, level: string, rand: Rand): Ex
         45,
         cloze,
       ),
+      ...(ordering.length
+        ? [
+            part(
+              'orden',
+              '阅读 · Ordenar oraciones',
+              'Como la parte 2 de lectura: toca las oraciones en el orden que forma un texto coherente.',
+              75,
+              ordering,
+            ),
+          ]
+        : []),
       part(
         'lectura2',
         '阅读 · Comprensión de textos',

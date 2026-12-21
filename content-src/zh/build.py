@@ -477,6 +477,12 @@ for lv in LEVELS:
                 if cur.get('tr'): ex['tr'] = cur['tr']
                 for tx in cur['T'] + opts: check_level_text(tx, lv, where)
                 exs.append(ex)
+            for w in cur.get('R', []):
+                f = [x.strip() for x in w.split('|')]
+                if len(f) < 5: errors.append(f'{where}: R: necesita instrucción y al menos 4 oraciones'); continue
+                if len(set(f[1:])) != len(f) - 1: errors.append(f'{where}: R: oraciones repetidas'); continue
+                for tx in f[1:]: check_level_text(tx, lv, where)
+                exs.append({'type': 'word-order', 'prompt': f[0], 'words': f[1:], 'distractors': []})
             for w in cur.get('W', []):
                 f = [x.strip() for x in w.split('|')]
                 if len(f) != 3: errors.append(f'{where}: W: necesita 3 campos'); continue
@@ -509,6 +515,7 @@ for lv in LEVELS:
             elif tag == 'O:': cur['O'] = rest
             elif tag == 'A:': cur['A'] = rest
             elif tag == '=': cur['tr'] = rest
+            elif tag == 'R:': cur.setdefault('R', []).append(rest)
             elif tag == 'W:': cur.setdefault('W', []).append(rest)
             elif tag == 'P:': cur.setdefault('P', []).append(rest)
             elif tag == 'S:': cur.setdefault('S', []).append(rest)

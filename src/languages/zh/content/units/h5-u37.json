@@ -117,6 +117,95 @@
    ]
   },
   {
+   "id": "zh-h5-e8",
+   "unit": "zh-h5-u37",
+   "title": "Escucha: avisos y normas",
+   "level": "HSK5",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "各位乘客，欢迎乘坐本次列车。列车将在五分钟后到达北京站，请带好您的行李，从右边的门下车。谢谢您的合作。"
+      }
+     ],
+     "question": "乘客应该从哪边下车？",
+     "options": [
+      "右边",
+      "左边",
+      "前边"
+     ],
+     "answer": 0,
+     "tr": "Estimados pasajeros, bienvenidos. El tren llegará en cinco minutos a la estación de Beijing; lleven su equipaje y bajen por la puerta de la derecha. Gracias por su colaboración.",
+     "skill": "jieci-zicong"
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "请各位同学注意，因为天气原因，明天的运动会改到下个星期六举行。请大家互相转告，不要来错时间。"
+      }
+     ],
+     "question": "运动会改到什么时候？",
+     "options": [
+      "下个星期六",
+      "明天",
+      "下个月"
+     ],
+     "answer": 0,
+     "tr": "Atención, alumnos: por el tiempo, la competición de mañana pasa al sábado de la semana que viene. Avísense unos a otros para no equivocarse de hora.",
+     "skill": "yidan-jiaru"
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "请问，这个包能退吗？"
+      },
+      {
+       "s": "F",
+       "text": "可以，不过要在七天以内，而且包装不能被破坏。"
+      }
+     ],
+     "question": "退包有什么要求？",
+     "options": [
+      "七天以内，包装完整",
+      "必须有发票",
+      "不能退"
+     ],
+     "answer": 0,
+     "tr": "Perdone, ¿puedo devolver este bolso? / Sí, pero dentro de siete días y sin dañar el embalaje.",
+     "skill": "you-zhe"
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "你的名字我怎么没在名单上看到？"
+      },
+      {
+       "s": "M",
+       "text": "不好意思，我还没有注册。注册以后才能参加。"
+      }
+     ],
+     "question": "男的现在不能做什么？",
+     "options": [
+      "参加活动",
+      "注册",
+      "交钱"
+     ],
+     "answer": 0,
+     "tr": "No veo tu nombre en la lista. / Perdón, aún no me he registrado; solo después podré participar.",
+     "skill": "buzhi-de"
+    }
+   ]
+  },
+  {
    "id": "zh-h5-xr2",
    "unit": "zh-h5-u37",
    "title": "Examen de lectura 2",
@@ -143,6 +232,28 @@
       5
      ],
      "tr": "1. Este asunto es complicado; hay que discutirlo con seriedad. 2. Se esforzó muchos años hasta hacer realidad su sueño. 3. Mantengan siempre el silencio para no molestar. 4. Los productos de esta empresa son de buena calidad, por eso las ventas son altas. 5. Su chino progresa muy rápido: en medio año ya puede charlar."
+    },
+    {
+     "type": "word-order",
+     "prompt": "请把下面的句子排成一段通顺的话。",
+     "words": [
+      "随着网络的发展，网上购物越来越普遍了。",
+      "人们不用出门，就能买到世界各地的东西。",
+      "但是，这也带来了一些问题，比如商品质量不一定可靠。",
+      "所以买东西以前，最好先看看别人的评价。"
+     ],
+     "distractors": []
+    },
+    {
+     "type": "word-order",
+     "prompt": "请把下面的句子排成一段通顺的话。",
+     "words": [
+      "小张从小就喜欢画画，可是父母希望他学习经济。",
+      "大学毕业以后，他进了一家银行工作。",
+      "工作了三年，他终于决定辞职，去学习画画。",
+      "虽然收入少了，但是他觉得每天都过得很快乐。"
+     ],
+     "distractors": []
     },
     {
      "type": "cloze-box",

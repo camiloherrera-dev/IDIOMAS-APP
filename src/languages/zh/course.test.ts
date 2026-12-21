@@ -58,14 +58,18 @@ describe('curso de chino', () => {
       expect(rs).toHaveLength(3);
       expect(ws).toHaveLength(2);
       rs.forEach((r) => {
-        expect(r.lesson.exercises.map((e) => e.type)).toEqual(['cloze-box', 'cloze-box']);
-        r.lesson.exercises.forEach((e) => {
-          const p = plugins.get('cloze-box')!;
-          expect(p.check(e, e.answers, {} as never).correct).toBe(true);
-          expect(p.check(e, [...(e.answers as number[])].reverse(), {} as never).correct).toBe(
-            (e.answers as number[]).length === 1,
-          );
-        });
+        const types = r.lesson.exercises.map((e) => e.type);
+        expect(types.filter((x) => x === 'cloze-box')).toHaveLength(2);
+        expect(types.filter((x) => x === 'word-order')).toHaveLength(lv === 5 ? 2 : 0);
+        r.lesson.exercises
+          .filter((e) => e.type === 'cloze-box')
+          .forEach((e) => {
+            const p = plugins.get('cloze-box')!;
+            expect(p.check(e, e.answers, {} as never).correct).toBe(true);
+            expect(p.check(e, [...(e.answers as number[])].reverse(), {} as never).correct).toBe(
+              (e.answers as number[]).length === 1,
+            );
+          });
       });
       ws.forEach((r) => {
         expect(r.lesson.exercises).toHaveLength(6);
@@ -78,11 +82,14 @@ describe('curso de chino', () => {
       expect(hasFormatSim(content, `HSK${lv}`)).toBe(true);
       expect(hasFormatSim(content, 'HSK3')).toBe(false);
       const plan = buildExam(content, `HSK${lv}`, zh, { mode: 'sim', rand: seeded(5) })!;
-      expect(plan.parts.map((p) => p.id)).toEqual(['escucha', 'lectura1', 'lectura2']);
+      expect(plan.parts.map((p) => p.id)).toEqual(
+        lv === 5 ? ['escucha', 'lectura1', 'orden', 'lectura2'] : ['escucha', 'lectura1', 'lectura2'],
+      );
       const count = (id: string) => Object.values(plan.questions).filter((q) => q.part === id).length;
       expect(count('escucha')).toBe(24);
       expect(count('lectura1')).toBe(6);
       expect(count('lectura2')).toBeGreaterThan(5);
+      expect(count('orden')).toBe(lv === 5 ? 4 : 0);
       expect(buildExam(content, `HSK${lv}`, zh, { mode: 'test' })).toBeNull();
     });
 

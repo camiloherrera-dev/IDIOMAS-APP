@@ -10,7 +10,16 @@ test('chino: HSK 5 se puede estudiar completo (vocabulario, gramática, lectura 
   page.on('console', (m) => m.type() === 'error' && !IGNORED_ERRORS.test(m.text()) && errors.push(m.text()));
 
   await onboard(page, 'Chino');
-  for (const id of ['zh-h5-u02-l1', 'zh-g-yidan-jiaru', 'zh-h5-r1', 'zh-h5-x1', 'zh-h5-xr1']) {
+  for (const id of [
+    'zh-h5-u02-l1',
+    'zh-g-yidan-jiaru',
+    'zh-h5-r1',
+    'zh-h5-x1',
+    'zh-h5-xr1',
+    'zh-h5-xr3',
+    'zh-h5-r12',
+    'zh-h5-e12',
+  ]) {
     await page.goto(`/leccion/${id}`);
     await shot(page, `hsk5-${id}`);
     await playLesson(page);
