@@ -137,8 +137,10 @@ async function validateLanguage(id: string) {
           if (new Set(d.options).size !== d.options.length) err(at, 'opciones duplicadas');
           // cloze-box: las respuestas son posiciones en la lista de opciones
           if (ex.type === 'cloze-box') {
-            for (const a of d.answers as number[]) if (!Number.isInteger(a) || a < 0 || a >= d.options.length) err(at, `la respuesta ${a} no existe en las opciones`);
-          } else if (!d.options.includes(d.answers[0])) err(at, `la respuesta "${String(d.answers[0])}" no está entre las opciones`);
+            for (const a of d.answers as number[])
+              if (!Number.isInteger(a) || a < 0 || a >= d.options.length) err(at, `la respuesta ${a} no existe en las opciones`);
+          } else if (!d.options.includes(d.answers[0]))
+            err(at, `la respuesta "${String(d.answers[0])}" no está entre las opciones`);
         }
         if (ex.type === 'match-pairs') {
           const pairs = d.pairs as [string, string][];
