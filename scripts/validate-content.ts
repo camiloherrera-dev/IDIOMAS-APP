@@ -106,7 +106,8 @@ async function validateLanguage(id: string) {
       for (const v of lesson.vocab) if (!terms.has(v)) err(where, `el término ${v} no existe en vocab/`);
       if (lesson.skill && !guides.has(lesson.skill)) err(where, `el punto débil "${lesson.skill}" no tiene guía`);
       if (lesson.kind === 'grammar') {
-        if (!lesson.intro) err(where, 'una lección de gramática necesita "intro" (su guía)');
+        // los repasos de gramática (varios puntos, sampleBySkill) no tienen una sola guía
+        if (!lesson.intro && !lesson.sampleBySkill) err(where, 'una lección de gramática necesita "intro" (su guía)');
         if (lesson.sentences.length < 4) err(where, 'una lección de gramática necesita al menos 4 frases');
       }
       if (lesson.kind === 'vocab' && lesson.drill && lesson.vocab.length < 4)
@@ -134,7 +135,10 @@ async function validateLanguage(id: string) {
         }
         if (Array.isArray(d.options) && Array.isArray(d.answers)) {
           if (new Set(d.options).size !== d.options.length) err(at, 'opciones duplicadas');
-          if (!d.options.includes(d.answers[0])) err(at, `la respuesta "${String(d.answers[0])}" no está entre las opciones`);
+          // cloze-box: las respuestas son posiciones en la lista de opciones
+          if (ex.type === 'cloze-box') {
+            for (const a of d.answers as number[]) if (!Number.isInteger(a) || a < 0 || a >= d.options.length) err(at, `la respuesta ${a} no existe en las opciones`);
+          } else if (!d.options.includes(d.answers[0])) err(at, `la respuesta "${String(d.answers[0])}" no está entre las opciones`);
         }
         if (ex.type === 'match-pairs') {
           const pairs = d.pairs as [string, string][];

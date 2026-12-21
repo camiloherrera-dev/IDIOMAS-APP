@@ -45,5 +45,5 @@ La duración va **antes** si la acción no ocurre: 我**三天没**睡好觉了.
 我去过两次北京。 | Wǒ qù guò liǎng cì Běijīng. | He estado dos veces en Pekín.
 我等了他二十分钟。 | Wǒ děng le tā èr shí fēnzhōng. | Lo esperé veinte minutos.
 她来过这儿三次。 | Tā lái guò zhèr sān cì. | Ha venido aquí tres veces.
-我每天睡八个小时。 | Wǒ měi tiān shuì bā gè xiǎoshí. | Duermo ocho horas al día.
+我每天学习两个小时。 | Wǒ měi tiān xuéxí liǎng gè xiǎoshí. | Estudio dos horas al día.
 ```
