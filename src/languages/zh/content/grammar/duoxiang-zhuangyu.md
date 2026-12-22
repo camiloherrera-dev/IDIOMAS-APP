@@ -26,10 +26,10 @@ order: 525
 没有老师的帮助，就没有我的进步。 | Sin la ayuda del profesor no habría progresado.
 没有水，就没有生命。 | Sin agua no hay vida.
 不努力，不会成功。 | Si no te esfuerzas, no tendrás éxito.
-不见不走，我等你。 | No me iré hasta verte; te espero.
+没有你的支持，就没有今天的我。 | Sin tu apoyo, no sería quien soy hoy.
 再忙，他也会给家里打电话。 | Por muy ocupado que esté, llama a su casa.
 再贵，我也要买。 | Por caro que sea, lo compraré.
 他努力工作，为的是让家人生活得更好。 | Trabaja duro para que su familia viva mejor.
 我学汉语，为的是去中国留学。 | Estudio chino para ir a estudiar a China.
-你再说一遍，我也不信。 | Aunque lo repitas, no te creo.
+你再怎么说，我也不信。 | Por más que digas, no te creo.
 ```

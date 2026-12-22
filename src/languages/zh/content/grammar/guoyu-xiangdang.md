@@ -26,8 +26,8 @@ order: 515
 今天格外冷，别出去了。 | Hoy hace especialmente frío; no salgas.
 下过雪以后，空气格外新鲜。 | Tras la nevada, el aire es especialmente fresco.
 这个问题极其重要。 | Este asunto es extremadamente importante.
-他的行为极其不好。 | Su comportamiento es pésimo.
-他的决定过于简单了。 | Su decisión fue demasiado simple.
+他的态度极其不好。 | Su actitud es pésima.
+他把问题想得过于简单了。 | Pensó el problema de forma demasiado simple.
 她唱歌唱得相当好听。 | Canta bastante bien.
 春天的公园里，花开得格外漂亮。 | En primavera, en el parque las flores están especialmente bonitas.
 ```

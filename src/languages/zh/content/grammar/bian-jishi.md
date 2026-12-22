@@ -8,7 +8,7 @@ order: 513
 | Adverbio | Idea | Ejemplo |
 | --- | --- | --- |
 | **便** | «entonces»; sigue de inmediato (escrito) | 他吃完饭，**便**出门了 |
-| **即将** | «a punto de» (formal) | 火车**即将**开了 |
+| **即将** | «a punto de» (formal) | 比赛**即将**开始 |
 | **急忙 / 连忙** | con prisa, reaccionando a algo | 他**连忙**说对不起 |
 | **立刻** | inmediatamente | 听到消息，他**立刻**出发 |
 | **渐渐** | poco a poco | 天**渐渐**黑了 |

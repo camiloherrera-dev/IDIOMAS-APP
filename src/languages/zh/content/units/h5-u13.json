@@ -23,12 +23,12 @@
    "drill": true,
    "sentences": [
     {
-     "text": "她 [背] 着 包， [表情] 很 难过， 在 [病房] 里 看 [病情]。",
-     "tr": "Lleva la mochila a la espalda, tiene gesto triste y en la habitación del hospital revisa el estado del enfermo."
+     "text": "她 [背] 着 包， [表情] 很 难过。 医生 在 [病房] 里 了解 他 的 [病情]。",
+     "tr": "Lleva la mochila a la espalda y tiene gesto triste. El médico se informa del estado del enfermo en la habitación del hospital."
     },
     {
-     "text": "他 的 [大脑] 很 累， [低头] 去 [挂号]， 怕 [过敏]。",
-     "tr": "Tiene el cerebro agotado, baja la cabeza y va a sacar turno; teme una alergia."
+     "text": "他 的 [大脑] 很 累。 他 [低头] 去 [挂号]。 我 对 牛奶 [过敏]。",
+     "tr": "Tiene el cerebro agotado. Baja la cabeza y va a sacar turno. Soy alérgico a la leche."
     }
    ]
   },
@@ -55,8 +55,8 @@
      "tr": "El sudor le caía y respiraba rápido; hay que aliviarlo, le duelen los músculos."
     },
     {
-     "text": "这 种 [疾病] 要 去 [急诊]， 不要 想 着 [减肥]， 听 到 了 [脚步] 声。",
-     "tr": "Esta enfermedad requiere urgencias; no pienses en adelgazar. Oyó pasos."
+     "text": "这 种 [疾病] 要 去 [急诊]。 他 不 想 [减肥]。 我 听 到 了 [脚步] 声。",
+     "tr": "Esta enfermedad requiere urgencias. No quiere adelgazar. Oí pasos."
     }
    ]
   },
@@ -83,8 +83,8 @@
      "tr": "No tiene energía, las lágrimas caen, su cara está pálida: es gripe."
     },
     {
-     "text": "我 去 [门诊]， 医生 看 着 我 的 [目光]， [抢救] 了 病人。",
-     "tr": "Voy a consulta externa; el médico me mira y reanima al paciente."
+     "text": "我 去 [门诊] 看病。 他 的 [目光] 很 亲切。 医生 [抢救] 了 病人。",
+     "tr": "Voy a consulta externa. Su mirada es cálida. El médico reanimó al paciente."
     },
     {
      "text": "[泪水] 从 她 脸 上 流 下来。",
@@ -111,8 +111,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "他 [去世] 了， [人体] 很 复杂， 他 [伤] 了 手， [烧] 得 厉害， [身材] 很 高。",
-     "tr": "Falleció; el cuerpo humano es complejo; se hirió la mano, tiene fiebre alta y es alto."
+     "text": "他 爷爷 去年 [去世] 了。 [人体] 很 复杂。 他 [伤] 了 手。 他 [烧] 得 厉害， [身材] 很 高。",
+     "tr": "Su abuelo falleció el año pasado. El cuerpo humano es complejo. Se lastimó la mano. Tiene mucha fiebre y es alto."
     },
     {
      "text": "他 [失眠]， 要 做 [手术]， [手指] 也 疼。",
@@ -206,7 +206,7 @@
       },
       {
        "s": "M",
-       "text": "知道了，我连忙把东西收拾好了。"
+       "text": "知道了，我马上把东西收拾好。"
       }
      ],
      "question": "男的接下来要做什么？",
@@ -268,7 +268,7 @@
       },
       {
        "s": "M",
-       "text": "我把它放在口袋里，后来才发现已经被我弟弟给弄坏了。"
+       "text": "我把它放在桌子上，后来才发现被我弟弟给弄坏了。"
       }
      ],
      "question": "手机是怎么坏的？",
