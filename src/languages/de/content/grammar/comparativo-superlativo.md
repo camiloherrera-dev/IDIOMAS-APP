@@ -73,7 +73,7 @@ El superlativo con artículo se declina como cualquier adjetivo (ver la guía de
 | lang | l**ä**nger | am l**ä**ngsten |
 | kurz | k**ü**rzer | am k**ü**rzesten |
 | stark | st**ä**rker | am st**ä**rksten |
-| oft | **ö**fter | am **ö**ftesten |
+| oft | **ö**fter | am häufigsten (am öftesten casi no se usa) |
 
 **2. -esten:** si el adjetivo termina en **-t, -d, -s, -ß, -z, -sch**, el superlativo añade una **e** para poder pronunciarlo: alt → am ält**e**sten, heiß → am heiß**e**sten, kurz → am kürz**e**sten. (Excepción: groß → am größten.)
 

@@ -27,11 +27,11 @@
      "tr": "Me gusta viajar en tren."
     },
     {
-     "text": "Der Zug steht am [Bahnsteig] zwei.",
-     "tr": "El tren está en el andén dos."
+     "text": "Der Zug steht schon am [Bahnsteig].",
+     "tr": "El tren ya está en el andén."
     },
     {
-     "text": "Der Zug nach Berlin fährt auf [Gleis] drei.",
+     "text": "Der Zug nach Berlin fährt von [Gleis] drei.",
      "tr": "El tren a Berlín sale por la vía tres."
     },
     {
@@ -651,9 +651,9 @@
      ],
      "question": "Wo fährt der Zug nach Hamburg ab?",
      "options": [
-      "auf Gleis fünf",
-      "auf Gleis drei",
-      "auf Gleis zwei"
+      "von Gleis fünf",
+      "von Gleis drei",
+      "von Gleis zwei"
      ],
      "answer": 0,
      "tr": "Aviso de cambio de vía en la estación."

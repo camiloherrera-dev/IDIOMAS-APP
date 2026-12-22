@@ -5918,6 +5918,26 @@
   "notes": "Falso amigo: bekommen NO significa 'convertirse' (eso es werden). Prefijo be-: participio sin ge-."
  },
  {
+  "id": "de-w-zahlen",
+  "term": "zahlen",
+  "meaning": {
+   "es": "pagar"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Ich zahle zwanzig Euro.",
+    "translation": "Pago veinte euros."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "present3": "er zahlt",
+   "perfekt": "hat gezahlt"
+  }
+ },
+ {
   "id": "de-w-geschaeft",
   "term": "das Geschäft",
   "meaning": {
@@ -9180,7 +9200,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Der Zug nach Berlin fährt auf Gleis drei.",
+    "text": "Der Zug nach Berlin fährt von Gleis drei.",
     "translation": "El tren a Berlín sale por la vía tres."
    }
   ],
@@ -11510,6 +11530,26 @@
   }
  },
  {
+  "id": "de-w-beispiel",
+  "term": "das Beispiel",
+  "meaning": {
+   "es": "el ejemplo"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ich esse gern Obst, zum Beispiel Bananen.",
+    "translation": "Me gusta comer fruta, por ejemplo bananos."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "n",
+   "plural": "die Beispiele"
+  }
+ },
+ {
   "id": "de-w-pruefung",
   "term": "die Prüfung",
   "meaning": {
@@ -11819,6 +11859,26 @@
    "separable": true,
    "present3": "er macht mit",
    "perfekt": "hat mitgemacht"
+  }
+ },
+ {
+  "id": "de-w-woerterbuch",
+  "term": "das Wörterbuch",
+  "meaning": {
+   "es": "el diccionario"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ich suche das Wort im Wörterbuch.",
+    "translation": "Busco la palabra en el diccionario."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "n",
+   "plural": "die Wörterbücher"
   }
  },
  {
