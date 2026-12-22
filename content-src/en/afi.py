@@ -66,6 +66,8 @@ def to_ipa(phones):
     # CMU a veces marca dos acentos principales (engineer, thirteen): manda el último, los otros pasan a secundarios
     primaries = [i for i, (_, st) in enumerate(segs) if st == '1']
     for i in primaries[:-1]: segs[i] = (segs[i][0], '2')
+    # CMU marca como secundaria la -i final de company, library, thirty: no es una sílaba acentuada
+    if segs and segs[-1] == ('i', '2') and primaries and primaries[-1] != len(segs) - 1: segs[-1] = ('i', '0')
     n_vowels = sum(1 for _, s in segs if s is not None)
     out = []
     for i, (sym, stress) in enumerate(segs):
@@ -95,14 +97,53 @@ def ipa_of(word):
     return out
 
 
-def ipa_of_term(words):
-    """AFI de un término de una o varias palabras → (afi o None, palabras que faltan, homógrafos)"""
+VOWEL_RE = '[aeiouɑæʌɔɛɪʊəɜ]+'
+
+
+def stress_at(ipa, marks):
+    """sílaba (desde 0) de la primera marca de `marks` en un AFI sin espacios; sin marca → 99"""
+    m = re.search('[' + marks + ']', ipa)
+    return len(re.findall(VOWEL_RE, ipa[:m.start()])) if m else 99
+
+
+# pares sustantivo/verbo que solo cambian de acento (el CMUdict trae las dos variantes); solo estas, porque en
+# otras palabras («emergency», «museum») las variantes del diccionario cambian también las vocales
+STRESS_PAIRS = {'refund', 'discount', 'upgrade', 'essay', 'update', 'insult', 'survey', 'import', 'export',
+                'increase', 'decrease', 'progress', 'project', 'contest', 'protest', 'permit', 'rebel', 'conflict',
+                'contrast', 'transfer', 'transport', 'convict', 'suspect', 'recall', 'recap', 'overview'}
+
+
+def by_pos(word, found, pos):
+    """de varias pronunciaciones, la del sustantivo/adjetivo (acento antes: refund, discount) o la del verbo
+    (acento después: refund, upgrade) según la clase de la ficha. Sin `pos` o fuera de STRESS_PAIRS, la primera."""
+    if len(found) < 2 or word.lower() not in STRESS_PAIRS or pos not in ('sustantivo', 'verbo', 'adjetivo'): return found[0]
+    skeleton = lambda x: re.sub(VOWEL_RE, 'V', re.sub('[ˈˌ]', '', x))
+    same = [f for f in found if skeleton(f) == skeleton(found[0])]
+    if pos == 'verbo': return max(same, key=lambda f: (stress_at(f, 'ˈ'), -same.index(f)))
+    return min(same, key=lambda f: (stress_at(f, 'ˈ'), stress_at(f, 'ˈˌ'), same.index(f)))
+
+
+def ipa_hyphen(w):
+    """palabra con guion (middle-aged): el CMUdict a veces la trae como un nombre propio con otros sonidos; se
+    arma con las pronunciaciones de sus partes, la primera con el acento principal y las demás con secundario"""
+    pieces = [ipa_of(p) for p in w.split('-') if p]
+    if len(pieces) < 2 or not all(pieces): return None
+    return ' '.join(f[0] if n == 0 else f[0].replace('ˈ', 'ˌ') for n, f in enumerate(pieces))
+
+
+def ipa_of_term(words, pos=None):
+    """AFI de un término de una o varias palabras → (afi o None, palabras que faltan, homógrafos).
+    `pos` (sustantivo, verbo, adjetivo) elige entre variantes que solo cambian de acento"""
     parts, missing, homographs = [], [], []
     for w in words:
         found = ipa_of(w)
+        if '-' in w and found and ipa_hyphen(w):
+            # solo si la entrada con guion suena a otra cosa que sus partes (middle-aged con «ɡ»): las demás (full-time) valen
+            skel = lambda x: re.sub(VOWEL_RE, 'V', re.sub('[ˈˌ ]', '', x))
+            if all(skel(f) != skel(ipa_hyphen(w)) for f in found): found = [ipa_hyphen(w)]
         if not found: missing.append(w); continue
         if w.lower() in HOMOGRAPHS and len(found) > 1: homographs.append(w)
-        parts.append(found[0])
+        parts.append(by_pos(w, found, pos) if len(words) == 1 else found[0])
     return (' '.join(parts) if not missing else None), missing, homographs
 
 

@@ -134,6 +134,33 @@ describe('pruebas de nivel de inglés', () => {
         for (const item of exercises(buildExam(content, level, en, { mode: 'sim', rand: seeded(50 + k) })!)) checkItem(item);
   }, 60_000);
 
+  it('la prueba rota dictados y diálogos entre intentos y no pregunta expresiones con comodín', () => {
+    const audio = (a: number) =>
+      exercises(buildExam(content, 'B1', en, { attempt: a, rand: seeded(3) })!)
+        .map((i) => i.data as { type: string; audioText?: string; prompt?: string; answers?: string[] })
+        .filter((d) => d.type === 'gap-write' && d.audioText)
+        .map((d) => d.audioText);
+    const first = audio(0);
+    expect(first.length).toBeGreaterThan(0);
+    expect(audio(1).some((t) => first.includes(t))).toBe(false);
+    for (const level of levels())
+      for (let a = 0; a < 3; a++)
+        for (const i of exercises(buildExam(content, level, en, { attempt: a, rand: seeded(a + 1) })!)) {
+          const d = i.data as { type: string; answers?: string[]; direction?: string };
+          if (d.type === 'translate-write' && d.direction === 'to-target')
+            expect(d.answers!.join('|'), `${level}: ${i.key}`).not.toMatch(/\b(someone|something|one's)\b/);
+        }
+  });
+
+  it('los bloques de la ubicación no repiten ítems en el mismo nivel', () => {
+    for (const level of placementLevels(content)) {
+      const keys = (b: number) =>
+        exercises(buildPlacementBlock(content, level, en, b, seeded(b))!).map((i) => JSON.stringify(i.data).slice(0, 120));
+      const [b1, b2] = [keys(1), keys(2)];
+      expect(b1.filter((k) => b2.includes(k)).length, level).toBeLessThan(b1.length / 2);
+    }
+  });
+
   it('la ubicación sube, baja y estima el nivel', () => {
     const lv = placementLevels(content);
     expect(lv).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);

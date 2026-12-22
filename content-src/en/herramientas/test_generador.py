@@ -17,6 +17,31 @@ def run(*args, cwd=None):
     return subprocess.run([sys.executable, *args], capture_output=True, text=True, cwd=cwd)
 
 
+# línea `c:` de las guías: sin « | » se parte por espacios como siempre; con « | » admite opciones de varias palabras
+sys.path.insert(0, EN)
+from lemas import split_choices, cloze_gaps
+for spec, want in [(' work works go goes', ['work', 'works', 'go', 'goes']),
+                   (' should have could have', ['should', 'have', 'could', 'have']),
+                   (' should have | could have | might have ', ['should have', 'could have', 'might have']),
+                   (' in spite of | although | because of', ['in spite of', 'although', 'because of']),
+                   (' a|b c', ['a|b', 'c']), (" don't | do ", ["don't", 'do'])]:
+    if split_choices(spec) != want: fail(f'c: {spec!r} → {split_choices(spec)!r}, se esperaba {want!r}')
+# aviso de huecos: una guía con `c:` corta no da huecos; con más opciones sí
+sents = [({'text': f'I [{w}] it.', 'tr': ''}, f'I {w} it.') for w in ('use', 'used')]
+if cloze_gaps(sents, ['use', 'used'])[0] != 0: fail('cloze_gaps: dos opciones no pueden dar hueco')
+if cloze_gaps(sents, ['use', 'used', 'uses', 'using'])[0] != 2: fail('cloze_gaps: con 4 opciones las dos frases dan hueco')
+
+# AFI automático (solo con el CMUdict): acento de sustantivo/verbo, -i final, palabras con guion
+import afi
+if afi.available():
+    for words_, pos, want in [(['refund'], 'sustantivo', 'ˈriˌfʌnd'), (['refund'], 'verbo', 'rɪˈfʌnd'), (['discount'], 'sustantivo', 'ˈdɪskaʊnt'),
+                              (['essay'], 'sustantivo', 'ˈɛˌseɪ'), (['company'], 'sustantivo', 'ˈkʌmpəni'), (['library'], 'sustantivo', 'ˈlaɪbrɛri'),
+                              (['middle-aged'], 'adjetivo', 'ˈmɪdəl eɪdʒd'), (['full-time'], 'adjetivo', 'ˈfʊlˌtaɪm'),
+                              (['emergency'], 'sustantivo', 'ɪˈmɜrdʒənsi'), (['museum'], 'sustantivo', 'mjuˈziəm'), (['refund'], None, 'rɪˈfʌnd')]:
+        got = afi.ipa_of_term(words_, pos)[0]
+        if got != want: fail(f'AFI de {words_[0]} ({pos}): {got!r}, se esperaba {want!r}')
+else: print('(sin referencia/cmudict.dict: no se prueba el AFI)')
+
 r = run(os.path.join(EN, 'test_lemas.py'))
 print(r.stdout.strip())
 if r.returncode: fail('test_lemas.py falla')
@@ -56,6 +81,7 @@ try:
         if got != want: fail(f'ficha: se esperaba {want!r} y salió {got!r}')
     unit = json.load(open(os.path.join(out, 'units', 'a1-u01.json'), encoding='utf-8'))
     kinds = [l['kind'] for l in unit['lessons']]
+    if any(l['title'].startswith('Lectura: Lectura:') for l in unit['lessons']): fail('título de lectura duplicado')
     if sorted(set(kinds)) != ['grammar', 'listening', 'reading', 'vocab']: fail(f'tipos de lección: {kinds}')
     # una segunda pasada no cambia ningún id (nunca se calculan por posición)
     before = open(os.path.join(tmp, 'content-src', 'en', 'curso', 'a1.txt'), encoding='utf-8').read()

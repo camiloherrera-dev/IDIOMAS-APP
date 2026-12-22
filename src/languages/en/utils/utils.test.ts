@@ -35,6 +35,31 @@ describe('respuestas en inglés', () => {
     expect(normalizeEnglish('she d like it')).toBe('she d like it');
   });
 
+  it('la «l» doble: solo se quita en los verbos británicos (travelled), no en recalled, controlled…', () => {
+    expect(normalizeEnglish('recalled enrolled fulfilled installed compelled rebelled')).toBe(
+      'recalled enrolled fulfilled installed compelled rebelled',
+    );
+    expect(normalizeEnglish('controlled patrolled refilled')).toBe('controlled patrolled refilled');
+    expect(normalizeEnglish('travelled cancelled labelling')).toBe('traveled canceled labeling');
+    expect(check('She recalled it', 'She recalled it').correct).toBe(true);
+    expect(normalizeEnglish('recaled')).not.toBe(normalizeEnglish('recalled'));
+  });
+
+  it('centred y centring se aceptan como centered y centering', () => {
+    expect(normalizeEnglish('centred metred theatres')).toBe('centered metered theaters');
+    expect(normalizeEnglish('centring')).toBe('centering');
+    expect(check('a centred text', 'a centered text').correct).toBe(true);
+    expect(normalizeEnglish('centre metre')).toBe('center meter');
+  });
+
+  it('«a.m.» y «p.m.» no se expanden como contracciones', () => {
+    expect(normalizeEnglish('at 7 a m')).toBe('at 7 am');
+    expect(normalizeEnglish('at 7 p m')).toBe('at 7 pm');
+    expect(check('at 7 a.m.', 'at 7 am').correct).toBe(true);
+    expect(normalizeEnglish('re read it')).toBe('re read it');
+    expect(normalizeEnglish('i m sure they re here and we ll go')).toBe('i am sure they are here and we will go');
+  });
+
   it('una palabra distinta sigue siendo un error', () => {
     expect(check('I am tired', 'I am hungry').correct).toBe(false);
   });

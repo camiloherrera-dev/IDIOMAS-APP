@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CORE_PLUGINS } from '@/core/exercises';
 import type { Lesson } from '@/core/schema';
 import type { LanguagePack, Term } from '@/core/types';
-import { buildPracticeSession, isUnlocked, onePerSkill, shuffleChoices, type LessonRef } from './index';
+import { buildPracticeSession, sentenceExercise, isUnlocked, onePerSkill, shuffleChoices, type LessonRef } from './index';
 import { seeded } from './random';
 
 const lang = {
@@ -87,5 +87,42 @@ describe('lecciones opcionales', () => {
     const done = new Set<string>();
     expect(all.map((r) => isUnlocked(r, all, done))).toEqual([true, true, true, true, false]);
     expect(isUnlocked(all[4], all, new Set(['h2-l1']))).toBe(true);
+  });
+});
+
+describe('mayúsculas de las opciones de un hueco en inglés', () => {
+  const en = { ...lang, id: 'en', script: 'latin' } as unknown as LanguagePack;
+  const ctx = (fillers: string[], seed: number) => ({ lang: en, others: [], fillers, showReading: false, rand: seeded(seed) });
+  it('«Have» y «have» no salen como dos opciones; la opción conserva la mayúscula del hueco', () => {
+    const s = { text: 'He [has] called me.', tr: 'Él me ha llamado.' };
+    for (let seed = 0; seed < 30; seed++) {
+      const d = sentenceExercise('cloze', s, ctx(['has', "hasn't", 'Have', 'have', 'had', 'Are', 'are'], seed)) as unknown as {
+        options: string[];
+      };
+      const lower = d.options.map((o) => o.toLowerCase());
+      expect(new Set(lower).size, d.options.join(' | ')).toBe(d.options.length);
+      expect(
+        d.options.filter((o) => o !== o.toLowerCase()),
+        d.options.join(' | '),
+      ).toEqual([]);
+    }
+  });
+  it('en un hueco que abre la frase todas las opciones llevan mayúscula inicial y sin duplicados', () => {
+    const s = { text: '[Have] you eaten?', tr: '¿Has comido?' };
+    for (let seed = 0; seed < 30; seed++) {
+      const d = sentenceExercise('cloze', s, ctx(['Have', 'have', 'has', 'Has', 'had', 'are'], seed)) as unknown as {
+        options: string[];
+      };
+      expect(
+        d.options.every((o) => o === o.charAt(0).toUpperCase() + o.slice(1)),
+        d.options.join(' | '),
+      ).toBe(true);
+      expect(new Set(d.options.map((o) => o.toLowerCase())).size).toBe(d.options.length);
+    }
+  });
+  it('un nombre propio conserva su mayúscula', () => {
+    const s = { text: 'We meet on [Monday] morning.', tr: 'Quedamos el lunes por la mañana.' };
+    const d = sentenceExercise('cloze', s, ctx(['Monday', 'Tuesday', 'Friday', 'Sunday'], 1)) as unknown as { options: string[] };
+    expect(d.options.every((o) => o[0] === o[0].toUpperCase())).toBe(true);
   });
 });

@@ -349,8 +349,10 @@ function dictation(text: string, plays: number): ExerciseData {
 
 const withPlays = (d: ExerciseData, plays: number): ExerciseData => ({ ...d, maxPlays: plays });
 
-// palabras con tarjeta que vale la pena preguntar: no las expresiones largas
-const askable = (t: Term) => t.term.split(/\s+/).length <= 3 && t.term.length >= 3;
+// palabras con tarjeta que vale la pena preguntar: no las expresiones largas ni las que llevan comodín
+// («let someone know», «lose one's temper»: la respuesta exigida sería literalmente «someone»)
+const askable = (t: Term) =>
+  t.term.split(/\s+/).length <= 3 && t.term.length >= 3 && !/\b(someone|something|somebody|one's|oneself)\b/i.test(t.term);
 
 // ---------------------------------------------------------------- prueba de nivel
 
@@ -386,8 +388,11 @@ export function buildExam(
     }
     return out;
   };
-  const dictations = (n: number) => pick(course.dictations, n, rand).map((t) => ({ data: dictation(t, 2) }));
-  const dialogues = (n: number) => pick(course.dialogues, n, rand).map((d) => ({ data: withPlays(d, plays) }));
+  // dictados y diálogos también rotan por intento en la prueba (antes salían al azar y podían repetirse)
+  const takeFrom = <T>(list: readonly T[], task: string, n: number) =>
+    mode === 'test' ? rotate(list, `${level}-${task}`, attempt, n) : pick(list, n, rand);
+  const dictations = (n: number) => takeFrom(course.dictations, 'dictado', n).map((t) => ({ data: dictation(t, 2) }));
+  const dialogues = (n: number) => takeFrom(course.dialogues, 'dialogo', n).map((d) => ({ data: withPlays(d, plays) }));
 
   if (mode === 'sim') return buildSim(level, bank, course, { take, takeTexts, dictations, dialogues, sentenceEx }, rand);
 
@@ -620,13 +625,16 @@ export function buildPlacementBlock(
   if (!bank) return null;
   const course = courseOf(content, level, lang, rand);
   const of = (...tasks: string[]) => bank.items.filter((i) => tasks.includes(i.task));
-  const text = pick(bank.texts, 1, rand)[0];
+  // cada bloque toma otro tramo del banco: si el alumno se queda en el mismo nivel no ve dos veces lo mismo
+  const turn = Math.max(0, block - 1);
+  const take = <T>(list: readonly T[], task: string, n: number) => rotate(list, `placement-${level}-${task}`, turn, n);
+  const text = take(bank.texts, 'lectura', 1)[0];
   const exercises = [
-    ...pick(of('vocabulario', 'traduccion'), 3, rand).map(fromItem),
-    ...pick(of('gramatica'), 4, rand).map(fromItem),
-    ...pick(of('hueco'), 2, rand).map(fromItem),
+    ...take(of('vocabulario', 'traduccion'), 'vocab', 3).map(fromItem),
+    ...take(of('gramatica'), 'gram', 4).map(fromItem),
+    ...take(of('hueco'), 'hueco', 2).map(fromItem),
     ...(text ? textExercises(text, 2) : []),
-    ...pick(course.dialogues, 1, rand).map((d) => ({ data: withPlays(d, 2) })),
+    ...take(course.dialogues, 'dialogo', 1).map((d) => ({ data: withPlays(d, 2) })),
   ];
   return assemble(
     level,

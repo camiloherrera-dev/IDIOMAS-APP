@@ -52,7 +52,7 @@ import json, re, sys, os, glob, collections, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from lemas import Lexicon, words, term_forms, term_pieces, matches_unit, bare_term, IRREGULAR
+from lemas import split_choices, cloze_gaps, Lexicon, words, term_forms, term_pieces, matches_unit, bare_term, IRREGULAR
 import afi
 
 OUT = os.path.join(HERE, '..', '..', 'src', 'languages', 'en', 'content')
@@ -174,7 +174,7 @@ if not NO_IPA and not afi.available():
 elif not NO_IPA:
     for t in terms:
         if t['extra'].get('ipa'): continue
-        ipa, missing, homographs = afi.ipa_of_term(words(re.split(r'\s*/\s*', bare_term(t['term']))[0]))
+        ipa, missing, homographs = afi.ipa_of_term(words(re.split(r'\s*/\s*', bare_term(t['term']))[0]), t['pos'])
         if missing: warnings.append(f"{t['_where']}: «{t['term']}» no está en el CMUdict ({' '.join(missing)}): escribe ipa:")
         elif homographs: warnings.append(f"{t['_where']}: «{t['term']}» se pronuncia distinto según el sentido: escribe ipa:")
         else: t['extra']['ipa'] = ipa; auto_ipa.append(f"{t['term']} /{ipa}/")
@@ -293,6 +293,10 @@ def anchor(b, where):
     return at
 
 
+GAPS_MIN = 4
+info_notes = []     # informativas (líneas «i» de --report): nunca son error ni cuentan como aviso, ni con --strict
+
+
 grammar, listening, readings = collections.defaultdict(list), collections.defaultdict(list), collections.defaultdict(list)
 guides_out = {}
 for lv in LEVELS:
@@ -302,10 +306,11 @@ for lv in LEVELS:
         keep = len(b['head']) > 1 and b['head'][1] == 'keep'      # la guía ya existe en content/grammar
         title = b['head'][1] if len(b['head']) > 1 else gid
         summary = b['head'][2] if len(b['head']) > 2 else ''
+        if len(b['head']) > 3: info_notes.append(f"{where}: el encabezado tiene {len(b['head'])} campos y solo se usan «id | título | resumen | @anclaje»: se ignora «{b['head'][3]}»")
         body, sents, choices, lesson_title, order = [], [], [], None, None
         for line in b['lines']:
             if line.startswith('>'): body.append(line[2:] if line[1:2] == ' ' else line[1:])
-            elif line.startswith('c:'): choices += line[2:].split()
+            elif line.startswith('c:'): choices += split_choices(line[2:])
             elif line.startswith('t:'): lesson_title = line[2:].strip()
             elif line.startswith('o:'): order = int(line[2:])
             elif line.strip() and not line.startswith('#'):
@@ -315,6 +320,9 @@ for lv in LEVELS:
                 lx.check(plain, lv, where, warnings, cognates_used)
                 sents.append(({'text': text, 'tr': es}, plain))
         if len(sents) < 4: errors.append(f'{where}: una lección de gramática necesita al menos 4 frases')
+        gaps, total = cloze_gaps(sents, choices)
+        if sents and gaps < min(GAPS_MIN, total):
+            info_notes.append(f'{where}: solo {gaps} de {total} frases dan un hueco de «Completa la frase» (hacen falta 2 distractores por hueco; amplía `c:`)')
         if not keep:
             if not summary or not body: errors.append(f'{where}: falta el resumen o la explicación')
             md = f'---\ntitle: {title}\nsummary: {summary}\nlevel: {lv}\norder: {order or (LEVELS.index(lv) + 1) * 100 + gi + 10}\n---\n\n'
@@ -398,7 +406,7 @@ for lv in LEVELS:
             exs.append(ex)
         if write: exs.append(write)
         orders = [lx.order[w.lower()] for w in words(text) if w.lower() in lx.order]
-        readings[lv].append({'id': f'en-{lv.lower()}-r-{slug(title)}', 'title': f'Lectura: {title}', 'exercises': exs, 'orders': orders,
+        readings[lv].append({'id': f'en-{lv.lower()}-r-{slug(title)}', 'title': title if re.match(r'lectura\s*:', title, re.I) else f'Lectura: {title}', 'exercises': exs, 'orders': orders,
                              'at': anchor(b, where), 'n': len(set(words(text.lower())))})
         stats[f'lecturas {lv}'] += 1
 
@@ -553,6 +561,7 @@ if COVERAGE:
         print(f'  {len(missing)} palabras de la {name} que el curso no reconoce: referencia/faltan-{name.lower()}.txt (en orden de frecuencia)')
 if REPORT:
     for w in warnings: print('!', w)
+    for w in info_notes: print('i', w)
     if cognates_used: print('cognados aceptados sin tarjeta:', ' '.join(sorted(cognates_used)))
     if auto_ipa: print('AFI tomado del CMUdict (revísalo):', ', '.join(auto_ipa))
 else: print(f'{len(warnings)} avisos (usa --report para verlos)')

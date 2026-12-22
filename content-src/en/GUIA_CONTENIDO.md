@@ -158,6 +158,19 @@ es incontable: tarjeta). La lista sale en el informe (`cognados aceptados sin ta
 - Las líneas `>` son la explicación (markdown, en español, con ejemplos en inglés). **Escrita con tus
   palabras**: el Core Inventory dice qué va en cada nivel, no se copia nada de él ni de ningún libro.
 - Entre 6 y 8 frases con la forma que se practica entre corchetes; `c:` son las opciones del hueco.
+- `c:` sin ` | ` se parte por espacios: una palabra por opción (`c: work works go goes`). Para opciones de **varias
+  palabras** sepáralas con ` | ` (con un espacio a cada lado): `c: should have | could have | might have`. Si la
+  línea lleva ` | `, solo cuenta ese separador y los espacios dentro de cada opción se conservan. Ojo: los huecos
+  son de una palabra y los distractores salen de `c:` más todas las palabras entre corchetes de la guía; una
+  opción de varias palabras solo sirve si los huecos que la usan también son de varias palabras. Para huecos de
+  una palabra deja `c:` con palabras sueltas.
+- El generador cuenta cuántas frases de cada guía pueden dar un hueco de «Completa la frase» (hacen falta al
+  menos 2 distractores: `c:` más las demás palabras entre corchetes). Si una guía da menos de 4 (o menos de las
+  que tiene), `build.py --report` lo cuenta en una línea que empieza por `i` (informativa, no es error ni aviso):
+  amplía `c:` con 2 a 4 alternativas del mismo grupo (formas del mismo verbo, otras preposiciones…).
+- `pl: children` (plural irregular, se muestra en la ficha) y `formas:` (solo para que el comprobador acepte la
+  forma) son distintos: el plural que se debe ver en la ficha va en `pl:`.
+- El título de una lectura sale como «Lectura: <título>»; si el encabezado ya empieza por «Lectura:» no se repite.
 - Explica lo que le cuesta a un hispanohablante: sujeto obligatorio (*It is raining*), adjetivo antes del
   sustantivo, adjetivos sin plural, *-s* de tercera persona, *make/do*, *say/tell*, preposiciones
   (*depend on, married to, good at*), *the* en generalizaciones (*Life is hard*, no *The life*).

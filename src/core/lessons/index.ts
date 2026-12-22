@@ -252,6 +252,15 @@ function gapCase(tokens: ReturnType<typeof parseSentence>, i: number, ctx: Sente
   const word = tokens[i].word;
   const opens = i === 0 || /[.!?…:]["”»)]*$/.test(tokens[i - 1].text);
   if (opens && word !== word.toLowerCase()) return upperFirst;
+  if (lang.id === 'en' && word === word.toLowerCase()) {
+    // «Have» (de una frase que abre con él) no puede ser opción junto a la respuesta «have»: si su forma en
+    // minúscula existe como opción, como respuesta o como tarjeta, se usa esa y las dos se juntan en una
+    const lower = new Set([word, ...ctx.fillers.filter((f) => f === f.toLowerCase())]);
+    return (w) =>
+      w !== 'I' && w !== w.toLowerCase() && (lower.has(w.toLowerCase()) || termByWord?.has(w.toLowerCase()))
+        ? w.toLowerCase()
+        : w;
+  }
   if (word !== word.toLowerCase() || lang.id === 'de' || lang.id === 'en') return (w) => w;
   return (w) =>
     termByWord?.has(w) || w === w.toUpperCase() ? (w.length === 1 ? w.toLowerCase() : w) : w.charAt(0).toLowerCase() + w.slice(1);

@@ -28,6 +28,31 @@ const NEGATIVES: Record<string, string> = {
   shan: 'shall',
 };
 const CLITICS: Record<string, string> = { m: 'am', re: 'are', ve: 'have', ll: 'will' };
+/** palabras que pueden llevar «'m», «'re», «'ve», «'ll» pegado; así «7 a.m.» («a m») o «re-read» no se expanden */
+const CLITIC_HOSTS = new Set([
+  'i',
+  'you',
+  'we',
+  'they',
+  'he',
+  'she',
+  'it',
+  'that',
+  'there',
+  'here',
+  'who',
+  'what',
+  'where',
+  'how',
+  'this',
+  'these',
+  'those',
+  'everyone',
+  'everybody',
+  'somebody',
+  'someone',
+  'nobody',
+]);
 
 /** raíces con -or (EE. UU.) / -our (Reino Unido) */
 const OUR = [
@@ -146,14 +171,24 @@ function toUs(word: string): string {
   }
   for (const root of RE_ENDING) {
     const uk = root.slice(0, -2) + 're';
-    if (word.startsWith(uk) && word.length - uk.length <= 1) return root + word.slice(uk.length);
+    if (word.startsWith(uk) && word.length - uk.length <= 1) {
+      const rest = word.slice(uk.length);
+      return root + (rest === 'd' ? 'ed' : rest); // centred → centered (no «centerd»)
+    }
+    if (word === uk.slice(0, -1) + 'ing') return root + 'ing'; // centring → centering
   }
   for (const stem of ISE) {
     if (word.startsWith(stem) && ISE_END.test(word.slice(stem.length))) return stem.slice(0, -1) + 'z' + word.slice(stem.length);
   }
   // travelled, cancelled, labelling: la l doble británica en verbos de dos sílabas o más
   const ll = /^(\w*[aeiou]\w*[aeiou])ll(ed|ing|er|ers)$/.exec(word);
-  if (ll && !/(fill|kill|spill|call|fall|sell|tell|roll|pull|well|full|instal|enroll|fulfill)$/.test(ll[1] + 'l'))
+  // se prueba la raíz con la «ll» ya puesta (recalled → recall): las que doblan también en EE. UU. se quedan como están
+  if (
+    ll &&
+    !/(fill|kill|spill|call|fall|sell|tell|roll|pull|well|full|install|enroll|fulfill|appall|compell|expell|propell|rebell|excell)$/.test(
+      ll[1] + 'll',
+    )
+  )
     return `${ll[1]}l${ll[2]}`;
   return word;
 }
@@ -167,7 +202,10 @@ export function normalizeEnglish(input: string): string {
     if (next === 't' && NEGATIVES[w]) {
       out.push(NEGATIVES[w], 'not');
       i++;
-    } else if (next && CLITICS[next] && w.length > 0) {
+    } else if ((w === 'a' || w === 'p') && next === 'm') {
+      out.push(w + 'm'); // «a.m.» / «p.m.» llegan como «a m» / «p m»
+      i++;
+    } else if (next && CLITICS[next] && CLITIC_HOSTS.has(w)) {
       out.push(toUs(w), CLITICS[next]);
       i++;
     } else if (w === 'cannot') out.push('can', 'not');

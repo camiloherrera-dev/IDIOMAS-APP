@@ -364,3 +364,25 @@ class Lexicon:
             elif before is not None and w not in self.names and form not in self.free and self.order.get(form, -1) > before:
                 warnings.append(f'{where}: «{w}» se enseña después de esta lección ({text[:50]})')
             if cognates_used is not None and form in self.cognates: cognates_used.add(w.lower())
+
+
+def cloze_gaps(sents, choices):
+    """cuántas frases de una guía pueden dar un hueco, como lo hace la app (src/core/lessons): los distractores de un
+    hueco son las opciones de `c:` más las palabras entre corchetes de la guía, sin la respuesta ni las palabras de la
+    frase, y hacen falta al menos 2. → (frases con hueco posible, frases)"""
+    def toks(text): return [(re.sub(r"^[^\w]+|[^\w]+$", '', t.replace('[', '').replace(']', '')).lower(), '[' in t) for t in text.split()]
+    pool = {c.lower() for c in choices}
+    for s, _ in sents: pool |= {w for w, f in toks(s['text']) if f and w}
+    ok = 0
+    for s, _ in sents:
+        tk = toks(s['text'])
+        here = {w for w, _ in tk}
+        if any(f and w and len(pool - here) >= 2 for w, f in tk): ok += 1
+    return ok, len(sents)
+
+
+def split_choices(spec):
+    """opciones de la línea `c:` de una guía. Sin « | » se parte por espacios (una palabra por opción);
+    con « | » (con espacios a los lados) cada trozo es una opción y puede tener varias palabras"""
+    if ' | ' in spec: return [o.strip() for o in spec.split(' | ') if o.strip()]
+    return spec.split()
