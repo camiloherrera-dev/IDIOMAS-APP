@@ -1,0 +1,700 @@
+{
+ "id": "fr-a1-ville",
+ "title": "La ciudad y las direcciones",
+ "description": "Pregunta por un lugar y entiende cómo llegar.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "fr-a1-ville-l1",
+   "unit": "fr-a1-ville",
+   "title": "Lugares de la ciudad",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "aller-a",
+   "vocab": [
+    "fr-w-rue",
+    "fr-w-place",
+    "fr-w-gare",
+    "fr-w-poste",
+    "fr-w-eglise",
+    "fr-w-cinema",
+    "fr-w-piscine",
+    "fr-w-bibliotheque"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "J'habite dans cette [rue].",
+     "tr": "Vivo en esta calle."
+    },
+    {
+     "text": "Il y a un café sur la [place].",
+     "tr": "Hay un café en la plaza."
+    },
+    {
+     "text": "La [gare] est loin ?",
+     "tr": "¿La estación está lejos?"
+    },
+    {
+     "text": "Je vais à la [poste].",
+     "tr": "Voy al correo."
+    },
+    {
+     "text": "[L'église] est sur la place.",
+     "tr": "La iglesia está en la plaza."
+    },
+    {
+     "text": "On va au [cinéma] ce soir ?",
+     "tr": "¿Vamos a cine esta noche?"
+    },
+    {
+     "text": "La [piscine] est à côté de l'école.",
+     "tr": "La piscina está al lado del colegio."
+    },
+    {
+     "text": "J'étudie à la [bibliothèque].",
+     "tr": "Estudio en la biblioteca."
+    },
+    {
+     "text": "La [gare] est [loin] [de] la [place] ?",
+     "tr": "¿La estación está lejos de la plaza?"
+    }
+   ],
+   "choices": [
+    "rue",
+    "place",
+    "gare",
+    "poste",
+    "L'église",
+    "cinéma",
+    "piscine",
+    "bibliothèque",
+    "loin",
+    "de",
+    "à",
+    "droite",
+    "gauche",
+    "tout",
+    "droit",
+    "Tournez",
+    "Traversez",
+    "coin",
+    "jusqu'à",
+    "feu",
+    "L'entrée",
+    "plan",
+    "pont",
+    "pied",
+    "centre-ville",
+    "perdu",
+    "demande",
+    "librairie",
+    "descends",
+    "montes",
+    "L'arrêt",
+    "changez",
+    "vélo",
+    "voiture"
+   ]
+  },
+  {
+   "id": "fr-g-aller-a",
+   "unit": "fr-a1-ville",
+   "title": "Aller y las contracciones",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "aller-a",
+   "skill": "aller-a",
+   "sentences": [
+    {
+     "text": "Je [vais] à la gare.",
+     "tr": "Voy a la estación."
+    },
+    {
+     "text": "Tu [vas] au cinéma ?",
+     "tr": "¿Vas al cine?"
+    },
+    {
+     "text": "Nous [allons] à la piscine.",
+     "tr": "Vamos a la piscina."
+    },
+    {
+     "text": "Ils vont [au] cinéma.",
+     "tr": "Ellos van al cine."
+    },
+    {
+     "text": "Elle va [à] [l'] église.",
+     "tr": "Ella va a la iglesia."
+    },
+    {
+     "text": "Je vais [chez] Paul.",
+     "tr": "Voy a la casa de Paul."
+    }
+   ],
+   "choices": [
+    "vais",
+    "vas",
+    "va",
+    "allons",
+    "allez",
+    "vont",
+    "au",
+    "à",
+    "la",
+    "l'",
+    "aux",
+    "chez"
+   ]
+  },
+  {
+   "id": "fr-a1-ville-l2",
+   "unit": "fr-a1-ville",
+   "title": "¿Cómo llego?",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "imperatif",
+   "vocab": [
+    "fr-w-a-droite",
+    "fr-w-a-gauche",
+    "fr-w-tout-droit",
+    "fr-w-tourner",
+    "fr-w-traverser",
+    "fr-w-coin",
+    "fr-w-jusqu-a",
+    "fr-w-feu"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Tournez [à] [droite].",
+     "tr": "Gire a la derecha."
+    },
+    {
+     "text": "La poste est [à] [gauche].",
+     "tr": "El correo está a la izquierda."
+    },
+    {
+     "text": "Allez [tout] [droit].",
+     "tr": "Siga derecho."
+    },
+    {
+     "text": "[Tournez] à gauche après l'église.",
+     "tr": "Gire a la izquierda después de la iglesia."
+    },
+    {
+     "text": "[Traversez] la place.",
+     "tr": "Cruce la plaza."
+    },
+    {
+     "text": "La pharmacie est au [coin] de la rue.",
+     "tr": "La farmacia está en la esquina de la calle."
+    },
+    {
+     "text": "Allez [jusqu'à] la gare.",
+     "tr": "Vaya hasta la estación."
+    },
+    {
+     "text": "Tournez à droite au [feu].",
+     "tr": "Gire a la derecha en el semáforo."
+    },
+    {
+     "text": "[L'entrée] est à [droite].",
+     "tr": "La entrada está a la derecha."
+    }
+   ],
+   "choices": [
+    "rue",
+    "place",
+    "gare",
+    "poste",
+    "L'église",
+    "cinéma",
+    "piscine",
+    "bibliothèque",
+    "loin",
+    "de",
+    "à",
+    "droite",
+    "gauche",
+    "tout",
+    "droit",
+    "Tournez",
+    "Traversez",
+    "coin",
+    "jusqu'à",
+    "feu",
+    "L'entrée",
+    "plan",
+    "pont",
+    "pied",
+    "centre-ville",
+    "perdu",
+    "demande",
+    "librairie",
+    "descends",
+    "montes",
+    "L'arrêt",
+    "changez",
+    "vélo",
+    "voiture"
+   ]
+  },
+  {
+   "id": "fr-g-imperatif",
+   "unit": "fr-a1-ville",
+   "title": "El imperativo",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "imperatif",
+   "skill": "imperatif",
+   "sentences": [
+    {
+     "text": "[Tournez] à gauche, madame.",
+     "tr": "Gire a la izquierda, señora."
+    },
+    {
+     "text": "[Traverse] la rue !",
+     "tr": "¡Cruza la calle!"
+    },
+    {
+     "text": "[Prenez] la rue à droite.",
+     "tr": "Tome la calle a la derecha."
+    },
+    {
+     "text": "[Va] tout droit !",
+     "tr": "¡Sigue derecho!"
+    },
+    {
+     "text": "[Continuez] jusqu'à la place.",
+     "tr": "Siga hasta la plaza."
+    },
+    {
+     "text": "[Prends] le métro !",
+     "tr": "¡Toma el metro!"
+    }
+   ],
+   "choices": [
+    "tourne",
+    "tournez",
+    "traverse",
+    "traversez",
+    "prends",
+    "prenez",
+    "va",
+    "allez",
+    "continuez"
+   ]
+  },
+  {
+   "id": "fr-a1-ville-l3",
+   "unit": "fr-a1-ville",
+   "title": "Perdido en la ciudad",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-plan",
+    "fr-w-pont",
+    "fr-w-a-pied",
+    "fr-w-centre-ville",
+    "fr-w-perdu",
+    "fr-w-demander",
+    "fr-w-loin-de",
+    "fr-w-librairie"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Vous avez un [plan] de la ville ?",
+     "tr": "¿Tiene un mapa de la ciudad?"
+    },
+    {
+     "text": "Traversez le [pont].",
+     "tr": "Cruce el puente."
+    },
+    {
+     "text": "Je vais au bureau [à] [pied].",
+     "tr": "Voy a la oficina a pie."
+    },
+    {
+     "text": "J'habite dans le [centre-ville].",
+     "tr": "Vivo en el centro."
+    },
+    {
+     "text": "Excusez-moi, je suis [perdu].",
+     "tr": "Disculpe, estoy perdido."
+    },
+    {
+     "text": "Je [demande] l'adresse.",
+     "tr": "Pregunto la dirección."
+    },
+    {
+     "text": "J'achète un livre à la [librairie].",
+     "tr": "Compro un libro en la librería."
+    },
+    {
+     "text": "Vous avez un [plan] du métro ?",
+     "tr": "¿Tiene un mapa del metro?"
+    }
+   ],
+   "choices": [
+    "rue",
+    "place",
+    "gare",
+    "poste",
+    "L'église",
+    "cinéma",
+    "piscine",
+    "bibliothèque",
+    "loin",
+    "de",
+    "à",
+    "droite",
+    "gauche",
+    "tout",
+    "droit",
+    "Tournez",
+    "Traversez",
+    "coin",
+    "jusqu'à",
+    "feu",
+    "L'entrée",
+    "plan",
+    "pont",
+    "pied",
+    "centre-ville",
+    "perdu",
+    "demande",
+    "librairie",
+    "descends",
+    "montes",
+    "L'arrêt",
+    "changez",
+    "vélo",
+    "voiture"
+   ]
+  },
+  {
+   "id": "fr-a1-ville-l4",
+   "unit": "fr-a1-ville",
+   "title": "En metro y en bus",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-descendre",
+    "fr-w-monter",
+    "fr-w-ticket",
+    "fr-w-arret",
+    "fr-w-carte",
+    "fr-w-changer",
+    "fr-w-velo",
+    "fr-w-voiture"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je [descends] à la gare.",
+     "tr": "Me bajo en la estación."
+    },
+    {
+     "text": "Tu [montes] dans le bus.",
+     "tr": "Te subes al bus."
+    },
+    {
+     "text": "[L'arrêt] de bus est en face.",
+     "tr": "La parada del bus está enfrente."
+    },
+    {
+     "text": "Vous [changez] à la station Montmartre.",
+     "tr": "Usted hace trasbordo en la estación Montmartre."
+    },
+    {
+     "text": "Je vais au travail à [vélo].",
+     "tr": "Voy al trabajo en bicicleta."
+    },
+    {
+     "text": "Je n'ai pas de [voiture].",
+     "tr": "No tengo carro."
+    }
+   ],
+   "choices": [
+    "rue",
+    "place",
+    "gare",
+    "poste",
+    "L'église",
+    "cinéma",
+    "piscine",
+    "bibliothèque",
+    "loin",
+    "de",
+    "à",
+    "droite",
+    "gauche",
+    "tout",
+    "droit",
+    "Tournez",
+    "Traversez",
+    "coin",
+    "jusqu'à",
+    "feu",
+    "L'entrée",
+    "plan",
+    "pont",
+    "pied",
+    "centre-ville",
+    "perdu",
+    "demande",
+    "librairie",
+    "descends",
+    "montes",
+    "L'arrêt",
+    "changez",
+    "vélo",
+    "voiture"
+   ]
+  },
+  {
+   "id": "fr-a1-e-escucha-dans-la-ville",
+   "unit": "fr-a1-ville",
+   "title": "Escucha: dans la ville",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Excusez-moi, monsieur, où est la gare ?"
+      },
+      {
+       "s": "M",
+       "text": "Allez tout droit, puis tournez à gauche au feu."
+      }
+     ],
+     "question": "Où est-ce qu'il faut tourner ?",
+     "options": [
+      "à gauche au feu",
+      "à droite au feu",
+      "à gauche au coin"
+     ],
+     "answer": 0,
+     "tr": "Una mujer pregunta por la estación."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "La pharmacie est loin ?"
+      },
+      {
+       "s": "F",
+       "text": "Non, elle est sur la place, en face de l'église."
+      }
+     ],
+     "question": "Où est la pharmacie ?",
+     "options": [
+      "en face de l'église",
+      "à côté de la gare",
+      "au coin de la rue"
+     ],
+     "answer": 0,
+     "tr": "Un hombre busca una farmacia."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Tu vas au travail en voiture ?"
+      },
+      {
+       "s": "M",
+       "text": "Non, je n'ai pas de voiture. Je vais à vélo."
+      }
+     ],
+     "question": "Comment il va au travail ?",
+     "options": [
+      "à vélo",
+      "en voiture",
+      "à pied"
+     ],
+     "answer": 0,
+     "tr": "Dos personas hablan del transporte."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "Prochain arrêt : gare de Lyon. Pour la ligne 1, changez ici."
+      }
+     ],
+     "question": "Qu'est-ce qu'on peut faire à la gare de Lyon ?",
+     "options": [
+      "changer de ligne",
+      "acheter un vélo",
+      "descendre du train"
+     ],
+     "answer": 0,
+     "tr": "Un aviso en el metro."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-r-bienvenue-a-lille",
+   "unit": "fr-a1-ville",
+   "title": "Lectura: Bienvenue à Lille !",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Bienvenue à Lille !",
+     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne deux, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
+     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea dos, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
+     "question": "¿En qué estación hay que bajarse?",
+     "options": [
+      "Gambetta",
+      "La estación de tren",
+      "La plaza"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Bienvenue à Lille !",
+     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne deux, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
+     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea dos, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
+     "question": "¿Qué hay enfrente de la casa?",
+     "options": [
+      "Una iglesia pequeña",
+      "Un semáforo",
+      "La estación de metro"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Bienvenue à Lille !",
+     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne deux, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
+     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea dos, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
+     "question": "¿Cuánto se tarda a pie desde el metro?",
+     "options": [
+      "Diez minutos",
+      "Dos minutos",
+      "Veinte minutos"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Explica a un amigo cómo llegar a tu casa desde una estación o un paradero.",
+     "must": [
+      "prendre",
+      "tourner",
+      "rue"
+     ],
+     "mustForms": [
+      [
+       "prenaient",
+       "prenais",
+       "prenait",
+       "prenant",
+       "prend",
+       "prendra",
+       "prendrai",
+       "prendraient",
+       "prendrais",
+       "prendrait",
+       "prendras",
+       "prendre",
+       "prendrez",
+       "prendriez",
+       "prendrions",
+       "prendrons",
+       "prendront",
+       "prends",
+       "prenez",
+       "preniez",
+       "prenions",
+       "prenne",
+       "prennent",
+       "prennes",
+       "prenons",
+       "prirent",
+       "pris",
+       "prise",
+       "prises",
+       "prit",
+       "prîmes",
+       "prîtes"
+      ],
+      [
+       "tourna",
+       "tournai",
+       "tournaient",
+       "tournais",
+       "tournait",
+       "tournant",
+       "tournas",
+       "tourne",
+       "tournent",
+       "tourner",
+       "tournera",
+       "tournerai",
+       "tourneraient",
+       "tournerais",
+       "tournerait",
+       "tourneras",
+       "tournerez",
+       "tourneriez",
+       "tournerions",
+       "tournerons",
+       "tourneront",
+       "tournes",
+       "tournez",
+       "tourniez",
+       "tournions",
+       "tournons",
+       "tournâmes",
+       "tournâtes",
+       "tournèrent",
+       "tourné",
+       "tournée",
+       "tournées",
+       "tournés"
+      ],
+      [
+       "rue",
+       "rues"
+      ]
+     ],
+     "minWords": 25,
+     "model": "Prends le bus à la gare et descends à la place. Va tout droit et tourne à droite dans la rue de la pharmacie. Ma maison est à côté du parc.",
+     "modelTr": "Toma el bus en la estación y bájate en la plaza. Sigue derecho y gira a la derecha después de la farmacia. Mi casa está al lado del parque."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-ville-rep",
+   "unit": "fr-a1-ville",
+   "title": "Repaso: La ciudad y las direcciones",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}
