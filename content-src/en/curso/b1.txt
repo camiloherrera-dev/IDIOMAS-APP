@@ -4,7 +4,7 @@
 -- en-b1-personalidad-l1 | Cómo es una buena persona
 reliable = confiable, cumplido #adj
   id: en-b1-0001
-  def: someone you can trust to do what they say
+  def: able to be trusted to do what you say you will do
   col: a reliable friend
 honest = honesto #adj
   id: en-b1-0002
@@ -35,6 +35,7 @@ sensible = sensato #adj
   n: Sensible no es «sensible». Sensible (de sentimientos) es sensitive.
 calm = tranquilo, calmado #adj
   id: en-b1-0008
+  n: La l no se pronuncia: suena «caam».
   def: not nervous, angry or excited
   col: stay calm
 
@@ -45,6 +46,8 @@ selfish = egoísta #adj
   col: a selfish person
 rude = grosero #adj
   id: en-b1-0010
+  ff: sí
+  n: Cuidado: rude no es «rudo» (tosco, fuerte). Rudo se dice rough o tough.
   def: not polite
   col: rude to the waiter
 stubborn = terco #adj
@@ -119,13 +122,13 @@ argue = discutir, pelear #v
   id: en-b1-0027
   def: to speak angrily with someone who has a different opinion
   col: argue about money
-gossip = chismear, chisme #s
+gossip = chisme, chismear #s
   id: en-b1-0028
   def: talk about other people's private lives
   col: spread gossip
 bully = intimidar, matón #v
   id: en-b1-0029
-  def: to hurt or frighten a weaker person again and again
+  def: to hurt a weaker person or make them scared, again and again
   col: bully a classmate
 support = apoyar, respaldar #v
   id: en-b1-0030
@@ -153,7 +156,7 @@ force = obligar #v
   col: force someone to leave
 encourage = animar, alentar #v
   id: en-b1-0035
-  def: to give someone hope and courage to do something
+  def: to tell someone that they can do something, so that they want to try
   col: encourage children to read
 persuade = persuadir #v
   id: en-b1-0036
@@ -169,6 +172,8 @@ forbid = prohibir #v
   col: forbid children to go out
 remind = recordarle a alguien #v
   id: en-b1-0039
+  pat: + to + inf.
+  n: Remind es hacerle recordar algo a otra persona. Acordarse uno mismo es remember.
   def: to help someone remember something
   col: remind me to call you
 convince = convencer #v
@@ -183,6 +188,7 @@ slim = delgado, esbelto #adj
   col: a slim figure
 middle-aged = de mediana edad #adj
   id: en-b1-0042
+  ipa: ˌmɪdəlˈeɪdʒd
   def: not young and not old, about forty to sixty years old
   col: a middle-aged man
 elderly = anciano, mayor #adj
@@ -219,12 +225,12 @@ swing = columpio #s
   col: sit on a swing
 slide = resbaladero, tobogán #s
   id: en-b1-0050
-  def: a long smooth slope that children slide down
+  def: a playground toy that children climb up and then go down
   col: go down the slide
 jump rope = lazo, cuerda de saltar #s
   id: en-b1-0051
   def: a rope that you jump over as it swings
-  col: skip with a jump rope
+  col: play with a jump rope
 puzzle = rompecabezas #s
   id: en-b1-0052
   def: a game where you put small pieces together to make a picture
@@ -249,6 +255,7 @@ scooter = patineta, scooter #s
 -- en-b1-infancia-l2 | La escuela primaria
 recess = recreo #s
   id: en-b1-0057
+  ipa: ˈriˌsɛs
   def: a break during the school day when children play
   col: play at recess
 principal = director de escuela #s
@@ -259,11 +266,12 @@ principal = director de escuela #s
   n: Principal como sustantivo es el director de un colegio; como adjetivo es main.
 classmate = compañero de clase #s
   id: en-b1-0059
+  ipa: ˈklæsˌmeɪt
   def: someone who is in the same class as you
   col: a former classmate
 report card = boletín de notas #s
   id: en-b1-0060
-  def: a paper that shows a student's marks
+  def: a paper that shows a student's grades
   col: get a good report card
 backpack = morral, mochila #s
   id: en-b1-0061
@@ -351,6 +359,8 @@ fond = encariñado, cariñoso #adj
 -- en-b1-infancia-l5 | Travesuras y portarse bien
 brave = valiente #adj
   id: en-b1-0080
+  ff: sí
+  n: Cuidado: brave no es «bravo» (enojado). Enojado se dice angry.
   def: not afraid of danger or pain
   col: a brave firefighter
 naughty = travieso, malcriado #adj
@@ -376,7 +386,7 @@ scar = cicatriz #s
   col: a scar on the face
 fall off = caerse de #v
   id: en-b1-0086
-  def: to drop from a high place
+  def: to fall from something that you were on
   col: fall off a bike
 grow out of = dejar atrás con la edad #v
   id: en-b1-0087
@@ -402,6 +412,8 @@ diary = diario personal #s
   col: keep a diary
 record = disco (de vinilo), grabación #s
   id: en-b1-0092
+  ff: sí
+  n: Cuidado: record no es «recordar». Recordar se dice remember.
   ipa: ˈrɛkərd
   def: a flat round plate that plays music on an old machine
   col: play a record
@@ -514,7 +526,7 @@ willing = dispuesto #adj
   id: en-b1-0117
   def: ready to do something if it is needed
   col: willing to learn
-  pat: + to
+  pat: + to + inf.
 
 -- en-b1-empleo-l4 | Condiciones de trabajo
 wage = sueldo (por horas) #s
@@ -533,19 +545,22 @@ self-employed = trabajador independiente #adj
 commute = desplazarse al trabajo, trayecto #v
   id: en-b1-0121
   def: to travel to work every day
-  col: a long commute
+  col: commute to work
 colleague = colega, compañero de trabajo #s
   id: en-b1-0122
+  n: Suena «cólig»: la -ue final no suena.
   def: a person you work with
   col: a friendly colleague
 resign = renunciar #v
   id: en-b1-0123
+  ff: sí
+  n: Cuidado: resign no es «resignarse». Resignarse es resign yourself to o accept.
   def: to leave your job by telling your boss
   col: resign from a job
 notice = aviso, notar #s
   id: en-b1-0124
   ff: sí
-  def: a warning that you will leave a job; also to see something
+  def: a warning that you will leave a job; also, to see or become aware of something
   col: give notice
   n: Notice no es «noticia». Noticia se dice news.
 workplace = lugar de trabajo #s
@@ -630,6 +645,7 @@ loan = préstamo #s
   col: take out a loan
 debt = deuda #s
   id: en-b1-0143
+  n: La b no se pronuncia: suena «det».
   def: money that you owe to someone
   col: be in debt
 interest = interés (del dinero) #s
@@ -656,6 +672,8 @@ owe = deber (dinero) #v
 -- en-b1-dinero-l2 | Comprar y devolver
 refund = reembolso, reembolsar #s
   id: en-b1-0149
+  ipa: ˈriˌfʌnd
+  n: Como verbo se acentúa al final: «to refund» /rɪˈfʌnd/.
   def: money that a store gives back to you
   col: ask for a refund
 bargain = ganga #s
@@ -673,7 +691,7 @@ complaint = queja, reclamo #s
 voucher = bono, vale #s
   id: en-b1-0153
   def: a paper that you can use instead of money
-  col: a gift voucher
+  col: a travel voucher
 coupon = cupón #s
   id: en-b1-0154
   def: a small paper that gives you a lower price
@@ -725,6 +743,7 @@ profit = ganancia #s
 -- en-b1-dinero-l4 | Describir precios
 overpriced = demasiado caro #adj
   id: en-b1-0165
+  ipa: ˌoʊvərˈpraɪst
   def: costing more than it is worth
   col: an overpriced meal
 affordable = asequible #adj
@@ -737,6 +756,8 @@ reasonable = razonable (precio) #adj
   col: a reasonable price
 luxury = lujo #s
   id: en-b1-0168
+  ff: sí
+  n: Cuidado: luxury no es «lujuria». Lujuria se dice lust.
   def: something very nice and expensive that you do not need
   col: a luxury hotel
 valuable = valioso #adj
@@ -749,6 +770,7 @@ wealthy = rico, adinerado #adj
   col: a wealthy family
 poor = pobre #adj
   id: en-b1-0171
+  ipa: pʊr
   def: having very little money
   col: a poor country
 broke = sin dinero, quebrado #adj
@@ -757,11 +779,11 @@ broke = sin dinero, quebrado #adj
   col: be completely broke
 
 -- en-b1-dinero-l5 | Demasiado, suficiente y varios
-enough = suficiente, bastante #adj
+enough = suficiente, bastante #det
   id: en-b1-0173
   def: as much as you need
   col: enough money
-several = varios #adj
+several = varios #det
   id: en-b1-0174
   def: more than two but not many
   col: several times
@@ -789,7 +811,10 @@ enormous = enorme #adj
 -- en-b1-dinero-l6 | Publicidad y consumo
 advertisement = anuncio #s
   id: en-b1-0180
-  def: a picture or film that tries to make you buy something
+  ipa: ˌædvərˈtaɪzmənt
+  ff: sí
+  n: Cuidado: advertisement no es «advertencia». Advertencia se dice warning. Se abrevia ad.
+  def: a picture or video that tries to make you buy something
   col: a TV advertisement
 consumer = consumidor #s
   id: en-b1-0181
@@ -831,7 +856,7 @@ strike = huelga #s
   id: en-b1-0189
   def: a time when workers stop working to ask for something
   col: a bus strike
-breakdown = daño (de un vehículo) #s
+breakdown = varada, avería (de un vehículo) #s
   id: en-b1-0190
   def: a time when a machine or car stops working
   col: a car breakdown
@@ -845,7 +870,7 @@ emergency = emergencia #s
   col: in an emergency
 ruin = arruinar #v
   id: en-b1-0193
-  def: to spoil something completely
+  def: to damage something so badly that it is no longer good
   col: ruin a trip
 reschedule = reprogramar #v
   id: en-b1-0194
@@ -875,13 +900,14 @@ apologize = disculparse #v
   col: apologize for the delay
 upgrade = mejora (de categoría) #s
   id: en-b1-0200
+  ipa: ˈʌpˌɡreɪd
   def: a change to something better
   col: a free upgrade
 included = incluido #adj
   id: en-b1-0201
   def: part of the price
   col: breakfast is included
-shuttle = servicio de transporte (lanzadera) #s
+shuttle = bus de traslado (p. ej. al aeropuerto) #s
   id: en-b1-0202
   def: a bus that goes between two places
   col: an airport shuttle
@@ -905,6 +931,7 @@ toll = peaje #s
   col: pay a toll
 detour = desvío #s
   id: en-b1-0207
+  ipa: ˈdiˌtʊr
   def: a longer way that you take because a road is closed
   col: take a detour
 seatbelt = cinturón de seguridad #s
@@ -935,7 +962,7 @@ scam = estafa #s
   col: a travel scam
 insurance = seguro #s
   id: en-b1-0214
-  def: money that a company pays if something bad happens
+  def: an agreement in which you pay a company and it pays you if something bad happens
   col: travel insurance
   inc: sí
 embassy = embajada #s
@@ -949,7 +976,7 @@ theft = robo #s
 claim = reclamar, reclamo #v
   id: en-b1-0217
   def: to ask for something that you think is yours
-  col: claim on your insurance
+  col: file an insurance claim
 rob = robar (a una persona o lugar) #v
   id: en-b1-0218
   def: to take things from a person or a place by force
@@ -962,13 +989,13 @@ witness = testigo #s
 -- en-b1-imprevistos-l5 | Antes y después en el pasado
 by the time = para cuando #conj
   id: en-b1-0220
-  def: at the moment when something happened
+  def: before or at the moment when something happens
   col: by the time we arrived
 the day before = el día anterior #expr
   id: en-b1-0221
   def: on the day that came just before
   col: the day before the trip
-the previous day = el día previo #expr
+the previous day = el día anterior #expr
   id: en-b1-0222
   def: the day before a time in the past
   col: the previous day, it rained
@@ -992,7 +1019,7 @@ that morning = esa mañana #expr
   id: en-b1-0227
   def: in the morning of a day in the past
   col: that morning, I felt fine
-  
+
 -- en-b1-imprevistos-l6 | Reacciones
 regret = arrepentirse, arrepentimiento #v
   id: en-b1-0228
@@ -1013,7 +1040,7 @@ furious = furioso #adj
 miracle = milagro #s
   id: en-b1-0232
   def: something very lucky that seems impossible
-  col: a miracle
+  col: it was a miracle
 luckily = por suerte #adv
   id: en-b1-0233
   def: because of good luck
@@ -1067,7 +1094,7 @@ portion = porción #s
 -- en-b1-habitos-l2 | Estrés y descanso
 stress = estrés #s
   id: en-b1-0244
-  def: a feeling of worry that makes you tense
+  def: a feeling of worry that does not let you relax
   col: under stress
   inc: sí
 relax = relajarse #v
@@ -1132,6 +1159,7 @@ surgery = cirugía #s
   inc: sí
 check-up = chequeo médico #s
   id: en-b1-0259
+  ipa: ˈtʃɛkˌʌp
   def: a visit to the doctor to check that you are healthy
   col: have a check-up
 
@@ -1244,6 +1272,8 @@ prevent = evitar, prevenir #v
   col: prevent accidents
 remove = quitar, retirar #v
   id: en-b1-0751
+  ff: sí
+  n: Cuidado: remove no es «remover». Remover (revolver) se dice stir.
   def: to take something away from a place
   col: remove a stain
 push = empujar #v
@@ -1252,7 +1282,7 @@ push = empujar #v
   col: push the door
 pull = jalar, tirar de #v
   id: en-b1-0753
-  def: to take something toward you
+  def: to move something toward you
   col: pull a chair
 drop = dejar caer, soltar #v
   id: en-b1-0754
@@ -1264,13 +1294,14 @@ raise = levantar, subir; criar #v
   col: raise your hand
 rise = subir, aumentar #v
   id: en-b1-0756
+  n: Rise no lleva objeto: prices rise. Con objeto es raise: they raise prices.
   def: to go up or become higher
   col: prices rise
 tend = tender a, soler #v
   id: en-b1-0757
   def: to usually do or be something
   col: tend to forget
-  pat: + to
+  pat: + to + inf.
 
 == en-b1-internet | B1 | Internet y redes | Habla de redes sociales, seguridad y tecnología.
 
@@ -1296,7 +1327,7 @@ comment = comentario, comentar #s
   id: en-b1-0288
   def: something that you write or say about a post
   col: leave a comment
-feed = muro, flujo de publicaciones #s
+feed = inicio, feed (de publicaciones) #s
   id: en-b1-0289
   def: the list of new posts that you see on a site
   col: scroll through your feed
@@ -1318,7 +1349,7 @@ hacker = pirata informático #s
 virus = virus #s
   id: en-b1-0293
   def: a bad program that harms a computer
-  col: catch a virus
+  col: a computer virus
 spam = correo basura #s
   id: en-b1-0294
   def: emails that nobody wants
@@ -1353,7 +1384,7 @@ tablet = tableta #s
   col: read on a tablet
 smartphone = teléfono inteligente #s
   id: en-b1-0301
-  def: a mobile phone that works like a small computer
+  def: a cell phone that works like a small computer
   col: a new smartphone
 cable = cable #s
   id: en-b1-0302
@@ -1370,6 +1401,7 @@ wireless = inalámbrico #adj
   col: wireless headphones
 software = programa, software #s
   id: en-b1-0305
+  ipa: ˈsɔftˌwɛr
   def: programs that tell a computer what to do
   col: install software
   inc: sí
@@ -1425,7 +1457,7 @@ produce = producir #v
   col: produce electricity
 publish = publicar #v
   id: en-b1-0317
-  def: to print or put a book or a text online for people to read
+  def: to make a book or a text available for people to read, in print or online
   col: publish a book
 design = diseñar, diseño #v
   id: en-b1-0318
@@ -1460,7 +1492,7 @@ eventually = al final, con el tiempo #adv
   ff: sí
   def: after a long time or a lot of effort
   col: eventually, we found it
-  n: Eventually no es «eventualmente» (posiblemente).
+  n: Eventually no es «eventualmente» (posiblemente): eso es possibly o maybe.
 assist = ayudar #v
   id: en-b1-0325
   ff: sí
@@ -1482,7 +1514,7 @@ discussion = conversación, debate #s
 fabric = tela #s
   id: en-b1-0328
   ff: sí
-  def: cloth that is used to make clothes
+  def: material that is used to make clothes
   col: soft fabric
   n: Fabric no es «fábrica». Fábrica se dice factory.
 lecture = conferencia, clase magistral #s
@@ -1529,9 +1561,9 @@ speech = discurso #s
   id: en-b1-0764
   def: a talk that a person gives to a group
   col: give a speech
-shot = disparo; foto; tiro #s
+shot = disparo; foto; inyección; intento #s
   id: en-b1-0765
-  def: the act of firing a gun, or a photo, or an attempt
+  def: the act of firing a gun, a photo, an injection, or an attempt
   col: take a shot
 
 == en-b1-ambiente | B1 | Medio ambiente | Habla de los problemas del planeta y de lo que podemos hacer.
@@ -1552,6 +1584,7 @@ global warming = calentamiento global #s
   col: fight global warming
 drought = sequía #s
   id: en-b1-0334
+  n: Suena «dráut».
   def: a long time with no rain
   col: a severe drought
 deforestation = deforestación #s
@@ -1559,14 +1592,14 @@ deforestation = deforestación #s
   def: the cutting down of many trees
   col: stop deforestation
   inc: sí
-landfill = vertedero #s
+landfill = relleno sanitario, botadero #s
   id: en-b1-0336
   def: a place where garbage is buried
   col: end up in a landfill
 extinction = extinción #s
   id: en-b1-0337
   def: the death of all members of a type of animal
-  col: a danger of extinction
+  col: in danger of extinction
   inc: sí
 garbage = basura #s
   id: en-b1-0338
@@ -1581,6 +1614,7 @@ recycle = reciclar #v
   col: recycle paper
 reuse = reutilizar #v
   id: en-b1-0340
+  ipa: ˌriˈjuz
   def: to use something again
   col: reuse a bag
 solar = solar #adj
@@ -1613,11 +1647,10 @@ carbon = carbono #s
   inc: sí
 
 -- en-b1-ambiente-l3 | Animales y hábitats
-species = especie #s
+species, species = especie #s
   id: en-b1-0347
   def: a type of animal or plant
   col: a rare species
-  inc: sí
 endangered = en peligro de extinción #adj
   id: en-b1-0348
   def: at risk of disappearing from the Earth
@@ -1626,7 +1659,7 @@ habitat = hábitat #s
   id: en-b1-0349
   def: the natural home of an animal or a plant
   col: lose their habitat
-wildlife = fauna y flora silvestre #s
+wildlife = fauna silvestre, vida silvestre #s
   id: en-b1-0350
   def: animals and plants that live in nature
   col: protect wildlife
@@ -1661,12 +1694,13 @@ compost = abono orgánico, compost #s
   inc: sí
 reusable = reutilizable #adj
   id: en-b1-0357
+  ipa: ˌriˈjuzəbəl
   def: able to be used many times
   col: a reusable bottle
 bulb = bombillo #s
   id: en-b1-0358
   def: the glass part of a lamp that makes light
-  col: change a bulb
+  col: change a light bulb
 packaging = empaque #s
   id: en-b1-0359
   def: the paper or plastic around a product
@@ -1676,12 +1710,13 @@ disposable = desechable #adj
   id: en-b1-0360
   def: made to be thrown away after one use
   col: disposable cups
-bin = caneca #s
+bin = caneca, contenedor #s
   id: en-b1-0361
-  def: a container for garbage
-  col: put it in the bin
+  def: a container for garbage or for things to recycle
+  col: a recycling bin
 switch off = apagar #v
   id: en-b1-0362
+  n: Es lo mismo que turn off, que es más común en EE. UU.
   def: to turn off a machine or a light
   col: switch off the lights
 
@@ -1696,6 +1731,7 @@ certain = seguro, cierto #adj
   col: be certain about something
 doubt = duda, dudar #s
   id: en-b1-0365
+  n: La b no se pronuncia: suena «dáut».
   def: a feeling that you are not sure
   col: no doubt
 predict = predecir #v
@@ -1710,9 +1746,9 @@ guess = adivinar, suposición #v
   id: en-b1-0368
   def: to give an answer without knowing it is right
   col: take a guess
-bet = apostar, estar seguro #v
+bet = apostar; estar seguro de que #v
   id: en-b1-0369
-  def: to be sure that something will happen
+  def: to risk money on a result; also used to say that you are sure about something
   col: I bet it will rain
 risk = riesgo #s
   id: en-b1-0370
@@ -1739,8 +1775,8 @@ donate = donar #v
 organization = organización #s
   id: en-b1-0375
   def: a group of people who work together for a goal
-  col: a non-profit organization
-petition = petición, firmas #s
+  col: a nonprofit organization
+petition = petición (con firmas) #s
   id: en-b1-0376
   def: a paper that many people sign to ask for a change
   col: sign a petition
@@ -1758,6 +1794,8 @@ government = gobierno #s
 -- en-b1-comunidad-l1 | Barrios y autoridades
 suburb = barrio periférico, afueras #s
   id: en-b1-0379
+  ff: sí
+  n: Cuidado: suburb no es «suburbio» (barrio pobre). Eso se dice slum.
   def: an area of houses away from the center of a city
   col: live in the suburbs
 resident = residente #s
@@ -1774,6 +1812,8 @@ council = concejo #s
   col: the city council
 mayor = alcalde #s
   id: en-b1-0383
+  ff: sí
+  n: Cuidado: mayor no es «mayor» (de edad). Mayor se dice older o bigger. Suena «méier».
   def: the head of a city's government
   col: elect a mayor
 district = distrito, zona #s
@@ -1801,12 +1841,13 @@ supermarket = supermercado #s
   col: shop at the supermarket
 cinema = cine #s
   id: en-b1-0389
-  def: a place where you watch films
+  n: En EE. UU. se dice movie theater, e «ir a cine» es go to the movies. Cinema suena británico o se refiere al cine como arte.
+  def: a place where you watch movies
   col: go to the cinema
 stadium = estadio #s
   id: en-b1-0390
   def: a big place for sports games
-  col: a football stadium
+  col: a soccer stadium
 town hall = alcaldía, ayuntamiento #s
   id: en-b1-0391
   def: the building of the local government
@@ -1820,7 +1861,7 @@ museum = museo #s
 pedestrian = peatón #s
   id: en-b1-0393
   def: a person who walks in the street
-  col: a pedestrian crossing
+  col: a pedestrian bridge
 bike lane = ciclovía #s
   id: en-b1-0394
   def: a part of the road for bicycles
@@ -1831,6 +1872,7 @@ roundabout = glorieta #s
   col: turn at the roundabout
 junction = cruce, intersección #s
   id: en-b1-0396
+  n: En EE. UU. es más común intersection.
   def: a place where two roads meet
   col: a busy junction
 commuter = persona que viaja al trabajo #s
@@ -1839,12 +1881,13 @@ commuter = persona que viaja al trabajo #s
   col: commuters on the train
 timetable = horario (de transporte) #s
   id: en-b1-0398
+  n: En EE. UU. se dice más schedule (bus schedule).
   def: a list of times when buses or trains leave
   col: check the timetable
 rush hour = hora pico #s
   id: en-b1-0399
   def: the time when many people go to or from work
-  col: in the rush hour
+  col: at rush hour
 congestion = congestión #s
   id: en-b1-0400
   def: too many cars on a road
@@ -1858,19 +1901,21 @@ tenant = inquilino #s
   col: a new tenant
 balcony = balcón #s
   id: en-b1-0402
-  def: a small place outside a window of a building
+  def: a platform on the outside of a building where you can stand or sit
   col: sit on the balcony
 garage = garaje #s
   id: en-b1-0403
+  ipa: ɡəˈrɑʒ
   def: a building or room for a car
   col: park in the garage
 fence = cerca #s
   id: en-b1-0404
-  def: a wall made of wood or wire around a garden
+  def: a wall made of wood or wire around a piece of land
   col: paint the fence
 backyard = patio trasero #s
   id: en-b1-0405
-  def: the garden behind a house
+  ipa: ˈbækˌjɑrd
+  def: the area behind a house, often with grass
   col: play in the backyard
 doorbell = timbre #s
   id: en-b1-0406
@@ -1878,6 +1923,8 @@ doorbell = timbre #s
   col: ring the doorbell
 parcel = paquete #s
   id: en-b1-0407
+  ff: sí
+  n: Cuidado: parcel no es «parcela». Una parcela es a plot of land. En EE. UU. lo normal es package; parcel es más formal.
   def: something wrapped in paper to be sent by mail
   col: receive a parcel
 shared = compartido #adj
@@ -1922,6 +1969,7 @@ charity = organización benéfica #s
   col: give to charity
 fundraiser = evento para recaudar fondos #s
   id: en-b1-0417
+  ipa: ˈfʌndˌreɪzər
   def: an event to get money for a good cause
   col: organize a fundraiser
 shelter = refugio #s
@@ -1946,6 +1994,8 @@ organize = organizar #v
   col: organize a party
 attend = asistir a #v
   id: en-b1-0423
+  ff: sí
+  n: Cuidado: attend no es «atender». Atender a un cliente es help o serve; atender el teléfono es answer.
   def: to go to an event or a place
   col: attend a meeting
 
@@ -1957,7 +2007,7 @@ stuff = cosas #s
   inc: sí
 marriage = matrimonio #s
   id: en-b1-0767
-  def: the legal relation of two people who are husband and wife
+  def: the legal relationship between two people who are married
   col: a happy marriage
 vehicle = vehículo #s
   id: en-b1-0768
@@ -1990,10 +2040,16 @@ ceremony = ceremonia #s
   col: a wedding ceremony
 parade = desfile #s
   id: en-b1-0427
+  ff: sí
+  n: Cuidado: parade no es «parada». La parada del bus es bus stop.
+  ipa: pəˈreɪd
   def: a line of people who walk or drive through the street for an event
   col: watch a parade
 costume = disfraz, traje típico #s
   id: en-b1-0428
+  ipa: ˈkɑˌstum
+  ff: sí
+  n: Cuidado: costume no es «costumbre». Costumbre se dice custom o habit. Costume es disfraz o traje típico.
   def: clothes that a person wears for a party or a show
   col: wear a costume
 heritage = patrimonio, herencia cultural #s
@@ -2021,7 +2077,7 @@ pray = rezar #v
   col: pray for peace
 temple = templo #s
   id: en-b1-0434
-  def: a building where people go to worship
+  def: a building where people go to pray
   col: visit a temple
 cathedral = catedral #s
   id: en-b1-0435
@@ -2126,6 +2182,7 @@ culture = cultura #s
   col: a different culture
 history = historia #s
   id: en-b1-0458
+  n: History es el pasado o la materia. Un cuento o relato es story.
   def: the study of the past
   col: ancient history
   inc: sí
@@ -2136,7 +2193,7 @@ education = educación #s
   inc: sí
 tourism = turismo #s
   id: en-b1-0460
-  def: the business of visiting places for fun
+  def: the business of serving people who travel for fun
   col: the tourism industry
   inc: sí
 politics = política #s
@@ -2176,8 +2233,10 @@ formal = formal #adj
   id: en-b1-0468
   def: serious and correct, not relaxed
   col: formal clothes
-casual = informal, casual #adj
+casual = informal, relajado #adj
   id: en-b1-0469
+  ff: sí
+  n: Cuidado: casual no es «casual» (por casualidad). Eso se dice accidental o by chance.
   def: relaxed and not formal
   col: casual clothes
 etiquette = etiqueta, protocolo #s
@@ -2191,7 +2250,7 @@ etiquette = etiqueta, protocolo #s
 -- en-b1-noticias-l1 | Los medios
 newspaper = periódico #s
   id: en-b1-0471
-  def: papers with news that are printed every day
+  def: large printed pages with news that come out every day
   col: read a newspaper
 headline = titular #s
   id: en-b1-0472
@@ -2212,7 +2271,7 @@ reporter = reportero #s
 media = medios de comunicación #s
   id: en-b1-0476
   def: newspapers, television and the internet
-  col: the social media
+  col: social media
   inc: sí
 broadcast = transmitir, transmisión #v
   id: en-b1-0477
@@ -2232,7 +2291,7 @@ scandal = escándalo #s
   id: en-b1-0480
   def: a shocking event that makes people angry
   col: a political scandal
-crime = crimen #s
+crime = delito, crimen #s
   id: en-b1-0481
   def: an action that is against the law
   col: commit a crime
@@ -2242,12 +2301,12 @@ economy = economía #s
   col: a strong economy
 breaking news = noticia de última hora #s
   id: en-b1-0483
-  def: news that has just happened
-  col: watch the breaking news
+  def: news about something that has just happened
+  col: a breaking news story
   inc: sí
 rumor = rumor #s
   id: en-b1-0484
-  def: a story that people tell but may not be true
+  def: a story that people tell but that may not be true
   col: spread a rumor
 vote = votar, voto #v
   id: en-b1-0485
@@ -2279,6 +2338,7 @@ insist = insistir #v
   id: en-b1-0491
   def: to say again and again that something is true
   col: insist on paying
+  pat: + on
 whisper = susurrar #v
   id: en-b1-0492
   def: to speak very quietly
@@ -2329,7 +2389,7 @@ wonder = preguntarse #v
   col: I wonder why
 point out = señalar #v
   id: en-b1-0503
-  def: to tell someone a fact
+  def: to tell someone something that they did not notice
   col: point out a mistake
 let someone know = avisar a alguien #expr
   id: en-b1-0504
@@ -2341,7 +2401,7 @@ source = fuente #s
   col: a reliable source
 confirm = confirmar #v
   id: en-b1-0506
-  def: to say that something is true
+  def: to say or show that something is definitely true
   col: confirm a reservation
 
 -- en-b1-noticias-l6 | Opinar sobre las noticias
@@ -2355,6 +2415,7 @@ accurate = preciso, exacto #adj
   col: accurate information
 misleading = engañoso #adj
   id: en-b1-0509
+  ipa: mɪsˈlidɪŋ
   def: giving a wrong idea
   col: a misleading headline
 exaggerate = exagerar #v
@@ -2376,6 +2437,7 @@ opinion = opinión #s
   col: in my opinion
 official = oficial #adj
   id: en-b1-0514
+  n: También es sustantivo: an official es un funcionario (alguien con un cargo en el gobierno o en una organización).
   def: coming from an authority
   col: an official statement
 
@@ -2418,7 +2480,7 @@ lack = falta #s
 major = importante, grande #adj
   id: en-b1-0788
   ff: sí
-  n: Falso amigo: «major» no es «mayor» (de edad). Es «importante» o «grande».
+  n: Cuidado: major no es «mayor» (de edad). Se dice older. Major es «importante» o «grande».
   def: very important or very large
   col: a major problem
 former = anterior, ex #adj
@@ -2432,7 +2494,7 @@ average = promedio, normal #s
 current = actual #adj
   id: en-b1-0791
   ff: sí
-  n: Falso amigo: «current» significa «actual», no «corriente» como en «agua corriente».
+  n: Cuidado: current como adjetivo es «actual» (de ahora), no «corriente» (común): eso es common u ordinary. Como sustantivo sí es «corriente» (de agua o eléctrica).
   def: happening or being used now
   col: the current situation
 growth = crecimiento #s
@@ -2443,7 +2505,7 @@ growth = crecimiento #s
 billion = mil millones #num
   id: en-b1-0793
   ff: sí
-  n: Falso amigo: «billion» son mil millones, no un billón. Un billón es «a trillion».
+  n: Cuidado: billion no es «billón». Son mil millones; un billón se dice trillion.
   def: one thousand million
   col: a billion people
 youth = juventud, joven #s
@@ -2490,25 +2552,26 @@ poetry = poesía #s
   inc: sí
 publisher = editorial #s
   id: en-b1-0522
-  def: a company that prints books
+  def: a company that makes and sells books
   col: a book publisher
 
 -- en-b1-libros-l2 | Cine
 director = director (de cine) #s
   id: en-b1-0523
-  def: the person who controls how a film is made
-  col: a film director
+  ipa: dəˈrɛktər
+  def: the person who controls how a movie is made
+  col: a movie director
 actor = actor #s
   id: en-b1-0524
-  def: a man who plays a role in a film
+  def: a person who plays a role in a movie or a play
   col: a famous actor
 actress = actriz #s
   id: en-b1-0525
-  def: a woman who plays a role in a film
+  def: a woman who plays a role in a movie
   col: a young actress
 sequel = secuela #s
   id: en-b1-0526
-  def: a film or book that continues a story
+  def: a movie or book that continues a story
   col: a sequel to the movie
 subtitle = subtítulo #s
   id: en-b1-0527
@@ -2516,19 +2579,19 @@ subtitle = subtítulo #s
   col: watch with subtitles
 trailer = tráiler #s
   id: en-b1-0528
-  def: a short video that advertises a film
+  def: a short video that advertises a movie
   col: watch the trailer
 soundtrack = banda sonora #s
   id: en-b1-0529
-  def: the music of a film
+  def: the music of a movie
   col: a great soundtrack
 
 -- en-b1-libros-l3 | Música
 lyrics = letra (de canción) #s
   id: en-b1-0530
+  n: Siempre en plural: the lyrics are beautiful.
   def: the words of a song
   col: learn the lyrics
-  inc: sí
 album = álbum #s
   id: en-b1-0531
   def: a collection of songs on one record
@@ -2555,11 +2618,12 @@ instrument = instrumento #s
   col: play an instrument
 choir = coro #s
   id: en-b1-0537
+  n: Suena «cuáier».
   def: a group of people who sing together
   col: sing in a choir
 
 -- en-b1-libros-l4 | Géneros y estilos
-thriller = película de suspenso #s
+thriller = thriller, historia de suspenso #s
   id: en-b1-0538
   def: an exciting story about crime or danger
   col: a psychological thriller
@@ -2574,7 +2638,7 @@ adventure = aventura #s
 horror = terror #s
   id: en-b1-0541
   def: a type of story that is made to scare you
-  col: a horror film
+  col: a horror movie
   inc: sí
 romance = romance #s
   id: en-b1-0542
@@ -2613,7 +2677,7 @@ long ago = hace mucho tiempo #expr
 at the start = al comienzo #expr
   id: en-b1-0550
   def: in the first part
-  col: at the start of the film
+  col: at the start of the movie
 at the end = al final #expr
   id: en-b1-0551
   def: in the last part
@@ -2624,7 +2688,7 @@ while = mientras #conj
   col: while I was reading
 as = mientras, cuando #conj
   id: en-b1-0553
-  def: at the same time as something else
+  def: while something else is happening
   col: as I walked home
 
 -- en-b1-libros-l6 | Dar tu opinión
@@ -2634,12 +2698,12 @@ recommend = recomendar #v
   col: highly recommend
 review = reseña, reseñar #s
   id: en-b1-0555
-  def: a text that gives opinions about a book or film
+  def: a text that gives opinions about a book or movie
   col: write a review
 entertaining = entretenido #adj
   id: en-b1-0556
   def: interesting and fun
-  col: an entertaining film
+  col: an entertaining movie
 overrated = sobrevalorado #adj
   id: en-b1-0557
   def: thought to be better than it really is
@@ -2651,7 +2715,7 @@ impressive = impresionante #adj
 disappointing = decepcionante #adj
   id: en-b1-0559
   def: not as good as you hoped
-  col: a disappointing end
+  col: a disappointing ending
 unforgettable = inolvidable #adj
   id: en-b1-0560
   def: so good that you will always remember it
@@ -2660,6 +2724,7 @@ unforgettable = inolvidable #adj
 -- en-b1-libros-l9 | Palabras de cuentos
 forever = para siempre #adv
   id: en-b1-0796
+  ipa: fəˈrɛvər
   def: for all time
   col: last forever
 evil = malvado, maldad #adj
@@ -2668,6 +2733,7 @@ evil = malvado, maldad #adj
   col: an evil man
 iron = hierro, plancha #s
   id: en-b1-0798
+  n: Suena «áiern»: la r se pronuncia después de la vocal.
   def: a hard gray metal, or a tool for smoothing clothes
   col: made of iron
 roll = rodar; rollo #v
@@ -2739,11 +2805,11 @@ surface = superficie #s
 freeze = congelar(se) #v
   id: en-b1-0575
   def: to become ice because it is very cold
-  col: water freezes at zero
+  col: the lake freezes in winter
 gas = gas #s
   id: en-b1-0576
   def: a thing like air that is not solid or liquid
-  col: a natural gas
+  col: natural gas
 oxygen = oxígeno #s
   id: en-b1-0577
   def: the gas in the air that we need to breathe
@@ -2757,6 +2823,7 @@ brain = cerebro #s
   col: use your brain
 muscle = músculo #s
   id: en-b1-0579
+  n: La c no se pronuncia: suena «másel».
   def: a part of the body that makes it move
   col: strong muscles
 lung = pulmón #s
@@ -2872,10 +2939,12 @@ clue = pista #s
   col: look for a clue
 conclusion = conclusión #s
   id: en-b1-0606
-  def: an opinion that you decide after thinking
+  def: an opinion that you reach after thinking
   col: come to a conclusion
-assume = suponer #v
+assume = dar por hecho, suponer #v
   id: en-b1-0607
+  ff: sí
+  n: Cuidado: assume casi nunca es «asumir». Asumir una tarea o un cargo suele ser take on.
   def: to think something is true without checking
   col: assume that he knows
 logical = lógico #adj
@@ -2886,8 +2955,10 @@ logical = lógico #adj
 == en-b1-reuniones | B1 | Reuniones y trabajo en equipo | Participa en una reunión y habla de reglas y errores.
 
 -- en-b1-reuniones-l1 | La reunión
-agenda = agenda, orden del día #s
+agenda = orden del día, agenda (de una reunión) #s
   id: en-b1-0609
+  ff: sí
+  n: Cuidado: agenda no es la «agenda» donde anotas citas. Esa es planner o calendar.
   def: a list of things to talk about at a meeting
   col: on the agenda
 minutes = acta (de reunión) #s
@@ -2904,6 +2975,8 @@ proposal = propuesta #s
   col: make a proposal
 topic = tema #s
   id: en-b1-0613
+  ff: sí
+  n: Cuidado: topic no es «tópico». Un tópico es a cliché.
   def: a subject that people talk about
   col: a hot topic
 presentation = presentación #s
@@ -2962,11 +3035,12 @@ require = exigir, requerir #v
   col: require a passport
 compulsory = obligatorio #adj
   id: en-b1-0626
-  def: something that you must do
+  n: En EE. UU. es más común mandatory o required.
+  def: that you must do because of a rule
   col: compulsory training
 optional = opcional #adj
   id: en-b1-0627
-  def: something that you can choose to do or not
+  def: that you can choose to do or not
   col: an optional class
 regulation = norma, reglamento #s
   id: en-b1-0628
@@ -2974,6 +3048,8 @@ regulation = norma, reglamento #s
   col: safety regulations
 policy = política (de una empresa) #s
   id: en-b1-0629
+  ff: sí
+  n: Cuidado: policy no es «policía». La policía es the police. Policy es una norma o línea de acción; la política de partidos y gobierno es politics.
   def: a plan or rule of a company or government
   col: a company policy
 guideline = pauta, directriz #s
@@ -3000,14 +3076,17 @@ misunderstanding = malentendido #s
   col: a small misunderstanding
 workload = carga de trabajo #s
   id: en-b1-0635
+  ipa: ˈwɜrkˌloʊd
   def: the amount of work that a person has
   col: a heavy workload
 solution = solución #s
   id: en-b1-0636
   def: an answer to a problem
   col: find a solution
-compromise = acuerdo, ceder #s
+compromise = acuerdo (en que ambos ceden), ceder #s
   id: en-b1-0637
+  ff: sí
+  n: Cuidado: compromise no es «compromiso». Compromiso se dice commitment. Aquí cada parte cede algo.
   def: an agreement where each side gives up something
   col: reach a compromise
 cooperation = cooperación #s
@@ -3037,12 +3116,12 @@ responsible = responsable #adj
   col: responsible for the project
 guilty = culpable #adj
   id: en-b1-0643
-  def: feeling bad because you did something wrong
+  def: having done something wrong, or feeling bad because of it
   col: feel guilty
-hindsight = en retrospectiva #s
+hindsight = retrospectiva, visión a posteriori #s
   id: en-b1-0644
   def: understanding a situation after it has happened
-  col: with hindsight
+  col: in hindsight
   inc: sí
 learn from = aprender de #v
   id: en-b1-0645
@@ -3112,7 +3191,7 @@ personally = personalmente #adv
   col: personally, I prefer tea
 honestly = sinceramente #adv
   id: en-b1-0660
-  def: to tell the truth
+  def: used to show that you are saying what you really think
   col: honestly, I do not know
 in my view = en mi opinión #expr
   id: en-b1-0661
@@ -3154,7 +3233,7 @@ on the other hand = por otro lado #expr
   col: on the other hand, it is cheap
 in spite of = a pesar de #prep
   id: en-b1-0670
-  def: used to say that something happened even though
+  def: used to say that something happens even though another thing makes it difficult
   col: in spite of the rain
 
 -- en-b1-opinar-l3 | Ventajas y desventajas
@@ -3229,14 +3308,14 @@ justice = justicia #s
   inc: sí
 
 -- en-b1-opinar-l5 | Confirmar y reforzar
-surely = seguramente #adv
+surely = seguro que, sin duda #adv
   id: en-b1-0687
-  def: used when you are almost sure
+  def: used to say that you think something must be true
   col: surely you know
 indeed = de hecho, en efecto #adv
   id: en-b1-0688
   def: used to say that something is true
-  col: very good indeed
+  col: indeed, it was true
 exactly = exactamente #adv
   id: en-b1-0689
   def: in every way, with no difference
@@ -3265,11 +3344,12 @@ tag question = pregunta de confirmación #s
 -- en-b1-opinar-l6 | Matizar
 rather = bastante #adv
   id: en-b1-0695
+  n: En EE. UU. suena formal; en la calle se dice pretty o kind of.
   def: more than a little
-  col: rather difficult
-quite = bastante #adv
+  col: rather expensive
+quite = bastante, muy #adv
   id: en-b1-0696
-  def: fairly, a little
+  def: to a large degree; very
   col: quite good
 fairly = bastante, razonablemente #adv
   id: en-b1-0697
@@ -3285,6 +3365,7 @@ extremely = extremadamente #adv
   col: extremely tired
 somewhat = algo, un poco #adv
   id: en-b1-0700
+  ipa: ˈsʌmˌwʌt
   def: a little
   col: somewhat surprised
 mostly = en su mayoría #adv
@@ -3300,7 +3381,7 @@ mainly = principalmente #adv
 realize = darse cuenta #v
   id: en-b1-0779
   ff: sí
-  n: Falso amigo: «realize» no es «realizar». Significa «darse cuenta». Realizar se dice «carry out» o «do».
+  n: Cuidado: realize no es «realizar». Significa «darse cuenta». Realizar se dice carry out o do.
   def: to understand something that you did not know before
   col: realize your mistake
 appreciate = agradecer, valorar #v
@@ -3341,7 +3422,6 @@ increase = aumento; aumentar #s
 -- en-b1-opinar-l10 | Palabras de la actualidad
 information = información #s
   id: en-b1-0800
-  ff: sí
   n: Es incontable: no existe «informations». Se dice «a piece of information».
   def: facts or details about something
   col: useful information
@@ -3397,6 +3477,8 @@ achieve = lograr #v
   col: achieve a goal
 succeed = tener éxito #v
   id: en-b1-0707
+  ff: sí
+  n: Cuidado: succeed no es «suceder». Suceder (pasar) se dice happen.
   def: to do what you wanted to do
   col: succeed in life
 determined = decidido, resuelto #adj
@@ -3417,8 +3499,9 @@ promotion = ascenso #s
   id: en-b1-0711
   def: a move to a better job in a company
   col: get a promotion
-qualification = título, calificación #s
+qualification = título, requisito (de formación) #s
   id: en-b1-0712
+  n: No es «calificación» (la nota de un examen): eso es grade.
   def: a degree or exam that shows you can do something
   col: a teaching qualification
 training = capacitación #s
@@ -3437,7 +3520,7 @@ expert = experto #s
   col: an expert in computers
 candidate = candidato #s
   id: en-b1-0716
-  def: a person who is trying to get a job
+  def: a person who is trying to get a job or win an election
   col: a strong candidate
 career path = trayectoria profesional #s
   id: en-b1-0717
@@ -3463,11 +3546,11 @@ save up = ahorrar (para algo) #v
   col: save up for a car
 get married = casarse #expr
   id: en-b1-0722
-  def: to become husband and wife
+  def: to become someone's husband or wife
   col: get married next year
 gap year = año sabático #s
   id: en-b1-0723
-  def: a year between school and university to travel or work
+  def: a year between high school and college to travel or work
   col: take a gap year
 pursue = perseguir, dedicarse a #v
   id: en-b1-0724
@@ -3545,7 +3628,7 @@ next decade = la próxima década #expr
   id: en-b1-0740
   def: the ten years after this one
   col: in the next decade
-at this time next year = a esta hora el año que viene #expr
+at this time next year = por esta época el próximo año #expr
   id: en-b1-0741
   def: at the same time one year from now
   col: at this time next year, I will be working
@@ -3580,6 +3663,7 @@ obstacle = obstáculo #s
   col: overcome an obstacle
 overcome = superar #v
   id: en-b1-0748
+  ipa: ˌoʊvərˈkʌm
   def: to deal with a problem and win
   col: overcome fear
 sacrifice = sacrificio, sacrificar #s
