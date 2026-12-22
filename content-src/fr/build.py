@@ -490,6 +490,32 @@ for lv in LEVELS:
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
 
+# Unidad 0 de cada nivel (desde A2): repaso de la gramática de los niveles anteriores, como en chino.
+# Una pregunta por punto, con una frase al azar de todas las del punto, tipo de ejercicio sorteado y
+# opciones difíciles: cada intento es distinto. No bloquea nada, no tiene jefe y lo fallado queda como punto débil.
+for li, lv in enumerate(LEVELS):
+    if li == 0 or not any(u['level'] == lv for u in units): continue
+    uid = f'fr-{lv.lower()}-u00'
+    out = []
+    for prev in LEVELS[:li]:
+        pts = [g for g in grammar[prev] if g['id'] in guide_title and len(g['sentences']) >= 4]
+        if not pts: continue
+        sents, chs = [], []
+        for g in pts:
+            sents += [{**sn, 'skill': g['id']} for sn in g['sentences']]
+            chs += g['choices'] + [w for sn in g['sentences'] for w in re.findall(r'\[([^\]]+)\]', sn['text'])]
+        lid = f'{uid}-g{prev.lower()}'
+        if lid in all_ids: errors.append(f'id de lección repetido: {lid}')
+        all_ids.add(lid)
+        out.append({'id': lid, 'unit': uid, 'title': f'Repaso de gramática: {prev}', 'level': lv, 'kind': 'grammar',
+                    'sentences': sents, 'choices': list(dict.fromkeys(chs))[:120], 'sampleBySkill': True, 'optional': True,
+                    'questions': len(pts)})
+        n_lessons[f'{lv} repaso-gramatica'] += 1
+    if out:
+        dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'), {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': lv,
+             'lessons': out, 'description': 'Una pregunta por cada punto de gramática de los niveles anteriores, distinta en cada intento. '
+             'No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
+
 # ids del curso anterior → ids actuales (las tarjetas y el progreso guardados siguen valiendo)
 def load_map(name, exists, what):
     path = src(name)

@@ -427,17 +427,40 @@ function tag(data: ExerciseData | undefined, skill: string | undefined): Exercis
 }
 
 /**
- * Una frase al azar de cada punto (`skill`); las que no tienen punto se quedan. Con `seen` (veces que ya salió
- * cada frase) se elige entre las que menos han salido: no se repite ninguna hasta agotar las de su punto.
+ * `n` frases al azar de cada punto (`skill`); las que no tienen punto se quedan. Con `seen` (veces que ya salió
+ * cada frase) se eligen las menos vistas. Con `n` ≥ 2, al menos una es de escribir (`hint`) y otra no, si el
+ * punto tiene de las dos.
  */
-export function onePerSkill(sentences: Sentence[], rand: Rand, seen: Record<string, number> = {}): Sentence[] {
+export function sampleSkills(sentences: Sentence[], n: number, rand: Rand, seen: Record<string, number> = {}): Sentence[] {
   const groups = new Map<string, Sentence[]>();
   for (const s of sentences) groups.set(s.skill ?? s.text, [...(groups.get(s.skill ?? s.text) ?? []), s]);
-  return [...groups.values()].map((all) => {
-    const least = Math.min(...all.map((s) => seen[s.text] ?? 0));
-    const g = all.filter((s) => (seen[s.text] ?? 0) === least);
-    return g[Math.floor(rand() * g.length)];
+  return [...groups.values()].flatMap((g) => {
+    const ranked = shuffleArray(g, rand).sort((a, b) => (seen[a.text] ?? 0) - (seen[b.text] ?? 0));
+    if (n < 2) return ranked.slice(0, n);
+    const first = [ranked.find((s) => s.hint), ranked.find((s) => !s.hint)].filter((s): s is Sentence => Boolean(s));
+    return [...first, ...ranked.filter((s) => !first.includes(s))].slice(0, n);
   });
+}
+
+/** pregunta de un banco con el formato fijado en cada frase: escribir la forma (`hint`), ordenar o elegirla */
+function bankExercise(s: Sentence, ctx: SentenceCtx): ExerciseData | undefined {
+  if (s.hint) {
+    const tokens = parseSentence(s);
+    const i = tokens.findIndex((t) => t.focus && t.word);
+    if (i < 0) return undefined;
+    return {
+      type: 'gap-write',
+      instruction: 'Escribe la palabra que falta',
+      text: gapSentence(tokens, i, ctx.lang).replace('____', '___'),
+      tr: s.tr,
+      keyword: s.hint,
+      strict: true,
+      answers: [tokens[i].word],
+      solution: plainSentence(s, ctx.lang),
+    };
+  }
+  const own = { ...ctx, fillers: s.choices ?? ctx.fillers };
+  return sentenceExercise(s.order ? 'order' : 'cloze', s, own) ?? sentenceExercise('meaning', s, ctx);
 }
 
 function sentenceItems(
@@ -447,6 +470,8 @@ function sentenceItems(
   skill: string | undefined,
   keyPrefix: string,
   limit: number,
+  /** el tipo de ejercicio de cada frase se sortea (si no, depende de su posición y se repite) */
+  randomKind = false,
 ): SessionItem[] {
   const out: SessionItem[] = [];
   const order = shuffleArray(
@@ -457,7 +482,7 @@ function sentenceItems(
     for (const { s, i } of order) {
       if (out.length >= limit) return;
       // prueba los tipos de la ronda en orden rotado hasta que uno sea posible
-      const start = (i + r) % round.length;
+      const start = (randomKind ? Math.floor(ctx.rand() * round.length) : i + r) % round.length;
       for (let k = 0; k < round.length; k++) {
         const [data] = tag(sentenceExercise(round[(start + k) % round.length], s, ctx), s.skill ?? skill);
         if (data) {
@@ -576,7 +601,16 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
       ...focusWords,
       ...(lesson.kind === 'vocab' && !lesson.choices.length ? own.map((t) => t.term) : []),
     ];
-    const ctx: SentenceCtx = { lang, others, fillers, showReading, rand, termByWord: new Map(pool.map((t) => [t.term, t])) };
+    const ctx: SentenceCtx = {
+      lang,
+      others,
+      fillers,
+      showReading,
+      rand,
+      termByWord: new Map(pool.map((t) => [t.term, t])),
+      // el repaso de gramática de niveles anteriores usa las opciones difíciles de las pruebas
+      hard: lesson.sampleBySkill,
+    };
     const rounds: SentenceKind[][] =
       lesson.kind === 'grammar'
         ? [['cloze'], ['order', 'meaning', 'dictation', 'listen']]
@@ -585,21 +619,21 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
             ['order', 'listen', 'dictation'],
           ];
     const limit = lesson.questions ?? (lesson.kind === 'grammar' ? 14 : 8);
-    // repaso de varios puntos: una sola frase por punto, distinta cada vez
-    const chosen = lesson.sampleBySkill ? onePerSkill(lesson.sentences, rand, opts.seen) : lesson.sentences;
-    if (lesson.sampleBySkill) opts.onChosen?.(chosen.map((s) => s.text));
-    if (chosen.every((s) => s.wrong)) items.push(...reviewItems(chosen, lang, rand, lesson.id));
-    else
-      items.push(
-        ...sentenceItems(
-          chosen,
-          lesson.sampleBySkill ? [['cloze', 'order', 'meaning']] : rounds,
-          ctx,
-          lesson.skill,
-          lesson.id,
-          limit,
-        ),
-      );
+    const review: SentenceKind[] =
+      lang.script === 'latin' ? ['cloze', 'order', 'meaning', 'dictation'] : ['cloze', 'order', 'meaning'];
+    if (lesson.sampleBySkill) {
+      // repaso de varios puntos: frases distintas cada vez; el formato depende de lo que traiga el banco del idioma
+      const chosen = shuffleArray(sampleSkills(lesson.sentences, lesson.perSkill, rand, opts.seen), rand).slice(0, limit);
+      opts.onChosen?.(chosen.map((s) => s.text));
+      if (chosen.every((s) => s.wrong)) items.push(...reviewItems(chosen, lang, rand, lesson.id));
+      else if (chosen.some((s) => s.hint || s.choices || s.order))
+        chosen.forEach((s, i) => {
+          const [data] = tag(bankExercise(s, ctx), s.skill);
+          if (data) items.push({ kind: 'exercise', key: `${lesson.id}-s${i}`, data });
+        });
+      // sin banco propio (frases de las guías): el tipo de ejercicio se sortea
+      else items.push(...sentenceItems(chosen, [review], ctx, lesson.skill, lesson.id, limit, true));
+    } else items.push(...sentenceItems(lesson.sentences, rounds, ctx, lesson.skill, lesson.id, limit));
   }
 
   lesson.exercises.forEach((data, i) =>
