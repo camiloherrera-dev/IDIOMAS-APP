@@ -30,7 +30,7 @@ Dos negaciones se anulan y **refuerzan** lo afirmado.
 他非要买那辆车不可。 | Se empeña en comprar ese coche.
 没有人不喜欢他。 | No hay nadie a quien no le caiga bien.
 没有一个学生不知道这件事。 | No hay un solo estudiante que no sepa esto.
-这是你自己的事，我不能不管。 | Es asunto tuyo, pero no puedo no intervenir.
+这是我弟弟的事，我不能不管。 | Es asunto de mi hermano; no puedo desentenderme.
 父母不会不关心孩子。 | Los padres no pueden dejar de preocuparse por sus hijos.
 你不会不知道吧？ | No me dirás que no lo sabes.
 天这么冷，你不能不多穿点儿。 | Con este frío, no puedes dejar de abrigarte.

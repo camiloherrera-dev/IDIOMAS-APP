@@ -37,6 +37,14 @@
     {
      "text": "大家 [称] 他 为 老师， 孩子 也 在 慢 慢 [成长]。",
      "tr": "Todos le llaman maestro y los niños también van creciendo poco a poco."
+    },
+    {
+     "text": "请 把 这些 水果 [称] 一下。",
+     "tr": "Pesa estas frutas, por favor."
+    },
+    {
+     "text": "这个 地方 被 [称为] “北方 小 城”。",
+     "tr": "Este lugar se llama «la pequeña ciudad del norte»."
     }
    ]
   },
@@ -62,7 +70,7 @@
      "tr": "Admitió que se había equivocado y no lo tomó por algo sin importancia."
     },
     {
-     "text": "大家 [当作] 他 是 好 朋友， 没有 [当成] 外 人。",
+     "text": "大家 把 他 [当作] 好 朋友， 没有 把 他 [当成] 外 人。",
      "tr": "Todos lo consideran un buen amigo y no lo tratan como a un extraño."
     },
     {
@@ -179,12 +187,12 @@
      "tr": "Este asunto es extremadamente importante."
     },
     {
-     "text": "他 的 行为 [极其] 不 好。",
-     "tr": "Su comportamiento es pésimo."
+     "text": "他 的 态度 [极其] 不 好。",
+     "tr": "Su actitud es pésima."
     },
     {
-     "text": "他 的 决定 [过于] 简单 了。",
-     "tr": "Su decisión fue demasiado simple."
+     "text": "他 把 问题 想 得 [过于] 简单 了。",
+     "tr": "Pensó el problema de forma demasiado simple."
     },
     {
      "text": "她 唱 歌 唱 得 [相当] 好听。",
@@ -221,8 +229,8 @@
      "question": "大城市的缺点是什么？",
      "options": [
       "住房贵，交通堵",
-      "机会很少",
-      "空气很新鲜"
+      "收入低，机会很少",
+      "生活不方便，收入也很低"
      ],
      "answer": 0,
      "part": [
@@ -239,8 +247,8 @@
      "question": "为什么有的人回到家乡？",
      "options": [
       "他们觉得有合适的工作就可以",
-      "家乡的收入更高",
-      "大城市没有工作"
+      "家乡的收入比大城市更高",
+      "大城市已经找不到任何工作"
      ],
      "answer": 0,
      "part": [
@@ -257,8 +265,8 @@
      "question": "小城市的生活有什么特点？",
      "options": [
       "生活比较安静，压力小",
-      "交通非常堵",
-      "物价很高"
+      "交通方便，但是物价很高",
+      "机会很多，生活很热闹"
      ],
      "answer": 0,
      "part": [
@@ -275,8 +283,8 @@
      "question": "这段话的态度是：",
      "options": [
       "没有一种选择一定对",
-      "大城市最好",
-      "农村最好"
+      "大城市的生活一定最好",
+      "回到农村才是对的"
      ],
      "answer": 0,
      "part": [
@@ -314,8 +322,8 @@
      "question": "队员们每天早上要做什么？",
      "options": [
       "先集合，跑步，再训练",
-      "休息到八点",
-      "去比赛"
+      "可以休息到八点再起床",
+      "一起去参加比赛"
      ],
      "answer": 0,
      "part": [
@@ -350,8 +358,8 @@
      "question": "为什么队员们后来感谢教练？",
      "options": [
       "比赛赢了，他们明白了教练的用心",
-      "教练给了他们奖励",
-      "训练变轻松了"
+      "教练后来给了他们很多奖励",
+      "教练把训练变得轻松了"
      ],
      "answer": 0,
      "part": [
@@ -368,8 +376,8 @@
      "question": "这段话说明：",
      "options": [
       "严格的要求有时对人有好处",
-      "训练越少越好",
-      "对手不重要"
+      "训练的时间越少越好",
+      "比赛的对手并不重要"
      ],
      "answer": 0,
      "part": [
@@ -402,26 +410,26 @@
     {
      "type": "reading",
      "title": "Aviso de la biblioteca",
-     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 这里 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 书 超过 时间， 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
-     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, mantener silencio en la sala de lectura y poner el móvil en silencio. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos a los que se accede con el carné. Para dudas, consulte en el mostrador.",
+     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 图书馆 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 超过 还 书 时间， 每 本 书 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
+     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, quienes entren a la biblioteca deben guardar silencio y apagar el celular. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos que los lectores pueden leer en línea iniciando sesión. Para dudas, consulte en el mostrador.",
      "question": "新规定从什么时候开始？",
      "options": [
       "下个月一日",
-      "今天",
-      "下个星期"
+      "从今天就开始",
+      "下个星期一开始"
      ],
      "answer": 0,
      "part": [
       1,
       4
      ],
-     "seconds": 85
+     "seconds": 90
     },
     {
      "type": "reading",
      "title": "Aviso de la biblioteca",
-     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 这里 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 书 超过 时间， 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
-     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, mantener silencio en la sala de lectura y poner el móvil en silencio. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos a los que se accede con el carné. Para dudas, consulte en el mostrador.",
+     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 图书馆 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 超过 还 书 时间， 每 本 书 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
+     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, quienes entren a la biblioteca deben guardar silencio y apagar el celular. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos que los lectores pueden leer en línea iniciando sesión. Para dudas, consulte en el mostrador.",
      "question": "借书的时间有什么变化？",
      "options": [
       "从二十天延长到三十天",
@@ -438,8 +446,8 @@
     {
      "type": "reading",
      "title": "Aviso de la biblioteca",
-     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 这里 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 书 超过 时间， 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
-     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, mantener silencio en la sala de lectura y poner el móvil en silencio. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos a los que se accede con el carné. Para dudas, consulte en el mostrador.",
+     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 图书馆 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 超过 还 书 时间， 每 本 书 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
+     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, quienes entren a la biblioteca deben guardar silencio y apagar el celular. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos que los lectores pueden leer en línea iniciando sesión. Para dudas, consulte en el mostrador.",
      "question": "每个人最多能借几本书？",
      "options": [
       "五本",
@@ -456,13 +464,13 @@
     {
      "type": "reading",
      "title": "Aviso de la biblioteca",
-     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 这里 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 书 超过 时间， 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
-     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, mantener silencio en la sala de lectura y poner el móvil en silencio. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos a los que se accede con el carné. Para dudas, consulte en el mostrador.",
+     "text": "各位 读者： 为了 给 大家 提供 更 好 的 学习 环境， 图书馆 从 下 个 月 一 日 起 实行 新 的 规定。 第 一， 进入 图书馆 的 读者 请 保持 安静， 手机 请 关机。 第 二， 书 借 出 的 时间 由 原来 的 二 十 天 延长 到 三 十 天， 但是 每 人 最 多 只能 借 五 本 书。 第 三， 如果 超过 还 书 时间， 每 本 书 每 天 要 交 一 毛 钱。 第 四， 新 增 了 电子书， 读者 可以 在 网上 登录 看 书。 如果 有 任何 问题， 欢迎 到 服务 台 咨询。",
+     "tr": "Estimados lectores: para ofrecer un mejor entorno de estudio, a partir del día uno del próximo mes se aplicarán nuevas normas. Primera, quienes entren a la biblioteca deben guardar silencio y apagar el celular. Segunda, el préstamo se amplía de veinte a treinta días, con máximo cinco libros por persona. Tercera, si se pasa del plazo, se paga diez céntimos por día. Cuarta, hay libros electrónicos que los lectores pueden leer en línea iniciando sesión. Para dudas, consulte en el mostrador.",
      "question": "读者如果有问题，应该：",
      "options": [
       "去服务台咨询",
-      "打电话问",
-      "在网上留言"
+      "打电话到图书馆问",
+      "在网上给图书馆留言"
      ],
      "answer": 0,
      "part": [
@@ -480,8 +488,8 @@
       "规定"
      ],
      "minChars": 60,
-     "model": "请大家在图书馆里保持安静，不要大声说话。手机请关机，接电话的时候请到外面去。另外，请不要在这里吃东西。这些规定是为了让每个人都有一个好的学习环境。",
-     "modelTr": "Por favor, mantengan silencio en la biblioteca y no hablen alto. El móvil debe ir en silencio y, si hay llamada, salgan. Tampoco se debe comer en la sala. Estas normas buscan que todos tengan un buen entorno de estudio."
+     "model": "请大家在图书馆里保持安静，不要大声说话。手机请不要响，接电话的时候请到外面去。另外，请不要在这里吃东西。这些规定是为了让每个人都有一个好的学习环境。",
+     "modelTr": "Por favor, mantengan silencio en la biblioteca y no hablen alto. El celular debe ir en silencio y, si hay una llamada, salgan. Tampoco se debe comer en la sala. Estas normas buscan que todos tengan un buen entorno de estudio."
     }
    ]
   },
@@ -500,8 +508,8 @@
      "question": "作者为什么不知道买什么？",
      "options": [
       "父亲什么都不缺，也不喜欢贵的东西",
-      "没有钱",
-      "没有时间"
+      "作者最近没有多少钱",
+      "作者最近一直没有时间"
      ],
      "answer": 0,
      "part": [
@@ -536,8 +544,8 @@
      "question": "父亲看了相册以后怎么样？",
      "options": [
       "哭了，觉得是最好的礼物",
-      "很生气",
-      "没说什么"
+      "很生气，觉得太普通",
+      "什么也没说，只是笑了笑"
      ],
      "answer": 0,
      "part": [
@@ -554,8 +562,8 @@
      "question": "作者明白了什么？",
      "options": [
       "礼物的价值在于用不用心",
-      "礼物越贵越好",
-      "不应该送礼物"
+      "礼物越贵，价值就越大",
+      "以后不应该再送礼物"
      ],
      "answer": 0,
      "part": [
@@ -608,9 +616,9 @@
      "title": "La basura se separa",
      "text": "这 几 年， 很 多 城市 开始 要求 居民 把 垃圾 分类。 一般 来 说， 垃圾 分为 四 种： 可以 回收 的、 厨房 里 的、 有害 的 和 其他 的。 刚 开始 的 时候， 很 多 人 觉得 很 麻烦， 常常 分 错。 社区 的 工作 人员 就 在 楼 下 放 了 不同 颜色 的 垃圾 桶， 还 耐心 地 给 大家 说明。 过 了 半 年， 大 部分 居民 都 养成 了 习惯。 他们 发现， 垃圾 分类 不但 让 环境 变 得 更 干净， 而且 有些 东西 还 能 重新 使用， 节约 了 不 少 资源。 虽然 只是 一 个 小 小 的 变化， 但是 对 保护 环境 来 说， 意义 很 大。",
      "tr": "En los últimos años muchas ciudades piden a los vecinos separar la basura. En general se divide en cuatro tipos: reciclable, de cocina, peligrosa y el resto. Al principio mucha gente lo veía complicado y se equivocaba. Los trabajadores del barrio pusieron cubos de colores en el portal y explicaron con paciencia. A los seis meses la mayoría ya tenía el hábito. Descubrieron que separar no solo deja el entorno más limpio, sino que algunas cosas se reutilizan y se ahorran recursos. Es un cambio pequeño, pero muy significativo para proteger el medio ambiente.",
-     "question": "刚开始人们为什么觉得麻烦？",
+     "question": "刚开始的时候情况怎么样？",
      "options": [
-      "常常分错",
+      "很多人觉得麻烦，常常分错",
       "垃圾桶太少",
       "没有时间"
      ],
@@ -629,8 +637,8 @@
      "question": "社区的工作人员做了什么？",
      "options": [
       "放了不同颜色的垃圾桶，耐心地说明",
-      "罚了很多钱",
-      "把垃圾运走了"
+      "对分错的人罚了很多钱",
+      "替居民把垃圾都运走了"
      ],
      "answer": 0,
      "part": [
@@ -647,8 +655,8 @@
      "question": "垃圾分类有什么好处？",
      "options": [
       "环境更干净，还能节约资源",
-      "垃圾变得更多",
-      "房子更便宜"
+      "垃圾反而变得更多了",
+      "附近的房子变得更便宜"
      ],
      "answer": 0,
      "part": [
@@ -686,8 +694,8 @@
      "question": "小王面试的时候怎么样？",
      "options": [
       "很紧张，话说不清楚",
-      "非常轻松",
-      "迟到了"
+      "非常轻松，回答得很快",
+      "因为紧张而迟到了"
      ],
      "answer": 0,
      "part": [
@@ -704,8 +712,8 @@
      "question": "面试的人是怎么做的？",
      "options": [
       "笑着让他慢慢说",
-      "批评了他",
-      "让他回家"
+      "批评他准备得不够",
+      "让他先回家再来"
      ],
      "answer": 0,
      "part": [
@@ -722,8 +730,8 @@
      "question": "小王为什么得到了这份工作？",
      "options": [
       "公司需要认真、诚实、愿意学习的人",
-      "他什么都懂",
-      "他认识经理"
+      "他回答对了所有的问题",
+      "他和公司的经理是老朋友"
      ],
      "answer": 0,
      "part": [
@@ -740,8 +748,8 @@
      "question": "经理的话想说明什么？",
      "options": [
       "态度比知识更重要",
-      "面试并不重要",
-      "大公司不太好"
+      "面试其实并不重要",
+      "大公司没有小公司好"
      ],
      "answer": 0,
      "part": [
@@ -779,8 +787,8 @@
      "question": "老街以前是什么样子？",
      "options": [
       "房子低矮，路很窄，下雨时到处是水",
-      "非常热闹",
-      "商店很多"
+      "街上非常热闹，商店也多",
+      "街两边有很多商店和饭馆"
      ],
      "answer": 0,
      "part": [
@@ -797,8 +805,8 @@
      "question": "现在老街有什么变化？",
      "options": [
       "路变宽了，商店和饭馆多了",
-      "房子变得更矮了",
-      "街上的人变少了"
+      "房子变得比以前更矮了",
+      "街上的人比过去少多了"
      ],
      "answer": 0,
      "part": [
@@ -815,8 +823,8 @@
      "question": "老人们觉得什么变少了？",
      "options": [
       "邻居之间的联系",
-      "生活的方便",
-      "街上的人"
+      "日常生活的方便",
+      "街上来往的人"
      ],
      "answer": 0,
      "part": [
@@ -833,8 +841,8 @@
      "question": "作者的态度是：",
      "options": [
       "发展的同时也失去了宝贵的东西",
-      "对变化完全满意",
-      "对变化非常生气"
+      "对所有的变化都完全满意",
+      "对这样的变化感到非常生气"
      ],
      "answer": 0,
      "part": [
@@ -872,8 +880,8 @@
      "question": "医生提醒我们什么？",
      "options": [
       "适当的运动能缓解压力",
-      "应该多休息",
-      "不要上班"
+      "下班以后应该多躺着休息",
+      "压力大时不要去上班"
      ],
      "answer": 0,
      "part": [
@@ -890,8 +898,8 @@
      "question": "运动以后人们为什么心情变好？",
      "options": [
       "身体产生让人心情变好的物质",
-      "听了音乐",
-      "吃了好吃的"
+      "一边运动一边听了音乐",
+      "运动后吃了好吃的东西"
      ],
      "answer": 0,
      "part": [
@@ -926,8 +934,8 @@
      "question": "怎样比较容易坚持？",
      "options": [
       "找一个朋友一起运动",
-      "一个人去",
-      "不告诉别人"
+      "最好一个人自己去",
+      "不告诉别人，自己悄悄去"
      ],
      "answer": 0,
      "part": [

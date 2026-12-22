@@ -49,8 +49,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "这 门 [地理] 课， 老师 讲 [读音]， 也 讲 [发音]。",
-     "tr": "En esta clase de geografía el profesor explica la lectura y la pronunciación."
+     "text": "他 很 喜欢 学 [地理]。 这个 字 的 [读音] 是 什么？ 他 的 [发音] 很 标准。",
+     "tr": "Le gusta mucho la geografía. ¿Cómo se lee este carácter? Su pronunciación es muy buena."
     },
     {
      "text": "我 [化学] 考试 [及格] 了， 还 听 了 一 个 [讲座]， 买 了 [教材]。",
@@ -107,8 +107,8 @@
      "question": "女的现在怎么样？",
      "options": [
       "感冒更严重了",
-      "已经好了",
-      "在医院工作"
+      "感冒已经完全好了",
+      "现在在一家医院工作"
      ],
      "answer": 0,
      "tr": "¿Ya se te quitó el resfriado? / No solo no, sino que empeoró; hoy pienso ir al hospital.",
@@ -129,8 +129,8 @@
      "question": "男的是什么意思？",
      "options": [
       "他可能是忘了",
-      "他是故意的",
-      "他没有搬家"
+      "他一定是故意这样做的",
+      "他还没有搬家"
      ],
      "answer": 0,
      "tr": "¡Se mudó sin avisarme! / Al fin y al cabo estos días tiene demasiado, quizá se olvidó.",
@@ -147,8 +147,8 @@
      "question": "为什么这家店周末人多？",
      "options": [
       "菜好吃，价格较低",
-      "位置很近",
-      "服务员很热情"
+      "离大家的住处很近",
+      "服务员对客人很热情"
      ],
      "answer": 0,
      "tr": "Los platos de este restaurante son bastante buenos y los precios más bajos, así que los fines de semana siempre hay cola. Alguien incluso esperó dos horas.",
@@ -166,11 +166,11 @@
        "text": "我才不信呢，反正他当时也在场。"
       }
      ],
-     "question": "女的相信男的说的话吗？",
+     "question": "女的相信他说的话吗？",
      "options": [
       "不相信",
       "相信",
-      "没有说"
+      "不太确定"
      ],
      "answer": 0,
      "tr": "Dice que no sabía nada de esto. / Yo no lo creo; de todos modos él estaba allí.",

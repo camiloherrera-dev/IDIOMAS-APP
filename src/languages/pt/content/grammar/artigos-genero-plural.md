@@ -14,7 +14,7 @@ order: 111
 El artículo te dice el género: por eso en el curso los sustantivos aparecen con su artículo (**o dente**, **a casa**).
 
 ## Reglas del género
-- Casi siempre, **-o** es masculino y **-a** es femenino: *o colega, a escola*.
+- Casi siempre, **-o** es masculino y **-a** es femenino: *o livro, a escola*.
 - Las palabras en **-ade**, **-ção** y **-gem** son femeninas: *a faculdade, a viagem*.
 - Algunas palabras en **-a** son masculinas: **o dia**, **o problema**, **o mapa**. Y **a mão** (la mano) es femenina aunque termine en -o.
 - Muchos sustantivos de personas cambian la terminación: *o irmão, a irmã*; otros solo cambian el artículo: *o colega, a colega*.

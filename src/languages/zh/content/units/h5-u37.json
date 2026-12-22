@@ -80,8 +80,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "她 在 [舞台] 上 看 了 一 场 [戏]， 是 一 出 [戏剧]。",
-     "tr": "Vio una obra de teatro en el escenario."
+     "text": "她 在 剧场 看 了 一 场 [戏]， 是 一 出 [戏剧]。 演员 在 [舞台] 上 表演。",
+     "tr": "Vio una obra en el teatro. Los actores actúan en el escenario."
     },
     {
      "text": "周末 我 喜欢 [休闲]， 他 是 [选手]， 要 [训练]， 也 是 [业余] 的。",
@@ -111,8 +111,8 @@
      "tr": "Esta película la rodó una productora y es muy entretenida."
     },
     {
-     "text": "这个 [展览] 展出 了 很 多 画， 这 是 [展示]， [展出] 的 时候， 大家 都 有 [掌声]。",
-     "tr": "Esta exposición muestra muchos cuadros y al exhibirlos todos aplaudieron."
+     "text": "这个 [展览] 展出 了 很 多 画。 他 向 大家 [展示] 了 自己 的 作品， 现场 响 起 了 [掌声]。",
+     "tr": "Esta exposición muestra muchos cuadros. Él les mostró a todos su obra y el lugar se llenó de aplausos."
     }
    ]
   },
@@ -152,8 +152,8 @@
      "question": "运动会改到什么时候？",
      "options": [
       "下个星期六",
-      "明天",
-      "下个月"
+      "改到明天上午",
+      "推迟到下个月"
      ],
      "answer": 0,
      "tr": "Atención, alumnos: por el tiempo, la competición de mañana pasa al sábado de la semana que viene. Avísense unos a otros para no equivocarse de hora.",
@@ -174,8 +174,8 @@
      "question": "退包有什么要求？",
      "options": [
       "七天以内，包装完整",
-      "必须有发票",
-      "不能退"
+      "必须带着发票和银行卡",
+      "任何情况都不能退"
      ],
      "answer": 0,
      "tr": "Perdone, ¿puedo devolver este bolso? / Sí, pero dentro de siete días y sin dañar el embalaje.",
@@ -196,8 +196,8 @@
      "question": "男的现在不能做什么？",
      "options": [
       "参加活动",
-      "注册",
-      "交钱"
+      "重新注册账号",
+      "提前交钱报名"
      ],
      "answer": 0,
      "tr": "No veo tu nombre en la lista. / Perdón, aún no me he registrado; solo después podré participar.",
@@ -220,7 +220,7 @@
       "努力",
       "复杂",
       "销量",
-      "明显",
+      "危险",
       "始终",
       "快"
      ],

@@ -15,7 +15,7 @@ order: 432
 
 ## 得厉害
 
-«Hasta un punto fuerte»: 牙疼**得厉害** · 人多**得厉害**.
+«Hasta un punto fuerte»: 牙疼**得厉害** · 路堵**得厉害**.
 
 ## Comparación
 
@@ -39,6 +39,6 @@ order: 432
 他的牙疼得厉害。 | Le duele mucho la muela.
 今天冷得厉害，多穿点儿。 | Hoy hace un frío tremendo, abrígate.
 你放心，这件事我办得了。 | Tranquilo, de esto me encargo yo.
-这条路太小，大车过不了。 | Esta calle es muy estrecha, los camiones no pasan.
-这家店的人多得厉害。 | Esta tienda está llenísima.
+这座桥太小，大车过不了。 | Este puente es muy pequeño, los camiones no pasan.
+他咳嗽得厉害。 | Tose muchísimo.
 ```

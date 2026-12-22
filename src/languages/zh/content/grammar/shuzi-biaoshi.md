@@ -20,7 +20,7 @@ order: 433
 
 ## Veces
 
-**两倍** = «el doble de»: 今年的收入是去年的**两倍**. Ojo: «aumentó el doble» (增加了一倍) ≠ «es el doble» (是…的两倍).
+**两倍** = «el doble de»: 今年的收入是去年的**两倍**. Ojo: 增加了一倍 = 是原来的两倍 (se duplicó); 增加了两倍 = 是原来的三倍 (se triplicó).
 
 ## Ejemplos
 

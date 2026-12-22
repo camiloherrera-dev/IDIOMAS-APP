@@ -32,6 +32,22 @@
     {
      "text": "[入口] 在 那边， 出口 在 这边。",
      "tr": "La entrada es por allá y la salida por acá."
+    },
+    {
+     "text": "这 件 衣服 十 天 [内] 可以 换。",
+     "tr": "Esta prenda se puede cambiar en un plazo de diez días."
+    },
+    {
+     "text": "[前方] 有 一 座 桥。",
+     "tr": "Al frente hay un puente."
+    },
+    {
+     "text": "这个 [区] 的 环境 很 好。",
+     "tr": "El entorno de esta zona es muy bueno."
+    },
+    {
+     "text": "这样 做 可以 [省] 很 多 钱。",
+     "tr": "Hacerlo así ahorra mucho dinero."
     }
    ]
   },
@@ -70,6 +86,10 @@
     {
      "text": "他 住 在 [市区]， 上班 很 方便。",
      "tr": "Vive en la zona urbana, le queda fácil ir al trabajo."
+    },
+    {
+     "text": "中国 的 [西部] 有 很 多 山。",
+     "tr": "En el oeste de China hay muchas montañas."
     }
    ]
   },
@@ -177,7 +197,7 @@
      "instruction": "Parte 3. Elige la frase que encaja en cada hueco.",
      "text": "以前我不会做饭，每天都在外面吃。后来朋友说{1}，我就开始自己学。刚开始做得不好吃，{2}。现在我已经会做十几个菜了，{3}。",
      "options": [
-      "有时候连盐都放多了",
+      "有时候连盐都忘了放",
       "家人和朋友都说味道不错",
       "自己做的饭更健康也更便宜",
       "我每天都去饭馆吃饭"
@@ -187,7 +207,7 @@
       0,
       1
      ],
-     "tr": "Antes no sabía cocinar y comía fuera todos los días. Luego un amigo me dijo que cocinar uno mismo es más sano y barato, y empecé a aprender. Al principio salía mal; a veces hasta echaba demasiada sal. Ahora ya sé hacer más de diez platos y mi familia y mis amigos dicen que saben bien."
+     "tr": "Antes no sabía cocinar y comía fuera todos los días. Luego un amigo me dijo que cocinar uno mismo es más sano y barato, y empecé a aprender. Al principio salía mal; a veces hasta se me olvidaba la sal. Ahora ya sé hacer más de diez platos y mi familia y mis amigos dicen que saben bien."
     }
    ]
   },
@@ -224,8 +244,8 @@
      "question": "那位老人做了什么？",
      "options": [
       "给“我”指路，还请“我”喝茶",
-      "卖水果给“我”",
-      "带“我”去景点"
+      "卖了一些水果给“我”",
+      "带“我”去了一个景点"
      ],
      "answer": 0,
      "part": [

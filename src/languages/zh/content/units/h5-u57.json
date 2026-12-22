@@ -170,8 +170,8 @@
      "tr": "Si no te esfuerzas, no tendrás éxito."
     },
     {
-     "text": "[不] 见 [不] 走， 我 等 你。",
-     "tr": "No me iré hasta verte; te espero."
+     "text": "[没有] 你 的 支持， [就没有] 今天 的 我。",
+     "tr": "Sin tu apoyo, no sería quien soy hoy."
     },
     {
      "text": "[再] 忙， 他 [也] 会 给 家 里 打电话。",
@@ -190,8 +190,8 @@
      "tr": "Estudio chino para ir a estudiar a China."
     },
     {
-     "text": "你 [再] 说 一 遍， 我 [也] 不 信。",
-     "tr": "Aunque lo repitas, no te creo."
+     "text": "你 [再] 怎么 说， 我 [也] 不 信。",
+     "tr": "Por más que digas, no te creo."
     }
    ],
    "choices": [
@@ -227,8 +227,8 @@
      "question": "会议为什么推迟了？",
      "options": [
       "经理上午有客人",
-      "天气不好",
-      "大家都很忙"
+      "外面天气不太好",
+      "大家这几天都很忙"
      ],
      "answer": 0,
      "tr": "¿La reunión de mañana pasó a la tarde? / Sí, el gerente tiene visitas por la mañana, así que se retrasó dos horas.",
@@ -250,8 +250,8 @@
      "question": "女的对新工作的感觉是：",
      "options": [
       "同事好，但有点儿紧张",
-      "很不满意",
-      "一点儿也不忙"
+      "对工作很不满意",
+      "工作一点儿也不忙"
      ],
      "answer": 0,
      "tr": "¿Te estás acostumbrando al nuevo trabajo? / Los compañeros son muy amables; solo que al principio hay demasiado y estoy algo nerviosa.",
@@ -269,8 +269,8 @@
      "question": "说话人认为什么是真正的朋友？",
      "options": [
       "遇到困难时愿意帮助你的人",
-      "数量很多的朋友",
-      "和你一样的人"
+      "数量很多的好朋友",
+      "想法和你完全一样的人"
      ],
      "answer": 0,
      "tr": "Se dice que con muchos amigos el camino es fácil. Pero un verdadero amigo no depende del número sino de la sinceridad: quien te ayuda en las dificultades.",
@@ -282,7 +282,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "这个箱子太重了，你能帮我抬一下吗？"
+       "text": "这个箱子太重了，你能帮我搬一下吗？"
       },
       {
        "s": "M",
@@ -291,9 +291,9 @@
      ],
      "question": "男的要做什么？",
      "options": [
-      "把箱子抬进去",
-      "打开门",
-      "找人帮忙"
+      "一个人搬箱子",
+      "先把门打开",
+      "去找别人来帮忙"
      ],
      "answer": 0,
      "tr": "Esta caja pesa mucho, ¿me ayudas a levantarla? / Claro; abre la puerta y yo solo puedo.",
@@ -334,8 +334,8 @@
      "question": "这个办法的目的是什么？",
      "options": [
       "让孩子喜欢读书",
-      "让书店多赚钱",
-      "建更多的公园"
+      "让书店多赚一些钱",
+      "在城市里建更多公园"
      ],
      "answer": 0,
      "tr": "Para que a los niños les guste leer, la ciudad abrió muchas pequeñas librerías en los parques. Pueden leer gratis o intercambiar libros con otros. Es muy popular.",

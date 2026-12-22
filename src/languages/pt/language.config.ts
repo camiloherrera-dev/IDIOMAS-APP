@@ -23,6 +23,7 @@ const pt: LanguagePack = {
     { id: 'A1', name: 'A1 · Principiante' },
     { id: 'A2', name: 'A2 · Básico' },
     { id: 'B1', name: 'B1 · Intermedio' },
+    { id: 'B2', name: 'B2 · Intermedio alto' },
   ],
   answerCheck: { diacritics: 'lenient', typoTolerance: true },
   loadContent: () =>
@@ -31,6 +32,7 @@ const pt: LanguagePack = {
       vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
       grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
       legacy: () => import('./content/legacy.json').then((m) => m.default),
+      glossary: () => import('./content/glossary.json').then((m) => m.default),
       legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
     }),
   exercises: [ptConjugatePlugin],

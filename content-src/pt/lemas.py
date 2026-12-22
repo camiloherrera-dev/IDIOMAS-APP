@@ -136,6 +136,7 @@ class Lexicon:
         self.free = set()        # formas de base.txt y cognados: se pueden usar desde el principio de su nivel
         self.cognates = set()    # formas aceptadas como cognado transparente (salen en el informe)
         self.verb_forms = {}
+        self.lemma = {}          # forma de base.txt o cognados.txt → su lema (para la glosa)
 
     def add(self, form, level, term=None, order=None):
         f = form.lower()
@@ -165,6 +166,7 @@ class Lexicon:
             for g in forms:
                 self.add(g, lv)
                 self.free.add(g.lower())
+                self.lemma.setdefault(g.lower(), lemma)
                 if cognate: self.cognates.add(g.lower())
 
     def _known(self, w):

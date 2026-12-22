@@ -71,12 +71,16 @@
      "tr": "El coche va lleno; átate bien los cordones."
     },
     {
-     "text": "他 写 了 一 份 [记录]， 我们 为 他 [纪念]。",
-     "tr": "Escribió un registro y lo recordamos en su honor."
+     "text": "他 写 了 一 份 [记录]。 我们 开 了 一 个 会 来 [纪念] 他。",
+     "tr": "Escribió un registro. Hicimos una reunión para recordarlo."
     },
     {
      "text": "请 [计算] 一下 价格， 书 上 有 [记载]。",
      "tr": "Calcula el precio, por favor; está registrado en el libro."
+    },
+    {
+     "text": "他 在 大学 的 中文 [系] 学习。",
+     "tr": "Estudia en el departamento de chino de la universidad."
     }
    ]
   },
@@ -261,7 +265,7 @@
      "question": "女的建议男的怎么做？",
      "options": [
       "每天走路半个小时",
-      "马上去跑步",
+      "从明天开始每天跑步",
       "多休息，别运动"
      ],
      "answer": 0,
@@ -278,8 +282,8 @@
      "question": "专家提醒大家什么？",
      "options": [
       "要抽时间和家人朋友见面",
-      "要少说话",
-      "要多工作"
+      "要尽量少说话",
+      "要多花时间工作"
      ],
      "answer": 0,
      "tr": "Los estudios muestran que quien charla con amigos suele estar de mejor ánimo y enferma menos. Los expertos recuerdan sacar tiempo para ver a familia y amigos aunque se esté ocupado."
@@ -299,8 +303,8 @@
      "question": "男的是什么看法？",
      "options": [
       "多喝水有好处，但不用太多",
-      "喝水没有用",
-      "应该喝更多"
+      "喝水对身体没有用",
+      "应该比现在喝得更多"
      ],
      "answer": 0,
      "tr": "Últimamente bebo ocho vasos de agua al día y noto la piel mejor. / Beber agua sienta bien, pero tampoco hace falta pasarse."

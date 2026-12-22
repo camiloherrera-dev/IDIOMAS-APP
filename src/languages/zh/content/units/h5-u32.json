@@ -84,8 +84,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "我 写 了 一 封 [信封]， 在 [阳台] 上 看 [邮票]。",
-     "tr": "Escribí una carta con sobre y miro los sellos en el balcón."
+     "text": "我 在 [信封] 上 写 了 地址， 在 [阳台] 上 看 [邮票]。",
+     "tr": "Escribí la dirección en el sobre y miro los sellos en el balcón."
     },
     {
      "text": "这些 [用品] 放 在 [住房] 里， 我们 在 做 [装饰] 和 [装修]。",
@@ -115,8 +115,8 @@
      "question": "他们在说什么？",
      "options": [
       "女孩儿的心情",
-      "她的工作",
-      "她的考试"
+      "她最近的工作",
+      "她的考试成绩"
      ],
      "answer": 0,
      "tr": "Hoy parece que no está muy contenta. / Parece que tiene algo en la cabeza; no dice ni una palabra.",
@@ -127,7 +127,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "他跑得像风似的，一会儿就不见了。大家仿佛还没有反应过来，比赛就已经结束了。"
+       "text": "他跑得像风似的，一会儿就不见了。大家还没反应过来，比赛就已经结束了。"
       }
      ],
      "question": "他跑得怎么样？",
@@ -201,8 +201,8 @@
      "question": "睡眠不足会有什么后果？",
      "options": [
       "很累，注意力下降，容易生病",
-      "身体变强",
-      "记忆力变好"
+      "身体变强，也更有精神",
+      "记忆力变好，学习更快"
      ],
      "answer": 0,
      "part": [
@@ -256,7 +256,7 @@
      "options": [
       "按时睡觉和起床",
       "睡得越长越好",
-      "白天多睡"
+      "白天多睡一会儿"
      ],
      "answer": 0,
      "part": [

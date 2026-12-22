@@ -33,6 +33,18 @@
     {
      "text": "这个 [人才] 在 [人群] 里 很 受 欢迎， 是 个 有名 的 [人物]。",
      "tr": "Este talento es muy popular entre la gente y es un personaje conocido."
+    },
+    {
+     "text": "这 位 [女子] 是 我们 的 老师。",
+     "tr": "Esta mujer es nuestra profesora."
+    },
+    {
+     "text": "过年 时， 我们 要 回 家 看 [亲人]。",
+     "tr": "En Año Nuevo volvemos a casa a ver a la familia."
+    },
+    {
+     "text": "他 的 爸爸 是 一 位 [商人]。",
+     "tr": "Su padre es comerciante."
     }
    ]
   },
@@ -93,6 +105,26 @@
     {
      "text": "过 马路 的 时候， [行人] 要 看 红绿灯。",
      "tr": "Al cruzar la calle, los peatones deben mirar el semáforo."
+    },
+    {
+     "text": "[消费者] 都 想 买 便宜 的 东西。",
+     "tr": "Todos los consumidores quieren comprar cosas baratas."
+    },
+    {
+     "text": "[新郎] 和 新娘 都 很 高兴。",
+     "tr": "El novio y la novia están muy contentos."
+    },
+    {
+     "text": "今天 的 [新娘] 非常 漂亮。",
+     "tr": "La novia de hoy está muy hermosa."
+    },
+    {
+     "text": "公司 来 了 几 个 [新人]。",
+     "tr": "A la empresa llegaron algunos recién llegados."
+    },
+    {
+     "text": "他 是 一 位 有名 的 [学者]。",
+     "tr": "Es un erudito famoso."
     }
    ]
   },
@@ -121,6 +153,22 @@
     {
      "text": "很 多 [志愿者] 来 帮忙， [专家] 也 给 了 很 多 建议。",
      "tr": "Muchos voluntarios vinieron a ayudar y los expertos también dieron muchos consejos."
+    },
+    {
+     "text": "他们 是 年轻 的 [一代]。",
+     "tr": "Ellos son la joven generación."
+    },
+    {
+     "text": "这 家 工厂 有 三 百 名 [职工]。",
+     "tr": "Esta fábrica tiene trescientos trabajadores."
+    },
+    {
+     "text": "我们 受到 了 [主人] 的 欢迎。",
+     "tr": "Fuimos bien recibidos por el anfitrión."
+    },
+    {
+     "text": "父母 都 希望 [子女] 过 得 好。",
+     "tr": "Los padres quieren que sus hijos vivan bien."
     }
    ]
   },
@@ -139,8 +187,8 @@
      "question": "网上学习的好处是什么？",
      "options": [
       "不受时间和地点的限制",
-      "老师在旁边看着",
-      "不用写作业"
+      "有老师一直在旁边看着",
+      "不用写作业，也不用考试"
      ],
      "answer": 0,
      "part": [
@@ -157,8 +205,8 @@
      "question": "网上学习的缺点是什么？",
      "options": [
       "有的人很难坚持，对眼睛也不好",
-      "课程内容太少",
-      "回答问题很慢"
+      "课程的内容太少，不够丰富",
+      "问老师问题，回答得很慢"
      ],
      "answer": 0,
      "part": [
@@ -175,8 +223,8 @@
      "question": "专家有什么建议？",
      "options": [
       "网上学习和课堂学习结合起来",
-      "只在网上学习",
-      "不要休息"
+      "应该只在网上学习",
+      "为了成绩，中间不要休息"
      ],
      "answer": 0,
      "part": [
