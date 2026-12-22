@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { buildContent } from '@/core/content/build';
 import { CORE_PLUGINS } from '@/core/exercises';
-import { buildLessonSession, flattenLessons } from '@/core/lessons';
+import { buildLessonSession, flattenLessons, isUnlocked } from '@/core/lessons';
 import { seeded } from '@/core/lessons/random';
 import { parseSentence } from '@/core/lessons/sentences';
 import type { LanguageContent } from '@/core/types';
@@ -86,14 +86,14 @@ describe('curso de inglés', () => {
   });
 
   it.each(['A1', 'A2'])('%s tiene sus 14 unidades y ninguna lección de vocabulario está vacía', (level) => {
-    const units = content.units.filter((u) => u.level === level);
+    const units = content.units.filter((u) => u.level === level && !u.id.endsWith('-u00'));
     expect(units).toHaveLength(14);
     for (const u of units)
       for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
   });
 
   it('B1: tiene sus 16 unidades, lecciones con 4 o más palabras y cada ficha trae definición y colocación', () => {
-    const units = content.units.filter((u) => u.level === 'B1');
+    const units = content.units.filter((u) => u.level === 'B1' && !u.id.endsWith('-u00'));
     expect(units).toHaveLength(16);
     for (const u of units)
       for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
@@ -107,7 +107,7 @@ describe('curso de inglés', () => {
   });
 
   it('B2: tiene sus 12 unidades, lecciones con 4 o más palabras y cada ficha trae definición y colocación', () => {
-    const units = content.units.filter((u) => u.level === 'B2');
+    const units = content.units.filter((u) => u.level === 'B2' && !u.id.endsWith('-u00'));
     expect(units).toHaveLength(12);
     for (const u of units)
       for (const l of u.lessons) if (l.kind === 'vocab') expect(l.vocab.length, l.id).toBeGreaterThanOrEqual(4);
@@ -131,6 +131,52 @@ describe('curso de inglés', () => {
       expect(t.extra?.collocation, t.term).toBeTruthy();
     }
   });
+
+  it.each([
+    ['A2', ['A1']],
+    ['B1', ['A1', 'A2']],
+    ['B2', ['A1', 'A2', 'B1']],
+    ['C1', ['A1', 'A2', 'B1', 'B2']],
+  ])(
+    '%s abre con la unidad 0: repaso opcional de la gramática de %j, una pregunta por punto y distinta cada vez',
+    (level, before) => {
+      const u0 = content.units.find((u) => u.id === `en-${level.toLowerCase()}-u00`)!;
+      expect(u0, 'unidad 0').toBeDefined();
+      expect(u0.boss).toBe(false);
+      expect(content.units.filter((u) => u.level === level)[0]).toBe(u0);
+      for (const prev of before)
+        expect(
+          u0.lessons.some((l) => l.title.includes(`: ${prev}`)),
+          prev,
+        ).toBe(true);
+      const all = flattenLessons(content);
+      for (const l of u0.lessons) {
+        expect(l.optional, l.id).toBe(true);
+        expect(l.sampleBySkill, l.id).toBe(true);
+        expect(
+          isUnlocked(
+            all.find((r) => r.lesson.id === l.id)!,
+            all,
+            new Set(),
+          ),
+        ).toBe(true);
+        const skills = new Set(l.sentences.map((x) => x.skill));
+        expect(l.questions, l.id).toBe(skills.size);
+        // cada punto aporta al menos 4 frases para que las sesiones no se repitan, y su guía existe
+        for (const sk of skills) {
+          expect(l.sentences.filter((x) => x.skill === sk).length, sk).toBeGreaterThanOrEqual(4);
+          expect(
+            content.guides.some((g) => g.id === sk),
+            sk,
+          ).toBe(true);
+        }
+        const a = buildLessonSession(l, content, { introduce: false, lang: en, rand: seeded(1) });
+        const b = buildLessonSession(l, content, { introduce: false, lang: en, rand: seeded(2) });
+        expect(a.length, l.id).toBe(l.questions);
+        expect(a.map((i) => i.key).join()).not.toBe(b.map((i) => i.key).join());
+      }
+    },
+  );
 
   it('A2: verbos frasales y falsos amigos quedan bien en la ficha', () => {
     const find = (t: string) => content.vocab.find((x) => x.term === t);
