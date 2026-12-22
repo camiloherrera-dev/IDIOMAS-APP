@@ -161,11 +161,11 @@
      ],
      "question": "男的为什么想换工作？",
      "options": [
+      "原来的公司工资实在太低了",
       "想在新的环境里学到新东西",
-      "原来的公司工资太低了",
-      "和原来的同事关系不好"
+      "和原来的同事关系都不太好"
      ],
-     "answer": 0,
+     "answer": 1,
      "tr": "F: Siéntese, por favor. Primero preséntese brevemente. / M: Claro. Estudié economía en la universidad y, al graduarme, trabajé tres años en una empresa, encargándome de contactar a los clientes y organizar el transporte. / F: Suena a bastante experiencia. ¿Y por qué quiere dejar su empresa anterior? / M: En realidad, el sueldo en la empresa anterior no era malo y los compañeros eran amables. Pero llevo tres años haciendo el mismo trabajo y ya no aprendo nada nuevo, así que quiero cambiar a un ambiente que me exija más. / F: Este puesto implica viajar con frecuencia, a veces dos semanas al mes fuera. ¿Cree que se adaptaría? / M: Sin problema. Siempre me ha gustado ir a distintos lugares y, además, todavía no me he casado, así que tengo más libertad de tiempo. / F: ¿Y cuál cree que es su mayor defecto? / M: Soy un poco demasiado cuidadoso; a veces, por un problema pequeño, gasto mucho tiempo. Pero estoy aprendiendo a terminar primero y mejorar después."
     },
     {
@@ -206,11 +206,11 @@
      ],
      "question": "从对话可以知道，男的对这份工作的态度是什么？",
      "options": [
-      "觉得工资太低，已经拒绝了",
       "有兴趣，但需要再想一想",
+      "觉得工资太低，已经拒绝了",
       "想马上上班，不再考虑了"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": "M: Gerente, ya que llegamos aquí en la entrevista, quisiera preguntar por el sueldo. / F: Claro. Periodo de prueba de tres meses con seis mil al mes y, al quedar fijo, sube a ocho mil. / M: En mi empresa anterior me pagaban diez mil, así que ocho mil es algo menos de lo que esperaba. / F: Lo entiendo. Pero nuestra empresa ofrece muchas capacitaciones y cada año quince días de vacaciones pagadas. / M: Eso sí es muy atractivo. ¿Y cómo se cuentan las horas extra? / F: No fomentamos las horas extra; si son inevitables, se pagan por hora o se cambian por descanso. / M: Me parece razonable. Voy a pensarlo con calma y le devuelvo la llamada en dos días, ¿le parece? / F: Por supuesto. Todavía entrevistaremos a otras personas, así que avísenos cuanto antes."
     },
     {
@@ -218,7 +218,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "小王昨天去一家公司面试。尽管他事先准备了很久，可是面试的时候还是非常紧张，回答问题时声音很小，以至于经理需要请他重复好几次。面试结束后，他觉得自己表现得很差，一点儿希望也没有。没想到今天上午公司居然打来电话，说请他下个星期一去上班。经理说，虽然他有点儿紧张，但是回答得很诚实，而且对工作很有兴趣，这一点比什么都重要。小王听了以后，高兴得一晚上都没睡好。"
+       "text": "小王昨天去一家公司面试。尽管他事先准备了很久，可是面试的时候还是非常紧张，回答问题时声音很小，以至于经理需要请他重复好几次。面试结束后，他觉得自己表现得很差，一点儿希望也没有。没想到今天上午公司居然打来电话，说请他下个星期一去上班。经理说，虽然他有点儿紧张，但是回答得很诚实，而且对工作很有兴趣，这一点比什么都重要。小王听了以后，高兴得差点儿跳起来。"
       }
      ],
      "question": "经理为什么决定要小王？",
@@ -228,7 +228,7 @@
       "他以前在这家公司工作过"
      ],
      "answer": 1,
-     "tr": "Ayer Xiao Wang fue a una entrevista en una empresa. Aunque se había preparado mucho de antemano, en la entrevista estaba muy nervioso y hablaba tan bajito que el gerente tuvo que pedirle que repitiera varias veces. Al terminar, sintió que le había ido muy mal y que no había ninguna esperanza. Pero esta mañana, increíblemente, la empresa llamó para decirle que empezara a trabajar el próximo lunes. El gerente dijo que, aunque estaba un poco nervioso, respondió con honestidad y mostró interés por el trabajo, y eso importa más que cualquier otra cosa. Al oírlo, Xiao Wang quedó tan feliz que no pudo dormir bien en toda la noche."
+     "tr": "Ayer Xiao Wang fue a una entrevista en una empresa. Aunque se había preparado mucho de antemano, en la entrevista estaba muy nervioso y hablaba tan bajito que el gerente tuvo que pedirle que repitiera varias veces. Al terminar, sintió que le había ido muy mal y que no había ninguna esperanza. Pero esta mañana, increíblemente, la empresa llamó para decirle que empezara a trabajar el próximo lunes. El gerente dijo que, aunque estaba un poco nervioso, respondió con honestidad y mostró interés por el trabajo, y eso importa más que cualquier otra cosa. Al oírlo, Xiao Wang se puso tan feliz que casi salta de la alegría."
     },
     {
      "type": "dialogue",
@@ -241,10 +241,10 @@
      "question": "说话人建议怎样选择工作？",
      "options": [
       "先选工资最高的工作",
-      "选离家最近的工作",
-      "先考虑兴趣和发展机会"
+      "先考虑兴趣和发展机会",
+      "选离家最近的工作"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": "Al buscar trabajo, mucha gente solo mira si el sueldo es alto, pero eso en realidad no es lo más importante. Más que elegir un trabajo bien pagado que no te gusta, es mejor elegir uno que te permita progresar continuamente, porque el sueldo puede subir poco a poco, pero el tiempo desperdiciado no vuelve. Además, si el trabajo te interesa, no te cansarás y lo harás mejor. Por eso se ve que, al elegir trabajo, primero hay que pensar en los intereses y en el desarrollo personal."
     }
    ]

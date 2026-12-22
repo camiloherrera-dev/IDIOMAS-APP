@@ -150,10 +150,10 @@
      "question": "市政府三个月以后会怎么做？",
      "options": [
       "取消所有的公共汽车线路",
-      "禁止出租车进入市中心",
-      "看实际效果再决定是否继续"
+      "看实际效果再决定是否继续",
+      "禁止出租车进入市中心"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": "A partir del primero del próximo mes, en varias calles principales del centro de la ciudad se prohibirá el paso de carros particulares; solo podrán entrar buses y taxis. El gobierno municipal explicó que en los últimos años hay cada vez más carros en el centro, lo que no solo causa trancones frecuentes sino que además afecta la calidad del aire. Para facilitar la movilidad de los ciudadanos, el gobierno añadirá además veinte rutas de bus y extenderá el horario del metro hasta las doce de la noche. Algunos dueños de tiendas temen que así haya menos clientes y se afecte el negocio. Ante esto, el gobierno dijo que dentro de tres meses decidirá, según la situación real, si continúa la medida."
     },
     {
@@ -194,29 +194,29 @@
      ],
      "question": "女的对拆老街是什么看法？",
      "options": [
-      "完全赞成，因为房子太旧",
       "理解发展，但希望保留老东西",
+      "完全赞成，因为房子太旧",
       "不关心，因为她不住在那里"
      ],
-     "answer": 1,
-     "tr": "M: ¿Viste las noticias de hoy? Van a demoler la calle antigua del centro. / F: ¿De verdad? ¿Esa calle no tiene más de cien años de historia? / M: Sí; el gobierno dice que las casas están muy viejas y hay problemas de seguridad, y piensan construir un centro comercial nuevo. / F: ¿Y qué pasa con quienes viven allí? Muchos ancianos han vivido allí toda la vida. / M: Dice la noticia que les darán casas nuevas, más grandes, pero lejos del centro de la ciudad. / F: No me parece adecuado. Los amigos y las costumbres de los ancianos están allí; si se van lejos les costará adaptarse. / M: Yo pienso igual. Además hay en esa calle varios restaurantes de antojos famosos que, demolidos, ya no se podrán comer. / F: En realidad no me opongo al desarrollo; solo espero que, mientras se desarrolla, también se conserven algunas cosas antiguas."
+     "answer": 0,
+     "tr": "M: ¿Viste las noticias de hoy? Van a demoler la calle antigua del centro. / F: ¿De verdad? ¿Esa calle no tiene más de cien años de historia? / M: Sí; el gobierno dice que las casas están muy viejas y hay problemas de seguridad, y piensan construir un centro comercial nuevo. / F: ¿Y qué pasa con quienes viven allí? Muchos ancianos llevan décadas viviendo allí. / M: Dice la noticia que les darán casas nuevas, más grandes, pero lejos del centro de la ciudad. / F: No me parece adecuado. Los amigos y las costumbres de los ancianos están allí; si se van lejos les costará adaptarse. / M: Yo pienso igual. Además en esa calle hay varios locales famosos de comida típica y, si la demuelen, ya no podremos volver a comer allí. / F: En realidad no me opongo al desarrollo; solo espero que, mientras se desarrolla, también se conserven algunas cosas antiguas."
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "N",
-       "text": "昨天晚上，城东的一家超市发生了一场小火。火是从后面的房间里先烧起来的，还好有一位顾客及时发现，马上通知了工作人员。超市里的二百多名顾客在十分钟之内全部安全离开，没有一个人受伤。救火的人接到电话后五分钟就赶到了，半个小时以后火就完全没有了。警察说，起火的原因可能是用电出了问题，具体情况还在调查。超市的经理表示，超市会暂时关门，等检查合格后再重新营业，并感谢那位顾客的帮助。"
+       "text": "昨天晚上，城东的一家超市发生了一起小火灾。火是从后面的房间里先烧起来的，还好有一位顾客及时发现，马上通知了工作人员。超市里的二百多名顾客在十分钟之内全部安全离开，没有一个人受伤。消防人员接到电话后五分钟就赶到了，半个小时以后火就被灭掉了。警察说，起火的原因可能是用电出了问题，具体情况还在调查。超市的经理表示，超市会暂时关门，等检查合格后再重新营业，并感谢那位顾客的帮助。"
       }
      ],
      "question": "为什么没有人受伤？",
      "options": [
-      "超市里当时没有顾客",
-      "火很小，自己就没有了",
-      "有人及时发现，大家很快离开了"
+      "有人及时发现，大家很快离开了",
+      "超市里当时一个顾客也没有",
+      "火很小，自己就灭了"
      ],
-     "answer": 2,
-     "tr": "Anoche se produjo un pequeño incendio en un supermercado del este de la ciudad. El fuego comenzó en una habitación de atrás y, por fortuna, un cliente lo descubrió a tiempo y avisó enseguida al personal. Más de doscientos clientes salieron sanos y salvos en diez minutos; nadie resultó herido. Los bomberos llegaron cinco minutos después de recibir la llamada y media hora más tarde el fuego estaba completamente apagado. La policía dijo que la causa pudo ser el desgaste de los cables eléctricos y que sigue investigando. El gerente anunció que el supermercado cerrará temporalmente y reabrirá cuando pase la inspección, y agradeció la ayuda de ese cliente."
+     "answer": 0,
+     "tr": "Anoche se produjo un pequeño incendio en un supermercado del este de la ciudad. El fuego comenzó en una habitación de atrás y, por fortuna, un cliente lo descubrió a tiempo y avisó enseguida al personal. Más de doscientos clientes salieron sanos y salvos en diez minutos; nadie resultó herido. Los bomberos llegaron cinco minutos después de recibir la llamada y media hora más tarde el fuego estaba completamente apagado. La policía dijo que la causa pudo ser un problema eléctrico y que sigue investigando. El gerente anunció que el supermercado cerrará temporalmente y reabrirá cuando pase la inspección, y agradeció la ayuda de ese cliente."
     },
     {
      "type": "dialogue",
@@ -247,7 +247,7 @@
       },
       {
        "s": "F",
-       "text": "我一定去。我觉得最好的办法是，让小店和超市各卖各的东西，不要完全竞争。"
+       "text": "我一定去。我觉得最好的办法是，让小店和超市各卖各的东西，不要直接竞争。"
       },
       {
        "s": "M",
@@ -261,7 +261,7 @@
       "他们会把价格降得更低"
      ],
      "answer": 1,
-     "tr": "F: ¿Supiste? Frente a la entrada de nuestro conjunto van a abrir un supermercado grande. / M: Sí, y hay quien se alegra y quien no. / F: ¿Por qué no? Con el supermercado, ¿comprar no es más cómodo? / M: Cómodo sí, pero dentro del conjunto hay unas tiendas pequeñas que llevan más de diez años; apenas abra el supermercado, sus ventas seguro se verán afectadas. / F: Eso es cierto. Pero si los precios son bajos, para la mayoría de los personas sigue siendo bueno. / M: Por eso la administración del conjunto hará una reunión mañana en la noche para escuchar opiniones. / F: Yo iré sin falta. Creo que lo mejor es que las tiendas y el supermercado vendan cosas distintas, para no competir del todo. / M: Buena idea; puedes plantearla en la reunión."
+     "tr": "F: ¿Supiste? Frente a la entrada de nuestro conjunto van a abrir un supermercado grande. / M: Sí, y hay quien se alegra y quien no. / F: ¿Por qué no? Con el supermercado, ¿comprar no es más cómodo? / M: Cómodo sí, pero dentro del conjunto hay unas tiendas pequeñas que llevan más de diez años; apenas abra el supermercado, sus ventas seguro se verán afectadas. / F: Eso es cierto. Pero si los precios son bajos, para la mayoría de las personas sigue siendo bueno. / M: Por eso la administración del conjunto hará una reunión mañana en la noche para escuchar opiniones. / F: Yo iré sin falta. Creo que lo mejor es que las tiendas y el supermercado vendan cosas distintas, para no competir directamente. / M: Buena idea; puedes plantearla en la reunión."
     }
    ]
   },

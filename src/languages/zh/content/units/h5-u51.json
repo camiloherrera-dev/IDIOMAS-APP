@@ -164,10 +164,10 @@
      "question": "女的最不满意男的哪一点？",
      "options": [
       "报告写得不够好",
-      "事先没有通知她会晚交",
-      "常常在家里处理家里的事"
+      "常常在家里处理家里的事",
+      "事先没有通知她会晚交"
      ],
-     "answer": 1,
+     "answer": 2,
      "tr": "F: Xiao Liu, ¿tienes un momento? Quiero hablar contigo del proyecto. / M: Claro, ¿qué pasó? Te ves algo molesta. / F: La semana pasada quedamos en que tú escribías la primera mitad del informe y yo la segunda. Pero ayer descubrí que tu parte todavía no ha sido entregada. / M: Lo siento mucho; últimamente tengo asuntos en casa y me retrasé. / F: Te entiendo, pero debiste avisarme con tiempo. Yo estaba esperando tu contenido, tanto que ni siquiera pude revisar mi parte. / M: Tienes razón; no pensé en tu situación. Hoy me quedo hasta tarde y mañana a primera hora te lo entrego. / F: El gerente lo verá pasado mañana y el tiempo ya es muy justo. / M: Tranquila, te lo aseguro. En adelante, si algo cambia, te aviso de inmediato. / F: Bien, confío en ti. Al fin y al cabo somos un equipo, y solo ayudándonos haremos bien las cosas."
     },
     {
@@ -199,7 +199,7 @@
       },
       {
        "s": "M",
-       "text": "可是公司有规定，迟到三次就要少给工资。"
+       "text": "可是公司有规定，迟到三次就要扣工资。"
       },
       {
        "s": "F",
@@ -216,12 +216,12 @@
      ],
      "question": "女的建议男的怎么做？",
      "options": [
+      "先和小马谈谈，了解他的困难",
       "立刻向经理报告小马迟到",
-      "假装什么都没有发现",
-      "先和小马谈谈，了解他的困难"
+      "假装什么都没有发现"
      ],
-     "answer": 2,
-     "tr": "M: Xiao Wang, creo que Xiao Zhao anda un poco raro; siempre llega tarde. / F: Yo también lo noté. ¿Sabes por qué? / M: Dicen que se mudó y ahora le toma dos horas en carro llegar a la empresa. / F: Ah, así que era eso. Con razón estos días se ve tan cansado. / M: Yo quería decírselo directamente al gerente, pero temo que piense que estoy acusándolo. / F: No corras a hablar con el gerente. Mejor primero preguntémosle a Xiao Zhao si necesita ayuda. / M: Pero la empresa tiene una norma: tres retardos y se descuenta el sueldo. / F: La norma es la norma, pero el gerente es una persona razonable. Si le explicamos la situación, quizá lo deje entrar un poco más tarde. / M: Buena idea. Entonces hablaré con él esta tarde; ¿cómo crees que sea mejor decírselo? / F: De forma directa, para que sepa que nos importa y no lo estamos criticando."
+     "answer": 0,
+     "tr": "M: Xiao Wang, creo que Xiao Ma anda un poco raro; siempre llega tarde. / F: Yo también lo noté. ¿Sabes por qué? / M: Dicen que se mudó y ahora le toca viajar dos horas para llegar a la empresa. / F: Ah, así que era eso. Con razón estos días se ve tan cansado. / M: Yo quería decírselo directamente al gerente, pero temo que piense que estoy acusándolo. / F: No corras a hablar con el gerente. Mejor primero preguntémosle a Xiao Ma si necesita ayuda. / M: Pero la empresa tiene una norma: tres llegadas tarde y se descuenta del sueldo. / F: La norma es la norma, pero el gerente es una persona razonable. Si le explicamos la situación, quizá lo deje entrar un poco más tarde. / M: Buena idea. Entonces hablaré con él esta tarde; ¿cómo crees que sea mejor decírselo? / F: De forma directa, para que sepa que nos importa y no lo estamos criticando."
     },
     {
      "type": "dialogue",
@@ -233,8 +233,8 @@
      ],
      "question": "小李的心情后来为什么变好了？",
      "options": [
-      "经理把项目交给了他",
-      "小周向他道歉了",
+      "经理把这个项目交给了他",
+      "小周向他认真地道歉了",
       "小周请他一起参加这个项目"
      ],
      "answer": 2,
@@ -245,16 +245,16 @@
      "turns": [
       {
        "s": "N",
-       "text": "在公司里，同事之间有矛盾是很正常的事。与其把不满放在心里，不如找一个合适的机会，平静地说出来。说话的时候，要注意不要批评对方的性格，而要说具体的事情，比如\"这份文件希望你下午五点以前交给我\"。这样，对方更容易接受。另外，也不要在别的同事面前说对方的坏话，因为这样做不但解决不了问题，反而会让事情变得更复杂。"
+       "text": "在公司里，同事之间有矛盾是很正常的事。与其把不满放在心里，不如找一个合适的机会，平静地说出来。说话的时候，要注意不要批评对方的性格，而要说具体的事情，比如“这份文件希望你下午五点以前交给我”。这样，对方更容易接受。另外，也不要在别的同事面前说对方的坏话，因为这样做不但解决不了问题，反而会让事情变得更复杂。"
       }
      ],
      "question": "说话人最不赞成哪种做法？",
      "options": [
-      "找机会平静地交流",
       "在别人面前说同事的坏话",
-      "说出具体的要求"
+      "找机会平静地和对方交流",
+      "把自己的要求说得具体一点儿"
      ],
-     "answer": 1,
+     "answer": 0,
      "tr": "En una empresa es muy normal que haya conflictos entre colegas. Más que guardarse la inconformidad, es mejor buscar un momento adecuado y decirla con calma. Al hablar, hay que evitar criticar el carácter de la otra persona y hablar de cosas concretas, por ejemplo: «Quisiera que me entregaras este documento antes de las cinco de la tarde». Así al otro le resultará más fácil aceptarlo. Además, tampoco hay que hablar mal del colega delante de otros, porque eso no solo no resuelve el problema sino que, al contrario, lo vuelve más complicado."
     }
    ]
