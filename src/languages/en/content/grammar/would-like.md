@@ -17,6 +17,6 @@ I would like some water, please. | Quisiera un poco de agua, por favor.
 Would you like some tea? | ¿Quieres un poco de té?
 I'd like a cup of coffee. | Quisiera una taza de café.
 What would you like? | ¿Qué quisiera?
-I want two eggs. | Quiero dos huevos.
+Would you like a cup of coffee? | ¿Quiere una taza de café?
 Would you like some soup? | ¿Le gustaría un poco de sopa?
 ```

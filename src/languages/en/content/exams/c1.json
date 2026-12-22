@@ -1688,57 +1688,265 @@
    "tr": "Habló con franqueza sobre sus errores."
   },
   {
-   "id": "en-x-c1-tran-0fe005e6",
+   "id": "en-x-c1-tran-9584cd64",
    "task": "transformacion",
    "ex": {
     "type": "gap-write",
     "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "She started this project two years ago.",
-    "text": "She ___ this project for two years.",
-    "keyword": "BEEN",
+    "lead": "The meeting had only just begun when the lights went out.",
+    "text": "No ___ than the lights went out.",
+    "keyword": "SOONER",
     "answers": [
-     "has been working on",
-     "has been doing"
+     "sooner had the meeting begun",
+     "sooner had the meeting started"
     ],
-    "solution": "She has been working on this project for two years."
+    "solution": "No sooner had the meeting begun than the lights went out."
    },
-   "guide": "narrativos-c1",
-   "tr": "Lleva dos años trabajando en este proyecto."
+   "guide": "enfasis-c1",
+   "tr": "Apenas había empezado la reunión cuando se apagaron las luces."
   },
   {
-   "id": "en-x-c1-tran-d31de3be",
+   "id": "en-x-c1-tran-f40d3698",
    "task": "transformacion",
    "ex": {
     "type": "gap-write",
     "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "They say that the president is old.",
-    "text": "The president ___ old.",
-    "keyword": "SAID",
+    "lead": "I did not realize the danger until it was too late.",
+    "text": "Not ___ did I realize the danger.",
+    "keyword": "UNTIL",
     "answers": [
-     "is said to be"
+     "until it was too late"
     ],
-    "solution": "The president is said to be old."
+    "solution": "Not until it was too late did I realize the danger."
+   },
+   "guide": "enfasis-c1",
+   "tr": "Solo cuando fue demasiado tarde me di cuenta del peligro."
+  },
+  {
+   "id": "en-x-c1-tran-b0e43e1a",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "The workers could not leave until the storm stopped.",
+    "text": "___ the storm stopped could the workers leave.",
+    "keyword": "ONLY",
+    "answers": [
+     "Only after",
+     "Only when"
+    ],
+    "solution": "Only after the storm stopped could the workers leave."
+   },
+   "guide": "enfasis-c1",
+   "tr": "Solo después de que paró la tormenta pudieron irse los trabajadores."
+  },
+  {
+   "id": "en-x-c1-tran-a0d95e10",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "It is essential for the report to be finished by Friday.",
+    "text": "It is essential that the report ___ by Friday.",
+    "keyword": "BE",
+    "answers": [
+     "be finished",
+     "should be finished"
+    ],
+    "solution": "It is essential that the report be finished by Friday."
    },
    "guide": "lenguaje-matizado",
-   "tr": "Se dice que el presidente es viejo."
+   "tr": "Es essential que el informe esté terminado para el viernes."
   },
   {
-   "id": "en-x-c1-tran-ad50d891",
+   "id": "en-x-c1-tran-6676298d",
    "task": "transformacion",
    "ex": {
     "type": "gap-write",
     "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "\"I will call you after the meeting,\" she said.",
-    "text": "She said she ___ me after the meeting.",
-    "keyword": "WOULD",
+    "lead": "Her honesty impressed me most.",
+    "text": "___ me most was her honesty.",
+    "keyword": "WHAT",
     "answers": [
-     "would call",
-     "would phone"
+     "What impressed"
     ],
-    "solution": "She said she would call me after the meeting."
+    "solution": "What impressed me most was her honesty."
+   },
+   "guide": "enfasis-c1",
+   "tr": "Lo que más me impresionó fue su honestidad."
+  },
+  {
+   "id": "en-x-c1-tran-1a0745c1",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "People believe that the minister knew about the plan.",
+    "text": "The minister ___ about the plan.",
+    "keyword": "BELIEVED",
+    "answers": [
+     "is believed to have known"
+    ],
+    "solution": "The minister is believed to have known about the plan."
+   },
+   "guide": "lenguaje-matizado",
+   "tr": "Se cree que el ministro sabía del plan."
+  },
+  {
+   "id": "en-x-c1-tran-c1e32dcb",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Students who live far from campus often arrive late.",
+    "text": "Students ___ often arrive late.",
+    "keyword": "LIVING",
+    "answers": [
+     "living far from campus"
+    ],
+    "solution": "Students living far from campus often arrive late."
+   },
+   "guide": "participio-c1",
+   "tr": "Los estudiantes que viven lejos del campus a menudo llegan tarde."
+  },
+  {
+   "id": "en-x-c1-tran-291b6dad",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "After she had finished the report, she sent it to her boss.",
+    "text": "___ the report, she sent it to her boss.",
+    "keyword": "HAVING",
+    "answers": [
+     "Having finished"
+    ],
+    "solution": "Having finished the report, she sent it to her boss."
+   },
+   "guide": "participio-c1",
+   "tr": "Después de terminar el informe, se lo envió a su jefe."
+  },
+  {
+   "id": "en-x-c1-tran-7e0b7a69",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Even though he was exhausted, he kept working.",
+    "text": "___ he kept working.",
+    "keyword": "DESPITE",
+    "answers": [
+     "Despite being exhausted",
+     "Despite his exhaustion"
+    ],
+    "solution": "Despite being exhausted he kept working."
+   },
+   "guide": "concesion-c1",
+   "tr": "A pesar de estar agotado, siguió trabajando."
+  },
+  {
+   "id": "en-x-c1-tran-67b78d39",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "We had never seen such a crowd before.",
+    "text": "___ such a crowd before.",
+    "keyword": "NEVER",
+    "answers": [
+     "Never had we seen"
+    ],
+    "solution": "Never had we seen such a crowd before."
+   },
+   "guide": "enfasis-c1",
+   "tr": "Nunca habíamos visto una multitud así."
+  },
+  {
+   "id": "en-x-c1-tran-bae05ee7",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "\"I will pay the fine,\" he told the officer.",
+    "text": "He ___ the fine.",
+    "keyword": "PROMISED",
+    "answers": [
+     "promised to pay",
+     "promised that he would pay"
+    ],
+    "solution": "He promised to pay the fine."
    },
    "guide": "verbos-relato-c1",
-   "tr": "Dijo que me llamaría después de la reunión."
+   "tr": "Prometió pagar la multa."
+  },
+  {
+   "id": "en-x-c1-tran-47032728",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "\"I did not break the window,\" said the boy.",
+    "text": "The boy ___ the window.",
+    "keyword": "DENIED",
+    "answers": [
+     "denied breaking",
+     "denied having broken"
+    ],
+    "solution": "The boy denied breaking the window."
+   },
+   "guide": "verbos-relato-c1",
+   "tr": "El niño negó haber roto la ventana."
+  },
+  {
+   "id": "en-x-c1-tran-aaf71f53",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "I did not take the job, so I am not rich now.",
+    "text": "If I ___ the job, I would be rich now.",
+    "keyword": "HAD",
+    "answers": [
+     "had taken"
+    ],
+    "solution": "If I had taken the job, I would be rich now."
+   },
+   "guide": "condicionales-mixtos-c1",
+   "tr": "Si hubiera aceptado el trabajo, ahora sería rico."
+  },
+  {
+   "id": "en-x-c1-tran-db969ecb",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "If she had not lost the key, she would have been on time.",
+    "text": "___ lost the key, she would have been on time.",
+    "keyword": "HAD",
+    "answers": [
+     "Had she not"
+    ],
+    "solution": "Had she not lost the key, she would have been on time."
+   },
+   "guide": "condicionales-mixtos-c1",
+   "tr": "De no haber perdido la llave, habría llegado a tiempo."
+  },
+  {
+   "id": "en-x-c1-tran-64c46e82",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "The government decided to cut taxes, and that surprised many people.",
+    "text": "The government's ___ surprised many people.",
+    "keyword": "DECISION",
+    "answers": [
+     "decision to cut taxes"
+    ],
+    "solution": "The government's decision to cut taxes surprised many people."
+   },
+   "guide": "sustantivacion",
+   "tr": "La decisión del gobierno de bajar los impuestos sorprendió a mucha gente."
   },
   {
    "id": "en-x-c1-tran-5719871f",
@@ -1757,81 +1965,6 @@
    },
    "guide": "condicionales-mixtos-c1",
    "tr": "Ojalá hubiera estudiado más."
-  },
-  {
-   "id": "en-x-c1-tran-665fe2de",
-   "task": "transformacion",
-   "ex": {
-    "type": "gap-write",
-    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "The strike caused the delay.",
-    "text": "The delay ___ the strike.",
-    "keyword": "DUE",
-    "answers": [
-     "was due to",
-     "happened due to",
-     "occurred due to"
-    ],
-    "solution": "The delay was due to the strike."
-   },
-   "guide": "causa-efecto-c1",
-   "tr": "El retraso se debió a la huelga."
-  },
-  {
-   "id": "en-x-c1-tran-c78627aa",
-   "task": "transformacion",
-   "ex": {
-    "type": "gap-write",
-    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "Prices rose, and families were angry.",
-    "text": "The ___ made families angry.",
-    "keyword": "INCREASE",
-    "answers": [
-     "increase in prices",
-     "price increase",
-     "increase in price"
-    ],
-    "solution": "The increase in prices made families angry."
-   },
-   "guide": "sustantivacion",
-   "tr": "El aumento de los precios molestó a las familias."
-  },
-  {
-   "id": "en-x-c1-tran-c38194ba",
-   "task": "transformacion",
-   "ex": {
-    "type": "gap-write",
-    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "I did not know the truth, so I did not call you.",
-    "text": "If I ___ the truth, I would have called you.",
-    "keyword": "HAD",
-    "answers": [
-     "had known"
-    ],
-    "solution": "If I had known the truth, I would have called you."
-   },
-   "guide": "condicionales-mixtos-c1",
-   "tr": "Si hubiera sabido la verdad, te habría llamado."
-  },
-  {
-   "id": "en-x-c1-tran-38a154c3",
-   "task": "transformacion",
-   "ex": {
-    "type": "gap-write",
-    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "The guests left before the rain began.",
-    "text": "By the time the rain began, the guests ___.",
-    "keyword": "HAD",
-    "answers": [
-     "had left",
-     "had already left",
-     "had gone",
-     "had already gone"
-    ],
-    "solution": "By the time the rain began, the guests had left."
-   },
-   "guide": "narrativos-c1",
-   "tr": "Cuando empezó la lluvia, los invitados ya se habían ido."
   }
  ],
  "texts": [

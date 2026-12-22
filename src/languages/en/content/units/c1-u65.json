@@ -69,6 +69,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -94,6 +97,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -132,7 +139,10 @@
     "en-c1-0532",
     "en-c1-0533",
     "en-c1-0534",
-    "en-c1-0535"
+    "en-c1-0535",
+    "en-c1-0597",
+    "en-c1-0598",
+    "en-c1-0599"
    ],
    "drill": true,
    "sentences": [
@@ -155,6 +165,18 @@
     {
      "text": "Please [summarize] the article in three lines.",
      "tr": "Por favor, resume el artículo en tres líneas."
+    },
+    {
+     "text": "Please [quote] the author in your essay.",
+     "tr": "Por favor, cita textualmente al autor en tu ensayo."
+    },
+    {
+     "text": "The teacher read an [excerpt] from the book.",
+     "tr": "El profesor leyó un fragmento del libro."
+    },
+    {
+     "text": "If you [plagiarize] a text, you will fail the course.",
+     "tr": "Si plagias un texto, reprobarás el curso."
     }
    ],
    "choices": [
@@ -171,6 +193,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -196,6 +221,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -278,6 +307,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -303,6 +335,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -390,6 +426,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -415,6 +454,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -502,6 +545,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -527,6 +573,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -564,7 +614,11 @@
     "en-c1-0556",
     "en-c1-0557",
     "en-c1-0558",
-    "en-c1-0559"
+    "en-c1-0559",
+    "en-c1-0600",
+    "en-c1-0601",
+    "en-c1-0602",
+    "en-c1-0603"
    ],
    "drill": true,
    "sentences": [
@@ -583,6 +637,22 @@
     {
      "text": "Many students [grapple] [with] this problem.",
      "tr": "Muchos estudiantes luchan con este problema."
+    },
+    {
+     "text": "A famous actor can [sway] the opinion of many people.",
+     "tr": "Un actor famoso puede influir en la opinión de mucha gente."
+    },
+    {
+     "text": "The man tried to [coerce] the witness into silence.",
+     "tr": "El hombre trató de coaccionar al testigo para que callara."
+    },
+    {
+     "text": "A high fine may [deter] people from breaking the law.",
+     "tr": "Una multa alta puede disuadir a la gente de infringir la ley."
+    },
+    {
+     "text": "The doctor will [urge] her to rest for a week.",
+     "tr": "La doctora le insistirá en que descanse una semana."
     }
    ],
    "choices": [
@@ -599,6 +669,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -624,6 +697,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -711,6 +788,9 @@
     "register",
     "hedge",
     "summarize",
+    "quote",
+    "excerpt",
+    "plagiarize",
     "stalemate",
     "deadlock",
     "impasse",
@@ -736,6 +816,10 @@
     "inclined",
     "grapple",
     "with",
+    "sway",
+    "coerce",
+    "deter",
+    "urge",
     "As",
     "I",
     "mentioned",
@@ -795,6 +879,10 @@
     {
      "text": "If we [had] left earlier, we would not be late now.",
      "tr": "Si hubiéramos salido antes, ahora no iríamos tarde."
+    },
+    {
+     "text": "I wish I [had] saved more money last year.",
+     "tr": "Ojalá hubiera ahorrado más dinero el año pasado."
     }
    ],
    "choices": [
@@ -1008,9 +1096,9 @@
        "evidence"
       ]
      ],
-     "minWords": 100,
-     "model": "First, I make an outline of the essay. Then I write a first draft, and later I revise it. Each claim in an essay needs evidence, and I must cite my sources. At the end, I proofread the text to find small mistakes. I try to start early, because a good essay takes time, and I never leave the last step until the final night. When I finish the draft, I put it away for a day, and then I read it again with fresh eyes. In my opinion, a short and clear essay is better than a long one that does not say much. A good plan saves time and makes the writer feel calm.",
-     "modelTr": "Primero hago un esquema del ensayo. Luego escribo un primer borrador y más tarde lo reviso. Cada afirmación de un ensayo necesita evidencia y debo citar mis fuentes. Al final, corrijo el texto para encontrar errores pequeños. Intento empezar temprano, porque un buen ensayo toma tiempo, y nunca dejo el último paso para la última noche. Cuando termino el borrador, lo dejo a un lado por un día y luego lo leo otra vez con ojos nuevos. En mi opinión, un ensayo corto y claro es mejor que uno largo que no dice mucho. Un buen plan ahorra tiempo y hace que el autor se sienta tranquilo."
+     "minWords": 120,
+     "model": "First, I make an outline of the essay. Then I write a first draft, and later I revise it. Each claim in an essay needs evidence, and I must cite my sources. At the end, I proofread the text to find small mistakes. I try to start early, because a good essay takes time, and I never leave the last step until the final night. When I finish the draft, I put it away for a day, and then I read it again with fresh eyes. In my opinion, a short and clear essay is better than a long one that does not say much. A good plan saves time and makes the writer feel calm. Reading the essay out loud also helps me find sentences that are too long.",
+     "modelTr": "Primero hago un esquema del ensayo. Luego escribo un primer borrador y más tarde lo reviso. Cada afirmación de un ensayo necesita evidencia y debo citar mis fuentes. Al final, corrijo el texto para encontrar errores pequeños. Intento empezar temprano, porque un buen ensayo toma tiempo, y nunca dejo el último paso para la última noche. Cuando termino el borrador, lo dejo a un lado por un día y luego lo leo otra vez con ojos nuevos. En mi opinión, un ensayo corto y claro es mejor que uno largo que no dice mucho. Un buen plan ahorra tiempo y hace que el autor se sienta tranquilo. Leer el ensayo en voz alta también me ayuda a encontrar frases demasiado largas."
     }
    ]
   },

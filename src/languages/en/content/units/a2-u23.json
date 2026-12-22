@@ -86,6 +86,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -104,6 +105,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",
@@ -209,6 +211,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -227,6 +230,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",
@@ -259,7 +263,8 @@
     "en-a2-0312",
     "en-a2-0313",
     "en-a2-0314",
-    "en-a2-0315"
+    "en-a2-0315",
+    "en-a2-0635"
    ],
    "drill": true,
    "sentences": [
@@ -294,6 +299,10 @@
     {
      "text": "The [gas] [station] is on the corner.",
      "tr": "La estación de gasolina está en la esquina."
+    },
+    {
+     "text": "This street is too [narrow] for a truck.",
+     "tr": "Esta calle es muy angosta para un camión."
     }
    ],
    "choices": [
@@ -327,6 +336,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -345,6 +355,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",
@@ -445,6 +456,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -463,6 +475,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",
@@ -579,7 +592,8 @@
     "en-a2-0328",
     "en-a2-0329",
     "en-a2-0330",
-    "en-a2-0331"
+    "en-a2-0331",
+    "en-a2-0636"
    ],
    "drill": true,
    "sentences": [
@@ -614,6 +628,14 @@
     {
      "text": "We have a [guest] tonight.",
      "tr": "Tenemos un invitado esta noche."
+    },
+    {
+     "text": "A [stranger] knocked on the door.",
+     "tr": "Un desconocido tocó a la puerta."
+    },
+    {
+     "text": "I felt like a [stranger] in the new city.",
+     "tr": "Me sentí como un extraño en la ciudad nueva."
     }
    ],
    "choices": [
@@ -647,6 +669,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -665,6 +688,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",
@@ -765,6 +789,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -783,6 +808,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",
@@ -883,6 +909,7 @@
     "playground",
     "gas",
     "station",
+    "narrow",
     "amount",
     "whole",
     "None",
@@ -901,6 +928,7 @@
     "knock",
     "greets",
     "guest",
+    "stranger",
     "ground",
     "edge",
     "shape",

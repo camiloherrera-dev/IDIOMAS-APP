@@ -79,7 +79,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",
@@ -199,7 +200,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",
@@ -258,7 +260,8 @@
     "en-b1-0256",
     "en-b1-0257",
     "en-b1-0258",
-    "en-b1-0259"
+    "en-b1-0259",
+    "en-b1-0808"
    ],
    "drill": true,
    "sentences": [
@@ -291,8 +294,12 @@
      "tr": "Él necesita cirugía en la rodilla."
     },
     {
-     "text": "I have a [check-up] on Friday.",
+     "text": "I have a [checkup] on Friday.",
      "tr": "Tengo un chequeo el viernes."
+    },
+    {
+     "text": "My grandmother has a serious [illness].",
+     "tr": "Mi abuela tiene una enfermedad grave."
     }
    ],
    "choices": [
@@ -319,7 +326,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",
@@ -439,7 +447,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",
@@ -559,7 +568,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",
@@ -679,7 +689,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",
@@ -725,43 +736,45 @@
    ]
   },
   {
-   "id": "en-g-segundo-condicional",
+   "id": "en-g-tercer-condicional",
    "unit": "en-b1-habitos",
-   "title": "El segundo condicional",
+   "title": "El tercer condicional",
    "level": "B1",
    "kind": "grammar",
-   "intro": "segundo-condicional",
-   "skill": "segundo-condicional",
+   "intro": "tercer-condicional",
+   "skill": "tercer-condicional",
    "sentences": [
     {
-     "text": "If I [had] more money, I would travel.",
-     "tr": "Si tuviera más dinero, viajaría."
+     "text": "If I had checked the map, I [would] [have] arrived on time.",
+     "tr": "Si hubiera mirado el mapa, habría llegado a tiempo."
     },
     {
-     "text": "If I [were] you, I would see a doctor.",
-     "tr": "Yo en tu lugar iría al médico."
+     "text": "If we [had] left earlier, we would have arrived on time.",
+     "tr": "Si hubiéramos salido antes, habríamos llegado a tiempo."
     },
     {
-     "text": "I [would] eat better if I had time.",
-     "tr": "Comería mejor si tuviera tiempo."
+     "text": "If it [hadn't] rained, we would have gone to the beach.",
+     "tr": "Si no hubiera llovido, habríamos ido a la playa."
     },
     {
-     "text": "If she lived near the gym, she [would] work out every day.",
-     "tr": "Si ella viviera cerca del gimnasio, haría ejercicio todos los días."
+     "text": "She [would] [have] called you if she had seen your message.",
+     "tr": "Ella te habría llamado si hubiera visto tu mensaje."
     },
     {
-     "text": "What [would] you do if you won a lot of money?",
-     "tr": "¿Qué harías si ganaras mucho dinero?"
+     "text": "If I [hadn't] lost my passport, I would have enjoyed the trip.",
+     "tr": "Si no hubiera perdido mi pasaporte, habría disfrutado el viaje."
     },
     {
-     "text": "If I [were] wealthy, I would buy a house.",
-     "tr": "Si yo fuera rico, compraría una casa."
+     "text": "What [would] you have done?",
+     "tr": "¿Qué habrías hecho?"
     }
    ],
    "choices": [
     "had",
-    "were",
-    "would"
+    "hadn't",
+    "would have",
+    "would",
+    "wouldn't have"
    ]
   },
   {
@@ -843,7 +856,8 @@
     "allergic",
     "vaccine",
     "surgery",
-    "check-up",
+    "checkup",
+    "illness",
     "ward",
     "emergency",
     "room",

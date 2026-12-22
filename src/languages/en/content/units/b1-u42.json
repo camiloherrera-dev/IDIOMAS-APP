@@ -66,6 +66,7 @@
     "role",
     "responsibility",
     "delegate",
+    "involve",
     "permission",
     "require",
     "compulsory",
@@ -82,6 +83,8 @@
     "compromise",
     "cooperation",
     "tension",
+    "ignore",
+    "advise",
     "excuse",
     "fault",
     "responsible",
@@ -123,7 +126,8 @@
     "en-b1-0620",
     "en-b1-0621",
     "en-b1-0622",
-    "en-b1-0623"
+    "en-b1-0623",
+    "en-b1-0811"
    ],
    "drill": true,
    "sentences": [
@@ -158,6 +162,10 @@
     {
      "text": "A good boss will [delegate] work.",
      "tr": "Un buen jefe delega el trabajo."
+    },
+    {
+     "text": "The project will [involve] all of us.",
+     "tr": "El proyecto nos va a involucrar a todos."
     }
    ],
    "choices": [
@@ -176,6 +184,7 @@
     "role",
     "responsibility",
     "delegate",
+    "involve",
     "permission",
     "require",
     "compulsory",
@@ -192,6 +201,8 @@
     "compromise",
     "cooperation",
     "tension",
+    "ignore",
+    "advise",
     "excuse",
     "fault",
     "responsible",
@@ -291,6 +302,7 @@
     "role",
     "responsibility",
     "delegate",
+    "involve",
     "permission",
     "require",
     "compulsory",
@@ -307,6 +319,8 @@
     "compromise",
     "cooperation",
     "tension",
+    "ignore",
+    "advise",
     "excuse",
     "fault",
     "responsible",
@@ -392,7 +406,9 @@
     "en-b1-0636",
     "en-b1-0637",
     "en-b1-0638",
-    "en-b1-0639"
+    "en-b1-0639",
+    "en-b1-0812",
+    "en-b1-0813"
    ],
    "drill": true,
    "sentences": [
@@ -423,6 +439,14 @@
     {
      "text": "There is [tension] in the office.",
      "tr": "Hay tensión en la oficina."
+    },
+    {
+     "text": "Please don't [ignore] my messages.",
+     "tr": "Por favor, no ignores mis mensajes."
+    },
+    {
+     "text": "The doctor will [advise] you what to do.",
+     "tr": "El doctor te aconsejará qué hacer."
     }
    ],
    "choices": [
@@ -441,6 +465,7 @@
     "role",
     "responsibility",
     "delegate",
+    "involve",
     "permission",
     "require",
     "compulsory",
@@ -457,6 +482,8 @@
     "compromise",
     "cooperation",
     "tension",
+    "ignore",
+    "advise",
     "excuse",
     "fault",
     "responsible",
@@ -556,6 +583,7 @@
     "role",
     "responsibility",
     "delegate",
+    "involve",
     "permission",
     "require",
     "compulsory",
@@ -572,6 +600,8 @@
     "compromise",
     "cooperation",
     "tension",
+    "ignore",
+    "advise",
     "excuse",
     "fault",
     "responsible",
@@ -634,12 +664,11 @@
     }
    ],
    "choices": [
-    "should",
-    "have",
-    "shouldn't",
-    "could",
-    "might",
-    "must"
+    "should have",
+    "shouldn't have",
+    "could have",
+    "might have",
+    "must have"
    ]
   },
   {
@@ -704,6 +733,7 @@
     "role",
     "responsibility",
     "delegate",
+    "involve",
     "permission",
     "require",
     "compulsory",
@@ -720,6 +750,8 @@
     "compromise",
     "cooperation",
     "tension",
+    "ignore",
+    "advise",
     "excuse",
     "fault",
     "responsible",

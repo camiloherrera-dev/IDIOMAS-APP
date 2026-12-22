@@ -508,12 +508,12 @@
      "tr": "Quisiera una taza de café."
     },
     {
-     "text": "What would you [like]?",
+     "text": "What [would] you like?",
      "tr": "¿Qué quisiera?"
     },
     {
-     "text": "I [want] two eggs.",
-     "tr": "Quiero dos huevos."
+     "text": "[Would] you like a cup of coffee?",
+     "tr": "¿Quiere una taza de café?"
     },
     {
      "text": "[Would] you like some soup?",
@@ -523,7 +523,8 @@
    "choices": [
     "would",
     "like",
-    "want"
+    "to",
+    "wants"
    ]
   },
   {
@@ -596,7 +597,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "I am hungry."
+       "text": "I'm hungry."
       },
       {
        "s": "M",

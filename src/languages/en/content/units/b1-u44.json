@@ -72,6 +72,8 @@
     "candidate",
     "career",
     "path",
+    "professor",
+    "effective",
     "settle",
     "down",
     "start",
@@ -116,8 +118,7 @@
     "day",
     "next",
     "decade",
-    "At",
-    "this",
+    "This",
     "time",
     "prepare",
     "commitment",
@@ -126,7 +127,15 @@
     "progress",
     "obstacle",
     "overcome",
-    "sacrifice"
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
    ]
   },
   {
@@ -142,7 +151,9 @@
     "en-b1-0714",
     "en-b1-0715",
     "en-b1-0716",
-    "en-b1-0717"
+    "en-b1-0717",
+    "en-b1-0809",
+    "en-b1-0810"
    ],
    "drill": true,
    "sentences": [
@@ -173,6 +184,14 @@
     {
      "text": "I want to find a [career] [path].",
      "tr": "Quiero encontrar una trayectoria profesional."
+    },
+    {
+     "text": "He is a [professor] at the university.",
+     "tr": "Él es profesor en la universidad."
+    },
+    {
+     "text": "This medicine is very [effective].",
+     "tr": "Esta medicina es muy eficaz."
     }
    ],
    "choices": [
@@ -192,6 +211,8 @@
     "candidate",
     "career",
     "path",
+    "professor",
+    "effective",
     "settle",
     "down",
     "start",
@@ -236,8 +257,7 @@
     "day",
     "next",
     "decade",
-    "At",
-    "this",
+    "This",
     "time",
     "prepare",
     "commitment",
@@ -246,7 +266,15 @@
     "progress",
     "obstacle",
     "overcome",
-    "sacrifice"
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
    ]
   },
   {
@@ -317,6 +345,8 @@
     "candidate",
     "career",
     "path",
+    "professor",
+    "effective",
     "settle",
     "down",
     "start",
@@ -361,8 +391,7 @@
     "day",
     "next",
     "decade",
-    "At",
-    "this",
+    "This",
     "time",
     "prepare",
     "commitment",
@@ -371,7 +400,15 @@
     "progress",
     "obstacle",
     "overcome",
-    "sacrifice"
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
    ]
   },
   {
@@ -442,6 +479,8 @@
     "candidate",
     "career",
     "path",
+    "professor",
+    "effective",
     "settle",
     "down",
     "start",
@@ -486,8 +525,7 @@
     "day",
     "next",
     "decade",
-    "At",
-    "this",
+    "This",
     "time",
     "prepare",
     "commitment",
@@ -496,7 +534,15 @@
     "progress",
     "obstacle",
     "overcome",
-    "sacrifice"
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
    ]
   },
   {
@@ -546,7 +592,7 @@
      "tr": "Cambiará en la próxima década."
     },
     {
-     "text": "[At] [this] [time] [next] [year], I'll be working.",
+     "text": "[This] [time] [next] [year], I'll be working.",
      "tr": "A esta hora el año que viene, estaré trabajando."
     }
    ],
@@ -567,6 +613,8 @@
     "candidate",
     "career",
     "path",
+    "professor",
+    "effective",
     "settle",
     "down",
     "start",
@@ -611,8 +659,7 @@
     "day",
     "next",
     "decade",
-    "At",
-    "this",
+    "This",
     "time",
     "prepare",
     "commitment",
@@ -621,7 +668,15 @@
     "progress",
     "obstacle",
     "overcome",
-    "sacrifice"
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
    ]
   },
   {
@@ -659,9 +714,10 @@
     }
    ],
    "choices": [
+    "will be",
     "will",
-    "be",
-    "Will"
+    "won't be",
+    "would be"
    ]
   },
   {
@@ -732,6 +788,8 @@
     "candidate",
     "career",
     "path",
+    "professor",
+    "effective",
     "settle",
     "down",
     "start",
@@ -776,8 +834,7 @@
     "day",
     "next",
     "decade",
-    "At",
-    "this",
+    "This",
     "time",
     "prepare",
     "commitment",
@@ -786,7 +843,15 @@
     "progress",
     "obstacle",
     "overcome",
-    "sacrifice"
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
    ]
   },
   {
@@ -825,11 +890,193 @@
    ],
    "choices": [
     "will",
-    "going",
-    "to",
+    "going to",
     "leaves",
     "meeting",
-    "be"
+    "will be"
+   ]
+  },
+  {
+   "id": "en-b1-metas-l7",
+   "unit": "en-b1-metas",
+   "title": "Formar palabras",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "en-b1-0825",
+    "en-b1-0826",
+    "en-b1-0827",
+    "en-b1-0828",
+    "en-b1-0829",
+    "en-b1-0830",
+    "en-b1-0831",
+    "en-b1-0832"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Thank you for your [kindness].",
+     "tr": "Gracias por tu amabilidad."
+    },
+    {
+     "text": "What is the [width] of the table?",
+     "tr": "¿Cuánto mide de ancho la mesa?"
+    },
+    {
+     "text": "He made a [careless] mistake.",
+     "tr": "Cometió un error por descuido."
+    },
+    {
+     "text": "His [refusal] to help was a surprise.",
+     "tr": "Su negativa a ayudar fue una sorpresa."
+    },
+    {
+     "text": "This pen is [useless]. It doesn't work.",
+     "tr": "Este lapicero es inútil. No sirve."
+    },
+    {
+     "text": "I felt [sadness] when she left.",
+     "tr": "Sentí tristeza cuando ella se fue."
+    },
+    {
+     "text": "We waited for the [arrival] of the train.",
+     "tr": "Esperamos la llegada del tren."
+    },
+    {
+     "text": "I can't see in the [darkness].",
+     "tr": "No puedo ver en la oscuridad."
+    }
+   ],
+   "choices": [
+    "ambition",
+    "aim",
+    "target",
+    "achieve",
+    "succeed",
+    "determined",
+    "motivated",
+    "mission",
+    "promotion",
+    "qualification",
+    "training",
+    "experience",
+    "expert",
+    "candidate",
+    "career",
+    "path",
+    "professor",
+    "effective",
+    "settle",
+    "down",
+    "start",
+    "a",
+    "family",
+    "move",
+    "abroad",
+    "saving",
+    "up",
+    "get",
+    "married",
+    "gap",
+    "year",
+    "pursue",
+    "long-term",
+    "artificial",
+    "intelligence",
+    "self-driving",
+    "space",
+    "planet",
+    "virtual",
+    "reality",
+    "automatic",
+    "innovation",
+    "breakthrough",
+    "In",
+    "the",
+    "near",
+    "future",
+    "long",
+    "run",
+    "From",
+    "now",
+    "on",
+    "by",
+    "end",
+    "of",
+    "Sooner",
+    "or",
+    "later",
+    "One",
+    "day",
+    "next",
+    "decade",
+    "This",
+    "time",
+    "prepare",
+    "commitment",
+    "discipline",
+    "persistent",
+    "progress",
+    "obstacle",
+    "overcome",
+    "sacrifice",
+    "kindness",
+    "width",
+    "careless",
+    "refusal",
+    "useless",
+    "sadness",
+    "arrival",
+    "darkness"
+   ]
+  },
+  {
+   "id": "en-g-formacion-palabras",
+   "unit": "en-b1-metas",
+   "title": "Formar palabras: -ness, -less, -th, -al",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "formacion-palabras",
+   "skill": "formacion-palabras",
+   "sentences": [
+    {
+     "text": "Thank you for your [kindness].",
+     "tr": "Gracias por tu amabilidad."
+    },
+    {
+     "text": "What is the [width] of the table?",
+     "tr": "¿Cuánto mide de ancho la mesa?"
+    },
+    {
+     "text": "He made a [careless] mistake.",
+     "tr": "Cometió un error por descuido."
+    },
+    {
+     "text": "His [refusal] to help was a surprise.",
+     "tr": "Su negativa a ayudar fue una sorpresa."
+    },
+    {
+     "text": "This pen is [useless]. It doesn't work.",
+     "tr": "Este lapicero es inútil. No sirve."
+    },
+    {
+     "text": "I felt [sadness] when she left.",
+     "tr": "Sentí tristeza cuando ella se fue."
+    },
+    {
+     "text": "We waited for the [arrival] of the train.",
+     "tr": "Esperamos la llegada del tren."
+    }
+   ],
+   "choices": [
+    "kindness",
+    "kind",
+    "sadness",
+    "darkness",
+    "careless",
+    "useless",
+    "width",
+    "refusal"
    ]
   },
   {

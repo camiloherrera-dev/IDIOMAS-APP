@@ -31,8 +31,8 @@
      "tr": "Él es un rival de negocios de mi padre."
     },
     {
-     "text": "My [sibling] and I look the same.",
-     "tr": "Mi hermano y yo nos parecemos."
+     "text": "My [sibling] and I have the same eyes.",
+     "tr": "Mi hermano y yo tenemos los mismos ojos."
     },
     {
      "text": "There's a strong [bond] between the two sisters.",
@@ -107,6 +107,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -129,9 +131,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -243,6 +244,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -265,9 +268,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -379,6 +381,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -401,9 +405,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -515,6 +518,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -537,9 +542,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -646,6 +650,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -668,9 +674,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -772,6 +777,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -794,9 +801,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -817,7 +823,9 @@
     "en-b2-0580",
     "en-b2-0581",
     "en-b2-0582",
-    "en-b2-0583"
+    "en-b2-0583",
+    "en-b2-0784",
+    "en-b2-0786"
    ],
    "drill": true,
    "sentences": [
@@ -844,6 +852,14 @@
     {
      "text": "The workers showed [solidarity] with the nurses on strike.",
      "tr": "Los trabajadores mostraron solidaridad con la huelga."
+    },
+    {
+     "text": "She showed a lot of [sympathy] when I lost my job.",
+     "tr": "Ella mostró mucha compasión cuando perdí mi trabajo."
+    },
+    {
+     "text": "He speaks with [confidence] in front of people.",
+     "tr": "Él habla con seguridad frente a la gente."
     }
    ],
    "choices": [
@@ -898,6 +914,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -920,9 +938,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -1029,6 +1046,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -1051,9 +1070,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -1101,8 +1119,8 @@
      "tr": "La niña pequeña se echó a llorar."
     },
     {
-     "text": "I don't want to [let] [you] [down].",
-     "tr": "No quiero decepcionarte."
+     "text": "The two friends slowly [grew] [apart].",
+     "tr": "Los dos amigos se fueron distanciando poco a poco."
     },
     {
      "text": "Don't [take] [it] [personally]; he's tired.",
@@ -1165,6 +1183,8 @@
     "grievance",
     "rapport",
     "solidarity",
+    "sympathy",
+    "confidence",
     "reluctantly",
     "genuinely",
     "deliberately",
@@ -1187,9 +1207,8 @@
     "burst",
     "into",
     "tears",
-    "let",
-    "you",
-    "down",
+    "grew",
+    "apart",
     "take",
     "it",
     "personally",
@@ -1228,7 +1247,7 @@
      "tr": "¡Ojalá tuviera más dinero!"
     },
     {
-     "text": "She wishes she [had] [been] kinder to him.",
+     "text": "She wishes she [had] been kinder to him.",
      "tr": "Ella desea haber sido más amable con él."
     }
    ],
@@ -1236,7 +1255,8 @@
     "had",
     "were",
     "would",
-    "been"
+    "have",
+    "has"
    ]
   },
   {
@@ -1378,8 +1398,8 @@
     {
      "type": "reading",
      "title": "Lectura: amigos, familia y conflictos",
-     "text": "Every relationship has good and bad moments. Two friends can see eye to eye for years, and then they fall out over something small. One of them feels resentment, and the other feels guilt. They stop talking, and a grudge grows. It is better to confront the problem early. A person who is sensitive may take it personally, but a mature friend listens and shows empathy. If both sides are sincere, they can reconcile and mend the friendship. Sometimes we say, \"I wish I had called her earlier.\" We cannot change the past, but we can learn from it. A good bond needs time, and it needs honest words. Apologizing is not a sign of weakness. A sincere apology shows that you value the relationship more than your pride. Real loyalty means that you stay close, even when it is difficult.",
-     "tr": "Toda relación tiene momentos buenos y malos. Dos amigos pueden estar de acuerdo durante años y luego pelearse por algo pequeño. Uno siente resentimiento y el otro siente culpa. Dejan de hablar y crece un rencor. Es mejor enfrentar el problema pronto. Una persona sensible puede tomarlo como algo personal, pero un amigo maduro escucha y muestra empatía. Si ambas partes son sinceras, pueden reconciliarse y arreglar la amistad. A veces decimos: «Ojalá la hubiera llamado antes». No podemos cambiar el pasado, pero podemos aprender de él. Un buen vínculo necesita tiempo y palabras honestas. Pedir perdón no es una señal de debilidad. Una disculpa sincera muestra que valoras la relación más que tu orgullo. La verdadera lealtad significa que te quedas cerca, incluso cuando es difícil.",
+     "text": "Every relationship has good and bad moments. Two friends can see eye to eye for years, and then they fall out over something small. One of them feels resentment, and the other feels guilt. They stop talking, and a grudge grows. It is better to confront the problem early. A person who is sensitive may take it personally, but a mature friend listens and shows empathy. If both sides are sincere, they can reconcile and mend the friendship. Sometimes we say, \"I wish I had called her earlier.\" We cannot change the past, but we can learn from it. A good bond needs time, and it needs honest words. Apologizing is not a sign of weakness. A sincere apology shows that you value the relationship more than your pride. Real loyalty means that you stay close, even when it is difficult. Time also helps. After a few weeks, the pain usually becomes smaller, and it is easier to speak calmly. A simple message like \"I miss you\" can open the door again.",
+     "tr": "Toda relación tiene momentos buenos y malos. Dos amigos pueden estar de acuerdo durante años y luego pelearse por algo pequeño. Uno siente resentimiento y el otro siente culpa. Dejan de hablar y crece un rencor. Es mejor enfrentar el problema pronto. Una persona sensible puede tomarlo como algo personal, pero un amigo maduro escucha y muestra empatía. Si ambas partes son sinceras, pueden reconciliarse y arreglar la amistad. A veces decimos: «Ojalá la hubiera llamado antes». No podemos cambiar el pasado, pero podemos aprender de él. Un buen vínculo necesita tiempo y palabras honestas. Pedir perdón no es una señal de debilidad. Una disculpa sincera muestra que valoras la relación más que tu orgullo. La verdadera lealtad significa que te quedas cerca, incluso cuando es difícil. El tiempo también ayuda. Después de unas semanas, el dolor suele hacerse más pequeño y es más fácil hablar con calma. Un mensaje simple como \"te extraño\" puede abrir la puerta otra vez.",
      "question": "What can happen between two friends after years?",
      "options": [
       "They can fall out over something small",
@@ -1392,13 +1412,13 @@
       1,
       3
      ],
-     "seconds": 130
+     "seconds": 155
     },
     {
      "type": "reading",
      "title": "Lectura: amigos, familia y conflictos",
-     "text": "Every relationship has good and bad moments. Two friends can see eye to eye for years, and then they fall out over something small. One of them feels resentment, and the other feels guilt. They stop talking, and a grudge grows. It is better to confront the problem early. A person who is sensitive may take it personally, but a mature friend listens and shows empathy. If both sides are sincere, they can reconcile and mend the friendship. Sometimes we say, \"I wish I had called her earlier.\" We cannot change the past, but we can learn from it. A good bond needs time, and it needs honest words. Apologizing is not a sign of weakness. A sincere apology shows that you value the relationship more than your pride. Real loyalty means that you stay close, even when it is difficult.",
-     "tr": "Toda relación tiene momentos buenos y malos. Dos amigos pueden estar de acuerdo durante años y luego pelearse por algo pequeño. Uno siente resentimiento y el otro siente culpa. Dejan de hablar y crece un rencor. Es mejor enfrentar el problema pronto. Una persona sensible puede tomarlo como algo personal, pero un amigo maduro escucha y muestra empatía. Si ambas partes son sinceras, pueden reconciliarse y arreglar la amistad. A veces decimos: «Ojalá la hubiera llamado antes». No podemos cambiar el pasado, pero podemos aprender de él. Un buen vínculo necesita tiempo y palabras honestas. Pedir perdón no es una señal de debilidad. Una disculpa sincera muestra que valoras la relación más que tu orgullo. La verdadera lealtad significa que te quedas cerca, incluso cuando es difícil.",
+     "text": "Every relationship has good and bad moments. Two friends can see eye to eye for years, and then they fall out over something small. One of them feels resentment, and the other feels guilt. They stop talking, and a grudge grows. It is better to confront the problem early. A person who is sensitive may take it personally, but a mature friend listens and shows empathy. If both sides are sincere, they can reconcile and mend the friendship. Sometimes we say, \"I wish I had called her earlier.\" We cannot change the past, but we can learn from it. A good bond needs time, and it needs honest words. Apologizing is not a sign of weakness. A sincere apology shows that you value the relationship more than your pride. Real loyalty means that you stay close, even when it is difficult. Time also helps. After a few weeks, the pain usually becomes smaller, and it is easier to speak calmly. A simple message like \"I miss you\" can open the door again.",
+     "tr": "Toda relación tiene momentos buenos y malos. Dos amigos pueden estar de acuerdo durante años y luego pelearse por algo pequeño. Uno siente resentimiento y el otro siente culpa. Dejan de hablar y crece un rencor. Es mejor enfrentar el problema pronto. Una persona sensible puede tomarlo como algo personal, pero un amigo maduro escucha y muestra empatía. Si ambas partes son sinceras, pueden reconciliarse y arreglar la amistad. A veces decimos: «Ojalá la hubiera llamado antes». No podemos cambiar el pasado, pero podemos aprender de él. Un buen vínculo necesita tiempo y palabras honestas. Pedir perdón no es una señal de debilidad. Una disculpa sincera muestra que valoras la relación más que tu orgullo. La verdadera lealtad significa que te quedas cerca, incluso cuando es difícil. El tiempo también ayuda. Después de unas semanas, el dolor suele hacerse más pequeño y es más fácil hablar con calma. Un mensaje simple como \"te extraño\" puede abrir la puerta otra vez.",
      "question": "What does a mature friend do?",
      "options": [
       "Listens and shows empathy",
@@ -1416,8 +1436,8 @@
     {
      "type": "reading",
      "title": "Lectura: amigos, familia y conflictos",
-     "text": "Every relationship has good and bad moments. Two friends can see eye to eye for years, and then they fall out over something small. One of them feels resentment, and the other feels guilt. They stop talking, and a grudge grows. It is better to confront the problem early. A person who is sensitive may take it personally, but a mature friend listens and shows empathy. If both sides are sincere, they can reconcile and mend the friendship. Sometimes we say, \"I wish I had called her earlier.\" We cannot change the past, but we can learn from it. A good bond needs time, and it needs honest words. Apologizing is not a sign of weakness. A sincere apology shows that you value the relationship more than your pride. Real loyalty means that you stay close, even when it is difficult.",
-     "tr": "Toda relación tiene momentos buenos y malos. Dos amigos pueden estar de acuerdo durante años y luego pelearse por algo pequeño. Uno siente resentimiento y el otro siente culpa. Dejan de hablar y crece un rencor. Es mejor enfrentar el problema pronto. Una persona sensible puede tomarlo como algo personal, pero un amigo maduro escucha y muestra empatía. Si ambas partes son sinceras, pueden reconciliarse y arreglar la amistad. A veces decimos: «Ojalá la hubiera llamado antes». No podemos cambiar el pasado, pero podemos aprender de él. Un buen vínculo necesita tiempo y palabras honestas. Pedir perdón no es una señal de debilidad. Una disculpa sincera muestra que valoras la relación más que tu orgullo. La verdadera lealtad significa que te quedas cerca, incluso cuando es difícil.",
+     "text": "Every relationship has good and bad moments. Two friends can see eye to eye for years, and then they fall out over something small. One of them feels resentment, and the other feels guilt. They stop talking, and a grudge grows. It is better to confront the problem early. A person who is sensitive may take it personally, but a mature friend listens and shows empathy. If both sides are sincere, they can reconcile and mend the friendship. Sometimes we say, \"I wish I had called her earlier.\" We cannot change the past, but we can learn from it. A good bond needs time, and it needs honest words. Apologizing is not a sign of weakness. A sincere apology shows that you value the relationship more than your pride. Real loyalty means that you stay close, even when it is difficult. Time also helps. After a few weeks, the pain usually becomes smaller, and it is easier to speak calmly. A simple message like \"I miss you\" can open the door again.",
+     "tr": "Toda relación tiene momentos buenos y malos. Dos amigos pueden estar de acuerdo durante años y luego pelearse por algo pequeño. Uno siente resentimiento y el otro siente culpa. Dejan de hablar y crece un rencor. Es mejor enfrentar el problema pronto. Una persona sensible puede tomarlo como algo personal, pero un amigo maduro escucha y muestra empatía. Si ambas partes son sinceras, pueden reconciliarse y arreglar la amistad. A veces decimos: «Ojalá la hubiera llamado antes». No podemos cambiar el pasado, pero podemos aprender de él. Un buen vínculo necesita tiempo y palabras honestas. Pedir perdón no es una señal de debilidad. Una disculpa sincera muestra que valoras la relación más que tu orgullo. La verdadera lealtad significa que te quedas cerca, incluso cuando es difícil. El tiempo también ayuda. Después de unas semanas, el dolor suele hacerse más pequeño y es más fácil hablar con calma. Un mensaje simple como \"te extraño\" puede abrir la puerta otra vez.",
      "question": "What does real loyalty mean?",
      "options": [
       "Staying close when it is difficult",

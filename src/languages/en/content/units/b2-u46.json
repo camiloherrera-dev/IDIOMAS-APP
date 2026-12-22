@@ -31,7 +31,7 @@
      "tr": "La contratación toma mucho tiempo en una empresa grande."
     },
     {
-     "text": "Many workers are worried about [redundancy] because the bank is closing.",
+     "text": "Many workers are worried about [layoffs] because the bank is closing.",
      "tr": "Muchos trabajadores temen el despido por recorte de personal porque el banco cierra."
     },
     {
@@ -58,7 +58,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -66,7 +66,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -169,7 +169,7 @@
      "tr": "Mi hermana es una joven emprendedora con su propia tienda."
     },
     {
-     "text": "He started a small [start-up] with two friends.",
+     "text": "He started a small [startup] with two friends.",
      "tr": "Él empezó una pequeña empresa emergente con dos amigos."
     },
     {
@@ -200,7 +200,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -208,7 +208,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -342,7 +342,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -350,7 +350,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -484,7 +484,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -492,7 +492,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -621,7 +621,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -629,7 +629,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -758,7 +758,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -766,7 +766,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -895,7 +895,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -903,7 +903,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -1032,7 +1032,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -1040,7 +1040,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -1174,7 +1174,7 @@
    "choices": [
     "workforce",
     "Recruitment",
-    "redundancy",
+    "layoffs",
     "perks",
     "job",
     "security",
@@ -1182,7 +1182,7 @@
     "supervisor",
     "payroll",
     "entrepreneur",
-    "start-up",
+    "startup",
     "revenue",
     "profit",
     "margin",
@@ -1340,7 +1340,11 @@
    "choices": [
     "will",
     "have",
-    "been"
+    "been",
+    "has",
+    "had",
+    "be",
+    "did"
    ]
   },
   {
@@ -1355,7 +1359,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "The company wants to cut costs, so some workers may face redundancy."
+       "text": "The company wants to cut costs, so some workers may face layoffs."
       },
       {
        "s": "M",
@@ -1482,8 +1486,8 @@
     {
      "type": "reading",
      "title": "Lectura: el trabajo del futuro",
-     "text": "Many people think that the labor market will change a lot in the next few years. Automation already does the work of thousands of workers in factories and in banks. Some jobs will disappear, but new ones will emerge. Experts say that the most important skill will be the ability to learn and adapt. Telecommuting is also changing the way we work: more people want flexible hours and a better work-life balance. However, there is a risk. In the gig economy, many people earn the minimum wage and have no job security or pension. Governments must find a way to protect these workers. A company that wants to retain its best staff should offer good perks, fair pay and a path to climb the career ladder. Workers also have a responsibility. They should keep learning new skills throughout their lives, because nobody can be sure that a job will still be there in twenty years.",
-     "tr": "Mucha gente piensa que el mercado laboral cambiará mucho en los próximos años. La automatización ya hace el trabajo de miles de trabajadores en fábricas y bancos. Algunos empleos desaparecerán, pero surgirán otros nuevos. Los expertos dicen que la habilidad más importante será la capacidad de aprender y adaptarse. El teletrabajo también está cambiando la forma de trabajar: más personas quieren horarios flexibles y un mejor equilibrio entre trabajo y vida personal. Sin embargo, hay un riesgo. En la economía de trabajos por encargo, mucha gente gana el salario mínimo y no tiene estabilidad laboral ni pensión. Los gobiernos deben encontrar una forma de proteger a estos trabajadores. Una empresa que quiera retener a su mejor personal debe ofrecer buenos beneficios, un pago justo y un camino para ascender en la carrera. Los trabajadores también tienen una responsabilidad. Deben seguir aprendiendo habilidades nuevas durante toda la vida, porque nadie puede estar seguro de que un empleo siga ahí dentro de veinte años.",
+     "text": "Many people think that the labor market will change a lot in the next few years. Automation already does the work of thousands of workers in factories and in banks. Some jobs will disappear, but new ones will emerge. Experts say that the most important skill will be the ability to learn and adapt. Telecommuting is also changing the way we work: more people want flexible hours and a better work-life balance. However, there is a risk. In the gig economy, many people earn the minimum wage and have no job security or pension. Governments must find a way to protect these workers. A company that wants to retain its best staff should offer good perks, fair pay and a path to climb the career ladder. Workers also have a responsibility. They should keep learning new skills throughout their lives, because nobody can be sure that a job will still be there in twenty years. Companies and schools should also work together, so that young people learn the skills that employers need.",
+     "tr": "Mucha gente piensa que el mercado laboral cambiará mucho en los próximos años. La automatización ya hace el trabajo de miles de trabajadores en fábricas y bancos. Algunos empleos desaparecerán, pero surgirán otros nuevos. Los expertos dicen que la habilidad más importante será la capacidad de aprender y adaptarse. El teletrabajo también está cambiando la forma de trabajar: más personas quieren horarios flexibles y un mejor equilibrio entre trabajo y vida personal. Sin embargo, hay un riesgo. En la economía de trabajos por encargo, mucha gente gana el salario mínimo y no tiene estabilidad laboral ni pensión. Los gobiernos deben encontrar una forma de proteger a estos trabajadores. Una empresa que quiera retener a su mejor personal debe ofrecer buenos beneficios, un pago justo y un camino para ascender en la carrera. Los trabajadores también tienen una responsabilidad. Deben seguir aprendiendo habilidades nuevas durante toda la vida, porque nadie puede estar seguro de que un empleo siga ahí dentro de veinte años. Las empresas y las escuelas también deberían trabajar juntas, para que los jóvenes aprendan las habilidades que los empleadores necesitan.",
      "question": "According to the text, which skill will be the most important?",
      "options": [
       "Learning and adapting",
@@ -1496,13 +1500,13 @@
       1,
       3
      ],
-     "seconds": 140
+     "seconds": 155
     },
     {
      "type": "reading",
      "title": "Lectura: el trabajo del futuro",
-     "text": "Many people think that the labor market will change a lot in the next few years. Automation already does the work of thousands of workers in factories and in banks. Some jobs will disappear, but new ones will emerge. Experts say that the most important skill will be the ability to learn and adapt. Telecommuting is also changing the way we work: more people want flexible hours and a better work-life balance. However, there is a risk. In the gig economy, many people earn the minimum wage and have no job security or pension. Governments must find a way to protect these workers. A company that wants to retain its best staff should offer good perks, fair pay and a path to climb the career ladder. Workers also have a responsibility. They should keep learning new skills throughout their lives, because nobody can be sure that a job will still be there in twenty years.",
-     "tr": "Mucha gente piensa que el mercado laboral cambiará mucho en los próximos años. La automatización ya hace el trabajo de miles de trabajadores en fábricas y bancos. Algunos empleos desaparecerán, pero surgirán otros nuevos. Los expertos dicen que la habilidad más importante será la capacidad de aprender y adaptarse. El teletrabajo también está cambiando la forma de trabajar: más personas quieren horarios flexibles y un mejor equilibrio entre trabajo y vida personal. Sin embargo, hay un riesgo. En la economía de trabajos por encargo, mucha gente gana el salario mínimo y no tiene estabilidad laboral ni pensión. Los gobiernos deben encontrar una forma de proteger a estos trabajadores. Una empresa que quiera retener a su mejor personal debe ofrecer buenos beneficios, un pago justo y un camino para ascender en la carrera. Los trabajadores también tienen una responsabilidad. Deben seguir aprendiendo habilidades nuevas durante toda la vida, porque nadie puede estar seguro de que un empleo siga ahí dentro de veinte años.",
+     "text": "Many people think that the labor market will change a lot in the next few years. Automation already does the work of thousands of workers in factories and in banks. Some jobs will disappear, but new ones will emerge. Experts say that the most important skill will be the ability to learn and adapt. Telecommuting is also changing the way we work: more people want flexible hours and a better work-life balance. However, there is a risk. In the gig economy, many people earn the minimum wage and have no job security or pension. Governments must find a way to protect these workers. A company that wants to retain its best staff should offer good perks, fair pay and a path to climb the career ladder. Workers also have a responsibility. They should keep learning new skills throughout their lives, because nobody can be sure that a job will still be there in twenty years. Companies and schools should also work together, so that young people learn the skills that employers need.",
+     "tr": "Mucha gente piensa que el mercado laboral cambiará mucho en los próximos años. La automatización ya hace el trabajo de miles de trabajadores en fábricas y bancos. Algunos empleos desaparecerán, pero surgirán otros nuevos. Los expertos dicen que la habilidad más importante será la capacidad de aprender y adaptarse. El teletrabajo también está cambiando la forma de trabajar: más personas quieren horarios flexibles y un mejor equilibrio entre trabajo y vida personal. Sin embargo, hay un riesgo. En la economía de trabajos por encargo, mucha gente gana el salario mínimo y no tiene estabilidad laboral ni pensión. Los gobiernos deben encontrar una forma de proteger a estos trabajadores. Una empresa que quiera retener a su mejor personal debe ofrecer buenos beneficios, un pago justo y un camino para ascender en la carrera. Los trabajadores también tienen una responsabilidad. Deben seguir aprendiendo habilidades nuevas durante toda la vida, porque nadie puede estar seguro de que un empleo siga ahí dentro de veinte años. Las empresas y las escuelas también deberían trabajar juntas, para que los jóvenes aprendan las habilidades que los empleadores necesitan.",
      "question": "What risk does the text mention?",
      "options": [
       "Gig workers may have no job security",
@@ -1520,8 +1524,8 @@
     {
      "type": "reading",
      "title": "Lectura: el trabajo del futuro",
-     "text": "Many people think that the labor market will change a lot in the next few years. Automation already does the work of thousands of workers in factories and in banks. Some jobs will disappear, but new ones will emerge. Experts say that the most important skill will be the ability to learn and adapt. Telecommuting is also changing the way we work: more people want flexible hours and a better work-life balance. However, there is a risk. In the gig economy, many people earn the minimum wage and have no job security or pension. Governments must find a way to protect these workers. A company that wants to retain its best staff should offer good perks, fair pay and a path to climb the career ladder. Workers also have a responsibility. They should keep learning new skills throughout their lives, because nobody can be sure that a job will still be there in twenty years.",
-     "tr": "Mucha gente piensa que el mercado laboral cambiará mucho en los próximos años. La automatización ya hace el trabajo de miles de trabajadores en fábricas y bancos. Algunos empleos desaparecerán, pero surgirán otros nuevos. Los expertos dicen que la habilidad más importante será la capacidad de aprender y adaptarse. El teletrabajo también está cambiando la forma de trabajar: más personas quieren horarios flexibles y un mejor equilibrio entre trabajo y vida personal. Sin embargo, hay un riesgo. En la economía de trabajos por encargo, mucha gente gana el salario mínimo y no tiene estabilidad laboral ni pensión. Los gobiernos deben encontrar una forma de proteger a estos trabajadores. Una empresa que quiera retener a su mejor personal debe ofrecer buenos beneficios, un pago justo y un camino para ascender en la carrera. Los trabajadores también tienen una responsabilidad. Deben seguir aprendiendo habilidades nuevas durante toda la vida, porque nadie puede estar seguro de que un empleo siga ahí dentro de veinte años.",
+     "text": "Many people think that the labor market will change a lot in the next few years. Automation already does the work of thousands of workers in factories and in banks. Some jobs will disappear, but new ones will emerge. Experts say that the most important skill will be the ability to learn and adapt. Telecommuting is also changing the way we work: more people want flexible hours and a better work-life balance. However, there is a risk. In the gig economy, many people earn the minimum wage and have no job security or pension. Governments must find a way to protect these workers. A company that wants to retain its best staff should offer good perks, fair pay and a path to climb the career ladder. Workers also have a responsibility. They should keep learning new skills throughout their lives, because nobody can be sure that a job will still be there in twenty years. Companies and schools should also work together, so that young people learn the skills that employers need.",
+     "tr": "Mucha gente piensa que el mercado laboral cambiará mucho en los próximos años. La automatización ya hace el trabajo de miles de trabajadores en fábricas y bancos. Algunos empleos desaparecerán, pero surgirán otros nuevos. Los expertos dicen que la habilidad más importante será la capacidad de aprender y adaptarse. El teletrabajo también está cambiando la forma de trabajar: más personas quieren horarios flexibles y un mejor equilibrio entre trabajo y vida personal. Sin embargo, hay un riesgo. En la economía de trabajos por encargo, mucha gente gana el salario mínimo y no tiene estabilidad laboral ni pensión. Los gobiernos deben encontrar una forma de proteger a estos trabajadores. Una empresa que quiera retener a su mejor personal debe ofrecer buenos beneficios, un pago justo y un camino para ascender en la carrera. Los trabajadores también tienen una responsabilidad. Deben seguir aprendiendo habilidades nuevas durante toda la vida, porque nadie puede estar seguro de que un empleo siga ahí dentro de veinte años. Las empresas y las escuelas también deberían trabajar juntas, para que los jóvenes aprendan las habilidades que los empleadores necesitan.",
      "question": "What should a company do to retain good staff?",
      "options": [
       "Offer perks, fair pay and a career path",

@@ -12,6 +12,7 @@ Los condicionales **mixtos** combinan tiempos distintos:
 - **Futuro en el pasado**: *He said he would finish the draft by Friday*.
 - **Futuro perfecto**: *By next June, I will have finished my thesis*.
 - **Inversión formal**: *Had I known, I would have come*; *Should you need help, please ask*.
+- **Deseos sobre el pasado**: *I wish I had studied more* (lamento algo que no hice); también *If only I had known*. Con *wish* el verbo retrocede un tiempo: *had* + participio.
 En español: «si hubiera estudiado más, ahora sería profesor».
 
 ## Ejemplos
@@ -23,4 +24,5 @@ By next June, I will have finished my thesis. | Para el próximo junio habré te
 Had I known, I would have come. | Si lo hubiera sabido, habría venido.
 He said he would finish the draft by Friday. | Dijo que terminaría el borrador para el viernes.
 If we had left earlier, we would not be late now. | Si hubiéramos salido antes, ahora no iríamos tarde.
+I wish I had saved more money last year. | Ojalá hubiera ahorrado más dinero el año pasado.
 ```

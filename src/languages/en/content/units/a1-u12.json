@@ -71,6 +71,7 @@
     "delay",
     "gate",
     "one-way",
+    "round-trip",
     "cost",
     "seat",
     "full",
@@ -155,6 +156,7 @@
     "delay",
     "gate",
     "one-way",
+    "round-trip",
     "cost",
     "seat",
     "full",
@@ -239,6 +241,7 @@
     "delay",
     "gate",
     "one-way",
+    "round-trip",
     "cost",
     "seat",
     "full",
@@ -267,10 +270,19 @@
     "en-a1-0483",
     "en-a1-0484",
     "en-a1-0485",
-    "en-a1-0486"
+    "en-a1-0486",
+    "en-a1-0576"
    ],
    "drill": true,
    "sentences": [
+    {
+     "text": "I need a [round-trip] ticket.",
+     "tr": "Necesito un tiquete de ida y vuelta."
+    },
+    {
+     "text": "Is this a [round-trip] ticket?",
+     "tr": "¿Este es un tiquete de ida y vuelta?"
+    },
     {
      "text": "How much does the ticket [cost]?",
      "tr": "¿Cuánto cuesta el tiquete?"
@@ -317,6 +329,7 @@
     "delay",
     "gate",
     "one-way",
+    "round-trip",
     "cost",
     "seat",
     "full",
@@ -404,6 +417,7 @@
     "delay",
     "gate",
     "one-way",
+    "round-trip",
     "cost",
     "seat",
     "full",
@@ -456,7 +470,9 @@
    ],
    "choices": [
     "do",
-    "does"
+    "does",
+    "is",
+    "are"
    ]
   },
   {
@@ -551,7 +567,7 @@
       },
       {
        "s": "M",
-       "text": "And two tickets?"
+       "text": "And a round-trip ticket?"
       },
       {
        "s": "F",

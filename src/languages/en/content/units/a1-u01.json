@@ -78,6 +78,8 @@
     "Excuse",
     "me",
     "again",
+    "person",
+    "people",
     "friends",
     "spell",
     "letter",
@@ -141,6 +143,10 @@
     {
      "text": "Carlos, [please] [meet] Sofia.",
      "tr": "Carlos, te presento a Sofía."
+    },
+    {
+     "text": "Thank you, Ana! I am [fine].",
+     "tr": "Gracias, Ana. Estoy bien."
     }
    ],
    "choices": [
@@ -173,6 +179,8 @@
     "Excuse",
     "me",
     "again",
+    "person",
+    "people",
     "friends",
     "spell",
     "letter",
@@ -205,7 +213,8 @@
     "en-a1-0022",
     "en-a1-0023",
     "en-a1-0024",
-    "en-a1-0025"
+    "en-a1-0025",
+    "en-a1-0575"
    ],
    "drill": true,
    "sentences": [
@@ -232,6 +241,14 @@
     {
      "text": "Hello [again], Maria!",
      "tr": "¡Hola de nuevo, María!"
+    },
+    {
+     "text": "He is a nice [person].",
+     "tr": "Él es una persona agradable."
+    },
+    {
+     "text": "Many [people] are [here].",
+     "tr": "Muchas personas están aquí."
     },
     {
      "text": "My [friends] are [here].",
@@ -268,6 +285,8 @@
     "Excuse",
     "me",
     "again",
+    "person",
+    "people",
     "friends",
     "spell",
     "letter",
@@ -363,6 +382,8 @@
     "Excuse",
     "me",
     "again",
+    "person",
+    "people",
     "friends",
     "spell",
     "letter",
@@ -457,6 +478,8 @@
     "Excuse",
     "me",
     "again",
+    "person",
+    "people",
     "friends",
     "spell",
     "letter",
@@ -555,7 +578,8 @@
    ],
    "choices": [
     "a",
-    "an"
+    "an",
+    "any"
    ]
   },
   {
@@ -574,7 +598,7 @@
       },
       {
        "s": "M",
-       "text": "Hi, Ana. I am Carlos. Nice to meet you."
+       "text": "Hi, Ana. I'm Carlos. Nice to meet you."
       }
      ],
      "question": "¿Cómo se llama el hombre?",
@@ -595,7 +619,7 @@
       },
       {
        "s": "M",
-       "text": "I am fine, thanks. And you?"
+       "text": "I'm fine, thanks. And you?"
       },
       {
        "s": "F",
@@ -616,7 +640,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "Sorry, I do not understand. Please say it again, slowly."
+       "text": "Sorry, I don't understand. Please say it again, slowly."
       },
       {
        "s": "M",

@@ -447,8 +447,8 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "falseFriend": true,
-   "ipa": "kərˈɪr"
+   "ipa": "kəˈrɪr",
+   "falseFriend": true
   },
   "notes": "Cuidado: career no es «carrera» universitaria (eso es degree o major). Es la vida profesional."
  },
@@ -953,6 +953,65 @@
    "ipa": "ˈkrɪsməs"
   },
   "notes": "Siempre con mayúscula. La t no se pronuncia: suena «krísmas»."
+ },
+ {
+  "id": "en-a2-0630",
+  "term": "end",
+  "meaning": {
+   "es": "final, fin; terminar"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "The party ends at ten.",
+    "translation": "La fiesta termina a las diez."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "ipa": "ɛnd"
+  }
+ },
+ {
+  "id": "en-a2-0629",
+  "term": "meal",
+  "meaning": {
+   "es": "comida del día (desayuno, almuerzo o cena)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "We eat a big meal at Christmas.",
+    "translation": "Comemos una comida grande en Navidad."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "ipa": "mil"
+  }
+ },
+ {
+  "id": "en-a2-0638",
+  "term": "pie",
+  "meaning": {
+   "es": "pastel, tarta (con relleno)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "My grandmother makes a great apple pie.",
+    "translation": "Mi abuela hace un pastel de manzana delicioso."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "falseFriend": true,
+   "ipa": "paɪ"
+  },
+  "notes": "Cuidado: pie no es «pie» (del cuerpo). El pie se dice foot. Un pie es un pastel horneado, por ejemplo de manzana."
  },
  {
   "id": "en-a2-0037",
@@ -2213,7 +2272,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈbɑˌroʊ"
+   "ipa": "ˈbɑroʊ"
   },
   "notes": "El que recibe usa borrow (Can I borrow your pen?); el que da usa lend (Can you lend me your pen?)."
  },
@@ -2696,7 +2755,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "riˈpɔrt"
+   "ipa": "rɪˈpɔrt"
   },
   "notes": "Como verbo, report es «informar, reportar»."
  },
@@ -2830,7 +2889,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈpæˌswɜrd"
+   "ipa": "ˈpæsˌwɜrd"
   }
  },
  {
@@ -3117,7 +3176,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˌɪmˈpruv"
+   "ipa": "ɪmˈpruv"
   }
  },
  {
@@ -4010,6 +4069,25 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈjusfəl"
+  }
+ },
+ {
+  "id": "en-a2-0634",
+  "term": "thick",
+  "meaning": {
+   "es": "grueso, espeso"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "This book is very thick.",
+    "translation": "Este libro es muy grueso."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "ipa": "θɪk"
   }
  },
  {
@@ -5300,7 +5378,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "əˈspɛʃli"
+   "ipa": "ɪˈspɛʃəli"
   }
  },
  {
@@ -5338,7 +5416,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˌɪˈmiˌdiətli"
+   "ipa": "ɪˈmidiətli"
   }
  },
  {
@@ -5357,7 +5435,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "dərˈɛktli"
+   "ipa": "dəˈrɛktli"
   }
  },
  {
@@ -5416,6 +5494,27 @@
   "extra": {
    "ipa": "ˈnɪrli"
   }
+ },
+ {
+  "id": "en-a2-0633",
+  "term": "actually",
+  "meaning": {
+   "es": "en realidad, de hecho"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Actually, I don't like coffee.",
+    "translation": "En realidad, no me gusta el café."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "ipa": "ˈæktʃuəli",
+   "falseFriend": true
+  },
+  "notes": "Cuidado: actually no es «actualmente». Significa «en realidad»: corrige algo o sorprende. «Actualmente» se dice currently o nowadays."
  },
  {
   "id": "en-a2-0561",
@@ -6017,7 +6116,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈwɜrˌkaʊt"
+   "ipa": "ˈwɜrkˌaʊt"
   }
  },
  {
@@ -6269,6 +6368,46 @@
   }
  },
  {
+  "id": "en-a2-0628",
+  "term": "food",
+  "meaning": {
+   "es": "alimentos, comida"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Healthy food is not always expensive.",
+    "translation": "La comida saludable no siempre es cara."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "uncountable": true,
+   "ipa": "fud"
+  }
+ },
+ {
+  "id": "en-a2-0632",
+  "term": "exercise",
+  "meaning": {
+   "es": "ejercicio; hacer ejercicio"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Exercise helps you sleep better.",
+    "translation": "El ejercicio te ayuda a dormir mejor."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "ipa": "ˈɛksərˌsaɪz"
+  },
+  "notes": "Como sustantivo es incontable: do exercise."
+ },
+ {
   "id": "en-a2-0249",
   "term": "suggest",
   "meaning": {
@@ -6442,7 +6581,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈʌˌploʊd"
+   "ipa": "ˈʌpˌloʊd"
   }
  },
  {
@@ -6651,7 +6790,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈbæˌkʌp"
+   "ipa": "ˈbækˌʌp"
   }
  },
  {
@@ -6792,9 +6931,9 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "ipa": "prɪˈtɛnd",
    "pattern": "+ to + inf.",
-   "falseFriend": true,
-   "ipa": "priˈtɛnd"
+   "falseFriend": true
   },
   "notes": "Cuidado: pretend no es «pretender». Pretender (querer, intentar) es intend to o try to."
  },
@@ -7273,7 +7412,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈruˌmeɪt"
+   "ipa": "ˈrumˌmeɪt"
   }
  },
  {
@@ -7564,7 +7703,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈsaɪˌdwɔk"
+   "ipa": "ˈsaɪdˌwɔk"
   }
  },
  {
@@ -7679,6 +7818,25 @@
   "level": "A2",
   "extra": {
    "ipa": "ɡæs ˈsteɪʃən"
+  }
+ },
+ {
+  "id": "en-a2-0635",
+  "term": "narrow",
+  "meaning": {
+   "es": "angosto, estrecho"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "This street is too narrow for a truck.",
+    "translation": "Esta calle es muy angosta para un camión."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "ipa": "ˈnɛroʊ"
   }
  },
  {
@@ -7989,6 +8147,27 @@
   "extra": {
    "ipa": "ɡɛst"
   }
+ },
+ {
+  "id": "en-a2-0636",
+  "term": "stranger",
+  "meaning": {
+   "es": "desconocido, extraño (persona)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "A stranger knocked on the door.",
+    "translation": "Un desconocido tocó a la puerta."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "falseFriend": true,
+   "ipa": "ˈstreɪndʒər"
+  },
+  "notes": "Cuidado: stranger no es «extranjero». Un extranjero es a foreigner. Stranger es alguien a quien no conoces."
  },
  {
   "id": "en-a2-0575",
@@ -8573,6 +8752,27 @@
   "notes": "What a pity! En EE. UU. es más común That's too bad."
  },
  {
+  "id": "en-a2-0639",
+  "term": "apology",
+  "meaning": {
+   "es": "disculpa"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Please accept my apology.",
+    "translation": "Por favor, acepta mis disculpas."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "falseFriend": true,
+   "ipa": "əˈpɑlədʒi"
+  },
+  "notes": "Cuidado: apology no es «apología» (elogio). Es una disculpa. El verbo es apologize."
+ },
+ {
   "id": "en-a2-0346",
   "term": "chips",
   "meaning": {
@@ -8914,7 +9114,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈlɛfˌtoʊvərz"
+   "ipa": "ˈlɛftˌoʊvərz"
   }
  },
  {
@@ -9150,6 +9350,27 @@
   "extra": {
    "ipa": "strim"
   }
+ },
+ {
+  "id": "en-a2-0631",
+  "term": "news",
+  "meaning": {
+   "es": "noticias"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "I watch the news every night.",
+    "translation": "Veo las noticias todas las noches."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "uncountable": true,
+   "ipa": "nuz"
+  },
+  "notes": "Es incontable y lleva verbo en singular: The news is good."
  },
  {
   "id": "en-a2-0376",
@@ -10490,8 +10711,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Water boils at a hundred degrees.",
-    "translation": "El agua hierve a cien grados."
+    "text": "Water boils at one hundred degrees Celsius.",
+    "translation": "El agua hierve a cien grados Celsius."
    }
   ],
   "tags": [],
@@ -10713,6 +10934,27 @@
    "ipa": "ɪnˈɡridiənt"
   },
   "notes": "Se pronuncia «ingrídient», con acento en la segunda sílaba."
+ },
+ {
+  "id": "en-a2-0637",
+  "term": "grocery",
+  "meaning": {
+   "es": "tienda de víveres, mercado"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "I buy groceries on Saturday.",
+    "translation": "Compro el mercado los sábados."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "falseFriend": true,
+   "ipa": "ˈɡroʊsəri"
+  },
+  "notes": "Cuidado: grocery no es «grosería» (una grosería es a rude word). Se usa mucho en plural: groceries es «el mercado», la compra de comida. A grocery store es una tienda de víveres."
  },
  {
   "id": "en-a2-0449",
@@ -11983,7 +12225,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈivɪn"
+   "ipa": "ˈivən"
   }
  },
  {
@@ -12079,7 +12321,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˌɪnˈstɛd"
+   "ipa": "ɪnˈstɛd"
   }
  },
  {

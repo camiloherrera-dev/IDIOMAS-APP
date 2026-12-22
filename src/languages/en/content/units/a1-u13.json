@@ -87,6 +87,8 @@
     "better",
     "soon",
     "worse",
+    "sleepy",
+    "brush",
     "life",
     "lives",
     "body",
@@ -179,6 +181,8 @@
     "better",
     "soon",
     "worse",
+    "sleepy",
+    "brush",
     "life",
     "lives",
     "body",
@@ -266,6 +270,8 @@
     "better",
     "soon",
     "worse",
+    "sleepy",
+    "brush",
     "life",
     "lives",
     "body",
@@ -357,6 +363,8 @@
     "better",
     "soon",
     "worse",
+    "sleepy",
+    "brush",
     "life",
     "lives",
     "body",
@@ -377,7 +385,9 @@
     "en-a1-0525",
     "en-a1-0526",
     "en-a1-0527",
-    "en-a1-0528"
+    "en-a1-0528",
+    "en-a1-0577",
+    "en-a1-0578"
    ],
    "drill": true,
    "sentences": [
@@ -396,6 +406,22 @@
     {
      "text": "Today my back is [worse].",
      "tr": "Hoy mi espalda está peor."
+    },
+    {
+     "text": "I am [sleepy]. I need to go to bed.",
+     "tr": "Tengo sueño. Necesito irme a la cama."
+    },
+    {
+     "text": "You look [sleepy]. Go to bed early!",
+     "tr": "Te ves con sueño. ¡Acuéstate temprano!"
+    },
+    {
+     "text": "I [brush] my [teeth] at night.",
+     "tr": "Me cepillo los dientes en la noche."
+    },
+    {
+     "text": "Please [brush] your [teeth].",
+     "tr": "Por favor, cepíllate los dientes."
     }
    ],
    "choices": [
@@ -434,6 +460,8 @@
     "better",
     "soon",
     "worse",
+    "sleepy",
+    "brush",
     "life",
     "lives",
     "body",
@@ -520,7 +548,9 @@
    ],
    "choices": [
     "should",
-    "shouldn't"
+    "shouldn't",
+    "to",
+    "are"
    ]
   },
   {
@@ -608,6 +638,8 @@
     "better",
     "soon",
     "worse",
+    "sleepy",
+    "brush",
     "life",
     "lives",
     "body",

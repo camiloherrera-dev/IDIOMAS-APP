@@ -462,43 +462,43 @@
    "tr": "Llevaba tres horas manejando cuando por fin encontró la dirección correcta."
   },
   {
-   "id": "en-x-b2-gram-c813aec7",
+   "id": "en-x-b2-gram-9a9e4a5d",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "His eyes were red because he _____.",
+    "prompt": "She was tired because she _____ all morning.",
     "targetPrompt": true,
-    "reveal": "His eyes were red because he had been crying.",
+    "reveal": "She was tired because she had been running all morning.",
     "options": [
-     "had been crying",
-     "has been crying",
-     "had been cried",
-     "was cried"
+     "had been running",
+     "has been running",
+     "had been run",
+     "was run"
     ],
     "answer": 0
    },
    "guide": "pasado-perfecto-continuo",
-   "tr": "Tenía los ojos rojos porque había estado llorando."
+   "tr": "Estaba cansada porque había estado corriendo toda la mañana."
   },
   {
-   "id": "en-x-b2-gram-e9173048",
+   "id": "en-x-b2-gram-a4414728",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "When we were kids, we _____ spend every summer at our grandparents' farm.",
+    "prompt": "When we were kids, we _____ to spend every summer at our grandparents' farm.",
     "targetPrompt": true,
-    "reveal": "When we were kids, we would spend every summer at our grandparents' farm.",
+    "reveal": "When we were kids, we used to spend every summer at our grandparents' farm.",
     "options": [
-     "would",
-     "were used to",
      "used",
-     "had"
+     "would",
+     "were used",
+     "got used"
     ],
     "answer": 0
    },
-   "guide": "would-habitos-b2",
+   "guide": "used-to-acostumbrarse",
    "tr": "Cuando éramos niños, pasábamos todos los veranos en la finca de los abuelos."
   },
   {
@@ -762,24 +762,24 @@
    "tr": "Le agradecería que pudiera enviarme el formulario."
   },
   {
-   "id": "en-x-b2-gram-f14147bb",
+   "id": "en-x-b2-gram-435ccbf2",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "I look forward _____ from you.",
+    "prompt": "We look forward _____ you at the conference.",
     "targetPrompt": true,
-    "reveal": "I look forward to hearing from you.",
+    "reveal": "We look forward to seeing you at the conference.",
     "options": [
-     "to hearing",
-     "to hear",
-     "hearing",
-     "for hearing"
+     "to seeing",
+     "to see",
+     "seeing",
+     "for seeing"
     ],
     "answer": 0
    },
    "guide": "registro-formal",
-   "tr": "Quedo atento a su respuesta."
+   "tr": "Esperamos verlo en la conferencia."
   },
   {
    "id": "en-x-b2-gram-658048f8",
@@ -939,7 +939,7 @@
     ],
     "solution": "I'm not used to driving on the left."
    },
-   "guide": "patrones-verbales",
+   "guide": "used-to-acostumbrarse",
    "tr": "No estoy acostumbrado a manejar por la izquierda."
   },
   {
@@ -973,19 +973,19 @@
    "tr": "A pesar del tráfico, llegamos a tiempo."
   },
   {
-   "id": "en-x-b2-huec-5e69fd7a",
+   "id": "en-x-b2-huec-d2fbf029",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "___ though he was tired, he kept working.",
+    "text": "___ though it was very late, they kept talking.",
     "answers": [
      "Even"
     ],
-    "solution": "Even though he was tired, he kept working."
+    "solution": "Even though it was very late, they kept talking."
    },
    "guide": "conectores-contraste",
-   "tr": "Aunque estaba cansado, siguió trabajando."
+   "tr": "Aunque era muy tarde, siguieron conversando."
   },
   {
    "id": "en-x-b2-huec-fa67510c",
@@ -1018,20 +1018,6 @@
    },
    "guide": "wish-if-only",
    "tr": "Ya es hora de que nos vayamos a casa."
-  },
-  {
-   "id": "en-x-b2-huec-5fb543ca",
-   "task": "hueco",
-   "ex": {
-    "type": "gap-write",
-    "instruction": "Escribe la palabra que falta",
-    "text": "Not ___ did he lose his job, but he also lost his house.",
-    "answers": [
-     "only"
-    ],
-    "solution": "Not only did he lose his job, but he also lost his house."
-   },
-   "tr": "No solo perdió el trabajo, sino también la casa."
   },
   {
    "id": "en-x-b2-huec-92962c72",
@@ -1373,14 +1359,14 @@
    "tr": "Tras semanas de lluvia, el río se desbordó."
   },
   {
-   "id": "en-x-b2-voca-9f1d16e3",
+   "id": "en-x-b2-voca-84ce5a99",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Before you decide, you should _____ up the pros and cons.",
+    "prompt": "Before you decide, you should _____ the pros and cons.",
     "targetPrompt": true,
-    "reveal": "Before you decide, you should weigh up the pros and cons.",
+    "reveal": "Before you decide, you should weigh the pros and cons.",
     "options": [
      "weigh",
      "measure",
@@ -1597,20 +1583,20 @@
    "tr": "Ojalá hubiera estudiado medicina."
   },
   {
-   "id": "en-x-b2-erro-a71efe23",
+   "id": "en-x-b2-erro-fb5b5b11",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "Despite of the rain, we went out.",
+    "text": "Despite of the heat, they played all afternoon.",
     "answers": [
-     "Despite the rain, we went out.",
-     "the rain"
+     "Despite the heat, they played all afternoon.",
+     "the heat"
     ],
-    "solution": "Despite the rain, we went out."
+    "solution": "Despite the heat, they played all afternoon."
    },
    "guide": "conectores-contraste",
-   "tr": "A pesar de la lluvia, salimos."
+   "tr": "A pesar del calor, jugaron toda la tarde."
   },
   {
    "id": "en-x-b2-erro-d3758c35",
@@ -1645,20 +1631,20 @@
    "tr": "Me dio algunos consejos útiles."
   },
   {
-   "id": "en-x-b2-erro-fb00cafa",
+   "id": "en-x-b2-erro-5ac53225",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "I look forward to hear from you.",
+    "text": "We are looking forward to see you at the party.",
     "answers": [
-     "I look forward to hearing from you.",
-     "hearing"
+     "We are looking forward to seeing you at the party.",
+     "seeing"
     ],
-    "solution": "I look forward to hearing from you."
+    "solution": "We are looking forward to seeing you at the party."
    },
    "guide": "registro-formal",
-   "tr": "Quedo atento a su respuesta."
+   "tr": "Esperamos verlos en la fiesta."
   },
   {
    "id": "en-x-b2-erro-a5386e22",
@@ -1691,6 +1677,38 @@
    },
    "guide": "patrones-verbales",
    "tr": "Evitó mirarme."
+  },
+  {
+   "id": "en-x-b2-erro-a1664dc3",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "The knowledge is power.",
+    "answers": [
+     "Knowledge is power.",
+     "Knowledge"
+    ],
+    "solution": "Knowledge is power."
+   },
+   "guide": "articulos-abstractos",
+   "tr": "El conocimiento es poder."
+  },
+  {
+   "id": "en-x-b2-erro-e7b26307",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Many people say that the money can't buy happiness.",
+    "answers": [
+     "Many people say that money can't buy happiness.",
+     "money"
+    ],
+    "solution": "Many people say that money can't buy happiness."
+   },
+   "guide": "articulos-abstractos",
+   "tr": "Mucha gente dice que el dinero no compra la felicidad."
   },
   {
    "id": "en-x-b2-erro-eb354216",
@@ -2475,9 +2493,9 @@
   {
    "id": "en-x-b2-lect-c8e0f5e9",
    "title": "Ciudades esponja",
-   "text": "For decades, cities have been designed to remove the water from rain as quickly as possible, sending it through concrete channels and tubes into rivers and the sea. But as storms become more intense, this way of doing things is no longer enough. When too much rain falls in a short time, the tubes can't take it all, and streets turn into rivers.\nA growing number of cities are now trying a different idea: instead of pushing water away, they try to absorb it, like a sponge. Parks are designed to flood safely, plants grow on the tops of buildings, and roads are built with materials that let water pass through to the ground below. The water that is kept can later be used for gardens or to cool the city during heatwaves.\nCritics point out that these projects are expensive and take years to show results. People who support them, however, argue that the cost of doing nothing is far higher. One study estimated that every dollar spent on this kind of green infrastructure saves several dollars in damage from floods.",
-   "tr": "Durante décadas, las ciudades se diseñaron para deshacerse del agua lluvia lo más rápido posible, enviándola por canales de concreto y tubos a los ríos y al mar. Pero a medida que las tormentas se vuelven más intensas, esta forma de hacer las cosas ya no basta. Cuando cae demasiada lluvia en poco tiempo, los tubos no dan abasto y las calles se convierten en ríos. Cada vez más ciudades prueban ahora una idea diferente: en lugar de alejar el agua, intentan absorberla, como una esponja. Los parques se diseñan para inundarse sin peligro, crecen plantas encima de los edificios y las calles se construyen con materiales que dejan pasar el agua al suelo. El agua que se guarda puede usarse después para los jardines o para refrescar la ciudad durante las olas de calor. Los críticos señalan que estos proyectos son caros y tardan años en dar resultados. Quienes los apoyan, sin embargo, sostienen que el costo de no hacer nada es mucho mayor. Un estudio estimó que cada dólar invertido en este tipo de infraestructura verde ahorra varios dólares en daños por inundaciones.",
-   "words": 182,
+   "text": "For decades, cities have been designed to remove the water from rain as quickly as possible, sending it through concrete channels and pipes into rivers and the sea. But as storms become more intense, this way of doing things is no longer enough. When too much rain falls in a short time, the pipes can't take it all, and streets turn into rivers.\nA growing number of cities are now trying a different idea: instead of pushing water away, they try to absorb it, like a sponge. Parks are designed to flood safely, plants grow on the roofs of buildings, and roads are built with materials that let water pass through to the ground below. The water that is kept can later be used for gardens or to cool the city during heat waves.\nCritics point out that these projects are expensive and take years to show results. People who support them, however, argue that the cost of doing nothing is far higher. One study estimated that every dollar spent on this kind of green infrastructure saves several dollars in damage from floods.",
+   "tr": "Durante décadas, las ciudades se diseñaron para deshacerse del agua lluvia lo más rápido posible, enviándola por canales de concreto y tuberías a los ríos y al mar. Pero a medida que las tormentas se vuelven más intensas, esta forma de hacer las cosas ya no basta. Cuando cae demasiada lluvia en poco tiempo, las tuberías no dan abasto y las calles se convierten en ríos. Cada vez más ciudades prueban ahora una idea diferente: en lugar de alejar el agua, intentan absorberla, como una esponja. Los parques se diseñan para inundarse sin peligro, crecen plantas en los techos de los edificios y las calles se construyen con materiales que dejan pasar el agua al suelo. El agua que se guarda puede usarse después para los jardines o para refrescar la ciudad durante las olas de calor. Los críticos señalan que estos proyectos son caros y tardan años en dar resultados. Quienes los apoyan, sin embargo, sostienen que el costo de no hacer nada es mucho mayor. Un estudio estimó que cada dólar invertido en este tipo de infraestructura verde ahorra varios dólares en daños por inundaciones.",
+   "words": 183,
    "questions": [
     {
      "question": "What did cities traditionally do with the water from rain?",
@@ -2493,7 +2511,7 @@
      "question": "Why is the traditional way failing?",
      "options": [
       "Storms are bringing more rain in less time",
-      "The tubes are too old",
+      "The pipes are too old",
       "Cities have fewer rivers",
       "People use more water"
      ],
