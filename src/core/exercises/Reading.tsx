@@ -7,7 +7,8 @@ import type { ExercisePlugin, ExerciseProps, Term } from '../types';
 import { choiceState } from './MultipleChoice';
 import { ChoiceButton, ExerciseHeading, hasHan } from './shared';
 
-const PUNCT = /[\p{P}\p{S}\s]/gu;
+/** puntuación de los bordes de la palabra; el guion y el apóstrofo de adentro se quedan (segunda-feira, disse-me, don't) */
+const EDGES = /^[\p{P}\p{S}\s]+|[\p{P}\p{S}\s]+$/gu;
 
 interface Token {
   text: string;
@@ -22,7 +23,7 @@ export function readingTokens(data: Pick<ReadingData, 'text' | 'py'>): Token[][]
     line
       .split(' ')
       .filter(Boolean)
-      .map((text, i) => ({ text, word: text.replace(PUNCT, ''), py: pys?.[li]?.[i] })),
+      .map((text, i) => ({ text, word: text.replace(EDGES, ''), py: pys?.[li]?.[i] })),
   );
 }
 
@@ -65,6 +66,7 @@ function Reading({ data, ctx, answer, setAnswer, status, submit }: ExerciseProps
 
   const sel = picked ? paragraphs[picked.p]?.[picked.i] : undefined;
   const term = sel ? byWord.get(sel.word) : undefined;
+  const meaning = sel && (content.glossary?.[sel.word.toLowerCase()] ?? term?.meaning.es);
   const timedOut = checked && Boolean(data.seconds) && (answer === -1 || answer === null);
 
   return (
@@ -135,7 +137,7 @@ function Reading({ data, ctx, answer, setAnswer, status, submit }: ExerciseProps
                   {sel.word}
                 </strong>
                 <span className="mr-2 text-ink-2">{sel.py ?? term?.reading}</span>
-                <span>{term?.meaning.es ?? (sel.word ? 'nombre propio o palabra fuera de la lista' : '')}</span>
+                <span>{meaning ?? (sel.word ? 'nombre propio o palabra fuera de la lista' : '')}</span>
               </span>
             </span>
           ) : (

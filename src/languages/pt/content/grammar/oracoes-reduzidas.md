@@ -29,11 +29,11 @@ Expresa algo **ya terminado**, y concuerda con el sustantivo:
 | **depois de** | después | **Depois de comer**, descansamos. |
 | **antes de** | antes | **Antes de sair**, feche a porta. |
 | **sem** | sin | Saí **sem dizer** nada. |
-| **por** | causa | Fiquei cansado **por ter perdido**. |
+| **por** | causa | Fiquei feliz **por ter ganhado**. |
 | **para** | finalidad | Estudo **para passar**. |
 
 ## Cuidado: mismo sujeto
-En la reducida de gerundio y participio, **el sujeto es el mismo** de la oración principal. Si cambia, usa el infinitivo flexionado: *Ao **chegarmos**, ele saiu.*
+Con **gerundio**, el sujeto suele ser **el mismo** de la oración principal: ***Chegando** em casa, (eu) jantei.* El **participio** trae su propio sujeto detrás: ***Terminado** o trabalho, saímos.* Si con **infinitivo** cambia el sujeto, usa el infinitivo personal: *Ao **chegarmos**, ele saiu.*
 
 ## Ejemplos
 
@@ -42,7 +42,7 @@ Chegando em casa, jantei. | Al llegar a casa, cené.
 Terminado o trabalho, saímos. | Terminado el trabajo, salimos.
 Ao chegar, liguei para você. | Al llegar, te llamé.
 Saí sem dizer nada. | Salí sin decir nada.
-Fiquei cansado por ter perdido. | Quedé cansado por haber perdido.
+Fiquei feliz por ter ganhado. | Me puse feliz por haber ganado.
 Sabendo da chuva, ficamos em casa. | Sabiendo de la lluvia, nos quedamos en casa.
 Depois de comer, descansamos. | Después de comer, descansamos.
 ```

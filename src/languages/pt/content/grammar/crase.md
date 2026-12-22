@@ -35,7 +35,7 @@ Con las horas siempre hay crase: ***às** oito horas, **à** uma hora, **à** me
 
 ## Casos especiales
 - Con **casa**: *Voltei **a** casa* (sin crase, si es mi casa), pero *Voltei **à** casa dos meus pais* (con crase, si hay complemento).
-- Con **terra**: *Voltei **à** terra* (con crase, si es la tierra firme).
+- Con **terra** (tierra firme, lo contrario del mar) no hay crase: *O barco voltou **a** terra.* Si es la tierra de alguien, sí: *Voltei **à** terra dos meus avós.*
 
 ## Ejemplos
 

@@ -36,7 +36,7 @@
     },
     {
      "text": "A [concorrência] está cada vez maior.",
-     "tr": "La competencia está cada vez mayor."
+     "tr": "La competencia es cada vez mayor."
     },
     {
      "text": "A [avaliação] é na sexta-feira.",
@@ -88,6 +88,7 @@
     "fim",
     "por",
     "causa",
+    "do",
     "No",
     "caso",
     "sem",
@@ -177,6 +178,7 @@
     "fim",
     "por",
     "causa",
+    "do",
     "No",
     "caso",
     "sem",
@@ -266,6 +268,7 @@
     "fim",
     "por",
     "causa",
+    "do",
     "No",
     "caso",
     "sem",
@@ -310,7 +313,7 @@
      "tr": "Estudio con el fin de pasar el examen."
     },
     {
-     "text": "Ele chegou tarde [por] [causa] [de] o trânsito.",
+     "text": "Ele chegou tarde [por] [causa] [do] trânsito.",
      "tr": "Él llegó tarde por causa del tráfico."
     },
     {
@@ -355,6 +358,7 @@
     "fim",
     "por",
     "causa",
+    "do",
     "No",
     "caso",
     "sem",
@@ -434,6 +438,7 @@
     "fim",
     "por",
     "causa",
+    "do",
     "No",
     "caso",
     "sem",
@@ -462,8 +467,8 @@
      "tr": "Antes de que ellos lleguen, limpio la sala."
     },
     {
-     "text": "Eu estudo para [passarmos] na prova.",
-     "tr": "Estudio para que pasemos el examen."
+     "text": "Nós estudamos juntos para [passarmos] na prova.",
+     "tr": "Estudiamos juntos para pasar el examen."
     },
     {
      "text": "Eles saíram sem [dizerem] nada.",
@@ -512,8 +517,8 @@
      "question": "O que o homem está esperando?",
      "options": [
       "o retorno do cliente",
-      "o cronograma",
-      "o anexo"
+      "o anexo do gerente",
+      "a entrega do projeto"
      ],
      "answer": 0,
      "tr": "Una mujer le pregunta a un hombre si mandó el correo."
@@ -599,7 +604,7 @@
      "options": [
       "o gerente",
       "o cliente",
-      "a equipe toda"
+      "o chefe da transportadora"
      ],
      "answer": 0,
      "part": [
@@ -616,8 +621,8 @@
      "question": "Como é o ambiente na empresa?",
      "options": [
       "bom, com liderança forte",
-      "ruim e barulhento",
-      "difícil"
+      "barulhento e sem regras",
+      "tranquilo, mas sem liderança"
      ],
      "answer": 0,
      "part": [
@@ -634,8 +639,8 @@
      "question": "O que a empresa promove todo mês?",
      "options": [
       "treinamentos",
-      "viagens",
-      "festas"
+      "entrevistas",
+      "festas para a equipe"
      ],
      "answer": 0,
      "part": [
@@ -698,8 +703,8 @@
       ]
      ],
      "minWords": 60,
-     "model": "Prezado Senhor Paulo, meu assunto é a entrega do projeto. Gostaria de agendar uma reunião para segunda-feira, a fim de alinharmos o cronograma. Em anexo, segue o relatório com todos os dados do projeto e as tarefas de cada pessoa da equipe. Antes de nos encontrarmos, peço que o senhor leia o documento. Espero o seu retorno e fico à disposição para qualquer dúvida. Muito obrigada pela atenção. Atenciosamente, Rita.",
-     "modelTr": "Estimado señor Paulo, mi asunto es la entrega del proyecto. Quisiera agendar una reunión para el lunes, con el fin de coordinar el cronograma. En anexo, va el informe con todos los datos del proyecto y las tareas de cada persona del equipo. Antes de reunirnos, le pido que lea el documento. Espero su respuesta y quedo a disposición para cualquier duda. Muchas gracias por su atención. Atentamente, Rita."
+     "model": "Prezado Senhor Paulo, o assunto deste e-mail é a entrega do projeto. Gostaria de agendar uma reunião para segunda-feira, a fim de alinharmos o cronograma. Em anexo, segue o relatório com todos os dados do projeto e as tarefas de cada pessoa da equipe. Antes de nos encontrarmos, peço que o senhor leia o documento. Espero o seu retorno e fico à disposição para qualquer dúvida. Muito obrigada pela atenção. Atenciosamente, Rita.",
+     "modelTr": "Estimado señor Paulo, el asunto de este correo es la entrega del proyecto. Quisiera agendar una reunión para el lunes, con el fin de coordinar el cronograma. En anexo, va el informe con todos los datos del proyecto y las tareas de cada persona del equipo. Antes de reunirnos, le pido que lea el documento. Espero su respuesta y quedo a disposición para cualquier duda. Muchas gracias por su atención. Atentamente, Rita."
     }
    ]
   },

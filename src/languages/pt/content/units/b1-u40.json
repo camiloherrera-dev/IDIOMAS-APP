@@ -312,8 +312,8 @@
      "tr": "Tenemos intimidad."
     },
     {
-     "text": "Ela tem um [noivo].",
-     "tr": "Ella tiene un novio."
+     "text": "O [noivo] dela é médico.",
+     "tr": "El prometido de ella es médico."
     }
    ],
    "choices": [
@@ -468,7 +468,7 @@
      "tr": "Voy a despedirme de los amigos."
     },
     {
-     "text": "[Sente]-se aqui, por favor.",
+     "text": "[Sente-se] aqui, por favor.",
      "tr": "Siéntese aquí, por favor."
     },
     {
@@ -480,11 +480,7 @@
     "me",
     "te",
     "se",
-    "nos",
-    "levanto",
-    "queixa",
-    "ajudam",
-    "divertimos"
+    "nos"
    ]
   },
   {
@@ -592,7 +588,7 @@
      "title": "Amizade de longa data",
      "text": "A Marta e eu nos conhecemos na escola. No começo, ela se adaptou devagar ao bairro, mas nós nos aproximamos rápido. Hoje nós nos damos muito bem. A gente se queixa um do outro às vezes, mas logo nos reconciliamos.\nA convivência é boa porque nós nos respeitamos mutuamente. Quando ela se apaixonou, eu me alegrei com ela. Quando eu me formei, ela se despediu de mim com um abraço. A nossa amizade é um relacionamento de confiança, e eu me dou conta de que ela é a minha companheira para sempre.",
      "tr": "Marta y yo nos conocimos en la escuela. Al principio, ella se adaptó despacio al barrio, pero nos acercamos rápido. Hoy nos llevamos muy bien. A veces nos quejamos el uno del otro, pero pronto nos reconciliamos. La convivencia es buena porque nos respetamos mutuamente. Cuando ella se enamoró, me alegré con ella. Cuando me gradué, ella se despidió de mí con un abrazo. Nuestra amistad es una relación de confianza, y me doy cuenta de que ella es mi compañera para siempre.",
-     "question": "Onde a Marta e eu nos conhecemos?",
+     "question": "Onde a Marta e a autora se conheceram?",
      "options": [
       "na escola",
       "no trabalho",
@@ -613,8 +609,8 @@
      "question": "Por que a convivência é boa?",
      "options": [
       "porque elas se respeitam mutuamente",
-      "porque moram juntas",
-      "porque nunca brigam"
+      "porque elas moram no mesmo prédio",
+      "porque elas nunca se queixam"
      ],
      "answer": 0,
      "part": [
@@ -628,11 +624,11 @@
      "title": "Amizade de longa data",
      "text": "A Marta e eu nos conhecemos na escola. No começo, ela se adaptou devagar ao bairro, mas nós nos aproximamos rápido. Hoje nós nos damos muito bem. A gente se queixa um do outro às vezes, mas logo nos reconciliamos.\nA convivência é boa porque nós nos respeitamos mutuamente. Quando ela se apaixonou, eu me alegrei com ela. Quando eu me formei, ela se despediu de mim com um abraço. A nossa amizade é um relacionamento de confiança, e eu me dou conta de que ela é a minha companheira para sempre.",
      "tr": "Marta y yo nos conocimos en la escuela. Al principio, ella se adaptó despacio al barrio, pero nos acercamos rápido. Hoy nos llevamos muy bien. A veces nos quejamos el uno del otro, pero pronto nos reconciliamos. La convivencia es buena porque nos respetamos mutuamente. Cuando ella se enamoró, me alegré con ella. Cuando me gradué, ella se despidió de mí con un abrazo. Nuestra amistad es una relación de confianza, y me doy cuenta de que ella es mi compañera para siempre.",
-     "question": "O que a Marta fez quando eu me formei?",
+     "question": "O que a Marta fez quando a autora se formou?",
      "options": [
       "se despediu com um abraço",
       "fez uma festa",
-      "ligou para ela"
+      "ligou para a família"
      ],
      "answer": 0,
      "part": [
@@ -645,47 +641,11 @@
      "type": "compose",
      "prompt": "Escribe a un amigo cercano agradeciéndole su amistad y contándole cómo se conocieron y cómo se llevan.",
      "must": [
-      "apaixonar-se",
       "aproximar-se",
+      "queixar-se",
       "relacionamento"
      ],
      "mustForms": [
-      [
-       "apaixona",
-       "apaixonada",
-       "apaixonadas",
-       "apaixonado",
-       "apaixonados",
-       "apaixonam",
-       "apaixonamos",
-       "apaixonando",
-       "apaixonar",
-       "apaixonaram",
-       "apaixonarei",
-       "apaixonarem",
-       "apaixonaremos",
-       "apaixonaria",
-       "apaixonariam",
-       "apaixonarmos",
-       "apaixonará",
-       "apaixonarão",
-       "apaixonaríamos",
-       "apaixonas",
-       "apaixonasse",
-       "apaixonassem",
-       "apaixonaste",
-       "apaixonava",
-       "apaixonavam",
-       "apaixone",
-       "apaixonei",
-       "apaixonem",
-       "apaixonemos",
-       "apaixono",
-       "apaixonou",
-       "apaixonássemos",
-       "apaixonávamos",
-       "se"
-      ],
       [
        "aproxima",
        "aproximada",
@@ -720,6 +680,42 @@
        "aproximou",
        "aproximássemos",
        "aproximávamos",
+       "se"
+      ],
+      [
+       "queixa",
+       "queixada",
+       "queixadas",
+       "queixado",
+       "queixados",
+       "queixam",
+       "queixamos",
+       "queixando",
+       "queixar",
+       "queixaram",
+       "queixarei",
+       "queixarem",
+       "queixaremos",
+       "queixaria",
+       "queixariam",
+       "queixarmos",
+       "queixará",
+       "queixarão",
+       "queixaríamos",
+       "queixas",
+       "queixasse",
+       "queixassem",
+       "queixaste",
+       "queixava",
+       "queixavam",
+       "queixe",
+       "queixei",
+       "queixem",
+       "queixemos",
+       "queixo",
+       "queixou",
+       "queixássemos",
+       "queixávamos",
        "se"
       ],
       [

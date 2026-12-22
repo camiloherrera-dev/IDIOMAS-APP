@@ -80,7 +80,7 @@
     "enquanto",
     "por",
     "volta",
-    "de",
+    "das",
     "dentro",
     "fora",
     "cento",
@@ -95,8 +95,10 @@
     "sempre",
     "a",
     "caminho",
+    "de",
     "em",
-    "direção"
+    "direção",
+    "à"
    ]
   },
   {
@@ -123,11 +125,11 @@
     },
     {
      "text": "O [freio] não está bom.",
-     "tr": "El freno no está bueno."
+     "tr": "El freno no está funcionando bien."
     },
     {
      "text": "Não use a [buzina] à noite.",
-     "tr": "No uses la bocina de noche."
+     "tr": "No uses el pito de noche."
     },
     {
      "text": "O motorista vai [buzinar] se o carro não sair.",
@@ -180,7 +182,7 @@
     "enquanto",
     "por",
     "volta",
-    "de",
+    "das",
     "dentro",
     "fora",
     "cento",
@@ -195,8 +197,10 @@
     "sempre",
     "a",
     "caminho",
+    "de",
     "em",
-    "direção"
+    "direção",
+    "à"
    ]
   },
   {
@@ -236,11 +240,11 @@
     },
     {
      "text": "Onde posso [estacionar] o carro?",
-     "tr": "¿Dónde puedo estacionar el carro?"
+     "tr": "¿Dónde puedo parquear el carro?"
     },
     {
      "text": "O [estacionamento] está cheio.",
-     "tr": "El estacionamiento está lleno."
+     "tr": "El parqueadero está lleno."
     },
     {
      "text": "Fique na [faixa] da direita.",
@@ -248,7 +252,7 @@
     },
     {
      "text": "Ande pela [calçada].",
-     "tr": "Camina por la acera."
+     "tr": "Camina por el andén."
     },
     {
      "text": "A padaria fica a dois [quarteirões] daqui.",
@@ -285,7 +289,7 @@
     "enquanto",
     "por",
     "volta",
-    "de",
+    "das",
     "dentro",
     "fora",
     "cento",
@@ -300,8 +304,10 @@
     "sempre",
     "a",
     "caminho",
+    "de",
     "em",
-    "direção"
+    "direção",
+    "à"
    ]
   },
   {
@@ -330,7 +336,7 @@
      "tr": "Por ahora, el tráfico está bueno."
     },
     {
-     "text": "Eu saio [por] [volta] [de] oito horas.",
+     "text": "Eu saio [por] [volta] [das] oito horas.",
      "tr": "Salgo alrededor de las ocho."
     },
     {
@@ -380,7 +386,7 @@
     "enquanto",
     "por",
     "volta",
-    "de",
+    "das",
     "dentro",
     "fora",
     "cento",
@@ -395,8 +401,10 @@
     "sempre",
     "a",
     "caminho",
+    "de",
     "em",
-    "direção"
+    "direção",
+    "à"
    ]
   },
   {
@@ -443,10 +451,10 @@
     },
     {
      "text": "Estou [a] [caminho] [de] casa.",
-     "tr": "Estoy en camino a casa."
+     "tr": "Voy camino a casa."
     },
     {
-     "text": "O ônibus vai [em] [direção] [a] praia.",
+     "text": "O ônibus vai [em] [direção] [à] praia.",
      "tr": "El bus va en dirección a la playa."
     }
    ],
@@ -480,7 +488,7 @@
     "enquanto",
     "por",
     "volta",
-    "de",
+    "das",
     "dentro",
     "fora",
     "cento",
@@ -495,8 +503,10 @@
     "sempre",
     "a",
     "caminho",
+    "de",
     "em",
-    "direção"
+    "direção",
+    "à"
    ]
   },
   {
@@ -541,8 +551,7 @@
     "por",
     "pelo",
     "pela",
-    "para",
-    "pra"
+    "para"
    ]
   },
   {
@@ -561,14 +570,14 @@
       },
       {
        "s": "M",
-       "text": "Vamos para a praia. Vamos pela rodovia, por volta de seis horas da manhã."
+       "text": "Vamos para a praia. Vamos pela rodovia, por volta das seis horas da manhã."
       }
      ],
      "question": "Que horas eles vão sair?",
      "options": [
-      "por volta de seis horas",
-      "às oito horas",
-      "à noite"
+      "por volta das seis horas",
+      "por volta das oito horas",
+      "às seis da tarde"
      ],
      "answer": 0,
      "tr": "Una mujer pregunta a dónde va un hombre en el feriado."
@@ -585,11 +594,11 @@
        "text": "Pegue o desvio pelo quarteirão da escola. Por enquanto está livre."
       }
      ],
-     "question": "Por onde o homem vai passar?",
+     "question": "Por onde a mulher recomenda ir?",
      "options": [
       "pelo quarteirão da escola",
-      "pela rodovia",
-      "pelo pedágio"
+      "pela rodovia nova",
+      "pela avenida do centro"
      ],
      "answer": 0,
      "tr": "Un hombre habla del trancón y un atajo."
@@ -599,7 +608,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "O pneu está vazio. Eu preciso abastecer e ligar para o guincho?"
+       "text": "O pneu está vazio. Eu preciso ligar para o guincho?"
       },
       {
        "s": "M",
@@ -630,8 +639,8 @@
      "question": "O que a mulher acha?",
      "options": [
       "que vale a pena ir pela estrada velha",
-      "que o pedágio é barato",
-      "que o carro é caro"
+      "que é melhor pagar o pedágio",
+      "que a estrada velha é perigosa"
      ],
      "answer": 0,
      "tr": "Dos personas hablan del peaje."
@@ -648,8 +657,8 @@
     {
      "type": "reading",
      "title": "Viagem para o interior",
-     "text": "No sábado, nós saímos de casa por volta de seis horas. Fomos para o interior pela rodovia, porque a estrada velha é muito longa. No pedágio, pagamos trinta reais por dois pedágios. Por enquanto, o trânsito estava bom, mas depois pegamos um engarrafamento.\nPara não ficar parados, pegamos um atalho pelo interior. A estrada é bonita, por exemplo, tem muito campo e poucas casas. O pneu do nosso carro ficou vazio, e nós paramos no acostamento. O guincho chegou rápido. À noite, estávamos a caminho de casa, cansados e felizes.",
-     "tr": "El sábado salimos de casa alrededor de las seis. Fuimos al interior por la carretera, porque la carretera vieja es muy larga. En el peaje pagamos treinta reales por dos peajes. Por ahora, el tráfico estaba bueno, pero después encontramos un trancón. Para no quedarnos parados, tomamos un atajo por el interior. La carretera es bonita, por ejemplo, tiene mucho campo y pocas casas. La llanta de nuestro carro quedó vacía, y paramos en la berma. La grúa llegó rápido. De noche, estábamos en camino a casa, cansados y felices.",
+     "text": "No sábado, nós saímos de casa por volta das seis horas. Fomos para o interior pela rodovia, porque a estrada velha é muito longa. Pagamos trinta reais em dois pedágios. No começo, o trânsito estava bom, mas depois pegamos um engarrafamento.\nPara não ficar parados, pegamos um atalho pelo interior. A estrada é bonita: tem muito campo e poucas casas. O pneu do nosso carro ficou vazio, e nós paramos no acostamento. O guincho chegou rápido. À noite, estávamos a caminho de casa, cansados e felizes. Foi um sábado inesquecível.",
+     "tr": "El sábado salimos de casa alrededor de las seis. Fuimos al interior por la carretera, porque la carretera vieja es muy larga. Pagamos treinta reales en dos peajes. Al principio, el tráfico estaba bueno, pero después encontramos un trancón. Para no quedarnos parados, tomamos un atajo por el interior. La carretera es bonita: tiene mucho campo y pocas casas. La llanta de nuestro carro quedó vacía, y paramos en la berma. La grúa llegó rápido. De noche, íbamos camino a casa, cansados y felices. Fue un sábado inolvidable.",
      "question": "Por que eles foram pela rodovia?",
      "options": [
       "porque a estrada velha é muito longa",
@@ -666,8 +675,8 @@
     {
      "type": "reading",
      "title": "Viagem para o interior",
-     "text": "No sábado, nós saímos de casa por volta de seis horas. Fomos para o interior pela rodovia, porque a estrada velha é muito longa. No pedágio, pagamos trinta reais por dois pedágios. Por enquanto, o trânsito estava bom, mas depois pegamos um engarrafamento.\nPara não ficar parados, pegamos um atalho pelo interior. A estrada é bonita, por exemplo, tem muito campo e poucas casas. O pneu do nosso carro ficou vazio, e nós paramos no acostamento. O guincho chegou rápido. À noite, estávamos a caminho de casa, cansados e felizes.",
-     "tr": "El sábado salimos de casa alrededor de las seis. Fuimos al interior por la carretera, porque la carretera vieja es muy larga. En el peaje pagamos treinta reales por dos peajes. Por ahora, el tráfico estaba bueno, pero después encontramos un trancón. Para no quedarnos parados, tomamos un atajo por el interior. La carretera es bonita, por ejemplo, tiene mucho campo y pocas casas. La llanta de nuestro carro quedó vacía, y paramos en la berma. La grúa llegó rápido. De noche, estábamos en camino a casa, cansados y felices.",
+     "text": "No sábado, nós saímos de casa por volta das seis horas. Fomos para o interior pela rodovia, porque a estrada velha é muito longa. Pagamos trinta reais em dois pedágios. No começo, o trânsito estava bom, mas depois pegamos um engarrafamento.\nPara não ficar parados, pegamos um atalho pelo interior. A estrada é bonita: tem muito campo e poucas casas. O pneu do nosso carro ficou vazio, e nós paramos no acostamento. O guincho chegou rápido. À noite, estávamos a caminho de casa, cansados e felizes. Foi um sábado inesquecível.",
+     "tr": "El sábado salimos de casa alrededor de las seis. Fuimos al interior por la carretera, porque la carretera vieja es muy larga. Pagamos treinta reales en dos peajes. Al principio, el tráfico estaba bueno, pero después encontramos un trancón. Para no quedarnos parados, tomamos un atajo por el interior. La carretera es bonita: tiene mucho campo y pocas casas. La llanta de nuestro carro quedó vacía, y paramos en la berma. La grúa llegó rápido. De noche, íbamos camino a casa, cansados y felices. Fue un sábado inolvidable.",
      "question": "O que aconteceu com o pneu?",
      "options": [
       "ficou vazio",
@@ -684,13 +693,13 @@
     {
      "type": "reading",
      "title": "Viagem para o interior",
-     "text": "No sábado, nós saímos de casa por volta de seis horas. Fomos para o interior pela rodovia, porque a estrada velha é muito longa. No pedágio, pagamos trinta reais por dois pedágios. Por enquanto, o trânsito estava bom, mas depois pegamos um engarrafamento.\nPara não ficar parados, pegamos um atalho pelo interior. A estrada é bonita, por exemplo, tem muito campo e poucas casas. O pneu do nosso carro ficou vazio, e nós paramos no acostamento. O guincho chegou rápido. À noite, estávamos a caminho de casa, cansados e felizes.",
-     "tr": "El sábado salimos de casa alrededor de las seis. Fuimos al interior por la carretera, porque la carretera vieja es muy larga. En el peaje pagamos treinta reales por dos peajes. Por ahora, el tráfico estaba bueno, pero después encontramos un trancón. Para no quedarnos parados, tomamos un atajo por el interior. La carretera es bonita, por ejemplo, tiene mucho campo y pocas casas. La llanta de nuestro carro quedó vacía, y paramos en la berma. La grúa llegó rápido. De noche, estábamos en camino a casa, cansados y felices.",
+     "text": "No sábado, nós saímos de casa por volta das seis horas. Fomos para o interior pela rodovia, porque a estrada velha é muito longa. Pagamos trinta reais em dois pedágios. No começo, o trânsito estava bom, mas depois pegamos um engarrafamento.\nPara não ficar parados, pegamos um atalho pelo interior. A estrada é bonita: tem muito campo e poucas casas. O pneu do nosso carro ficou vazio, e nós paramos no acostamento. O guincho chegou rápido. À noite, estávamos a caminho de casa, cansados e felizes. Foi um sábado inesquecível.",
+     "tr": "El sábado salimos de casa alrededor de las seis. Fuimos al interior por la carretera, porque la carretera vieja es muy larga. Pagamos treinta reales en dos peajes. Al principio, el tráfico estaba bueno, pero después encontramos un trancón. Para no quedarnos parados, tomamos un atajo por el interior. La carretera es bonita: tiene mucho campo y pocas casas. La llanta de nuestro carro quedó vacía, y paramos en la berma. La grúa llegó rápido. De noche, íbamos camino a casa, cansados y felices. Fue un sábado inolvidable.",
      "question": "Como estavam à noite?",
      "options": [
       "cansados e felizes",
       "bravos e com fome",
-      "bravos e atrasados"
+      "tranquilos e com sono"
      ],
      "answer": 0,
      "part": [
@@ -722,8 +731,8 @@
       ]
      ],
      "minWords": 60,
-     "model": "Oi, Pedro! No sábado nós fomos para a praia pela estrada nova. No pedágio pagamos vinte reais. Por enquanto, o trânsito estava bom, mas depois tinha muito engarrafamento. Então pegamos um atalho pelo interior. A viagem foi longa, mas a praia é linda. Eu vou ficar lá por uma semana, por isso escrevo para você. Venha me ver! Abraço, Rita.",
-     "modelTr": "Hola, Pedro. El sábado fuimos a la playa por la carretera nueva. En el peaje pagamos veinte reales. Por ahora, el tráfico estaba bueno, pero después había mucho trancón. Entonces tomamos un atajo por el interior. El viaje fue largo, pero la playa es linda. Voy a quedarme allá por una semana, por eso te escribo. ¡Ven a verme! Abrazo, Rita."
+     "model": "Oi, Pedro! No sábado nós fomos para a praia pela estrada nova. No pedágio pagamos vinte reais. No começo, o trânsito estava bom, mas depois tinha muito engarrafamento. Então pegamos um atalho pelo interior. A viagem foi longa, mas a praia é linda. Eu vou ficar lá por uma semana, por isso escrevo para você. Venha me ver! Abraço, Rita.",
+     "modelTr": "Hola, Pedro. El sábado fuimos a la playa por la carretera nueva. En el peaje pagamos veinte reales. Al principio, el tráfico estaba bueno, pero después había mucho trancón. Entonces tomamos un atajo por el interior. El viaje fue largo, pero la playa es linda. Voy a quedarme allá por una semana, por eso te escribo. ¡Ven a verme! Abrazo, Rita."
     }
    ]
   },

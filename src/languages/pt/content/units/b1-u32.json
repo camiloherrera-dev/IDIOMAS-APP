@@ -309,8 +309,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Eu li no site da [fonte].",
-     "tr": "Leí en el sitio de la fuente."
+     "text": "Qual é a [fonte] dessa informação?",
+     "tr": "¿Cuál es la fuente de esa información?"
     },
     {
      "text": "Isso é só um [boato].",
@@ -514,12 +514,13 @@
    ],
    "choices": [
     "disse",
-    "que",
     "perguntou",
-    "se",
     "pediu",
-    "para",
-    "falou"
+    "ia",
+    "estava",
+    "tinham",
+    "voltaria",
+    "precisava"
    ]
   },
   {
@@ -629,8 +630,8 @@
     {
      "type": "reading",
      "title": "O que a notícia disse",
-     "text": "Ontem à noite, teve uma enchente na minha cidade. O repórter disse, ao vivo, que muitas casas estavam sem luz e que a escola ia fechar. De acordo com o jornal, ninguém se machucou, mas a crise preocupa muita gente.\nNa manhã seguinte, chegou um boato pela internet: dizem que a água do rio ia subir mais. Eu fui checar a fonte e vi que a informação era falsa. O jornal desmentiu a notícia e prometeu que ia manter todos informados. Agora eu leio com mais cuidado e não conto nada sem saber se é verdade.",
-     "tr": "Anoche hubo una inundación en mi ciudad. El reportero dijo, en vivo, que muchas casas estaban sin luz y que la escuela iba a cerrar. De acuerdo con el periódico, nadie se lastimó, pero la crisis preocupa a mucha gente. A la mañana siguiente llegó un rumor por internet: dicen que el agua del río iba a subir más. Fui a verificar la fuente y vi que la información era falsa. El periódico desmintió la noticia y prometió que iba a mantener a todos informados. Ahora leo con más cuidado y no cuento nada sin saber si es verdad.",
+     "text": "Ontem à noite, teve uma enchente na minha cidade. O repórter disse, ao vivo, que muitas casas estavam sem luz e que a escola ia fechar. De acordo com o jornal, ninguém se machucou, mas a crise preocupa muita gente.\nNa manhã seguinte, chegou um boato pela internet: diziam que a água do rio ia subir mais. Eu fui checar a fonte e vi que a informação era falsa. O jornal desmentiu a notícia e prometeu que ia manter todos informados. Agora eu leio com mais cuidado e não conto nada sem saber se é verdade.",
+     "tr": "Anoche hubo una inundación en mi ciudad. El reportero dijo, en vivo, que muchas casas estaban sin luz y que la escuela iba a cerrar. De acuerdo con el periódico, nadie se lastimó, pero la crisis preocupa a mucha gente. A la mañana siguiente llegó un rumor por internet: decían que el agua del río iba a subir más. Fui a verificar la fuente y vi que la información era falsa. El periódico desmintió la noticia y prometió que iba a mantener a todos informados. Ahora leo con más cuidado y no cuento nada sin saber si es verdad.",
      "question": "O que o repórter disse ao vivo?",
      "options": [
       "que muitas casas estavam sem luz",
@@ -647,8 +648,8 @@
     {
      "type": "reading",
      "title": "O que a notícia disse",
-     "text": "Ontem à noite, teve uma enchente na minha cidade. O repórter disse, ao vivo, que muitas casas estavam sem luz e que a escola ia fechar. De acordo com o jornal, ninguém se machucou, mas a crise preocupa muita gente.\nNa manhã seguinte, chegou um boato pela internet: dizem que a água do rio ia subir mais. Eu fui checar a fonte e vi que a informação era falsa. O jornal desmentiu a notícia e prometeu que ia manter todos informados. Agora eu leio com mais cuidado e não conto nada sem saber se é verdade.",
-     "tr": "Anoche hubo una inundación en mi ciudad. El reportero dijo, en vivo, que muchas casas estaban sin luz y que la escuela iba a cerrar. De acuerdo con el periódico, nadie se lastimó, pero la crisis preocupa a mucha gente. A la mañana siguiente llegó un rumor por internet: dicen que el agua del río iba a subir más. Fui a verificar la fuente y vi que la información era falsa. El periódico desmintió la noticia y prometió que iba a mantener a todos informados. Ahora leo con más cuidado y no cuento nada sin saber si es verdad.",
+     "text": "Ontem à noite, teve uma enchente na minha cidade. O repórter disse, ao vivo, que muitas casas estavam sem luz e que a escola ia fechar. De acordo com o jornal, ninguém se machucou, mas a crise preocupa muita gente.\nNa manhã seguinte, chegou um boato pela internet: diziam que a água do rio ia subir mais. Eu fui checar a fonte e vi que a informação era falsa. O jornal desmentiu a notícia e prometeu que ia manter todos informados. Agora eu leio com mais cuidado e não conto nada sem saber se é verdade.",
+     "tr": "Anoche hubo una inundación en mi ciudad. El reportero dijo, en vivo, que muchas casas estaban sin luz y que la escuela iba a cerrar. De acuerdo con el periódico, nadie se lastimó, pero la crisis preocupa a mucha gente. A la mañana siguiente llegó un rumor por internet: decían que el agua del río iba a subir más. Fui a verificar la fuente y vi que la información era falsa. El periódico desmintió la noticia y prometió que iba a mantener a todos informados. Ahora leo con más cuidado y no cuento nada sin saber si es verdad.",
      "question": "O que chegou pela internet?",
      "options": [
       "um boato sobre o rio",
@@ -665,8 +666,8 @@
     {
      "type": "reading",
      "title": "O que a notícia disse",
-     "text": "Ontem à noite, teve uma enchente na minha cidade. O repórter disse, ao vivo, que muitas casas estavam sem luz e que a escola ia fechar. De acordo com o jornal, ninguém se machucou, mas a crise preocupa muita gente.\nNa manhã seguinte, chegou um boato pela internet: dizem que a água do rio ia subir mais. Eu fui checar a fonte e vi que a informação era falsa. O jornal desmentiu a notícia e prometeu que ia manter todos informados. Agora eu leio com mais cuidado e não conto nada sem saber se é verdade.",
-     "tr": "Anoche hubo una inundación en mi ciudad. El reportero dijo, en vivo, que muchas casas estaban sin luz y que la escuela iba a cerrar. De acuerdo con el periódico, nadie se lastimó, pero la crisis preocupa a mucha gente. A la mañana siguiente llegó un rumor por internet: dicen que el agua del río iba a subir más. Fui a verificar la fuente y vi que la información era falsa. El periódico desmintió la noticia y prometió que iba a mantener a todos informados. Ahora leo con más cuidado y no cuento nada sin saber si es verdad.",
+     "text": "Ontem à noite, teve uma enchente na minha cidade. O repórter disse, ao vivo, que muitas casas estavam sem luz e que a escola ia fechar. De acordo com o jornal, ninguém se machucou, mas a crise preocupa muita gente.\nNa manhã seguinte, chegou um boato pela internet: diziam que a água do rio ia subir mais. Eu fui checar a fonte e vi que a informação era falsa. O jornal desmentiu a notícia e prometeu que ia manter todos informados. Agora eu leio com mais cuidado e não conto nada sem saber se é verdade.",
+     "tr": "Anoche hubo una inundación en mi ciudad. El reportero dijo, en vivo, que muchas casas estaban sin luz y que la escuela iba a cerrar. De acuerdo con el periódico, nadie se lastimó, pero la crisis preocupa a mucha gente. A la mañana siguiente llegó un rumor por internet: decían que el agua del río iba a subir más. Fui a verificar la fuente y vi que la información era falsa. El periódico desmintió la noticia y prometió que iba a mantener a todos informados. Ahora leo con más cuidado y no cuento nada sin saber si es verdad.",
      "question": "O que o jornal fez?",
      "options": [
       "desmentiu a notícia",

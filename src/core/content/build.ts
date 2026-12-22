@@ -12,6 +12,8 @@ export interface ContentSources {
   grammar: Loader<string>;
   legacy?: () => Promise<unknown>;
   legacyLessons?: () => Promise<unknown>;
+  /** significado de las formas que salen en las lecturas (idiomas con flexión) */
+  glossary?: () => Promise<unknown>;
   /** banco de las pruebas de nivel (un archivo por nivel) */
   exams?: Loader<unknown>;
 }
@@ -25,12 +27,13 @@ const byPath = <T>(loader: Loader<T>) =>
 
 /** carga perezosa + validación del contenido de un paquete de idioma */
 export async function buildContent(sources: ContentSources): Promise<LanguageContent> {
-  const [units, vocab, grammar, legacy, legacyLessons, exams] = await Promise.all([
+  const [units, vocab, grammar, legacy, legacyLessons, glossary, exams] = await Promise.all([
     byPath(sources.units),
     byPath(sources.vocab),
     byPath(sources.grammar),
     sources.legacy?.() ?? Promise.resolve(undefined),
     sources.legacyLessons?.() ?? Promise.resolve(undefined),
+    sources.glossary?.() ?? Promise.resolve(undefined),
     sources.exams ? byPath(sources.exams) : Promise.resolve([]),
   ]);
 
@@ -46,6 +49,7 @@ export async function buildContent(sources: ContentSources): Promise<LanguageCon
     vocab: vocab.flatMap(([, list]) => termSchema.array().parse(list)),
     guides,
     legacy: legacy ? z.record(z.string(), z.string()).parse(legacy) : undefined,
+    glossary: glossary ? z.record(z.string(), z.string()).parse(glossary) : undefined,
     legacyLessons: legacyLessons ? z.record(z.string(), z.string()).parse(legacyLessons) : undefined,
     ...(exams.length
       ? {

@@ -112,8 +112,8 @@ acompanhar = acompañar, hacer seguimiento #v
 avançar = avanzar #v
 
 -- pt-b2-prazos-l3 | Plazos y tiempos
-até lá = hasta entonces #expr
-até o final de = hasta finales de #expr
+até lá = para entonces, hasta allá #expr
+até o final de = hasta finales de, para finales de #expr
 ao longo de = a lo largo de #expr
 no prazo = a tiempo, dentro del plazo #expr
 com antecedência = con anticipación #expr
@@ -132,9 +132,9 @@ enfim = en fin, por fin #adv
 -- pt-b2-prazos-l5 | Metas académicas
 a pós-graduação = el posgrado
 o orientador, a orientadora = el director de tesis
-a tese = la tesis
-a dissertação = la disertación, la tesis de maestría
-a banca = el tribunal
+a tese = la tesis (de doctorado)
+a dissertação = la tesis de maestría
+a banca = el jurado (de tesis)
 a defesa = la defensa
 
 == pt-b2-anuncios | B2 | Anúncios, avisos e vagas | Lee avisos y anuncios con la voz pasiva con se: vende-se, aluga-se, precisa-se, aceitam-se cartões.
@@ -168,7 +168,7 @@ requerer = solicitar, requerir #v
 oferecer = ofrecer #v
 preencher = llenar, rellenar #v
 comparecer = presentarse, comparecer #v
-dispensar = dispensar, prescindir #v
+dispensar = despedir, prescindir de #v
 cadastrar = registrar #v
 
 -- pt-b2-anuncios-l5 | Se impersonal
@@ -283,11 +283,11 @@ carecer (de) = carecer de #v
 desfrutar (de) = disfrutar de #v
 consistir (em) = consistir en #v
 residir (em) = residir en #v
-implicar (em) = implicar, conllevar #v
+implicar = implicar, conllevar #v
 
 -- pt-b2-regencia-l3 | Verbos con otras preposiciones
 simpatizar (com) = simpatizar con #v
-recorrer (a) = recurrir a #v
+recorrer (a) = recurrir a, acudir a #v
 aderir (a) = adherirse a #v
 referir-se (a) = referirse a #v
 opor-se (a) = oponerse a #v
@@ -314,7 +314,7 @@ isto é = es decir #expr
 == pt-b2-crase | B2 | Crase: onde e quando | Aprende cuándo se usa la crase (à, às) en expresiones fijas y con lugares: à noite, à procura de, às pressas, vou à escola.
 
 -- pt-b2-crase-l1 | Expresiones de tiempo y modo
-à toa = sin motivo, en vano #expr
+à toa = sin rumbo, sin motivo, en vano #expr
 à vista = al contado #expr
 à beira de = a orillas de, al borde de #expr
 à procura de = en busca de #expr
@@ -322,18 +322,18 @@ isto é = es decir #expr
 à mão = a mano #expr
 
 -- pt-b2-crase-l2 | Expresiones adverbiales
-às pressas = a las apuradas #expr
+às pressas = a las carreras, de prisa #expr
 às escuras = a oscuras #expr
 às claras = a la luz del día, abiertamente #expr
-à vontade = con comodidad #expr
+à vontade = a gusto, con confianza #expr
 à venda = a la venta #expr
-à moda = a la moda #expr
+à moda de = al estilo de #expr
 
 -- pt-b2-crase-l3 | Locuciones con «a»
 à custa de = a costa de #expr
 à frente de = al frente de #expr
 à espera de = a la espera de #expr
-à semelhança de = a semejanza de #expr
+à semelhança de = al igual que, a semejanza de #expr
 à distância = a distancia #expr
 à margem de = al margen de #expr
 
@@ -355,12 +355,12 @@ o masculino = el masculino
 == pt-b2-opiniao | B2 | O artigo de opinião | Argumenta por escrito con conectores formales: visto que, no entanto, de modo que, à medida que, em contrapartida.
 
 -- pt-b2-opiniao-l1 | Causa
-visto que = visto que, dado que #conj
+visto que = visto que, puesto que #conj
 na medida em que = en la medida en que #conj
 tendo em vista = teniendo en cuenta #expr
 em virtude de = en virtud de #expr
 devido a = debido a #expr
-posto que = puesto que #conj
+dado que = dado que #conj
 
 -- pt-b2-opiniao-l2 | Contraste
 não obstante = no obstante #conj
@@ -370,7 +370,7 @@ apesar disso = a pesar de eso #expr
 por sua vez = a su vez #expr
 enquanto isso = mientras tanto #expr
 
--- pt-b2-opiniao-l3 | Consecuencia
+-- pt-b2-opiniao-l3 | Consecuencia y énfasis
 de modo que = de modo que #conj
 de forma que = de forma que #conj
 sendo assim = siendo así #expr
@@ -402,7 +402,7 @@ o perrengue = el apuro, el problema (coloquial)
 o trampo = el trabajo (coloquial)
 a grana = la plata (coloquial)
 a bagunça = el desorden, el relajo
-da hora = genial, chévere #expr
+da hora = bacano, genial #expr
 beleza = ok, bien #expr
 bora = vamos #expr
 
@@ -425,9 +425,9 @@ requisitar = solicitar, pedir #v
 
 -- pt-b2-registro-l4 | Hablar rápido
 né = ¿no? ¿cierto? #expr
-tá = está, vale #expr
+tá = está; ¿bueno? #expr
 tô = estoy #expr
-cê = tú, usted (coloquial) #expr
+cê = tú (coloquial) #expr
 mano = hermano, amigo (coloquial) #s
 firmeza = todo bien (coloquial) #expr
 
@@ -437,7 +437,7 @@ o memorando = el memorando
 a ata = el acta
 o destinatário = el destinatario
 o remetente = el remitente
-o assinante = el firmante
+o signatário = el firmante
 
 == pt-b2-nominalizacao | B2 | Manchetes e nominalização | Convierte verbos en sustantivos como en los periódicos: cair → a queda, reduzir → a redução, vender → a venda.
 
@@ -505,8 +505,9 @@ a rapariga = la chica (Portugal)
 o miúdo = el niño, el chico (Portugal)
 fixe = genial, chévere (Portugal) #adj
 giro = lindo, bonito (Portugal) #adj
-a bicha = la fila (Portugal)
-o bilhete = el billete, el boleto (Portugal)
+a casa de banho, casas de banho = el baño (Portugal)
+o bilhete = el tiquete, el boleto
+  n: En Brasil, bilhete también es una notica escrita a mano. Para el bus o el avión, allá se dice más passagem.
 a esplanada = la terraza (Portugal)
 
 -- pt-b2-colocacao-l3 | Variantes del idioma
@@ -521,12 +522,13 @@ o clítico = el clítico
 a ênclise = la enclisis
 a próclise = la proclisis
 a mesóclise = la mesoclisis
-o oblíquo = el (pronombre) oblicuo
+oblíquo = oblicuo #adj
 a colocação = la colocación
 
--- pt-b2-colocacao-l5 | Dime, dímelo
+-- pt-b2-colocacao-l5 | Negar y dudar
 nem sequer = ni siquiera #expr
-tão pouco = tampoco, tan poco #expr
+tampouco = tampoco #adv
+  n: Se escribe junto. Separado, «tão pouco» significa «tan poco»: Eu durmo tão pouco.
 jamais = jamás #adv
 decerto = seguramente #adv
 porventura = acaso, por casualidad #adv
@@ -550,30 +552,30 @@ pagar mico = pasar vergüenza #expr
 dar um jeito = arreglárselas #expr
 
 -- pt-b2-expressoes-l3 | Emociones
-estar de cabeça quente = estar con la cabeza caliente #expr
-ficar de queixo caído = quedar con la boca abierta #expr
-engolir sapo = aguantar algo desagradable #expr
+estar de cabeça quente = estar de mal genio, alterado #expr
+ficar de queixo caído = quedar boquiabierto #expr
+engolir sapo = tragar entero, aguantarse #expr
 cair a ficha = caer en cuenta #expr
 ficar com o pé atrás = desconfiar #expr
 dar o braço a torcer = dar el brazo a torcer #expr
-estar nas nuvens = estar en las nubes #expr
+estar nas nuvens = estar en las nubes, muy feliz #expr
 
 -- pt-b2-expressoes-l4 | Situaciones
 descascar um abacaxi = resolver un problema difícil #expr
-chutar o balde = tirar la toalla, mandar todo al diablo #expr
+chutar o balde = mandar todo al diablo #expr
 ficar em cima do muro = no tomar partido #expr
 abrir o jogo = hablar claro #expr
 ficar de molho = quedarse en reposo #expr
-jogar a toalha = tirar la toalla #expr
-fazer vista grossa = hacerse el ciego #expr
+jogar a toalha = tirar la toalla, rendirse #expr
+fazer vista grossa = hacerse el de la vista gorda #expr
 
 -- pt-b2-expressoes-l5 | Refranes
-mais vale um pássaro na mão = más vale pájaro en mano #expr
+mais vale um pássaro na mão do que dois voando = más vale pájaro en mano que ciento volando #expr
 a pressa é inimiga da perfeição = la prisa es enemiga de la perfección #expr
 quem não arrisca não petisca = quien no arriesga no gana #expr
-cada macaco no seu galho = cada uno en lo suyo #expr
+cada macaco no seu galho = cada quien en lo suyo, zapatero a tus zapatos #expr
 em boca fechada não entra mosca = en boca cerrada no entran moscas #expr
-de grão em grão, a galinha enche o papo = grano a grano se llena el granero #expr
+de grão em grão, a galinha enche o papo = grano a grano, llena la gallina el buche #expr
 
 == pt-b2-perifrases | B2 | Perífrases verbais | Acabar de, deixar de, voltar a, passar a, chegar a, estar prestes a: cómo expresar el inicio, el fin, la repetición y el cambio con dos verbos.
 
@@ -589,16 +591,16 @@ acabar por = terminar por #expr
 estar prestes a = estar a punto de #expr
 estar para = estar por, estar a punto de #expr
 vir a = llegar a ser, acabar siendo #expr
-ter de = tener que, deber #expr
+ter de = tener que (formal) #expr
 ter que = tener que #expr
-haver de = haber de, tener que (futuro) #expr
+haver de = haber de (certeza de futuro) #expr
 
 -- pt-b2-perifrases-l3 | Desde ahora, otra vez
 outra vez = otra vez #expr
 a partir de agora = a partir de ahora #expr
 de agora em diante = de ahora en adelante #expr
 daqui para a frente = de aquí en adelante #expr
-ir andando = ir poco a poco #expr
+ir andando = irse yendo #expr
 
 -- pt-b2-perifrases-l4 | Con gerundio
 ficar esperando = quedarse esperando #expr
