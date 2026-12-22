@@ -32,7 +32,7 @@ export interface Palette {
   /** nombre en el idioma que evoca */
   native: string;
   /** idioma con el que se agrupa (null = general) */
-  group: 'zh' | 'pt' | 'de' | null;
+  group: 'zh' | 'pt' | 'de' | 'en' | 'fr' | null;
   description: string;
   light: Tones;
   dark: Tones;
@@ -93,6 +93,17 @@ function neutrals(
   };
 }
 
+/** oscuro teñido: fondo, tarjetas y líneas con el tono `h` (para que cada paleta tenga su noche) */
+function deep(h: number, c: number): Pick<Tones, 'bg' | 'surface' | 'sunken' | 'line'> {
+  const f = (x: number) => +x.toFixed(3);
+  return {
+    bg: `oklch(0.175 ${f(c)} ${h})`,
+    surface: `oklch(0.225 ${f(c * 1.2)} ${h})`,
+    sunken: `oklch(0.198 ${f(c * 1.1)} ${h})`,
+    line: `oklch(0.325 ${f(c * 1.3)} ${h})`,
+  };
+}
+
 function palette(
   base: Omit<Palette, 'light' | 'dark'>,
   n: ReturnType<typeof neutrals>,
@@ -115,7 +126,7 @@ export const PALETTES: Palette[] = [
     neutrals(10, 0.85, 5),
     {
       accent: 'oklch(0.373 0.119 15.3)',
-      secondary: 'oklch(0.675 0.077 11.9)',
+      secondary: 'oklch(0.645 0.077 11.9)',
       ink: 'oklch(0.199 0.021 2.7)',
       line: 'oklch(0.88 0.03 10)',
       edge: 'oklch(0.675 0.077 12 / 0.45)',
@@ -135,7 +146,7 @@ export const PALETTES: Palette[] = [
     neutrals(165, 1.1),
     {
       accent: 'oklch(0.49 0.1 165)',
-      secondary: 'oklch(0.74 0.12 5)',
+      secondary: 'oklch(0.655 0.12 5)',
       line: 'oklch(0.875 0.022 20)',
       edge: 'oklch(0.74 0.12 5 / 0.45)',
     },
@@ -174,7 +185,7 @@ export const PALETTES: Palette[] = [
     neutrals(250, 0.8),
     {
       accent: 'oklch(0.45 0.15 262)',
-      secondary: 'oklch(0.72 0.14 50)',
+      secondary: 'oklch(0.65 0.14 50)',
       line: 'oklch(0.88 0.018 60)',
       edge: 'oklch(0.72 0.14 50 / 0.42)',
     },
@@ -195,7 +206,7 @@ export const PALETTES: Palette[] = [
       description: 'El verde y el amarillo de la bandera.',
     },
     neutrals(130, 0.9),
-    { accent: 'oklch(0.49 0.13 155)', secondary: 'oklch(0.86 0.17 98)' },
+    { accent: 'oklch(0.49 0.13 155)', secondary: 'oklch(0.64 0.14 80)' },
     { accent: 'oklch(0.77 0.15 152)', secondary: 'oklch(0.87 0.16 98)' },
   ),
   palette(
@@ -207,7 +218,7 @@ export const PALETTES: Palette[] = [
       description: 'Azul de los azulejos, cal y tejas de terracota.',
     },
     neutrals(90, 0.8, 250),
-    { accent: 'oklch(0.46 0.13 250)', secondary: 'oklch(0.66 0.13 40)' },
+    { accent: 'oklch(0.46 0.13 250)', secondary: 'oklch(0.65 0.13 40)' },
     {
       accent: 'oklch(0.75 0.11 245)',
       secondary: 'oklch(0.7 0.12 40)',
@@ -220,7 +231,7 @@ export const PALETTES: Palette[] = [
   palette(
     { id: 'ipanema', name: 'Ipanema', native: 'Praia', group: 'pt', description: 'Mar turquesa, arena y atardecer coral.' },
     neutrals(80, 1.2, 210),
-    { accent: 'oklch(0.5 0.09 205)', secondary: 'oklch(0.74 0.14 40)' },
+    { accent: 'oklch(0.5 0.09 205)', secondary: 'oklch(0.655 0.14 40)' },
     {
       accent: 'oklch(0.78 0.1 200)',
       secondary: 'oklch(0.75 0.13 40)',
@@ -240,7 +251,7 @@ export const PALETTES: Palette[] = [
       description: 'Carbón, borgoña profundo y rosa viejo.',
     },
     neutrals(5, 0.45, 5),
-    { accent: 'oklch(0.286 0.081 10.1)', secondary: 'oklch(0.675 0.077 11.9)', ink: 'oklch(0.199 0.021 2.7)' },
+    { accent: 'oklch(0.286 0.081 10.1)', secondary: 'oklch(0.65 0.077 11.9)', ink: 'oklch(0.199 0.021 2.7)' },
     {
       accent: 'oklch(0.7 0.1 8)',
       secondary: 'oklch(0.68 0.075 12)',
@@ -253,7 +264,7 @@ export const PALETTES: Palette[] = [
   palette(
     { id: 'bauhaus', name: 'Bauhaus', native: 'Bauhaus', group: 'de', description: 'Azul primario, amarillo y blanco roto.' },
     neutrals(95, 0.5, 265),
-    { accent: 'oklch(0.47 0.17 262)', secondary: 'oklch(0.87 0.17 95)' },
+    { accent: 'oklch(0.47 0.17 262)', secondary: 'oklch(0.64 0.14 80)' },
     { accent: 'oklch(0.75 0.13 262)', secondary: 'oklch(0.87 0.16 95)' },
   ),
   palette(
@@ -262,12 +273,185 @@ export const PALETTES: Palette[] = [
     { accent: 'oklch(0.45 0.08 158)', secondary: 'oklch(0.58 0.16 15)' },
     { accent: 'oklch(0.76 0.1 155)', secondary: 'oklch(0.68 0.15 15)' },
   ),
+  // ---------- inglés ----------
+  palette(
+    {
+      id: 'londres',
+      name: 'Londres',
+      native: 'London',
+      group: 'en',
+      description: 'Rojo de los buzones y los buses, con el azul del metro.',
+    },
+    neutrals(75, 2.2, 260),
+    { accent: 'oklch(0.5 0.19 27)', secondary: 'oklch(0.5 0.15 262)', edge: 'oklch(0.5 0.15 262 / 0.4)' },
+    { accent: 'oklch(0.72 0.15 27)', secondary: 'oklch(0.72 0.11 258)', edge: 'oklch(0.72 0.11 258 / 0.34)', ...deep(262, 0.03) },
+  ),
+  palette(
+    {
+      id: 'oxbridge',
+      name: 'Oxford y Cambridge',
+      native: 'Oxbridge',
+      group: 'en',
+      description: 'Azul Oxford profundo con el azul claro de Cambridge.',
+    },
+    neutrals(85, 2.6, 262),
+    { accent: 'oklch(0.36 0.1 264)', secondary: 'oklch(0.6 0.08 200)', edge: 'oklch(0.6 0.08 200 / 0.4)' },
+    {
+      accent: 'oklch(0.76 0.09 255)',
+      secondary: 'oklch(0.76 0.08 195)',
+      edge: 'oklch(0.76 0.08 195 / 0.34)',
+      ...deep(262, 0.035),
+    },
+  ),
+  palette(
+    {
+      id: 'highlands',
+      name: 'Tierras Altas',
+      native: 'Highlands',
+      group: 'en',
+      description: 'Verde de los valles escoceses y el morado del brezo.',
+    },
+    neutrals(140, 2.4, 160),
+    { accent: 'oklch(0.43 0.08 162)', secondary: 'oklch(0.56 0.13 322)', edge: 'oklch(0.56 0.13 322 / 0.4)' },
+    {
+      accent: 'oklch(0.76 0.09 160)',
+      secondary: 'oklch(0.72 0.11 322)',
+      edge: 'oklch(0.72 0.11 322 / 0.34)',
+      ...deep(160, 0.03),
+    },
+  ),
+  palette(
+    {
+      id: 'lavanda',
+      name: 'Lavanda inglesa',
+      native: 'Cotswolds',
+      group: 'en',
+      description: 'Campos de lavanda, salvia y piedra color miel.',
+    },
+    neutrals(300, 2.4, 290),
+    { accent: 'oklch(0.47 0.13 295)', secondary: 'oklch(0.58 0.08 140)', edge: 'oklch(0.58 0.08 140 / 0.4)' },
+    {
+      accent: 'oklch(0.76 0.11 295)',
+      secondary: 'oklch(0.74 0.08 140)',
+      edge: 'oklch(0.74 0.08 140 / 0.34)',
+      ...deep(295, 0.035),
+    },
+  ),
+  palette(
+    {
+      id: 'americana',
+      name: 'Denim',
+      native: 'Americana',
+      group: 'en',
+      description: 'Índigo de los jeans con el rojo de la bandana.',
+    },
+    neutrals(250, 2.2, 255),
+    { accent: 'oklch(0.42 0.11 258)', secondary: 'oklch(0.56 0.17 25)', edge: 'oklch(0.56 0.17 25 / 0.4)' },
+    { accent: 'oklch(0.76 0.1 255)', secondary: 'oklch(0.7 0.15 25)', edge: 'oklch(0.7 0.15 25 / 0.34)', ...deep(255, 0.035) },
+  ),
+  palette(
+    {
+      id: 'nueva-york',
+      name: 'Nueva York',
+      native: 'New York',
+      group: 'en',
+      description: 'El cobre verde de la Estatua de la Libertad y el cobre vivo.',
+    },
+    neutrals(60, 2.4, 190),
+    { accent: 'oklch(0.45 0.075 185)', secondary: 'oklch(0.6 0.13 45)', edge: 'oklch(0.6 0.13 45 / 0.4)' },
+    { accent: 'oklch(0.77 0.08 182)', secondary: 'oklch(0.72 0.12 45)', edge: 'oklch(0.72 0.12 45 / 0.34)', ...deep(185, 0.028) },
+  ),
+  // ---------- francés ----------
+  palette(
+    {
+      id: 'provenza',
+      name: 'Provenza',
+      native: 'Provence',
+      group: 'fr',
+      description: 'Ocre rojo de Roussillon y campos de lavanda.',
+    },
+    neutrals(70, 2.6, 40),
+    { accent: 'oklch(0.48 0.13 40)', secondary: 'oklch(0.58 0.12 300)', edge: 'oklch(0.58 0.12 300 / 0.4)' },
+    { accent: 'oklch(0.75 0.11 45)', secondary: 'oklch(0.74 0.1 300)', edge: 'oklch(0.74 0.1 300 / 0.34)', ...deep(40, 0.03) },
+  ),
+  palette(
+    {
+      id: 'macaron',
+      name: 'Macaron',
+      native: 'Pâtisserie',
+      group: 'fr',
+      description: 'Frambuesa y pistacho, como en una vitrina de París.',
+    },
+    neutrals(350, 2.6, 355),
+    { accent: 'oklch(0.5 0.16 355)', secondary: 'oklch(0.6 0.11 130)', edge: 'oklch(0.6 0.11 130 / 0.4)' },
+    {
+      accent: 'oklch(0.76 0.12 355)',
+      secondary: 'oklch(0.76 0.11 130)',
+      edge: 'oklch(0.76 0.11 130 / 0.34)',
+      ...deep(355, 0.03),
+    },
+  ),
+  palette(
+    {
+      id: 'burdeos',
+      name: 'Burdeos',
+      native: 'Bordeaux',
+      group: 'fr',
+      description: 'Vino tinto de Burdeos y hojas de la viña.',
+    },
+    neutrals(30, 2.2, 15),
+    { accent: 'oklch(0.38 0.12 8)', secondary: 'oklch(0.58 0.09 135)', edge: 'oklch(0.58 0.09 135 / 0.4)' },
+    { accent: 'oklch(0.72 0.11 8)', secondary: 'oklch(0.72 0.09 135)', edge: 'oklch(0.72 0.09 135 / 0.34)', ...deep(10, 0.035) },
+  ),
+  palette(
+    {
+      id: 'tejados-paris',
+      name: 'Tejados de París',
+      native: 'Toits de Paris',
+      group: 'fr',
+      description: 'Zinc gris azulado de los techos y chimeneas de terracota.',
+    },
+    neutrals(240, 2, 250),
+    { accent: 'oklch(0.42 0.045 250)', secondary: 'oklch(0.6 0.13 40)', edge: 'oklch(0.6 0.13 40 / 0.4)' },
+    { accent: 'oklch(0.8 0.04 245)', secondary: 'oklch(0.72 0.12 42)', edge: 'oklch(0.72 0.12 42 / 0.34)', ...deep(250, 0.026) },
+  ),
+  palette(
+    {
+      id: 'costa-azul',
+      name: 'Costa Azul',
+      native: "Côte d'Azur",
+      group: 'fr',
+      description: 'Mar azul del Mediterráneo y buganvillas.',
+    },
+    neutrals(220, 2.6, 245),
+    { accent: 'oklch(0.47 0.13 240)', secondary: 'oklch(0.57 0.18 345)', edge: 'oklch(0.57 0.18 345 / 0.4)' },
+    {
+      accent: 'oklch(0.77 0.1 235)',
+      secondary: 'oklch(0.72 0.15 345)',
+      edge: 'oklch(0.72 0.15 345 / 0.34)',
+      ...deep(235, 0.035),
+    },
+  ),
+  palette(
+    {
+      id: 'mariniere',
+      name: 'Marinera',
+      native: 'Marinière',
+      group: 'fr',
+      description: 'Rayas azul marino de Bretaña con un rojo coral.',
+    },
+    neutrals(250, 1.8, 262),
+    { accent: 'oklch(0.36 0.09 262)', secondary: 'oklch(0.6 0.17 30)', edge: 'oklch(0.6 0.17 30 / 0.4)' },
+    { accent: 'oklch(0.77 0.08 258)', secondary: 'oklch(0.72 0.14 30)', edge: 'oklch(0.72 0.14 30 / 0.34)', ...deep(262, 0.03) },
+  ),
 ];
 
 export const PALETTE_GROUPS: { id: Palette['group']; title: string }[] = [
   { id: 'zh', title: 'Chino' },
   { id: 'pt', title: 'Portugués' },
   { id: 'de', title: 'Alemán' },
+  { id: 'en', title: 'Inglés' },
+  { id: 'fr', title: 'Francés' },
 ];
 
 export const AUTO_PALETTE = 'auto';

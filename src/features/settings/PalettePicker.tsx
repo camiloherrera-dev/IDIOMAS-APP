@@ -55,7 +55,7 @@ function Swatch({ p, lang, glyph, small }: { p: Palette | undefined; lang: Langu
   );
 }
 
-const GLYPH: Record<string, string> = { zh: '字', pt: 'Aa', de: 'Ää' };
+const GLYPH: Record<string, string> = { zh: '字', pt: 'Aa', de: 'Ää', en: 'Aa', fr: 'Éé' };
 
 /**
  * Rejilla de paletas (radiogroup): «Automática» y las de cada idioma, primero las del idioma que estudias.

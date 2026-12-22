@@ -41,10 +41,18 @@ describe('paletas', () => {
           ['texto sobre acento', contrast(t.accentInk, t.accent), 4.5],
           ['texto / acento suave', contrast(t.ink, soft), 7],
         ];
+        // detalles gráficos (íconos de racha, anillo de la meta, filete): 3:1 como pide WCAG para elementos no textuales
+        checks.push(['detalle / tarjeta', contrast(t.secondary, t.surface), 3]);
+        checks.push(['detalle / fondo', contrast(t.secondary, t.bg), 3]);
         for (const [what, value, min] of checks) expect(value, `${p.id} ${m}: ${what}`).toBeGreaterThanOrEqual(min);
       });
     }
   }
+
+  it('cada idioma tiene su grupo', () => {
+    for (const g of ['zh', 'pt', 'de', 'en', 'fr'] as const)
+      expect(PALETTES.filter((p) => p.group === g).length).toBeGreaterThan(0);
+  });
 
   it('genera variables para claro y oscuro', () => {
     const vars = paletteVars(getPalette('jade')!);
