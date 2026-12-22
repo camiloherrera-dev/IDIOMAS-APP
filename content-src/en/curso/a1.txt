@@ -26,7 +26,7 @@ bye = chao #interj
 -- en-a1-hola-l2 | Presentarse
 name = nombre #s
   id: en-a1-0010
-meet = conocer (a alguien), encontrarse #v
+meet = conocer (por primera vez), encontrarse con #v
   id: en-a1-0011
 nice = agradable, simpático #adj
   id: en-a1-0012
@@ -34,6 +34,7 @@ please = por favor #interj
   id: en-a1-0013
 thanks = gracias #interj
   id: en-a1-0014
+  n: Thank you es la forma completa y algo más formal; thanks es más informal.
 sorry = perdón, lo siento #interj
   id: en-a1-0015
 welcome = bienvenido #adj
@@ -74,8 +75,9 @@ write = escribir #v
   id: en-a1-0029
 word = palabra #s
   id: en-a1-0030
-slow = lento, despacio #adj
+slow = lento #adj
   id: en-a1-0031
+  n: «Despacio» es slowly: Speak slowly, please.
 understand = entender #v
   id: en-a1-0032
 mean = significar, querer decir #v
@@ -91,12 +93,14 @@ speak = hablar #v
   id: en-a1-0036
 know = saber, conocer (a una persona) #v
   id: en-a1-0037
+  n: Know es conocer a alguien desde antes; conocerlo por primera vez es meet.
 help = ayudar #v
   id: en-a1-0038
 question = pregunta #s
   id: en-a1-0039
 answer = respuesta #s
   id: en-a1-0040
+  n: La w no se pronuncia: suena «ánser».
 
 == en-a1-paises | A1 | Personas y países | Di de dónde eres, dónde vives y a qué te dedicas.
 
@@ -132,13 +136,14 @@ teacher = profesor, profesora #s
   id: en-a1-0051
 engineer = ingeniero, ingeniera #s
   id: en-a1-0052
-  n: El acento va en la última sílaba: en-ji-NIR.
+  n: El acento va en la última sílaba: en-yi-NIR.
 nurse = enfermero, enfermera #s
   id: en-a1-0053
 office = oficina #s
   id: en-a1-0054
 company = empresa #s
   id: en-a1-0055
+  ipa: ˈkʌmpəni
 
 -- en-a1-paises-l3 | Cómo estás
 married = casado #adj
@@ -146,7 +151,7 @@ married = casado #adj
   pat: + to
 single = soltero #adj
   id: en-a1-0057
-  n: Single también significa «sencillo» o «de ida».
+  n: Single también significa «individual» o «uno solo»: a single room (una habitación sencilla).
 old = viejo, mayor #adj
   id: en-a1-0058
 young = joven #adj
@@ -163,7 +168,7 @@ tired = cansado #adj
 -- en-a1-paises-l4 | Mis cosas
 book = libro #s
   id: en-a1-0064
-pen = bolígrafo #s
+pen = esfero, lapicero, bolígrafo #s
   id: en-a1-0065
 bag = bolso, bolsa #s
   id: en-a1-0066
@@ -211,7 +216,7 @@ dad = papá #s
 parent = padre o madre #s
   id: en-a1-0083
   ff: sí
-  n: Parents son «los padres». Los «parientes» son relatives.
+  n: Cuidado: parent no es «pariente». Parents son «los padres»; los parientes son relatives.
 brother = hermano #s
   id: en-a1-0084
 sister = hermana #s
@@ -244,7 +249,7 @@ cousin = primo, prima #s
 relative = pariente #s
   id: en-a1-0096
   ff: sí
-  n: No significa «relativo». Es un miembro de tu familia.
+  n: Cuidado: relative como sustantivo no es «relativo». Es un pariente, un miembro de tu familia.
 baby, babies = bebé #s
   id: en-a1-0097
 twin = gemelo, gemela #s
@@ -276,12 +281,12 @@ dark = oscuro #adj
   id: en-a1-0109
 glasses = gafas, lentes #s
   id: en-a1-0110
-  n: Siempre va en plural: my glasses are new.
+  n: Siempre va en plural: my glasses are new. En singular, a glass es un vaso.
 
 -- en-a1-familia-l5 | Cómo son
-funny = gracioso, divertido #adj
+funny = gracioso, chistoso #adj
   id: en-a1-0111
-  n: No significa «raro» (eso es strange).
+  n: Funny es lo que da risa. Para «divertido» (una fiesta, un juego) se dice fun.
 kind = amable #adj
   id: en-a1-0112
 friendly = amistoso, simpático #adj
@@ -290,11 +295,13 @@ smart = inteligente, listo #adj
   id: en-a1-0114
 shy = tímido #adj
   id: en-a1-0115
-quiet = callado, tranquilo #adj
+quiet = callado, silencioso, tranquilo #adj
   id: en-a1-0116
+  ff: sí
+  n: Cuidado: quiet no es «quieto». Quieto (sin moverse) se dice still; quiet es «sin ruido».
 lazy = perezoso #adj
   id: en-a1-0117
-really = muy, de verdad #adv
+really = de verdad, realmente; muy #adv
   id: en-a1-0118
 
 == en-a1-numeros | A1 | Números, hora y fechas | Cuenta, di la hora y las fechas.
@@ -337,7 +344,7 @@ fifteen = quince #num
 sixteen = dieciséis #num
   id: en-a1-0134
 
--- en-a1-numeros-l3 | Del 17 al 100
+-- en-a1-numeros-l3 | Del 17 al 50 y cien
 seventeen = diecisiete #num
   id: en-a1-0135
 eighteen = dieciocho #num
@@ -348,6 +355,7 @@ twenty = veinte #num
   id: en-a1-0138
 thirty = treinta #num
   id: en-a1-0139
+  ipa: ˈθɜrti
 forty = cuarenta #num
   id: en-a1-0140
   n: Forty se escribe sin u, pero fourteen sí la lleva.
@@ -355,8 +363,9 @@ fifty = cincuenta #num
   id: en-a1-0141
 hundred = cien #num
   id: en-a1-0142
+  n: Lleva a o one: a hundred. No se pone en plural: two hundred, no two hundreds.
 
--- en-a1-numeros-l4 | Más números y ordinales
+-- en-a1-numeros-l4 | Del 60 al 1000 y ordinales
 sixty = sesenta #num
   id: en-a1-0143
 seventy = setenta #num
@@ -367,6 +376,7 @@ ninety = noventa #num
   id: en-a1-0146
 thousand = mil #num
   id: en-a1-0147
+  n: Lleva a o one y no se pone en plural: a thousand, three thousand.
 zero = cero #num
   id: en-a1-0148
 first = primero #adj
@@ -379,17 +389,22 @@ third = tercero #adj
 -- en-a1-numeros-l5 | Los días
 Monday = lunes #s
   id: en-a1-0152
+  ipa: ˈmʌnˌdeɪ
 Tuesday = martes #s
   id: en-a1-0153
+  ipa: ˈtuzˌdeɪ
 Wednesday = miércoles #s
   id: en-a1-0154
+  ipa: ˈwɛnzˌdeɪ
   n: Se escribe Wed-nes-day, pero suena «uenzdei».
 Thursday = jueves #s
   id: en-a1-0155
 Friday = viernes #s
   id: en-a1-0156
+  ipa: ˈfraɪˌdeɪ
 Saturday = sábado #s
   id: en-a1-0157
+  ipa: ˈsætərˌdeɪ
 Sunday = domingo #s
   id: en-a1-0158
 today = hoy #adv
@@ -449,10 +464,12 @@ o'clock = en punto #adv
   id: en-a1-0181
 half = mitad, media #s
   id: en-a1-0182
-quarter = cuarto #s
+  n: La l no se pronuncia: suena «jaf».
+quarter = cuarto (cuarta parte; quince minutos) #s
   id: en-a1-0183
-past = y (pasado de la hora) #prep
+past = y (en la hora) #prep
   id: en-a1-0184
+  n: Ten past two = las dos y diez. En EE. UU. también se dice two ten.
 birthday = cumpleaños #s
   id: en-a1-0185
 
@@ -527,6 +544,7 @@ often = a menudo, con frecuencia #adv
   id: en-a1-0212
 sometimes = a veces #adv
   id: en-a1-0213
+  ipa: ˈsʌmˌtaɪmz
 never = nunca #adv
   id: en-a1-0214
 early = temprano #adv
@@ -537,7 +555,7 @@ late = tarde (con retraso) #adv
 once = una vez #adv
   id: en-a1-0217
   ff: sí
-  n: No significa «once» (eso es eleven).
+  n: Cuidado: once no es «once». El número once se dice eleven.
 
 -- en-a1-rutina-l5 | Con otras personas
 call = llamar (por teléfono) #v
@@ -545,17 +563,23 @@ call = llamar (por teléfono) #v
 talk = hablar, conversar #v
   id: en-a1-0219
   pat: + about
+  n: La l no se pronuncia: suena «tok».
 ask = preguntar, pedir #v
   id: en-a1-0220
 tell = decir, contar #v
   id: en-a1-0221
+  n: Tell lleva a quién se le dice: tell me, tell her the story. Say no: say hello, say something.
 listen = escuchar #v
   id: en-a1-0222
   pat: + to
+  n: La t no se pronuncia: suena «lísen».
 wait = esperar #v
   id: en-a1-0223
+  pat: + for
+  n: Esperar algo o a alguien es wait for: wait for the bus. «Esperar» como deseo es hope.
 walk = caminar #v
   id: en-a1-0224
+  n: La l no se pronuncia: suena «uok».
 
 == en-a1-casa | A1 | La casa | Describe tu casa y dónde están las cosas.
 
@@ -570,12 +594,15 @@ kitchen = cocina #s
   id: en-a1-0228
 bathroom = baño #s
   id: en-a1-0229
-bedroom = dormitorio, cuarto #s
+  ipa: ˈbæθˌrum
+bedroom = habitación, alcoba, cuarto (para dormir) #s
   id: en-a1-0230
+  ipa: ˈbɛdˌrum
 living room = sala #s
   id: en-a1-0231
 garden = jardín #s
   id: en-a1-0232
+  n: En EE. UU. el patio con pasto de una casa es the yard; garden es donde se siembran flores o verduras.
 door = puerta #s
   id: en-a1-0233
 
@@ -610,6 +637,7 @@ light = luz #s
   id: en-a1-0246
 stairs = escaleras #s
   id: en-a1-0247
+  n: Siempre va en plural: the stairs are behind the door.
 box = caja #s
   id: en-a1-0248
 thing = cosa #s
@@ -624,7 +652,7 @@ behind = detrás de #prep
   id: en-a1-0252
 in front of = delante de, frente a #prep
   id: en-a1-0253
-above = encima de, arriba de #prep
+above = arriba de, por encima de (sin tocar) #prep
   id: en-a1-0254
 inside = adentro, dentro de #prep
   id: en-a1-0255
@@ -691,7 +719,7 @@ tomato = tomate #s
   n: En Estados Unidos suena «tomeito».
 vegetable = verdura #s
   id: en-a1-0277
-  n: Trampa de pronunciación: suena «vé-ye-ta-bol», con solo tres sílabas.
+  n: Trampa de pronunciación: suena «véch-ta-bol», con solo tres sílabas.
 bean = fríjol #s
   id: en-a1-0278
 onion = cebolla #s
@@ -713,7 +741,7 @@ milk = leche #s
 sugar = azúcar #s
   id: en-a1-0284
   inc: sí
-cake = pastel, torta #s
+cake = torta, ponqué, pastel #s
   id: en-a1-0285
 cookie = galleta #s
   id: en-a1-0286
@@ -734,6 +762,7 @@ menu = carta, menú #s
   ipa: ˈmɛnju
 waiter = mesero #s
   id: en-a1-0291
+  n: La mesera es waitress; hoy también se dice server para ambos.
 order = pedir (comida) #v
   id: en-a1-0292
 check = cuenta #s
@@ -743,14 +772,16 @@ tip = propina #s
   id: en-a1-0294
 hungry = con hambre #adj
   id: en-a1-0295
+  n: Se usa con be, no con have: I'm hungry = tengo hambre.
 thirsty = con sed #adj
   id: en-a1-0296
+  n: Se usa con be: I'm thirsty = tengo sed.
 
 -- en-a1-comida-l5 | A la mesa
-like = querer (cortés), gustar #v
+like = gustar #v
   id: en-a1-0297
-  pat: + noun / + -ing
-  n: I'd like es una forma cortés de pedir; I want suena más directo.
+  pat: + sust. / + -ing / + to + inf.
+  n: Al revés que en español: I like coffee = me gusta el café (el sujeto es la persona). I'd like = «quisiera», forma cortés de pedir; I want suena más directo.
 want = querer #v
   id: en-a1-0298
   pat: + noun / + to + inf.
@@ -824,7 +855,7 @@ dollar = dólar #s
   id: en-a1-0326
 cheap = barato #adj
   id: en-a1-0327
-  n: No significa «chapa» ni «feo»: es barato.
+  n: Suena «chiip», con i larga. Puede sonar despectivo («de mala calidad»); para «económico» también se dice inexpensive.
 expensive = caro #adj
   id: en-a1-0328
 size = talla, tamaño #s
@@ -859,7 +890,7 @@ give = dar #v
 large = grande (talla) #adj
   id: en-a1-0339
   ff: sí
-  n: No significa «largo». Largo es long.
+  n: Cuidado: large no es «largo». Largo se dice long.
 medium = mediano #adj
   id: en-a1-0340
 tight = apretado, ajustado #adj
@@ -871,6 +902,7 @@ favorite = favorito #adj
   uk: favourite
 same = mismo, igual #adj
   id: en-a1-0344
+  n: Va siempre con the: the same size.
 
 == en-a1-ciudad | A1 | La ciudad y las direcciones | Pregunta y da indicaciones para llegar.
 
@@ -885,18 +917,21 @@ church = iglesia #s
   id: en-a1-0348
 library = biblioteca #s
   id: en-a1-0349
+  ipa: ˈlaɪˌbrɛri
   ff: sí
-  n: No es «librería». La librería es bookstore.
+  n: Cuidado: library no es «librería». La librería es bookstore.
 post office = oficina de correos #s
   id: en-a1-0350
 market = mercado #s
   id: en-a1-0351
 
 -- en-a1-ciudad-l2 | Indicaciones
-left = izquierda #adj
+left = izquierdo, izquierda #adj
   id: en-a1-0352
+  n: Left también es el pasado de leave (salir).
 straight = derecho, recto #adv
   id: en-a1-0353
+  n: Go straight = siga derecho (de frente). No lo confundas con «a la derecha», que es right.
 turn = girar, doblar #v
   id: en-a1-0354
 block = cuadra #s
@@ -913,23 +948,26 @@ traffic light = semáforo #s
 -- en-a1-ciudad-l3 | Distancia
 far = lejos #adv
   id: en-a1-0360
-away = lejos, a distancia #adv
+away = a (cierta distancia), lejos #adv
   id: en-a1-0361
+  n: Two miles away = a dos millas.
 mile = milla #s
   id: en-a1-0362
+  n: Una milla son 1,6 kilómetros.
 map = mapa #s
   id: en-a1-0363
 address = dirección (de un lugar) #s
   id: en-a1-0364
-  n: No significa «discurso»: es la dirección de una casa o de un correo.
+  n: Se escribe con doble d y doble s. «Dirección» como rumbo o sentido es direction.
 way = camino, manera #s
   id: en-a1-0365
 lost = perdido #adj
   id: en-a1-0366
 
 -- en-a1-ciudad-l4 | Pedir ayuda
-get = llegar, conseguir, obtener #v
+get = llegar (a un lugar), conseguir #v
   id: en-a1-0367
+  pat: + to (un lugar)
 think = pensar, creer #v
   id: en-a1-0368
 sure = seguro #adj
@@ -987,6 +1025,7 @@ basketball = baloncesto #s
   id: en-a1-0390
 baseball = béisbol #s
   id: en-a1-0391
+  ipa: ˈbeɪsˌbɔl
 team = equipo #s
   id: en-a1-0392
 ball = pelota, balón #s
@@ -1009,14 +1048,16 @@ show = programa (de televisión), espectáculo #s
   id: en-a1-0399
 weekend = fin de semana #s
   id: en-a1-0400
+  ipa: ˈwikˌɛnd
 free = libre (sin ocupaciones) #adj
   id: en-a1-0401
   n: También significa «gratis».
 fun = divertido #adj
   id: en-a1-0402
-  n: Fun es «diversión»; no se dice *funny* para «divertido» de una fiesta.
-boring = aburrido #adj
+  n: También es sustantivo, «diversión»: have fun (pásala bien). Funny es «gracioso», lo que da risa.
+boring = aburrido (que aburre) #adj
   id: en-a1-0403
+  n: Boring es lo que aburre: the movie is boring. Quien se aburre está bored: I'm bored.
 party = fiesta #s
   id: en-a1-0404
 
@@ -1032,8 +1073,9 @@ fast = rápido #adj
   id: en-a1-0408
 jump = saltar #v
   id: en-a1-0409
-climb = trepar, escalar #v
+climb = subir, escalar, trepar #v
   id: en-a1-0410
+  n: La b no se pronuncia: suena «claim».
 use = usar #v
   id: en-a1-0411
   ipa: juz
@@ -1060,6 +1102,7 @@ language = idioma, lengua #s
   id: en-a1-0563
 film = película #s
   id: en-a1-0564
+  n: En EE. UU. lo normal es movie; film suena más formal o británico.
 club = club #s
   id: en-a1-0565
 football = fútbol americano #s
@@ -1078,6 +1121,7 @@ weather = clima #s
   inc: sí
 rain = lluvia #s
   id: en-a1-0420
+  inc: sí
 snow = nieve #s
   id: en-a1-0421
   inc: sí
@@ -1104,8 +1148,10 @@ windy = con viento #adj
   id: en-a1-0430
 hot = caliente, caluroso #adj
   id: en-a1-0431
+  n: It's hot = hace calor. I'm hot = tengo calor (con be, no con have).
 cold = frío #adj
   id: en-a1-0432
+  n: It's cold = hace frío; I'm cold = tengo frío. A cold es un resfriado: I have a cold.
 warm = cálido, tibio #adj
   id: en-a1-0433
 cool = fresco #adj
@@ -1126,6 +1172,7 @@ season = estación del año, temporada #s
   id: en-a1-0439
 degree = grado #s
   id: en-a1-0440
+  n: En EE. UU. la temperatura se da en Fahrenheit: 70 degrees son unos 21 °C.
 umbrella = paraguas #s
   id: en-a1-0441
 ice = hielo #s
@@ -1159,12 +1206,15 @@ stay = quedarse #v
   id: en-a1-0452
 leave = salir, irse, dejar #v
   id: en-a1-0453
+  ipa: liv
+  n: Suena «liiv», con i larga; live (vivir) tiene i corta.
 carry = cargar, llevar #v
   id: en-a1-0454
 hold = sostener, agarrar #v
   id: en-a1-0455
 bring = traer #v
   id: en-a1-0456
+  n: Bring es traer hacia aquí; llevar a otro lugar es take.
 hurry = apurarse #v
   id: en-a1-0457
 
@@ -1192,17 +1242,19 @@ ticket = tiquete, boleto #s
   id: en-a1-0465
 airport = aeropuerto #s
   id: en-a1-0466
-platform = andén #s
+platform = andén, plataforma #s
   id: en-a1-0467
 flight = vuelo #s
   id: en-a1-0468
 passport = pasaporte #s
   id: en-a1-0469
-  n: La p del final se pronuncia, y la s no suena como en español.
+  ipa: ˈpæsˌpɔrt
+  n: Termina en t, sin e final: «PÁS-port». El acento va en la primera sílaba.
 suitcase = maleta #s
   id: en-a1-0470
 trip = viaje #s
   id: en-a1-0471
+  n: «Un viaje» es a trip, no a travel: travel es el verbo.
 travel = viajar #v
   id: en-a1-0472
 
@@ -1210,12 +1262,15 @@ travel = viajar #v
 arrive = llegar #v
   id: en-a1-0473
   pat: + in / at
+  ipa: əˈraɪv
+  n: Nunca arrive to: arrive in (ciudad o país), arrive at (un lugar concreto).
 return = volver, regresar #v
   id: en-a1-0474
 catch = alcanzar, coger (un bus) #v
   id: en-a1-0475
 miss = perder (un bus), extrañar #v
   id: en-a1-0476
+  n: Perder un bus o un vuelo es miss; perder un objeto o un partido es lose.
 delay = retraso #s
   id: en-a1-0477
 gate = puerta de embarque #s
@@ -1224,6 +1279,7 @@ on time = a tiempo #expr
   id: en-a1-0479
 one-way = de ida #adj
   id: en-a1-0480
+  n: Ida y vuelta es round-trip: a round-trip ticket.
 
 -- en-a1-viajes-l4 | Preguntas de viaje
 cost = costar #v
@@ -1274,7 +1330,7 @@ back = espalda #s
   n: Back también significa «de vuelta» (come back).
 stomach = estómago, barriga #s
   id: en-a1-0500
-  n: Trampa de pronunciación: suena «stómak».
+  n: Trampa de pronunciación: suena «stámak»; la ch suena k.
 neck = cuello #s
   id: en-a1-0501
 
@@ -1305,6 +1361,7 @@ pain = dolor #s
   id: en-a1-0511
 headache = dolor de cabeza #s
   id: en-a1-0512
+  ipa: ˈhɛdˌeɪk
 stomachache = dolor de estómago #s
   id: en-a1-0513
   ipa: ˈstʌməkˌeɪk
@@ -1332,7 +1389,7 @@ health = salud #s
   inc: sí
 healthy = sano, saludable #adj
   id: en-a1-0521
-rest = descansar; descanso #v
+rest = descansar #v
   id: en-a1-0522
 feel = sentir, sentirse #v
   id: en-a1-0523
@@ -1352,21 +1409,22 @@ better = mejor (de salud o calidad) #adj
 worse = peor #adj
   id: en-a1-0528
 
--- en-a1-salud-l9 | La vida y el cuerpo
-life = vida #s
+-- en-a1-salud-l9 | La vida, el cuerpo y más
+life, lives = vida #s
   id: en-a1-0569
-  pl: lives
 body = cuerpo #s
   id: en-a1-0570
-  pl: bodies
 adult = adulto #s
   id: en-a1-0571
+  n: En EE. UU. el acento va al final: a-DÁLT.
 side = lado #s
   id: en-a1-0572
-high = alto (que está arriba) #adj
+high = alto (cosas, precios, montañas) #adj
   id: en-a1-0573
-low = bajo (que no es alto) #adj
+  n: Para la estatura de una persona se usa tall, no high.
+low = bajo (nivel, precio, volumen) #adj
   id: en-a1-0574
+  n: Para la estatura de una persona se usa short, no low.
 
 == en-a1-ayer | A1 | Lo que hice ayer | Cuenta lo que pasó ayer y la semana pasada.
 
@@ -1400,16 +1458,17 @@ wedding = boda #s
   id: en-a1-0539
 gift = regalo #s
   id: en-a1-0540
-  ff: sí
-  n: No significa «veneno» (como gift en alemán). Es un regalo.
-story = historia, cuento #s
+story = cuento, historia (relato) #s
   id: en-a1-0541
-dream = sueño (al dormir), sueño #s
+  n: La Historia como materia o pasado de un país es history.
+dream = sueño (lo que sueñas; anhelo) #s
   id: en-a1-0542
+  n: «Tener sueño» (ganas de dormir) no es dream: es be sleepy o be tired.
 
 -- en-a1-ayer-l3 | Verbos irregulares nuevos
-make = hacer, fabricar #v
+make = hacer (crear, preparar), fabricar #v
   id: en-a1-0543
+  n: Make es crear o preparar algo: make a cake, make dinner. Para actividades y tareas se usa do: do homework.
 hear = oír #v
   id: en-a1-0544
 forget = olvidar #v
@@ -1430,7 +1489,7 @@ suddenly = de repente #adv
   id: en-a1-0551
 finally = por fin, finalmente #adv
   id: en-a1-0552
-  n: No significa «finalmente» solo como conclusión: también es «por fin».
+  n: Además de «finalmente», se usa mucho como «por fin»: We finally arrived.
 together = juntos #adv
   id: en-a1-0553
 alone = solo, sola #adj
@@ -1452,7 +1511,9 @@ amazing = increíble, asombroso #adj
   id: en-a1-0560
 excited = emocionado #adj
   id: en-a1-0561
-  n: Excited es «emocionado»; exciting es «emocionante».
-afraid = asustado #adj
+  ff: sí
+  n: Cuidado: excited no es «excitado» en sentido sexual: es «emocionado, ilusionado». Exciting es «emocionante».
+afraid = con miedo, asustado #adj
   id: en-a1-0562
   pat: + of
+  n: Se usa con be: I'm afraid of dogs = les tengo miedo a los perros.
