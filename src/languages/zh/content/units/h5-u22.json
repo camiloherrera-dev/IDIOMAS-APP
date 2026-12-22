@@ -29,6 +29,22 @@
     {
      "text": "公司 [成立] 以后， 他 把 [存款] 都 投 进去 了。",
      "tr": "Tras fundar la empresa, invirtió en ella todos sus ahorros."
+    },
+    {
+     "text": "我们 要 [保] 住 这 份 工作。",
+     "tr": "Tenemos que conservar este trabajo."
+    },
+    {
+     "text": "明天 上午 有 一 个 [大会]。",
+     "tr": "Mañana por la mañana hay una asamblea general."
+    },
+    {
+     "text": "这 是 一 种 很 受 [大众] 欢迎 的 运动。",
+     "tr": "Es un deporte muy popular entre el público."
+    },
+    {
+     "text": "他 是 我们 班 的 [代表]。",
+     "tr": "Es el representante de nuestra clase."
     }
    ]
   },
@@ -61,6 +77,14 @@
     {
      "text": "政府 [公布] 了 新 的 [改革] 办法。",
      "tr": "El gobierno anunció una nueva medida de reforma."
+    },
+    {
+     "text": "她 在 公司 里 的 [地位] 很 高。",
+     "tr": "Su posición en la empresa es alta."
+    },
+    {
+     "text": "他们 明天 要 去 [法院]。",
+     "tr": "Mañana van al tribunal."
     }
    ]
   },
@@ -89,6 +113,18 @@
     {
      "text": "这 座 大 桥 的 [建设] 已经 得到 了 [批准]。",
      "tr": "La construcción de este gran puente ya ha sido aprobada."
+    },
+    {
+     "text": "我们 要 有 [集体] 的 精神。",
+     "tr": "Debemos tener espíritu de grupo."
+    },
+    {
+     "text": "两 个 公司 [联合] 在 一起 工作。",
+     "tr": "Las dos empresas trabajan unidas."
+    },
+    {
+     "text": "手机 已经 [普及] 到 每 个 家庭。",
+     "tr": "El móvil ya se ha generalizado en cada hogar."
     }
    ]
   },
@@ -117,6 +153,18 @@
     {
      "text": "这个 国家 的 [人口] 很 多， 使用 的 是 [人民币]。",
      "tr": "Este país tiene mucha población y usa el renminbi."
+    },
+    {
+     "text": "每 个 人 都 有 [权] 说话。",
+     "tr": "Todos tienen derecho a hablar."
+    },
+    {
+     "text": "[人类] 需要 保护 地球。",
+     "tr": "La humanidad necesita proteger la Tierra."
+    },
+    {
+     "text": "[人民] 的 生活 越 来 越 好。",
+     "tr": "La vida del pueblo mejora cada vez más."
     }
    ]
   },
@@ -142,8 +190,8 @@
      "question": "公司为什么要引进新技术？",
      "options": [
       "产品销量不好",
-      "员工太多",
-      "工资太高"
+      "公司的员工太多了",
+      "员工的工资太高了"
      ],
      "answer": 0,
      "tr": "Dicen que vuestra empresa va a incorporar tecnología nueva. / Sí; las ventas no van bien y el jefe quiere cambiarlo por ahí.",
@@ -160,8 +208,8 @@
      "question": "说话人认为更重要的是什么？",
      "options": [
       "遇到困难时坚持",
-      "有好运气",
-      "有很多钱"
+      "要有很好的运气",
+      "要有很多的钱"
      ],
      "answer": 0,
      "tr": "Para triunfar no solo hace falta capacidad, también oportunidad y suerte. Pero lo más importante es tener el valor de perseverar ante las dificultades.",
@@ -228,8 +276,8 @@
      "question": "小李现在的工作怎么样？",
      "options": [
       "稳定，收入不错",
-      "很不稳定",
-      "收入很低"
+      "不太稳定，常常换",
+      "收入很低，工作很累"
      ],
      "answer": 0,
      "part": [
@@ -264,8 +312,8 @@
      "question": "他最后怎么决定？",
      "options": [
       "先利用业余时间试试",
-      "马上辞职",
-      "放弃创业"
+      "马上辞职去创业",
+      "放弃创业，继续上班"
      ],
      "answer": 0,
      "part": [
@@ -282,8 +330,8 @@
      "question": "“这样既能控制风险，又不放弃自己的梦想”的意思是：",
      "options": [
       "这样可以减少风险，也能继续追求梦想",
-      "这样会失败",
-      "这样不需要努力"
+      "这样做风险很大，肯定会失败",
+      "这样做轻松多了，不需要努力"
      ],
      "answer": 0,
      "part": [
