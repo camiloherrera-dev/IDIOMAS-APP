@@ -322,6 +322,14 @@
     font-size: 0.95rem;
     display: block;
     overflow-x: auto;
+    /* Sombra en el borde cuando la tabla sigue hacia ese lado: sin ella, a 390 px parece cortada. */
+    background:
+      linear-gradient(to right, var(--c-bg) 40%, transparent) left / 2.25rem 100% no-repeat local,
+      linear-gradient(to left, var(--c-bg) 40%, transparent) right / 2.25rem 100% no-repeat local,
+      linear-gradient(to right, color-mix(in oklab, var(--c-ink) 16%, transparent), transparent) left / 0.8rem 100% no-repeat
+        scroll,
+      linear-gradient(to left, color-mix(in oklab, var(--c-ink) 16%, transparent), transparent) right / 0.8rem 100% no-repeat
+        scroll;
   }
   .prose-guide th {
     text-align: left;

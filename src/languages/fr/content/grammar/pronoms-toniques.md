@@ -1,0 +1,39 @@
+---
+title: Los pronombres tónicos
+summary: Moi, toi, lui, elle, eux: después de preposición y para insistir
+level: B1
+order: 310
+---
+
+## Las formas
+
+| sujeto | tónico | sujeto | tónico |
+|---|---|---|---|
+| je | **moi** | nous | **nous** |
+| tu | **toi** | vous | **vous** |
+| il | **lui** | ils | **eux** |
+| elle | **elle** | elles | **elles** |
+
+## Cuándo se usan
+- **Después de preposición**: *avec **moi**, pour **toi**, chez **eux***.
+- **Para insistir**: ***Moi**, je préfère rester.*
+- **Después de c'est**: *C'est **lui**.*
+- **Solos o en comparaciones**: *Qui ? **Moi**. / plus grand que **toi**.*
+
+## También y tampoco
+Frase afirmativa: ***moi aussi***. Frase negativa: ***moi non plus***.
+
+## Pronunciación
+En *chez eux* se hace el enlace: «shé-zö».
+
+## Ejemplos
+
+```ejemplos
+Tu viens chez moi ce soir ? | ¿Vienes a mi casa esta noche?
+Ma sœur adore Paul et elle sort souvent avec lui. | Mi hermana adora a Paul y sale a menudo con él.
+Mes parents ? Je dîne chez eux le dimanche. | ¿Mis papás? Como donde ellos los domingos.
+Toi, tu es très généreux. | Tú sí que eres muy generoso.
+J'aime beaucoup cette ville. Moi aussi. | Me gusta mucho esta ciudad. A mí también.
+Je ne suis pas jaloux. Elle non plus. | No soy celoso. Ella tampoco.
+C'est pour vous, un petit cadeau. | Es para ustedes, un regalito.
+```

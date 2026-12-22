@@ -1877,7 +1877,7 @@
   "examples": [
    {
     "text": "Meine Vermieterin wohnt im Erdgeschoss.",
-    "translation": "Mi arrendadora vive en el primer piso."
+    "translation": "Mi arrendadora vive en la planta baja."
    }
   ],
   "tags": [],
@@ -2711,6 +2711,22 @@
    {
     "text": "Meine Schwester ist schwanger.",
     "translation": "Mi hermana está embarazada."
+   }
+  ],
+  "tags": [],
+  "level": "A2"
+ },
+ {
+  "id": "de-w-fit",
+  "term": "fit",
+  "meaning": {
+   "es": "en forma"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Mein Opa ist noch sehr fit.",
+    "translation": "Mi abuelo todavía está en muy buena forma."
    }
   ],
   "tags": [],
@@ -3855,7 +3871,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Ich nehme an dem Kurs teil.",
+    "text": "Ich nehme am Kurs teil.",
     "translation": "Participo en el curso."
    }
   ],
@@ -5434,6 +5450,27 @@
    "perfekt": "hat gespart"
   },
   "notes": "sparen für + acusativo: ahorrar para algo. También Zeit sparen (ahorrar tiempo). Verbo regular."
+ },
+ {
+  "id": "de-w-steigen",
+  "term": "steigen",
+  "meaning": {
+   "es": "subir, aumentar"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Die Preise steigen jedes Jahr.",
+    "translation": "Los precios suben cada año."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "present3": "er steigt",
+   "praeteritum": "stieg",
+   "perfekt": "ist gestiegen"
+  }
  },
  {
   "id": "de-w-nudel",
@@ -7573,6 +7610,26 @@
   }
  },
  {
+  "id": "de-w-stimme",
+  "term": "die Stimme",
+  "meaning": {
+   "es": "la voz; el voto"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Du hast eine schöne Stimme.",
+    "translation": "Tienes una voz bonita."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "gender": "f",
+   "plural": "die Stimmen"
+  }
+ },
+ {
   "id": "de-w-ball",
   "term": "der Ball",
   "meaning": {
@@ -8370,6 +8427,26 @@
   }
  },
  {
+  "id": "de-w-app",
+  "term": "die App",
+  "meaning": {
+   "es": "la aplicación, la app"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ich habe eine neue App auf dem Handy.",
+    "translation": "Tengo una aplicación nueva en el celular."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "gender": "f",
+   "plural": "die Apps"
+  }
+ },
+ {
   "id": "de-w-surfen",
   "term": "surfen",
   "meaning": {
@@ -8459,7 +8536,7 @@
   "examples": [
    {
     "text": "Mein Mobiltelefon ist neu.",
-    "translation": "Mi teléfono móvil es nuevo."
+    "translation": "Mi teléfono celular es nuevo."
    }
   ],
   "tags": [],
@@ -8527,6 +8604,26 @@
   "extra": {
    "gender": "n",
    "plural": "die Poster"
+  }
+ },
+ {
+  "id": "de-w-bildschirm",
+  "term": "der Bildschirm",
+  "meaning": {
+   "es": "la pantalla"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Der Bildschirm von meinem Handy ist kaputt.",
+    "translation": "La pantalla de mi celular está dañada."
+   }
+  ],
+  "tags": [],
+  "level": "A2",
+  "extra": {
+   "gender": "m",
+   "plural": "die Bildschirme"
   }
  },
  {
@@ -9316,7 +9413,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "Ich bin an dem Kurs interessiert.",
+    "text": "Ich bin am Kurs interessiert.",
     "translation": "Estoy interesado en el curso."
    }
   ],
@@ -10724,8 +10821,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Fragen Sie bei den Fundsachen!",
-    "translation": "Pregunte en objetos perdidos."
+    "text": "Ihre Tasche ist vielleicht bei den Fundsachen.",
+    "translation": "Tal vez su bolso está en objetos perdidos."
    }
   ],
   "tags": [],

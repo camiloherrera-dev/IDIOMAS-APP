@@ -65,7 +65,7 @@ No hay regla segura: cada sustantivo se aprende con su verbo. Si dudas, el **inf
 | objeto en acusativo | **genitivo** (o von + dativo) | Um **die Stadt** zu besichtigen → zur Besichtigung **der Stadt** |
 | quien actúa, en una pasiva | **durch** + acusativo | Die Brücke wurde **von der Stadt** gebaut → der Bau der Brücke **durch die Stadt** |
 | adverbio | **adjetivo** declinado | Weil es **stark** regnete → wegen des **starken** Regens |
-| complemento con preposición | se queda igual | Er interessiert sich **für Kunst** → sein Interesse **für Kunst** |
+| complemento con preposición | se queda igual | Er hofft **auf eine Lösung** → seine Hoffnung **auf eine Lösung** |
 
 Paso a paso:
 
