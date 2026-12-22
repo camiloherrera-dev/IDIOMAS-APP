@@ -1,0 +1,770 @@
+# Curso de francés · A1. Formato en build.py. Unidades por situación (PLAN_CURSO_FRANCES.md, 5.3).
+
+== fr-a1-bonjour | A1 | Bonjour ! Saludos y presentaciones | Saluda, despídete, preséntate y deletrea tu nombre.
+
+-- fr-a1-bonjour-l1 | Saludos y despedidas | intro=tu-vous
+bonjour = buenos días; hola #interj
+  n: El saludo de todo el día, con conocidos y desconocidos. Al entrar a una tienda se dice siempre.
+salut = hola; chao (informal) #interj
+  n: Solo con amigos y familia. La t final no suena.
+bonsoir = buenas noches (al saludar) #interj
+au revoir = adiós #expr
+à bientôt = hasta pronto #expr
+à demain = hasta mañana #expr
+bienvenue = bienvenido #interj
+merci = gracias #interj
+s'il vous plaît = por favor (de usted) #expr
+s'il te plaît = por favor (de tú) #expr
+
+-- fr-a1-bonjour-l2 | Me llamo… | intro=etre
+s'appeler = llamarse #v
+  n: Je m'appelle Ana. Se escribe con dos l cuando la terminación no suena: j'appelle, nous appelons.
+être = ser; estar #v
+le prénom = el nombre (de pila)
+le nom = el apellido; el nombre
+madame = señora #s
+  formas: mesdames
+monsieur = señor #s
+  formas: messieurs
+  n: Se pronuncia «mesié». En plural: messieurs.
+enchanté = mucho gusto #adj
+  n: Lo dice un hombre; una mujer escribe enchantée (suena igual).
+
+-- fr-a1-bonjour-l3 | ¿Cómo estás?
+comment = cómo #adv
+aller = ir; estar (de salud) #v
+  n: Comment allez-vous ? Je vais bien. Para la salud no se usa être.
+ça va = ¿qué tal?; estoy bien #expr
+  n: Sirve de pregunta (Ça va ?) y de respuesta (Ça va.).
+bien = bien #adv
+mal = mal #adv
+pas mal = nada mal #expr
+fatigué = cansado #adj
+content = contento #adj
+
+-- fr-a1-bonjour-l4 | En clase: deletrear y repetir
+la lettre = la letra; la carta
+épeler = deletrear #v
+répéter = repetir #v
+comprendre = entender #v
+parler = hablar #v
+lentement = despacio #adv
+pardon = perdón; ¿cómo? #interj
+excusez-moi = disculpe #expr
+désolé = lo siento; apenado #adj
+
+-- fr-a1-bonjour-l5 | Amigos y profesores
+le professeur = el profesor
+  fem: professeure
+l'étudiant (m) = el estudiante (universitario)
+  fem: étudiante
+l'ami (m) = el amigo
+  fem: amie
+  n: Ami y amie suenan igual.
+le copain = el amigo; el novio (informal)
+  fem: copine
+la classe = la clase; el salón
+le cours = la clase (la lección); el curso
+  formas: cours
+oui = sí #adv
+non = no #adv
+
+== fr-a1-pays | A1 | Personas, países e idiomas | Di de dónde eres, dónde vives, qué idiomas hablas y a qué te dedicas.
+
+-- fr-a1-pays-l1 | País y ciudad | intro=pays-prepositions
+le pays = el país
+la ville = la ciudad
+habiter = vivir (residir) #v
+  n: J'habite à Bogota. Para «vivir» en sentido general también existe vivre.
+venir = venir #v
+la France = Francia
+la Colombie = Colombia
+colombien = colombiano #adj
+français = francés #adj
+  n: Los adjetivos de nacionalidad van en minúscula; las personas, con mayúscula: un Français.
+
+-- fr-a1-pays-l2 | Idiomas
+la langue = el idioma; la lengua
+anglais = inglés #adj
+espagnol = español #adj
+apprendre = aprender #v
+un peu = un poco #expr
+le mot = la palabra
+facile = fácil #adj
+difficile = difícil #adj
+
+-- fr-a1-pays-l3 | Nacionalidades
+allemand = alemán #adj
+italien = italiano #adj
+américain = estadounidense #adj
+mexicain = mexicano #adj
+canadien = canadiense #adj
+le Canada = Canadá
+l'Espagne (f) = España
+le Mexique = México
+
+-- fr-a1-pays-l4 | Datos personales | intro=avoir
+avoir = tener; haber (auxiliar) #v
+le téléphone = el teléfono
+le mail = el correo electrónico
+marié = casado #adj
+célibataire = soltero #adj
++ fr-w-habiter
+
+-- fr-a1-pays-l5 | ¿A qué te dedicas? | intro=negation
+le travail, travaux = el trabajo
+travailler = trabajar #v
+faire = hacer #v
+le médecin = el médico
+  n: Para hombre y para mujer: elle est médecin.
+l'ingénieur (m) = el ingeniero
+  fem: ingénieure
+l'avocat (m) = el abogado; el aguacate
+  fem: avocate
+le métier = el oficio; la profesión
+l'entreprise (f) = la empresa
+
+== fr-a1-famille | A1 | Familia y descripciones | Presenta a tu familia y describe cómo son las personas.
+
+-- fr-a1-famille-l1 | Mi familia | intro=articles-genre
+la famille = la familia
+le père = el padre
+la mère = la madre
+le frère = el hermano
+la sœur = la hermana
+les parents (m) = los padres; los parientes
+  n: Mes parents = mis papás. También significa «parientes».
+l'enfant (m) = el niño; el hijo
+le fils = el hijo
+  n: La s sí suena: «fis».
+la fille = la hija; la niña; la muchacha
+
+-- fr-a1-famille-l2 | Más familia | intro=possessifs
+le mari = el esposo
+la femme = la mujer; la esposa
+  n: Se pronuncia «fam».
+l'homme (m) = el hombre
+le grand-père, grands-pères = el abuelo
+la grand-mère, grands-mères = la abuela
+l'oncle (m) = el tío
+la tante = la tía
+le cousin = el primo
+  fem: cousine
+le bébé = el bebé
+
+-- fr-a1-famille-l3 | ¿Cómo es? | intro=adjectifs-accord
+grand = grande; alto #adj
+petit = pequeño; bajito #adj
+jeune = joven #adj
+vieux = viejo #adj
+  formas: vieil vieille vieilles
+beau = bonito; guapo #adj
+  formas: bel belle beaux belles
+joli = bonito; lindo #adj
+gentil = amable; buena gente #adj
+  n: Femenino gentille.
+sympa = simpático; chévere #adj
+
+-- fr-a1-famille-l4 | Pelo, ojos y ropa
+les cheveux (m) = el pelo
+  n: Siempre en plural: il a les cheveux courts.
+l'œil (m), yeux = el ojo
+  n: El plural es irregular: les yeux («lez-yé»).
+brun = castaño; moreno #adj
+blond = rubio #adj
+court = corto #adj
+long = largo #adj
+  formas: longue longues longs
+porter = llevar (puesto); usar #v
+les lunettes (f) = las gafas
+la barbe = la barba
+
+-- fr-a1-famille-l5 | El carácter
+aimer = querer; gustar #v
+  n: J'aime le café = me gusta el café. J'aime Marie = quiero a Marie.
+drôle = chistoso #adj
+sérieux = serio #adj
+sportif = deportista #adj
+bavard = hablador #adj
++ fr-w-gentil
+le caractère = el carácter
+heureux = feliz #adj
+
+== fr-a1-nombres | A1 | Números, hora y fechas | Cuenta, di la hora, los días y la fecha.
+
+-- fr-a1-nombres-l1 | De cero a diez
+zéro = cero #num
+deux = dos #num
+trois = tres #num
+quatre = cuatro #num
+cinq = cinco #num
+  n: La q suena: «sank». Delante de consonante muchos la omiten.
+six = seis #num
+  n: «sis» solo; «si» delante de consonante; «siz» delante de vocal.
+sept = siete #num
+  n: La p no suena: «set».
+huit = ocho #num
+neuf = nueve #num
+dix = diez #num
+
+-- fr-a1-nombres-l2 | De once a veinte
+onze = once #num
+douze = doce #num
+treize = trece #num
+quatorze = catorce #num
+quinze = quince #num
+seize = dieciséis #num
+vingt = veinte #num
+l'âge (m) = la edad
+l'an (m) = el año (para la edad)
+  n: J'ai vingt ans = tengo veinte años. Nunca «je suis vingt ans».
+  n: «van». Dix-sept, dix-huit, dix-neuf se forman con guion.
+
+-- fr-a1-nombres-l3 | Las decenas
+trente = treinta #num
+quarante = cuarenta #num
+cinquante = cincuenta #num
+soixante = sesenta #num
+  n: Setenta es soixante-dix (sesenta y diez).
+quatre-vingts = ochenta #num
+  formas: quatre-vingt
+  n: Cuatro veintes. Noventa es quatre-vingt-dix. En Bélgica y Suiza dicen septante y nonante.
+cent = cien #num
+  formas: cents
+mille = mil #num
+premier = primero #adj
+  formas: première premiers premières
+deuxième = segundo #adj
+troisième = tercero #adj
+
+-- fr-a1-nombres-l4 | ¿Qué hora es? | intro=heure
+l'heure (f) = la hora
+midi = mediodía #s
+minuit = medianoche #s
+et demie = y media #expr
+  formas: demi
+et quart = y cuarto #expr
+moins le quart = un cuarto para #expr
+le matin = la mañana
+l'après-midi (m) = la tarde
+le soir = la noche (antes de dormir); la tarde-noche
+
+-- fr-a1-nombres-l5 | Los días
+le jour = el día
+la semaine = la semana
+lundi = lunes #s
+mardi = martes #s
+mercredi = miércoles #s
+jeudi = jueves #s
+vendredi = viernes #s
+samedi = sábado #s
+dimanche = domingo #s
+  n: Los días y los meses van en minúscula. Le lundi = los lunes.
+
+-- fr-a1-nombres-l6 | Los meses (1)
+le mois = el mes
+  formas: mois
+l'année (f) = el año
+janvier = enero #s
+février = febrero #s
+mars = marzo #s
+avril = abril #s
+mai = mayo #s
+juin = junio #s
+
+-- fr-a1-nombres-l7 | Los meses (2) y la fecha
+juillet = julio #s
+août = agosto #s
+  n: Se pronuncia «ut».
+septembre = septiembre #s
+octobre = octubre #s
+novembre = noviembre #s
+décembre = diciembre #s
+l'anniversaire (m) = el cumpleaños
+aujourd'hui = hoy #adv
+demain = mañana (el día siguiente) #adv
+
+== fr-a1-journee | A1 | El día a día | Cuenta tu rutina de la mañana a la noche.
+
+-- fr-a1-journee-l1 | Por la mañana | intro=pronominaux
+se réveiller = despertarse #v
+se lever = levantarse #v
+se laver = lavarse; bañarse #v
+s'habiller = vestirse #v
+la douche = la ducha
+prendre = tomar; coger #v
+le petit-déjeuner, petits-déjeuners = el desayuno
+
+-- fr-a1-journee-l2 | Al trabajo | intro=present-er
+partir = irse; salir (de viaje) #v
+arriver = llegar #v
+le bureau, bureaux = la oficina; el escritorio
+  ff: sí
+  n: No es «buró» de noche: es la oficina o el escritorio.
+l'école (f) = la escuela; el colegio
+commencer = empezar #v
+finir = terminar #v
+tôt = temprano #adv
+tard = tarde #adv
+en retard = tarde (con retraso) #expr
+
+-- fr-a1-journee-l3 | Comer y volver
+déjeuner = almorzar #v
+  id: fr-w-dejeuner-v
+le déjeuner = el almuerzo
+le dîner = la comida (de la noche)
+rentrer = volver (a casa) #v
+regarder = mirar; ver (la tele) #v
+la télé = la tele
++ fr-w-midi
+écouter = escuchar #v
+
+-- fr-a1-journee-l4 | Por la noche
+se coucher = acostarse #v
+dormir = dormir #v
+la nuit = la noche
+étudier = estudiar #v
+les devoirs (m) = las tareas (del colegio)
+se reposer = descansar #v
+le lit = la cama
+la maison = la casa
+
+-- fr-a1-journee-l5 | ¿Con qué frecuencia?
+toujours = siempre; todavía #adv
+souvent = a menudo #adv
+parfois = a veces #adv
+d'habitude = normalmente #expr
+tous les jours = todos los días #expr
+le week-end = el fin de semana
+ensuite = luego; después #adv
+vite = rápido #adv
+maintenant = ahora #adv
+
+== fr-a1-maison | A1 | La casa | Describe tu casa, di dónde están las cosas y busca un apartamento.
+
+-- fr-a1-maison-l1 | Las habitaciones
+l'appartement (m) = el apartamento
+la chambre = la habitación; el cuarto
+  ff: sí
+  n: No es una cámara (appareil photo).
+la cuisine = la cocina
+le salon = la sala
+la salle de bains, salles de bains = el baño
+les toilettes (f) = el sanitario
+le jardin = el jardín
++ fr-w-maison
+
+-- fr-a1-maison-l2 | Los muebles | intro=il-y-a
+la table = la mesa
+la chaise = la silla
+le canapé = el sofá
+l'armoire (f) = el armario
+la lampe = la lámpara
+la fenêtre = la ventana
+la porte = la puerta
+il y a = hay #expr
+
+-- fr-a1-maison-l3 | ¿Dónde está?
+à côté de = al lado de #prep
+en face de = enfrente de #prep
+près de = cerca de #prep
+  formas: près
+loin de = lejos de #prep
+  formas: loin
+le mur = la pared
+l'étage (m) = el piso (la planta)
+en haut = arriba #expr
+en bas = abajo #expr
+
+-- fr-a1-maison-l4 | Buscar apartamento
+louer = alquilar #v
+le loyer = el arriendo
+le quartier = el barrio
+clair = luminoso; claro #adj
+propre = limpio; propio #adj
+  ff: sí
+sale = sucio #adj
+  ff: sí
+  n: No es «sale» del verbo salir: significa sucio.
+chercher = buscar #v
+cher = caro; querido #adj
+
+-- fr-a1-maison-l5 | Mis cosas
+la clé = la llave
+l'ordinateur (m) = el computador
+le livre = el libro
+le sac = el bolso; la maleta de mano
+le portable = el celular
+ranger = ordenar; guardar #v
+  ff: sí
+trouver = encontrar #v
+mettre = poner #v
+
+== fr-a1-manger | A1 | Comida y restaurante | Habla de lo que comes, pide en un restaurante y paga la cuenta.
+
+-- fr-a1-manger-l1 | El desayuno | intro=partitif
+manger = comer #v
+le pain = el pan
+le beurre = la mantequilla
+la confiture = la mermelada
+le lait = la leche
+  n: En francés es masculino.
+le sucre = el azúcar
+l'œuf (m), œufs = el huevo
+  n: Œuf suena «euf»; en plural, œufs suena «eu».
+le jus = el jugo
+le thé = el té
+
+-- fr-a1-manger-l2 | El almuerzo
+la viande = la carne
+le poulet = el pollo
+le poisson = el pescado
+le riz = el arroz
+les légumes (m) = las verduras
+le fromage = el queso
+les frites (f) = las papas fritas
+la soupe = la sopa
+
+-- fr-a1-manger-l3 | Frutas y bebidas
+la pomme = la manzana
+la fraise = la fresa
+l'eau (f), eaux = el agua
+  n: En francés es femenino: l'eau est froide.
+le vin = el vino
+la bière = la cerveza
+boire = beber; tomar #v
+le verre = el vaso
+la bouteille = la botella
+la boisson = la bebida
+
+-- fr-a1-manger-l4 | En el restaurante
+la carte = la carta; el menú; la tarjeta
+commander = pedir (en un restaurante) #v
+l'addition (f) = la cuenta
+le serveur = el mesero
+  fem: serveuse
+le plat = el plato
+l'entrée (f) = la entrada
+le menu = el menú del día
+le repas = la comida (desayuno, almuerzo o cena)
+  formas: repas
+choisir = escoger; elegir #v
++ fr-w-table
+
+-- fr-a1-manger-l5 | Hambre y gustos
+avoir faim = tener hambre #expr
+avoir soif = tener sed #expr
+bon = bueno; rico #adj
+  formas: bonne bons bonnes
+délicieux = delicioso #adj
+je voudrais = quisiera #expr
+encore = otra vez; todavía; más #adv
+seulement = solo; solamente #adv
++ fr-w-petit-dejeuner
+
+== fr-a1-courses | A1 | Compras, ropa y colores | Compra ropa y comida, pregunta precios y paga.
+
+-- fr-a1-courses-l1 | La ropa | intro=demonstratifs
+le pantalon = el pantalón
+la chemise = la camisa
+le tee-shirt = la camiseta
+la robe = el vestido
+  ff: sí
+la jupe = la falda
+la veste = la chaqueta
+les chaussures (f) = los zapatos
+le manteau, manteaux = el abrigo
+
+-- fr-a1-courses-l2 | Los colores
+la couleur = el color
+  n: En francés es femenino.
+rouge = rojo #adj
+bleu = azul #adj
+  formas: bleue bleus bleues
+vert = verde #adj
+jaune = amarillo #adj
+noir = negro #adj
+blanc = blanco #adj
+  formas: blanche blancs blanches
+gris = gris #adj
+
+-- fr-a1-courses-l3 | En la tienda
+le magasin = la tienda
+acheter = comprar #v
+vendre = vender #v
+le vendeur = el vendedor
+  fem: vendeuse
+essayer = probarse; intentar #v
+la taille = la talla
+combien = cuánto #adv
++ fr-w-cher
+
+-- fr-a1-courses-l4 | Pagar
+payer = pagar #v
+l'argent (m) = la plata; el dinero
+la carte bancaire, cartes bancaires = la tarjeta (bancaria)
+le prix = el precio
+coûter = costar #v
+bon marché = barato #expr
+la caisse = la caja
+le ticket = el recibo; el tiquete
+
+-- fr-a1-courses-l5 | El mercado
+le marché = el mercado
+la boulangerie = la panadería
+le supermarché = el supermercado
+ouvert = abierto #adj
+fermé = cerrado #adj
+ouvrir = abrir #v
+fermer = cerrar #v
+les courses (f) = las compras (del mercado)
+
+== fr-a1-ville | A1 | La ciudad y las direcciones | Pregunta por un lugar y entiende cómo llegar.
+
+-- fr-a1-ville-l1 | Lugares de la ciudad | intro=aller-a
+la rue = la calle
+la place = la plaza; el puesto
+la gare = la estación (de tren)
+la poste = el correo
+l'église (f) = la iglesia
+le cinéma = el cine
+la piscine = la piscina
+la bibliothèque = la biblioteca
+
+-- fr-a1-ville-l2 | ¿Cómo llego? | intro=imperatif
+à droite = a la derecha #expr
+à gauche = a la izquierda #expr
+tout droit = derecho #expr
+tourner = girar; voltear #v
+traverser = cruzar #v
+le coin = la esquina
+jusqu'à = hasta #prep
+le feu, feux = el semáforo; el fuego
+
+-- fr-a1-ville-l3 | Perdido en la ciudad
+le plan = el mapa (de una ciudad)
+le pont = el puente
+à pied = a pie #expr
+le centre-ville = el centro
+perdu = perdido #adj
+demander = preguntar; pedir #v
++ fr-w-loin-de
+la librairie = la librería
+  ff: sí
+  n: Una librairie vende libros; una bibliothèque los presta.
+
+-- fr-a1-ville-l4 | En metro y en bus
+descendre = bajar; bajarse #v
+monter = subir; subirse #v
++ fr-w-ticket
+l'arrêt (m) = la parada
++ fr-w-carte
+changer = cambiar; hacer trasbordo #v
+le vélo = la bicicleta
+la voiture = el carro
+
+== fr-a1-loisirs | A1 | Tiempo libre | Habla de tus pasatiempos, lo que te gusta y lo que sabes hacer.
+
+-- fr-a1-loisirs-l1 | Deportes | intro=faire-jouer
+jouer = jugar; tocar (un instrumento) #v
+nager = nadar #v
+courir = correr #v
+l'équipe (f) = el equipo
+  n: En francés es femenino.
+gagner = ganar #v
+perdre = perder #v
+le match = el partido
+le ballon = el balón
+
+-- fr-a1-loisirs-l2 | Cultura y aficiones
+lire = leer #v
+la chanson = la canción
+chanter = cantar #v
+dessiner = dibujar #v
+le jeu, jeux = el juego
+le jeu vidéo, jeux vidéo = el videojuego
+la série = la serie
+le roman = la novela
+
+-- fr-a1-loisirs-l3 | Me gusta, no me gusta
+détester = odiar; detestar #v
+préférer = preferir #v
+ennuyeux = aburrido #adj
+génial = genial; buenísimo #adj
+les loisirs (m) = el tiempo libre; los pasatiempos
+la promenade = el paseo
+la randonnée = la caminata
++ fr-w-aimer
+
+-- fr-a1-loisirs-l4 | Poder, querer y saber | intro=pouvoir-vouloir
+pouvoir = poder #v
+vouloir = querer #v
+savoir = saber #v
+sortir = salir #v
+ensemble = juntos #adv
+occupé = ocupado #adj
+le temps = el tiempo
+d'accord = de acuerdo; listo #expr
+bien sûr = claro; por supuesto #expr
+
+== fr-a1-meteo | A1 | Clima y estaciones | Habla del clima y haz planes para el fin de semana.
+
+-- fr-a1-meteo-l1 | ¿Qué tiempo hace? | intro=il-fait
+il fait beau = hace buen tiempo #expr
+chaud = caliente; caluroso #adj
+froid = frío #adj
+le soleil = el sol
+la pluie = la lluvia
+pleuvoir = llover #v
+la neige = la nieve
+le vent = el viento
+
+-- fr-a1-meteo-l2 | Las estaciones
+la saison = la estación (del año)
+le printemps = la primavera
+l'été (m) = el verano
+l'automne (m) = el otoño
+l'hiver (m) = el invierno
+le nuage = la nube
+la fleur = la flor
+le degré = el grado
+mauvais = malo #adj
+
+-- fr-a1-meteo-l3 | Planes para el fin de semana | intro=futur-proche
+la plage = la playa
+la montagne = la montaña
+la mer = el mar
+  n: En francés es femenino: la mer.
+le parapluie = el paraguas
+prochain = próximo; que viene #adj
+la campagne = el campo
+le pique-nique = el pícnic
++ fr-w-week-end
+
+== fr-a1-voyage | A1 | Transporte y viajes | Compra un tiquete, pregunta horarios y llega al hotel.
+
+-- fr-a1-voyage-l1 | Tiquetes | intro=questions
+le billet = el tiquete; el billete
+le train = el tren
+l'avion (m) = el avión
+le vol = el vuelo
+l'aller-retour (m) = el tiquete de ida y vuelta
+l'aller simple (m) = el tiquete de ida
+le voyage = el viaje
+voyager = viajar #v
+
+-- fr-a1-voyage-l2 | En la estación
+le quai = el andén
+le départ = la salida
+l'arrivée (f) = la llegada
+attendre = esperar #v
+  ff: sí
+  n: No es «atender»: significa esperar.
+le retard = el retraso
+la valise = la maleta
+le guichet = la taquilla
+l'horaire (m) = el horario
+
+-- fr-a1-voyage-l3 | En el hotel
+les vacances (f) = las vacaciones
++ fr-w-chambre
++ fr-w-nuit
++ fr-w-cle
++ fr-w-petit-dejeuner
+compris = incluido #adj
+rester = quedarse #v
+  ff: sí
+  n: No es «restar»: significa quedarse.
++ fr-w-douche
+le séjour = la estadía
+
+-- fr-a1-voyage-l4 | Preguntar y volver
+revenir = volver; regresar #v
+le renseignement = la información (que se pide)
+la sortie = la salida (de un lugar)
++ fr-w-entree
++ fr-w-plan
+complet = lleno; completo #adj
+  formas: complète complets complètes
++ fr-w-partir
+oublier = olvidar #v
+
+== fr-a1-sante | A1 | Cuerpo y salud | Di qué te duele y entiende consejos sencillos.
+
+-- fr-a1-sante-l1 | El cuerpo | intro=avoir-mal
+la tête = la cabeza
+le bras = el brazo
+la main = la mano
+la jambe = la pierna
+le pied = el pie
+le dos = la espalda
+  n: En francés es masculino.
+le ventre = la barriga
+la bouche = la boca
+
+-- fr-a1-sante-l2 | Más partes del cuerpo
+le nez = la nariz
+  n: En francés es masculino.
+la dent = el diente
+  n: En francés es femenino.
+l'oreille (f) = la oreja; el oído
+le cou = el cuello
+le cœur = el corazón
+la gorge = la garganta
+le doigt = el dedo
+le genou, genoux = la rodilla
+
+-- fr-a1-sante-l3 | En el médico
+malade = enfermo #adj
+la fièvre = la fiebre
+le médicament = el medicamento
+avoir mal = tener dolor; doler #expr
+le rendez-vous = la cita
+la grippe = la gripa
+tousser = toser #v
++ fr-w-medecin
+
+-- fr-a1-sante-l4 | Consejos | intro=il-faut
+falloir = ser necesario (il faut) #v
+devoir = deber; tener que #v
+la santé = la salud
+mieux = mejor #adv
+le conseil = el consejo
+fumer = fumar #v
+le sommeil = el sueño (dormir)
+fort = fuerte #adj
+la fois = la vez
+  formas: fois
+arrêter = parar; dejar de #v
+
+== fr-a1-hier | A1 | Lo que hice ayer | Cuenta lo que hiciste ayer y el fin de semana pasado.
+
+-- fr-a1-hier-l1 | Ayer | intro=passe-compose
+hier = ayer #adv
+dernier = último; pasado #adj
+  n: La semaine dernière = la semana pasada.
++ fr-w-il-y-a
+passer = pasar #v
+la journée = el día (su duración)
++ fr-w-matin
+déjà = ya #adv
+voir = ver #v
+
+-- fr-a1-hier-l2 | Mensajes y llamadas
+rencontrer = encontrarse con; conocer (a alguien) #v
+appeler = llamar #v
+envoyer = enviar; mandar #v
+recevoir = recibir #v
++ fr-w-lettre
+répondre = responder #v
+la nouvelle = la noticia
+écrire = escribir #v
+dire = decir #v
+
+-- fr-a1-hier-l3 | El fin de semana pasado
+la fête = la fiesta
+le cadeau, cadeaux = el regalo
+la soirée = la noche; la fiesta (de noche)
+se promener = pasear #v
++ fr-w-rester
+s'amuser = divertirse #v

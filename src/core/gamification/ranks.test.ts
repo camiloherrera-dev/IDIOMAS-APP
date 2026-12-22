@@ -27,8 +27,10 @@ describe('rangos y clases', () => {
   it('el título junta rango y clase', () => {
     expect(title(1, 2, 'zh')).toEqual({ es: 'Escriba de Bambú', target: '竹印书吏' });
     expect(title(1, 2, 'de').target).toBe('Bambus-Schreiber');
+    expect(title(1, 2, 'fr').target).toBe('Scribe de Bambou');
+    expect(title(4, 5, 'fr').target).toBe('Gardien du Sceau d’Argent');
     expect(title(1, 2, 'pt').target).toBe('Escriba de Bambu');
-    expect(title(0, 0, 'fr')).toEqual({ es: 'Aprendiz de Madera', target: undefined });
+    expect(title(0, 0, 'it')).toEqual({ es: 'Aprendiz de Madera', target: undefined });
     expect(title(6, 6, 'pt').target).toBe('Mestre Selador de Jade');
     expect(title(1, 2, 'en').target).toBe('Bamboo Scribe');
     expect(title(0, 0, 'en').target).toBe('Wood Apprentice');

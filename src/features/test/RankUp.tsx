@@ -36,7 +36,11 @@ export function RankUp({
   const t = title(to, 0, lang.id);
   const prev = title(to - 1, from, lang.id);
   const native =
-    lang.id === 'zh' ? `${r.zh}印` : lang.id in { de: 1, pt: 1, en: 1 } ? r[lang.id as 'de' | 'pt' | 'en'] : undefined;
+    lang.id === 'zh'
+      ? `${r.zh}印`
+      : lang.id in { de: 1, pt: 1, en: 1, fr: 1 }
+        ? r[lang.id as 'de' | 'pt' | 'en' | 'fr']
+        : undefined;
   // los textos ocupan su sitio desde el principio (invisibles): al aparecer no se mueve la escena
   const show = (delay = 0) =>
     reduce

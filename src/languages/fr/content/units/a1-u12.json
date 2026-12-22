@@ -1,0 +1,627 @@
+{
+ "id": "fr-a1-voyage",
+ "title": "Transporte y viajes",
+ "description": "Compra un tiquete, pregunta horarios y llega al hotel.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "fr-a1-voyage-l1",
+   "unit": "fr-a1-voyage",
+   "title": "Tiquetes",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "questions",
+   "vocab": [
+    "fr-w-billet",
+    "fr-w-train",
+    "fr-w-avion",
+    "fr-w-vol",
+    "fr-w-aller-retour",
+    "fr-w-aller-simple",
+    "fr-w-voyage",
+    "fr-w-voyager"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Un [billet] pour Lyon, s'il vous plaît.",
+     "tr": "Un tiquete para Lyon, por favor."
+    },
+    {
+     "text": "Je prends le [train].",
+     "tr": "Tomo el tren."
+    },
+    {
+     "text": "Tu voyages en [avion] ?",
+     "tr": "¿Viajas en avión?"
+    },
+    {
+     "text": "Mon [vol] part à midi.",
+     "tr": "Mi vuelo sale a mediodía."
+    },
+    {
+     "text": "Un [aller-retour] pour Paris, s'il vous plaît.",
+     "tr": "Un tiquete de ida y vuelta para París, por favor."
+    },
+    {
+     "text": "Un [aller] [simple] pour Nice.",
+     "tr": "Un tiquete de ida para Niza."
+    },
+    {
+     "text": "Bon [voyage] !",
+     "tr": "¡Buen viaje!"
+    },
+    {
+     "text": "J'aime [voyager].",
+     "tr": "Me gusta viajar."
+    },
+    {
+     "text": "Le [train] [part] dans dix minutes.",
+     "tr": "El tren sale en diez minutos."
+    }
+   ],
+   "choices": [
+    "billet",
+    "train",
+    "avion",
+    "vol",
+    "aller-retour",
+    "aller",
+    "simple",
+    "voyage",
+    "voyager",
+    "part",
+    "quai",
+    "départ",
+    "L'arrivée",
+    "J'attends",
+    "retard",
+    "valise",
+    "guichet",
+    "l'horaire",
+    "vacances",
+    "reste",
+    "nuits",
+    "chambre",
+    "petit-déjeuner",
+    "compris",
+    "séjour",
+    "resté",
+    "reviens",
+    "renseignement",
+    "sortie",
+    "complet",
+    "J'oublie"
+   ]
+  },
+  {
+   "id": "fr-g-questions",
+   "unit": "fr-a1-voyage",
+   "title": "Hacer preguntas",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "questions",
+   "skill": "questions",
+   "sentences": [
+    {
+     "text": "[Est-ce] [que] le train part à huit heures ?",
+     "tr": "¿El tren sale a las ocho?"
+    },
+    {
+     "text": "[Où] est la gare ?",
+     "tr": "¿Dónde está la estación?"
+    },
+    {
+     "text": "[Quand] est-ce que tu pars ?",
+     "tr": "¿Cuándo te vas?"
+    },
+    {
+     "text": "[Combien] coûte le billet ?",
+     "tr": "¿Cuánto cuesta el tiquete?"
+    },
+    {
+     "text": "[Pourquoi] tu voyages en avion ?",
+     "tr": "¿Por qué viajas en avión?"
+    },
+    {
+     "text": "[Qu'est-ce] [que] tu fais demain ?",
+     "tr": "¿Qué haces mañana?"
+    }
+   ],
+   "choices": [
+    "est-ce",
+    "que",
+    "où",
+    "quand",
+    "comment",
+    "combien",
+    "pourquoi",
+    "qu'est-ce"
+   ]
+  },
+  {
+   "id": "fr-a1-voyage-l2",
+   "unit": "fr-a1-voyage",
+   "title": "En la estación",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-quai",
+    "fr-w-depart",
+    "fr-w-arrivee",
+    "fr-w-attendre",
+    "fr-w-retard",
+    "fr-w-valise",
+    "fr-w-guichet",
+    "fr-w-horaire"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Le train part de quel [quai] ?",
+     "tr": "¿De qué andén sale el tren?"
+    },
+    {
+     "text": "Le [départ] est à huit heures.",
+     "tr": "La salida es a las ocho."
+    },
+    {
+     "text": "[L'arrivée] est à midi.",
+     "tr": "La llegada es a mediodía."
+    },
+    {
+     "text": "[J'attends] le train.",
+     "tr": "Espero el tren."
+    },
+    {
+     "text": "Le train a du [retard].",
+     "tr": "El tren tiene retraso."
+    },
+    {
+     "text": "Ma [valise] est très grande.",
+     "tr": "Mi maleta es muy grande."
+    },
+    {
+     "text": "J'achète un billet au [guichet].",
+     "tr": "Compro un tiquete en la taquilla."
+    },
+    {
+     "text": "Où est [l'horaire] des trains ?",
+     "tr": "¿Dónde está el horario de los trenes?"
+    }
+   ],
+   "choices": [
+    "billet",
+    "train",
+    "avion",
+    "vol",
+    "aller-retour",
+    "aller",
+    "simple",
+    "voyage",
+    "voyager",
+    "part",
+    "quai",
+    "départ",
+    "L'arrivée",
+    "J'attends",
+    "retard",
+    "valise",
+    "guichet",
+    "l'horaire",
+    "vacances",
+    "reste",
+    "nuits",
+    "chambre",
+    "petit-déjeuner",
+    "compris",
+    "séjour",
+    "resté",
+    "reviens",
+    "renseignement",
+    "sortie",
+    "complet",
+    "J'oublie"
+   ]
+  },
+  {
+   "id": "fr-a1-voyage-l3",
+   "unit": "fr-a1-voyage",
+   "title": "En el hotel",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-vacances",
+    "fr-w-chambre",
+    "fr-w-nuit",
+    "fr-w-cle",
+    "fr-w-petit-dejeuner",
+    "fr-w-compris",
+    "fr-w-rester",
+    "fr-w-douche",
+    "fr-w-sejour"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je suis en [vacances] !",
+     "tr": "¡Estoy de vacaciones!"
+    },
+    {
+     "text": "Je [reste] deux [nuits] dans cette [chambre].",
+     "tr": "Me quedo dos noches en esta habitación."
+    },
+    {
+     "text": "Le [petit-déjeuner] est [compris] ?",
+     "tr": "¿El desayuno está incluido?"
+    },
+    {
+     "text": "Je [reste] trois nuits.",
+     "tr": "Me quedo tres noches."
+    },
+    {
+     "text": "Bon [séjour] à Paris !",
+     "tr": "¡Buena estadía en París!"
+    },
+    {
+     "text": "Je suis [resté] chez moi.",
+     "tr": "Me quedé en mi casa."
+    }
+   ],
+   "choices": [
+    "billet",
+    "train",
+    "avion",
+    "vol",
+    "aller-retour",
+    "aller",
+    "simple",
+    "voyage",
+    "voyager",
+    "part",
+    "quai",
+    "départ",
+    "L'arrivée",
+    "J'attends",
+    "retard",
+    "valise",
+    "guichet",
+    "l'horaire",
+    "vacances",
+    "reste",
+    "nuits",
+    "chambre",
+    "petit-déjeuner",
+    "compris",
+    "séjour",
+    "resté",
+    "reviens",
+    "renseignement",
+    "sortie",
+    "complet",
+    "J'oublie"
+   ]
+  },
+  {
+   "id": "fr-a1-voyage-l4",
+   "unit": "fr-a1-voyage",
+   "title": "Preguntar y volver",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-revenir",
+    "fr-w-renseignement",
+    "fr-w-sortie",
+    "fr-w-entree",
+    "fr-w-plan",
+    "fr-w-complet",
+    "fr-w-partir",
+    "fr-w-oublier"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je [reviens] demain.",
+     "tr": "Vuelvo mañana."
+    },
+    {
+     "text": "Je voudrais un [renseignement], s'il vous plaît.",
+     "tr": "Quisiera una información, por favor."
+    },
+    {
+     "text": "Où est la [sortie] ?",
+     "tr": "¿Dónde está la salida?"
+    },
+    {
+     "text": "L'hôtel est [complet].",
+     "tr": "El hotel está lleno."
+    },
+    {
+     "text": "[J'oublie] toujours mon parapluie !",
+     "tr": "¡Siempre olvido mi paraguas!"
+    }
+   ],
+   "choices": [
+    "billet",
+    "train",
+    "avion",
+    "vol",
+    "aller-retour",
+    "aller",
+    "simple",
+    "voyage",
+    "voyager",
+    "part",
+    "quai",
+    "départ",
+    "L'arrivée",
+    "J'attends",
+    "retard",
+    "valise",
+    "guichet",
+    "l'horaire",
+    "vacances",
+    "reste",
+    "nuits",
+    "chambre",
+    "petit-déjeuner",
+    "compris",
+    "séjour",
+    "resté",
+    "reviens",
+    "renseignement",
+    "sortie",
+    "complet",
+    "J'oublie"
+   ]
+  },
+  {
+   "id": "fr-a1-e-escucha-a-la-gare",
+   "unit": "fr-a1-voyage",
+   "title": "Escucha: à la gare",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Bonjour, un aller-retour pour Lyon, s'il vous plaît."
+      },
+      {
+       "s": "M",
+       "text": "Pour quand ?"
+      },
+      {
+       "s": "F",
+       "text": "Pour demain matin."
+      }
+     ],
+     "question": "Qu'est-ce que la femme achète ?",
+     "options": [
+      "un aller-retour pour Lyon",
+      "un aller simple pour Lyon",
+      "un billet d'avion"
+     ],
+     "answer": 0,
+     "tr": "Una mujer compra un tiquete en la taquilla."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "Le train pour Marseille part du quai numéro sept. Il a dix minutes de retard."
+      }
+     ],
+     "question": "Le train part de quel quai ?",
+     "options": [
+      "le quai sept",
+      "le quai dix",
+      "le quai deux"
+     ],
+     "answer": 0,
+     "tr": "Un aviso en la estación."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Bonsoir, j'ai une réservation. Deux nuits."
+      },
+      {
+       "s": "F",
+       "text": "Voici votre clé, chambre vingt-trois. Le petit-déjeuner est compris."
+      }
+     ],
+     "question": "Qu'est-ce qui est compris ?",
+     "options": [
+      "le petit-déjeuner",
+      "le dîner",
+      "le déjeuner"
+     ],
+     "answer": 0,
+     "tr": "Un hombre llega al hotel."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "L'hôtel est complet ?"
+      },
+      {
+       "s": "M",
+       "text": "Oui, désolé, madame. Il n'y a pas de chambre ce soir."
+      }
+     ],
+     "question": "Pourquoi la femme ne peut pas rester ?",
+     "options": [
+      "l'hôtel est complet",
+      "l'hôtel est fermé",
+      "elle n'a pas d'argent"
+     ],
+     "answer": 0,
+     "tr": "Una mujer pregunta en un hotel."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-r-un-voyage-a-marseille",
+   "unit": "fr-a1-voyage",
+   "title": "Lectura: Un voyage à Marseille",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Un voyage à Marseille",
+     "text": "En vacances, Sophie voyage à Marseille. Elle prend le train à la gare de Lyon à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
+     "tr": "Durante las vacaciones, Sophie viaja a Marsella. Toma el tren en la estación de Lyon a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
+     "question": "¿Por qué Sophie espera en el andén?",
+     "options": [
+      "El tren tiene retraso",
+      "Perdió el tiquete",
+      "El tren está lleno"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Un voyage à Marseille",
+     "text": "En vacances, Sophie voyage à Marseille. Elle prend le train à la gare de Lyon à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
+     "tr": "Durante las vacaciones, Sophie viaja a Marsella. Toma el tren en la estación de Lyon a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
+     "question": "¿Cuántas noches se queda?",
+     "options": [
+      "Cuatro",
+      "Dos",
+      "Ocho"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Un voyage à Marseille",
+     "text": "En vacances, Sophie voyage à Marseille. Elle prend le train à la gare de Lyon à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
+     "tr": "Durante las vacaciones, Sophie viaja a Marsella. Toma el tren en la estación de Lyon a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
+     "question": "¿Qué olvida en el hotel?",
+     "options": [
+      "Su paraguas",
+      "Su maleta",
+      "Su tiquete"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe sobre un viaje: adónde fuiste o vas a ir, cómo y cuántas noches.",
+     "must": [
+      "voyager",
+      "train",
+      "rester"
+     ],
+     "mustForms": [
+      [
+       "voyage",
+       "voyagea",
+       "voyageai",
+       "voyageaient",
+       "voyageais",
+       "voyageait",
+       "voyageant",
+       "voyageas",
+       "voyagent",
+       "voyageons",
+       "voyager",
+       "voyagera",
+       "voyagerai",
+       "voyageraient",
+       "voyagerais",
+       "voyagerait",
+       "voyageras",
+       "voyagerez",
+       "voyageriez",
+       "voyagerions",
+       "voyagerons",
+       "voyageront",
+       "voyages",
+       "voyagez",
+       "voyageâmes",
+       "voyageâtes",
+       "voyagiez",
+       "voyagions",
+       "voyagèrent",
+       "voyagé",
+       "voyagée",
+       "voyagées",
+       "voyagés"
+      ],
+      [
+       "train",
+       "trains"
+      ],
+      [
+       "resta",
+       "restai",
+       "restaient",
+       "restais",
+       "restait",
+       "restant",
+       "restas",
+       "reste",
+       "restent",
+       "rester",
+       "restera",
+       "resterai",
+       "resteraient",
+       "resterais",
+       "resterait",
+       "resteras",
+       "resterez",
+       "resteriez",
+       "resterions",
+       "resterons",
+       "resteront",
+       "restes",
+       "restez",
+       "restiez",
+       "restions",
+       "restons",
+       "restâmes",
+       "restâtes",
+       "restèrent",
+       "resté",
+       "restée",
+       "restées",
+       "restés"
+      ]
+     ],
+     "minWords": 25,
+     "model": "Je voudrais voyager à Paris. Je vais prendre l'avion, puis le train pour Lyon. Je vais rester cinq nuits dans un hôtel. C'est mon voyage de vacances !",
+     "modelTr": "Quisiera viajar a París. Voy a tomar el avión y luego el tren a Lyon. Me voy a quedar cinco noches en un hotel. ¡Es mi viaje de vacaciones!"
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-voyage-rep",
+   "unit": "fr-a1-voyage",
+   "title": "Repaso: Transporte y viajes",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}
