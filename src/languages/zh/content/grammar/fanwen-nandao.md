@@ -30,7 +30,7 @@ No respondas literalmente: la frase **afirma o niega** con fuerza. 谁不想早�
 这么简单的问题，难道你不会吗？ | Una pregunta tan fácil, ¿de verdad no sabes?
 谁知道他去哪儿了？ | ¿Quién sabe adónde ha ido?
 这么晚了，谁还会来呢？ | Tan tarde, ¿quién va a venir ya?
-这里哪有你说的那家饭店？ | ¿Dónde está el restaurante que dices?
+这里哪有你说的那家饭店？ | ¿Dónde va a haber aquí el restaurante que dices? (= no hay ninguno)
 这么贵的东西，我哪儿买得起？ | Algo tan caro, ¿cómo voy a poder comprarlo?
 你这样做，怎么能让父母放心呢？ | Haciendo así las cosas, ¿cómo vas a tranquilizar a tus padres?
 我怎么会不知道呢？ | ¿Cómo no voy a saberlo?

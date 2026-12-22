@@ -15,7 +15,7 @@ order: 425
 | --- | --- |
 | **了** | 他把蛋糕吃**了** |
 | **一下** o verbo repetido | 请把门关**一下** · 把房间收拾**收拾** |
-| Veces o duración | 把课文读了**三遍** · 把车开了**两个小时** |
+| Veces o duración | 把课文读了**三遍** · 把会议推迟了**两个小时** |
 | Resultado o dirección | 把作业做**完** · 把书拿**出来** |
 
 ## Un adverbio antes del verbo
@@ -33,7 +33,7 @@ order: 425
 请你把门关一下。 | Cierra la puerta un momento, por favor.
 你把房间收拾收拾，客人马上到了。 | Ordena un poco la habitación, los invitados llegan enseguida.
 老师让我们把课文读三遍。 | El profesor nos pidió leer el texto tres veces.
-他把车开了两个小时才到。 | Condujo dos horas hasta llegar.
+他把会议推迟了两个小时。 | Aplazó la reunión dos horas.
 请把这些书一起带走。 | Llévese todos estos libros juntos.
 你把衣服马上洗了吧。 | Lava la ropa ahora mismo.
 我没把钥匙带来。 | No traje la llave.

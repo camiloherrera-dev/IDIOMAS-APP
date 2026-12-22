@@ -37,6 +37,6 @@ Igual que con 把: un resultado, 了, o un complemento. ✗ 他被批评 → ✓
 这件事被大家忘记了。 | Todos se olvidaron de este asunto.
 钱包被人拿走了，他很着急。 | Alguien se llevó su cartera y está muy nervioso.
 他被选为班长。 | Fue elegido delegado de clase.
-我们的比赛被大雨取消了。 | Nuestro partido se canceló por la lluvia.
+因为下大雨，我们的比赛被取消了。 | Nuestro partido se canceló por la lluvia.
 蛋糕叫我妹妹吃了一半。 | Mi hermana se comió la mitad del pastel.
 ```

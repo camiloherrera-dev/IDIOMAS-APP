@@ -46,8 +46,8 @@ Si algo se descubre de golpe, es 原来; si un plan cambió, 本来.
 你要按时吃药。 | Tienes que tomar la medicina a tiempo.
 他同时做两份工作。 | Tiene dos trabajos al mismo tiempo.
 我本来想去，后来有事，没去。 | Quería ir, pero después surgió algo y no pude.
-之前我没见过他，之后我们常常一起玩儿。 | Antes no lo conocía; después quedábamos a menudo.
-他一边吃饭，同时看电视。 | Come y, al mismo tiempo, ve la tele.
+那次聚会之前我没见过他，之后我们常常一起玩儿。 | Antes de aquella reunión no lo conocía; después quedábamos a menudo.
+他在学汉语，同时也在学日语。 | Estudia chino y, al mismo tiempo, japonés.
 我曾经在北京住过两年。 | Una vez viví dos años en Pekín.
 他们后来一起去了北京。 | Después se fueron juntos a Pekín.
 ```

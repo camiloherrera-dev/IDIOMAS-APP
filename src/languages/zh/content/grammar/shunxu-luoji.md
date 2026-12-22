@@ -39,7 +39,7 @@ Se refiere a un grupo ya mencionado: 我们班有二十个学生，**其中**八
 另外，请大家别忘了带护照。 | Además, por favor no olviden llevar el pasaporte.
 首先打开电脑，然后看一下邮件。 | Primero enciende el ordenador y luego revisa el correo.
 其次，我们还要考虑价格。 | En segundo lugar, también hay que tener en cuenta el precio.
-例如，苹果、香蕉和西瓜都是水果。 | Por ejemplo, la manzana, el plátano y la naranja son frutas.
+例如，苹果、香蕉和西瓜都是水果。 | Por ejemplo, la manzana, el banano y la sandía son frutas.
 总之，这次活动非常成功。 | En resumen, el evento fue un gran éxito.
 最后，谢谢大家的参加。 | Por último, gracias a todos por participar.
 ```
