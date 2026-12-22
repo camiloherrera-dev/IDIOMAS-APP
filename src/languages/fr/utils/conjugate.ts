@@ -333,6 +333,20 @@ const IRREGULAR: Record<string, Irregular> = {
     pp: 'convaincu',
     ps: ['convainqu', 'i'],
   },
+  émouvoir: {
+    present: F('émeus émeus émeut émouvons émouvez émeuvent'),
+    futur: 'émouvr',
+    pp: 'ému',
+    subj: F('émeuve émeuves émeuve émouvions émouviez émeuvent'),
+    ps: ['ém', 'u'],
+  },
+  promouvoir: {
+    present: F('promeus promeus promeut promouvons promouvez promeuvent'),
+    futur: 'promouvr',
+    pp: 'promu',
+    subj: F('promeuve promeuves promeuve promouvions promouviez promeuvent'),
+    ps: ['prom', 'u'],
+  },
   haïr: { present: F('hais hais hait haïssons haïssez haïssent'), pp: 'haï', ps: ['ha', 'i'] },
   acquérir: {
     present: F('acquiers acquiers acquiert acquérons acquérez acquièrent'),

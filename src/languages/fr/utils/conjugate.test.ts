@@ -24,6 +24,8 @@ describe('conjugador del francés', () => {
     expect(row('craindre', 'present')).toBe('crains crains craint craignons craignez craignent');
     expect(row('recevoir', 'present')).toBe('reçois reçois reçoit recevons recevez reçoivent');
     expect(row('falloir', 'present')).toBe('- - faut - - -');
+    expect(row('émouvoir', 'present')).toBe('émeus émeus émeut émouvons émouvez émeuvent');
+    expect(row('émouvoir', 'passe-compose')?.startsWith('ai ému')).toBe(true);
   });
 
   it('tiempos compuestos con el auxiliar correcto', () => {
