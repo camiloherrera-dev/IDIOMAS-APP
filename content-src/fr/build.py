@@ -236,6 +236,8 @@ def parse_sentence(line, where, resolve=True):
     text = FOCUS.sub(mark, de)
     # elisión: «m'[appelle]» → «[m'appelle]» (la app trata la palabra con su partícula como una sola)
     text = re.sub(r"(?<![\w\]])([A-Za-zÀ-ÿ]+')\[([^\]]+)\]", r"[\1\2]", text)
+    # guion: «Mets-[le]» → «[Mets-le]», «vas-[tu]» → «[vas-tu]»
+    text = re.sub(r"(?<![\w\]])([A-Za-zÀ-ÿ'-]+-)\[([^\]]+)\]", r"[\1\2]", text)
     if '[' not in text: errors.append(f'{where}: sin palabra foco: {de}'); return None
     for tok in text.split():
         if '[' in tok and not re.fullmatch(r'[^\[\]]*\[[^\[\]]+\][^\[\]]*', tok): errors.append(f'{where}: corchetes mal puestos en «{tok}»')
