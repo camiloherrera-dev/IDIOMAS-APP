@@ -39,6 +39,16 @@ function audioOutside(): Plugin {
 // En GitHub Pages la app vive en /IDIOMAS-APP/; en local y Vercel, en la raíz.
 const base = process.env.BASE_PATH ?? '/';
 
+/**
+ * Enlace de demo (VITE_TRIAL=demo): solo se puede estudiar el primer nivel de cada idioma (A1, HSK 1). El contenido
+ * de los demás niveles no se precarga en el teléfono; sigue en el despliegue y se baja solo si alguien lo abre.
+ * Los fragmentos de contenido se llaman como su archivo de origen: a2.json, a2-u03.json, h4-u01.json, hsk4.json…
+ */
+const DEMO = process.env.VITE_TRIAL === 'demo';
+const LOCKED_LEVEL_CHUNKS = ['a2', 'b1', 'b2', 'c1', 'h2', 'h3', 'h4', 'h5', 'hsk2', 'hsk3', 'hsk4', 'hsk5'].map(
+  (l) => `assets/${l}-*.js`,
+);
+
 export default defineConfig({
   base,
   plugins: [
@@ -68,7 +78,7 @@ export default defineConfig({
       workbox: {
         // Las fuentes CJK pesan decenas de MB divididas en subconjuntos: se cachean bajo demanda.
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'assets/plus-jakarta-sans*.woff2'],
-        globIgnores: ['**/noto-sans-sc*'],
+        globIgnores: ['**/noto-sans-sc*', ...(DEMO ? LOCKED_LEVEL_CHUNKS : [])],
         navigateFallback: `${base}index.html`,
         navigateFallbackDenylist: [/\/api\//],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
