@@ -1965,6 +1965,20 @@ social norm = norma social #s
   id: en-c1-0425
   def: a rule of behavior that most people in a group follow
   col: break a social norm
+bystander = espectador, testigo pasivo #s
+  id: en-c1-0604
+  def: a person who sees something bad happen but does not help
+  col: an innocent bystander
+taboo = tabú #s
+  id: en-c1-0605
+  def: a subject that people do not talk about
+  col: break a taboo
+groupthink = pensamiento de grupo #s
+  id: en-c1-0606
+  inc: sí
+  def: a way of thinking in which a group agrees and nobody asks questions
+  col: fall into groupthink
+  ipa: ˈɡrupˌθɪŋk
 
 -- en-c1-psicologia-l4 | Desarrollo de las personas
 upbringing = crianza #s
@@ -1991,6 +2005,20 @@ temperament = temperamento #s
   id: en-c1-0430
   def: the natural way that a person feels and reacts
   col: a calm temperament
+puberty = pubertad #s
+  id: en-c1-0607
+  inc: sí
+  def: the time when the body of a child starts to change into an adult body
+  col: reach puberty
+toddler = niño pequeño (que apenas camina) #s
+  id: en-c1-0608
+  def: a very young child who is learning to walk
+  col: a curious toddler
+adulthood = edad adulta #s
+  id: en-c1-0609
+  inc: sí
+  def: the time of life when you are an adult
+  col: reach adulthood
 
 -- en-c1-psicologia-l5 | Pensar y desear
 contemplate = contemplar, considerar #v
@@ -2055,6 +2083,12 @@ spontaneous = espontáneo #adj
   id: en-c1-0443
   def: done without a plan, because you feel like it
   col: a spontaneous decision
+spontaneity = espontaneidad #s
+  id: en-c1-0624
+  inc: sí
+  def: the quality of doing things without a plan
+  col: lose all spontaneity
+  ipa: ˌspɑntəˈneɪəti
 haphazard = desordenado, al azar #adj
   id: en-c1-0444
   def: with no clear plan or order
@@ -2219,6 +2253,22 @@ tolerance = tolerancia #s
   id: en-c1-0477
   def: the small difference from a size that is still accepted
   col: a tolerance of one millimeter
+overload = sobrecarga #s
+  id: en-c1-0587
+  def: too much work or weight for a machine
+  col: an overload of the circuit
+malfunction = falla, mal funcionamiento #s
+  id: en-c1-0588
+  def: a problem that stops a machine from working well
+  col: a serious malfunction
+durable = duradero, resistente #adj
+  id: en-c1-0589
+  def: able to last a long time without breaking
+  col: a durable material
+calibrate = calibrar #v
+  id: en-c1-0590
+  def: to adjust a tool so that it measures correctly
+  col: calibrate the instrument
 
 -- en-c1-ia-l3 | Ética de la tecnología
 accountability = responsabilidad, rendición de cuentas #s
@@ -2247,6 +2297,21 @@ fairness = justicia, equidad #s
   def: the quality of treating people in an equal way
   col: ensure fairness
   inc: sí
+whistleblower = denunciante (de dentro de una empresa) #s
+  id: en-c1-0591
+  def: a person who tells the public about a secret and wrong act of the company
+  col: protect a whistleblower
+loophole = vacío legal #s
+  id: en-c1-0592
+  def: a small gap in a law that lets people avoid a rule
+  col: close a loophole
+compliance = cumplimiento (de normas) #s
+  id: en-c1-0593
+  inc: sí
+  def: the act of following a rule or a law
+  col: compliance with the law
+  ff: sí
+  n: Cuidado: compliance no es «complacencia». Eso se dice complacency. Compliance es obedecer una norma.
 
 -- en-c1-ia-l4 | Vida académica
 thesis = tesis #s
@@ -2271,6 +2336,21 @@ fellowship = beca de investigación #s
   id: en-c1-0487
   def: money and a place to do research at a university
   col: win a fellowship
+tenure = estabilidad laboral de un profesor, titularidad #s
+  id: en-c1-0594
+  inc: sí
+  def: a permanent job at a university
+  col: get tenure
+dissertation = tesis (de doctorado) #s
+  id: en-c1-0595
+  def: a long text that a student writes to get a university degree
+  col: write a dissertation
+  ff: sí
+  n: Cuidado: dissertation no es una «disertación» (charla). Es un trabajo escrito largo; una charla se dice talk.
+peer = par, colega #s
+  id: en-c1-0596
+  def: a person who is the same age or level as you
+  col: feedback from peers
 
 -- en-c1-ia-l5 | Detalle y alcance
 intricate = intrincado, complejo #adj
@@ -2501,6 +2581,20 @@ summarize = resumir #v
   def: to tell the main points in a short way
   col: summarize the article
   uk: summarise
+quote = citar textualmente; cita #v
+  id: en-c1-0597
+  def: to repeat the exact words of someone
+  col: quote the author
+excerpt = fragmento, extracto #s
+  id: en-c1-0598
+  def: a short part taken from a longer text
+  col: an excerpt from the book
+  ipa: ˈɛkˌsɜrpt
+plagiarize = plagiar #v
+  id: en-c1-0599
+  uk: plagiarise
+  def: to use the words of someone else as your own
+  col: plagiarize an essay
 
 -- en-c1-escribir-l3 | Conflicto y acuerdo
 stalemate = punto muerto, estancamiento #s
@@ -2609,6 +2703,23 @@ grapple with = lidiar con, luchar con #v
   id: en-c1-0559
   def: to try hard to deal with a difficult problem
   col: grapple with a problem
+sway = influir en, convencer #v
+  id: en-c1-0600
+  def: to make someone change their opinion
+  col: sway the jury
+coerce = coaccionar #v
+  id: en-c1-0601
+  def: to force someone to do something by using threats
+  col: coerce a witness
+deter = disuadir #v
+  id: en-c1-0602
+  def: to make someone decide not to do something
+  col: deter crime
+urge = instar, exhortar #v
+  id: en-c1-0603
+  def: to ask someone strongly to do something
+  col: urge people to vote
+  pat: + obj. + to + inf.
 
 -- en-c1-escribir-l7 | Colocaciones de escritura académica
 as I mentioned earlier = como mencioné antes #expr
@@ -2732,3 +2843,70 @@ this will be on the exam = esto saldrá en el examen #expr
   id: en-c1-0586
   def: used by a teacher to say that a point is important
   col: remember, this will be on the exam
+
+-- en-c1-clases-l4 | Cursos y evaluación
+assignment = tarea, trabajo asignado #s
+  id: en-c1-0610
+  def: a piece of work that a teacher gives to students
+  col: hand in an assignment
+attendance = asistencia #s
+  id: en-c1-0611
+  inc: sí
+  def: the fact of going to a class
+  col: take attendance
+elective = materia electiva #s
+  id: en-c1-0612
+  def: a course that students choose, not one that they must take
+  col: take an elective
+coursework = trabajos del curso #s
+  id: en-c1-0613
+  inc: sí
+  def: the work that students do during a course, not in the final exam
+  col: finish the coursework
+  ipa: ˈkɔrsˌwɜrk
+cohort = cohorte, promoción #s
+  id: en-c1-0614
+  def: a group of students who start a course at the same time
+  col: the first cohort
+rubric = rúbrica #s
+  id: en-c1-0615
+  def: a list that shows how a teacher will give grades
+  col: follow the rubric
+transcript = certificado de notas, expediente académico #s
+  id: en-c1-0616
+  def: an official paper with the courses and grades of a student
+  col: an official transcript
+
+-- en-c1-clases-l5 | Dentro y fuera de clase
+tangent = digresión, tema aparte #s
+  id: en-c1-0617
+  def: a side subject that is not the main one
+  col: go off on a tangent
+rhetorical = retórico #adj
+  id: en-c1-0618
+  def: used to make a point, and not to get an answer
+  col: a rhetorical question
+mnemonic = regla mnemotécnica #s
+  id: en-c1-0619
+  def: a short trick that helps you remember something
+  col: use a mnemonic
+rote = memoria mecánica #s
+  id: en-c1-0620
+  inc: sí
+  def: a way of learning by saying something again and again
+  col: learn by rote
+caveat = salvedad, advertencia #s
+  id: en-c1-0621
+  def: a warning that you must remember before you accept something
+  col: with one caveat
+faculty = profesorado, cuerpo docente #s
+  id: en-c1-0622
+  inc: sí
+  def: the teachers of a university
+  col: a faculty member
+  ff: sí
+  n: Cuidado: faculty en EE. UU. son los profesores. La «facultad» como departamento se dice school o college.
+workshop = taller #s
+  id: en-c1-0623
+  def: a class where people practice a skill together
+  col: attend a workshop
