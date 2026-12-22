@@ -129,6 +129,27 @@ NUM = {'de': 'de', 'pt': 'pt_BR', 'en': 'en'}
 KOMMA = {'de': ' komma ', 'pt': ' vírgula ', 'en': ' point '}
 
 
+EN_DIGITS = dict(zip('0123456789', 'zero one two three four five six seven eight nine'.split()))
+EN_ORD = dict(zip('first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth'.split(),
+                  'one two three four five six seven eight nine ten eleven twelve'.split()))
+EN_HOMO = {w: c for c, ws in {
+    'eight': 'ate', 'break': 'brake', 'by': 'buy bye', 'due': 'dew', 'flower': 'flour', 'high': 'hi', 'nose': 'knows noes',
+    'oh': 'owe', 'past': 'passed', 'peace': 'piece', 'principle': 'principal', 'rain': 'reign rein', 'descent': 'dissent', 'fishing': 'phishing', 'scares': 'scarce', 'do': 'due', 'there': 'their theyre',
+    'where': 'wear', 'way': 'weigh', 'wait': 'weight', 'war': 'wore', 'right': 'write rite', 'while': 'whilst',
+    'ana': 'anna ann', 'anas': 'annas', 'sofia': 'sophia', 'sofias': 'sophias', 'quito': 'keto kito', 'leader': 'liter litre'}.items()
+    for w in ws.split()}
+
+
+# lo que se le da al motor de voz cuando lo escrito sale mal: «Ana» (nombre español) sale como «honest» y «coursework» se
+# parte en «course you work». La clave del audio y la verificación siguen usando el texto original
+SPEAK_AS = {'en': [(r'\bAna\b', 'Anna'), (r'\bcoursework\b', 'course work')]}
+
+
+def speak(text, lang):
+    for a, b in SPEAK_AS.get(lang, []): text = re.sub(a, b, text)
+    return text.replace('→', ',')
+
+
 def number_words(t, lang):
     from num2words import num2words
     if lang == 'en':  # decimales con punto; los miles ya vienen sin coma
@@ -158,11 +179,19 @@ def letters(t, lang):
         t = re.sub(r'\b(\d{1,2})\s*h\s*(\d{2})?\b', lambda m: f'{m[1]} horas' + (f' {m[2]}' if m[2] else ''), t)
     elif lang == 'en':
         # Whisper escribe cifras, símbolos y a veces la ortografía británica: se igualan con el texto en letras
-        t = re.sub(r'\$\s*(\d[\d,.]*)', r'\1 dollars', t).replace('%', ' percent ').replace('€', ' euros ')
+        t = re.sub(r'\$\s*(\d[\d,.]*)(\s+(?:million|billion|thousand))?', lambda m: m[1] + (m[2] or '') + ' dollars', t)
+        t = t.replace('%', ' percent ').replace('€', ' euros ')
+        # un teléfono dicho cifra por cifra: Whisper escribe «555-234-1100»; se deletrea cada cifra
+        t = re.sub(r'\d+(?:[\s,-]+\d+)*', lambda m: ' '.join(EN_DIGITS[d] for d in re.sub(r'\D', '', m[0]))
+                   if len(re.sub(r'\D', '', m[0])) >= 7 else m[0], t)
         t = re.sub(r'\b(\d{1,2}):(\d{2})\b', r'\1 \2', t)
         t = re.sub(r'(?<=\d),(?=\d{3}\b)', '', t)  # 1,000 = 1000
         t = re.sub(r'\b(\d+)(st|nd|rd|th)\b', r'\1', t)
-        t = re.sub(r'\b(ok|okay)\b', 'ok', t)
+        t = re.sub(r'\b(ok|okay)\b', 'ok', t).replace('#', ' hashtag ')
+        t = re.sub(r'\ba (hundred|thousand|million)\b', r'one \1', t)  # «a hundred» y «100» suenan igual
+        t = re.sub(r'\b(' + '|'.join(EN_ORD) + r')\b', lambda m: EN_ORD[m[1]], t)  # «March third» = «March 3rd»
+        # homófonos y nombres: Whisper elige una grafía cualquiera aunque el audio esté bien («ate»/«eight», «Ana»/«Anna»)
+        t = re.sub(r"\b(" + '|'.join(EN_HOMO) + r")\b", lambda m: EN_HOMO[m[1]], t.replace("'", ''))
         for uk, us in (('colour', 'color'), ('favourite', 'favorite'), ('centre', 'center'), ('realise', 'realize'),
                        ('organise', 'organize'), ('neighbour', 'neighbor'), ('grey', 'gray'), ('mum', 'mom')):
             t = t.replace(uk, us)
@@ -277,7 +306,24 @@ def main():
 
         def clean(text, samples, sr):
             want = letters(text, lang)
-            return edits(want, letters(hear(samples, sr), lang)) <= allowed(len(want), rescue)
+            h = hear(samples, sr)
+            if len(text.split()) == 1: h = re.sub(r'^\W*(the|a|an)\s+', '', h, flags=re.I)  # «The past» por «passed»
+            return edits(want, letters(h, lang)) <= allowed(len(want), rescue)
+
+    def synth_long(text, name, sid, speed, noise):
+        """lecturas largas: Whisper solo oye 30 s, así que se genera y se verifica frase por frase y se unen con una pausa"""
+        parts, sr = [], None
+        for sent in re.split(r'(?<=[.!?])\s+', text):
+            if not sent.strip(): continue
+            a = tts_for(name, noise).generate(speak(sent, lang), sid=sid, speed=speed)
+            if not len(a.samples): return None
+            sr = a.sample_rate
+            x = np.array(a.samples, np.float32)
+            pad = np.concatenate([np.zeros(int(LEAD * sr), np.float32), x, np.zeros(int(TAIL * sr), np.float32)])
+            if clean is not None and not clean(sent, pad, sr): return None
+            parts += [x, np.zeros(int(0.35 * sr), np.float32)]
+        if not parts: return None
+        return np.concatenate([np.zeros(int(LEAD * sr), np.float32)] + parts[:-1] + [np.zeros(int(TAIL * sr), np.float32)]), sr
 
     os.makedirs(out, exist_ok=True)
     mpath = f'{out}/manifest.json'
@@ -298,7 +344,13 @@ def main():
         for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue):
             if (name, sid, speed, None if kokoro else noise) in tried: continue
             tried.add((name, sid, speed, None if kokoro else noise))
-            a = tts_for(name, noise).generate(text.replace('→', ','), sid=sid, speed=speed)
+            if len(text.split()) > 45:
+                r = synth_long(text, name, sid, speed, noise)
+                if r:
+                    chosen, sr = r
+                    break
+                continue
+            a = tts_for(name, noise).generate(speak(text, lang), sid=sid, speed=speed)
             if not len(a.samples): continue
             sr = a.sample_rate
             # se verifica el audio final, con su silencio: sin él, Whisper se equivoca más en palabras sueltas
@@ -308,7 +360,7 @@ def main():
                 break
             if rescue and lang in CARRIER and len(text.split()) <= 4:
                 # misma voz y velocidad dentro de la frase portadora: debe sonar exactamente «Eu digo <texto>»
-                c = tts_for(name, noise).generate(f'{CARRIER[lang]} {text.rstrip(".?!")}.', sid=sid, speed=speed)
+                c = tts_for(name, noise).generate(speak(f'{CARRIER[lang]} {text.rstrip(".?!")}.', lang), sid=sid, speed=speed)
                 if len(c.samples):
                     cpcm = np.concatenate([np.zeros(int(LEAD * sr), np.float32), np.array(c.samples, np.float32), np.zeros(int(TAIL * sr), np.float32)])
                     want = letters(f'{CARRIER[lang]} {text}', lang)
