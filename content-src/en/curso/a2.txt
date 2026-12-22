@@ -10,6 +10,7 @@ toy = juguete #s
   id: en-a2-0003
 neighbor = vecino, vecina #s
   id: en-a2-0004
+  uk: neighbour
 village = pueblo #s
   id: en-a2-0005
 farm = finca, granja #s
@@ -27,7 +28,7 @@ exam = examen #s
   id: en-a2-0010
 pass = aprobar, pasar #v
   id: en-a2-0011
-fail = reprobar, fallar #v
+fail = perder (un examen), reprobar; fallar #v
   id: en-a2-0012
 college = universidad (en EE. UU.) #s
   id: en-a2-0013
@@ -49,6 +50,8 @@ fall in love = enamorarse #v
   id: en-a2-0018
 quit = dejar, renunciar a #v
   id: en-a2-0019
+  ff: sí
+  n: Cuidado: quit no es «quitar». Quitar es remove o take off; quit es dejar un trabajo o un hábito.
 retire = jubilarse #v
   id: en-a2-0020
 die = morir #v
@@ -60,7 +63,7 @@ become = llegar a ser, volverse #v
 career = carrera profesional, trayectoria #s
   id: en-a2-0023
   ff: sí
-  n: Career no es la carrera universitaria (eso es degree o major): es la vida profesional.
+  n: Cuidado: career no es «carrera» universitaria (eso es degree o major). Es la vida profesional.
 boss = jefe, jefa #s
   id: en-a2-0024
 coworker = compañero de trabajo #s
@@ -69,10 +72,11 @@ hire = contratar #v
   id: en-a2-0026
 earn = ganar (dinero) #v
   id: en-a2-0027
+  n: Ganar plata trabajando es earn; ganar un partido o un premio es win.
 apply = solicitar, postularse #v
   id: en-a2-0028
   pat: + for
-  n: Apply for a job es «postularse a un trabajo»; no significa «aplicar» un método.
+  n: Apply for a job es «postularse a un trabajo» (en buen español no se «aplica a» un trabajo). Apply también es «aplicar»: apply a rule.
 customer = cliente #s
   id: en-a2-0029
 
@@ -85,8 +89,9 @@ recently = hace poco, recientemente #adv
   id: en-a2-0032
 nowadays = hoy en día #adv
   id: en-a2-0033
-anymore = ya no, más #adv
+anymore = ya no (con el verbo en negativo) #adv
   id: en-a2-0034
+  n: Va al final y con negación: I don't live there anymore.
 age = edad #s
   id: en-a2-0035
 century = siglo #s
@@ -123,9 +128,9 @@ present = regalo #s
   n: Como verbo («presentar») se dice /prɪˈzɛnt/.
 fair = justo, equitativo #adj
   id: en-a2-0618
-christmas = Navidad #s
+Christmas = Navidad #s
   id: en-a2-0619
-  n: Se escribe con mayúscula: «Christmas».
+  n: Siempre con mayúscula. La t no se pronuncia: suena «krísmas».
 
 == en-a2-experiencias | A2 | Experiencias | Cuenta lo que has hecho y lo que nunca has hecho.
 
@@ -134,7 +139,7 @@ ever = alguna vez #adv
   id: en-a2-0037
 already = ya #adv
   id: en-a2-0038
-yet = todavía, aún #adv
+yet = todavía (no); ya (en preguntas) #adv
   id: en-a2-0039
   n: Yet va al final: I haven't finished yet. Ya (en una pregunta) también es yet.
 twice = dos veces #adv
@@ -211,7 +216,7 @@ glad = contento, feliz #adj
 embarrassed = avergonzado #adj
   id: en-a2-0070
   ff: sí
-  n: Embarrassed no es «embarazada». Embarazada es pregnant.
+  n: Cuidado: embarrassed no es «embarazada». Embarazada es pregnant.
 angry = enojado, bravo #adj
   id: en-a2-0071
 upset = molesto, disgustado #adj
@@ -241,13 +246,14 @@ enter = entrar en #v
 == en-a2-planes | A2 | Planes y fines de semana | Habla de tus planes, de lo que podría pasar y de tu fin de semana.
 
 -- en-a2-planes-l1 | Mis planes
-hope = esperar, tener esperanza #v
+hope = esperar (desear que pase) #v
   id: en-a2-0074
+  n: Tres verbos para «esperar»: wait (esperar un bus), hope (desear) y expect (creer que algo va a pasar).
 probably = probablemente #adv
   id: en-a2-0075
 perhaps = quizás, tal vez #adv
   id: en-a2-0076
-definitely = definitivamente, sin duda #adv
+definitely = sin duda, claro que sí #adv
   id: en-a2-0077
 promise = prometer #v
   id: en-a2-0078
@@ -280,6 +286,7 @@ schedule = horario, agenda #s
   n: En EE. UU. se dice «skédyul».
 match = partido (de fútbol, tenis) #s
   id: en-a2-0089
+  n: En EE. UU. casi todo partido es a game (a soccer game); match se usa sobre todo en tenis y boxeo.
 deadline = fecha límite #s
   id: en-a2-0090
 ready = listo #adj
@@ -288,6 +295,7 @@ pack = empacar #v
   id: en-a2-0092
 borrow = pedir prestado #v
   id: en-a2-0093
+  n: El que recibe usa borrow (Can I borrow your pen?); el que da usa lend (Can you lend me your pen?).
 lend = prestar #v
   id: en-a2-0094
 rent = alquilar, arrendar #v
@@ -313,6 +321,8 @@ luggage = equipaje #s
   inc: sí
 journey = viaje (largo) #s
   id: en-a2-0103
+  ff: sí
+  n: Cuidado: journey no es «jornada». La jornada de trabajo es workday.
 route = ruta #s
   id: en-a2-0104
 driver = conductor #s
@@ -349,13 +359,14 @@ meeting = reunión #s
   id: en-a2-0117
 report = informe #s
   id: en-a2-0118
+  n: Como verbo, report es «informar, reportar».
 task = tarea (de trabajo) #s
   id: en-a2-0119
 printer = impresora #s
   id: en-a2-0120
 file = archivo #s
   id: en-a2-0121
-copy = copiar, copia #v
+copy = copiar; copia #v
   id: en-a2-0122
 sign = firmar #v
   id: en-a2-0123
@@ -371,7 +382,7 @@ law = ley #s
   id: en-a2-0127
 allowed = permitido #adj
   id: en-a2-0128
-  pat: + to
+  pat: + to + inf.
 fix = arreglar, reparar #v
   id: en-a2-0129
 fill out = llenar (un formulario) #v
@@ -390,6 +401,7 @@ note = apunte, nota #s
   id: en-a2-0135
 essay = ensayo, redacción #s
   id: en-a2-0136
+  ipa: ˈɛseɪ
 test = prueba, examen corto #s
   id: en-a2-0137
 research = investigación #s
@@ -408,6 +420,8 @@ part-time = de medio tiempo #adj
 resume = hoja de vida #s
   id: en-a2-0143
   ipa: ˈrɛzəˌmeɪ
+  ff: sí
+  n: Cuidado: resume no es «resumen». Resumen se dice summary. Como sustantivo suena «résumei» y también se escribe résumé.
 shift = turno #s
   id: en-a2-0144
 overtime = horas extras #s
@@ -415,6 +429,7 @@ overtime = horas extras #s
   inc: sí
 fire = despedir #v
   id: en-a2-0146
+  n: Como sustantivo, fire es «fuego» o «incendio».
 unemployed = desempleado #adj
   id: en-a2-0147
 
@@ -424,10 +439,14 @@ level = nivel #s
 staff = personal, empleados #s
   id: en-a2-0531
   inc: sí
-mark = nota, marca #s
+mark = marca, señal #s
   id: en-a2-0532
+  ff: sí
+  n: Cuidado: mark no es la «marca» de un producto: esa es brand. En inglés británico mark también es la nota de un examen; en EE. UU. se dice grade.
 success = éxito #s
   id: en-a2-0533
+  ff: sí
+  n: Cuidado: success no es «suceso». Un suceso es an event. El verbo es succeed.
 failure = fracaso #s
   id: en-a2-0534
 request = petición, solicitud #s
@@ -438,16 +457,21 @@ list = lista #s
 -- en-a2-trabajo-l9 | Adjetivos de todos los días
 able = capaz #adj
   id: en-a2-0537
+  pat: + to + inf.
+  n: Be able to es «poder»: I was able to finish.
 own = propio #adj
   id: en-a2-0538
-due = debido, pendiente #adj
+due = que vence, para (una fecha) #adj
   id: en-a2-0539
+  n: The homework is due on Monday: la tarea es para el lunes. Due to es «debido a».
 entire = entero #adj
   id: en-a2-0540
 various = varios, diversos #adj
   id: en-a2-0541
 proper = adecuado, correcto #adj
   id: en-a2-0542
+  ff: sí
+  n: Cuidado: proper no es «propio». Propio se dice own.
 true = verdadero, cierto #adj
   id: en-a2-0543
 clear = claro #adj
@@ -480,13 +504,16 @@ brand = marca #s
   id: en-a2-0157
 discount = descuento #s
   id: en-a2-0158
-offer = oferta, ofrecer #s
+  ipa: ˈdɪskaʊnt
+offer = oferta; ofrecer #s
   id: en-a2-0159
 receipt = recibo, factura de compra #s
   id: en-a2-0160
-  n: La p no se pronuncia: suena «risít».
-worth = que vale la pena #adj
+  n: Cuidado: receipt no es «receta». La receta de cocina es recipe y la médica, prescription. La p no se pronuncia: suena «risít».
+  ff: sí
+worth = que vale (dinero o la pena) #adj
   id: en-a2-0161
+  n: It's worth $20 («vale 20 dólares»); it's worth it («vale la pena»).
 warranty = garantía #s
   id: en-a2-0162
 fake = falso, de imitación #adj
@@ -528,7 +555,7 @@ app = aplicación (del celular) #s
   id: en-a2-0178
 
 -- en-a2-compras-l5 | Verbos frasales con aparatos
-turn on = encender #v
+turn on = prender, encender #v
   id: en-a2-0179
 turn off = apagar #v
   id: en-a2-0180
@@ -544,19 +571,19 @@ pick up = recoger, contestar #v
   id: en-a2-0185
 
 -- en-a2-compras-l8 | Dinero y cantidad
-demand = demanda, exigencia #s
+demand = exigencia; demanda (de un producto) #s
   id: en-a2-0545
-supply = suministro, oferta #s
+supply = suministro; provisiones #s
   id: en-a2-0546
-fund = fondo #s
+fund = fondo (de dinero) #s
   id: en-a2-0547
 option = opción #s
   id: en-a2-0548
 balance = saldo, equilibrio #s
   id: en-a2-0549
-scale = escala #s
+scale = escala; báscula #s
   id: en-a2-0550
-aid = ayuda #s
+aid = ayuda (humanitaria, económica) #s
   id: en-a2-0551
   inc: sí
 couple = pareja; un par #s
@@ -566,8 +593,7 @@ couple = pareja; un par #s
 clothes = ropa #s
   id: en-a2-0599
   ipa: kloʊz
-  inc: sí
-  n: Siempre va en plural: «clothes». Una prenda es «a piece of clothing».
+  n: Siempre va en plural y con verbo en plural: these clothes are new. Una prenda es «a piece of clothing». La th casi no suena: «clóuz».
 business = negocio, empresa #s
   id: en-a2-0600
 power = poder, energía, fuerza #s
@@ -597,11 +623,15 @@ blanket = cobija, manta #s
   id: en-a2-0189
 soap = jabón #s
   id: en-a2-0190
-bill = cuenta, factura #s
+  ff: sí
+  inc: sí
+  n: Cuidado: soap no es «sopa». La sopa es soup.
+bill = factura, cuenta (del hotel, de la luz) #s
   id: en-a2-0191
+  n: En un restaurante de EE. UU. la cuenta es the check. Bill también es «billete»: a ten-dollar bill.
 noisy = ruidoso #adj
   id: en-a2-0192
-heater = calefacción, calentador #s
+heater = calentador, calefactor #s
   id: en-a2-0193
 
 -- en-a2-viajes-l2 | Pedir con cortesía
@@ -616,6 +646,7 @@ unfortunately = desafortunadamente #adv
   id: en-a2-0197
 pardon = perdón, ¿cómo dijo? #interj
   id: en-a2-0198
+  n: Pardon? o Pardon me? es cortés; también se dice Sorry? o Excuse me?
 hold on = esperar un momento #v
   id: en-a2-0199
 
@@ -669,7 +700,7 @@ entrance = entrada #s
 exit = salida #s
   id: en-a2-0220
   ff: sí
-  n: Exit no es «éxito» (eso es success). Es la salida de un lugar.
+  n: Cuidado: exit no es «éxito». El éxito es success. Exit es la salida de un lugar.
 
 -- en-a2-viajes-l8 | Adverbios en -ly
 quickly = rápidamente #adv
@@ -700,9 +731,10 @@ track = pista, vía #s
   id: en-a2-0564
 ship = barco #s
   id: en-a2-0565
-safety = seguridad #s
+safety = seguridad (estar a salvo de accidentes) #s
   id: en-a2-0566
   inc: sí
+  n: Safety es no correr peligro (safety first); security es protección contra robos o ataques.
 peace = paz #s
   id: en-a2-0567
   inc: sí
@@ -710,9 +742,10 @@ beauty = belleza #s
   id: en-a2-0568
   inc: sí
 
--- en-a2-viajes-l10 | Vacaciones y pasos
-holiday = día festivo, vacaciones #s
+-- en-a2-viajes-l10 | Festivos y pasos
+holiday = día festivo #s
   id: en-a2-0607
+  n: En EE. UU. holiday es un festivo (Christmas, Thanksgiving); las vacaciones son vacation. En inglés británico holiday también es «vacaciones».
 step = paso #s
   id: en-a2-0608
 sound = sonido; sonar #s
@@ -735,14 +768,14 @@ flu = gripa, influenza #s
   id: en-a2-0221
 throat = garganta #s
   id: en-a2-0222
-  n: Se escribe con ou pero suena «zróut». Sore throat es «dolor de garganta».
+  n: Se escribe con oa y suena «zróut», con la th de think (la lengua entre los dientes). Sore throat es «dolor de garganta».
 sneeze = estornudar #v
   id: en-a2-0223
 dizzy = mareado #adj
   id: en-a2-0224
-burn = quemadura, quemar #v
+burn = quemar; quemadura #v
   id: en-a2-0225
-cut = cortada, cortar #v
+cut = cortar; cortada #v
   id: en-a2-0226
 toothache = dolor de muela #s
   id: en-a2-0227
@@ -757,9 +790,12 @@ syrup = jarabe #s
   id: en-a2-0230
 injury = lesión, herida #s
   id: en-a2-0231
+  ff: sí
+  n: Cuidado: injury no es «injuria». Una injuria es an insult. Injury es un daño en el cuerpo.
 blood = sangre #s
   id: en-a2-0232
   n: Se escribe con oo pero suena «blad».
+  inc: sí
 bone = hueso #s
   id: en-a2-0233
 
@@ -782,7 +818,7 @@ goal = gol, meta #s
   id: en-a2-0241
 
 -- en-a2-salud-l4 | Hábitos saludables
-snack = merienda, algo para picar #s
+snack = algo de picar, pasabocas, merienda #s
   id: en-a2-0242
 junk food = comida chatarra #s
   id: en-a2-0243
@@ -849,6 +885,7 @@ backup = copia de seguridad #s
   id: en-a2-0268
 reset = restablecer #v
   id: en-a2-0269
+  formas: reset reset
 
 -- en-a2-tecnologia-l3 | Verbos con to o con -ing
 give up = rendirse, dejar de #v
@@ -869,6 +906,9 @@ agree = estar de acuerdo, aceptar #v
   pat: + to + inf.
 pretend = fingir #v
   id: en-a2-0275
+  pat: + to + inf.
+  ff: sí
+  n: Cuidado: pretend no es «pretender». Pretender (querer, intentar) es intend to o try to.
 expect = esperar (que algo pase) #v
   id: en-a2-0276
   pat: + to + inf.
@@ -882,7 +922,7 @@ button = botón #s
   id: en-a2-0279
 remote control = control remoto #s
   id: en-a2-0280
-switch = interruptor, cambiar #s
+switch = interruptor; cambiar #s
   id: en-a2-0281
 turn up = subir (el volumen) #v
   id: en-a2-0282
@@ -896,6 +936,7 @@ press = presionar #v
   id: en-a2-0285
 type = escribir (en el teclado) #v
   id: en-a2-0286
+  n: Como sustantivo, type es «tipo, clase».
 tap = tocar ligeramente, dar un toque #v
   id: en-a2-0287
 drag = arrastrar #v
@@ -928,6 +969,7 @@ furnished = amoblado #adj
   id: en-a2-0292
 neighborhood = barrio, vecindario #s
   id: en-a2-0293
+  uk: neighbourhood
 roommate = compañero de apartamento #s
   id: en-a2-0294
 move in = mudarse a (un lugar) #v
@@ -936,8 +978,9 @@ move out = mudarse de (un lugar) #v
   id: en-a2-0296
 safe = seguro #adj
   id: en-a2-0297
-downtown = centro de la ciudad #s
+downtown = el centro (de la ciudad); en el centro #s
   id: en-a2-0298
+  n: Se usa sin to ni the: I work downtown, let's go downtown.
 
 -- en-a2-ciudad-l2 | En la casa nueva
 furniture = muebles #s
@@ -950,7 +993,7 @@ curtain = cortina #s
 carpet = alfombra #s
   id: en-a2-0302
   ff: sí
-  n: Carpet no es «carpeta». La carpeta es folder.
+  n: Cuidado: carpet no es «carpeta». La carpeta es folder.
 sink = lavamanos, lavaplatos #s
   id: en-a2-0303
 oven = horno #s
@@ -973,7 +1016,7 @@ traffic jam = trancón #s
   id: en-a2-0310
 parking lot = parqueadero #s
   id: en-a2-0311
-bus stop = parada de bus #s
+bus stop = paradero, parada de bus #s
   id: en-a2-0312
 fountain = fuente #s
   id: en-a2-0313
@@ -1001,7 +1044,7 @@ pair = par #s
   id: en-a2-0323
 
 -- en-a2-ciudad-l5 | Hacerse a un barrio nuevo
-shop = tienda, comprar (ir de compras) #s
+shop = tienda; ir de compras #s
   id: en-a2-0324
 settle in = acomodarse, instalarse #v
   id: en-a2-0325
@@ -1012,10 +1055,10 @@ get lost = perderse #v
 introduce = presentar (a alguien) #v
   id: en-a2-0328
   ff: sí
-  n: Introduce no es «introducir». Para meter algo se dice put in o insert.
+  n: Cuidado: introduce a una persona no es «introducir», es «presentar». Para meter algo se dice put in o insert.
 knock = tocar a la puerta #v
   id: en-a2-0329
-  n: La k no se pronuncia: suena «nok».
+  n: La k no se pronuncia: suena «nak».
 greet = saludar #v
   id: en-a2-0330
 guest = invitado, huésped #s
@@ -1052,14 +1095,13 @@ below = debajo, abajo #adv
   id: en-a2-0623
 spot = lugar, mancha #s
   id: en-a2-0624
-earth = tierra, el planeta #s
+earth = la Tierra (el planeta); tierra #s
   id: en-a2-0625
   inc: sí
 guy = tipo, chico #s
   id: en-a2-0626
 lady = señora, dama #s
   id: en-a2-0627
-  pl: ladies
 
 == en-a2-fiestas | A2 | Fiestas e invitaciones | Invita, acepta, rechaza y disfruta una fiesta.
 
@@ -1070,6 +1112,8 @@ come over = venir a casa de alguien #v
   id: en-a2-0333
 balloon = globo #s
   id: en-a2-0334
+  ff: sí
+  n: Cuidado: balloon no es «balón». El balón es ball.
 candle = vela #s
   id: en-a2-0335
 wrap = envolver #v
@@ -1088,7 +1132,7 @@ would love to = me encantaría #expr
   id: en-a2-0340
 I'm afraid = lo siento, me temo que #expr
   id: en-a2-0341
-another time = otra vez, en otra ocasión #expr
+another time = en otra ocasión, otro día #expr
   id: en-a2-0342
 have plans = tener planes #expr
   id: en-a2-0343
@@ -1096,16 +1140,18 @@ count on = contar con #v
   id: en-a2-0344
 pity = lástima #s
   id: en-a2-0345
+  n: What a pity! En EE. UU. es más común That's too bad.
 
 -- en-a2-fiestas-l3 | Comida y bebida
-chips = papas fritas (de bolsa) #s
+chips = papas fritas (de paquete) #s
   id: en-a2-0346
+  n: Las papas a la francesa son fries (French fries).
 popcorn = crispetas, palomitas #s
   id: en-a2-0347
   inc: sí
 dessert = postre #s
   id: en-a2-0348
-  n: Dessert (postre, dos s) no es desert (desierto): suenan casi igual.
+  n: Dessert (postre, dos s) se acentúa al final: «disért». Desert (desierto, una s) se acentúa al principio: «désert».
 beer = cerveza #s
   id: en-a2-0349
 wine = vino #s
@@ -1130,7 +1176,7 @@ clap = aplaudir #v
   id: en-a2-0358
 joke = chiste #s
   id: en-a2-0359
-hug = abrazar, abrazo #v
+hug = abrazar; abrazo #v
   id: en-a2-0360
 
 -- en-a2-fiestas-l5 | Después de la fiesta
@@ -1150,6 +1196,7 @@ throw away = botar a la basura #v
   id: en-a2-0367
 tidy = ordenado #adj
   id: en-a2-0368
+  n: En EE. UU. también se dice neat.
 
 == en-a2-series | A2 | Series, películas y música | Cuenta una película, da tu opinión y habla de música.
 
@@ -1176,6 +1223,8 @@ scary = que da miedo #adj
   id: en-a2-0376
 exciting = emocionante #adj
   id: en-a2-0377
+  ff: sí
+  n: Cuidado: exciting no es «excitante». Es «emocionante». Excited es «emocionado».
 bored = aburrido (que se aburre) #adj
   id: en-a2-0378
 interested = interesado #adj
@@ -1218,16 +1267,17 @@ rescue = rescatar #v
   id: en-a2-0395
 fight = pelear, luchar #v
   id: en-a2-0396
-trap = atrapar, trampa #v
+trap = atrapar; trampa #v
   id: en-a2-0397
 
 -- en-a2-series-l5 | Dar tu opinión
-waste = desperdicio, perder (tiempo) #s
+waste = desperdicio, pérdida (de tiempo); desperdiciar #s
   id: en-a2-0398
 hilarious = muy gracioso #adj
   id: en-a2-0399
-brilliant = genial, brillante #adj
+brilliant = brillante, muy inteligente #adj
   id: en-a2-0400
+  n: En EE. UU. se dice de alguien o algo muy inteligente; «¡genial!» es great o awesome.
 dull = aburrido, sin gracia #adj
   id: en-a2-0401
 rate = calificar #v
@@ -1250,8 +1300,10 @@ huge = enorme #adj
   id: en-a2-0588
 deep = profundo #adj
   id: en-a2-0589
-rare = poco común, raro #adj
+rare = poco común, escaso #adj
   id: en-a2-0590
+  ff: sí
+  n: Cuidado: rare no es «raro» (extraño). Raro se dice weird o strange. También es «poco cocida» (la carne).
 
 == en-a2-naturaleza | A2 | Naturaleza y animales | Habla de animales, paisajes y de lo que pasa si...
 
@@ -1275,7 +1327,7 @@ spider = araña #s
   id: en-a2-0411
 
 -- en-a2-naturaleza-l2 | Animales salvajes
-monkey = mono #s
+monkey = mico, mono #s
   id: en-a2-0412
 bear = oso #s
   id: en-a2-0413
@@ -1312,7 +1364,7 @@ rock = roca #s
   id: en-a2-0427
 
 -- en-a2-naturaleza-l4 | Fenómenos y peligros
-earthquake = terremoto #s
+earthquake = terremoto, temblor #s
   id: en-a2-0428
 flood = inundación #s
   id: en-a2-0429
@@ -1338,7 +1390,7 @@ melt = derretirse #v
   id: en-a2-0436
 boil = hervir #v
   id: en-a2-0437
-heat = calentar, calor #v
+heat = calentar; calor #v
   id: en-a2-0438
 float = flotar #v
   id: en-a2-0439
@@ -1356,12 +1408,16 @@ pot = olla #s
   id: en-a2-0443
 pan = sartén #s
   id: en-a2-0444
+  ff: sí
+  n: Cuidado: pan no es «pan». El pan es bread. Pan es una sartén.
 oven mitt = guante de cocina #s
   id: en-a2-0445
 cutting board = tabla de picar #s
   id: en-a2-0446
-recipe = receta #s
+recipe = receta (de cocina) #s
   id: en-a2-0447
+  ff: sí
+  n: Cuidado: recipe no es «recibo». El recibo es receipt; la receta médica es prescription. Suena «résipi», tres sílabas.
 ingredient = ingrediente #s
   id: en-a2-0448
   ipa: ɪnˈɡridiənt
@@ -1397,7 +1453,7 @@ oil = aceite #s
 salt = sal #s
   id: en-a2-0459
   inc: sí
-pepper = pimienta, pimiento #s
+pepper = pimienta; pimentón #s
   id: en-a2-0460
 garlic = ajo #s
   id: en-a2-0461
@@ -1418,6 +1474,7 @@ pound = libra (medida de peso) #s
   id: en-a2-0467
 liter = litro #s
   id: en-a2-0468
+  uk: litre
 gram = gramo #s
   id: en-a2-0469
 
@@ -1470,21 +1527,25 @@ voicemail = buzón de voz #s
   ipa: ˈvɔɪsˌmeɪl
 leave a message = dejar un mensaje #expr
   id: en-a2-0489
-wrong number = número equivocado #expr
+wrong number = número equivocado #s
   id: en-a2-0490
 break up = cortarse (la llamada o la señal) #v
   id: en-a2-0491
+  n: You're breaking up: «se te corta la voz». Break up también es terminar una relación: They broke up.
 
 -- en-a2-comunicar-l3 | Pedir y ofrecer ayuda
 would you mind = ¿le importaría…? #expr
   id: en-a2-0492
+  pat: + -ing
+  n: Would you mind opening the window? Para decir que sí se puede: Not at all.
 shall I = ¿quiere que yo…? #expr
   id: en-a2-0493
+  n: Shall I…? suena formal; en EE. UU. es más común Should I…? o Do you want me to…?
 lend a hand = echar una mano #expr
   id: en-a2-0494
 favor = favor #s
   id: en-a2-0495
-  n: En EE. UU. se escribe favor (en el Reino Unido, favour).
+  uk: favour
 no problem = no hay problema #expr
   id: en-a2-0496
 my pleasure = con gusto, es un placer #expr
@@ -1505,11 +1566,11 @@ dash = guion #s
   id: en-a2-0503
 slowly = despacio #adv
   id: en-a2-0504
-capital letter = letra mayúscula #expr
+capital letter = letra mayúscula #s
   id: en-a2-0505
 
 -- en-a2-comunicar-l5 | Mensajes cortos
-hi there = hola a todos #expr
+hi there = hola (saludo informal) #expr
   id: en-a2-0506
 thanks a lot = muchas gracias #expr
   id: en-a2-0507
@@ -1517,9 +1578,9 @@ see you soon = nos vemos pronto #expr
   id: en-a2-0508
 on my way = en camino #expr
   id: en-a2-0509
-running late = llegando tarde #expr
+running late = ir tarde, estar retrasado #expr
   id: en-a2-0510
-just now = ahora mismo, hace un momento #expr
+just now = hace un momento; ahora mismo #expr
   id: en-a2-0511
 by the way = por cierto #expr
   id: en-a2-0512
@@ -1529,8 +1590,9 @@ talk later = hablamos luego #expr
 -- en-a2-comunicar-l8 | Matices al hablar
 even = incluso, hasta #adv
   id: en-a2-0591
-still = todavía, aún #adv
+still = todavía, aún (sigue pasando) #adv
   id: en-a2-0592
+  n: Still va antes del verbo y en afirmativas: I still live here. «Todavía no» es not… yet.
 such = tal, tan #det
   id: en-a2-0593
 almost = casi #adv
