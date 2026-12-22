@@ -1,5 +1,5 @@
 # Muestras de voces de francés para elegirlas a oído: las mismas 10 frases con Kyutai Pocket TTS (voces CML-TTS),
-# Piper (gilles, siwis, mls_1840), Kokoro ff_siwis y, si se puede en CPU, NVIDIA Magpie. No toca main: deja los MP3
+# Piper (gilles, siwis, mls), Kokoro ff_siwis y, si se puede en CPU, NVIDIA Magpie. No toca main: deja los MP3
 # como artifact y en la rama audio-out/muestras-fr (Vercel no despliega audio-out/*).
 name: Muestras de voces de francés
 
@@ -77,7 +77,7 @@ jobs:
           print('\n'.join(fs))
           os.makedirs('models', exist_ok=True)
           for f in fs:
-              if 'mls_1840' in f:
+              if '/mls/' in f:
                   shutil.copy(hf_hub_download('rhasspy/piper-voices', f), 'models/' + f.split('/')[-1])
                   if f.endswith('.md'): print(open('models/' + f.split('/')[-1]).read())
           PY
@@ -106,7 +106,14 @@ jobs:
           # torch.jit.script ya no existe en las torch más nuevas y NeMo lo usa al importar
           pip install -q "torch==2.9.1" "torchaudio==2.9.1" --index-url https://download.pytorch.org/whl/cpu
           echo "torch==2.9.1" > c.txt; echo "torchaudio==2.9.1" >> c.txt
-          pip install -q "nemo_toolkit[tts]" soundfile -c c.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q "nemo_toolkit[tts]" peft soundfile -c c.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Completar módulos que falten al importar
+        run: |
+          for i in 1 2 3 4 5 6; do
+            m=$(python3 -c "from nemo.collections.tts.models import MagpieTTSModel" 2>&1 | grep -oP "No module named '\K[^'.]+" | head -1)
+            [ -z "$m" ] && break
+            echo "Falta $m"; pip install -q "$m" -c c.txt
+          done
       - name: Generar (máximo 25 minutos)
         timeout-minutes: 25
         run: python3 -I scripts/audio/muestras_fr.py magpie salida

@@ -30,7 +30,7 @@ def to_mp3(samples, sr, path):
     a = np.asarray(samples, dtype='float32').reshape(-1)
     with tempfile.NamedTemporaryFile(suffix='.wav') as t:
         sf.write(t.name, a, sr)
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', t.name, '-ac', '1', '-codec:a', 'libmp3lame',
+        subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', t.name, '-ac', '1', '-codec:a', 'libmp3lame',
                         '-b:a', '64k', path], check=True)
 
 
@@ -93,10 +93,28 @@ def pocket(out):
     hombre, mujer = refs[0], refs[-1]
     print('Elegidas:', mujer[1], '(mujer)', hombre[1], '(hombre)')
     model = TTSModel.load_model(language='french_24l')
-    if not getattr(model, 'has_voice_cloning', True):
-        sys.exit('Sin acceso a los pesos con clonación de voz (kyutai/pocket-tts es de acceso restringido): '
-                 'hace falta HF_TOKEN de una cuenta que haya aceptado las condiciones')
     voces = []
+    if not getattr(model, 'has_voice_cloning', True):
+        # kyutai/pocket-tts (pesos con clonación) es de acceso restringido: sin HF_TOKEN solo hay voces precalculadas.
+        print('SIN CLONACIÓN DE VOZ: no se pueden usar las voces CML-TTS; se usan voces precalculadas con licencia CC0')
+        try:
+            from huggingface_hub import list_repo_files as lrf
+            print([f for f in lrf('kyutai/pocket-tts-without-voice-cloning') if 'french' in f])
+        except Exception as e: print(e)
+        for nombre, desc in (('estelle', 'mujer francesa; kyutai/tts-voices/unmute-prod-website/developpeuse-3.wav, grabación propia de Kyutai, CC0'),
+                             ('marius', 'hombre; kyutai/tts-voices/voice-donations/Selfie.wav, CC0 (donante probablemente anglófono)'),
+                             ('javert', 'hombre; kyutai/tts-voices/voice-donations/Butter.wav, CC0 (donante probablemente anglófono)')):
+            try:
+                st = model.get_state_for_audio_prompt(nombre)
+            except Exception as e:
+                print('No se pudo cargar', nombre, e); continue
+            voz = f'pocket_{nombre}'
+            seg = generar(out, voz, lambda t: model.generate_audio(st, t).numpy(), model.sample_rate)
+            voces.append(dict(voz=voz, motor='Kyutai Pocket TTS french_24l (voz precalculada, sin clonación)',
+                              referencia=desc, f0=0, segundos=seg, licencia='pesos CC BY 4.0 (Kyutai); voz CC0'))
+        if not voces: sys.exit('Pocket TTS: ninguna voz disponible')
+        guardar_info(out, 'pocket', voces)
+        return
     for etiqueta, (f0, f, p) in (('mujer', mujer), ('hombre', hombre)):
         st = model.get_state_for_audio_prompt(p)
         voz = f'pocket_{etiqueta}'
@@ -136,13 +154,13 @@ def sherpa(out, models):
 def piper(out, models):
     from piper import PiperVoice
     import numpy as np
-    v = PiperVoice.load(glob.glob(f'{models}/*mls_1840*.onnx')[0])
+    v = PiperVoice.load(glob.glob(f'{models}/*mls*.onnx')[0])
     sr = v.config.sample_rate
 
     def fn(t):
         return np.concatenate([c.audio_float_array for c in v.synthesize(t)])
-    seg = generar(out, 'piper_mls_1840_low', fn, sr)
-    guardar_info(out, 'piper', [dict(voz='piper_mls_1840_low', motor='Piper fr_FR-mls_1840-low (piper-tts)', segundos=seg,
+    seg = generar(out, 'piper_mls_medium', fn, sr)
+    guardar_info(out, 'piper', [dict(voz='piper_mls_medium', motor='Piper fr_FR-mls-medium, hablante 0 (piper-tts; mls_1840 ya no está en rhasspy/piper-voices)', segundos=seg,
                                      licencia='CC BY 4.0: atribución (Multilingual LibriSpeech)')])
 
 
@@ -180,8 +198,11 @@ def leeme(carpeta, whisper=None):
             encoder=f'{whisper}/small-encoder.int8.onnx', decoder=f'{whisper}/small-decoder.int8.onnx',
             tokens=f'{whisper}/small-tokens.txt', language='fr', task='transcribe', num_threads=4)
         for mp3 in sorted(glob.glob(f'{carpeta}/*.mp3')):
-            pcm = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'],
-                                 capture_output=True, check=True).stdout
+            r = subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-ar', '16000',
+                                '-acodec', 'pcm_f32le', '-f', 'f32le', 'pipe:1'], capture_output=True)
+            if r.returncode:
+                print(mp3, r.returncode, r.stderr.decode()[-500:]); trans[os.path.basename(mp3)] = '(no se pudo decodificar)'; continue
+            pcm = r.stdout
             s = rec.create_stream(); s.accept_waveform(16000, np.frombuffer(pcm, dtype='float32'))
             rec.decode_stream(s); trans[os.path.basename(mp3)] = s.result.text.strip()
     L = ['MUESTRAS DE VOCES DE FRANCÉS PARA HANKO', '',
@@ -190,7 +211,7 @@ def leeme(carpeta, whisper=None):
     for v in voces:
         L.append(f"- {v['voz']}: {v['motor']}")
         L.append(f"    Licencia: {v['licencia']}")
-        if v.get('referencia'): L.append(f"    Voz de referencia: {v['referencia']} (tono medio ~{v['f0']} Hz)")
+        if v.get('referencia'): L.append(f"    Voz de referencia: {v['referencia']}" + (f" (tono medio ~{v['f0']} Hz)" if v.get('f0') else ''))
         L.append(f"    Tiempo de generación de las 10 frases en el runner (CPU): {v['segundos']} s")
     L += ['', 'FRASES', '']
     L += [f'{i:02d}. {f}' for i, f in enumerate(FRASES, 1)]
