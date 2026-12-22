@@ -323,9 +323,28 @@ def main():
                 Magpie.model = MagpieTTSModel.from_pretrained('nvidia/magpie_tts_multilingual_357m', map_location='cpu').eval()
             m = Magpie.model
             sr = getattr(m, 'sample_rate', None) or getattr(getattr(m, 'cfg', None), 'sample_rate', 22050)
-            with torch.no_grad():
-                a, n = m.do_tts(text, language=lang, apply_TN=False, speaker_index=sid)
-            x = a[0, :int(n[0])].float().cpu().numpy()
+            import time
+            t0 = time.time()
+            import signal
+
+            def stop(*_): raise TimeoutError
+            signal.signal(signal.SIGALRM, stop)
+            signal.alarm(int(60 + len(text)))  # como mucho un minuto más un segundo por carácter
+            try:
+                with torch.no_grad():
+                    a, n = m.do_tts(text, language=lang, apply_TN=False, speaker_index=sid)
+                x = a[0, :int(n[0])].float().cpu().numpy()
+            except TimeoutError:
+                print(f'magpie: se pasó del tiempo con «{text[:40]}»', flush=True)
+                x = np.zeros(0, np.float32)
+            finally:
+                signal.alarm(0)
+            # a veces el modelo no detecta el final y sigue generando: un audio mucho más largo que su texto se descarta
+            # (unos 15 caracteres por segundo al hablar; se deja el triple de margen y 4 s mínimo)
+            if len(x) / sr > max(4.0, 3 * len(text) / 15):
+                print(f'magpie: audio demasiado largo ({len(x) / sr:.0f} s) para «{text[:40]}»', flush=True)
+                x = np.zeros(0, np.float32)
+            print(f'magpie: {time.time() - t0:.0f} s «{text[:40]}»', flush=True)
             if abs(speed - 1.0) > 1e-3 and len(x):
                 with tempfile.TemporaryDirectory() as tmp:
                     sf.write(f'{tmp}/i.wav', x, sr)
@@ -409,6 +428,8 @@ def main():
         tried = set()
         for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue, lang):
             fixed_noise = kokoro or name.startswith(('kokoro:', 'magpie:'))
+            # Magpie es lento en CPU (unos 20 s por frase): al rescatar, solo dos velocidades
+            if name.startswith('magpie:') and speed not in (BASE_SPEED, 1.0): continue
             if (name, sid, speed, None if fixed_noise else noise) in tried: continue
             tried.add((name, sid, speed, None if fixed_noise else noise))
             if len(text.split()) > 45:
