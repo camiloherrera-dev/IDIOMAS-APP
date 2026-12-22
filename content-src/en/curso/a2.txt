@@ -62,6 +62,7 @@ become = llegar a ser, volverse #v
 -- en-a2-historia-l4 | Primeros trabajos
 career = carrera profesional, trayectoria #s
   id: en-a2-0023
+  ipa: kəˈrɪr
   ff: sí
   n: Cuidado: career no es «carrera» universitaria (eso es degree o major). Es la vida profesional.
 boss = jefe, jefa #s
@@ -117,7 +118,7 @@ choice = elección, opción #s
 effort = esfuerzo #s
   id: en-a2-0521
 
--- en-a2-historia-l9 | Cambios y fechas
+-- en-a2-historia-l9 | Navidad y cambios
 change = cambiar #v
   id: en-a2-0615
 dead = muerto #adj
@@ -131,6 +132,14 @@ fair = justo, equitativo #adj
 Christmas = Navidad #s
   id: en-a2-0619
   n: Siempre con mayúscula. La t no se pronuncia: suena «krísmas».
+end = final, fin; terminar #s
+  id: en-a2-0630
+meal = comida del día (desayuno, almuerzo o cena) #s
+  id: en-a2-0629
+pie = pastel, tarta (con relleno) #s
+  id: en-a2-0638
+  ff: sí
+  n: Cuidado: pie no es «pie» (del cuerpo). El pie se dice foot. Un pie es un pastel horneado, por ejemplo de manzana.
 
 == en-a2-experiencias | A2 | Experiencias | Cuenta lo que has hecho y lo que nunca has hecho.
 
@@ -251,6 +260,7 @@ hope = esperar (desear que pase) #v
   n: Tres verbos para «esperar»: wait (esperar un bus), hope (desear) y expect (creer que algo va a pasar).
 probably = probablemente #adv
   id: en-a2-0075
+  ipa: ˈprɑbəbli
 perhaps = quizás, tal vez #adv
   id: en-a2-0076
 definitely = sin duda, claro que sí #adv
@@ -295,6 +305,7 @@ pack = empacar #v
   id: en-a2-0092
 borrow = pedir prestado #v
   id: en-a2-0093
+  ipa: ˈbɑroʊ
   n: El que recibe usa borrow (Can I borrow your pen?); el que da usa lend (Can you lend me your pen?).
 lend = prestar #v
   id: en-a2-0094
@@ -359,6 +370,7 @@ meeting = reunión #s
   id: en-a2-0117
 report = informe #s
   id: en-a2-0118
+  ipa: rɪˈpɔrt
   n: Como verbo, report es «informar, reportar».
 task = tarea (de trabajo) #s
   id: en-a2-0119
@@ -374,6 +386,7 @@ screen = pantalla #s
   id: en-a2-0124
 password = contraseña #s
   id: en-a2-0125
+  ipa: ˈpæsˌwɜrd
 
 -- en-a2-trabajo-l3 | Reglas y obligaciones
 rule = regla, norma #s
@@ -411,6 +424,7 @@ skill = habilidad #s
   id: en-a2-0139
 improve = mejorar #v
   id: en-a2-0140
+  ipa: ɪmˈpruv
 
 -- en-a2-trabajo-l5 | Buscar empleo
 full-time = de tiempo completo #adj
@@ -537,6 +551,8 @@ comfortable = cómodo #adj
   n: Trampa de pronunciación: suena «cómfterbol», con tres sílabas.
 useful = útil #adj
   id: en-a2-0171
+thick = grueso, espeso #adj
+  id: en-a2-0634
 
 -- en-a2-compras-l4 | Aparatos
 laptop = computador portátil #s
@@ -707,18 +723,26 @@ quickly = rápidamente #adv
   id: en-a2-0553
 especially = especialmente #adv
   id: en-a2-0554
+  ipa: ɪˈspɛʃəli
 completely = completamente #adv
   id: en-a2-0555
 immediately = inmediatamente #adv
   id: en-a2-0556
+  ipa: ɪˈmidiətli
 directly = directamente #adv
   id: en-a2-0557
+  ipa: dəˈrɛktli
 clearly = claramente #adv
   id: en-a2-0558
 currently = actualmente #adv
   id: en-a2-0559
 nearly = casi #adv
   id: en-a2-0560
+actually = en realidad, de hecho #adv
+  id: en-a2-0633
+  ipa: ˈæktʃuəli
+  ff: sí
+  n: Cuidado: actually no es «actualmente». Significa «en realidad»: corrige algo o sorprende. «Actualmente» se dice currently o nowadays.
 
 -- en-a2-viajes-l9 | Velocidad y distancia
 speed = velocidad #s
@@ -804,6 +828,7 @@ gym = gimnasio #s
   id: en-a2-0234
 workout = rutina de ejercicio #s
   id: en-a2-0235
+  ipa: ˈwɜrkˌaʊt
 lift = levantar (pesas) #v
   id: en-a2-0236
 stretch = estirar #v
@@ -833,6 +858,12 @@ weight = peso #s
   id: en-a2-0247
 fit = en forma #adj
   id: en-a2-0248
+food = alimentos, comida #s
+  id: en-a2-0628
+  inc: sí
+exercise = ejercicio; hacer ejercicio #s
+  id: en-a2-0632
+  n: Como sustantivo es incontable: do exercise.
 
 -- en-a2-salud-l5 | Dar consejos
 suggest = sugerir #v
@@ -859,6 +890,7 @@ share = compartir #v
   id: en-a2-0256
 upload = subir (un archivo) #v
   id: en-a2-0257
+  ipa: ˈʌpˌloʊd
 scroll = deslizar la pantalla #v
   id: en-a2-0258
 link = enlace #s
@@ -883,6 +915,7 @@ stuck = atascado, trabado #adj
   id: en-a2-0267
 backup = copia de seguridad #s
   id: en-a2-0268
+  ipa: ˈbækˌʌp
 reset = restablecer #v
   id: en-a2-0269
   formas: reset reset
@@ -906,6 +939,7 @@ agree = estar de acuerdo, aceptar #v
   pat: + to + inf.
 pretend = fingir #v
   id: en-a2-0275
+  ipa: prɪˈtɛnd
   pat: + to + inf.
   ff: sí
   n: Cuidado: pretend no es «pretender». Pretender (querer, intentar) es intend to o try to.
@@ -972,6 +1006,7 @@ neighborhood = barrio, vecindario #s
   uk: neighbourhood
 roommate = compañero de apartamento #s
   id: en-a2-0294
+  ipa: ˈrumˌmeɪt
 move in = mudarse a (un lugar) #v
   id: en-a2-0295
 move out = mudarse de (un lugar) #v
@@ -1012,6 +1047,7 @@ skyscraper = rascacielos #s
   id: en-a2-0308
 sidewalk = andén, acera #s
   id: en-a2-0309
+  ipa: ˈsaɪdˌwɔk
 traffic jam = trancón #s
   id: en-a2-0310
 parking lot = parqueadero #s
@@ -1024,6 +1060,8 @@ playground = parque infantil #s
   id: en-a2-0314
 gas station = estación de gasolina #s
   id: en-a2-0315
+narrow = angosto, estrecho #adj
+  id: en-a2-0635
 
 -- en-a2-ciudad-l4 | Cantidades
 amount = cantidad #s
@@ -1063,6 +1101,10 @@ greet = saludar #v
   id: en-a2-0330
 guest = invitado, huésped #s
   id: en-a2-0331
+stranger = desconocido, extraño (persona) #s
+  id: en-a2-0636
+  ff: sí
+  n: Cuidado: stranger no es «extranjero». Un extranjero es a foreigner. Stranger es alguien a quien no conoces.
 
 -- en-a2-ciudad-l8 | Materiales y formas
 ground = suelo, tierra #s
@@ -1141,6 +1183,10 @@ count on = contar con #v
 pity = lástima #s
   id: en-a2-0345
   n: What a pity! En EE. UU. es más común That's too bad.
+apology = disculpa #s
+  id: en-a2-0639
+  ff: sí
+  n: Cuidado: apology no es «apología» (elogio). Es una disculpa. El verbo es apologize.
 
 -- en-a2-fiestas-l3 | Comida y bebida
 chips = papas fritas (de paquete) #s
@@ -1186,6 +1232,7 @@ clean up = limpiar, recoger #v
   id: en-a2-0362
 leftovers = sobras #s
   id: en-a2-0363
+  ipa: ˈlɛftˌoʊvərz
 thank = agradecer #v
   id: en-a2-0364
 sweep = barrer #v
@@ -1217,6 +1264,10 @@ cast = reparto #s
   id: en-a2-0374
 stream = ver en línea (streaming) #v
   id: en-a2-0375
+news = noticias #s
+  id: en-a2-0631
+  inc: sí
+  n: Es incontable y lleva verbo en singular: The news is good.
 
 -- en-a2-series-l2 | Cómo te hace sentir
 scary = que da miedo #adj
@@ -1422,6 +1473,10 @@ ingredient = ingrediente #s
   id: en-a2-0448
   ipa: ɪnˈɡridiənt
   n: Se pronuncia «ingrídient», con acento en la segunda sílaba.
+grocery = tienda de víveres, mercado #s
+  id: en-a2-0637
+  ff: sí
+  n: Cuidado: grocery no es «grosería» (una grosería es a rude word). Se usa mucho en plural: groceries es «el mercado», la compra de comida. A grocery store es una tienda de víveres.
 
 -- en-a2-cocinar-l2 | Verbos de cocina
 chop = picar, cortar en trozos #v
@@ -1590,6 +1645,7 @@ talk later = hablamos luego #expr
 -- en-a2-comunicar-l8 | Matices al hablar
 even = incluso, hasta #adv
   id: en-a2-0591
+  ipa: ˈivən
 still = todavía, aún (sigue pasando) #adv
   id: en-a2-0592
   n: Still va antes del verbo y en afirmativas: I still live here. «Todavía no» es not… yet.
@@ -1601,6 +1657,7 @@ pretty = bastante; bonito #adv
   id: en-a2-0595
 instead = en cambio, en lugar de eso #adv
   id: en-a2-0596
+  ipa: ɪnˈstɛd
 anyway = de todas formas #adv
   id: en-a2-0597
 simply = simplemente #adv
