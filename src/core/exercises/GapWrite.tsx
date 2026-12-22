@@ -4,7 +4,7 @@ import { cn } from '@/components/ui/cn';
 import { checkText } from '../answer-check';
 import { speak, ttsSupported } from '../audio';
 import { gapWriteSchema, type GapWriteData } from '../schema';
-import type { ExercisePlugin, ExerciseProps } from '../types';
+import type { CheckResult, ExercisePlugin, ExerciseProps, LanguagePack } from '../types';
 import { ExerciseHeading } from './shared';
 
 const GAP = '___';
@@ -28,6 +28,21 @@ function GapText({ text, locale }: { text: string; locale: string }) {
       ))}
     </p>
   );
+}
+
+/** «könnte» → «koennte», como se escribe sin teclado alemán */
+const spelledOut = (w: string) => w.replace(/[äöüÄÖÜ]/g, (c) => `${c.normalize('NFD')[0]}e`);
+
+export function checkGapWrite(data: GapWriteData, answer: unknown, lang: Pick<LanguagePack, 'normalizeAnswer'>): CheckResult {
+  const given = typeof answer === 'string' ? answer : '';
+  // sin tolerancia de erratas: en una prueba la ortografía cuenta (las tildes se perdonan salvo con `strict`)
+  const res = checkText(
+    given,
+    data.strict ? data.answers.flatMap((a) => [a, spelledOut(a)]) : data.answers,
+    { diacritics: data.strict ? 'strict' : 'lenient', typoTolerance: false },
+    lang.normalizeAnswer,
+  );
+  return data.strict ? { ...res, solution: data.answers[0] } : res;
 }
 
 /** escribir la respuesta exacta: hueco, forma de la palabra, transformación, corrección o dictado */
@@ -88,6 +103,7 @@ function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: Exer
       )}
 
       {data.text && <GapText text={data.text} locale={lang.locale} />}
+      {data.tr && <p className="-mt-2 text-ink-3">{data.tr}</p>}
 
       {data.keyword && (
         <p className="flex items-center gap-2 text-sm text-ink-2">
@@ -143,12 +159,5 @@ export const gapWritePlugin: ExercisePlugin<GapWriteData> = {
   label: 'Escribir la respuesta exacta',
   schema: gapWriteSchema,
   Component: GapWrite,
-  // sin tolerancia de erratas: en una prueba la ortografía cuenta (las tildes sí se perdonan)
-  check: (data, answer, { lang }) =>
-    checkText(
-      typeof answer === 'string' ? answer : '',
-      data.answers,
-      { diacritics: 'lenient', typoTolerance: false },
-      lang.normalizeAnswer,
-    ),
+  check: (data, answer, { lang }) => checkGapWrite(data, answer, lang),
 };

@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
+import { recentSentences, rememberSentences } from '@/core/lessons/recent';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLessonSession, flattenLessons, type SessionItem } from '@/core/lessons';
 import { termsInDeck } from '@/core/srs';
@@ -49,7 +50,18 @@ export function LessonPage() {
 
   useEffect(() => {
     if (!ref || !content || known === undefined || items) return;
-    setItems(buildLessonSession(ref.lesson, content, { introduce: known < ref.lesson.vocab.length, lang }));
+    const { id, sampleBySkill } = ref.lesson;
+    const built = buildLessonSession(ref.lesson, content, {
+      introduce: known < ref.lesson.vocab.length,
+      lang,
+      avoid: sampleBySkill ? recentSentences(id) : undefined,
+    });
+    if (sampleBySkill)
+      rememberSentences(
+        id,
+        built.flatMap((i) => (i.kind === 'exercise' && i.source ? [i.source] : [])),
+      );
+    setItems(built);
   }, [ref, content, known, items, lang]);
 
   if (entry?.status === 'error' || (content && !ref)) {
