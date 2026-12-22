@@ -4,8 +4,10 @@
 -- en-b2-educacion-l1 | El sistema
 curriculum = plan de estudios #s
   id: en-b2-0001
+  ff: sí
   def: all the subjects that a school or course teaches
   col: the national curriculum
+  n: Cuidado: curriculum no es el «currículum» (hoja de vida). Esa es resume o CV. Curriculum es el plan de estudios.
 tuition = matrícula, costo de los estudios #s
   id: en-b2-0002
   def: the money you pay to study at a college
@@ -26,9 +28,10 @@ postgraduate = estudiante de posgrado #s
   ipa: ˌpoʊstˈɡrædʒuət
   def: a student who has a degree and studies for a higher one
   col: a postgraduate course
+  n: En Estados Unidos se dice graduate student; postgraduate es más británico.
 scholarship = beca #s
   id: en-b2-0006
-  def: money that a school gives to a good student
+  def: money that helps a good student to pay for school
   col: win a scholarship
 syllabus = programa (de una materia) #s
   id: en-b2-0007
@@ -81,7 +84,7 @@ mentor = mentor, guía #s
   col: find a mentor
 
 -- en-b2-educacion-l3 | Problemas
-dropout = persona que abandona los estudios #s
+dropout = desertor escolar, persona que abandona los estudios #s
   id: en-b2-0017
   def: a student who leaves school or college before finishing
   col: a high school dropout
@@ -102,7 +105,7 @@ peer pressure = presión de grupo #s
   inc: sí
 grade inflation = inflación de notas #s
   id: en-b2-0021
-  def: a situation in which students get higher marks for the same work
+  def: a situation in which students get higher grades for the same work
   col: fight grade inflation
   inc: sí
 truancy = ausentismo escolar, faltar a clase sin permiso #s
@@ -121,7 +124,7 @@ distraction = distracción #s
   col: a constant distraction
 
 -- en-b2-educacion-l4 | Debates
-vocational = profesional, técnico (de formación) #adj
+vocational = técnico, de formación para el trabajo #adj
   id: en-b2-0025
   def: teaching the skills for a particular job
   col: vocational training
@@ -167,6 +170,7 @@ criteria = criterios #s
   def: the standards you use to judge something
   col: meet the criteria
   formas: criterion
+  n: Es plural. El singular es criterion: one criterion, two criteria.
 notion = noción, idea #s
   id: en-b2-0035
   def: an idea or belief about something
@@ -265,6 +269,7 @@ ensure = asegurar, garantizar #v
   id: en-b2-0057
   def: to make certain that something happens
   col: ensure safety
+  n: No lo confundas con insure (asegurar con un seguro) ni assure (asegurarle algo a alguien).
 facilitate = facilitar #v
   id: en-b2-0058
   def: to make a process easier
@@ -297,7 +302,7 @@ play a key role in = desempeñar un papel clave en #expr
   col: play a key role in learning
 pursue a degree = cursar una carrera universitaria #expr
   id: en-b2-0065
-  def: to study for a university title
+  def: to study at a university in order to graduate
   col: pursue a degree in law
 fall behind = quedarse atrás #expr
   id: en-b2-0066
@@ -326,15 +331,17 @@ recruitment = contratación, reclutamiento #s
   inc: sí
 redundancy = despido por reducción de personal #s
   id: en-b2-0071
+  ff: sí
   def: the loss of a job because the company does not need the worker
   col: face redundancy
+  n: Cuidado: redundancy aquí no es «redundancia» (repetición). Es un despido por recorte de personal; en Estados Unidos se dice layoff.
 perks = beneficios extra, ventajas del puesto #s
   id: en-b2-0072
   def: extra things that a company gives you with your job
   col: one of the perks
 job security = estabilidad laboral #s
   id: en-b2-0073
-  def: the feeling that you will not lose your job
+  def: the state of having a job that you are not likely to lose
   col: have job security
   inc: sí
 trainee = aprendiz, practicante #s
@@ -361,6 +368,7 @@ start-up = empresa emergente #s
   ipa: ˈstɑrt ʌp
   def: a new small company
   col: a tech start-up
+  n: En Estados Unidos se escribe también startup (sin guion).
 revenue = ingresos de una empresa #s
   id: en-b2-0079
   def: the money that a company receives
@@ -401,6 +409,7 @@ telecommuting = teletrabajo #s
   def: working at home and using the internet to connect with the office
   col: telecommuting from home
   inc: sí
+  n: Hoy se oye más remote work o working from home.
 work-life balance = equilibrio entre trabajo y vida personal #s
   id: en-b2-0087
   ipa: ˈwɜrk ˈlaɪf ˈbæləns
@@ -419,11 +428,12 @@ staff turnover = rotación de personal #s
   def: the rate at which workers leave a company and are replaced
   col: reduce staff turnover
   inc: sí
+  n: En Estados Unidos también se dice employee turnover.
 dismiss = despedir; descartar #v
   id: en-b2-0091
   def: to tell a worker to leave a job, or to reject an idea
   col: dismiss an employee
-skilled = cualificado, hábil #adj
+skilled = calificado, hábil #adj
   id: en-b2-0092
   def: having the training and the ability to do a job well
   col: a skilled worker
@@ -447,7 +457,7 @@ gig economy = economía de trabajos por encargo #s
   id: en-b2-0096
   def: a way of working in which people do short jobs, not full-time jobs
   col: work in the gig economy
-skills shortage = escasez de personal cualificado #s
+skills shortage = escasez de personal calificado #s
   id: en-b2-0097
   def: a situation in which there are not enough trained workers
   col: face a skills shortage
@@ -482,7 +492,7 @@ sector = sector #s
 authority = autoridad #s
   id: en-b2-0104
   def: the power to give orders, or an official group that has that power
-  col: the local authority
+  col: the local authorities
 incentive = incentivo #s
   id: en-b2-0105
   def: something that makes a person want to do something
@@ -532,10 +542,10 @@ fluctuate = fluctuar, variar #v
   id: en-b2-0115
   def: to go up and down in an irregular way
   col: prices fluctuate
-decline = disminuir; declive #v
+decline = disminuir, decaer #v
   id: en-b2-0116
   def: to become smaller, weaker or fewer
-  col: a sharp decline
+  col: decline sharply
 transform = transformar #v
   id: en-b2-0117
   def: to change something completely
@@ -599,7 +609,7 @@ climb the career ladder = ascender en la carrera profesional #expr
   col: climb the career ladder quickly
 run a business = dirigir un negocio #expr
   id: en-b2-0131
-  def: to manage a company or a shop
+  def: to manage a company or a store
   col: run a small business
 make ends meet = llegar a fin de mes #expr
   id: en-b2-0132
@@ -613,10 +623,11 @@ boost the economy = impulsar la economía #expr
   id: en-b2-0134
   def: to make the economy stronger
   col: boost the economy with new jobs
-job satisfaction = satisfacción laboral #expr
+job satisfaction = satisfacción laboral #s
   id: en-b2-0135
   def: the feeling of being happy with your work
   col: high job satisfaction
+  inc: sí
 a high turnover = una alta rotación #expr
   id: en-b2-0136
   def: a large number of workers who leave and are replaced
@@ -634,7 +645,7 @@ obsolete = obsoleto #adj
   id: en-b2-0138
   def: no longer used because there is something newer
   col: become obsolete
-gadget = aparato, artilugio #s
+gadget = aparato, dispositivo #s
   id: en-b2-0139
   def: a small tool or machine with a clever use
   col: a useful gadget
@@ -760,7 +771,7 @@ e-commerce = comercio electrónico #s
   id: en-b2-0164
   ipa: ˈi ˈkɑmərs
   def: buying and selling things on the internet
-  col: grow in e-commerce
+  col: the growth of e-commerce
   inc: sí
 streaming = transmisión en línea #s
   id: en-b2-0165
@@ -804,7 +815,7 @@ indicate = indicar #v
   id: en-b2-0173
   def: to show that something is true or likely
   col: studies indicate that
-imply = implicar, dar a entender #v
+imply = dar a entender, insinuar; implicar #v
   id: en-b2-0174
   def: to suggest something without saying it directly
   col: imply a threat
@@ -895,6 +906,7 @@ keep pace with = seguir el ritmo de #expr
   id: en-b2-0194
   def: to move or change as fast as something else
   col: keep pace with technology
+  n: Casi igual que keep up with; keep pace with es más formal.
 rely heavily on = depender mucho de #expr
   id: en-b2-0195
   def: to depend a lot on something
@@ -959,6 +971,7 @@ wholegrain = integral #adj
   ipa: ˈhoʊlˌɡreɪn
   def: made with the whole seed of the plant, not only the white part
   col: wholegrain bread
+  n: En Estados Unidos se escribe whole-grain (o whole grain). Wholegrain, junto, es británico.
 protein = proteína #s
   id: en-b2-0209
   def: a substance in meat, fish, eggs and beans that builds the body
@@ -967,13 +980,14 @@ protein = proteína #s
 -- en-b2-salud-l2 | Enfermedad y tratamiento
 side effect = efecto secundario #s
   id: en-b2-0210
-  def: a bad effect that a medicine has, besides its main one
+  def: a bad effect that a medicine has, in addition to its main one
   col: have a side effect
 chronic = crónico #adj
   id: en-b2-0211
   ipa: ˈkrɑnɪk
   def: lasting for a long time or happening again and again
   col: a chronic disease
+  n: La ch suena k: “cró-nic”.
 epidemic = epidemia #s
   id: en-b2-0212
   def: a large number of cases of a disease in a short time
@@ -982,7 +996,7 @@ infection = infección #s
   id: en-b2-0213
   def: an illness caused by germs
   col: an ear infection
-cure = cura; curar #s
+cure = cura #s
   id: en-b2-0214
   def: a medicine or a treatment that makes a sick person well
   col: find a cure
@@ -993,7 +1007,7 @@ specialist = especialista #s
 allergy = alergia #s
   id: en-b2-0216
   ipa: ˈælərdʒi
-  def: a bad reaction of the body to something like pollen or food
+  def: a bad reaction of the body to something like dust or a food
   col: a food allergy
 dose = dosis #s
   id: en-b2-0217
@@ -1010,12 +1024,12 @@ life expectancy = esperanza de vida #s
   id: en-b2-0219
   def: the number of years that a person is likely to live
   col: a high life expectancy
-ageing population = población que envejece #s
+aging population = envejecimiento de la población, población que envejece #s
   id: en-b2-0220
-  uk: aging population
+  uk: ageing population
   ipa: ˈeɪdʒɪŋ ˌpɑpjəˈleɪʃən
-  def: a country in which more and more people are old
-  col: deal with an ageing population
+  def: a population in which the number of old people is growing
+  col: deal with an aging population
 preventive = preventivo #adj
   id: en-b2-0221
   def: done to stop a problem before it starts
@@ -1052,6 +1066,7 @@ wellbeing = bienestar #s
   def: the state of being healthy and happy
   col: mental wellbeing
   inc: sí
+  n: En Estados Unidos se escribe well-being (con guion).
 resilience = resiliencia #s
   id: en-b2-0228
   def: the ability to feel better quickly after a hard time
@@ -1095,7 +1110,7 @@ contribute = contribuir #v
   pat: + to
 diminish = disminuir, reducir #v
   id: en-b2-0236
-  def: to become smaller or less important
+  def: to become, or to make something, smaller or less important
   col: diminish the risk
 erode = erosionar, desgastar #v
   id: en-b2-0237
@@ -1156,13 +1171,16 @@ adequate = suficiente, adecuado #adj
   col: adequate sleep
 comprehensive = completo, exhaustivo #adj
   id: en-b2-0250
+  ff: sí
   def: including everything that is important
   col: a comprehensive guide
+  n: Cuidado: comprehensive no es «comprensivo». Comprensivo se dice understanding o sympathetic.
 thorough = minucioso, exhaustivo #adj
   id: en-b2-0251
   ipa: ˈθɜroʊ
   def: done with great care and with all the details
   col: a thorough check
+  n: No lo confundas con through (a través de) ni though (aunque).
 stable = estable #adj
   id: en-b2-0252
   def: not likely to change or to fall
@@ -1180,7 +1198,7 @@ concentrate = concentrarse #v
   pat: + on
 expose = exponer, exponer a #v
   id: en-b2-0255
-  def: to show something that is usually hidden, or to put a person in a danger
+  def: to show something that is usually hidden, or to put a person in danger
   col: be exposed to danger
 isolate = aislar #v
   id: en-b2-0256
@@ -1210,6 +1228,7 @@ take regular exercise = hacer ejercicio con regularidad #expr
   id: en-b2-0261
   def: to do sport or activity often
   col: take regular exercise to stay fit
+  n: En Estados Unidos se dice get regular exercise (take exercise es británico).
 be prone to = ser propenso a #expr
   id: en-b2-0262
   def: to be likely to suffer from something
@@ -1249,7 +1268,7 @@ amenities = servicios, comodidades #s
   col: local amenities
 housing = vivienda #s
   id: en-b2-0270
-  def: houses and flats where people live
+  def: houses and apartments where people live
   col: affordable housing
   inc: sí
 mortgage = hipoteca #s
@@ -1257,20 +1276,23 @@ mortgage = hipoteca #s
   ipa: ˈmɔrɡɪdʒ
   def: money that you borrow from a bank to buy a house
   col: pay off a mortgage
-flat = apartamento, plano #s
+  n: La t no suena: “mór-guich”.
+flat = apartamento (inglés británico) #s
   id: en-b2-0272
   def: a set of rooms to live in, on one floor of a building
   col: rent a flat
+  n: En Estados Unidos se dice apartment. Como adjetivo, flat es «plano».
 urbanization = urbanización, crecimiento de las ciudades #s
   id: en-b2-0273
   uk: urbanisation
   def: the growth of towns and cities
   col: rapid urbanization
   inc: sí
-cycle lane = ciclovía #s
+cycle lane = ciclovía (inglés británico) #s
   id: en-b2-0274
-  def: a part of the road for bicycles only
+  def: the British name for a bike lane
   col: build a cycle lane
+  n: En Estados Unidos se dice bike lane (ya la viste en B1). Cycle lane es la forma británica.
 
 -- en-b2-ciudades-l2 | Moverse por la ciudad
 overcrowding = hacinamiento, exceso de gente #s
@@ -1278,7 +1300,7 @@ overcrowding = hacinamiento, exceso de gente #s
   def: a situation in which there are too many people in a place
   col: overcrowding on trains
   inc: sí
-homelessness = falta de vivienda #s
+homelessness = falta de hogar, vida en la calle #s
   id: en-b2-0276
   def: the state of having no home
   col: reduce homelessness
@@ -1296,7 +1318,7 @@ crime rate = tasa de criminalidad #s
   id: en-b2-0279
   def: the number of crimes in a place
   col: a low crime rate
-gentrification = aburguesamiento (gentrificación) #s
+gentrification = gentrificación #s
   id: en-b2-0280
   ipa: ˌdʒɛntrəfəˈkeɪʃən
   def: the process in which rich people move to a poor area and prices go up
@@ -1353,7 +1375,7 @@ plaza = plaza #s
 -- en-b2-ciudades-l4 | Problemas del barrio
 litter = basura en la calle #s
   id: en-b2-0291
-  def: rubbish that people leave in public places
+  def: trash that people leave in public places
   col: pick up litter
   inc: sí
 graffiti = grafiti #s
@@ -1387,7 +1409,7 @@ pothole = bache #s
   col: fix a pothole
 
 -- en-b2-ciudades-l5 | Estructura y normas
-foundation = base, fundamento; fundación #s
+foundation = cimientos, base; fundación #s
   id: en-b2-0298
   def: the base of a building, or the basic idea of something
   col: the foundation of a house
@@ -1416,7 +1438,8 @@ phenomenon = fenómeno #s
   ipa: fɪˈnɑməˌnɑn
   def: something that happens or exists in nature or society, often a surprising thing
   col: a natural phenomenon
-  formas: phenomena
+  pl: phenomena
+  n: El plural es phenomena.
 
 -- en-b2-ciudades-l6 | Verbos de uso y cambio
 incorporate = incorporar #v
@@ -1427,14 +1450,17 @@ exploit = explotar, aprovechar #v
   id: en-b2-0306
   def: to use something well, or to use a person unfairly
   col: exploit resources
+  n: No es «explotar» de estallar: eso es explode o blow up.
 distribute = distribuir, repartir #v
   id: en-b2-0307
   def: to give out something to many people or places
   col: distribute food
 accommodate = alojar, dar cabida a #v
   id: en-b2-0308
+  ff: sí
   def: to have enough space for someone or something
   col: accommodate guests
+  n: Cuidado: accommodate no es «acomodar» (ordenar). Eso se dice arrange.
 reinforce = reforzar #v
   id: en-b2-0309
   def: to make something stronger
@@ -1487,6 +1513,7 @@ whereby = por el cual, mediante el cual #conj
   id: en-b2-0320
   def: by which, used for a system or a rule
   col: a system whereby people pay less
+  n: Muy formal; se ve sobre todo en textos legales y académicos.
 hence = por eso, de ahí #adv
   id: en-b2-0321
   def: for this reason
@@ -1577,6 +1604,7 @@ heatwave = ola de calor #s
   ipa: ˈhitˌweɪv
   def: a period of very hot weather
   col: survive a heatwave
+  n: En Estados Unidos se escribe heat wave (en dos palabras).
 ice cap = casquete de hielo #s
   id: en-b2-0341
   def: a large area of ice at the top or bottom of the earth
@@ -1614,7 +1642,6 @@ nature reserve = reserva natural #s
   id: en-b2-0348
   def: a large area where animals and plants are protected
   col: visit a nature reserve
-  uk: nature reserve
 prey = presa #s
   id: en-b2-0349
   def: an animal that is hunted by another
@@ -1651,10 +1678,10 @@ incinerate = incinerar #v
   id: en-b2-0355
   def: to burn something until nothing is left
   col: incinerate waste
-dump = vertedero; tirar #s
+dump = botadero, basurero #s
   id: en-b2-0356
-  def: a place where people leave their rubbish
-  col: a rubbish dump
+  def: a place where people leave their trash
+  col: a garbage dump
 pesticide = pesticida #s
   id: en-b2-0357
   def: a chemical that kills insects that harm plants
@@ -1671,13 +1698,14 @@ carbon tax = impuesto al carbono #s
   col: introduce a carbon tax
 eco-friendly = ecológico, amigable con el ambiente #adj
   id: en-b2-0360
-  ipa: ˌiːkoʊ ˈfrɛndli
+  ipa: ˌikoʊ ˈfrɛndli
   def: not harmful to the environment
   col: eco-friendly products
 offset = compensar (emisiones) #v
   id: en-b2-0361
   def: to balance a bad effect with a good one
   col: offset emissions
+  formas: offset offset
 curb = frenar, limitar #v
   id: en-b2-0362
   def: to control something and keep it small
@@ -1701,9 +1729,11 @@ insulation = aislamiento #s
 -- en-b2-ambiente-l5 | Posturas y valores
 advocate = defender, abogar por #v
   id: en-b2-0366
+  ff: sí
   ipa: ˈædvəˌkeɪt
   def: to say in public that you support something
   col: advocate change
+  n: Cuidado: advocate no es «abogado». Abogado se dice lawyer.
 ethic = ética, principio moral #s
   id: en-b2-0367
   def: a belief about what is right or wrong
@@ -1739,7 +1769,7 @@ barrier = barrera #s
 prospect = perspectiva, posibilidad #s
   id: en-b2-0374
   def: the chance that something good will happen in the future
-  col: a bright prospect
+  col: good job prospects
 priority = prioridad #s
   id: en-b2-0375
   def: something that is more important than other things
@@ -1757,7 +1787,7 @@ hypothesis = hipótesis #s
   ipa: haɪˈpɑθəsɪs
   def: an idea that you test to see if it is true
   col: test a hypothesis
-  formas: hypotheses
+  pl: hypotheses
 equivalent = equivalente #adj
   id: en-b2-0379
   def: equal in value, size or meaning
@@ -1799,8 +1829,9 @@ validate = validar #v
 conduct = llevar a cabo, realizar #v
   id: en-b2-0387
   ipa: kənˈdʌkt
-  def: to organize and do something, such as a test or a survey
-  col: conduct a survey
+  def: to organize and do something, such as a test or a study
+  col: conduct an experiment
+  n: No es «conducir» un carro: eso es drive.
 initiate = iniciar, empezar #v
   id: en-b2-0388
   def: to make something start
@@ -1822,7 +1853,7 @@ violate = violar, infringir #v
   id: en-b2-0392
   def: to break a law or a rule
   col: violate the rules
-anticipate = anticipar, prever #v
+anticipate = prever, anticipar #v
   id: en-b2-0393
   def: to expect something and get ready for it
   col: anticipate problems
@@ -1875,7 +1906,7 @@ editorial = editorial #s
   col: write an editorial
 tabloid = periódico sensacionalista #s
   id: en-b2-0404
-  def: a newspaper with small pages, short stories and many pictures
+  def: a newspaper with short, exciting stories about famous people and little serious news
   col: a tabloid newspaper
 censorship = censura #s
   id: en-b2-0405
@@ -1888,9 +1919,11 @@ columnist = columnista #s
   col: a newspaper columnist
 propaganda = propaganda #s
   id: en-b2-0407
+  ff: sí
   def: information that is often false and is used to win support for an idea
   col: political propaganda
   inc: sí
+  n: Cuidado: en inglés propaganda es solo política o ideológica. La propaganda comercial es advertising.
 correspondent = corresponsal #s
   id: en-b2-0408
   def: a journalist who reports from a foreign country
@@ -1913,7 +1946,7 @@ slogan = eslogan #s
   id: en-b2-0412
   def: a short phrase that is easy to remember and is used in advertising
   col: a catchy slogan
-sponsor = patrocinador; patrocinar #s
+sponsor = patrocinador #s
   id: en-b2-0413
   def: a company that pays for an event or a program in return for advertising
   col: the main sponsor
@@ -1921,15 +1954,17 @@ billboard = valla publicitaria #s
   id: en-b2-0414
   def: a very large sign by the road with an advertisement
   col: a huge billboard
-jingle = tonadilla publicitaria #s
+jingle = jingle, canción publicitaria #s
   id: en-b2-0415
   def: a short song used in an advertisement
   col: a catchy jingle
-publicity = publicidad, difusión #s
+publicity = difusión, atención de los medios #s
   id: en-b2-0416
+  ff: sí
   def: attention that the media give to a person or a product
   col: bad publicity
   inc: sí
+  n: Cuidado: publicity no es «publicidad» pagada: eso es advertising. Publicity es la atención que te dan los medios.
 testimonial = testimonio (de un cliente) #s
   id: en-b2-0417
   def: a statement from a customer that says that a product is good
@@ -1947,8 +1982,10 @@ materialistic = materialista #adj
   col: a materialistic society
 extravagant = derrochador; extravagante #adj
   id: en-b2-0420
+  ff: sí
   def: spending too much money or costing too much
   col: an extravagant gift
+  n: Cuidado: extravagant casi siempre habla de gastar demasiado. Para alguien raro o excéntrico se dice eccentric.
 frugal = frugal, ahorrativo #adj
   id: en-b2-0421
   def: careful about how much money you spend
@@ -1965,19 +2002,19 @@ shopaholic = comprador compulsivo #s
 overspend = gastar de más #v
   id: en-b2-0424
   def: to spend more money than you can afford
-  col: overspend on holidays
+  col: overspend on gifts
   formas: overspent overspent
 
 -- en-b2-medios-l4 | Fama y entretenimiento
 celebrity = celebridad #s
   id: en-b2-0425
-  def: a famous person, especially in entertainment or sport
+  def: a famous person, especially in entertainment or sports
   col: a TV celebrity
 subscription = suscripción #s
   id: en-b2-0426
   def: an amount of money that you pay regularly to get a service
   col: a monthly subscription
-binge-watch = ver series de un tirón #v
+binge-watch = ver series de corrido, maratonear #v
   id: en-b2-0427
   def: to watch many episodes of a TV show, one after another
   col: binge-watch a series
@@ -2049,18 +2086,22 @@ consequently = por consiguiente #adv
   id: en-b2-0442
   def: as a result
   col: and consequently
-accordingly = en consecuencia #adv
+accordingly = como corresponde; en consecuencia #adv
   id: en-b2-0443
   def: in a way that is right for the situation
   col: act accordingly
 ultimately = en última instancia #adv
   id: en-b2-0444
+  ff: sí
   def: after everything has been considered
   col: ultimately responsible
+  n: Cuidado: ultimately no es «últimamente». Últimamente se dice lately o recently.
 virtually = prácticamente #adv
   id: en-b2-0445
+  ff: sí
   def: almost
   col: virtually impossible
+  n: Cuidado: virtually casi nunca es «virtualmente» (en línea). Significa «prácticamente, casi», no «por internet».
 namely = a saber, es decir #adv
   id: en-b2-0446
   def: used to introduce more information about what you just said
@@ -2069,17 +2110,22 @@ namely = a saber, es decir #adv
 -- en-b2-medios-l7 | Adjetivos académicos
 ultimate = último, definitivo #adj
   id: en-b2-0447
-  def: the best or the most important of its kind
+  ff: sí
+  def: final, at the end of a process; also the best of its kind
   col: the ultimate goal
+  n: Cuidado: ultimate no es «el último de una fila» (eso es last). Es el final o el máximo: the ultimate goal.
 notorious = famoso (por algo malo) #adj
   id: en-b2-0448
+  ff: sí
   def: well known for something bad
   col: notorious for
+  n: Cuidado: notorious no es «notorio» (evidente). Siempre es fama negativa.
 subtle = sutil #adj
   id: en-b2-0449
   def: not obvious; difficult to notice
   col: a subtle difference
-  ipa: ˈsʌtl
+  ipa: ˈsʌtəl
+  n: La b no suena: “sá-tol”.
 explicit = explícito #adj
   id: en-b2-0450
   def: clear and direct; not hidden
@@ -2090,6 +2136,7 @@ trivial = trivial #adj
   col: a trivial matter
 skeptical = escéptico #adj
   id: en-b2-0452
+  uk: sceptical
   def: not ready to believe what people tell you
   col: skeptical about
 vivid = vívido, intenso #adj
@@ -2134,9 +2181,10 @@ readership = número de lectores #s
 hit the headlines = ser noticia #expr
   id: en-b2-0461
   def: to become an important news story
-  col: hit the headlines
+  col: hit the headlines around the world
   ipa: hɪt ðə ˈhɛdˌlaɪnz
-word of mouth = el boca a boca #expr
+  n: En Estados Unidos es más común make headlines.
+word of mouth = el voz a voz, el boca a boca #expr
   id: en-b2-0462
   def: information that people tell each other
   col: spread by word of mouth
@@ -2165,11 +2213,12 @@ spread rapidly = propagarse rápidamente #expr
   def: to move quickly to many people or places
   col: the news spread rapidly
   formas: spread spread
-value for money = buena relación calidad-precio #expr
+value for money = relación calidad-precio #s
   id: en-b2-0468
   def: worth the price that you pay
   col: good value for money
   inc: sí
+  n: Es más británico; en Estados Unidos se dice a good value o worth the money.
 
 == en-b2-viajes | B2 | Viajes, cultura y migración | Habla del turismo, las tradiciones, los idiomas y la vida en otro país.
 
@@ -2188,6 +2237,7 @@ accommodation = alojamiento #s
   def: a place where you can stay
   col: book accommodation
   inc: sí
+  n: En Estados Unidos suele decirse en plural: accommodations. Ojo con la doble c y la doble m.
 mass tourism = turismo masivo #s
   id: en-b2-0472
   def: a type of tourism with very large numbers of visitors
@@ -2198,7 +2248,7 @@ ecotourism = ecoturismo #s
   def: tourism that tries not to harm nature
   col: a form of ecotourism
   inc: sí
-  ipa: ˈiːkoʊˌtʊrɪzəm
+  ipa: ˈikoʊˌtʊrɪzəm
 souvenir = recuerdo (de viaje) #s
   id: en-b2-0474
   def: something that you buy to remember a place
@@ -2206,7 +2256,7 @@ souvenir = recuerdo (de viaje) #s
 peak season = temporada alta #s
   id: en-b2-0475
   def: the time of the year with the most tourists
-  col: in the peak season
+  col: during peak season
 backpacker = mochilero #s
   id: en-b2-0476
   def: a person who travels cheaply and carries a bag on the back
@@ -2252,10 +2302,11 @@ bilingual = bilingüe #adj
   id: en-b2-0485
   def: able to speak two languages well
   col: a bilingual child
-fluent = fluido #adj
+fluent = que habla con fluidez #adj
   id: en-b2-0486
   def: able to speak a language easily and well
   col: fluent in English
+  pat: + in
 dialect = dialecto #s
   id: en-b2-0487
   def: a form of a language that people speak in one part of a country
@@ -2280,14 +2331,14 @@ proverb = proverbio #s
   col: an old proverb
 subtitles = subtítulos #s
   id: en-b2-0492
-  def: words at the bottom of a film that translate what people say
-  col: a film with subtitles
+  def: words at the bottom of a movie that translate what people say
+  col: a movie with subtitles
 
 -- en-b2-viajes-l4 | Emigrar y vivir fuera
 immigrant = inmigrante #s
   id: en-b2-0493
   def: a person who comes to live in a country from another one
-  col: an illegal immigrant
+  col: a recent immigrant
 emigrate = emigrar #v
   id: en-b2-0494
   def: to leave your country to live in another one
@@ -2330,7 +2381,7 @@ embrace = adoptar, abrazar (una idea) #v
 blend = mezclar(se) #v
   id: en-b2-0503
   def: to mix two things so that they become one
-  col: blend in
+  col: blend two styles
 cling = aferrarse #v
   id: en-b2-0504
   def: to hold on tightly to something
@@ -2369,12 +2420,15 @@ picturesque = pintoresco #adj
   ipa: ˌpɪktʃəˈrɛsk
 ancient = antiguo #adj
   id: en-b2-0512
+  ff: sí
   def: very old
   col: an ancient city
+  n: Cuidado: ancient no es «anciano». Una persona anciana es elderly u old.
 bustling = bullicioso #adj
   id: en-b2-0513
   def: full of people who are busy
   col: a bustling market
+  n: La t no suena: “bá-sling”.
 
 -- en-b2-viajes-l7 | Sustantivos académicos: herencia
 ritual = ritual #s
@@ -2384,7 +2438,7 @@ ritual = ritual #s
 descendant = descendiente #s
   id: en-b2-0515
   def: a person whose family comes from someone who lived long ago
-  col: a descendant of slaves
+  col: a direct descendant
 legacy = legado #s
   id: en-b2-0516
   def: something that remains from the past
@@ -2419,6 +2473,7 @@ albeit = aunque #conj
   id: en-b2-0523
   def: although
   col: albeit slowly
+  n: Muy formal y solo escrita. Se pronuncia en tres sílabas: ol-BI-it.
 thereby = con ello, de ese modo #adv
   id: en-b2-0524
   def: used to show a result of what you have just said
@@ -2433,6 +2488,7 @@ off the beaten track = fuera de las rutas habituales #expr
   id: en-b2-0526
   def: far from the places most people go
   col: a village off the beaten track
+  n: En Estados Unidos se dice off the beaten path.
 preserve traditions = preservar las tradiciones #expr
   id: en-b2-0527
   def: to keep old customs alive
@@ -2489,7 +2545,7 @@ flirt = coquetear #v
 intimate = íntimo #adj
   id: en-b2-0539
   def: very close and personal
-  col: an intimate friend
+  col: an intimate dinner
 soulmate = alma gemela #s
   id: en-b2-0540
   def: a person who is perfect for you as a partner or as a friend
@@ -2504,7 +2560,7 @@ resentment = resentimiento #s
   inc: sí
 jealousy = celos #s
   id: en-b2-0542
-  def: an unhappy feeling because you want what someone else has
+  def: an unhappy feeling because you think that someone you love likes another person more
   col: a feeling of jealousy
   inc: sí
 grief = dolor, duelo #s
@@ -2515,13 +2571,15 @@ grief = dolor, duelo #s
 guilt = culpa #s
   id: en-b2-0544
   def: an unhappy feeling because you did something wrong
-  col: feel guilt
+  col: a sense of guilt
   inc: sí
 relief = alivio #s
   id: en-b2-0545
+  ff: sí
   def: a happy feeling when something bad did not happen
   col: a sigh of relief
   inc: sí
+  n: Cuidado: relief no es «relieve». Es «alivio».
 pride = orgullo #s
   id: en-b2-0546
   def: a feeling of being very pleased with what you or others have done
@@ -2551,7 +2609,7 @@ reconcile = reconciliar(se) #v
   id: en-b2-0551
   def: to become friends again after an argument
   col: reconcile with
-insult = insulto; insultar #s
+insult = insulto #s
   id: en-b2-0552
   def: a rude word or action that hurts someone
   col: a terrible insult
@@ -2567,16 +2625,20 @@ tolerate = tolerar #v
   id: en-b2-0555
   def: to accept something that you do not like
   col: tolerate bad behavior
-resent = resentir, molestarse por #v
+resent = tomar a mal, guardar rencor por #v
   id: en-b2-0556
+  ff: sí
   def: to feel angry about something that seems unfair
   col: resent a decision
+  n: Cuidado: resent no es «resentir». Es sentir rabia por algo que te parece injusto: I resent his comments.
 
 -- en-b2-relaciones-l4 | Carácter y comportamiento
 sensitive = sensible #adj
   id: en-b2-0557
+  ff: sí
   def: easily upset or hurt
   col: a sensitive person
+  n: Cuidado: sensitive es «sensible». No lo confundas con sensible, que es «sensato» (B1).
 humble = humilde #adj
   id: en-b2-0558
   def: not thinking that you are better than other people
@@ -2589,7 +2651,7 @@ mature = maduro #adj
   id: en-b2-0560
   def: behaving in a sensible adult way
   col: mature for her age
-supportive = que apoya #adj
+supportive = que apoya, comprensivo #adj
   id: en-b2-0561
   def: giving help and encouragement
   col: a supportive friend
@@ -2607,7 +2669,7 @@ possessive = posesivo #adj
   col: a possessive partner
 
 -- en-b2-relaciones-l5 | Verbos académicos: relaciones
-nurture = cultivar, nutrir #v
+nurture = cultivar, cuidar #v
   id: en-b2-0565
   def: to take care of something so that it grows
   col: nurture a friendship
@@ -2673,6 +2735,7 @@ intimacy = intimidad #s
   def: a very close relationship
   col: emotional intimacy
   inc: sí
+  n: No es «intimidad» en el sentido de vida privada: eso es privacy.
 boundary = límite #s
   id: en-b2-0580
   def: a line that you do not want others to cross
@@ -2687,6 +2750,7 @@ rapport = buena relación, afinidad #s
   col: build rapport
   inc: sí
   ipa: ræˈpɔr
+  n: La t final no suena: “ra-pór”.
 solidarity = solidaridad #s
   id: en-b2-0583
   def: support between people who have the same aims
@@ -2698,7 +2762,7 @@ reluctantly = a regañadientes #adv
   id: en-b2-0584
   def: in a way that shows that you do not want to do something
   col: agree reluctantly
-genuinely = genuinamente #adv
+genuinely = sinceramente, de verdad #adv
   id: en-b2-0585
   def: in a real and honest way
   col: genuinely sorry
@@ -2733,6 +2797,7 @@ fall out with = pelearse con #expr
   def: to stop being friends after an argument
   col: fall out with a friend
   formas: fell out fallen out
+  n: Más británico; en Estados Unidos también se dice have a falling-out with.
 see eye to eye = estar de acuerdo #expr
   id: en-b2-0593
   def: to agree with someone
@@ -2744,7 +2809,7 @@ lose one's temper = perder los estribos #expr
 burst into tears = echarse a llorar #expr
   id: en-b2-0595
   def: to suddenly start to cry
-  col: burst into tears
+  col: burst into tears at the news
   formas: burst burst
 let someone down = decepcionar a alguien #expr
   id: en-b2-0596
@@ -2758,7 +2823,7 @@ take it personally = tomarlo como algo personal #expr
 give someone the cold shoulder = ignorar a alguien con frialdad #expr
   id: en-b2-0598
   def: to treat someone in an unfriendly way on purpose
-  col: give someone the cold shoulder
+  col: give an old friend the cold shoulder
 
 == en-b2-historias | B2 | Contar historias y anécdotas | Habla de relatos, recuerdos, sucesos y giros inesperados.
 
@@ -2774,7 +2839,7 @@ twist = giro inesperado #s
 suspense = suspenso #s
   id: en-b2-0601
   def: the feeling of waiting to know what will happen
-  col: a film full of suspense
+  col: a movie full of suspense
   inc: sí
 narrator = narrador #s
   id: en-b2-0602
@@ -2804,8 +2869,10 @@ recall = recordar #v
   col: recall a memory
 recollect = recordar, rememorar #v
   id: en-b2-0608
+  ff: sí
   def: to remember something with some effort
   col: recollect the details
+  n: Cuidado: recollect no es «recolectar». Recolectar se dice collect o gather.
 reminisce = rememorar #v
   id: en-b2-0609
   def: to talk about happy things from the past
@@ -2854,7 +2921,7 @@ vanish = desaparecer #v
 stumble = tropezar #v
   id: en-b2-0619
   def: to hit your foot on something and almost fall
-  col: stumble on a stone
+  col: stumble over a rock
 wander = vagar #v
   id: en-b2-0620
   def: to walk slowly with no clear aim
@@ -2909,6 +2976,7 @@ afterwards = después #adv
   id: en-b2-0631
   def: at a later time
   col: soon afterwards
+  n: En Estados Unidos se dice afterward (sin -s).
 initially = al principio #adv
   id: en-b2-0632
   def: at the beginning
@@ -2951,7 +3019,7 @@ unravel = desentrañar #v
   id: en-b2-0641
   def: to understand a difficult problem or mystery
   col: unravel a mystery
-linger = permanecer #v
+linger = quedarse, persistir #v
   id: en-b2-0642
   def: to stay for a long time
   col: a smell lingers
@@ -2973,11 +3041,11 @@ ironic = irónico #adj
   id: en-b2-0646
   def: strange because it is the opposite of what you expect
   col: it is ironic that
-humorous = humorístico #adj
+humorous = gracioso, cómico #adj
   id: en-b2-0647
   def: funny
   col: a humorous story
-haunting = inolvidable, que persigue #adj
+haunting = conmovedor e inolvidable #adj
   id: en-b2-0648
   def: sad and beautiful in a way that you remember
   col: a haunting song
@@ -2990,7 +3058,7 @@ nostalgic = nostálgico #adj
 protagonist = protagonista #s
   id: en-b2-0650
   def: the main character in a story
-  col: the protagonist of the film
+  col: the protagonist of the movie
 ordeal = calvario #s
   id: en-b2-0651
   def: a very difficult experience
@@ -3021,7 +3089,7 @@ saga = saga #s
 come to think of it = ahora que lo pienso #expr
   id: en-b2-0657
   def: used when you suddenly remember something
-  col: come to think of it
+  col: come to think of it, you are right
 by chance = por casualidad #expr
   id: en-b2-0658
   def: without planning
@@ -3033,11 +3101,11 @@ out of the blue = de repente, sin avisar #expr
 to make matters worse = para empeorar las cosas #expr
   id: en-b2-0660
   def: used to add another bad thing
-  col: to make matters worse
-as luck would have it = por suerte #expr
+  col: to make matters worse, it started to rain
+as luck would have it = quiso la suerte que, por casualidad #expr
   id: en-b2-0661
   def: used to say that something happened by chance
-  col: as luck would have it
+  col: as luck would have it, a taxi was passing
 look back on = recordar, mirar atrás #expr
   id: en-b2-0662
   def: to think about the past
@@ -3045,21 +3113,23 @@ look back on = recordar, mirar atrás #expr
 it turns out that = resulta que #expr
   id: en-b2-0663
   def: used to give a surprising fact
-  col: it turns out that
+  col: it turns out that he was right
 tell a story = contar una historia #expr
   id: en-b2-0664
   def: to give an account of events
-  col: tell a story
+  col: tell a funny story
 
 == en-b2-oficina | B2 | Inglés en el trabajo | Habla de correos formales, reuniones, llamadas y registro formal.
 
 -- en-b2-oficina-l1 | Correos formales
 enclose = adjuntar #v
   id: en-b2-0665
-  def: to send something in the same envelope or email
+  def: to put something in the same envelope as a letter
   col: enclose a copy
+  n: En un correo electrónico no se dice enclose sino attach (A2).
 inquire = preguntar, consultar #v
   id: en-b2-0666
+  uk: enquire
   def: to ask for information
   col: inquire about a price
 inconvenience = inconveniente, molestia #s
@@ -3070,14 +3140,17 @@ quotation = cotización #s
   id: en-b2-0668
   def: a statement of how much a job will cost
   col: ask for a quotation
+  n: En el trabajo suele acortarse a quote. También significa «cita» (de un texto).
 invoice = factura #s
   id: en-b2-0669
   def: a document that shows what you must pay
   col: send an invoice
 tentative = provisional #adj
   id: en-b2-0670
+  ff: sí
   def: not certain or not final
   col: a tentative plan
+  n: Cuidado: tentative no es «tentativa». Una tentativa es an attempt.
 feasible = factible #adj
   id: en-b2-0671
   def: possible and likely to work
@@ -3130,6 +3203,7 @@ hereby = por la presente #adv
   id: en-b2-0682
   def: used in formal documents to say that something is done by this document
   col: I hereby confirm
+  n: Muy formal; casi solo en textos legales. Basta con reconocerla.
 cordially = cordialmente #adv
   id: en-b2-0683
   def: in a friendly and polite way
@@ -3149,15 +3223,16 @@ concise = conciso #adj
 undersigned = el abajo firmante #s
   id: en-b2-0687
   def: the person who signs a formal document
-  col: the undersigned
-  ipa: ʌnˈdɜrˌsaɪnd
+  col: we, the undersigned
+  ipa: ˌʌndərˈsaɪnd
+  n: Solo aparece en contratos y cartas legales. Basta con reconocerla.
 
 -- en-b2-oficina-l4 | Teléfono
 extension = extensión (teléfono) #s
   id: en-b2-0688
   def: an extra phone line inside a big office
   col: extension number
-switchboard = centralita #s
+switchboard = conmutador #s
   id: en-b2-0689
   def: the place in a company where calls arrive
   col: the company switchboard
@@ -3169,13 +3244,14 @@ hold the line = esperar en la línea #expr
   id: en-b2-0691
   def: to wait on the phone
   col: please hold the line
-put someone through = comunicar a alguien #expr
+  n: En Estados Unidos es más común decir solo Please hold.
+put someone through = pasarle la llamada a alguien #expr
   id: en-b2-0692
   def: to connect someone on the phone
   col: put me through to
 call back = devolver la llamada #expr
   id: en-b2-0693
-  def: to phone again
+  def: to call someone again, or to return a call
   col: call back later
 
 -- en-b2-oficina-l5 | Verbos académicos: gestión
@@ -3191,10 +3267,12 @@ streamline = simplificar, agilizar #v
   id: en-b2-0696
   def: to make a process simpler and faster
   col: streamline the process
-finalize = finalizar #v
+finalize = ultimar, dejar en firme #v
   id: en-b2-0697
+  ff: sí
   def: to make a plan or a decision final
   col: finalize a contract
+  n: Cuidado: finalize no es «finalizar» (terminar): eso es finish o end. Finalize es cerrar los últimos detalles.
 
 -- en-b2-oficina-l6 | Adjetivos académicos: trabajo
 efficient = eficiente #adj
@@ -3252,7 +3330,7 @@ feedback = retroalimentación #s
   def: comments about how well you did something
   col: give feedback
   inc: sí
-expertise = experiencia, pericia #s
+expertise = pericia, conocimiento experto #s
   id: en-b2-0711
   def: special skill or knowledge
   col: technical expertise
@@ -3274,7 +3352,7 @@ reside = residir #v
 notify = notificar #v
   id: en-b2-0715
   def: to tell someone officially about something
-  col: notify the staff
+  col: notify the police
 
 -- en-b2-oficina-l9 | Colocaciones
 get back to someone = responder a alguien más tarde #expr
@@ -3285,6 +3363,7 @@ bear in mind = tener en cuenta #expr
   id: en-b2-0717
   def: to remember something when you decide
   col: bear in mind that
+  n: Casi igual que take into account. Bear in mind suele ir seguido de that: bear in mind that it is late.
 follow up on = dar seguimiento a #expr
   id: en-b2-0718
   def: to do more about something that you started
@@ -3301,11 +3380,11 @@ keep someone posted = mantener informado a alguien #expr
   id: en-b2-0721
   def: to give someone the latest news
   col: keep me posted
-at your earliest convenience = a la brevedad #expr
+at your earliest convenience = a la mayor brevedad posible #expr
   id: en-b2-0722
   def: as soon as you can
   col: reply at your earliest convenience
-look forward to hearing from you = espero su respuesta #expr
+look forward to hearing from you = quedo atento a su respuesta #expr
   id: en-b2-0723
   def: a polite way to end a formal message
   col: I look forward to hearing from you
@@ -3335,7 +3414,7 @@ fallacy = falacia #s
   id: en-b2-0728
   def: a belief that is wrong because the reasoning is bad
   col: a common fallacy
-flawed = defectuoso #adj
+flawed = con fallas, erróneo #adj
   id: en-b2-0729
   def: having a mistake or a weak point
   col: a flawed argument
@@ -3388,7 +3467,7 @@ admittedly = es cierto que #adv
   id: en-b2-0740
   def: used when you accept that something is true
   col: admittedly, it is expensive
-arguably = posiblemente #adv
+arguably = podría decirse que #adv
   id: en-b2-0741
   def: used when you think that you can give a good reason for what you say
   col: arguably the best
@@ -3396,7 +3475,7 @@ undeniably = innegablemente #adv
   id: en-b2-0742
   def: in a way that nobody can say is false
   col: undeniably true
-presumably = presumiblemente #adv
+presumably = es de suponer que, supongo #adv
   id: en-b2-0743
   def: used to say that you think something is probably true
   col: presumably, he knows
@@ -3458,7 +3537,7 @@ uphold = defender, mantener #v
   def: to support a decision or a principle
   col: uphold a principle
   formas: upheld upheld
-counter = contrarrestar #v
+counter = rebatir, replicar #v
   id: en-b2-0757
   def: to reply to an argument with another one
   col: counter a claim
@@ -3488,7 +3567,7 @@ verdict = veredicto #s
   id: en-b2-0763
   def: a final decision after thinking about the facts
   col: the final verdict
-trade-off = compensación, equilibrio #s
+trade-off = sacrificio de una cosa por otra, disyuntiva #s
   id: en-b2-0764
   def: a balance between two things that you cannot have together
   col: a trade-off between cost and quality
@@ -3502,15 +3581,17 @@ notwithstanding = no obstante #prep
   id: en-b2-0766
   def: in spite of (formal)
   col: notwithstanding the cost
-whilst = mientras que (formal) #conj
+  n: Muy formal; casi solo en textos legales. Basta con reconocerla.
+whilst = mientras que (británico, formal) #conj
   id: en-b2-0767
   def: while
   col: whilst some agree
+  n: Es británico. En Estados Unidos se usa while; whilst suena anticuado.
 thus = así, por lo tanto #adv
   id: en-b2-0768
   def: as a result of this
   col: thus, we must act
-besides = además, por otro lado #adv
+besides = además, aparte de eso #adv
   id: en-b2-0769
   def: also; used to add a point
   col: besides, it is cheap
@@ -3538,9 +3619,11 @@ partially = parcialmente #adv
   col: partially true
 largely = en gran parte #adv
   id: en-b2-0775
+  ff: sí
   def: mostly
   col: largely because of
-entirely = enteramente #adv
+  n: Cuidado: largely no es «largamente». Significa «en gran parte, sobre todo».
+entirely = completamente, del todo #adv
   id: en-b2-0776
   def: completely
   col: entirely different
@@ -3550,6 +3633,7 @@ weigh up the pros and cons = sopesar pros y contras #expr
   id: en-b2-0777
   def: to think about the good and bad sides
   col: weigh up the pros and cons
+  n: En Estados Unidos se dice weigh the pros and cons (weigh up es británico).
 make a case for = argumentar a favor de #expr
   id: en-b2-0778
   def: to give reasons why something is right
@@ -3557,11 +3641,11 @@ make a case for = argumentar a favor de #expr
 draw a conclusion = sacar una conclusión #expr
   id: en-b2-0779
   def: to decide something after thinking about the facts
-  col: draw a conclusion
+  col: draw a conclusion from the data
 take into account = tener en cuenta #expr
   id: en-b2-0780
   def: to consider something when you decide
-  col: take into account
+  col: take the cost into account
 be in favor of = estar a favor de #expr
   id: en-b2-0781
   def: to support something
@@ -3569,8 +3653,8 @@ be in favor of = estar a favor de #expr
 play devil's advocate = hacer de abogado del diablo #expr
   id: en-b2-0782
   def: to argue against something to test the idea
-  col: play devil's advocate
+  col: let me play devil's advocate
 beyond doubt = sin lugar a dudas #expr
   id: en-b2-0783
-  def: certain
-  col: proved beyond doubt
+  def: in a way that is completely certain
+  col: proven beyond doubt
