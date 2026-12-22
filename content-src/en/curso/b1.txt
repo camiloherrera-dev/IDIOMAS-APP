@@ -844,6 +844,12 @@ sample = muestra #s
   id: en-b1-0187
   def: a small amount of a product to try for free
   col: a free sample
+advertise = anunciar, hacer publicidad #v
+  id: en-b1-0814
+  ff: sí
+  n: Cuidado: advertise no es «advertir». Advertir se dice warn.
+  def: to tell people about a product so that they buy it
+  col: advertise a product
 
 == en-b1-imprevistos | B1 | Viajes con imprevistos | Cuenta qué pasó cuando algo salió mal en un viaje.
 
@@ -1157,11 +1163,16 @@ surgery = cirugía #s
   def: medical treatment where doctors cut the body
   col: have surgery
   inc: sí
-check-up = chequeo médico #s
+checkup = chequeo médico #s
   id: en-b1-0259
   ipa: ˈtʃɛkˌʌp
+  uk: check-up
   def: a visit to the doctor to check that you are healthy
-  col: have a check-up
+  col: have a checkup
+illness = enfermedad #s
+  id: en-b1-0808
+  def: a health problem that a person has for a time
+  col: a serious illness
 
 -- en-b1-habitos-l4 | En el hospital
 ward = sala (de un hospital) #s
@@ -2022,6 +2033,28 @@ lie = mentira; mentir #s
   id: en-b1-0770
   def: something that you say that you know is not true
   col: tell a lie
+flat = plano, liso #adj
+  id: en-b1-0815
+  n: En EE. UU. un «apartamento» es apartment, no flat (eso es inglés británico).
+  def: smooth and level, without bumps or hills
+  col: a flat road
+rope = cuerda, soga #s
+  id: en-b1-0816
+  ff: sí
+  n: Cuidado: rope no es «ropa». Es una cuerda; la ropa se dice clothes.
+  def: a thick, strong string that you use to tie or pull things
+  col: a long rope
+gun = arma de fuego, pistola #s
+  id: en-b1-0817
+  def: a weapon that shoots small pieces of metal
+  col: carry a gun
+terrific = estupendo, fantástico #adj
+  id: en-b1-0818
+  ipa: təˈrɪfɪk
+  ff: sí
+  n: Cuidado: terrific no es «terrorífico». Es algo muy bueno.
+  def: very good or very great
+  col: a terrific idea
 
 == en-b1-cultura | B1 | Cultura y tradiciones | Habla de fiestas, arte, comida típica y buenos modales.
 
@@ -2740,6 +2773,34 @@ roll = rodar; rollo #v
   id: en-b1-0799
   def: to move by turning over and over
   col: roll a ball
+prize = premio #s
+  id: en-b1-0819
+  def: something that you get for winning or doing very well
+  col: win a prize
+contest = concurso, competencia #s
+  id: en-b1-0820
+  ff: sí
+  n: Cuidado: contest no es «contestar». Contestar se dice answer.
+  def: a game or event where people try to win
+  col: win a contest
+attempt = intento #s
+  id: en-b1-0821
+  ff: sí
+  n: Cuidado: attempt no es «atentado». Un atentado se dice attack.
+  def: an act of trying to do something difficult
+  col: make an attempt
+miserable = muy triste, desdichado #adj
+  id: en-b1-0822
+  ff: sí
+  n: Cuidado: miserable no es «miserable» (ruin, tacaño). Es estar muy infeliz; tacaño se dice stingy.
+  def: very unhappy
+  col: feel miserable
+disgust = asco, repugnancia #s
+  id: en-b1-0823
+  ff: sí
+  n: Cuidado: disgust no es «disgusto» (molestia). Es asco; un disgusto se dice upset.
+  def: a strong feeling of not liking something, because it is dirty or bad
+  col: a look of disgust
 
 == en-b1-ciencia | B1 | Ciencia cotidiana | Explica cómo funcionan las cosas y saca conclusiones.
 
@@ -2815,6 +2876,10 @@ oxygen = oxígeno #s
   def: the gas in the air that we need to breathe
   col: lack of oxygen
   inc: sí
+mold = moho #s
+  id: en-b1-0824
+  def: a soft green or black layer that grows on old food
+  col: mold on bread
 
 -- en-b1-ciencia-l3 | El cuerpo humano
 brain = cerebro #s
@@ -3022,6 +3087,13 @@ delegate = delegar #v
   id: en-b1-0623
   def: to give a task to another person
   col: delegate work
+involve = implicar, involucrar #v
+  id: en-b1-0811
+  ipa: ɪnˈvɑlv
+  ff: sí
+  n: Cuidado: involve no es «envolver». Envolver se dice wrap.
+  def: to have a person or a thing as a necessary part
+  col: involve everyone
 
 -- en-b1-reuniones-l3 | Reglas y permisos
 permission = permiso #s
@@ -3099,6 +3171,19 @@ tension = tensión #s
   def: a feeling of stress between people
   col: tension in the office
   inc: sí
+ignore = no hacer caso, ignorar a propósito #v
+  id: en-b1-0812
+  ipa: ɪɡˈnɔr
+  ff: sí
+  n: Cuidado: ignore no es «ignorar» (no saber). Es no hacer caso.
+  def: to pay no attention to someone or something
+  col: ignore a message
+advise = aconsejar #v
+  id: en-b1-0813
+  ff: sí
+  n: Cuidado: advise no es «avisar». Avisar se dice let someone know o warn.
+  def: to tell someone what you think is best to do
+  col: advise a friend
 
 -- en-b1-reuniones-l5 | Lamentar y reprochar
 excuse = excusa, disculpa #s
@@ -3526,6 +3611,18 @@ career path = trayectoria profesional #s
   id: en-b1-0717
   def: the series of jobs that a person has
   col: choose a career path
+professor = profesor universitario #s
+  id: en-b1-0809
+  ff: sí
+  n: Cuidado: professor no es cualquier «profesor». Es el de universidad; el de colegio es teacher.
+  def: a teacher at a university
+  col: a university professor
+effective = eficaz #adj
+  id: en-b1-0810
+  ff: sí
+  n: Cuidado: effective no es «efectivo» (dinero). El efectivo es cash.
+  def: working well and giving the result that you want
+  col: an effective plan
 
 -- en-b1-metas-l3 | Planes de vida
 settle down = establecerse #v
@@ -3628,10 +3725,10 @@ next decade = la próxima década #expr
   id: en-b1-0740
   def: the ten years after this one
   col: in the next decade
-at this time next year = por esta época el próximo año #expr
+this time next year = por esta época el próximo año #expr
   id: en-b1-0741
   def: at the same time one year from now
-  col: at this time next year, I will be working
+  col: this time next year, I will be working
 
 -- en-b1-metas-l6 | Esfuerzo y progreso
 prepare = preparar(se) #v
@@ -3670,3 +3767,41 @@ sacrifice = sacrificio, sacrificar #s
   id: en-b1-0749
   def: giving up something important for another thing
   col: make a sacrifice
+
+-- en-b1-metas-l7 | Formar palabras
+kindness = amabilidad, bondad #s
+  id: en-b1-0825
+  def: the quality of being kind
+  col: thank someone for their kindness
+  inc: sí
+width = ancho #s
+  id: en-b1-0826
+  def: how wide something is
+  col: the width of a door
+careless = descuidado #adj
+  id: en-b1-0827
+  def: not thinking enough about what you do
+  col: a careless mistake
+refusal = negativa, rechazo #s
+  id: en-b1-0828
+  def: saying no to something that someone asks you to do
+  col: a refusal to help
+useless = inútil #adj
+  id: en-b1-0829
+  def: not helpful, not working
+  col: a useless tool
+sadness = tristeza #s
+  id: en-b1-0830
+  def: the feeling of being sad
+  col: feel sadness
+  inc: sí
+arrival = llegada #s
+  id: en-b1-0831
+  ipa: əˈraɪvəl
+  def: the act of getting to a place
+  col: the time of arrival
+darkness = oscuridad #s
+  id: en-b1-0832
+  def: when there is no light
+  col: sit in the darkness
+  inc: sí
