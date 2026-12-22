@@ -124,7 +124,8 @@ export function CreditsPage() {
         <Section title="Voces grabadas">
           <CreditList items={VOICES} />
           <p className="mt-2 px-1 text-sm text-ink-3">
-            Los textos sin audio grabado se leen con la voz de tu navegador o de tu teléfono.
+            Los textos sin audio grabado se leen con la voz de tu navegador o de tu teléfono. El francés todavía no tiene audio
+            grabado: por ahora suena así en todo el curso.
           </p>
         </Section>
 

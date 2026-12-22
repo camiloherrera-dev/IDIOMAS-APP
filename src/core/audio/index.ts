@@ -11,7 +11,7 @@
  * - Chrome puede no avisar el final si el enunciado se recolecta: se guarda una referencia.
  * - Si el navegador bloquea el audio, `onBlocked` avisa para mostrar "toca para escuchar".
  *
- * Audio pregrabado: para los idiomas con `public/audio/<idioma>/manifest.json` (chino, alemán y portugués) se
+ * Audio pregrabado: para los idiomas con `public/audio/<idioma>/manifest.json` (chino, alemán, portugués e inglés; el francés todavía no) se
  * reproduce el MP3 de una voz neuronal; lo que no está pregrabado, o falla al cargar, cae a la voz
  * del navegador como siempre.
  */

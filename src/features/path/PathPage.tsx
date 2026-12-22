@@ -143,6 +143,15 @@ export function PathPage() {
         </p>
       )}
 
+      {lang.preparing?.note && (
+        <p
+          className="mx-5 mt-3 rounded-[0.9rem] bg-sunken px-4 py-2.5 text-sm text-ink-2 lg:max-w-xl"
+          data-testid="path-preparing"
+        >
+          <span className="font-semibold text-ink">{lang.name}: en preparación.</span> {lang.preparing.note}
+        </p>
+      )}
+
       {locked && (
         <TrialLock
           title={`${levelName(level)} está en la versión completa`}
@@ -311,6 +320,23 @@ export function PathPage() {
             </section>
           );
         })}
+
+        {lang.preparing && lang.preparing.upcoming.length > 0 && !locked && level === levels[levels.length - 1] && (
+          <section aria-labelledby="proximamente" className="lg:max-w-xl" data-testid="path-upcoming">
+            <h2 id="proximamente" className="text-lg font-bold">
+              Próximos niveles
+            </h2>
+            <ul className="mt-3 grid gap-2">
+              {lang.preparing.upcoming.map((id) => (
+                <li key={id} className="flex items-center gap-3 rounded-[var(--radius-control)] bg-sunken px-4 py-3 text-ink-2">
+                  <LockSimple size={16} weight="fill" aria-hidden />
+                  <span className="flex-1 font-semibold">{id}</span>
+                  <span className="text-sm">Próximamente</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
     </div>
   );

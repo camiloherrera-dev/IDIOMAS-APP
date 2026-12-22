@@ -179,7 +179,7 @@ Para llegar a HSK 5 falta traducir sus 1.600 palabras en `es/h5.txt` y añadir `
 
 ## Diseño
 
-- **Color**: neutros fríos y un acento por idioma (verde para el portugués, bermellón para el chino, azul para el alemán), definidos como tokens OKLCH en `src/styles/index.css`. Hay modo claro y oscuro.
+- **Color**: neutros fríos y un acento por idioma (bermellón para el chino, violeta para el inglés, azul para el alemán, verde para el portugués y frambuesa para el francés), definidos como tokens OKLCH en `src/styles/index.css`. Hay modo claro y oscuro.
 - **Forma**: las tarjetas tienen esquinas de 22 px, los controles de 16 px y los chips son píldoras.
 - **Tipografía**: Plus Jakarta Sans. Para el chino se usa Noto Sans SC, que solo se descarga si estudias chino.
 - **Movimiento**: animaciones cortas que solo usan `transform` y `opacity`, y que respetan `prefers-reduced-motion`.

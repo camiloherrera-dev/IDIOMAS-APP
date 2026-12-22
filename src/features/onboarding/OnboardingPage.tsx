@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router';
 import { LangBadge } from '@/components/LangBadge';
+import { PreparingTag } from '@/components/PreparingTag';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { IconButton } from '@/components/ui/IconButton';
@@ -123,7 +124,7 @@ export function OnboardingPage() {
           {step === 1 && (
             <>
               <h1 className="text-[2rem] leading-tight font-bold tracking-tight">¿Qué quieres aprender?</h1>
-              <p className="mt-2 text-ink-2">Puedes elegir los dos y cambiar con un toque.</p>
+              <p className="mt-2 text-ink-2">Puedes elegir varios y cambiar con un toque.</p>
               <div className="mt-8 grid gap-3">
                 {languages.map((l) => {
                   const on = langs.includes(l.id);
@@ -140,7 +141,10 @@ export function OnboardingPage() {
                     >
                       <LangBadge lang={l} size="lg" />
                       <span className="flex-1">
-                        <span className="block text-lg font-bold">{l.name}</span>
+                        <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                          <span className="text-lg font-bold">{l.name}</span>
+                          <PreparingTag lang={l} />
+                        </span>
                         <span lang={l.locale} className="block text-ink-3">
                           {l.nativeName} · {l.levels[0].name}
                         </span>

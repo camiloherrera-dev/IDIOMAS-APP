@@ -4,6 +4,7 @@ import type { LanguagePack } from '@/core/types';
 import { updateProfile, type Profile } from '@/db';
 import { languages } from '@/languages';
 import { LangBadge } from './LangBadge';
+import { PreparingTag } from './PreparingTag';
 import { cn } from './ui/cn';
 import { Sheet } from './ui/Sheet';
 
@@ -61,7 +62,10 @@ export function LanguageSwitcher({
               >
                 <LangBadge lang={l} />
                 <span className="flex-1">
-                  <span className="block font-semibold">{l.name}</span>
+                  <span className="flex flex-wrap items-center gap-x-2">
+                    <span className="font-semibold">{l.name}</span>
+                    <PreparingTag lang={l} />
+                  </span>
                   <span lang={l.locale} className="block text-sm text-ink-3">
                     {l.nativeName}
                   </span>
@@ -83,7 +87,10 @@ export function LanguageSwitcher({
                     className="pressable flex w-full items-center gap-3 rounded-[var(--radius-control)] px-3 py-3 text-left hover:bg-sunken"
                   >
                     <LangBadge lang={l} />
-                    <span className="flex-1 font-semibold">{l.name}</span>
+                    <span className="flex flex-1 flex-wrap items-center gap-x-2">
+                      <span className="font-semibold">{l.name}</span>
+                      <PreparingTag lang={l} />
+                    </span>
                     <Plus size={18} weight="bold" className="text-ink-3" />
                   </button>
                 </li>

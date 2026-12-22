@@ -6,12 +6,15 @@ import { frenchIntroFacts, frenchWordGrammar } from './utils/grammar';
 
 /**
  * Francés para hispanohablantes, de A1 a B2 (PLAN_CURSO_FRANCES.md). El contenido se genera con
- * content-src/fr/build.py. En preparación: no se muestra en la app publicada hasta que A1 tenga audio y esté
- * revisado (ver src/languages/index.ts).
+ * content-src/fr/build.py. Publicado «en preparación» (pedido de Camilo, 21 dic. 2026): A1 a B2 con contenido, sin audio
+ * grabado todavía (usa la voz del dispositivo). Cuando haya audio y revisión, se quita `preparing`.
  */
 const fr: LanguagePack = {
   id: 'fr',
-  draft: true,
+  preparing: {
+    upcoming: [],
+    note: 'Mientras grabamos el audio, las palabras y frases suenan con la voz francesa de tu dispositivo.',
+  },
   name: 'Francés',
   nativeName: 'Français',
   glyph: 'Fr',
@@ -22,9 +25,10 @@ const fr: LanguagePack = {
   wordSeparator: ' ',
   features: { conjugation: true, gender: true, romanization: null },
   theme: {
-    accent: 'oklch(0.5 0.13 255)',
-    accentDark: 'oklch(0.76 0.11 255)',
-    secondary: 'oklch(0.7 0.16 25)',
+    // frambuesa: el azul quedaba igual al del alemán (250) en la lista de idiomas
+    accent: 'oklch(0.5 0.15 355)',
+    accentDark: 'oklch(0.75 0.12 355)',
+    secondary: 'oklch(0.8 0.1 245)',
   },
   levels: [
     { id: 'A1', name: 'A1 · Principiante' },

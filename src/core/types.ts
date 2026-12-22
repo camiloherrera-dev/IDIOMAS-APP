@@ -110,6 +110,16 @@ export interface LanguagePack {
    * compilar con VITE_BORRADORES=1, para revisarlo antes de abrirlo a los usuarios.
    */
   draft?: boolean;
+  /**
+   * idioma publicado pero incompleto: se ve con la marca «En preparación» y la ruta avisa qué niveles vienen.
+   * `levels` solo lista los niveles que ya tienen contenido (así los rangos no esperan niveles vacíos).
+   */
+  preparing?: {
+    /** niveles que todavía no existen, en orden («A2», «B1») */
+    upcoming: string[];
+    /** aviso corto para la ruta (por ejemplo, que el audio usa la voz del navegador) */
+    note?: string;
+  };
   name: string;
   nativeName: string;
   /** glifo corto para la insignia del idioma ("Pt", "中") */

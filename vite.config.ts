@@ -51,7 +51,7 @@ export default defineConfig({
       manifest: {
         name: 'Hanko',
         short_name: 'Hanko',
-        description: 'Estudia portugués, chino y alemán a diario, con repaso espaciado y práctica activa.',
+        description: 'Estudia chino, inglés, alemán, portugués y francés a diario, con repaso espaciado y práctica activa.',
         lang: 'es',
         start_url: base,
         scope: base,
