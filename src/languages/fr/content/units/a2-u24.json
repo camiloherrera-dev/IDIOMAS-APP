@@ -1,0 +1,861 @@
+{
+ "id": "fr-a2-cuisine",
+ "title": "Comida y cocina",
+ "description": "Sigue una receta, pide ingredientes en el mercado y cocina con otros.",
+ "level": "A2",
+ "lessons": [
+  {
+   "id": "fr-a2-cuisine-l1",
+   "unit": "fr-a2-cuisine",
+   "title": "En la cocina",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-casserole",
+    "fr-w-poele",
+    "fr-w-four",
+    "fr-w-frigo",
+    "fr-w-assiette",
+    "fr-w-couteau",
+    "fr-w-fourchette",
+    "fr-w-cuillere",
+    "fr-w-tasse"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Mets l'eau dans la [casserole], pas dans la [tasse].",
+     "tr": "Pon el agua en la olla, no en la taza."
+    },
+    {
+     "text": "La [poêle] est très chaude.",
+     "tr": "El sartén está muy caliente."
+    },
+    {
+     "text": "Le poulet est dans le [four].",
+     "tr": "El pollo está en el horno."
+    },
+    {
+     "text": "Il n'y a rien dans le [frigo].",
+     "tr": "No hay nada en la nevera."
+    },
+    {
+     "text": "Tu peux me passer une [assiette] ?",
+     "tr": "¿Me puedes pasar un plato?"
+    },
+    {
+     "text": "Ce [couteau] n'est pas très bon.",
+     "tr": "Este cuchillo no es muy bueno."
+    },
+    {
+     "text": "Il me manque une [fourchette].",
+     "tr": "Me falta un tenedor."
+    },
+    {
+     "text": "Prends une [cuillère] pour la soupe.",
+     "tr": "Coge una cuchara para la sopa."
+    }
+   ],
+   "choices": [
+    "casserole",
+    "tasse",
+    "poêle",
+    "four",
+    "frigo",
+    "assiette",
+    "couteau",
+    "fourchette",
+    "cuillère",
+    "farine",
+    "sel",
+    "poivre",
+    "d'huile",
+    "oignons",
+    "d'ail",
+    "pommes",
+    "de",
+    "terre",
+    "carottes",
+    "recette",
+    "cuisiner",
+    "Épluche",
+    "Coupe",
+    "Ajoute",
+    "mélange",
+    "verse",
+    "cuire",
+    "goûter",
+    "ajoute",
+    "morceau",
+    "pot",
+    "tranche",
+    "jambon",
+    "bœuf",
+    "citron",
+    "frais",
+    "mûres",
+    "brûler",
+    "goût",
+    "salée",
+    "sucré",
+    "pâtes",
+    "sent"
+   ]
+  },
+  {
+   "id": "fr-a2-cuisine-l2",
+   "unit": "fr-a2-cuisine",
+   "title": "Los ingredientes",
+   "level": "A2",
+   "kind": "vocab",
+   "intro": "pronom-en",
+   "vocab": [
+    "fr-w-farine",
+    "fr-w-sel",
+    "fr-w-poivre",
+    "fr-w-huile",
+    "fr-w-oignon",
+    "fr-w-ail",
+    "fr-w-pomme-de-terre",
+    "fr-w-carotte"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Il faut un peu de [farine].",
+     "tr": "Se necesita un poco de harina."
+    },
+    {
+     "text": "N'oublie pas le [sel] et le [poivre] !",
+     "tr": "¡No olvides la sal y la pimienta!"
+    },
+    {
+     "text": "J'ai besoin [d'huile] pour la salade.",
+     "tr": "Necesito aceite para la ensalada."
+    },
+    {
+     "text": "Il y a deux [oignons] dans le frigo.",
+     "tr": "Hay dos cebollas en la nevera."
+    },
+    {
+     "text": "Je mets beaucoup [d'ail] dans la sauce.",
+     "tr": "Le pongo mucho ajo a la salsa."
+    },
+    {
+     "text": "Nous achetons des [pommes] [de] [terre] au marché.",
+     "tr": "Compramos papas en el mercado."
+    },
+    {
+     "text": "Les [carottes] sont bonnes pour la santé.",
+     "tr": "Las zanahorias son buenas para la salud."
+    }
+   ],
+   "choices": [
+    "casserole",
+    "tasse",
+    "poêle",
+    "four",
+    "frigo",
+    "assiette",
+    "couteau",
+    "fourchette",
+    "cuillère",
+    "farine",
+    "sel",
+    "poivre",
+    "d'huile",
+    "oignons",
+    "d'ail",
+    "pommes",
+    "de",
+    "terre",
+    "carottes",
+    "recette",
+    "cuisiner",
+    "Épluche",
+    "Coupe",
+    "Ajoute",
+    "mélange",
+    "verse",
+    "cuire",
+    "goûter",
+    "ajoute",
+    "morceau",
+    "pot",
+    "tranche",
+    "jambon",
+    "bœuf",
+    "citron",
+    "frais",
+    "mûres",
+    "brûler",
+    "goût",
+    "salée",
+    "sucré",
+    "pâtes",
+    "sent"
+   ]
+  },
+  {
+   "id": "fr-g-pronom-en",
+   "unit": "fr-a2-cuisine",
+   "title": "El pronombre en",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "pronom-en",
+   "skill": "pronom-en",
+   "sentences": [
+    {
+     "text": "Tu veux du sel ? Oui, [j'en] veux un peu.",
+     "tr": "¿Quieres sal? Sí, un poco."
+    },
+    {
+     "text": "Des œufs ? Il y [en] a six dans le frigo.",
+     "tr": "¿Huevos? Hay seis en la nevera."
+    },
+    {
+     "text": "Ces tomates sont belles, [j'en] prends quatre.",
+     "tr": "Estos tomates están bonitos, llevo cuatro."
+    },
+    {
+     "text": "La farine ? Il n'y [en] a plus.",
+     "tr": "¿La harina? Ya no queda."
+    },
+    {
+     "text": "Tu manges des carottes ? Non, je [n'en] mange pas.",
+     "tr": "¿Comes zanahorias? No, no como."
+    },
+    {
+     "text": "Les oignons ? [J'en] achète beaucoup.",
+     "tr": "¿Las cebollas? Compro muchas."
+    },
+    {
+     "text": "Il reste du gâteau, tu [en] veux ?",
+     "tr": "Queda torta, ¿quieres?"
+    }
+   ],
+   "choices": [
+    "en",
+    "y",
+    "le",
+    "la"
+   ]
+  },
+  {
+   "id": "fr-a2-cuisine-l3",
+   "unit": "fr-a2-cuisine",
+   "title": "La receta",
+   "level": "A2",
+   "kind": "vocab",
+   "intro": "imperatif-pronoms",
+   "vocab": [
+    "fr-w-recette",
+    "fr-w-cuisiner",
+    "fr-w-eplucher",
+    "fr-w-couper",
+    "fr-w-ajouter",
+    "fr-w-melanger",
+    "fr-w-verser",
+    "fr-w-cuire",
+    "fr-w-gouter-v"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Tu as la [recette] de cette soupe ?",
+     "tr": "¿Tienes la receta de esta sopa?"
+    },
+    {
+     "text": "Mon père adore [cuisiner] le dimanche.",
+     "tr": "A mi papá le encanta cocinar los domingos."
+    },
+    {
+     "text": "[Épluche] les pommes de terre, s'il te plaît.",
+     "tr": "Pela las papas, por favor."
+    },
+    {
+     "text": "[Coupe] les oignons en quatre.",
+     "tr": "Corta las cebollas en cuatro."
+    },
+    {
+     "text": "[Ajoute] le sel et [mélange] bien.",
+     "tr": "Agrega la sal y revuelve bien."
+    },
+    {
+     "text": "Elle [verse] le lait dans la casserole.",
+     "tr": "Ella echa la leche en la olla."
+    },
+    {
+     "text": "Il faut [cuire] les carottes vingt minutes.",
+     "tr": "Hay que cocinar las zanahorias veinte minutos."
+    },
+    {
+     "text": "Tu veux [goûter] ma soupe ?",
+     "tr": "¿Quieres probar mi sopa?"
+    },
+    {
+     "text": "Il [ajoute] qu'il est occupé.",
+     "tr": "Él agrega que está ocupado."
+    }
+   ],
+   "choices": [
+    "casserole",
+    "tasse",
+    "poêle",
+    "four",
+    "frigo",
+    "assiette",
+    "couteau",
+    "fourchette",
+    "cuillère",
+    "farine",
+    "sel",
+    "poivre",
+    "d'huile",
+    "oignons",
+    "d'ail",
+    "pommes",
+    "de",
+    "terre",
+    "carottes",
+    "recette",
+    "cuisiner",
+    "Épluche",
+    "Coupe",
+    "Ajoute",
+    "mélange",
+    "verse",
+    "cuire",
+    "goûter",
+    "ajoute",
+    "morceau",
+    "pot",
+    "tranche",
+    "jambon",
+    "bœuf",
+    "citron",
+    "frais",
+    "mûres",
+    "brûler",
+    "goût",
+    "salée",
+    "sucré",
+    "pâtes",
+    "sent"
+   ]
+  },
+  {
+   "id": "fr-g-imperatif-pronoms",
+   "unit": "fr-a2-cuisine",
+   "title": "El imperativo con pronombres",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "imperatif-pronoms",
+   "skill": "imperatif-pronoms",
+   "sentences": [
+    {
+     "text": "Le sel ? Mets-[le] dans la soupe.",
+     "tr": "¿La sal? Ponla en la sopa."
+    },
+    {
+     "text": "La viande est prête, coupe-[la].",
+     "tr": "La carne está lista, córtala."
+    },
+    {
+     "text": "Les carottes ? Épluche-[les], s'il te plaît.",
+     "tr": "¿Las zanahorias? Pélalas, por favor."
+    },
+    {
+     "text": "Il est bon, ce gâteau : prends-[en] !",
+     "tr": "Esta torta está rica: ¡come!"
+    },
+    {
+     "text": "L'huile ? Ne [la] verse pas maintenant.",
+     "tr": "¿El aceite? No lo eches todavía."
+    },
+    {
+     "text": "Ce couteau est sale, ne [le] prends pas.",
+     "tr": "Ese cuchillo está sucio, no lo cojas."
+    },
+    {
+     "text": "Aide-[moi], les pâtes vont brûler !",
+     "tr": "¡Ayúdame, que se va a quemar la pasta!"
+    },
+    {
+     "text": "La crème est mauvaise, [n'en] mets pas.",
+     "tr": "La crema está mala, no le eches."
+    }
+   ],
+   "choices": [
+    "le",
+    "la",
+    "les",
+    "en",
+    "moi"
+   ]
+  },
+  {
+   "id": "fr-a2-cuisine-l4",
+   "unit": "fr-a2-cuisine",
+   "title": "En el mercado",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-morceau",
+    "fr-w-tranche",
+    "fr-w-pot",
+    "fr-w-jambon",
+    "fr-w-b-uf",
+    "fr-w-citron",
+    "fr-w-frais",
+    "fr-w-mur-adj"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "J'achète un [morceau] de fromage et un [pot] de confiture.",
+     "tr": "Compro un pedazo de queso y un frasco de mermelada."
+    },
+    {
+     "text": "Une [tranche] de pain avec du beurre.",
+     "tr": "Una tajada de pan con mantequilla."
+    },
+    {
+     "text": "Quatre tranches de [jambon], s'il vous plaît.",
+     "tr": "Cuatro tajadas de jamón, por favor."
+    },
+    {
+     "text": "Le [bœuf] est plus cher que le poulet.",
+     "tr": "La carne de res es más cara que el pollo."
+    },
+    {
+     "text": "Mets un peu de [citron] sur le poisson.",
+     "tr": "Ponle un poco de limón al pescado."
+    },
+    {
+     "text": "Ce poisson est très [frais].",
+     "tr": "Este pescado está muy fresco."
+    },
+    {
+     "text": "Les fraises sont bien [mûres].",
+     "tr": "Las fresas están bien maduras."
+    }
+   ],
+   "choices": [
+    "casserole",
+    "tasse",
+    "poêle",
+    "four",
+    "frigo",
+    "assiette",
+    "couteau",
+    "fourchette",
+    "cuillère",
+    "farine",
+    "sel",
+    "poivre",
+    "d'huile",
+    "oignons",
+    "d'ail",
+    "pommes",
+    "de",
+    "terre",
+    "carottes",
+    "recette",
+    "cuisiner",
+    "Épluche",
+    "Coupe",
+    "Ajoute",
+    "mélange",
+    "verse",
+    "cuire",
+    "goûter",
+    "ajoute",
+    "morceau",
+    "pot",
+    "tranche",
+    "jambon",
+    "bœuf",
+    "citron",
+    "frais",
+    "mûres",
+    "brûler",
+    "goût",
+    "salée",
+    "sucré",
+    "pâtes",
+    "sent"
+   ]
+  },
+  {
+   "id": "fr-a2-cuisine-l5",
+   "unit": "fr-a2-cuisine",
+   "title": "A comer",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-gout",
+    "fr-w-sale-adj",
+    "fr-w-sucre-adj",
+    "fr-w-pates",
+    "fr-w-bruler",
+    "fr-w-sentir"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Tu vas te [brûler] avec le thé.",
+     "tr": "Te vas a quemar con el té."
+    },
+    {
+     "text": "Ce fromage a un [goût] très fort.",
+     "tr": "Este queso tiene un sabor muy fuerte."
+    },
+    {
+     "text": "La soupe est trop [salée] et le café trop [sucré].",
+     "tr": "La sopa está demasiado salada y el café demasiado dulce."
+    },
+    {
+     "text": "Les enfants adorent les [pâtes].",
+     "tr": "A los niños les encanta la pasta."
+    },
+    {
+     "text": "Vite, le gâteau va [brûler] !",
+     "tr": "¡Rápido, que se va a quemar la torta!"
+    },
+    {
+     "text": "Ça [sent] très bon chez toi.",
+     "tr": "En tu casa huele muy rico."
+    }
+   ],
+   "choices": [
+    "casserole",
+    "tasse",
+    "poêle",
+    "four",
+    "frigo",
+    "assiette",
+    "couteau",
+    "fourchette",
+    "cuillère",
+    "farine",
+    "sel",
+    "poivre",
+    "d'huile",
+    "oignons",
+    "d'ail",
+    "pommes",
+    "de",
+    "terre",
+    "carottes",
+    "recette",
+    "cuisiner",
+    "Épluche",
+    "Coupe",
+    "Ajoute",
+    "mélange",
+    "verse",
+    "cuire",
+    "goûter",
+    "ajoute",
+    "morceau",
+    "pot",
+    "tranche",
+    "jambon",
+    "bœuf",
+    "citron",
+    "frais",
+    "mûres",
+    "brûler",
+    "goût",
+    "salée",
+    "sucré",
+    "pâtes",
+    "sent"
+   ]
+  },
+  {
+   "id": "fr-a2-e-escucha-on-fait-la-cuisine",
+   "unit": "fr-a2-cuisine",
+   "title": "Escucha: on fait la cuisine",
+   "level": "A2",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Qu'est-ce qu'on prépare ce soir ?"
+      },
+      {
+       "s": "M",
+       "text": "Une soupe. Tu peux éplucher les carottes et les pommes de terre ?"
+      },
+      {
+       "s": "F",
+       "text": "D'accord. Et toi, coupe les oignons."
+      }
+     ],
+     "question": "Qu'est-ce que la femme doit faire ?",
+     "options": [
+      "éplucher les légumes",
+      "couper les oignons",
+      "acheter des carottes"
+     ],
+     "answer": 0,
+     "tr": "Dos personas preparan una sopa."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Il reste des œufs ?"
+      },
+      {
+       "s": "F",
+       "text": "Oui, il y en a deux."
+      },
+      {
+       "s": "M",
+       "text": "Pour le gâteau, il en faut quatre. Je vais au supermarché."
+      }
+     ],
+     "question": "Combien d'œufs est-ce qu'il manque pour le gâteau ?",
+     "options": [
+      "deux",
+      "quatre",
+      "six"
+     ],
+     "answer": 0,
+     "tr": "Faltan huevos para una torta."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Goûte la sauce. Elle est bonne ?"
+      },
+      {
+       "s": "M",
+       "text": "Non, elle est trop salée. Ajoute un peu de crème."
+      }
+     ],
+     "question": "Quel est le problème avec la sauce ?",
+     "options": [
+      "elle a trop de sel",
+      "elle est trop sucrée",
+      "elle est froide"
+     ],
+     "answer": 0,
+     "tr": "Alguien prueba una salsa."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "Aujourd'hui au marché : les fraises bien mûres à trois euros la boîte, et le jambon à deux euros les quatre tranches."
+      }
+     ],
+     "question": "Combien coûte une boîte de fraises ?",
+     "options": [
+      "trois euros",
+      "deux euros",
+      "quatre euros"
+     ],
+     "answer": 0,
+     "tr": "Anuncio de precios en un mercado."
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-r-la-soupe-de-ma-grand-mere",
+   "unit": "fr-a2-cuisine",
+   "title": "Lectura: La soupe de ma grand-mère",
+   "level": "A2",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "La soupe de ma grand-mère",
+     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut.",
+     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren.",
+     "question": "Qu'est-ce que la grand-mère fait d'abord ?",
+     "options": [
+      "elle épluche les légumes",
+      "elle met la crème",
+      "elle cuit la soupe"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "La soupe de ma grand-mère",
+     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut.",
+     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren.",
+     "question": "Combien de temps est-ce que la soupe doit cuire ?",
+     "options": [
+      "trente minutes",
+      "treize minutes",
+      "une heure"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "La soupe de ma grand-mère",
+     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut.",
+     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren.",
+     "question": "Qu'est-ce qu'elle ajoute à la soupe après trente minutes ?",
+     "options": [
+      "un peu de crème",
+      "un peu de citron",
+      "du fromage"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una receta sencilla que te guste.",
+     "must": [
+      "couper",
+      "ajouter",
+      "cuire"
+     ],
+     "mustForms": [
+      [
+       "coupa",
+       "coupai",
+       "coupaient",
+       "coupais",
+       "coupait",
+       "coupant",
+       "coupas",
+       "coupe",
+       "coupent",
+       "couper",
+       "coupera",
+       "couperai",
+       "couperaient",
+       "couperais",
+       "couperait",
+       "couperas",
+       "couperez",
+       "couperiez",
+       "couperions",
+       "couperons",
+       "couperont",
+       "coupes",
+       "coupez",
+       "coupiez",
+       "coupions",
+       "coupons",
+       "coupâmes",
+       "coupâtes",
+       "coupèrent",
+       "coupé",
+       "coupée",
+       "coupées",
+       "coupés"
+      ],
+      [
+       "ajouta",
+       "ajoutai",
+       "ajoutaient",
+       "ajoutais",
+       "ajoutait",
+       "ajoutant",
+       "ajoutas",
+       "ajoute",
+       "ajoutent",
+       "ajouter",
+       "ajoutera",
+       "ajouterai",
+       "ajouteraient",
+       "ajouterais",
+       "ajouterait",
+       "ajouteras",
+       "ajouterez",
+       "ajouteriez",
+       "ajouterions",
+       "ajouterons",
+       "ajouteront",
+       "ajoutes",
+       "ajoutez",
+       "ajoutiez",
+       "ajoutions",
+       "ajoutons",
+       "ajoutâmes",
+       "ajoutâtes",
+       "ajoutèrent",
+       "ajouté",
+       "ajoutée",
+       "ajoutées",
+       "ajoutés"
+      ],
+      [
+       "cuira",
+       "cuirai",
+       "cuiraient",
+       "cuirais",
+       "cuirait",
+       "cuiras",
+       "cuire",
+       "cuirez",
+       "cuiriez",
+       "cuirions",
+       "cuirons",
+       "cuiront",
+       "cuis",
+       "cuisaient",
+       "cuisais",
+       "cuisait",
+       "cuisant",
+       "cuise",
+       "cuisent",
+       "cuises",
+       "cuisez",
+       "cuisiez",
+       "cuisions",
+       "cuisirent",
+       "cuisis",
+       "cuisit",
+       "cuisons",
+       "cuisîmes",
+       "cuisîtes",
+       "cuit",
+       "cuite",
+       "cuites",
+       "cuits"
+      ]
+     ],
+     "minWords": 35,
+     "model": "J'aime les pâtes à la tomate. D'abord, je coupe un oignon et deux tomates. Je les mets dans une poêle avec de l'huile. J'ajoute de l'ail et du sel. Les pâtes doivent cuire dix minutes. C'est délicieux !",
+     "modelTr": "Me gusta la pasta con tomate. Primero corto una cebolla y dos tomates. Los pongo en un sartén con aceite. Agrego ajo y sal. La pasta se debe cocinar diez minutos. ¡Queda deliciosa!"
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-cuisine-rep",
+   "unit": "fr-a2-cuisine",
+   "title": "Repaso: Comida y cocina",
+   "level": "A2",
+   "kind": "review"
+  }
+ ]
+}

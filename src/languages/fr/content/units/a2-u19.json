@@ -1,0 +1,777 @@
+{
+ "id": "fr-a2-comparer",
+ "title": "Comparar y comprar",
+ "description": "Compra en línea, compara aparatos y di qué opinas de un producto.",
+ "level": "A2",
+ "lessons": [
+  {
+   "id": "fr-a2-comparer-l1",
+   "unit": "fr-a2-comparer",
+   "title": "Comprar en línea",
+   "level": "A2",
+   "kind": "vocab",
+   "intro": "comparatif",
+   "vocab": [
+    "fr-w-commande",
+    "fr-w-colis",
+    "fr-w-livraison",
+    "fr-w-livrer",
+    "fr-w-panier",
+    "fr-w-gratuit",
+    "fr-w-soldes",
+    "fr-w-reduction"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Ma [commande] arrive demain.",
+     "tr": "Mi pedido llega mañana."
+    },
+    {
+     "text": "J'attends un [colis] depuis lundi.",
+     "tr": "Espero un paquete desde el lunes."
+    },
+    {
+     "text": "La [livraison] est [gratuite] ?",
+     "tr": "¿El domicilio es gratis?"
+    },
+    {
+     "text": "Ils [livrent] aussi le dimanche.",
+     "tr": "También entregan los domingos."
+    },
+    {
+     "text": "Ce pantalon est dans mon [panier].",
+     "tr": "Este pantalón está en mi carrito."
+    },
+    {
+     "text": "Pendant les [soldes], tout est moins cher.",
+     "tr": "En las rebajas todo es más barato."
+    },
+    {
+     "text": "Il y a une [réduction] pour les étudiants.",
+     "tr": "Hay un descuento para estudiantes."
+    }
+   ],
+   "choices": [
+    "commande",
+    "colis",
+    "livraison",
+    "gratuite",
+    "livrent",
+    "panier",
+    "soldes",
+    "réduction",
+    "appareil",
+    "L'écran",
+    "batterie",
+    "chargeur",
+    "clavier",
+    "écouteurs",
+    "Allume",
+    "Éteignez",
+    "vraiment",
+    "Éteins",
+    "marque",
+    "léger",
+    "lourd",
+    "rapide",
+    "lent",
+    "crois",
+    "avis",
+    "cher",
+    "meilleur",
+    "pire",
+    "conseillez",
+    "meilleure",
+    "cassé",
+    "rembourser",
+    "échanger",
+    "boîte",
+    "d'occasion",
+    "J'ai",
+    "besoin",
+    "d'"
+   ]
+  },
+  {
+   "id": "fr-a2-comparer-l2",
+   "unit": "fr-a2-comparer",
+   "title": "Los aparatos",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-appareil",
+    "fr-w-ecran",
+    "fr-w-batterie",
+    "fr-w-chargeur",
+    "fr-w-clavier",
+    "fr-w-ecouteurs",
+    "fr-w-allumer",
+    "fr-w-eteindre"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Cet [appareil] est très simple.",
+     "tr": "Este aparato es muy sencillo."
+    },
+    {
+     "text": "[L'écran] de mon portable est trop petit.",
+     "tr": "La pantalla de mi celular es muy pequeña."
+    },
+    {
+     "text": "La [batterie] dure deux jours.",
+     "tr": "La batería dura dos días."
+    },
+    {
+     "text": "Je cherche le [chargeur] de mon ordinateur.",
+     "tr": "Busco el cargador de mi computador."
+    },
+    {
+     "text": "Le [clavier] de cet ordinateur est français.",
+     "tr": "El teclado de este computador es francés."
+    },
+    {
+     "text": "J'écoute de la musique avec mes [écouteurs].",
+     "tr": "Escucho música con mis audífonos."
+    },
+    {
+     "text": "[Allume] la lampe, s'il te plaît.",
+     "tr": "Prende la lámpara, por favor."
+    },
+    {
+     "text": "[Éteignez] vos portables, s'il vous plaît.",
+     "tr": "Apaguen sus celulares, por favor."
+    },
+    {
+     "text": "Ces [écouteurs] sont [vraiment] super.",
+     "tr": "Estos audífonos son de verdad muy buenos."
+    },
+    {
+     "text": "[L'écran] est très grand.",
+     "tr": "La pantalla es muy grande."
+    },
+    {
+     "text": "[Éteins] la lampe, s'il te plaît.",
+     "tr": "Apaga la lámpara, por favor."
+    },
+    {
+     "text": "Tu as un [chargeur] pour mon portable ?",
+     "tr": "¿Tienes un cargador para mi celular?"
+    }
+   ],
+   "choices": [
+    "commande",
+    "colis",
+    "livraison",
+    "gratuite",
+    "livrent",
+    "panier",
+    "soldes",
+    "réduction",
+    "appareil",
+    "L'écran",
+    "batterie",
+    "chargeur",
+    "clavier",
+    "écouteurs",
+    "Allume",
+    "Éteignez",
+    "vraiment",
+    "Éteins",
+    "marque",
+    "léger",
+    "lourd",
+    "rapide",
+    "lent",
+    "crois",
+    "avis",
+    "cher",
+    "meilleur",
+    "pire",
+    "conseillez",
+    "meilleure",
+    "cassé",
+    "rembourser",
+    "échanger",
+    "boîte",
+    "d'occasion",
+    "J'ai",
+    "besoin",
+    "d'"
+   ]
+  },
+  {
+   "id": "fr-a2-comparer-l3",
+   "unit": "fr-a2-comparer",
+   "title": "¿Cómo es el producto?",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-marque",
+    "fr-w-leger",
+    "fr-w-lourd",
+    "fr-w-rapide",
+    "fr-w-lent"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Quelle [marque] tu préfères ?",
+     "tr": "¿Qué marca prefieres?"
+    },
+    {
+     "text": "Ce modèle est très [léger].",
+     "tr": "Este modelo es muy liviano."
+    },
+    {
+     "text": "Mon sac est trop [lourd].",
+     "tr": "Mi bolso pesa demasiado."
+    },
+    {
+     "text": "Ce train est plus [rapide] que le bus.",
+     "tr": "Este tren es más rápido que el bus."
+    },
+    {
+     "text": "L'ancien modèle est très [lent].",
+     "tr": "El modelo anterior es muy lento."
+    }
+   ],
+   "choices": [
+    "commande",
+    "colis",
+    "livraison",
+    "gratuite",
+    "livrent",
+    "panier",
+    "soldes",
+    "réduction",
+    "appareil",
+    "L'écran",
+    "batterie",
+    "chargeur",
+    "clavier",
+    "écouteurs",
+    "Allume",
+    "Éteignez",
+    "vraiment",
+    "Éteins",
+    "marque",
+    "léger",
+    "lourd",
+    "rapide",
+    "lent",
+    "crois",
+    "avis",
+    "cher",
+    "meilleur",
+    "pire",
+    "conseillez",
+    "meilleure",
+    "cassé",
+    "rembourser",
+    "échanger",
+    "boîte",
+    "d'occasion",
+    "J'ai",
+    "besoin",
+    "d'"
+   ]
+  },
+  {
+   "id": "fr-g-comparatif",
+   "unit": "fr-a2-comparer",
+   "title": "El comparativo",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "comparatif",
+   "skill": "comparatif",
+   "sentences": [
+    {
+     "text": "Ce portable est [plus] léger que l'autre.",
+     "tr": "Este celular es más liviano que el otro."
+    },
+    {
+     "text": "Ma valise est [moins] lourde que ton sac.",
+     "tr": "Mi maleta es menos pesada que tu bolso."
+    },
+    {
+     "text": "Le bus est [aussi] rapide que le métro.",
+     "tr": "El bus es tan rápido como el metro."
+    },
+    {
+     "text": "Cette marque est plus chère [que] l'autre.",
+     "tr": "Esta marca es más cara que la otra."
+    },
+    {
+     "text": "Ce modèle est [meilleur] que l'ancien.",
+     "tr": "Este modelo es mejor que el anterior."
+    },
+    {
+     "text": "Mon ordinateur marche [mieux] maintenant.",
+     "tr": "Mi computador funciona mejor ahora."
+    },
+    {
+     "text": "Ici, il y a [plus] de choix.",
+     "tr": "Aquí hay más surtido."
+    }
+   ],
+   "choices": [
+    "plus",
+    "moins",
+    "aussi",
+    "que",
+    "meilleur",
+    "mieux"
+   ]
+  },
+  {
+   "id": "fr-a2-comparer-l4",
+   "unit": "fr-a2-comparer",
+   "title": "Dar la opinión",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-croire",
+    "fr-w-avis",
+    "fr-w-meilleur",
+    "fr-w-pire",
+    "fr-w-conseiller"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je [crois] que c'est une bonne marque.",
+     "tr": "Creo que es una buena marca."
+    },
+    {
+     "text": "À mon [avis], le prix est trop [cher].",
+     "tr": "En mi opinión, el precio es muy alto."
+    },
+    {
+     "text": "C'est le [meilleur] prix du quartier.",
+     "tr": "Es el mejor precio del barrio."
+    },
+    {
+     "text": "La batterie est [pire] qu'avant.",
+     "tr": "La batería es peor que antes."
+    },
+    {
+     "text": "Qu'est-ce que vous me [conseillez] ?",
+     "tr": "¿Qué me recomienda?"
+    },
+    {
+     "text": "Je [crois] que c'est la [meilleure] série de l'année.",
+     "tr": "Creo que es la mejor serie del año."
+    }
+   ],
+   "choices": [
+    "commande",
+    "colis",
+    "livraison",
+    "gratuite",
+    "livrent",
+    "panier",
+    "soldes",
+    "réduction",
+    "appareil",
+    "L'écran",
+    "batterie",
+    "chargeur",
+    "clavier",
+    "écouteurs",
+    "Allume",
+    "Éteignez",
+    "vraiment",
+    "Éteins",
+    "marque",
+    "léger",
+    "lourd",
+    "rapide",
+    "lent",
+    "crois",
+    "avis",
+    "cher",
+    "meilleur",
+    "pire",
+    "conseillez",
+    "meilleure",
+    "cassé",
+    "rembourser",
+    "échanger",
+    "boîte",
+    "d'occasion",
+    "J'ai",
+    "besoin",
+    "d'"
+   ]
+  },
+  {
+   "id": "fr-g-superlatif",
+   "unit": "fr-a2-comparer",
+   "title": "El superlativo",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "superlatif",
+   "skill": "superlatif",
+   "sentences": [
+    {
+     "text": "C'est le modèle [le] plus léger.",
+     "tr": "Es el modelo más liviano."
+    },
+    {
+     "text": "C'est [la] marque la moins chère.",
+     "tr": "Es la marca menos cara."
+    },
+    {
+     "text": "Ce sont les écouteurs [les] plus chers.",
+     "tr": "Son los audífonos más caros."
+    },
+    {
+     "text": "C'est l'appareil le [plus] rapide du magasin.",
+     "tr": "Es el aparato más rápido de la tienda."
+    },
+    {
+     "text": "Voici la livraison la [moins] chère.",
+     "tr": "Este es el domicilio más barato."
+    },
+    {
+     "text": "C'est le [meilleur] site pour comparer les prix.",
+     "tr": "Es el mejor sitio para comparar precios."
+    },
+    {
+     "text": "C'est la [meilleure] boulangerie de la ville.",
+     "tr": "Es la mejor panadería de la ciudad."
+    }
+   ],
+   "choices": [
+    "le",
+    "la",
+    "les",
+    "plus",
+    "moins",
+    "meilleur",
+    "meilleure"
+   ]
+  },
+  {
+   "id": "fr-a2-comparer-l5",
+   "unit": "fr-a2-comparer",
+   "title": "Problemas y devoluciones",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-casse",
+    "fr-w-rembourser",
+    "fr-w-echanger",
+    "fr-w-boite",
+    "fr-w-d-occasion",
+    "fr-w-avoir-besoin-de"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "L'écran est [cassé].",
+     "tr": "La pantalla está rota."
+    },
+    {
+     "text": "Vous pouvez me [rembourser] ?",
+     "tr": "¿Me puede devolver la plata?"
+    },
+    {
+     "text": "Je peux [échanger] ces chaussures ?",
+     "tr": "¿Puedo cambiar estos zapatos?"
+    },
+    {
+     "text": "Voici la [boîte] et le ticket.",
+     "tr": "Aquí están la caja y el recibo."
+    },
+    {
+     "text": "J'ai acheté un vélo [d'occasion].",
+     "tr": "Compré una bicicleta de segunda."
+    },
+    {
+     "text": "[J'ai] [besoin] d'un nouveau chargeur.",
+     "tr": "Necesito un cargador nuevo."
+    },
+    {
+     "text": "Nous avons [besoin] d'un appartement près de l'université.",
+     "tr": "Necesitamos un apartamento cerca de la universidad."
+    },
+    {
+     "text": "Il reste une [boîte] de tomates.",
+     "tr": "Queda una lata de tomates."
+    },
+    {
+     "text": "[J'ai] [besoin] [d'] un conseil.",
+     "tr": "Necesito un consejo."
+    }
+   ],
+   "choices": [
+    "commande",
+    "colis",
+    "livraison",
+    "gratuite",
+    "livrent",
+    "panier",
+    "soldes",
+    "réduction",
+    "appareil",
+    "L'écran",
+    "batterie",
+    "chargeur",
+    "clavier",
+    "écouteurs",
+    "Allume",
+    "Éteignez",
+    "vraiment",
+    "Éteins",
+    "marque",
+    "léger",
+    "lourd",
+    "rapide",
+    "lent",
+    "crois",
+    "avis",
+    "cher",
+    "meilleur",
+    "pire",
+    "conseillez",
+    "meilleure",
+    "cassé",
+    "rembourser",
+    "échanger",
+    "boîte",
+    "d'occasion",
+    "J'ai",
+    "besoin",
+    "d'"
+   ]
+  },
+  {
+   "id": "fr-a2-e-escucha-au-magasin-et-en-ligne",
+   "unit": "fr-a2-comparer",
+   "title": "Escucha: au magasin et en ligne",
+   "level": "A2",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Bonjour, je voudrais échanger ces écouteurs. Ils ne marchent pas."
+      },
+      {
+       "s": "M",
+       "text": "Vous avez le ticket et la boîte ?"
+      },
+      {
+       "s": "F",
+       "text": "Oui, les voici."
+      }
+     ],
+     "question": "Pourquoi la femme est au magasin ?",
+     "options": [
+      "les écouteurs ne marchent pas",
+      "elle veut acheter un chargeur",
+      "elle a oublié son ticket"
+     ],
+     "answer": 0,
+     "tr": "Una clienta quiere cambiar unos audífonos."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Tu penses quoi de mon nouveau portable ?"
+      },
+      {
+       "s": "F",
+       "text": "Il est plus léger que l'ancien. Mais la batterie ?"
+      },
+      {
+       "s": "M",
+       "text": "La batterie est moins bonne."
+      }
+     ],
+     "question": "Quel est le problème du nouveau portable ?",
+     "options": [
+      "la batterie",
+      "l'écran",
+      "le poids"
+     ],
+     "answer": 0,
+     "tr": "Dos amigos comparan un celular nuevo."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Ma commande n'est pas arrivée."
+      },
+      {
+       "s": "M",
+       "text": "Désolé, madame. La livraison, c'est demain."
+      }
+     ],
+     "question": "Quand est-ce que la commande arrive ?",
+     "options": [
+      "demain",
+      "aujourd'hui",
+      "lundi prochain"
+     ],
+     "answer": 0,
+     "tr": "Una mujer reclama un pedido."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Ce clavier coûte vingt euros. Et celui-là ?"
+      },
+      {
+       "s": "F",
+       "text": "Quarante, mais c'est la meilleure marque."
+      }
+     ],
+     "question": "Quel clavier est le moins cher ?",
+     "options": [
+      "le clavier à vingt euros",
+      "le clavier à quarante euros",
+      "les deux ont le même prix"
+     ],
+     "answer": 0,
+     "tr": "Un cliente compara dos teclados."
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-r-un-portable-d-occasion",
+   "unit": "fr-a2-comparer",
+   "title": "Lectura: Un portable d'occasion",
+   "level": "A2",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Un portable d'occasion",
+     "text": "Julie a besoin d'un nouveau portable, mais les nouveaux modèles sont très chers. Elle regarde donc un site de produits d'occasion. Elle compare deux appareils. Le premier est plus léger et moins cher, mais son écran est cassé. Le deuxième est plus ancien, mais il marche très bien et la batterie est meilleure. À son avis, le deuxième est le meilleur choix. Elle le commande. La livraison est gratuite et le colis arrive jeudi.",
+     "tr": "Julie necesita un celular nuevo, pero los modelos nuevos son muy caros. Entonces mira un sitio de productos de segunda. Compara dos aparatos. El primero es más liviano y menos caro, pero tiene la pantalla rota. El segundo es más viejo, pero funciona muy bien y la batería es mejor. En su opinión, el segundo es la mejor elección. Lo pide. El domicilio es gratis y el paquete llega el jueves.",
+     "question": "Pourquoi Julie regarde un site de produits d'occasion ?",
+     "options": [
+      "parce que les nouveaux modèles sont chers",
+      "parce qu'elle veut vendre son ordinateur",
+      "parce que les magasins sont fermés"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Un portable d'occasion",
+     "text": "Julie a besoin d'un nouveau portable, mais les nouveaux modèles sont très chers. Elle regarde donc un site de produits d'occasion. Elle compare deux appareils. Le premier est plus léger et moins cher, mais son écran est cassé. Le deuxième est plus ancien, mais il marche très bien et la batterie est meilleure. À son avis, le deuxième est le meilleur choix. Elle le commande. La livraison est gratuite et le colis arrive jeudi.",
+     "tr": "Julie necesita un celular nuevo, pero los modelos nuevos son muy caros. Entonces mira un sitio de productos de segunda. Compara dos aparatos. El primero es más liviano y menos caro, pero tiene la pantalla rota. El segundo es más viejo, pero funciona muy bien y la batería es mejor. En su opinión, el segundo es la mejor elección. Lo pide. El domicilio es gratis y el paquete llega el jueves.",
+     "question": "Quel est le problème du premier appareil ?",
+     "options": [
+      "l'écran est cassé",
+      "il est trop lourd",
+      "il est trop cher"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Un portable d'occasion",
+     "text": "Julie a besoin d'un nouveau portable, mais les nouveaux modèles sont très chers. Elle regarde donc un site de produits d'occasion. Elle compare deux appareils. Le premier est plus léger et moins cher, mais son écran est cassé. Le deuxième est plus ancien, mais il marche très bien et la batterie est meilleure. À son avis, le deuxième est le meilleur choix. Elle le commande. La livraison est gratuite et le colis arrive jeudi.",
+     "tr": "Julie necesita un celular nuevo, pero los modelos nuevos son muy caros. Entonces mira un sitio de productos de segunda. Compara dos aparatos. El primero es más liviano y menos caro, pero tiene la pantalla rota. El segundo es más viejo, pero funciona muy bien y la batería es mejor. En su opinión, el segundo es la mejor elección. Lo pide. El domicilio es gratis y el paquete llega el jueves.",
+     "question": "Qu'est-ce qui est gratuit ?",
+     "options": [
+      "la livraison",
+      "le chargeur",
+      "la garantie"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe a un amigo tu opinión sobre un aparato que usas: compáralo con otro y di si lo recomiendas.",
+     "must": [
+      "écran",
+      "batterie",
+      "penser"
+     ],
+     "mustForms": [
+      [
+       "écran",
+       "écrans"
+      ],
+      [
+       "batterie",
+       "batteries"
+      ],
+      [
+       "pensa",
+       "pensai",
+       "pensaient",
+       "pensais",
+       "pensait",
+       "pensant",
+       "pensas",
+       "pense",
+       "pensent",
+       "penser",
+       "pensera",
+       "penserai",
+       "penseraient",
+       "penserais",
+       "penserait",
+       "penseras",
+       "penserez",
+       "penseriez",
+       "penserions",
+       "penserons",
+       "penseront",
+       "penses",
+       "pensez",
+       "pensiez",
+       "pensions",
+       "pensons",
+       "pensâmes",
+       "pensâtes",
+       "pensèrent",
+       "pensé",
+       "pensée",
+       "pensées",
+       "pensés"
+      ]
+     ],
+     "minWords": 30,
+     "model": "J'ai un nouveau portable. Je pense que c'est un bon choix. L'écran est plus grand que l'ancien et la batterie est meilleure. Il est un peu cher, mais je le conseille.",
+     "modelTr": "Tengo un celular nuevo. Creo que es una buena elección. La pantalla es más grande que la del anterior y la batería es mejor. Es un poco caro, pero lo recomiendo."
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-comparer-rep",
+   "unit": "fr-a2-comparer",
+   "title": "Repaso: Comparar y comprar",
+   "level": "A2",
+   "kind": "review"
+  }
+ ]
+}
