@@ -160,7 +160,7 @@
       },
       {
        "s": "M",
-       "text": "你好。我上个星期在你们网站上买了一台洗衣机，说好三天内送到，可是到现在已经十天了，连一个电话也没有。"
+       "text": "你好。我十天前在你们网站上买了一台洗衣机，说好三天内送到，可是到现在连一个电话也没有。"
       },
       {
        "s": "F",
@@ -180,7 +180,7 @@
       },
       {
        "s": "F",
-       "text": "可以。为了表示对不起，我们会退给您一百块钱，送货时您还可以免费要一个小礼物。"
+       "text": "可以。为了表示歉意，我们会退给您一百块钱，送货时还会送您一份小礼物。"
       },
       {
        "s": "M",
@@ -190,11 +190,11 @@
      "question": "男的最不满意的是什么？",
      "options": [
       "洗衣机的价格太贵",
-      "公司说话不算数",
-      "客服人员态度不好"
+      "客服人员态度不好",
+      "公司说话不算数"
      ],
-     "answer": 1,
-     "tr": "F: Buenas, este es el centro de atención al cliente, ¿en qué puedo ayudarle? / M: Hola. La semana pasada compré una lavadora en su sitio web, con entrega prometida en tres días, y ya van diez y ni siquiera una llamada. / F: Lo lamento mucho. Dígame su número de pedido y lo reviso enseguida. / M: El número es 876543. Ya llamé dos veces y las dos veces me dijeron que mañana llegaba sin falta, y al final no vino. / F: Ya lo encontré: por el traslado de la empresa, su mercancía quedó mal ubicada. Lo sentimos de verdad; programamos la entrega para hoy en la tarde. / M: Esta tarde trabajo y no habrá nadie en casa. ¿Se puede pasar al sábado en la mañana? / F: Sí. Como disculpa le devolveremos cien yuanes y, al entregar, también podrá pedir un detalle gratis. / M: El dinero no importa; solo quiero que ustedes cumplan lo que dicen."
+     "answer": 2,
+     "tr": "F: Buenas, este es el centro de atención al cliente, ¿en qué puedo ayudarle? / M: Hola. Hace diez días compré una lavadora en su sitio web, con entrega prometida en tres días, y hasta ahora ni siquiera una llamada. / F: Lo lamento mucho. Dígame su número de pedido y lo reviso enseguida. / M: El número es 876543. Ya llamé dos veces y las dos veces me dijeron que mañana llegaba sin falta, y al final no vino. / F: Ya lo encontré: por el traslado de la empresa, su mercancía quedó mal ubicada. Lo sentimos de verdad; programamos la entrega para hoy en la tarde. / M: Esta tarde trabajo y no habrá nadie en casa. ¿Se puede pasar al sábado en la mañana? / F: Sí. Como disculpa le devolveremos cien yuanes y, al entregar, además le daremos un pequeño obsequio. / M: El dinero no importa; solo quiero que ustedes cumplan lo que dicen."
     },
     {
      "type": "dialogue",
@@ -242,28 +242,28 @@
      ],
      "question": "女的为什么担心换不了裤子？",
      "options": [
-      "她把发票弄丢了",
-      "她不知道商店的电话",
+      "她把发票弄丢了，找不到了",
+      "她不知道商店的电话号码",
       "她回来时可能超过规定时间"
      ],
      "answer": 2,
-     "tr": "F: Bueno, ¿es el gerente Li? El pantalón que compré ayer en su tienda tiene un agujero, lo vi al llegar a casa. / M: ¿Sí? ¿Tiene la factura? / F: Sí, pero no la traigo conmigo. Puedo enviarle fotos. / M: No hace falta; mañana venga a la tienda con la factura y le cambiamos por uno nuevo. / F: Pero mañana salgo de viaje y regreso la semana próxima; ¿no se habrá pasado el plazo de cambio? / M: Por norma son siete días, pero su caso es especial y podemos esperarla unos días más. / F: Qué bueno. En realidad no quería molestar, pero ese pantalón era para la boda de un amigo. / M: Tranquila, ¿cuándo es la boda? Intentaremos resolverlo antes. / F: El diez del mes que viene. / M: Entonces sobra tiempo. Al volver, solo llámeme primero."
+     "tr": "F: Aló, ¿hablo con el gerente Li? El pantalón que compré ayer en su tienda tiene un agujero, lo vi al llegar a casa. / M: ¿Sí? ¿Tiene la factura? / F: Sí, pero no la traigo conmigo. Puedo enviarle fotos. / M: No hace falta; mañana venga a la tienda con la factura y se lo cambiamos por uno nuevo. / F: Pero mañana salgo de viaje y regreso la semana próxima; ¿no se habrá pasado el plazo de cambio? / M: Por norma son siete días, pero su caso es especial y podemos esperarla unos días más. / F: Qué bueno. En realidad no quería molestar, pero ese pantalón era para la boda de un amigo. / M: Tranquila, ¿cuándo es la boda? Intentaremos resolverlo antes. / F: El diez del mes que viene. / M: Entonces sobra tiempo. Al volver, solo llámeme primero."
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "N",
-       "text": "上个月，我在网上买了一部手机，收到以后发现屏幕上有一个很大的黑点。我马上联系了商店，可是客服说，这是运输过程中造成的，不属于质量问题，所以不能退。我当然不同意，毕竟手机是全新的，怎么会一拿到手就坏了呢？我把照片发给他们，又说如果再不处理，我就要请有关部门来处理。第二天，商店不但同意退货，反而主动多退了我五十块钱。这件事让我明白，遇到问题不要怕麻烦，该争取的权利一定要争取。"
+       "text": "上个月，我在网上买了一部手机，收到以后发现屏幕上有一个很大的黑点。我马上联系了商店，可是客服说，这是运输过程中造成的，不属于质量问题，所以不能退。我当然不同意，毕竟手机是全新的，怎么会一拿到手就坏了呢？我把照片发给他们，又说如果再不处理，我就向有关部门反映。第二天，商店不但同意退货，还主动多退了我五十块钱。这件事让我明白，遇到问题不要怕麻烦，该争取的权利一定要争取。"
       }
      ],
      "question": "通过这件事，说话人想说明什么？",
      "options": [
+      "在网上买东西一定会遇到问题",
       "遇到问题应该积极争取自己的权利",
-      "在网上买东西一定会有问题",
-      "商店的客服都不愿意帮助客人"
+      "商店的客服都不愿意认真帮助客人"
      ],
-     "answer": 0,
+     "answer": 1,
      "tr": "El mes pasado compré un celular por internet y, al recibirlo, vi una gran mancha negra en la pantalla. Contacté enseguida a la tienda, pero el servicio al cliente dijo que se había causado durante el transporte, que no era un problema de calidad y que no se podía devolver. Yo por supuesto no estuve de acuerdo: al fin y al cabo el celular era nuevo, ¿cómo iba a estar dañado apenas llegar? Les envié las fotos y dije que, si no lo resolvían, pediría a las autoridades correspondientes que se ocuparan. Al día siguiente la tienda no solo aceptó la devolución, sino que además me devolvió cincuenta yuanes de más. Esto me enseñó que, ante un problema, no hay que temer las molestias: los derechos que corresponden hay que defenderlos."
     },
     {
@@ -271,14 +271,14 @@
      "turns": [
       {
        "s": "N",
-       "text": "很多公司都有自己的客户服务电话，但是并非所有的电话都能解决问题。有的客服人员只会说\"对不起，我们会尽快处理\"，却从来不告诉客人具体什么时候能处理好。时间一长，客人当然会失望，甚至不会再来买这家公司的东西。相反，如果客服人员能清楚地说明原因，并且告诉客人下一步怎么办，那么客人即使遇到麻烦，也会觉得公司很可靠。"
+       "text": "很多公司都有自己的客户服务电话，但是并非所有的电话都能解决问题。有的客服人员只会说“对不起，我们会尽快处理”，却从来不告诉客人具体什么时候能处理好。时间一长，客人当然会失望，甚至不会再来买这家公司的东西。相反，如果客服人员能清楚地说明原因，并且告诉客人下一步怎么办，那么客人即使遇到麻烦，也会觉得公司很可靠。"
       }
      ],
      "question": "说话人认为好的客服应该怎么做？",
      "options": [
-      "马上给客人退钱",
+      "不管什么原因，马上给客人退钱",
       "说明原因并告诉客人下一步怎么办",
-      "不停地对客人说对不起"
+      "不停地对客人说对不起，请他们等一等"
      ],
      "answer": 1,
      "tr": "Muchas empresas tienen su línea de atención al cliente, pero no todas las líneas resuelven problemas. Algunos empleados solo dicen «Lo sentimos, lo resolveremos cuanto antes», pero nunca dicen cuándo exactamente. Con el tiempo, los clientes se decepcionan e incluso dejan de comprar en esa empresa. En cambio, si el empleado explica claramente la causa y dice al cliente qué sigue, aun si surge un problema el cliente sentirá que la empresa es confiable."

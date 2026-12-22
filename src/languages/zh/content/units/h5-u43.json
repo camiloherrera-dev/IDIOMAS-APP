@@ -152,7 +152,7 @@
       },
       {
        "s": "M",
-       "text": "还在准备材料。学校要求提供汉语水平考试的成绩，所以我上个月报名了五级考试。"
+       "text": "还在准备材料。学校要求提供汉语水平考试的成绩，所以我上个月报名参加了五级考试。"
       },
       {
        "s": "F",
@@ -176,11 +176,11 @@
       },
       {
        "s": "M",
-       "text": "那我就先工作一年，存够了钱再去。与其着急出国，不如把基础打好。"
+       "text": "那我就先工作一年，存够了钱再去。与其着急出国，不如先准备充分。"
       },
       {
        "s": "F",
-       "text": "你想得很周到。我还以为你肯定什么都不管就出去呢。"
+       "text": "你想得很周到。我还以为你会什么都不管，先出去再说呢。"
       },
       {
        "s": "M",
@@ -189,12 +189,12 @@
      ],
      "question": "如果没有拿到奖学金，男的会怎么办？",
      "options": [
-      "立刻放弃去中国的计划",
       "先工作存钱，以后再去",
+      "立刻放弃去中国的计划",
       "向家人借钱，明年还是出国"
      ],
-     "answer": 1,
-     "tr": "F: Oí que piensas estudiar en China el próximo año, ¿cómo vas con los preparativos? / M: Todavía reuniendo documentos. La universidad pide el resultado del examen de chino, así que el mes pasado me inscribí al de nivel cinco. / F: El cinco no es fácil. ¿Te alcanza el chino? / M: Para hablar a diario no hay mucho problema, pero la lectura y la escritura aún son débiles. Pienso leer al menos un artículo diario y practicar escribir un párrafo. / F: ¿Y el costo? Dicen que vivir en el exterior no es barato. / M: Sí. Por eso estoy solicitando una beca; si me la dan, la matrícula queda básicamente resuelta. / F: ¿Y si no te la dan? / M: Entonces trabajo un año primero y viajo cuando haya ahorrado lo suficiente. Más que apurarme por irme, es mejor afianzar la base. / F: Lo has pensado bien. Yo creía que te irías sin importar nada. / M: Lo consideré, pero al fin y al cabo allá no tengo familia, y si hay un problema de salud o de vida, será difícil que alguien me cuide."
+     "answer": 0,
+     "tr": "F: Oí que piensas estudiar en China el próximo año, ¿cómo vas con los preparativos? / M: Todavía reuniendo documentos. La universidad pide el resultado del examen de chino, así que el mes pasado me inscribí al de nivel cinco. / F: El cinco no es fácil. ¿Te alcanza el chino? / M: Para hablar a diario no hay mucho problema, pero la lectura y la escritura aún son débiles. Pienso leer al menos un artículo diario y practicar escribir un párrafo. / F: ¿Y el costo? Dicen que vivir en el exterior no es barato. / M: Sí. Por eso estoy solicitando una beca; si me la dan, la matrícula queda básicamente resuelta. / F: ¿Y si no te la dan? / M: Entonces trabajo un año primero y viajo cuando haya ahorrado lo suficiente. Más que apurarme por irme, es mejor prepararme bien primero. / F: Lo has pensado bien. Yo creía que te irías sin pensarlo y ya verías después. / M: Lo consideré, pero al fin y al cabo allá no tengo familia, y si hay un problema de salud o de vida, será difícil que alguien me cuide."
     },
     {
      "type": "dialogue",
@@ -205,7 +205,7 @@
       },
       {
        "s": "F",
-       "text": "还没有最后决定。美国的学校只要一年就能毕业，比国内便宜不少。"
+       "text": "还没有最后决定。我申请的那个专业只要一年就能毕业，比在国内读省不少时间。"
       },
       {
        "s": "M",
@@ -213,7 +213,7 @@
       },
       {
        "s": "F",
-       "text": "因为我的外语口语不太好。上次和一位美国老师谈话，我紧张得连简单的问题也没听懂。"
+       "text": "因为我的英语口语不太好。上次和一位美国老师谈话，我紧张得连简单的问题也没听懂。"
       },
       {
        "s": "M",
@@ -221,7 +221,7 @@
       },
       {
        "s": "F",
-       "text": "可是上课要用外语讨论，写论文也要用外语，我怕跟不上。"
+       "text": "可是上课要用英语讨论，写论文也要用英语，我怕跟不上。"
       },
       {
        "s": "M",
@@ -242,12 +242,12 @@
      ],
      "question": "女的接下来最可能做什么？",
      "options": [
-      "马上交学费",
-      "参加暑假语言班试一试",
-      "放弃去美国的想法"
+      "马上就去交学费",
+      "放弃去美国读书的想法",
+      "参加暑假语言班试一试"
      ],
-     "answer": 1,
-     "tr": "M: ¿Ya decidiste ir a Estados Unidos a hacer la maestría? / F: Aún no del todo. Allá las universidades se terminan en solo un año y sale bastante más barato que aquí. / M: Suena bien. ¿Entonces por qué dudas? / F: Porque mi idioma extranjero hablado no es bueno. La última vez que hablé con un profesor estadounidense, estaba tan nerviosa que ni entendí preguntas sencillas. / M: Es normal. Si vives allá medio año, lo hablarás naturalmente. / F: Pero en clase hay que debatir en el idioma extranjero y escribir la tesis también en el idioma extranjero; temo no poder seguir el ritmo. / M: Entonces podrías hacer primero un curso de idioma en vacaciones y ver si te adaptas. / F: Buena idea. Si los profesores del curso ven que puedo, ya no dudaré. / M: Te apoyo. Las oportunidades son escasas; no las pierdas por miedo. / F: Gracias. Lo que más necesitaba era que alguien me lo dijera así."
+     "answer": 2,
+     "tr": "M: ¿Ya decidiste ir a Estados Unidos a hacer la maestría? / F: Aún no del todo. El programa al que apliqué se termina en solo un año, así que ahorro bastante tiempo frente a estudiar aquí. / M: Suena bien. ¿Entonces por qué dudas? / F: Porque mi inglés hablado no es bueno. La última vez que hablé con un profesor estadounidense, estaba tan nerviosa que ni entendí preguntas sencillas. / M: Es normal. Si vives allá medio año, lo hablarás naturalmente. / F: Pero en clase hay que debatir en inglés y escribir la tesis también en inglés; temo no poder seguir el ritmo. / M: Entonces podrías hacer primero un curso de idioma en vacaciones y ver si te adaptas. / F: Buena idea. Si los profesores del curso ven que puedo, ya no dudaré. / M: Te apoyo. Las oportunidades son escasas; no las pierdas por miedo. / F: Gracias. Lo que más necesitaba era que alguien me lo dijera así."
     },
     {
      "type": "dialogue",
@@ -260,10 +260,10 @@
      "question": "说话人最后得出什么结论？",
      "options": [
       "课本上的知识最重要",
-      "学语言的关键是敢于开口",
-      "当地人不喜欢外国人"
+      "当地人不喜欢外国人",
+      "学语言的关键是敢于开口"
      ],
-     "answer": 1,
+     "answer": 2,
      "tr": "Cuando recién llegué al extranjero, nada me resultaba familiar. La comida era demasiado dulce, el clima muy frío y todos hablaban rapidísimo, así que a menudo no entendía. Una vez fui a una tienda a comprar algo y hablé un buen rato, pero el dependiente solo negaba con la cabeza; tuve que señalarle con el dedo. Ese día, de vuelta en la residencia, estuve a punto de llorar de tristeza. Pero luego descubrí que la gente local en realidad está muy dispuesta a ayudar a los extranjeros: hablan más despacio, repiten e incluso me enseñan expresiones nuevas. Poco a poco dejé de temer hablar y hasta hice algunos buenos amigos. Ahora entiendo que lo decisivo para aprender un idioma no está en el libro de texto, sino en atreverse a hablar."
     },
     {
@@ -271,17 +271,17 @@
      "turns": [
       {
        "s": "N",
-       "text": "去年，我的朋友小马决定去法国学习历史。刚开始，他以为只要成绩好就行，没想到到了那里才发现，学校要求学生自己安排很多事情，比如选课、找实习、联系老师。有些同学因为不习惯，一年以后就回国了。小马也差点儿放弃，但他请教了高年级的同学，学会了合理安排时间。如今他不但顺利毕业，反而觉得这种自由的学习方式让他变得更独立。他常说，出国留学最大的收获不是成绩，而是学会照顾自己、解决问题。"
+       "text": "几年前，我的朋友小马决定去法国学习历史。刚开始，他以为只要成绩好就行，没想到到了那里才发现，学校要求学生自己安排很多事情，比如选课、找实习、联系老师。有些同学因为不习惯，一年以后就回国了。小马也差点儿放弃，但他请教了高年级的同学，学会了合理安排时间。如今他不但顺利毕业了，还觉得这种自由的学习方式让他变得更独立。他常说，出国留学最大的收获不是成绩，而是学会照顾自己、解决问题。"
       }
      ],
      "question": "小马认为出国留学最大的收获是什么？",
      "options": [
       "学会了照顾自己、解决问题",
-      "拿到了很好的成绩",
-      "认识了很多高年级同学"
+      "拿到了很好的成绩和奖学金",
+      "认识了很多高年级的同学"
      ],
      "answer": 0,
-     "tr": "El año pasado mi amigo Xiao Lin decidió estudiar historia en Francia. Al principio pensó que bastaba con tener buenas notas, pero al llegar descubrió que la universidad exige que los estudiantes organicen muchas cosas por sí mismos: elegir materias, buscar prácticas, contactar a los profesores. Algunos compañeros, por no acostumbrarse, regresaron a su país al cabo de un año. Xiao Lin también casi se rinde, pero consultó a estudiantes de cursos superiores y aprendió a organizar su tiempo. Hoy no solo se graduó sin problemas, sino que siente que esa forma libre de estudiar lo volvió más independiente. Suele decir que lo mejor de estudiar en el extranjero no son las notas, sino aprender a cuidarse y resolver problemas."
+     "tr": "Hace unos años mi amigo Xiao Ma decidió estudiar historia en Francia. Al principio pensó que bastaba con tener buenas notas, pero al llegar descubrió que la universidad exige que los estudiantes organicen muchas cosas por sí mismos: elegir materias, buscar prácticas, contactar a los profesores. Algunos compañeros, por no acostumbrarse, regresaron a su país al cabo de un año. Xiao Ma también casi se rinde, pero consultó a estudiantes de cursos superiores y aprendió a organizar su tiempo. Hoy no solo se graduó sin problemas, sino que siente que esa forma libre de estudiar lo volvió más independiente. Suele decir que lo mejor de estudiar en el extranjero no son las notas, sino aprender a cuidarse y resolver problemas."
     }
    ]
   },

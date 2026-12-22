@@ -154,17 +154,17 @@
      "turns": [
       {
        "s": "N",
-       "text": "各位旅客请注意，由北京飞往上海的三五六七次航班，因为天气原因，起飞时间推迟到下午四点三十分。请您不要离开这里，随时注意广播通知。公司将为所有旅客提供免费的午餐，请带上您的登机牌，到三号门旁边领取。如果您需要改乘其他航班或者办理退票，请到服务台。对于由此给您带来的不便，我们非常抱歉，感谢您的理解与配合。"
+       "text": "各位旅客请注意，由北京飞往上海的三五六七次航班，因为天气原因，起飞时间推迟到下午四点三十分。请您不要离开候机厅，随时注意广播通知。航空公司将为所有旅客提供免费的午餐，请带上您的登机牌，到三号门旁边领取。如果您需要改乘其他航班或者办理退票，请到服务台。对于由此给您带来的不便，我们非常抱歉，感谢您的理解与配合。"
       }
      ],
      "question": "旅客怎么才能领到免费午餐？",
      "options": [
-      "到服务台办理退票",
-      "带着登机牌到三号门旁边",
-      "先打电话给公司"
+      "先到服务台去办理退票",
+      "先打电话给航空公司",
+      "带着登机牌到三号门旁边"
      ],
-     "answer": 1,
-     "tr": "Atención, pasajeros: el vuelo 3567 de Beijing a Shanghái, por razones del clima, aplaza su despegue hasta las 4:30 de la tarde. Por favor no se vayan de aquí y estén atentos a los avisos por altavoz. La empresa ofrecerá almuerzo gratis a todos los pasajeros; lleven su tarjeta de embarque y recójanlo junto a la puerta número tres. Si necesitan cambiar a otro vuelo o tramitar un reembolso, diríjanse al mostrador de servicio. Lamentamos las molestias causadas y agradecemos su comprensión y colaboración."
+     "answer": 2,
+     "tr": "Atención, pasajeros: el vuelo 3567 de Beijing a Shanghái, por razones del clima, aplaza su despegue hasta las 4:30 de la tarde. Por favor no salgan de la sala de espera y estén atentos a los avisos por altavoz. La aerolínea ofrecerá almuerzo gratis a todos los pasajeros; lleven su tarjeta de embarque y recójanlo junto a la puerta número tres. Si necesitan cambiar a otro vuelo o tramitar un reembolso, diríjanse al mostrador de servicio. Lamentamos las molestias causadas y agradecemos su comprensión y colaboración."
     },
     {
      "type": "dialogue",
@@ -203,33 +203,33 @@
       },
       {
        "s": "F",
-       "text": "明白了，谢谢你。我还是选择出租车吧，毕竟安全第一，不能错过飞机。"
+       "text": "明白了，谢谢你。我还是选择出租车吧，毕竟时间要紧，不能错过飞机。"
       }
      ],
      "question": "男的为什么建议女的坐出租车？",
      "options": [
-      "地铁比出租车贵得多",
-      "地铁要换车，带大行李不方便",
-      "地铁早上不开"
+      "这个时间坐地铁比出租车贵得多",
+      "去机场的地铁早上七点以后才开",
+      "地铁要换车，带大行李不方便"
      ],
-     "answer": 1,
-     "tr": "F: Hola, quisiera preguntar a qué hora empieza a funcionar el metro hacia el aeropuerto. / M: A las seis de la mañana. Pero si su vuelo es a las siete, le sugiero tomar un taxi. / F: ¿Por qué? ¿No es más rápido el metro? / M: El metro no tiene trancones, pero hay que hacer dos transbordos y caminar bastante. Con maletas grandes resulta muy incómodo. / F: ¿Y cuánto demora más o menos el taxi? / M: A esa hora hay poco tráfico en la vía y llega en media hora. También puede pedir un carro por aplicación, con un precio parecido. / F: ¿Cuánto cuesta el taxi? / M: Unos ciento veinte yuanes. Si va con otras personas y lo dividen, sale más barato. / F: Entendido, gracias. Mejor tomo el taxi; al fin y al cabo la seguridad es lo primero y no puedo perder el vuelo."
+     "answer": 2,
+     "tr": "F: Hola, quisiera preguntar a qué hora empieza a funcionar el metro hacia el aeropuerto. / M: A las seis de la mañana. Pero si su vuelo es a las siete, le sugiero tomar un taxi. / F: ¿Por qué? ¿No es más rápido el metro? / M: El metro no tiene trancones, pero hay que hacer dos transbordos y caminar bastante. Con maletas grandes resulta muy incómodo. / F: ¿Y cuánto demora más o menos el taxi? / M: A esa hora hay poco tráfico en la vía y llega en media hora. También puede pedir un carro por aplicación, con un precio parecido. / F: ¿Cuánto cuesta el taxi? / M: Unos ciento veinte yuanes. Si va con otras personas y lo dividen, sale más barato. / F: Entendido, gracias. Mejor tomo el taxi; al fin y al cabo el tiempo es lo que importa y no puedo perder el vuelo."
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "N",
-       "text": "各位乘客请注意，开往北京的高铁二十一次列车现在开始检票，请有车票的乘客到五号检票口排队等候。由于今天是节假日，车站里人特别多，为了您的安全，请不要在楼梯口停留，也不要大声喊叫。带小孩儿的乘客，请抓紧孩子的手。老人和行动不方便的乘客，可以从一号检票口先上车。列车将在十分钟后出发，请大家抓紧时间，不然会错过。"
+       "text": "各位乘客请注意，开往北京的高铁二十一次列车现在开始检票，请乘坐本次列车的旅客到五号检票口排队等候。由于今天是节假日，车站里人特别多，为了您的安全，请不要在楼梯口停留，也不要大声喊叫。带小孩儿的乘客，请抓紧孩子的手。老人和行动不方便的乘客，可以从一号检票口先上车。列车将在十分钟后出发，请大家抓紧时间，不然会错过。"
       }
      ],
      "question": "哪些乘客可以先上车？",
      "options": [
-      "带大行李的乘客",
-      "买了二等座的乘客",
-      "老人和行动不方便的乘客"
+      "带着大行李的乘客",
+      "老人和行动不方便的乘客",
+      "买了二等座车票的乘客"
      ],
-     "answer": 2,
+     "answer": 1,
      "tr": "Atención, pasajeros: el tren de alta velocidad número 21 con destino a Beijing comienza ahora el control de boletos; los pasajeros con boleto formen fila en la puerta de control número cinco. Como hoy es día festivo, hay muchísima gente en la estación; por su seguridad, no se detengan en la entrada de las escaleras ni griten. Quienes viajen con niños, tomen firmemente la mano de los pequeños. Los ancianos y quienes tengan movilidad reducida pueden abordar primero por la puerta número uno. El tren saldrá en diez minutos; aprovechen el tiempo para no perderlo."
     },
     {
@@ -261,7 +261,7 @@
       },
       {
        "s": "M",
-       "text": "好，我这就上去。你不要动，省得我们再错过。"
+       "text": "好，我这就上去。你到了就在门口等着，别乱走，省得我们再错过。"
       },
       {
        "s": "F",
@@ -271,11 +271,11 @@
      "question": "他们最后决定在哪儿见面？",
      "options": [
       "三号出口外面",
-      "一号出口旁边的书店",
-      "二楼的咖啡店门口"
+      "二楼的咖啡店门口",
+      "一号出口旁边的书店"
      ],
-     "answer": 2,
-     "tr": "M: Aló, ¿eres tú? Ya estoy en la estación de tren, pero no logro encontrarte. / F: Estoy afuera de la salida tres, con un abrigo rojo. ¿Dónde estás tú? / M: Acabo de salir por la salida uno; al lado hay una librería grande. / F: Entonces te equivocaste. La salida uno y la tres quedan muy lejos; son diez minutos caminando. / M: ¿Diez minutos? Aún llevo el equipaje. ¿Y si vienes tú? / F: Yo también llevo cosas y no puedo caminar. Mejor sube en el ascensor al segundo piso; allí hay una cafetería y nos vemos en la entrada. / M: Bien, subo ya. No te muevas, para no volver a desencontrarnos. / F: Vale, te espero allí. Si al subir no me ves, me llamas."
+     "answer": 1,
+     "tr": "M: Aló, ¿eres tú? Ya estoy en la estación de tren, pero no logro encontrarte. / F: Estoy afuera de la salida tres, con un abrigo rojo. ¿Dónde estás tú? / M: Acabo de salir por la salida uno; al lado hay una librería grande. / F: Entonces te equivocaste. La salida uno y la tres quedan muy lejos; son diez minutos caminando. / M: ¿Diez minutos? Aún llevo el equipaje. ¿Y si vienes tú? / F: Yo también llevo cosas y no puedo caminar. Mejor sube en el ascensor al segundo piso; allí hay una cafetería y nos vemos en la entrada. / M: Bien, subo ya. Cuando llegues, espérame en la entrada y no te muevas de ahí, para no volver a desencontrarnos. / F: Listo, te espero allí. Si al subir no me ves, me llamas."
     }
    ]
   },
