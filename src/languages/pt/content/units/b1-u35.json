@@ -28,7 +28,7 @@
     },
     {
      "text": "O [elenco] da série é muito bom.",
-     "tr": "El elenco de la serie es excelente."
+     "tr": "El elenco de la serie es muy bueno."
     },
     {
      "text": "A [estreia] do filme é amanhã.",
@@ -44,7 +44,7 @@
     },
     {
      "text": "A [crítica] gostou do filme.",
-     "tr": "La crítica quedó contenta con la película."
+     "tr": "A la crítica le gustó la película."
     },
     {
      "text": "O filme foi um [sucesso].",
@@ -52,7 +52,7 @@
     },
     {
      "text": "A [plateia] gostou muito.",
-     "tr": "El público quedó contento."
+     "tr": "Al público le gustó mucho."
     }
    ],
    "choices": [
@@ -208,7 +208,7 @@
     },
     {
      "text": "Eu vou ao jogo, [nem] [que] chova.",
-     "tr": "Voy al partido, aunque llueva."
+     "tr": "Voy al partido así llueva."
     },
     {
      "text": "O preço é bom, [conquanto] o produto seja velho.",
@@ -375,7 +375,7 @@
     },
     {
      "text": "O filme é bom. [Além] [disso], o elenco é muito bom.",
-     "tr": "La película es buena. Además, el elenco es excelente."
+     "tr": "La película es buena. Además, el elenco es muy bueno."
     },
     {
      "text": "O livro é caro. [Por] [outro] [lado], é muito bom.",
@@ -460,7 +460,7 @@
      "tr": "Aunque la película sea larga, vale la pena."
     },
     {
-     "text": "Ele saiu sem que [ninguém] visse.",
+     "text": "Ele saiu sem que ninguém [visse].",
      "tr": "Él salió sin que nadie lo viera."
     },
     {
@@ -477,7 +477,6 @@
     "devolva",
     "entenda",
     "seja",
-    "ninguém",
     "visse"
    ]
   },
@@ -545,8 +544,8 @@
      "question": "O que eles acham do livro?",
      "options": [
       "previsível, mas teve sucesso",
-      "muito original",
-      "entediante e caro"
+      "original, mas muito longo",
+      "entediante e sem sucesso"
      ],
      "answer": 0,
      "tr": "Dos personas comentan un libro y su reseña."
@@ -589,8 +588,8 @@
      "question": "Quando o filme chega?",
      "options": [
       "depois que o livro é um sucesso",
-      "antes do livro",
-      "nunca"
+      "antes que o livro seja publicado",
+      "quando a crítica não gosta do livro"
      ],
      "answer": 0,
      "part": [
@@ -607,8 +606,8 @@
      "question": "Por que o autor prefere não ler resenhas?",
      "options": [
       "porque a crítica fala do final",
-      "porque são caras",
-      "porque são ruins"
+      "porque a crítica nunca gosta de nada",
+      "porque as resenhas são longas"
      ],
      "answer": 0,
      "part": [

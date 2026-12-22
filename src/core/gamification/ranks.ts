@@ -3,7 +3,7 @@
  * - Rango = material del sello: uno por nivel del curso, se sube aprobando la prueba de ascenso.
  * - Clase = oficio con el sello: según el XP ganado desde el último ascenso; vuelve a Aprendiz al ascender.
  * Todo es por idioma: se puede ser Grabador de Bronce en chino y Aprendiz de Madera en alemán.
- * Las traducciones al chino, alemán, portugués e inglés no las ha revisado un nativo todavía.
+ * Las traducciones al chino, alemán, portugués, inglés y francés no las ha revisado un nativo todavía.
  */
 
 export interface Named {
@@ -12,6 +12,7 @@ export interface Named {
   de: string;
   pt: string;
   en: string;
+  fr: string;
 }
 
 /** colores del material: cuerpo de la mascota, fondo y borde de la etiqueta, y su texto */
@@ -24,25 +25,49 @@ export interface Material extends Named {
 
 /** rango n = niveles ascendidos (0 = Madera, el inicial) */
 export const RANKS: Material[] = [
-  { es: 'Madera', zh: '木', de: 'Holz', pt: 'Madeira', en: 'Wood', body: '#E3C9A3', bg: '#EBD9BE', bd: '#9C7449', fg: '#6B4A2B' },
+  {
+    es: 'Madera',
+    zh: '木',
+    de: 'Holz',
+    pt: 'Madeira',
+    en: 'Wood',
+    fr: 'Bois',
+    body: '#E3C9A3',
+    bg: '#EBD9BE',
+    bd: '#9C7449',
+    fg: '#6B4A2B',
+  },
   {
     es: 'Bambú',
     zh: '竹',
     de: 'Bambus',
     pt: 'Bambu',
     en: 'Bamboo',
+    fr: 'Bambou',
     body: '#DCE6BD',
     bg: '#DDE8C7',
     bd: '#6E8B3D',
     fg: '#3F5A1E',
   },
-  { es: 'Piedra', zh: '石', de: 'Stein', pt: 'Pedra', en: 'Stone', body: '#ECE3D2', bg: '#E8E1D4', bd: '#8A8172', fg: '#4A443A' },
+  {
+    es: 'Piedra',
+    zh: '石',
+    de: 'Stein',
+    pt: 'Pedra',
+    en: 'Stone',
+    fr: 'Pierre',
+    body: '#ECE3D2',
+    bg: '#E8E1D4',
+    bd: '#8A8172',
+    fg: '#4A443A',
+  },
   {
     es: 'Bronce',
     zh: '铜',
     de: 'Bronze',
     pt: 'Bronze',
     en: 'Bronze',
+    fr: 'Bronze',
     body: '#E2BC93',
     bg: '#EBCFB0',
     bd: '#A0622D',
@@ -54,13 +79,36 @@ export const RANKS: Material[] = [
     de: 'Silber',
     pt: 'Prata',
     en: 'Silver',
+    fr: 'Argent',
     body: '#E6EAEE',
     bg: '#ECEFF2',
     bd: '#8E99A4',
     fg: '#4A5560',
   },
-  { es: 'Oro', zh: '金', de: 'Gold', pt: 'Ouro', en: 'Gold', body: '#F3DC94', bg: '#F6E3B0', bd: '#C8973E', fg: '#7A5714' },
-  { es: 'Jade', zh: '玉', de: 'Jade', pt: 'Jade', en: 'Jade', body: '#C3E3D3', bg: '#D3EBE1', bd: '#2F7D6B', fg: '#1D5245' },
+  {
+    es: 'Oro',
+    zh: '金',
+    de: 'Gold',
+    pt: 'Ouro',
+    en: 'Gold',
+    fr: 'Or',
+    body: '#F3DC94',
+    bg: '#F6E3B0',
+    bd: '#C8973E',
+    fg: '#7A5714',
+  },
+  {
+    es: 'Jade',
+    zh: '玉',
+    de: 'Jade',
+    pt: 'Jade',
+    en: 'Jade',
+    fr: 'Jade',
+    body: '#C3E3D3',
+    bg: '#D3EBE1',
+    bd: '#2F7D6B',
+    fg: '#1D5245',
+  },
 ];
 
 /**
@@ -70,13 +118,29 @@ export const RANKS: Material[] = [
  * - Maestro Sellador pide un 25 % por encima de la base: misiones, reto semanal, práctica, lecturas, jefes.
  */
 export const CLASSES: (Named & { factor: number })[] = [
-  { es: 'Aprendiz', zh: '学徒', de: 'Lehrling', pt: 'Aprendiz', en: 'Apprentice', factor: 0 },
-  { es: 'Copista', zh: '抄写员', de: 'Kopist', pt: 'Copista', en: 'Copyist', factor: 0.08 },
-  { es: 'Escriba', zh: '书吏', de: 'Schreiber', pt: 'Escriba', en: 'Scribe', factor: 0.22 },
-  { es: 'Grabador', zh: '刻印师', de: 'Graveur', pt: 'Gravador', en: 'Engraver', factor: 0.42 },
-  { es: 'Calígrafo', zh: '书法家', de: 'Kalligraf', pt: 'Calígrafo', en: 'Calligrapher', factor: 0.65 },
-  { es: 'Guardasellos', zh: '掌印', de: 'Siegelbewahrer', pt: 'Guardião do Selo', en: 'Sealkeeper', factor: 0.9 },
-  { es: 'Maestro Sellador', zh: '宗师', de: 'Siegelmeister', pt: 'Mestre Selador', en: 'Seal Master', factor: 1.25 },
+  { es: 'Aprendiz', zh: '学徒', de: 'Lehrling', pt: 'Aprendiz', en: 'Apprentice', fr: 'Apprenti', factor: 0 },
+  { es: 'Copista', zh: '抄写员', de: 'Kopist', pt: 'Copista', en: 'Copyist', fr: 'Copiste', factor: 0.08 },
+  { es: 'Escriba', zh: '书吏', de: 'Schreiber', pt: 'Escriba', en: 'Scribe', fr: 'Scribe', factor: 0.22 },
+  { es: 'Grabador', zh: '刻印师', de: 'Graveur', pt: 'Gravador', en: 'Engraver', fr: 'Graveur', factor: 0.42 },
+  { es: 'Calígrafo', zh: '书法家', de: 'Kalligraf', pt: 'Calígrafo', en: 'Calligrapher', fr: 'Calligraphe', factor: 0.65 },
+  {
+    es: 'Guardasellos',
+    zh: '掌印',
+    de: 'Siegelbewahrer',
+    pt: 'Guardião do Selo',
+    en: 'Sealkeeper',
+    fr: 'Gardien du Sceau',
+    factor: 0.9,
+  },
+  {
+    es: 'Maestro Sellador',
+    zh: '宗师',
+    de: 'Siegelmeister',
+    pt: 'Mestre Selador',
+    en: 'Seal Master',
+    fr: 'Maître Scelleur',
+    factor: 1.25,
+  },
 ];
 
 /** XP por ejercicio acertado contando el bono de racha (10 + 5 cada 5), y por lección completa y perfecta */
@@ -167,6 +231,8 @@ export function titleTarget(rank: number, classIndex: number, langId: string): s
       return `${c.pt} de ${r.pt}`;
     case 'en':
       return `${r.en} ${c.en}`;
+    case 'fr':
+      return `${c.fr} ${/^[AEIOUÉ]/.test(r.fr) ? 'd’' : 'de '}${r.fr}`;
     default:
       return undefined;
   }

@@ -22,7 +22,7 @@ Con palabras que **atraen** el pronombre, va antes del verbo (en todas las varia
 | --- | --- |
 | negación (**não, nunca, ninguém**) | **Não me** diga isso. |
 | conjunción subordinada (**que, se, quando**) | Disse que **me** ligaria. |
-| pronombre relativo o interrogativo | O livro que **me** deste. |
+| pronombre relativo o interrogativo | O livro que **me** deu. |
 | adverbio (**já, sempre, também, talvez**) | **Já me** disseram. |
 
 ## Ênclise
@@ -40,7 +40,7 @@ Solo con **futuro** y **condicional**, y solo en escritura muy formal: *Dar-lhe-
 
 ```ejemplos
 Ele me disse a verdade. | Él me dijo la verdad.
-Ele disse-me a verdade. | Él me dijo la verdad.
+Em Portugal: ele disse-me a verdade. | En Portugal: él me dijo la verdad.
 Não me diga isso. | No me digas eso.
 Diga-me a verdade. | Dime la verdad.
 Quero dizer-lhe isso. | Quiero decirte eso.

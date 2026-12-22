@@ -216,7 +216,7 @@
     },
     {
      "text": "Wir wohnen im [Erdgeschoss].",
-     "tr": "Vivimos en el primer piso."
+     "tr": "Vivimos en la planta baja."
     },
     {
      "text": "Die [Heizung] ist kaputt.",
@@ -1088,8 +1088,8 @@
      "tr": "Lavo la ropa."
     },
     {
-     "text": "Der [Müll] kommt in den Keller.",
-     "tr": "La basura va al sótano."
+     "text": "Bringst du bitte den [Müll] nach unten?",
+     "tr": "¿Bajas la basura, por favor?"
     },
     {
      "text": "Die Küche ist jetzt [sauber].",
@@ -1301,7 +1301,7 @@
     },
     {
      "text": "Meine [Vermieterin] wohnt im Erdgeschoss.",
-     "tr": "Mi arrendadora vive en el primer piso."
+     "tr": "Mi arrendadora vive en la planta baja."
     },
     {
      "text": "Bitte [schließen] Sie die Tür [ab]!",
@@ -1437,7 +1437,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "Kannst du bitte den Müll in den Keller bringen?"
+       "text": "Kannst du bitte den Müll nach unten bringen?"
       },
       {
        "s": "M",
@@ -1447,7 +1447,7 @@
      "question": "Was macht der Mann zuerst?",
      "options": [
       "Er wäscht das Geschirr.",
-      "Er bringt den Müll in den Keller.",
+      "Er bringt den Müll nach unten.",
       "Er putzt das Bad."
      ],
      "answer": 0,
@@ -1486,8 +1486,8 @@
     {
      "type": "reading",
      "title": "Der Umzug",
-     "text": "Letzte Woche sind wir umgezogen. Unsere neue Wohnung ist im Erdgeschoss und hat drei Zimmer, einen Keller und eine Garage. Die Miete ist nicht hoch, aber die Nebenkosten sind teuer.\nAm Samstag haben Freunde die Kartons getragen. Wir haben das Sofa zwischen das Fenster und die Tür gestellt und die Bilder hängen jetzt an der Wand. Jetzt müssen wir nur noch das Bad renovieren.",
-     "tr": "La semana pasada nos trasteamos. Nuestro apartamento nuevo queda en el primer piso y tiene tres cuartos, sótano y garaje. El arriendo no es alto, pero los gastos adicionales son caros. El sábado unos amigos cargaron las cajas. Pusimos el sofá entre la ventana y la puerta y colgamos los cuadros. Ahora solo falta remodelar el baño.",
+     "text": "Letzte Woche sind wir umgezogen. Unsere neue Wohnung ist im Erdgeschoss und hat drei Zimmer, einen Keller und eine Garage. Die Miete ist günstig, aber die Nebenkosten sind hoch.\nAm Samstag haben Freunde die Kartons getragen. Wir haben das Sofa zwischen das Fenster und die Tür gestellt und die Bilder hängen jetzt an der Wand. Jetzt müssen wir nur noch das Bad renovieren.",
+     "tr": "La semana pasada nos trasteamos. Nuestro apartamento nuevo queda en la planta baja y tiene tres cuartos, sótano y garaje. El arriendo es económico, pero los gastos adicionales son altos. El sábado unos amigos cargaron las cajas. Pusimos el sofá entre la ventana y la puerta y colgamos los cuadros. Ahora solo falta remodelar el baño.",
      "question": "Wo ist die neue Wohnung?",
      "options": [
       "Im Erdgeschoss",
@@ -1503,9 +1503,9 @@
     {
      "type": "reading",
      "title": "Der Umzug",
-     "text": "Letzte Woche sind wir umgezogen. Unsere neue Wohnung ist im Erdgeschoss und hat drei Zimmer, einen Keller und eine Garage. Die Miete ist nicht hoch, aber die Nebenkosten sind teuer.\nAm Samstag haben Freunde die Kartons getragen. Wir haben das Sofa zwischen das Fenster und die Tür gestellt und die Bilder hängen jetzt an der Wand. Jetzt müssen wir nur noch das Bad renovieren.",
-     "tr": "La semana pasada nos trasteamos. Nuestro apartamento nuevo queda en el primer piso y tiene tres cuartos, sótano y garaje. El arriendo no es alto, pero los gastos adicionales son caros. El sábado unos amigos cargaron las cajas. Pusimos el sofá entre la ventana y la puerta y colgamos los cuadros. Ahora solo falta remodelar el baño.",
-     "question": "Was ist teuer?",
+     "text": "Letzte Woche sind wir umgezogen. Unsere neue Wohnung ist im Erdgeschoss und hat drei Zimmer, einen Keller und eine Garage. Die Miete ist günstig, aber die Nebenkosten sind hoch.\nAm Samstag haben Freunde die Kartons getragen. Wir haben das Sofa zwischen das Fenster und die Tür gestellt und die Bilder hängen jetzt an der Wand. Jetzt müssen wir nur noch das Bad renovieren.",
+     "tr": "La semana pasada nos trasteamos. Nuestro apartamento nuevo queda en la planta baja y tiene tres cuartos, sótano y garaje. El arriendo es económico, pero los gastos adicionales son altos. El sábado unos amigos cargaron las cajas. Pusimos el sofá entre la ventana y la puerta y colgamos los cuadros. Ahora solo falta remodelar el baño.",
+     "question": "Was kostet viel?",
      "options": [
       "Die Nebenkosten",
       "Die Miete",
@@ -1520,8 +1520,8 @@
     {
      "type": "reading",
      "title": "Der Umzug",
-     "text": "Letzte Woche sind wir umgezogen. Unsere neue Wohnung ist im Erdgeschoss und hat drei Zimmer, einen Keller und eine Garage. Die Miete ist nicht hoch, aber die Nebenkosten sind teuer.\nAm Samstag haben Freunde die Kartons getragen. Wir haben das Sofa zwischen das Fenster und die Tür gestellt und die Bilder hängen jetzt an der Wand. Jetzt müssen wir nur noch das Bad renovieren.",
-     "tr": "La semana pasada nos trasteamos. Nuestro apartamento nuevo queda en el primer piso y tiene tres cuartos, sótano y garaje. El arriendo no es alto, pero los gastos adicionales son caros. El sábado unos amigos cargaron las cajas. Pusimos el sofá entre la ventana y la puerta y colgamos los cuadros. Ahora solo falta remodelar el baño.",
+     "text": "Letzte Woche sind wir umgezogen. Unsere neue Wohnung ist im Erdgeschoss und hat drei Zimmer, einen Keller und eine Garage. Die Miete ist günstig, aber die Nebenkosten sind hoch.\nAm Samstag haben Freunde die Kartons getragen. Wir haben das Sofa zwischen das Fenster und die Tür gestellt und die Bilder hängen jetzt an der Wand. Jetzt müssen wir nur noch das Bad renovieren.",
+     "tr": "La semana pasada nos trasteamos. Nuestro apartamento nuevo queda en la planta baja y tiene tres cuartos, sótano y garaje. El arriendo es económico, pero los gastos adicionales son altos. El sábado unos amigos cargaron las cajas. Pusimos el sofá entre la ventana y la puerta y colgamos los cuadros. Ahora solo falta remodelar el baño.",
      "question": "Was müssen sie noch machen?",
      "options": [
       "Das Bad renovieren",

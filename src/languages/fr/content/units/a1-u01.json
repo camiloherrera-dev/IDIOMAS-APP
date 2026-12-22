@@ -1,0 +1,916 @@
+{
+ "id": "fr-a1-bonjour",
+ "title": "Bonjour ! Saludos y presentaciones",
+ "description": "Saluda, despídete, preséntate y deletrea tu nombre.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "fr-a1-bonjour-l1",
+   "unit": "fr-a1-bonjour",
+   "title": "Saludos y despedidas",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "tu-vous",
+   "vocab": [
+    "fr-w-bonjour",
+    "fr-w-salut",
+    "fr-w-bonsoir",
+    "fr-w-au-revoir",
+    "fr-w-a-bientot",
+    "fr-w-a-demain",
+    "fr-w-bienvenue",
+    "fr-w-merci",
+    "fr-w-s-il-vous-plait",
+    "fr-w-s-il-te-plait"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[Bonjour], Marie !",
+     "tr": "¡Buenos días, Marie!"
+    },
+    {
+     "text": "[Salut], Paul !",
+     "tr": "¡Hola, Paul!"
+    },
+    {
+     "text": "[Bonsoir], Marie.",
+     "tr": "Buenas noches, Marie."
+    },
+    {
+     "text": "[Au] [revoir] et [merci] !",
+     "tr": "¡Adiós y gracias!"
+    },
+    {
+     "text": "[À] [bientôt], Léa !",
+     "tr": "¡Hasta pronto, Léa!"
+    },
+    {
+     "text": "Merci, Thomas, [à] [demain] !",
+     "tr": "¡Gracias, Thomas, hasta mañana!"
+    },
+    {
+     "text": "Un café, [s'il] [vous] [plaît].",
+     "tr": "Un café, por favor."
+    },
+    {
+     "text": "Un café, [s'il] [te] [plaît], Hugo.",
+     "tr": "Un café, por favor, Hugo."
+    },
+    {
+     "text": "[Bienvenue] à Paris !",
+     "tr": "¡Bienvenido a París!"
+    }
+   ],
+   "choices": [
+    "Bonjour",
+    "Salut",
+    "Bonsoir",
+    "Au",
+    "revoir",
+    "merci",
+    "À",
+    "bientôt",
+    "à",
+    "demain",
+    "s'il",
+    "vous",
+    "plaît",
+    "te",
+    "Bienvenue",
+    "m'appelle",
+    "suis",
+    "prénom",
+    "nom",
+    "madame",
+    "monsieur",
+    "Enchanté",
+    "s'appelle",
+    "Comment",
+    "vais",
+    "bien",
+    "ça",
+    "va",
+    "Ça",
+    "mal",
+    "Pas",
+    "fatigué",
+    "contente",
+    "s'épelle",
+    "lettre",
+    "Répétez",
+    "comprends",
+    "parlez",
+    "lentement",
+    "Pardon",
+    "Excusez-moi",
+    "Désolé",
+    "professeur",
+    "étudiant",
+    "amie",
+    "copain",
+    "classe",
+    "Oui",
+    "cours",
+    "Non"
+   ]
+  },
+  {
+   "id": "fr-g-tu-vous",
+   "unit": "fr-a1-bonjour",
+   "title": "Tu y vous",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "tu-vous",
+   "skill": "tu-vous",
+   "sentences": [
+    {
+     "text": "[Salut], Paul !",
+     "tr": "¡Hola, Paul!"
+    },
+    {
+     "text": "[Bonjour], madame !",
+     "tr": "¡Buenos días, señora!"
+    },
+    {
+     "text": "Merci, [monsieur] !",
+     "tr": "¡Gracias, señor!"
+    },
+    {
+     "text": "Un café, [s'il] [vous] [plaît].",
+     "tr": "Un café, por favor."
+    },
+    {
+     "text": "Merci, Léa ! [À] [demain] !",
+     "tr": "¡Gracias, Léa! ¡Hasta mañana!"
+    },
+    {
+     "text": "[Bonsoir], monsieur Dupont.",
+     "tr": "Buenas noches, señor Dupont."
+    }
+   ],
+   "choices": [
+    "tu",
+    "vous"
+   ]
+  },
+  {
+   "id": "fr-a1-bonjour-l2",
+   "unit": "fr-a1-bonjour",
+   "title": "Me llamo…",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "etre",
+   "vocab": [
+    "fr-w-s-appeler",
+    "fr-w-etre",
+    "fr-w-prenom",
+    "fr-w-nom",
+    "fr-w-madame",
+    "fr-w-monsieur",
+    "fr-w-enchante"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je [m'appelle] Ana.",
+     "tr": "Me llamo Ana."
+    },
+    {
+     "text": "Je [suis] Ana, et toi ?",
+     "tr": "Soy Ana, ¿y tú?"
+    },
+    {
+     "text": "Mon [prénom], c'est Camille.",
+     "tr": "Mi nombre es Camille."
+    },
+    {
+     "text": "Mon [nom], c'est Dupont.",
+     "tr": "Mi apellido es Dupont."
+    },
+    {
+     "text": "Bonjour, [madame] Moreau !",
+     "tr": "¡Buenos días, señora Moreau!"
+    },
+    {
+     "text": "Merci, [monsieur].",
+     "tr": "Gracias, señor."
+    },
+    {
+     "text": "Je suis Paul. [Enchanté] !",
+     "tr": "Soy Paul. ¡Mucho gusto!"
+    },
+    {
+     "text": "Il [s'appelle] Paul.",
+     "tr": "Él se llama Paul."
+    }
+   ],
+   "choices": [
+    "Bonjour",
+    "Salut",
+    "Bonsoir",
+    "Au",
+    "revoir",
+    "merci",
+    "À",
+    "bientôt",
+    "à",
+    "demain",
+    "s'il",
+    "vous",
+    "plaît",
+    "te",
+    "Bienvenue",
+    "m'appelle",
+    "suis",
+    "prénom",
+    "nom",
+    "madame",
+    "monsieur",
+    "Enchanté",
+    "s'appelle",
+    "Comment",
+    "vais",
+    "bien",
+    "ça",
+    "va",
+    "Ça",
+    "mal",
+    "Pas",
+    "fatigué",
+    "contente",
+    "s'épelle",
+    "lettre",
+    "Répétez",
+    "comprends",
+    "parlez",
+    "lentement",
+    "Pardon",
+    "Excusez-moi",
+    "Désolé",
+    "professeur",
+    "étudiant",
+    "amie",
+    "copain",
+    "classe",
+    "Oui",
+    "cours",
+    "Non"
+   ]
+  },
+  {
+   "id": "fr-g-etre",
+   "unit": "fr-a1-bonjour",
+   "title": "El verbo être",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "etre",
+   "skill": "etre",
+   "sentences": [
+    {
+     "text": "Je [suis] étudiant.",
+     "tr": "Soy estudiante."
+    },
+    {
+     "text": "Tu [es] fatigué ?",
+     "tr": "¿Estás cansado?"
+    },
+    {
+     "text": "Elle [est] contente.",
+     "tr": "Ella está contenta."
+    },
+    {
+     "text": "Nous [sommes] amis.",
+     "tr": "Somos amigos."
+    },
+    {
+     "text": "Vous [êtes] madame Moreau ?",
+     "tr": "¿Usted es la señora Moreau?"
+    },
+    {
+     "text": "Ils [sont] à Paris.",
+     "tr": "Ellos están en París."
+    }
+   ],
+   "choices": [
+    "suis",
+    "es",
+    "est",
+    "sommes",
+    "êtes",
+    "sont"
+   ]
+  },
+  {
+   "id": "fr-a1-bonjour-l3",
+   "unit": "fr-a1-bonjour",
+   "title": "¿Cómo estás?",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-comment",
+    "fr-w-aller",
+    "fr-w-ca-va",
+    "fr-w-bien",
+    "fr-w-mal",
+    "fr-w-pas-mal",
+    "fr-w-fatigue",
+    "fr-w-content"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[Comment] allez-vous, madame ?",
+     "tr": "¿Cómo está usted, señora?"
+    },
+    {
+     "text": "Je [vais] [bien], merci.",
+     "tr": "Estoy bien, gracias."
+    },
+    {
+     "text": "Salut, Léa, [ça] [va] ?",
+     "tr": "Hola, Léa, ¿qué tal?"
+    },
+    {
+     "text": "[Ça] [va], et toi ?",
+     "tr": "Bien, ¿y tú?"
+    },
+    {
+     "text": "Ça va [mal], merci.",
+     "tr": "Estoy mal, gracias."
+    },
+    {
+     "text": "Ça va ? [Pas] [mal], merci.",
+     "tr": "¿Qué tal? Nada mal, gracias."
+    },
+    {
+     "text": "Je suis très [fatigué].",
+     "tr": "Estoy muy cansado."
+    },
+    {
+     "text": "Elle est [contente].",
+     "tr": "Ella está contenta."
+    }
+   ],
+   "choices": [
+    "Bonjour",
+    "Salut",
+    "Bonsoir",
+    "Au",
+    "revoir",
+    "merci",
+    "À",
+    "bientôt",
+    "à",
+    "demain",
+    "s'il",
+    "vous",
+    "plaît",
+    "te",
+    "Bienvenue",
+    "m'appelle",
+    "suis",
+    "prénom",
+    "nom",
+    "madame",
+    "monsieur",
+    "Enchanté",
+    "s'appelle",
+    "Comment",
+    "vais",
+    "bien",
+    "ça",
+    "va",
+    "Ça",
+    "mal",
+    "Pas",
+    "fatigué",
+    "contente",
+    "s'épelle",
+    "lettre",
+    "Répétez",
+    "comprends",
+    "parlez",
+    "lentement",
+    "Pardon",
+    "Excusez-moi",
+    "Désolé",
+    "professeur",
+    "étudiant",
+    "amie",
+    "copain",
+    "classe",
+    "Oui",
+    "cours",
+    "Non"
+   ]
+  },
+  {
+   "id": "fr-a1-bonjour-l4",
+   "unit": "fr-a1-bonjour",
+   "title": "En clase: deletrear y repetir",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-lettre",
+    "fr-w-epeler",
+    "fr-w-repeter",
+    "fr-w-comprendre",
+    "fr-w-parler",
+    "fr-w-lentement",
+    "fr-w-pardon",
+    "fr-w-excusez-moi",
+    "fr-w-desole"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[Comment] ça [s'épelle] ?",
+     "tr": "¿Cómo se deletrea eso?"
+    },
+    {
+     "text": "Merci pour la [lettre] !",
+     "tr": "¡Gracias por la carta!"
+    },
+    {
+     "text": "[Répétez], s'il vous plaît.",
+     "tr": "Repita, por favor."
+    },
+    {
+     "text": "Je ne [comprends] pas.",
+     "tr": "No entiendo."
+    },
+    {
+     "text": "Vous [parlez] très bien !",
+     "tr": "¡Usted habla muy bien!"
+    },
+    {
+     "text": "Parlez [lentement], s'il vous plaît.",
+     "tr": "Hable despacio, por favor."
+    },
+    {
+     "text": "[Pardon], vous vous appelez comment ?",
+     "tr": "Perdón, ¿cómo se llama usted?"
+    },
+    {
+     "text": "[Excusez-moi], madame !",
+     "tr": "¡Disculpe, señora!"
+    },
+    {
+     "text": "[Désolé], je ne comprends pas.",
+     "tr": "Lo siento, no entiendo."
+    }
+   ],
+   "choices": [
+    "Bonjour",
+    "Salut",
+    "Bonsoir",
+    "Au",
+    "revoir",
+    "merci",
+    "À",
+    "bientôt",
+    "à",
+    "demain",
+    "s'il",
+    "vous",
+    "plaît",
+    "te",
+    "Bienvenue",
+    "m'appelle",
+    "suis",
+    "prénom",
+    "nom",
+    "madame",
+    "monsieur",
+    "Enchanté",
+    "s'appelle",
+    "Comment",
+    "vais",
+    "bien",
+    "ça",
+    "va",
+    "Ça",
+    "mal",
+    "Pas",
+    "fatigué",
+    "contente",
+    "s'épelle",
+    "lettre",
+    "Répétez",
+    "comprends",
+    "parlez",
+    "lentement",
+    "Pardon",
+    "Excusez-moi",
+    "Désolé",
+    "professeur",
+    "étudiant",
+    "amie",
+    "copain",
+    "classe",
+    "Oui",
+    "cours",
+    "Non"
+   ]
+  },
+  {
+   "id": "fr-a1-bonjour-l5",
+   "unit": "fr-a1-bonjour",
+   "title": "Amigos y profesores",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-professeur",
+    "fr-w-etudiant",
+    "fr-w-ami",
+    "fr-w-copain",
+    "fr-w-classe",
+    "fr-w-cours",
+    "fr-w-oui",
+    "fr-w-non"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "C'est mon [professeur].",
+     "tr": "Es mi profesor."
+    },
+    {
+     "text": "Je suis [étudiant], et vous ?",
+     "tr": "Soy estudiante, ¿y usted?"
+    },
+    {
+     "text": "Léa est mon [amie].",
+     "tr": "Léa es mi amiga."
+    },
+    {
+     "text": "Salut, c'est mon [copain] Hugo.",
+     "tr": "Hola, es mi amigo Hugo."
+    },
+    {
+     "text": "C'est ta [classe] ? [Oui].",
+     "tr": "¿Es tu salón? Sí."
+    },
+    {
+     "text": "Le [cours] est à Paris ? [Non].",
+     "tr": "¿El curso es en París? No."
+    },
+    {
+     "text": "Le professeur parle lentement en [classe].",
+     "tr": "El profesor habla despacio en clase."
+    }
+   ],
+   "choices": [
+    "Bonjour",
+    "Salut",
+    "Bonsoir",
+    "Au",
+    "revoir",
+    "merci",
+    "À",
+    "bientôt",
+    "à",
+    "demain",
+    "s'il",
+    "vous",
+    "plaît",
+    "te",
+    "Bienvenue",
+    "m'appelle",
+    "suis",
+    "prénom",
+    "nom",
+    "madame",
+    "monsieur",
+    "Enchanté",
+    "s'appelle",
+    "Comment",
+    "vais",
+    "bien",
+    "ça",
+    "va",
+    "Ça",
+    "mal",
+    "Pas",
+    "fatigué",
+    "contente",
+    "s'épelle",
+    "lettre",
+    "Répétez",
+    "comprends",
+    "parlez",
+    "lentement",
+    "Pardon",
+    "Excusez-moi",
+    "Désolé",
+    "professeur",
+    "étudiant",
+    "amie",
+    "copain",
+    "classe",
+    "Oui",
+    "cours",
+    "Non"
+   ]
+  },
+  {
+   "id": "fr-a1-e-escucha-bonjour",
+   "unit": "fr-a1-bonjour",
+   "title": "Escucha: bonjour !",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Bonjour, madame. Je m'appelle Paul Moreau."
+      },
+      {
+       "s": "F",
+       "text": "Bonjour, monsieur Moreau. Enchantée !"
+      }
+     ],
+     "question": "Comment s'appelle l'homme ?",
+     "options": [
+      "Paul Moreau",
+      "Paul Dupont",
+      "Louis Moreau"
+     ],
+     "answer": 0,
+     "tr": "Un hombre se presenta a una señora."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Salut, Hugo ! Ça va ?"
+      },
+      {
+       "s": "M",
+       "text": "Ça va mal. Je suis très fatigué."
+      }
+     ],
+     "question": "Comment va Hugo ?",
+     "options": [
+      "mal, il est fatigué",
+      "bien, il est content",
+      "pas mal"
+     ],
+     "answer": 0,
+     "tr": "Dos amigos se saludan."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Vous vous appelez comment ?"
+      },
+      {
+       "s": "F",
+       "text": "Inès. I, N, È, S."
+      },
+      {
+       "s": "M",
+       "text": "Pardon, vous pouvez répéter lentement ?"
+      }
+     ],
+     "question": "Qu'est-ce que l'homme demande ?",
+     "options": [
+      "de répéter lentement",
+      "de parler anglais",
+      "d'épeler le nom"
+     ],
+     "answer": 0,
+     "tr": "Una mujer deletrea su nombre."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Au revoir, Thomas ! À demain !"
+      },
+      {
+       "s": "M",
+       "text": "Au revoir, Léa. À demain, en classe !"
+      }
+     ],
+     "question": "Quand est-ce qu'ils vont parler ?",
+     "options": [
+      "demain, en classe",
+      "ce soir",
+      "à bientôt, au café"
+     ],
+     "answer": 0,
+     "tr": "Dos compañeros se despiden."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-r-je-m-appelle-camille",
+   "unit": "fr-a1-bonjour",
+   "title": "Lectura: Je m'appelle Camille",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Je m'appelle Camille",
+     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, vous pouvez répéter lentement, s'il vous plaît ? » Mon amie Léa est dans le cours aussi. Après la classe, on dit au revoir au professeur : « À demain, monsieur ! »",
+     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, ¿puede repetir despacio, por favor?». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
+     "question": "¿Qué estudia Camille?",
+     "options": [
+      "Es estudiante en la universidad de Lyon",
+      "Es profesora de francés",
+      "Trabaja en una empresa"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Je m'appelle Camille",
+     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, vous pouvez répéter lentement, s'il vous plaît ? » Mon amie Léa est dans le cours aussi. Après la classe, on dit au revoir au professeur : « À demain, monsieur ! »",
+     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, ¿puede repetir despacio, por favor?». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
+     "question": "¿Qué problema tiene el profesor?",
+     "options": [
+      "Habla rápido",
+      "No es amable",
+      "No habla francés"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Je m'appelle Camille",
+     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, vous pouvez répéter lentement, s'il vous plaît ? » Mon amie Léa est dans le cours aussi. Après la classe, on dit au revoir au professeur : « À demain, monsieur ! »",
+     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, ¿puede repetir despacio, por favor?». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
+     "question": "¿Quién es Léa?",
+     "options": [
+      "Una amiga del curso",
+      "La profesora",
+      "La hermana de Camille"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Preséntate: di cómo te llamas, si eres estudiante y cómo estás hoy.",
+     "must": [
+      "s'appeler",
+      "être",
+      "aller"
+     ],
+     "mustForms": [
+      [
+       "appela",
+       "appelai",
+       "appelaient",
+       "appelais",
+       "appelait",
+       "appelant",
+       "appelas",
+       "appeler",
+       "appelez",
+       "appeliez",
+       "appelions",
+       "appelle",
+       "appellent",
+       "appellera",
+       "appellerai",
+       "appelleraient",
+       "appellerais",
+       "appellerait",
+       "appelleras",
+       "appellerez",
+       "appelleriez",
+       "appellerions",
+       "appellerons",
+       "appelleront",
+       "appelles",
+       "appelons",
+       "appelâmes",
+       "appelâtes",
+       "appelèrent",
+       "appelé",
+       "appelée",
+       "appelées",
+       "appelés",
+       "m",
+       "me",
+       "s",
+       "se",
+       "t",
+       "te"
+      ],
+      [
+       "es",
+       "est",
+       "furent",
+       "fus",
+       "fut",
+       "fûmes",
+       "fûtes",
+       "sera",
+       "serai",
+       "seraient",
+       "serais",
+       "serait",
+       "seras",
+       "serez",
+       "seriez",
+       "serions",
+       "serons",
+       "seront",
+       "soient",
+       "sois",
+       "soit",
+       "sommes",
+       "sont",
+       "soyez",
+       "soyons",
+       "suis",
+       "étaient",
+       "étais",
+       "était",
+       "étant",
+       "étiez",
+       "étions",
+       "été",
+       "étée",
+       "étées",
+       "étés",
+       "êtes",
+       "être"
+      ],
+      [
+       "aille",
+       "aillent",
+       "ailles",
+       "alla",
+       "allai",
+       "allaient",
+       "allais",
+       "allait",
+       "allant",
+       "allas",
+       "aller",
+       "allez",
+       "alliez",
+       "allions",
+       "allons",
+       "allâmes",
+       "allâtes",
+       "allèrent",
+       "allé",
+       "allée",
+       "allées",
+       "allés",
+       "ira",
+       "irai",
+       "iraient",
+       "irais",
+       "irait",
+       "iras",
+       "irez",
+       "iriez",
+       "irions",
+       "irons",
+       "iront",
+       "va",
+       "vais",
+       "vas",
+       "vont"
+      ]
+     ],
+     "minWords": 20,
+     "model": "Bonjour ! Je m'appelle Andrés. Je suis étudiant à Bogota. Aujourd'hui, je vais bien, mais je suis un peu fatigué. Au revoir !",
+     "modelTr": "¡Hola! Me llamo Andrés. Soy estudiante en Bogotá. Hoy estoy bien, pero estoy un poco cansado. ¡Adiós!"
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-bonjour-rep",
+   "unit": "fr-a1-bonjour",
+   "title": "Repaso: Bonjour ! Saludos y presentaciones",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}

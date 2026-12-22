@@ -29,7 +29,7 @@ Dos expresiones muy usadas para **reprochar o lamentar**:
 A veces la condición es del pasado y el resultado, de hoy: *Se eu **tivesse estudado**, hoje **seria** médico.* (Si hubiera estudiado, hoy sería médico.)
 
 ## En lenguaje cotidiano
-En la conversación se oye el pretérito imperfecto: *Se eu tinha dinheiro, comprava.* Es coloquial; en la escuela y en textos usa **tivesse + participio** y **teria + participio**.
+En la conversación, el resultado se oye mucho en imperfecto: *Se eu tivesse dinheiro, **comprava**.* (= compraria). Es coloquial; en textos usa **teria + participio** para el pasado: *Se eu tivesse tido dinheiro, **teria comprado**.*
 
 ## Ejemplos
 

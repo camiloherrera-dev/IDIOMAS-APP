@@ -92,13 +92,18 @@ export function sharedWords(a: string[], b: string[]): number {
 }
 
 /** acepciones de una palabra: «pregunta; ejercicio (de examen)» → ['pregunta', 'ejercicio'] */
+const glossCache = new WeakMap<Term, string[]>();
 function glosses(t: Term): string[] {
-  return t.meaning.es
+  const cached = glossCache.get(t);
+  if (cached) return cached;
+  const out = t.meaning.es
     .toLowerCase()
     .replace(/\([^)]*\)/g, '')
     .split(/[;,/]/)
     .map((g) => g.trim())
     .filter(Boolean);
+  glossCache.set(t, out);
+  return out;
 }
 
 /**
@@ -111,10 +116,37 @@ export function sameSense(a: Term, b: Term): boolean {
   return glosses(b).some((gb) => ga.some((g) => g === gb || sameMeaning(g, gb)));
 }
 
+/**
+ * ¿Comparten una acepción escrita igual, aclaración incluida? Es más estricto que `sameSense`: sirve para
+ * aceptar una respuesta escrita («la carretera»: estrada o rodovia, pero «el bus (Portugal)» no es ônibus).
+ */
+export function sharesGloss(a: Term, b: Term): boolean {
+  const ga = exactGlosses(a);
+  return exactGlosses(b).some((g) => ga.includes(g));
+}
+const exactCache = new WeakMap<Term, string[]>();
+function exactGlosses(t: Term): string[] {
+  const cached = exactCache.get(t);
+  if (cached) return cached;
+  const out = t.meaning.es
+    .toLowerCase()
+    .split(/[;,](?![^(]*\))/)
+    .map((g) => g.trim())
+    .filter(Boolean);
+  exactCache.set(t, out);
+  return out;
+}
+
 const STOP = new Set(
   'el la los las un una unos unas de del a al en y o que es me te se lo le mi tu su por con para no ya hay'.split(' '),
 );
-const contentWords = (s: string) =>
+const wordCache = new Map<string, string[]>();
+const contentWords = (s: string): string[] => {
+  let words = wordCache.get(s);
+  if (!words) wordCache.set(s, (words = splitWords(s)));
+  return words;
+};
+const splitWords = (s: string) =>
   s
     .toLowerCase()
     .normalize('NFD')

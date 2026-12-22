@@ -22,10 +22,10 @@ Con un **límite de tiempo**: *até lá, até o final de, daqui a cinco anos, qu
 - *Até sexta, **terei entregado** o relatório.*
 
 ## También para suponer
-Con un presente, expresa una suposición: *Ele **terá esquecido** de nós* (probablemente se olvidó de nosotros). Es literario.
+También expresa una suposición sobre algo que ya pasó: *Ele **terá esquecido** de nós* (probablemente se olvidó de nosotros). Es literario.
 
 ## En la conversación
-En el habla diaria se prefiere **ir + ter + participio** o simplemente el presente: *Até lá, **vou ter terminado**.* o *Já **terminei** até lá*. Conoce las dos formas.
+En el habla diaria se prefiere **ir + ter + participio** o simplemente ir + infinitivo: *Até lá, **vou ter terminado**.* o *Vou **terminar** até lá*. Conoce las dos formas.
 
 ## Comparación
 | Forma | Significa | Ejemplo |
@@ -36,11 +36,11 @@ En el habla diaria se prefiere **ir + ter + participio** o simplemente el presen
 ## Ejemplos
 
 ```ejemplos
-Até lá, terei terminado tudo. | Hasta entonces, habré terminado todo.
+Até lá, terei terminado tudo. | Para entonces, habré terminado todo.
 Ele terá chegado antes de nós. | Él habrá llegado antes que nosotros.
-Até sexta-feira, teremos feito o relatório. | Hasta el viernes, habremos hecho el informe.
+Até sexta-feira, teremos feito o relatório. | Para el viernes, habremos hecho el informe.
 Eles terão saído quando você chegar. | Ellos habrán salido cuando llegues.
-Daqui a cinco anos, terei concluído o mestrado. | Dentro de cinco años, habré concluido la maestría.
-Até lá, vou ter terminado o curso. | Hasta entonces, voy a haber terminado el curso.
+Daqui a cinco anos, terei feito o mestrado. | Dentro de cinco años, habré hecho la maestría.
+Até lá, vou ter terminado o curso. | Para entonces, voy a haber terminado el curso.
 Quando você chegar, nós já teremos saído. | Cuando llegues, ya habremos salido.
 ```

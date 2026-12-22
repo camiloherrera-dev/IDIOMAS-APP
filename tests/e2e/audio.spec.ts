@@ -15,10 +15,9 @@ for (const { lesson, lang, name } of CASES) {
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
     // los MP3 se precargan al abrir la lección: se anotan todos desde el principio
-    const mp3s: { url: string; type: string }[] = [];
+    const mp3s: string[] = [];
     page.on('response', (r) => {
-      if (new RegExp(`/audio/${lang}/[0-9a-f]{10}\\.mp3$`).test(r.url()) && r.status() < 400)
-        mp3s.push({ url: r.url(), type: r.headers()['content-type'] ?? '' });
+      if (new RegExp(`/audio/${lang}/[0-9a-f]{10}\\.mp3$`).test(r.url()) && r.status() < 400) mp3s.push(r.url());
     });
     // se registra qué fuente usa cada <audio> al reproducir
     await page.addInitScript(() => {
@@ -36,7 +35,11 @@ for (const { lesson, lang, name } of CASES) {
     const speak = page.getByRole('button', { name: /^Escuchar/ }).first();
     await expect(speak).toBeVisible();
     await expect.poll(() => mp3s.length).toBeGreaterThan(0);
-    expect(mp3s[0].type).toMatch(/audio/);
+    // el tipo se pide aparte: WebKit a veces informa sin encabezados las respuestas que pasan por el service worker
+    const direct = await page.request.get(mp3s[0]);
+    expect(direct.status()).toBe(200);
+    expect(direct.headers()['content-type']).toMatch(/audio/);
+    expect((await direct.body()).length).toBeGreaterThan(1000);
 
     // precargado: suena desde memoria (blob), sin esperar a la red
     await page.waitForTimeout(500);

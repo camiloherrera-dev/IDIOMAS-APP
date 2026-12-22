@@ -11,10 +11,11 @@ Construye el curso de portugués de Brasil a partir de las fuentes de esta carpe
   base.txt                  palabras gramaticales y sus formas (no son tarjetas, pero se pueden usar)
   cognados.txt              cognados transparentes: se aceptan en las frases sin tarjeta (decisión 3 del plan)
   nombres.txt               nombres propios
+  glosas.txt                significado de las palabras sin tarjeta, para el glosario de las lecturas
   legacy-terms.json         ids antiguos de términos → id actual
   legacy-lecciones.json     ids antiguos de lecciones → id actual
 
-Escribe src/languages/pt/content/{vocab,units,grammar}/, legacy.json y legacy-lessons.json.
+Escribe src/languages/pt/content/{vocab,units,grammar}/, glossary.json, legacy.json y legacy-lessons.json.
 Los verbos se conjugan con el conjugador de la app (herramientas/formas-verbos.ts, necesita `npx tsx`).
 
 Uso: python3 content-src/pt/build.py [--report] [--strict] [--cobertura]
@@ -480,6 +481,43 @@ for lv in LEVELS:
         if 'sin-repaso' not in u['flags']: add(f"{u['id']}-rep", 'review', f"Repaso: {u['title']}")
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
+
+# ---------------------------------------------------------------- glosario de las lecturas
+# al tocar una palabra de una lectura la app muestra qué significa, también en forma flexionada
+# (deixei → de «deixar»: dejar): sale de las palabras del curso y, para las que no tienen tarjeta, de glosas.txt
+glosses = {}
+if os.path.exists(src('glosas.txt')):
+    for line in open(src('glosas.txt'), encoding='utf-8'):
+        if '=' in line and not line.startswith('#'):
+            k, v = [x.strip() for x in line.split('=', 1)]
+            glosses[k.lower()] = v
+
+
+def gloss(w):
+    f = w.lower()
+    if f in glosses: return glosses[f]
+    out = []
+    for t in lx.terms.get(f, []):
+        term = re.sub(r'\s*\([^)]*\)', '', t['term'])
+        if ' ' in term and term.lower() != f: continue            # expresiones que contienen la palabra
+        text = t['meaning']['es'] if term.lower() == f else f"de «{term}»: {t['meaning']['es']}"
+        if text not in out: out.append(text)
+    if out: return ' · '.join(out[:2])
+    lemma = lx.lemma.get(f)
+    if lemma and lemma.lower() in glosses:
+        return glosses[lemma.lower()] if lemma.lower() == f else f'de «{lemma}»: {glosses[lemma.lower()]}'
+    return None
+
+
+glossary = {}
+for lv in LEVELS:
+    for text in (r['exercises'][0]['text'] for r in readings[lv]):
+        for w in words(text):
+            if w in lx.names or w.lower() in glossary: continue
+            g = gloss(w)
+            if g: glossary[w.lower()] = g
+            else: warnings.append(f'glosas.txt: falta el significado de «{w.lower()}» (sale en una lectura de {lv})')
+dump(os.path.join(OUT, 'glossary.json'), dict(sorted(glossary.items())))
 
 # ids del curso anterior → ids actuales (las tarjetas y el progreso guardados siguen valiendo)
 def load_map(name, exists, what):

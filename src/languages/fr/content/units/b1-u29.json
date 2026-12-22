@@ -1,0 +1,911 @@
+{
+ "id": "fr-b1-relations",
+ "title": "Personalidad y relaciones",
+ "description": "Describe el carácter, habla de amistad y pareja, y resuelve conflictos.",
+ "level": "B1",
+ "lessons": [
+  {
+   "id": "fr-b1-relations-l1",
+   "unit": "fr-b1-relations",
+   "title": "Cómo es la gente",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "cest-ou-il-est",
+   "vocab": [
+    "fr-w-elever",
+    "fr-w-qualite",
+    "fr-w-defaut",
+    "fr-w-genereux",
+    "fr-w-egoiste",
+    "fr-w-honnete",
+    "fr-w-franc",
+    "fr-w-sensible",
+    "fr-w-fidele"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Sa plus grande [qualité], c'est la patience.",
+     "tr": "Su mayor cualidad es la paciencia."
+    },
+    {
+     "text": "Tout le monde a au moins un [défaut].",
+     "tr": "Todo el mundo tiene al menos un defecto."
+    },
+    {
+     "text": "Mon oncle est très [généreux] : il aide toujours ses voisins.",
+     "tr": "Mi tío es muy generoso: siempre ayuda a sus vecinos."
+    },
+    {
+     "text": "Il pense seulement à lui, il est vraiment [égoïste].",
+     "tr": "Solo piensa en él, de verdad es egoísta."
+    },
+    {
+     "text": "C'est une femme [honnête] qui a rendu l'argent.",
+     "tr": "Es una mujer honrada que devolvió la plata."
+    },
+    {
+     "text": "Sois [franc] : tu as aimé mon gâteau ?",
+     "tr": "Sé sincero: ¿te gustó mi ponqué?"
+    },
+    {
+     "text": "Ma sœur est [sensible] et elle pleure facilement.",
+     "tr": "Mi hermana es sensible y llora fácilmente."
+    },
+    {
+     "text": "Mon chien est [fidèle] : il m'attend toujours.",
+     "tr": "Mi perro es fiel: siempre me espera."
+    },
+    {
+     "text": "Selon moi, le seul [défaut] du film, c'est sa fin.",
+     "tr": "Para mí, el único defecto de la película es su final."
+    },
+    {
+     "text": "Ils ont [élevé] trois enfants à la campagne.",
+     "tr": "Criaron a tres hijos en el campo."
+    }
+   ],
+   "choices": [
+    "qualité",
+    "défaut",
+    "généreux",
+    "égoïste",
+    "honnête",
+    "franc",
+    "sensible",
+    "fidèle",
+    "élevé",
+    "amitié",
+    "confiance",
+    "compter",
+    "soutenu",
+    "soutien",
+    "confie",
+    "m'entends",
+    "proche",
+    "soutiennent",
+    "compte",
+    "couple",
+    "sentiments",
+    "coup",
+    "de",
+    "foudre",
+    "tiens",
+    "jaloux",
+    "épousé",
+    "rompu",
+    "séparés",
+    "dispute",
+    "fâchée",
+    "vérité",
+    "mensonges",
+    "menti",
+    "as",
+    "raison",
+    "a",
+    "tort",
+    "faute",
+    "mensonge",
+    "excusé",
+    "pardonné",
+    "réconciliés",
+    "malentendu",
+    "discuté",
+    "avoué",
+    "rancune",
+    "paix"
+   ]
+  },
+  {
+   "id": "fr-g-cest-ou-il-est",
+   "unit": "fr-b1-relations",
+   "title": "C'est o il est",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "cest-ou-il-est",
+   "skill": "cest-ou-il-est",
+   "sentences": [
+    {
+     "text": "[C'est] un garçon très honnête.",
+     "tr": "Es un muchacho muy honrado."
+    },
+    {
+     "text": "[Il] est vraiment fidèle.",
+     "tr": "Él de verdad es fiel."
+    },
+    {
+     "text": "[Elle] est ingénieure dans une grande société.",
+     "tr": "Ella es ingeniera en una empresa grande."
+    },
+    {
+     "text": "[C'est] ma meilleure amie.",
+     "tr": "Es mi mejor amiga."
+    },
+    {
+     "text": "[C'est] difficile de pardonner.",
+     "tr": "Es difícil perdonar."
+    },
+    {
+     "text": "[Ce] sont des voisins très généreux.",
+     "tr": "Son unos vecinos muy generosos."
+    },
+    {
+     "text": "[Elle] est un peu égoïste, mais drôle.",
+     "tr": "Ella es un poco egoísta, pero chistosa."
+    }
+   ],
+   "choices": [
+    "c'est",
+    "il",
+    "elle",
+    "ce"
+   ]
+  },
+  {
+   "id": "fr-b1-relations-l2",
+   "unit": "fr-b1-relations",
+   "title": "La amistad",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "pronoms-toniques",
+   "vocab": [
+    "fr-w-amitie",
+    "fr-w-confiance",
+    "fr-w-compter",
+    "fr-w-soutenir",
+    "fr-w-soutien",
+    "fr-w-se-confier",
+    "fr-w-s-entendre",
+    "fr-w-proche"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Notre [amitié] a commencé au lycée.",
+     "tr": "Nuestra amistad empezó en el colegio."
+    },
+    {
+     "text": "J'ai une grande [confiance] en toi.",
+     "tr": "Te tengo mucha confianza."
+    },
+    {
+     "text": "Tu peux [compter] sur moi quand tu veux.",
+     "tr": "Puedes contar conmigo cuando quieras."
+    },
+    {
+     "text": "Mes amis m'ont [soutenu] pendant mes études.",
+     "tr": "Mis amigos me apoyaron durante mis estudios."
+    },
+    {
+     "text": "Merci pour ton [soutien], il a été très important.",
+     "tr": "Gracias por tu apoyo, fue muy importante."
+    },
+    {
+     "text": "Quand je suis triste, je me [confie] à Laura.",
+     "tr": "Cuando estoy triste, me desahogo con Laura."
+    },
+    {
+     "text": "Je [m'entends] très bien avec mes cousins.",
+     "tr": "Me llevo muy bien con mis primos."
+    },
+    {
+     "text": "C'est une amie très [proche], presque une sœur.",
+     "tr": "Es una amiga muy cercana, casi una hermana."
+    },
+    {
+     "text": "Beaucoup de parents [soutiennent] cette idée.",
+     "tr": "Muchos papás apoyan esa idea."
+    },
+    {
+     "text": "Je [compte] finir mes études l'année prochaine.",
+     "tr": "Pienso terminar mis estudios el año que viene."
+    },
+    {
+     "text": "J'ai [confiance] en toi, tu vas réussir.",
+     "tr": "Te tengo confianza, lo vas a lograr."
+    }
+   ],
+   "choices": [
+    "qualité",
+    "défaut",
+    "généreux",
+    "égoïste",
+    "honnête",
+    "franc",
+    "sensible",
+    "fidèle",
+    "élevé",
+    "amitié",
+    "confiance",
+    "compter",
+    "soutenu",
+    "soutien",
+    "confie",
+    "m'entends",
+    "proche",
+    "soutiennent",
+    "compte",
+    "couple",
+    "sentiments",
+    "coup",
+    "de",
+    "foudre",
+    "tiens",
+    "jaloux",
+    "épousé",
+    "rompu",
+    "séparés",
+    "dispute",
+    "fâchée",
+    "vérité",
+    "mensonges",
+    "menti",
+    "as",
+    "raison",
+    "a",
+    "tort",
+    "faute",
+    "mensonge",
+    "excusé",
+    "pardonné",
+    "réconciliés",
+    "malentendu",
+    "discuté",
+    "avoué",
+    "rancune",
+    "paix"
+   ]
+  },
+  {
+   "id": "fr-g-pronoms-toniques",
+   "unit": "fr-b1-relations",
+   "title": "Los pronombres tónicos",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "pronoms-toniques",
+   "skill": "pronoms-toniques",
+   "sentences": [
+    {
+     "text": "Tu viens chez [moi] ce soir ?",
+     "tr": "¿Vienes a mi casa esta noche?"
+    },
+    {
+     "text": "Ma sœur adore Paul et elle sort souvent avec [lui].",
+     "tr": "Mi hermana adora a Paul y sale a menudo con él."
+    },
+    {
+     "text": "Mes parents ? Je dîne chez [eux] le dimanche.",
+     "tr": "¿Mis papás? Como donde ellos los domingos."
+    },
+    {
+     "text": "[Toi], tu es très généreux.",
+     "tr": "Tú sí que eres muy generoso."
+    },
+    {
+     "text": "J'aime beaucoup cette ville. [Moi] aussi.",
+     "tr": "Me gusta mucho esta ciudad. A mí también."
+    },
+    {
+     "text": "Je ne suis pas jaloux. [Elle] non plus.",
+     "tr": "No soy celoso. Ella tampoco."
+    },
+    {
+     "text": "C'est pour [vous], un petit cadeau.",
+     "tr": "Es para ustedes, un regalito."
+    }
+   ],
+   "choices": [
+    "moi",
+    "toi",
+    "lui",
+    "elle",
+    "nous",
+    "vous",
+    "eux",
+    "elles"
+   ]
+  },
+  {
+   "id": "fr-b1-relations-l3",
+   "unit": "fr-b1-relations",
+   "title": "La pareja",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-couple",
+    "fr-w-sentiment",
+    "fr-w-coup-de-foudre",
+    "fr-w-tenir",
+    "fr-w-jaloux",
+    "fr-w-epouser",
+    "fr-w-rompre",
+    "fr-w-se-separer"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Ils sont un [couple] heureux depuis dix ans.",
+     "tr": "Son una pareja feliz desde hace diez años."
+    },
+    {
+     "text": "Je n'aime pas parler de mes [sentiments].",
+     "tr": "No me gusta hablar de mis sentimientos."
+    },
+    {
+     "text": "Entre eux, ça a été le [coup] [de] [foudre].",
+     "tr": "Entre ellos fue amor a primera vista."
+    },
+    {
+     "text": "Je [tiens] beaucoup à toi, tu le sais.",
+     "tr": "Me importas mucho, lo sabes."
+    },
+    {
+     "text": "Son copain est [jaloux] quand elle sort avec nous.",
+     "tr": "Su novio se pone celoso cuando ella sale con nosotros."
+    },
+    {
+     "text": "Mon grand-père a [épousé] ma grand-mère à vingt ans.",
+     "tr": "Mi abuelo se casó con mi abuela a los veinte años."
+    },
+    {
+     "text": "Elle a [rompu] avec lui l'été dernier.",
+     "tr": "Ella terminó con él el verano pasado."
+    },
+    {
+     "text": "Mes parents se sont [séparés] quand j'étais petite.",
+     "tr": "Mis papás se separaron cuando yo era pequeña."
+    }
+   ],
+   "choices": [
+    "qualité",
+    "défaut",
+    "généreux",
+    "égoïste",
+    "honnête",
+    "franc",
+    "sensible",
+    "fidèle",
+    "élevé",
+    "amitié",
+    "confiance",
+    "compter",
+    "soutenu",
+    "soutien",
+    "confie",
+    "m'entends",
+    "proche",
+    "soutiennent",
+    "compte",
+    "couple",
+    "sentiments",
+    "coup",
+    "de",
+    "foudre",
+    "tiens",
+    "jaloux",
+    "épousé",
+    "rompu",
+    "séparés",
+    "dispute",
+    "fâchée",
+    "vérité",
+    "mensonges",
+    "menti",
+    "as",
+    "raison",
+    "a",
+    "tort",
+    "faute",
+    "mensonge",
+    "excusé",
+    "pardonné",
+    "réconciliés",
+    "malentendu",
+    "discuté",
+    "avoué",
+    "rancune",
+    "paix"
+   ]
+  },
+  {
+   "id": "fr-b1-relations-l4",
+   "unit": "fr-b1-relations",
+   "title": "Los conflictos",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-dispute",
+    "fr-w-se-facher",
+    "fr-w-verite",
+    "fr-w-mensonge",
+    "fr-w-mentir",
+    "fr-w-avoir-raison",
+    "fr-w-avoir-tort",
+    "fr-w-faute"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Hier, nous avons eu une [dispute] à cause de l'argent.",
+     "tr": "Ayer tuvimos una pelea por la plata."
+    },
+    {
+     "text": "Ma mère s'est [fâchée] parce que je suis rentré tard.",
+     "tr": "Mi mamá se puso brava porque volví tarde."
+    },
+    {
+     "text": "Dis-moi la [vérité], s'il te plaît.",
+     "tr": "Dime la verdad, por favor."
+    },
+    {
+     "text": "Je déteste les [mensonges].",
+     "tr": "Detesto las mentiras."
+    },
+    {
+     "text": "Pourquoi est-ce que tu m'as [menti] ?",
+     "tr": "¿Por qué me mentiste?"
+    },
+    {
+     "text": "Tu [as] [raison], j'ai parlé trop vite.",
+     "tr": "Tienes razón, hablé demasiado rápido."
+    },
+    {
+     "text": "Il [a] [tort], mais il ne veut pas l'accepter.",
+     "tr": "No tiene razón, pero no quiere aceptarlo."
+    },
+    {
+     "text": "Ce n'est pas ma [faute] si le train est en retard.",
+     "tr": "No es culpa mía que el tren venga retrasado."
+    },
+    {
+     "text": "Cette histoire de médicament miracle est un [mensonge].",
+     "tr": "Esa historia del remedio milagroso es una mentira."
+    },
+    {
+     "text": "Il a [menti] sur son profil : il n'est pas médecin.",
+     "tr": "Él mintió en su perfil: no es médico."
+    },
+    {
+     "text": "Tu [as] [raison], c'est plus pratique.",
+     "tr": "Tienes razón, es más práctico."
+    },
+    {
+     "text": "J'ai fait une [faute], mais j'ai appris quelque chose.",
+     "tr": "Cometí un error, pero aprendí algo."
+    }
+   ],
+   "choices": [
+    "qualité",
+    "défaut",
+    "généreux",
+    "égoïste",
+    "honnête",
+    "franc",
+    "sensible",
+    "fidèle",
+    "élevé",
+    "amitié",
+    "confiance",
+    "compter",
+    "soutenu",
+    "soutien",
+    "confie",
+    "m'entends",
+    "proche",
+    "soutiennent",
+    "compte",
+    "couple",
+    "sentiments",
+    "coup",
+    "de",
+    "foudre",
+    "tiens",
+    "jaloux",
+    "épousé",
+    "rompu",
+    "séparés",
+    "dispute",
+    "fâchée",
+    "vérité",
+    "mensonges",
+    "menti",
+    "as",
+    "raison",
+    "a",
+    "tort",
+    "faute",
+    "mensonge",
+    "excusé",
+    "pardonné",
+    "réconciliés",
+    "malentendu",
+    "discuté",
+    "avoué",
+    "rancune",
+    "paix"
+   ]
+  },
+  {
+   "id": "fr-b1-relations-l5",
+   "unit": "fr-b1-relations",
+   "title": "Hacer las paces",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-s-excuser",
+    "fr-w-pardonner",
+    "fr-w-se-reconcilier",
+    "fr-w-malentendu",
+    "fr-w-discuter",
+    "fr-w-avouer",
+    "fr-w-rancune",
+    "fr-w-paix"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Il s'est [excusé] après la dispute.",
+     "tr": "Se disculpó después de la pelea."
+    },
+    {
+     "text": "Je t'ai déjà [pardonné], n'y pense plus.",
+     "tr": "Ya te perdoné, no pienses más en eso."
+    },
+    {
+     "text": "Les deux frères se sont [réconciliés] à Noël.",
+     "tr": "Los dos hermanos se reconciliaron en Navidad."
+    },
+    {
+     "text": "C'était seulement un [malentendu] entre nous.",
+     "tr": "Era solo un malentendido entre nosotros."
+    },
+    {
+     "text": "Nous avons [discuté] pendant toute la soirée.",
+     "tr": "Conversamos toda la noche."
+    },
+    {
+     "text": "Elle m'a [avoué] qu'elle avait peur.",
+     "tr": "Me confesó que tenía miedo."
+    },
+    {
+     "text": "Je n'ai pas de [rancune] contre toi.",
+     "tr": "No te guardo rencor."
+    },
+    {
+     "text": "Après une longue semaine, ils ont fait la [paix].",
+     "tr": "Después de una larga semana hicieron las paces."
+    },
+    {
+     "text": "Ce n'était qu'un [malentendu] entre deux cultures différentes.",
+     "tr": "Fue apenas un malentendido entre dos culturas distintas."
+    },
+    {
+     "text": "L'acteur a [avoué] qu'il avait eu très peur.",
+     "tr": "El actor confesó que había tenido mucho miedo."
+    }
+   ],
+   "choices": [
+    "qualité",
+    "défaut",
+    "généreux",
+    "égoïste",
+    "honnête",
+    "franc",
+    "sensible",
+    "fidèle",
+    "élevé",
+    "amitié",
+    "confiance",
+    "compter",
+    "soutenu",
+    "soutien",
+    "confie",
+    "m'entends",
+    "proche",
+    "soutiennent",
+    "compte",
+    "couple",
+    "sentiments",
+    "coup",
+    "de",
+    "foudre",
+    "tiens",
+    "jaloux",
+    "épousé",
+    "rompu",
+    "séparés",
+    "dispute",
+    "fâchée",
+    "vérité",
+    "mensonges",
+    "menti",
+    "as",
+    "raison",
+    "a",
+    "tort",
+    "faute",
+    "mensonge",
+    "excusé",
+    "pardonné",
+    "réconciliés",
+    "malentendu",
+    "discuté",
+    "avoué",
+    "rancune",
+    "paix"
+   ]
+  },
+  {
+   "id": "fr-b1-e-escucha-entre-amis",
+   "unit": "fr-b1-relations",
+   "title": "Escucha: entre amis",
+   "level": "B1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Tu as l'air triste. Qu'est-ce qui s'est passé ?"
+      },
+      {
+       "s": "M",
+       "text": "Je me suis disputé avec Karim. Il m'a menti sur le week-end."
+      },
+      {
+       "s": "F",
+       "text": "Tu es sûr ? C'est peut-être un malentendu."
+      },
+      {
+       "s": "M",
+       "text": "Peut-être. Je vais discuter avec lui ce soir."
+      }
+     ],
+     "question": "Qu'est-ce que l'homme va faire ce soir ?",
+     "options": [
+      "parler avec Karim",
+      "sortir avec la femme",
+      "appeler ses parents"
+     ],
+     "answer": 0,
+     "tr": "Un amigo cuenta que se peleó con otro."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Elle est comment, ta nouvelle colocataire ?"
+      },
+      {
+       "s": "F",
+       "text": "Elle est très gentille, mais elle n'est pas du tout ponctuelle."
+      },
+      {
+       "s": "M",
+       "text": "Moi non plus !"
+      },
+      {
+       "s": "F",
+       "text": "Oui, mais toi, tu t'excuses."
+      }
+     ],
+     "question": "Quel est le défaut de la colocataire ?",
+     "options": [
+      "Elle n'est pas ponctuelle.",
+      "Elle n'est pas gentille.",
+      "Elle ne s'excuse jamais pour le bruit."
+     ],
+     "answer": 0,
+     "tr": "Se habla del carácter de una compañera de apartamento."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Tu sais que Julie et Marc se marient ?"
+      },
+      {
+       "s": "M",
+       "text": "Non ! Ils se connaissent depuis quand ?"
+      },
+      {
+       "s": "F",
+       "text": "Depuis un an. C'était le coup de foudre."
+      },
+      {
+       "s": "M",
+       "text": "Je suis content pour eux."
+      }
+     ],
+     "question": "Depuis quand est-ce que Julie et Marc se connaissent ?",
+     "options": [
+      "depuis un an",
+      "depuis dix ans",
+      "depuis une semaine"
+     ],
+     "answer": 0,
+     "tr": "Dos amigos hablan de una boda."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Tu es encore fâchée contre moi ?"
+      },
+      {
+       "s": "F",
+       "text": "Un peu. Tu as oublié mon anniversaire."
+      },
+      {
+       "s": "M",
+       "text": "Tu as raison, c'est ma faute. Je t'invite au restaurant samedi."
+      },
+      {
+       "s": "F",
+       "text": "D'accord, je te pardonne."
+      }
+     ],
+     "question": "Pourquoi est-ce que la femme est fâchée ?",
+     "options": [
+      "Il a oublié son anniversaire.",
+      "Il est arrivé en retard au restaurant.",
+      "Il a perdu son cadeau."
+     ],
+     "answer": 0,
+     "tr": "Una reconciliación."
+    }
+   ]
+  },
+  {
+   "id": "fr-b1-r-ma-meilleure-amie",
+   "unit": "fr-b1-relations",
+   "title": "Lectura: Ma meilleure amie",
+   "level": "B1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Ma meilleure amie",
+     "text": "Salut Léa ! Hier, tu m'as demandé qui était Sofia. C'est ma meilleure amie depuis le lycée. Elle est généreuse, franche et très fidèle. Son seul défaut, c'est qu'elle n'est jamais ponctuelle. L'année dernière, nous avons eu une grande dispute : je croyais qu'elle avait raconté mon secret à mon copain. En réalité, c'était un malentendu. Elle n'avait rien dit. Je me suis excusée et elle m'a pardonné tout de suite. Depuis, nous discutons de tout sans rancune. Moi, j'ai appris à écouter avant de me fâcher. Je tiens beaucoup à notre amitié. Et toi, tu as une amie comme elle ?",
+     "tr": "¡Hola, Léa! Ayer me preguntaste quién era Sofia. Es mi mejor amiga desde el colegio. Es generosa, sincera y muy fiel. Su único defecto es que nunca es puntual. El año pasado tuvimos una pelea fuerte: yo creía que le había contado mi secreto a mi novio. En realidad era un malentendido. Ella no había dicho nada. Me disculpé y me perdonó enseguida. Desde entonces hablamos de todo sin rencor. Yo aprendí a escuchar antes de ponerme brava. Valoro mucho nuestra amistad. Y tú, ¿tienes una amiga como ella?",
+     "question": "Depuis quand est-ce que Sofia est son amie ?",
+     "options": [
+      "depuis le lycée",
+      "depuis l'année dernière",
+      "depuis l'université"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ],
+     "seconds": 110
+    },
+    {
+     "type": "reading",
+     "title": "Ma meilleure amie",
+     "text": "Salut Léa ! Hier, tu m'as demandé qui était Sofia. C'est ma meilleure amie depuis le lycée. Elle est généreuse, franche et très fidèle. Son seul défaut, c'est qu'elle n'est jamais ponctuelle. L'année dernière, nous avons eu une grande dispute : je croyais qu'elle avait raconté mon secret à mon copain. En réalité, c'était un malentendu. Elle n'avait rien dit. Je me suis excusée et elle m'a pardonné tout de suite. Depuis, nous discutons de tout sans rancune. Moi, j'ai appris à écouter avant de me fâcher. Je tiens beaucoup à notre amitié. Et toi, tu as une amie comme elle ?",
+     "tr": "¡Hola, Léa! Ayer me preguntaste quién era Sofia. Es mi mejor amiga desde el colegio. Es generosa, sincera y muy fiel. Su único defecto es que nunca es puntual. El año pasado tuvimos una pelea fuerte: yo creía que le había contado mi secreto a mi novio. En realidad era un malentendido. Ella no había dicho nada. Me disculpé y me perdonó enseguida. Desde entonces hablamos de todo sin rencor. Yo aprendí a escuchar antes de ponerme brava. Valoro mucho nuestra amistad. Y tú, ¿tienes una amiga como ella?",
+     "question": "Quel est le défaut de Sofia ?",
+     "options": [
+      "Elle n'est pas ponctuelle.",
+      "Elle n'est pas franche.",
+      "Elle est jalouse."
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ],
+     "seconds": 30
+    },
+    {
+     "type": "reading",
+     "title": "Ma meilleure amie",
+     "text": "Salut Léa ! Hier, tu m'as demandé qui était Sofia. C'est ma meilleure amie depuis le lycée. Elle est généreuse, franche et très fidèle. Son seul défaut, c'est qu'elle n'est jamais ponctuelle. L'année dernière, nous avons eu une grande dispute : je croyais qu'elle avait raconté mon secret à mon copain. En réalité, c'était un malentendu. Elle n'avait rien dit. Je me suis excusée et elle m'a pardonné tout de suite. Depuis, nous discutons de tout sans rancune. Moi, j'ai appris à écouter avant de me fâcher. Je tiens beaucoup à notre amitié. Et toi, tu as une amie comme elle ?",
+     "tr": "¡Hola, Léa! Ayer me preguntaste quién era Sofia. Es mi mejor amiga desde el colegio. Es generosa, sincera y muy fiel. Su único defecto es que nunca es puntual. El año pasado tuvimos una pelea fuerte: yo creía que le había contado mi secreto a mi novio. En realidad era un malentendido. Ella no había dicho nada. Me disculpé y me perdonó enseguida. Desde entonces hablamos de todo sin rencor. Yo aprendí a escuchar antes de ponerme brava. Valoro mucho nuestra amistad. Y tú, ¿tienes una amiga como ella?",
+     "question": "Pourquoi est-ce qu'elles se sont disputées ?",
+     "options": [
+      "à cause d'un malentendu",
+      "à cause d'un mensonge de Sofia",
+      "à cause de l'argent"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ],
+     "seconds": 30
+    },
+    {
+     "type": "compose",
+     "prompt": "Escríbele un correo a un amigo francés: descríbele a una persona importante para ti y cuenta un problema que tuvieron y cómo lo arreglaron.",
+     "must": [
+      "confiance",
+      "dispute",
+      "pardonner"
+     ],
+     "mustForms": [
+      [
+       "confiance",
+       "confiances"
+      ],
+      [
+       "dispute",
+       "disputes"
+      ],
+      [
+       "pardonna",
+       "pardonnai",
+       "pardonnaient",
+       "pardonnais",
+       "pardonnait",
+       "pardonnant",
+       "pardonnas",
+       "pardonne",
+       "pardonnent",
+       "pardonner",
+       "pardonnera",
+       "pardonnerai",
+       "pardonneraient",
+       "pardonnerais",
+       "pardonnerait",
+       "pardonneras",
+       "pardonnerez",
+       "pardonneriez",
+       "pardonnerions",
+       "pardonnerons",
+       "pardonneront",
+       "pardonnes",
+       "pardonnez",
+       "pardonniez",
+       "pardonnions",
+       "pardonnons",
+       "pardonnâmes",
+       "pardonnâtes",
+       "pardonnèrent",
+       "pardonné",
+       "pardonnée",
+       "pardonnées",
+       "pardonnés"
+      ]
+     ],
+     "minWords": 60,
+     "model": "Salut Marc ! Je voudrais te parler de mon cousin Andrés. Il est drôle, honnête et j'ai une grande confiance en lui. Un jour, nous avons eu une dispute parce qu'il avait oublié mon anniversaire. J'étais très fâché. Ensuite, il est venu chez moi avec un gâteau et il s'est excusé. C'était difficile de ne pas lui pardonner ! Depuis, tout va bien entre nous.",
+     "modelTr": "¡Hola, Marc! Quisiera hablarte de mi primo Andrés. Es chistoso, honrado y le tengo mucha confianza. Un día tuvimos una pelea porque se le había olvidado mi cumpleaños. Yo estaba muy bravo. Luego vino a mi casa con un ponqué y se disculpó. ¡Era difícil no perdonarlo! Desde entonces todo va bien entre nosotros."
+    }
+   ]
+  },
+  {
+   "id": "fr-b1-relations-rep",
+   "unit": "fr-b1-relations",
+   "title": "Repaso: Personalidad y relaciones",
+   "level": "B1",
+   "kind": "review"
+  }
+ ]
+}

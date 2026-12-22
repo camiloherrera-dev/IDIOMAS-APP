@@ -30,7 +30,7 @@
     },
     {
      "text": "Eu paguei o [boleto] ontem.",
-     "tr": "Pagué el boleto ayer."
+     "tr": "Pagué el boleto de pago ayer."
     },
     {
      "text": "A [fatura] chegou hoje.",
@@ -81,7 +81,7 @@
     "portanto",
     "enquanto",
     "apesar",
-    "de",
+    "da",
     "por",
     "isso",
     "mesmo",
@@ -176,7 +176,7 @@
     "portanto",
     "enquanto",
     "apesar",
-    "de",
+    "da",
     "por",
     "isso",
     "mesmo",
@@ -271,7 +271,7 @@
     "portanto",
     "enquanto",
     "apesar",
-    "de",
+    "da",
     "por",
     "isso",
     "mesmo",
@@ -366,7 +366,7 @@
     "portanto",
     "enquanto",
     "apesar",
-    "de",
+    "da",
     "por",
     "isso",
     "mesmo",
@@ -394,11 +394,11 @@
    "sentences": [
     {
      "text": "Eu gosto do produto, [porém] é caro.",
-     "tr": "Me gusta el producto, sin embargo es caro."
+     "tr": "Me gusta el producto; sin embargo, es caro."
     },
     {
      "text": "[Embora] seja caro, eu vou comprar.",
-     "tr": "Aunque es caro, lo voy a comprar."
+     "tr": "Aunque sea caro, lo voy a comprar."
     },
     {
      "text": "Eu fiz o pedido, [portanto] espero a encomenda.",
@@ -409,7 +409,7 @@
      "tr": "Espero mientras él arregla."
     },
     {
-     "text": "Eu saí [apesar] [de] a chuva.",
+     "text": "Eu saí [apesar] [da] chuva.",
      "tr": "Salí a pesar de la lluvia."
     },
     {
@@ -461,7 +461,7 @@
     "portanto",
     "enquanto",
     "apesar",
-    "de",
+    "da",
     "por",
     "isso",
     "mesmo",
@@ -480,7 +480,7 @@
    "sentences": [
     {
      "text": "Eu gosto do carro, [porém] é caro.",
-     "tr": "Me gusta el carro, sin embargo es caro."
+     "tr": "Me gusta el carro; sin embargo, es caro."
     },
     {
      "text": "[Embora] chova, eu vou sair.",
@@ -499,8 +499,8 @@
      "tr": "Me quedo en casa, pues estoy cansado."
     },
     {
-     "text": "Eu quero sair, [mas] está chovendo.",
-     "tr": "Quiero salir, pero está lloviendo."
+     "text": "Eu quero sair, [porém] está chovendo.",
+     "tr": "Quiero salir; sin embargo, está lloviendo."
     },
     {
      "text": "Eu estudo, [portanto] vou passar.",
@@ -512,8 +512,7 @@
     "embora",
     "portanto",
     "enquanto",
-    "pois",
-    "mas"
+    "pois"
    ]
   },
   {
@@ -627,8 +626,8 @@
     {
      "type": "reading",
      "title": "Uma torneira quebrada",
-     "text": "Ontem, a torneira da minha cozinha começou a vazar. Eu liguei para o encanador, porém ele não pôde vir. Por isso, eu mesmo tentei consertar a torneira, mas não funcionou.\nHoje o encanador chegou e fez o conserto. O atendimento foi bom e o preço foi bom. Eu guardei o recibo, pois a garantia é de três meses.",
-     "tr": "Ayer, la llave de mi cocina empezó a gotear. Llamé al plomero, sin embargo él no pudo venir. Por eso, yo mismo traté de arreglar la llave, pero no funcionó. Hoy el plomero llegó e hizo el arreglo. La atención fue buena y el precio fue bueno. Guardé el recibo, pues la garantía es de tres meses.",
+     "text": "Ontem, a torneira da minha cozinha começou a vazar. Eu liguei para o encanador, porém ele não pôde vir. Por isso, eu mesmo tentei consertar a torneira, mas não funcionou.\nHoje o encanador chegou e fez o conserto. O atendimento foi bom e o preço também. Eu guardei o recibo, pois a garantia é de três meses.",
+     "tr": "Ayer, la llave de mi cocina empezó a gotear. Llamé al plomero, sin embargo él no pudo venir. Por eso, yo mismo traté de arreglar la llave, pero no funcionó. Hoy el plomero llegó e hizo el arreglo. La atención fue buena y el precio también. Guardé el recibo, pues la garantía es de tres meses.",
      "question": "O que começou a vazar?",
      "options": [
       "a torneira da cozinha",
@@ -644,13 +643,13 @@
     {
      "type": "reading",
      "title": "Uma torneira quebrada",
-     "text": "Ontem, a torneira da minha cozinha começou a vazar. Eu liguei para o encanador, porém ele não pôde vir. Por isso, eu mesmo tentei consertar a torneira, mas não funcionou.\nHoje o encanador chegou e fez o conserto. O atendimento foi bom e o preço foi bom. Eu guardei o recibo, pois a garantia é de três meses.",
-     "tr": "Ayer, la llave de mi cocina empezó a gotear. Llamé al plomero, sin embargo él no pudo venir. Por eso, yo mismo traté de arreglar la llave, pero no funcionó. Hoy el plomero llegó e hizo el arreglo. La atención fue buena y el precio fue bueno. Guardé el recibo, pues la garantía es de tres meses.",
-     "question": "Por que a pessoa mesma tentou consertar?",
+     "text": "Ontem, a torneira da minha cozinha começou a vazar. Eu liguei para o encanador, porém ele não pôde vir. Por isso, eu mesmo tentei consertar a torneira, mas não funcionou.\nHoje o encanador chegou e fez o conserto. O atendimento foi bom e o preço também. Eu guardei o recibo, pois a garantia é de três meses.",
+     "tr": "Ayer, la llave de mi cocina empezó a gotear. Llamé al plomero, sin embargo él no pudo venir. Por eso, yo mismo traté de arreglar la llave, pero no funcionó. Hoy el plomero llegó e hizo el arreglo. La atención fue buena y el precio también. Guardé el recibo, pues la garantía es de tres meses.",
+     "question": "Por que a pessoa tentou consertar a torneira?",
      "options": [
       "o encanador não pôde vir",
       "o conserto era grátis",
-      "ela é minha amiga"
+      "ela não tinha dinheiro"
      ],
      "answer": 0,
      "part": [
@@ -661,8 +660,8 @@
     {
      "type": "reading",
      "title": "Uma torneira quebrada",
-     "text": "Ontem, a torneira da minha cozinha começou a vazar. Eu liguei para o encanador, porém ele não pôde vir. Por isso, eu mesmo tentei consertar a torneira, mas não funcionou.\nHoje o encanador chegou e fez o conserto. O atendimento foi bom e o preço foi bom. Eu guardei o recibo, pois a garantia é de três meses.",
-     "tr": "Ayer, la llave de mi cocina empezó a gotear. Llamé al plomero, sin embargo él no pudo venir. Por eso, yo mismo traté de arreglar la llave, pero no funcionó. Hoy el plomero llegó e hizo el arreglo. La atención fue buena y el precio fue bueno. Guardé el recibo, pues la garantía es de tres meses.",
+     "text": "Ontem, a torneira da minha cozinha começou a vazar. Eu liguei para o encanador, porém ele não pôde vir. Por isso, eu mesmo tentei consertar a torneira, mas não funcionou.\nHoje o encanador chegou e fez o conserto. O atendimento foi bom e o preço também. Eu guardei o recibo, pois a garantia é de três meses.",
+     "tr": "Ayer, la llave de mi cocina empezó a gotear. Llamé al plomero, sin embargo él no pudo venir. Por eso, yo mismo traté de arreglar la llave, pero no funcionó. Hoy el plomero llegó e hizo el arreglo. La atención fue buena y el precio también. Guardé el recibo, pues la garantía es de tres meses.",
      "question": "Quanto tempo dura a garantia?",
      "options": [
       "três meses",
@@ -760,8 +759,8 @@
       ]
      ],
      "minWords": 35,
-     "model": "Ontem eu tive um problema em casa. A lâmpada queimou e a tomada não funcionou. Eu liguei para o eletricista e ele fez o conserto. Eu paguei o preço e guardei o recibo, pois tem garantia.",
-     "modelTr": "Ayer tuve un problema en casa. El bombillo se quemó y el tomacorriente no funcionó. Llamé al electricista y él hizo el arreglo. Pagué el precio y guardé el recibo, pues tiene garantía."
+     "model": "Ontem eu tive um problema em casa. A lâmpada queimou e a tomada não funcionou. Eu liguei para o eletricista e ele fez o conserto. Eu paguei o conserto e guardei o recibo, pois tem garantia.",
+     "modelTr": "Ayer tuve un problema en casa. El bombillo se quemó y el tomacorriente no funcionó. Llamé al electricista y él hizo el arreglo. Pagué el arreglo y guardé el recibo, pues tiene garantía."
     }
    ]
   },

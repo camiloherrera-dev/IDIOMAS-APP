@@ -1,0 +1,852 @@
+{
+ "id": "fr-a1-famille",
+ "title": "Familia y descripciones",
+ "description": "Presenta a tu familia y describe cómo son las personas.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "fr-a1-famille-l1",
+   "unit": "fr-a1-famille",
+   "title": "Mi familia",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "articles-genre",
+   "vocab": [
+    "fr-w-famille",
+    "fr-w-pere",
+    "fr-w-mere",
+    "fr-w-frere",
+    "fr-w-s-ur",
+    "fr-w-parents",
+    "fr-w-enfant",
+    "fr-w-fils",
+    "fr-w-fille"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "C'est ma [famille].",
+     "tr": "Es mi familia."
+    },
+    {
+     "text": "Mon [père] est médecin.",
+     "tr": "Mi papá es médico."
+    },
+    {
+     "text": "Ma [mère] s'appelle Claire.",
+     "tr": "Mi mamá se llama Claire."
+    },
+    {
+     "text": "J'ai un [frère] et une [sœur].",
+     "tr": "Tengo un hermano y una hermana."
+    },
+    {
+     "text": "Mes [parents] habitent à Cali.",
+     "tr": "Mis papás viven en Cali."
+    },
+    {
+     "text": "Ils ont un [enfant].",
+     "tr": "Tienen un hijo."
+    },
+    {
+     "text": "Son [fils] s'appelle Louis.",
+     "tr": "Su hijo se llama Louis."
+    },
+    {
+     "text": "Sa [fille] s'appelle Inès.",
+     "tr": "Su hija se llama Inès."
+    }
+   ],
+   "choices": [
+    "famille",
+    "père",
+    "mère",
+    "frère",
+    "sœur",
+    "parents",
+    "enfant",
+    "fils",
+    "fille",
+    "mari",
+    "femme",
+    "grand-père",
+    "grand-mère",
+    "oncle",
+    "tante",
+    "cousine",
+    "bébé",
+    "homme",
+    "cousins",
+    "grand",
+    "petite",
+    "jeune",
+    "vieux",
+    "belle",
+    "jolie",
+    "gentil",
+    "sympa",
+    "cheveux",
+    "courts",
+    "yeux",
+    "bruns",
+    "blonde",
+    "longs",
+    "porte",
+    "lunettes",
+    "barbe",
+    "œil",
+    "J'aime",
+    "drôle",
+    "sérieux",
+    "sportive",
+    "bavard",
+    "caractère",
+    "heureuse",
+    "gentille",
+    "aime"
+   ]
+  },
+  {
+   "id": "fr-g-articles-genre",
+   "unit": "fr-a1-famille",
+   "title": "Artículos y género",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "articles-genre",
+   "skill": "articles-genre",
+   "sentences": [
+    {
+     "text": "[Le] père de Marie est médecin.",
+     "tr": "El papá de Marie es médico."
+    },
+    {
+     "text": "[La] sœur de Paul est jeune.",
+     "tr": "La hermana de Paul es joven."
+    },
+    {
+     "text": "[L'] enfant est petit.",
+     "tr": "El niño es pequeño."
+    },
+    {
+     "text": "[Les] parents de Léa sont à Lyon.",
+     "tr": "Los papás de Léa están en Lyon."
+    },
+    {
+     "text": "J'ai [un] frère et [une] sœur.",
+     "tr": "Tengo un hermano y una hermana."
+    },
+    {
+     "text": "Ils ont [des] enfants.",
+     "tr": "Tienen hijos."
+    }
+   ],
+   "choices": [
+    "le",
+    "la",
+    "l'",
+    "les",
+    "un",
+    "une",
+    "des"
+   ]
+  },
+  {
+   "id": "fr-a1-famille-l2",
+   "unit": "fr-a1-famille",
+   "title": "Más familia",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "possessifs",
+   "vocab": [
+    "fr-w-mari",
+    "fr-w-femme",
+    "fr-w-homme",
+    "fr-w-grand-pere",
+    "fr-w-grand-mere",
+    "fr-w-oncle",
+    "fr-w-tante",
+    "fr-w-cousin",
+    "fr-w-bebe"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Mon [mari] est ingénieur.",
+     "tr": "Mi esposo es ingeniero."
+    },
+    {
+     "text": "Sa [femme] est avocate.",
+     "tr": "Su esposa es abogada."
+    },
+    {
+     "text": "Mon [grand-père] habite à Nice.",
+     "tr": "Mi abuelo vive en Niza."
+    },
+    {
+     "text": "Ma [grand-mère] habite à Lyon.",
+     "tr": "Mi abuela vive en Lyon."
+    },
+    {
+     "text": "Mon [oncle] et ma [tante] sont à Paris.",
+     "tr": "Mi tío y mi tía están en París."
+    },
+    {
+     "text": "C'est ma [cousine] Emma.",
+     "tr": "Es mi prima Emma."
+    },
+    {
+     "text": "Le [bébé] de ma sœur s'appelle Zoé.",
+     "tr": "El bebé de mi hermana se llama Zoé."
+    },
+    {
+     "text": "C'est un [homme] de Lyon.",
+     "tr": "Es un hombre de Lyon."
+    },
+    {
+     "text": "Mes [cousins] sont mexicains.",
+     "tr": "Mis primos son mexicanos."
+    }
+   ],
+   "choices": [
+    "famille",
+    "père",
+    "mère",
+    "frère",
+    "sœur",
+    "parents",
+    "enfant",
+    "fils",
+    "fille",
+    "mari",
+    "femme",
+    "grand-père",
+    "grand-mère",
+    "oncle",
+    "tante",
+    "cousine",
+    "bébé",
+    "homme",
+    "cousins",
+    "grand",
+    "petite",
+    "jeune",
+    "vieux",
+    "belle",
+    "jolie",
+    "gentil",
+    "sympa",
+    "cheveux",
+    "courts",
+    "yeux",
+    "bruns",
+    "blonde",
+    "longs",
+    "porte",
+    "lunettes",
+    "barbe",
+    "œil",
+    "J'aime",
+    "drôle",
+    "sérieux",
+    "sportive",
+    "bavard",
+    "caractère",
+    "heureuse",
+    "gentille",
+    "aime"
+   ]
+  },
+  {
+   "id": "fr-g-possessifs",
+   "unit": "fr-a1-famille",
+   "title": "Los posesivos",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "possessifs",
+   "skill": "possessifs",
+   "sentences": [
+    {
+     "text": "C'est [mon] mari.",
+     "tr": "Es mi esposo."
+    },
+    {
+     "text": "[Ma] tante habite à Nice.",
+     "tr": "Mi tía vive en Niza."
+    },
+    {
+     "text": "[Mes] cousins sont jeunes.",
+     "tr": "Mis primos son jóvenes."
+    },
+    {
+     "text": "Elle aime [son] oncle.",
+     "tr": "Ella quiere a su tío."
+    },
+    {
+     "text": "C'est [ta] grand-mère ?",
+     "tr": "¿Es tu abuela?"
+    },
+    {
+     "text": "[Leurs] enfants sont petits.",
+     "tr": "Sus hijos (de ellos) son pequeños."
+    }
+   ],
+   "choices": [
+    "mon",
+    "ma",
+    "mes",
+    "ton",
+    "ta",
+    "tes",
+    "son",
+    "sa",
+    "ses",
+    "notre",
+    "nos",
+    "votre",
+    "vos",
+    "leur",
+    "leurs"
+   ]
+  },
+  {
+   "id": "fr-a1-famille-l3",
+   "unit": "fr-a1-famille",
+   "title": "¿Cómo es?",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "adjectifs-accord",
+   "vocab": [
+    "fr-w-grand",
+    "fr-w-petit",
+    "fr-w-jeune",
+    "fr-w-vieux",
+    "fr-w-beau",
+    "fr-w-joli",
+    "fr-w-gentil",
+    "fr-w-sympa"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Mon frère est [grand].",
+     "tr": "Mi hermano es alto."
+    },
+    {
+     "text": "Ma sœur est [petite].",
+     "tr": "Mi hermana es bajita."
+    },
+    {
+     "text": "Sa mère est [jeune].",
+     "tr": "Su mamá es joven."
+    },
+    {
+     "text": "Mon grand-père est [vieux].",
+     "tr": "Mi abuelo es viejo."
+    },
+    {
+     "text": "C'est une [belle] ville.",
+     "tr": "Es una ciudad bonita."
+    },
+    {
+     "text": "Elle est très [jolie].",
+     "tr": "Ella es muy linda."
+    },
+    {
+     "text": "Ton oncle est très [gentil].",
+     "tr": "Tu tío es muy amable."
+    },
+    {
+     "text": "Ma tante est [sympa].",
+     "tr": "Mi tía es buena gente."
+    }
+   ],
+   "choices": [
+    "famille",
+    "père",
+    "mère",
+    "frère",
+    "sœur",
+    "parents",
+    "enfant",
+    "fils",
+    "fille",
+    "mari",
+    "femme",
+    "grand-père",
+    "grand-mère",
+    "oncle",
+    "tante",
+    "cousine",
+    "bébé",
+    "homme",
+    "cousins",
+    "grand",
+    "petite",
+    "jeune",
+    "vieux",
+    "belle",
+    "jolie",
+    "gentil",
+    "sympa",
+    "cheveux",
+    "courts",
+    "yeux",
+    "bruns",
+    "blonde",
+    "longs",
+    "porte",
+    "lunettes",
+    "barbe",
+    "œil",
+    "J'aime",
+    "drôle",
+    "sérieux",
+    "sportive",
+    "bavard",
+    "caractère",
+    "heureuse",
+    "gentille",
+    "aime"
+   ]
+  },
+  {
+   "id": "fr-g-adjectifs-accord",
+   "unit": "fr-a1-famille",
+   "title": "El adjetivo",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "adjectifs-accord",
+   "skill": "adjectifs-accord",
+   "sentences": [
+    {
+     "text": "Ma sœur est [petite].",
+     "tr": "Mi hermana es bajita."
+    },
+    {
+     "text": "Le frère de Léa est [grand].",
+     "tr": "El hermano de Léa es alto."
+    },
+    {
+     "text": "Ta tante est très [gentille].",
+     "tr": "Tu tía es muy amable."
+    },
+    {
+     "text": "C'est une [belle] maison.",
+     "tr": "Es una casa bonita."
+    },
+    {
+     "text": "Mon grand-père est [vieux].",
+     "tr": "Mi abuelo es viejo."
+    },
+    {
+     "text": "Ma grand-mère est [vieille].",
+     "tr": "Mi abuela es vieja."
+    }
+   ],
+   "choices": [
+    "petit",
+    "petite",
+    "grand",
+    "grande",
+    "gentil",
+    "gentille",
+    "beau",
+    "belle",
+    "vieux",
+    "vieille"
+   ]
+  },
+  {
+   "id": "fr-a1-famille-l4",
+   "unit": "fr-a1-famille",
+   "title": "Pelo, ojos y ropa",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-cheveux",
+    "fr-w-il",
+    "fr-w-brun",
+    "fr-w-blond",
+    "fr-w-court",
+    "fr-w-long",
+    "fr-w-porter",
+    "fr-w-lunettes",
+    "fr-w-barbe"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Elle a les [cheveux] [courts].",
+     "tr": "Ella tiene el pelo corto."
+    },
+    {
+     "text": "Il a les [yeux] [bruns].",
+     "tr": "Tiene los ojos cafés."
+    },
+    {
+     "text": "Mon cousin a les cheveux [bruns] et [courts].",
+     "tr": "Mi primo tiene el pelo castaño y corto."
+    },
+    {
+     "text": "Ma fille est [blonde].",
+     "tr": "Mi hija es rubia."
+    },
+    {
+     "text": "Elle a les cheveux [longs].",
+     "tr": "Ella tiene el pelo largo."
+    },
+    {
+     "text": "Il [porte] des [lunettes].",
+     "tr": "Él usa gafas."
+    },
+    {
+     "text": "Mon père a une [barbe].",
+     "tr": "Mi papá tiene barba."
+    },
+    {
+     "text": "J'ai un petit [œil] ? Non !",
+     "tr": "¿Tengo un ojo pequeño? ¡No!"
+    }
+   ],
+   "choices": [
+    "famille",
+    "père",
+    "mère",
+    "frère",
+    "sœur",
+    "parents",
+    "enfant",
+    "fils",
+    "fille",
+    "mari",
+    "femme",
+    "grand-père",
+    "grand-mère",
+    "oncle",
+    "tante",
+    "cousine",
+    "bébé",
+    "homme",
+    "cousins",
+    "grand",
+    "petite",
+    "jeune",
+    "vieux",
+    "belle",
+    "jolie",
+    "gentil",
+    "sympa",
+    "cheveux",
+    "courts",
+    "yeux",
+    "bruns",
+    "blonde",
+    "longs",
+    "porte",
+    "lunettes",
+    "barbe",
+    "œil",
+    "J'aime",
+    "drôle",
+    "sérieux",
+    "sportive",
+    "bavard",
+    "caractère",
+    "heureuse",
+    "gentille",
+    "aime"
+   ]
+  },
+  {
+   "id": "fr-a1-famille-l5",
+   "unit": "fr-a1-famille",
+   "title": "El carácter",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-aimer",
+    "fr-w-drole",
+    "fr-w-serieux",
+    "fr-w-sportif",
+    "fr-w-bavard",
+    "fr-w-gentil",
+    "fr-w-caractere",
+    "fr-w-heureux"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[J'aime] beaucoup mon frère.",
+     "tr": "Quiero mucho a mi hermano."
+    },
+    {
+     "text": "Mon cousin est très [drôle].",
+     "tr": "Mi primo es muy chistoso."
+    },
+    {
+     "text": "Ton père est [sérieux].",
+     "tr": "Tu papá es serio."
+    },
+    {
+     "text": "Ma sœur est [sportive].",
+     "tr": "Mi hermana es deportista."
+    },
+    {
+     "text": "Mon ami est très [bavard].",
+     "tr": "Mi amigo es muy hablador."
+    },
+    {
+     "text": "Elle a un [caractère] [drôle].",
+     "tr": "Tiene un carácter chistoso."
+    },
+    {
+     "text": "Ma grand-mère est [heureuse].",
+     "tr": "Mi abuela es feliz."
+    },
+    {
+     "text": "Elle est [gentille] et [drôle].",
+     "tr": "Es amable y chistosa."
+    },
+    {
+     "text": "Elle [aime] danser.",
+     "tr": "A ella le gusta bailar."
+    }
+   ],
+   "choices": [
+    "famille",
+    "père",
+    "mère",
+    "frère",
+    "sœur",
+    "parents",
+    "enfant",
+    "fils",
+    "fille",
+    "mari",
+    "femme",
+    "grand-père",
+    "grand-mère",
+    "oncle",
+    "tante",
+    "cousine",
+    "bébé",
+    "homme",
+    "cousins",
+    "grand",
+    "petite",
+    "jeune",
+    "vieux",
+    "belle",
+    "jolie",
+    "gentil",
+    "sympa",
+    "cheveux",
+    "courts",
+    "yeux",
+    "bruns",
+    "blonde",
+    "longs",
+    "porte",
+    "lunettes",
+    "barbe",
+    "œil",
+    "J'aime",
+    "drôle",
+    "sérieux",
+    "sportive",
+    "bavard",
+    "caractère",
+    "heureuse",
+    "gentille",
+    "aime"
+   ]
+  },
+  {
+   "id": "fr-a1-e-escucha-ma-famille",
+   "unit": "fr-a1-famille",
+   "title": "Escucha: ma famille",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Voici ma famille. C'est mon père, ma mère et mon frère Louis."
+      }
+     ],
+     "question": "Comment s'appelle son frère ?",
+     "options": [
+      "Louis",
+      "Paul",
+      "Hugo"
+     ],
+     "answer": 0,
+     "tr": "Una mujer muestra una foto de su familia."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Ta sœur est grande ?"
+      },
+      {
+       "s": "F",
+       "text": "Non, elle est petite. Elle a les cheveux longs et blonds."
+      }
+     ],
+     "question": "Comment est la sœur ?",
+     "options": [
+      "petite, avec les cheveux longs",
+      "grande et brune",
+      "petite, avec les cheveux courts"
+     ],
+     "answer": 0,
+     "tr": "Una mujer describe a su hermana."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Mon grand-père a quatre-vingts ans. Il est très drôle."
+      }
+     ],
+     "question": "Comment est le grand-père ?",
+     "options": [
+      "drôle",
+      "sérieux",
+      "jeune"
+     ],
+     "answer": 0,
+     "tr": "Un hombre habla de su abuelo."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Ton oncle porte des lunettes ?"
+      },
+      {
+       "s": "M",
+       "text": "Oui, et il a les yeux bleus. Il est très gentil."
+      }
+     ],
+     "question": "Qu'est-ce que l'oncle porte ?",
+     "options": [
+      "des lunettes",
+      "une barbe",
+      "un manteau"
+     ],
+     "answer": 0,
+     "tr": "Una conversación sobre un tío."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-r-la-famille-de-hugo",
+   "unit": "fr-a1-famille",
+   "title": "Lectura: La famille de Hugo",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "La famille de Hugo",
+     "text": "Voici la famille de Hugo. Son père s'appelle Pierre. Il est grand et il a une barbe. Il est médecin. Sa mère, Claire, est petite et blonde. Elle est très drôle. Hugo a une sœur, Emma. Elle a les cheveux longs et elle porte des lunettes. Elle est sportive. Le grand-père de Hugo est vieux, mais il est très heureux. Il habite avec la famille.",
+     "tr": "Esta es la familia de Hugo. Su papá se llama Pierre. Es alto y tiene barba. Es médico. Su mamá, Claire, es bajita y rubia. Es muy chistosa. Hugo tiene una hermana, Emma. Tiene el pelo largo y usa gafas. Es deportista. El abuelo de Hugo es viejo, pero es muy feliz. Vive con la familia.",
+     "question": "¿Cómo es el papá de Hugo?",
+     "options": [
+      "Alto y con barba",
+      "Bajito y rubio",
+      "Joven y deportista"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "La famille de Hugo",
+     "text": "Voici la famille de Hugo. Son père s'appelle Pierre. Il est grand et il a une barbe. Il est médecin. Sa mère, Claire, est petite et blonde. Elle est très drôle. Hugo a une sœur, Emma. Elle a les cheveux longs et elle porte des lunettes. Elle est sportive. Le grand-père de Hugo est vieux, mais il est très heureux. Il habite avec la famille.",
+     "tr": "Esta es la familia de Hugo. Su papá se llama Pierre. Es alto y tiene barba. Es médico. Su mamá, Claire, es bajita y rubia. Es muy chistosa. Hugo tiene una hermana, Emma. Tiene el pelo largo y usa gafas. Es deportista. El abuelo de Hugo es viejo, pero es muy feliz. Vive con la familia.",
+     "question": "¿Quién usa gafas?",
+     "options": [
+      "Emma, la hermana",
+      "Claire, la mamá",
+      "El abuelo"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "La famille de Hugo",
+     "text": "Voici la famille de Hugo. Son père s'appelle Pierre. Il est grand et il a une barbe. Il est médecin. Sa mère, Claire, est petite et blonde. Elle est très drôle. Hugo a une sœur, Emma. Elle a les cheveux longs et elle porte des lunettes. Elle est sportive. Le grand-père de Hugo est vieux, mais il est très heureux. Il habite avec la famille.",
+     "tr": "Esta es la familia de Hugo. Su papá se llama Pierre. Es alto y tiene barba. Es médico. Su mamá, Claire, es bajita y rubia. Es muy chistosa. Hugo tiene una hermana, Emma. Tiene el pelo largo y usa gafas. Es deportista. El abuelo de Hugo es viejo, pero es muy feliz. Vive con la familia.",
+     "question": "¿Con quién vive el abuelo?",
+     "options": [
+      "Con la familia de Hugo",
+      "Solo",
+      "Con un amigo"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Describe a una persona de tu familia: cómo es y cómo es su carácter.",
+     "must": [
+      "frère",
+      "grand",
+      "gentil"
+     ],
+     "mustForms": [
+      [
+       "frère",
+       "frères"
+      ],
+      [
+       "grand",
+       "grande",
+       "grandement",
+       "grandes",
+       "grands"
+      ],
+      [
+       "gentil",
+       "gentile",
+       "gentilement",
+       "gentiles",
+       "gentille",
+       "gentillement",
+       "gentilles",
+       "gentils"
+      ]
+     ],
+     "minWords": 25,
+     "model": "J'ai un frère. Il s'appelle Daniel. Il est grand et brun. Il a les yeux noirs. Il est très gentil et un peu bavard. Il est étudiant.",
+     "modelTr": "Tengo un hermano. Se llama Daniel. Es alto y moreno. Tiene los ojos negros. Es muy amable y un poco hablador. Es estudiante."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-famille-rep",
+   "unit": "fr-a1-famille",
+   "title": "Repaso: Familia y descripciones",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}

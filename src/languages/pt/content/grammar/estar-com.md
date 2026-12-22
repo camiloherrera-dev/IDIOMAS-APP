@@ -20,7 +20,7 @@ Para sensaciones del cuerpo, se usa **estar com** + sustantivo. En el habla tamb
 Para las ganas, se usa **ter vontade de**: *Eu tenho vontade de dançar.*
 
 ## Ojo con muito
-No uses **muito** con adjetivo de género: *Eu estou com muita fome* (fome es femenino). *Eu estou com muito sono* (sono es masculino).
+Aquí **muito** acompaña a un sustantivo y concuerda con él: *Eu estou com **muita** fome* (fome es femenino), *Eu estou com **muito** sono* (sono es masculino).
 
 ## Ejemplos
 

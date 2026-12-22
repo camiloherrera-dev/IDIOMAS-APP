@@ -1,0 +1,39 @@
+---
+title: Dos pronombres juntos
+summary: Je le lui donne, il me l'a dit, donne-le-moi
+level: B1
+order: 315
+---
+
+## El orden antes del verbo
+
+| 1 | 2 | 3 |
+|---|---|---|
+| me, te, nous, vous | le, la, les | lui, leur |
+
+- *Il **me le** donne.*
+- *Je **le lui** donne.*
+- *Je **la leur** envoie.*
+
+Con auxiliar: *Il **me l'**a dit.* Con infinitivo: *Je vais **te le** prêter.*
+
+## En imperativo afirmativo
+Van después, con guion, primero la cosa: *Donne-**le-moi**. Envoie-**la-lui**.*
+
+## En imperativo negativo
+Vuelven al orden normal: *Ne **me le** donne pas.*
+
+## Pronunciación
+Al hablar, *je le* suele sonar «jel».
+
+## Ejemplos
+
+```ejemplos
+La facture ? Je la lui envoie ce soir. | ¿La factura? Se la envío esta noche.
+Le chèque ? Je le lui ai donné hier. | ¿El cheque? Se lo di ayer.
+Le montant ? Il me l'a dit au téléphone. | ¿El monto? Me lo dijo por teléfono.
+Tu as mon ticket ? Donne-le-moi. | ¿Tienes mi recibo? Dámelo.
+Les espèces ? Je les leur ai rendues. | ¿El efectivo? Se lo devolví a ellos.
+Ta voiture ? Tu peux me la prêter ? | ¿Tu carro? ¿Me lo puedes prestar?
+Mes parents veulent les photos ; je vais les leur montrer. | Mis papás quieren las fotos; se las voy a mostrar.
+```

@@ -1,0 +1,774 @@
+{
+ "id": "fr-b1-actualite",
+ "title": "Noticias",
+ "description": "Entiende la prensa y la radio, cuenta un suceso y repite lo que otros dijeron.",
+ "level": "B1",
+ "lessons": [
+  {
+   "id": "fr-b1-actualite-l1",
+   "unit": "fr-b1-actualite",
+   "title": "La prensa",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-journal",
+    "fr-w-actualite",
+    "fr-w-presse",
+    "fr-w-journaliste",
+    "fr-w-une",
+    "fr-w-lecteur",
+    "fr-w-paraitre",
+    "fr-w-s-informer"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Mon grand-père lit le [journal] en prenant son café.",
+     "tr": "Mi abuelo lee el periódico mientras se toma el café."
+    },
+    {
+     "text": "Je regarde [l'actualité] sur mon portable tous les matins.",
+     "tr": "Miro las noticias en el celular todas las mañanas."
+    },
+    {
+     "text": "La [presse] locale a beaucoup parlé de notre association.",
+     "tr": "La prensa local habló mucho de nuestra asociación."
+    },
+    {
+     "text": "Une [journaliste] est venue parler avec les habitants.",
+     "tr": "Una periodista vino a hablar con los habitantes."
+    },
+    {
+     "text": "La photo du maire est à la [une] ce matin.",
+     "tr": "La foto del alcalde está hoy en primera plana."
+    },
+    {
+     "text": "Les [lecteurs] ont envoyé beaucoup de messages au journal.",
+     "tr": "Los lectores enviaron muchos mensajes al periódico."
+    },
+    {
+     "text": "Ce journal [paraît] tous les mercredis.",
+     "tr": "Este periódico sale todos los miércoles."
+    },
+    {
+     "text": "Pour bien [s'informer], il faut comparer plusieurs journaux.",
+     "tr": "Para informarse bien hay que comparar varios periódicos."
+    },
+    {
+     "text": "Un bon [journaliste] vérifie toujours ses [sources].",
+     "tr": "Un buen periodista siempre verifica sus fuentes."
+    }
+   ],
+   "choices": [
+    "journal",
+    "l'actualité",
+    "presse",
+    "journaliste",
+    "une",
+    "lecteurs",
+    "paraît",
+    "s'informer",
+    "sources",
+    "émission",
+    "l'antenne",
+    "auditrice",
+    "annoncé",
+    "en",
+    "direct",
+    "sujet",
+    "témoignage",
+    "fait",
+    "divers",
+    "pompiers",
+    "témoin",
+    "enquête",
+    "tableau",
+    "disparu",
+    "sauvé",
+    "produit",
+    "loi",
+    "gouvernement",
+    "L'élection",
+    "élire",
+    "voté",
+    "mesure",
+    "conseil",
+    "municipal",
+    "interrogé",
+    "précisé",
+    "prétendent",
+    "démenti"
+   ]
+  },
+  {
+   "id": "fr-b1-actualite-l2",
+   "unit": "fr-b1-actualite",
+   "title": "Radio y noticiero",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-emission",
+    "fr-w-antenne",
+    "fr-w-auditeur",
+    "fr-w-annoncer",
+    "fr-w-en-direct",
+    "fr-w-sujet",
+    "fr-w-temoignage"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "J'écoute cette [émission] de radio en préparant le dîner.",
+     "tr": "Escucho este programa de radio mientras preparo la comida."
+    },
+    {
+     "text": "L'invité sera à [l'antenne] à huit heures.",
+     "tr": "El invitado estará al aire a las ocho."
+    },
+    {
+     "text": "Une [auditrice] a appelé pour donner son avis.",
+     "tr": "Una oyente llamó para dar su opinión."
+    },
+    {
+     "text": "Le maire a [annoncé] des travaux dans le centre-ville.",
+     "tr": "El alcalde anunció obras en el centro."
+    },
+    {
+     "text": "Nous sommes [en] [direct] de la place de la mairie.",
+     "tr": "Estamos en vivo desde la plaza de la alcaldía."
+    },
+    {
+     "text": "Le [sujet] de l'émission d'aujourd'hui, c'est le bénévolat.",
+     "tr": "El tema del programa de hoy es el voluntariado."
+    },
+    {
+     "text": "Le [témoignage] de cette femme est très important.",
+     "tr": "El testimonio de esta mujer es muy importante."
+    },
+    {
+     "text": "Aujourd'hui, le [sujet] du débat est le travail à la maison.",
+     "tr": "Hoy el tema del debate es el trabajo desde la casa."
+    }
+   ],
+   "choices": [
+    "journal",
+    "l'actualité",
+    "presse",
+    "journaliste",
+    "une",
+    "lecteurs",
+    "paraît",
+    "s'informer",
+    "sources",
+    "émission",
+    "l'antenne",
+    "auditrice",
+    "annoncé",
+    "en",
+    "direct",
+    "sujet",
+    "témoignage",
+    "fait",
+    "divers",
+    "pompiers",
+    "témoin",
+    "enquête",
+    "tableau",
+    "disparu",
+    "sauvé",
+    "produit",
+    "loi",
+    "gouvernement",
+    "L'élection",
+    "élire",
+    "voté",
+    "mesure",
+    "conseil",
+    "municipal",
+    "interrogé",
+    "précisé",
+    "prétendent",
+    "démenti"
+   ]
+  },
+  {
+   "id": "fr-b1-actualite-l3",
+   "unit": "fr-b1-actualite",
+   "title": "Sucesos",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "discours-passe",
+   "vocab": [
+    "fr-w-fait-divers",
+    "fr-w-pompier",
+    "fr-w-temoin",
+    "fr-w-enquete",
+    "fr-w-sauver",
+    "fr-w-se-produire",
+    "fr-w-tableau"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "J'ai lu un [fait] [divers] incroyable dans le journal.",
+     "tr": "Leí en el periódico una noticia de sucesos sorprendente."
+    },
+    {
+     "text": "Les [pompiers] sont arrivés en moins de dix minutes.",
+     "tr": "Los bomberos llegaron en menos de diez minutos."
+    },
+    {
+     "text": "Un [témoin] a dit qu'il avait entendu un grand bruit.",
+     "tr": "Un testigo dijo que había oído un ruido fuerte."
+    },
+    {
+     "text": "La police a ouvert une [enquête] sur le vol.",
+     "tr": "La policía abrió una investigación sobre el robo."
+    },
+    {
+     "text": "Le [tableau] de la mairie a [disparu] pendant la nuit.",
+     "tr": "El cuadro de la alcaldía desapareció durante la noche."
+    },
+    {
+     "text": "Un voisin a [sauvé] le chien pendant l'incendie.",
+     "tr": "Un vecino salvó al perro durante el incendio."
+    },
+    {
+     "text": "L'accident s'est [produit] près de la gare.",
+     "tr": "El accidente ocurrió cerca de la estación."
+    },
+    {
+     "text": "Ce phénomène se [produit] surtout en été.",
+     "tr": "Ese fenómeno ocurre sobre todo en verano."
+    }
+   ],
+   "choices": [
+    "journal",
+    "l'actualité",
+    "presse",
+    "journaliste",
+    "une",
+    "lecteurs",
+    "paraît",
+    "s'informer",
+    "sources",
+    "émission",
+    "l'antenne",
+    "auditrice",
+    "annoncé",
+    "en",
+    "direct",
+    "sujet",
+    "témoignage",
+    "fait",
+    "divers",
+    "pompiers",
+    "témoin",
+    "enquête",
+    "tableau",
+    "disparu",
+    "sauvé",
+    "produit",
+    "loi",
+    "gouvernement",
+    "L'élection",
+    "élire",
+    "voté",
+    "mesure",
+    "conseil",
+    "municipal",
+    "interrogé",
+    "précisé",
+    "prétendent",
+    "démenti"
+   ]
+  },
+  {
+   "id": "fr-g-discours-passe",
+   "unit": "fr-b1-actualite",
+   "title": "El estilo indirecto en pasado",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "discours-passe",
+   "skill": "discours-passe",
+   "sentences": [
+    {
+     "text": "Un témoin a dit qu'il [avait] vu le feu.",
+     "tr": "Un testigo dijo que había visto el fuego."
+    },
+    {
+     "text": "La voisine a expliqué qu'elle [était] sortie à minuit.",
+     "tr": "La vecina explicó que había salido a medianoche."
+    },
+    {
+     "text": "Il a dit qu'il [viendrait] à la mairie le lendemain.",
+     "tr": "Él dijo que iría a la alcaldía al día siguiente."
+    },
+    {
+     "text": "La journaliste a demandé si les enfants [avaient] eu peur.",
+     "tr": "La periodista preguntó si los niños habían tenido miedo."
+    },
+    {
+     "text": "Les pompiers ont dit qu'ils ne [pourraient] pas entrer tout de suite.",
+     "tr": "Los bomberos dijeron que no podrían entrar de inmediato."
+    },
+    {
+     "text": "La police m'a demandé où [j'habitais].",
+     "tr": "La policía me preguntó dónde vivía."
+    },
+    {
+     "text": "Elle a demandé si [j'avais] fini mon rapport.",
+     "tr": "Ella preguntó si yo había terminado el informe."
+    }
+   ],
+   "choices": [
+    "avait",
+    "était",
+    "viendrait",
+    "avaient",
+    "avais",
+    "pourraient",
+    "habitais"
+   ]
+  },
+  {
+   "id": "fr-b1-actualite-l4",
+   "unit": "fr-b1-actualite",
+   "title": "La vida política local",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-loi",
+    "fr-w-gouvernement",
+    "fr-w-election",
+    "fr-w-elire",
+    "fr-w-voter",
+    "fr-w-mesure",
+    "fr-w-conseil-municipal"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "La nouvelle [loi] commence au mois de janvier.",
+     "tr": "La nueva ley empieza en enero."
+    },
+    {
+     "text": "Le [gouvernement] doit présenter son projet cette semaine.",
+     "tr": "El gobierno debe presentar su proyecto esta semana."
+    },
+    {
+     "text": "[L'élection] du maire aura lieu en mars.",
+     "tr": "La elección del alcalde será en marzo."
+    },
+    {
+     "text": "Les habitants vont [élire] un nouveau maire.",
+     "tr": "Los habitantes van a elegir un nuevo alcalde."
+    },
+    {
+     "text": "Tu as déjà [voté] dans ta ville ?",
+     "tr": "¿Ya votaste en tu ciudad?"
+    },
+    {
+     "text": "Cette [mesure] ne plaît pas à tous les commerçants.",
+     "tr": "Esta medida no les gusta a todos los comerciantes."
+    },
+    {
+     "text": "Le [conseil] [municipal] a lieu le premier lundi du mois.",
+     "tr": "El concejo municipal se hace el primer lunes del mes."
+    },
+    {
+     "text": "Une nouvelle [loi] limite la circulation en ville.",
+     "tr": "Una nueva ley limita el tráfico en la ciudad."
+    }
+   ],
+   "choices": [
+    "journal",
+    "l'actualité",
+    "presse",
+    "journaliste",
+    "une",
+    "lecteurs",
+    "paraît",
+    "s'informer",
+    "sources",
+    "émission",
+    "l'antenne",
+    "auditrice",
+    "annoncé",
+    "en",
+    "direct",
+    "sujet",
+    "témoignage",
+    "fait",
+    "divers",
+    "pompiers",
+    "témoin",
+    "enquête",
+    "tableau",
+    "disparu",
+    "sauvé",
+    "produit",
+    "loi",
+    "gouvernement",
+    "L'élection",
+    "élire",
+    "voté",
+    "mesure",
+    "conseil",
+    "municipal",
+    "interrogé",
+    "précisé",
+    "prétendent",
+    "démenti"
+   ]
+  },
+  {
+   "id": "fr-b1-actualite-l5",
+   "unit": "fr-b1-actualite",
+   "title": "Entrevistas y declaraciones",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "ce-qui-ce-que",
+   "vocab": [
+    "fr-w-interroger",
+    "fr-w-preciser",
+    "fr-w-pretendre",
+    "fr-w-dementir"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "La journaliste a [interrogé] plusieurs témoins.",
+     "tr": "La periodista entrevistó a varios testigos."
+    },
+    {
+     "text": "Le maire a [précisé] que les travaux commenceraient en juin.",
+     "tr": "El alcalde aclaró que las obras empezarían en junio."
+    },
+    {
+     "text": "Quelques personnes [prétendent] que le marché va fermer.",
+     "tr": "Algunos aseguran que el mercado va a cerrar."
+    },
+    {
+     "text": "Le commerçant a [démenti] cette histoire à la radio.",
+     "tr": "El comerciante desmintió esa historia en la radio."
+    }
+   ],
+   "choices": [
+    "journal",
+    "l'actualité",
+    "presse",
+    "journaliste",
+    "une",
+    "lecteurs",
+    "paraît",
+    "s'informer",
+    "sources",
+    "émission",
+    "l'antenne",
+    "auditrice",
+    "annoncé",
+    "en",
+    "direct",
+    "sujet",
+    "témoignage",
+    "fait",
+    "divers",
+    "pompiers",
+    "témoin",
+    "enquête",
+    "tableau",
+    "disparu",
+    "sauvé",
+    "produit",
+    "loi",
+    "gouvernement",
+    "L'élection",
+    "élire",
+    "voté",
+    "mesure",
+    "conseil",
+    "municipal",
+    "interrogé",
+    "précisé",
+    "prétendent",
+    "démenti"
+   ]
+  },
+  {
+   "id": "fr-g-ce-qui-ce-que",
+   "unit": "fr-b1-actualite",
+   "title": "Ce qui y ce que",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "ce-qui-ce-que",
+   "skill": "ce-qui-ce-que",
+   "sentences": [
+    {
+     "text": "La journaliste a demandé ce [qui] s'était passé.",
+     "tr": "La periodista preguntó qué había pasado."
+    },
+    {
+     "text": "Il m'a demandé ce [que] j'avais vu.",
+     "tr": "Él me preguntó qué había visto."
+    },
+    {
+     "text": "Le maire n'a pas précisé ce [qu']il voulait changer.",
+     "tr": "El alcalde no aclaró qué quería cambiar."
+    },
+    {
+     "text": "Ce [qui] m'inquiète, c'est cette rumeur.",
+     "tr": "Lo que me preocupa es ese rumor."
+    },
+    {
+     "text": "Dites-nous ce [que] vous pensez de cette mesure.",
+     "tr": "Díganos qué piensa de esta medida."
+    },
+    {
+     "text": "Personne ne sait ce [qui] va se produire.",
+     "tr": "Nadie sabe qué va a ocurrir."
+    },
+    {
+     "text": "Elle a avoué tout ce [qu']elle savait.",
+     "tr": "Ella confesó todo lo que sabía."
+    }
+   ],
+   "choices": [
+    "qui",
+    "que",
+    "qu'"
+   ]
+  },
+  {
+   "id": "fr-b1-e-escucha-le-journal-de-huit-heures",
+   "unit": "fr-b1-actualite",
+   "title": "Escucha: le journal de huit heures",
+   "level": "B1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "Un incendie s'est produit cette nuit au marché."
+      },
+      {
+       "s": "F",
+       "text": "Monsieur, vous avez été témoin. Qu'est-ce que vous avez vu ?"
+      },
+      {
+       "s": "M",
+       "text": "J'ai vu beaucoup de fumée et j'ai tout de suite appelé les pompiers."
+      },
+      {
+       "s": "F",
+       "text": "Il y avait des gens à l'intérieur ?"
+      },
+      {
+       "s": "M",
+       "text": "Non, heureusement, le marché était vide."
+      }
+     ],
+     "question": "Qu'est-ce que le témoin a fait ?",
+     "options": [
+      "Il a appelé les pompiers.",
+      "Il est entré dans le marché.",
+      "Il a sauvé un commerçant."
+     ],
+     "answer": 0,
+     "tr": "Una periodista entrevista a un testigo de un incendio."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Tu as écouté l'interview de la maire ?"
+      },
+      {
+       "s": "F",
+       "text": "Oui. Elle a dit que la piscine ne fermerait pas."
+      },
+      {
+       "s": "M",
+       "text": "Mais tout le monde disait que si."
+      },
+      {
+       "s": "F",
+       "text": "C'était une rumeur. Elle a précisé qu'il y aurait seulement des travaux en été."
+      }
+     ],
+     "question": "Qu'est-ce que la maire a annoncé ?",
+     "options": [
+      "des travaux à la piscine en été",
+      "que la piscine va fermer pour toujours",
+      "une nouvelle piscine au centre-ville"
+     ],
+     "answer": 0,
+     "tr": "Se desmiente un rumor sobre la piscina."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "Vous êtes à l'antenne. Quelle est votre question ?"
+      },
+      {
+       "s": "F",
+       "text": "Je voudrais savoir ce qui va changer avec la nouvelle mesure pour le centre-ville."
+      },
+      {
+       "s": "M",
+       "text": "Les voitures ne pourront plus y entrer le dimanche."
+      },
+      {
+       "s": "F",
+       "text": "Et les riverains ?"
+      },
+      {
+       "s": "M",
+       "text": "Ils pourront continuer à passer."
+      }
+     ],
+     "question": "Qui pourra passer en voiture le dimanche ?",
+     "options": [
+      "les riverains",
+      "tous les habitants de la ville",
+      "seulement les commerçants"
+     ],
+     "answer": 0,
+     "tr": "Una oyente pregunta por una medida local."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Il n'y a pas de bus ce matin ?"
+      },
+      {
+       "s": "F",
+       "text": "Non, c'est la grève. La radio l'a annoncé hier."
+      },
+      {
+       "s": "M",
+       "text": "Je ne l'ai pas entendu. Comment je vais au travail ?"
+      },
+      {
+       "s": "F",
+       "text": "Prends ton vélo, il fait beau."
+      }
+     ],
+     "question": "Pourquoi est-ce qu'il n'y a pas de bus ?",
+     "options": [
+      "à cause d'une grève",
+      "à cause des travaux",
+      "à cause de la neige"
+     ],
+     "answer": 0,
+     "tr": "Dos personas hablan de un paro de buses."
+    }
+   ]
+  },
+  {
+   "id": "fr-b1-r-le-tableau-disparu",
+   "unit": "fr-b1-actualite",
+   "title": "Lectura: Le tableau disparu",
+   "level": "B1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Le tableau disparu",
+     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le réparer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
+     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía restaurarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
+     "question": "Qu'est-ce que la voisine a vu ?",
+     "options": [
+      "un camion devant la mairie",
+      "le maire avec le tableau",
+      "la police dans la nuit"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ],
+     "seconds": 120
+    },
+    {
+     "type": "reading",
+     "title": "Le tableau disparu",
+     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le réparer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
+     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía restaurarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
+     "question": "Où était le tableau ?",
+     "options": [
+      "chez un spécialiste",
+      "chez le maire",
+      "chez la journaliste"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ],
+     "seconds": 30
+    },
+    {
+     "type": "reading",
+     "title": "Le tableau disparu",
+     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le réparer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
+     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía restaurarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
+     "question": "Qu'est-ce que la mairie a reconnu ?",
+     "options": [
+      "qu'elle avait oublié de prévenir les habitants",
+      "qu'elle avait vendu le tableau",
+      "qu'elle avait inventé la rumeur"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ],
+     "seconds": 30
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe un mensaje a una amiga para contarle una noticia local que oíste y lo que dijo un testigo.",
+     "must": [
+      "incendie",
+      "témoin",
+      "pompier"
+     ],
+     "mustForms": [
+      [
+       "incendie",
+       "incendies"
+      ],
+      [
+       "témoin",
+       "témoins"
+      ],
+      [
+       "pompier",
+       "pompiers",
+       "pompière",
+       "pompières"
+      ]
+     ],
+     "minWords": 50,
+     "model": "Salut Léa ! Tu as entendu la nouvelle ? Il y a eu un incendie près de la gare hier soir. À la radio, un témoin a dit qu'il avait vu beaucoup de fumée et qu'un pompier était arrivé très vite. Heureusement, personne n'a été blessé. La police a annoncé qu'elle ouvrirait une enquête. Bisous !",
+     "modelTr": "¡Hola, Léa! ¿Oíste la noticia? Anoche hubo un incendio cerca de la estación. En la radio, un testigo dijo que había visto mucho humo y que un bombero había llegado muy rápido. Por suerte, nadie salió herido. La policía anunció que abriría una investigación. ¡Un beso!"
+    }
+   ]
+  },
+  {
+   "id": "fr-b1-actualite-rep",
+   "unit": "fr-b1-actualite",
+   "title": "Repaso: Noticias",
+   "level": "B1",
+   "kind": "review"
+  }
+ ]
+}

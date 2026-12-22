@@ -32,8 +32,8 @@ order: 416
 ## Ir, chegar, voltar
 Con verbos de movimiento, en el uso formal se prefiere **a** para el destino: *Vou **a** Lisboa. Cheguei **ao** trabalho.* En el habla de Brasil se usa **em** o **para**: *Cheguei **no** trabalho. Vou **pra** casa.*
 
-## Ser consciente
-En redacción formal, ajusta la preposición de cada verbo y usa **pronombres** relativos correctos: *o cargo **a que** aspiro*, *a pessoa **de quem** falei*.
+## En la redacción formal
+Ajusta la preposición de cada verbo y usa **pronombres** relativos correctos: *o cargo **a que** aspiro*, *a pessoa **de quem** falei*.
 
 ## Ejemplos
 

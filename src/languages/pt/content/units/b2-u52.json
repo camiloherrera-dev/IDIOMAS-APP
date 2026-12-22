@@ -61,8 +61,10 @@
     "rapariga",
     "miúdo",
     "fixe",
-    "giro",
-    "bicha",
+    "gira",
+    "casa",
+    "de",
+    "banho",
     "bilhete",
     "esplanada",
     "dialeto",
@@ -78,8 +80,7 @@
     "colocação",
     "nem",
     "sequer",
-    "tão",
-    "pouco",
+    "tampouco",
     "jamais",
     "Decerto",
     "porventura"
@@ -96,7 +97,7 @@
     "pt-w-miudo",
     "pt-w-fixe",
     "pt-w-giro",
-    "pt-w-bicha",
+    "pt-w-casa-de-banho",
     "pt-w-bilhete",
     "pt-w-esplanada"
    ],
@@ -115,16 +116,16 @@
      "tr": "Esa película es genial."
     },
     {
-     "text": "A casa é muito [giro].",
+     "text": "A casa é muito [gira].",
      "tr": "La casa es muy linda."
     },
     {
-     "text": "Tem uma [bicha] enorme no banco.",
-     "tr": "Hay una fila enorme en el banco."
+     "text": "A [casa] [de] [banho] fica à direita.",
+     "tr": "El baño queda a la derecha."
     },
     {
      "text": "Eu comprei o [bilhete] do comboio.",
-     "tr": "Compré el billete del tren."
+     "tr": "Compré el tiquete del tren."
     },
     {
      "text": "Nós ficamos na [esplanada].",
@@ -142,8 +143,10 @@
     "rapariga",
     "miúdo",
     "fixe",
-    "giro",
-    "bicha",
+    "gira",
+    "casa",
+    "de",
+    "banho",
     "bilhete",
     "esplanada",
     "dialeto",
@@ -159,8 +162,7 @@
     "colocação",
     "nem",
     "sequer",
-    "tão",
-    "pouco",
+    "tampouco",
     "jamais",
     "Decerto",
     "porventura"
@@ -213,8 +215,10 @@
     "rapariga",
     "miúdo",
     "fixe",
-    "giro",
-    "bicha",
+    "gira",
+    "casa",
+    "de",
+    "banho",
     "bilhete",
     "esplanada",
     "dialeto",
@@ -230,8 +234,7 @@
     "colocação",
     "nem",
     "sequer",
-    "tão",
-    "pouco",
+    "tampouco",
     "jamais",
     "Decerto",
     "porventura"
@@ -289,8 +292,10 @@
     "rapariga",
     "miúdo",
     "fixe",
-    "giro",
-    "bicha",
+    "gira",
+    "casa",
+    "de",
+    "banho",
     "bilhete",
     "esplanada",
     "dialeto",
@@ -306,8 +311,7 @@
     "colocação",
     "nem",
     "sequer",
-    "tão",
-    "pouco",
+    "tampouco",
     "jamais",
     "Decerto",
     "porventura"
@@ -316,12 +320,12 @@
   {
    "id": "pt-b2-colocacao-l5",
    "unit": "pt-b2-colocacao",
-   "title": "Dime, dímelo",
+   "title": "Negar y dudar",
    "level": "B2",
    "kind": "vocab",
    "vocab": [
     "pt-w-nem-sequer",
-    "pt-w-tao-pouco",
+    "pt-w-tampouco",
     "pt-w-jamais",
     "pt-w-decerto",
     "pt-w-porventura"
@@ -333,8 +337,8 @@
      "tr": "Él ni siquiera me llamó."
     },
     {
-     "text": "Eu [tão] [pouco] sabia disso.",
-     "tr": "Yo tampoco sabía eso."
+     "text": "Ele não ligou, [tampouco] escreveu.",
+     "tr": "Él no llamó, tampoco escribió."
     },
     {
      "text": "Eu [jamais] vou esquecer você.",
@@ -360,8 +364,10 @@
     "rapariga",
     "miúdo",
     "fixe",
-    "giro",
-    "bicha",
+    "gira",
+    "casa",
+    "de",
+    "banho",
     "bilhete",
     "esplanada",
     "dialeto",
@@ -377,8 +383,7 @@
     "colocação",
     "nem",
     "sequer",
-    "tão",
-    "pouco",
+    "tampouco",
     "jamais",
     "Decerto",
     "porventura"
@@ -398,8 +403,8 @@
      "tr": "Él me dijo la verdad."
     },
     {
-     "text": "Ele [disse-me] a verdade.",
-     "tr": "Él me dijo la verdad."
+     "text": "Em Portugal: ele [disse-me] a verdade.",
+     "tr": "En Portugal: él me dijo la verdad."
     },
     {
      "text": "[Não] [me] diga isso.",
@@ -421,10 +426,8 @@
    "choices": [
     "me",
     "lhe",
-    "Diga",
-    "Não",
-    "Dê",
-    "Disse"
+    "te",
+    "se"
    ]
   },
   {
@@ -470,8 +473,8 @@
      "question": "O que muda no Brasil?",
      "options": [
       "a colocação do pronome",
-      "a ortografia",
-      "o verbo"
+      "a ortografia das palavras",
+      "o plural das palavras"
      ],
      "answer": 0,
      "tr": "Un hombre y una mujer comparan la colocación del pronombre."
@@ -535,7 +538,7 @@
      "question": "Como se diz «ônibus» em Portugal?",
      "options": [
       "autocarro",
-      "ônibus",
+      "telemóvel",
       "comboio"
      ],
      "answer": 0,
@@ -554,7 +557,7 @@
      "options": [
       "me disse",
       "disse-me",
-      "dou hoje"
+      "não disse"
      ],
      "answer": 0,
      "part": [

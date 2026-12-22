@@ -1,6 +1,16 @@
 import { shuffleArray } from './random';
 import { gapSentence, parseSentence, plainSentence } from './sentences';
-import { confusability, formSimilarity, hardest, isClosedClass, sameMeaning, samePos, sameSense, sharedWords } from './hard';
+import {
+  confusability,
+  formSimilarity,
+  hardest,
+  isClosedClass,
+  sameMeaning,
+  samePos,
+  sameSense,
+  sharedWords,
+  sharesGloss,
+} from './hard';
 import type { ExerciseData, Guide, LanguageContent, LanguagePack, Lesson, Sentence, Term } from '../types';
 
 export type SessionItem =
@@ -125,16 +135,19 @@ export function pickDistractors(
   }
   const seen = new Set([by(target), meaningOf(target), target.term]);
   const out: Term[] = [];
-  const take = (list: Term[]) => {
+  // primero, sin sinónimos: «tener que» no puede ofrecer a la vez «ter de» y «ter que»
+  const take = (list: Term[], synonyms = false) => {
     for (const t of shuffleArray(list, rand)) {
       if (out.length >= n) return;
       if (t.id === target.id || seen.has(by(t)) || meaningOf(t) === meaningOf(target) || t.term === target.term) continue;
+      if (!synonyms && sameSense(target, t)) continue;
       seen.add(by(t));
       out.push(t);
     }
   };
   take(pool.filter((t) => t.pos && t.pos === target.pos));
   take(pool);
+  if (out.length < n) take(pool, true);
   return out;
 }
 
@@ -186,7 +199,9 @@ export function drillFor(
     };
   }
   if (kind === 'write') {
-    const answers = [t.term, ...(t.reading && lang.features.romanization ? [t.reading] : [])];
+    // con alfabeto latino también vale otra palabra del curso con la misma traducción («la carretera»: estrada o rodovia)
+    const synonyms = lang.script === 'latin' ? pool.filter((x) => x.id !== t.id && sharesGloss(t, x)).map((x) => x.term) : [];
+    const answers = [...new Set([t.term, ...(t.reading && lang.features.romanization ? [t.reading] : []), ...synonyms])];
     return {
       type: 'translate-write',
       prompt: meaningOf(t),
@@ -224,6 +239,24 @@ export interface SentenceCtx {
   termByWord?: Map<string, Term>;
 }
 
+const upperFirst = (w: string) => w.charAt(0).toUpperCase() + w.slice(1);
+
+/**
+ * Mayúsculas de las opciones de un hueco: si la palabra abre la frase, todas empiezan en mayúscula;
+ * si no, ninguna (salvo los nombres propios). Si no, la mayúscula delata la respuesta.
+ * El alemán (sustantivos) y el inglés (días, gentilicios, «I») solo usan la primera parte.
+ */
+function gapCase(tokens: ReturnType<typeof parseSentence>, i: number, ctx: SentenceCtx): (w: string) => string {
+  const { lang, termByWord } = ctx;
+  if (lang.script !== 'latin') return (w) => w;
+  const word = tokens[i].word;
+  const opens = i === 0 || /[.!?…:]["”»)]*$/.test(tokens[i - 1].text);
+  if (opens && word !== word.toLowerCase()) return upperFirst;
+  if (word !== word.toLowerCase() || lang.id === 'de' || lang.id === 'en') return (w) => w;
+  return (w) =>
+    termByWord?.has(w) || w === w.toUpperCase() ? (w.length === 1 ? w.toLowerCase() : w) : w.charAt(0).toLowerCase() + w.slice(1);
+}
+
 /** un ejercicio a partir de una frase en contexto */
 export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceCtx): ExerciseData | undefined {
   const { lang, rand } = ctx;
@@ -235,10 +268,15 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
     if (!focus.length) return undefined;
     const pick = focus[Math.floor(rand() * focus.length)];
     const inSentence = new Set(tokens.map((t) => t.word));
-    const gapTerm = ctx.termByWord?.get(pick.t.word);
-    const cands = [...new Set(ctx.fillers)].filter((w) => {
+    const gapTerm = ctx.termByWord?.get(pick.t.word) ?? ctx.termByWord?.get(pick.t.word.toLowerCase());
+    const asGap = gapCase(tokens, pick.i, ctx);
+    const cands = [...new Set(ctx.fillers.map(asGap))].filter((w) => {
       if (w === pick.t.word || inSentence.has(w)) return false;
-      if (!ctx.hard || !gapTerm) return true;
+      if (!gapTerm) return true;
+      if (!ctx.hard) {
+        const other = ctx.termByWord?.get(w) ?? ctx.termByWord?.get(w.toLowerCase());
+        return !other || !sameSense(gapTerm, other);
+      }
       // en pruebas no vale un sinónimo de la respuesta (habría dos correctas), ni otra palabra de
       // una clase cerrada de la misma categoría (dos conjunciones pueden caber en el mismo hueco)
       const ct = ctx.termByWord?.get(w);
@@ -513,7 +551,7 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
       ...focusWords,
       ...(lesson.kind === 'vocab' && !lesson.choices.length ? own.map((t) => t.term) : []),
     ];
-    const ctx: SentenceCtx = { lang, others, fillers, showReading, rand };
+    const ctx: SentenceCtx = { lang, others, fillers, showReading, rand, termByWord: new Map(pool.map((t) => [t.term, t])) };
     const rounds: SentenceKind[][] =
       lesson.kind === 'grammar'
         ? [['cloze'], ['order', 'meaning', 'dictation', 'listen']]

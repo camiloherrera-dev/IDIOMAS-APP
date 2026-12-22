@@ -1,0 +1,772 @@
+{
+ "id": "fr-a1-maison",
+ "title": "La casa",
+ "description": "Describe tu casa, di dónde están las cosas y busca un apartamento.",
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "fr-a1-maison-l1",
+   "unit": "fr-a1-maison",
+   "title": "Las habitaciones",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-appartement",
+    "fr-w-chambre",
+    "fr-w-cuisine",
+    "fr-w-salon",
+    "fr-w-salle-de-bains",
+    "fr-w-toilettes",
+    "fr-w-jardin",
+    "fr-w-maison"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "J'habite dans un [appartement].",
+     "tr": "Vivo en un apartamento."
+    },
+    {
+     "text": "Ma [chambre] est petite.",
+     "tr": "Mi habitación es pequeña."
+    },
+    {
+     "text": "La [cuisine] est grande.",
+     "tr": "La cocina es grande."
+    },
+    {
+     "text": "Nous regardons la télé dans le [salon].",
+     "tr": "Vemos televisión en la sala."
+    },
+    {
+     "text": "La [salle] [de] [bains] est petite.",
+     "tr": "El baño es pequeño."
+    },
+    {
+     "text": "Où sont les [toilettes], s'il vous plaît ?",
+     "tr": "¿Dónde está el sanitario, por favor?"
+    },
+    {
+     "text": "La maison a un [jardin].",
+     "tr": "La casa tiene jardín."
+    },
+    {
+     "text": "Ma [maison] a trois [chambres].",
+     "tr": "Mi casa tiene tres habitaciones."
+    },
+    {
+     "text": "Il y a une [douche] dans la [chambre] ?",
+     "tr": "¿Hay ducha en la habitación?"
+    }
+   ],
+   "choices": [
+    "appartement",
+    "chambre",
+    "cuisine",
+    "salon",
+    "salle",
+    "de",
+    "bains",
+    "toilettes",
+    "jardin",
+    "maison",
+    "chambres",
+    "douche",
+    "Il",
+    "y",
+    "a",
+    "table",
+    "chaises",
+    "canapé",
+    "L'armoire",
+    "lampe",
+    "fenêtre",
+    "porte",
+    "il",
+    "à",
+    "côté",
+    "en",
+    "face",
+    "près",
+    "loin",
+    "mur",
+    "l'étage",
+    "haut",
+    "bas",
+    "loue",
+    "loyer",
+    "quartier",
+    "clair",
+    "propre",
+    "sale",
+    "cherche",
+    "cher",
+    "clé",
+    "L'ordinateur",
+    "livre",
+    "sac",
+    "portable",
+    "range",
+    "trouve",
+    "mets"
+   ]
+  },
+  {
+   "id": "fr-a1-maison-l2",
+   "unit": "fr-a1-maison",
+   "title": "Los muebles",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "il-y-a",
+   "vocab": [
+    "fr-w-table",
+    "fr-w-chaise",
+    "fr-w-canape",
+    "fr-w-armoire",
+    "fr-w-lampe",
+    "fr-w-fenetre",
+    "fr-w-porte",
+    "fr-w-il-y-a"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[Il] [y] [a] une [table] dans la cuisine.",
+     "tr": "Hay una mesa en la cocina."
+    },
+    {
+     "text": "Il y a quatre [chaises].",
+     "tr": "Hay cuatro sillas."
+    },
+    {
+     "text": "Le [canapé] est dans le salon.",
+     "tr": "El sofá está en la sala."
+    },
+    {
+     "text": "[L'armoire] est dans ma chambre.",
+     "tr": "El armario está en mi habitación."
+    },
+    {
+     "text": "La [lampe] est sur la table.",
+     "tr": "La lámpara está sobre la mesa."
+    },
+    {
+     "text": "La [fenêtre] est grande.",
+     "tr": "La ventana es grande."
+    },
+    {
+     "text": "La [porte] est petite.",
+     "tr": "La puerta es pequeña."
+    },
+    {
+     "text": "Une [table] pour deux, s'il vous plaît.",
+     "tr": "Una mesa para dos, por favor."
+    },
+    {
+     "text": "Je suis arrivé [il] [y] [a] deux jours.",
+     "tr": "Llegué hace dos días."
+    }
+   ],
+   "choices": [
+    "appartement",
+    "chambre",
+    "cuisine",
+    "salon",
+    "salle",
+    "de",
+    "bains",
+    "toilettes",
+    "jardin",
+    "maison",
+    "chambres",
+    "douche",
+    "Il",
+    "y",
+    "a",
+    "table",
+    "chaises",
+    "canapé",
+    "L'armoire",
+    "lampe",
+    "fenêtre",
+    "porte",
+    "il",
+    "à",
+    "côté",
+    "en",
+    "face",
+    "près",
+    "loin",
+    "mur",
+    "l'étage",
+    "haut",
+    "bas",
+    "loue",
+    "loyer",
+    "quartier",
+    "clair",
+    "propre",
+    "sale",
+    "cherche",
+    "cher",
+    "clé",
+    "L'ordinateur",
+    "livre",
+    "sac",
+    "portable",
+    "range",
+    "trouve",
+    "mets"
+   ]
+  },
+  {
+   "id": "fr-g-il-y-a",
+   "unit": "fr-a1-maison",
+   "title": "Il y a",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "il-y-a",
+   "skill": "il-y-a",
+   "sentences": [
+    {
+     "text": "[Il] [y] [a] une lampe dans le salon.",
+     "tr": "Hay una lámpara en la sala."
+    },
+    {
+     "text": "Le livre est [sur] la table.",
+     "tr": "El libro está sobre la mesa."
+    },
+    {
+     "text": "Le sac est [sous] la chaise.",
+     "tr": "El bolso está debajo de la silla."
+    },
+    {
+     "text": "Il n'y a pas [de] jardin.",
+     "tr": "No hay jardín."
+    },
+    {
+     "text": "La télé est [devant] le canapé.",
+     "tr": "La tele está delante del sofá."
+    },
+    {
+     "text": "Le jardin est [derrière] la maison.",
+     "tr": "El jardín está detrás de la casa."
+    }
+   ],
+   "choices": [
+    "il",
+    "y",
+    "a",
+    "sur",
+    "sous",
+    "dans",
+    "devant",
+    "derrière",
+    "de"
+   ]
+  },
+  {
+   "id": "fr-a1-maison-l3",
+   "unit": "fr-a1-maison",
+   "title": "¿Dónde está?",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-a-cote-de",
+    "fr-w-en-face-de",
+    "fr-w-pres-de",
+    "fr-w-loin-de",
+    "fr-w-mur",
+    "fr-w-etage",
+    "fr-w-en-haut",
+    "fr-w-en-bas"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "La salle de bains est [à] [côté] [de] ma chambre.",
+     "tr": "El baño está al lado de mi habitación."
+    },
+    {
+     "text": "Le jardin est [en] [face] [de] la maison.",
+     "tr": "El jardín está enfrente de la casa."
+    },
+    {
+     "text": "J'habite [près] [de] Paris.",
+     "tr": "Vivo cerca de París."
+    },
+    {
+     "text": "L'école est [loin] [de] la maison.",
+     "tr": "El colegio está lejos de la casa."
+    },
+    {
+     "text": "Il y a une photo sur le [mur].",
+     "tr": "Hay una foto en la pared."
+    },
+    {
+     "text": "Ma chambre est à [l'étage].",
+     "tr": "Mi habitación está en el piso de arriba."
+    },
+    {
+     "text": "Ma chambre est [en] [haut].",
+     "tr": "Mi habitación está arriba."
+    },
+    {
+     "text": "La cuisine est [en] [bas].",
+     "tr": "La cocina está abajo."
+    }
+   ],
+   "choices": [
+    "appartement",
+    "chambre",
+    "cuisine",
+    "salon",
+    "salle",
+    "de",
+    "bains",
+    "toilettes",
+    "jardin",
+    "maison",
+    "chambres",
+    "douche",
+    "Il",
+    "y",
+    "a",
+    "table",
+    "chaises",
+    "canapé",
+    "L'armoire",
+    "lampe",
+    "fenêtre",
+    "porte",
+    "il",
+    "à",
+    "côté",
+    "en",
+    "face",
+    "près",
+    "loin",
+    "mur",
+    "l'étage",
+    "haut",
+    "bas",
+    "loue",
+    "loyer",
+    "quartier",
+    "clair",
+    "propre",
+    "sale",
+    "cherche",
+    "cher",
+    "clé",
+    "L'ordinateur",
+    "livre",
+    "sac",
+    "portable",
+    "range",
+    "trouve",
+    "mets"
+   ]
+  },
+  {
+   "id": "fr-a1-maison-l4",
+   "unit": "fr-a1-maison",
+   "title": "Buscar apartamento",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-louer",
+    "fr-w-loyer",
+    "fr-w-quartier",
+    "fr-w-clair",
+    "fr-w-propre",
+    "fr-w-sale",
+    "fr-w-chercher",
+    "fr-w-cher"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je [loue] un appartement.",
+     "tr": "Alquilo un apartamento."
+    },
+    {
+     "text": "Le [loyer] est cher.",
+     "tr": "El arriendo es caro."
+    },
+    {
+     "text": "J'aime mon [quartier].",
+     "tr": "Me gusta mi barrio."
+    },
+    {
+     "text": "L'appartement est très [clair].",
+     "tr": "El apartamento es muy luminoso."
+    },
+    {
+     "text": "La cuisine est [propre].",
+     "tr": "La cocina está limpia."
+    },
+    {
+     "text": "La salle de bains est [sale].",
+     "tr": "El baño está sucio."
+    },
+    {
+     "text": "Je [cherche] un appartement près de l'université.",
+     "tr": "Busco un apartamento cerca de la universidad."
+    },
+    {
+     "text": "Le loyer est [cher] ? Non, pas très [cher].",
+     "tr": "¿El arriendo es caro? No, no muy caro."
+    }
+   ],
+   "choices": [
+    "appartement",
+    "chambre",
+    "cuisine",
+    "salon",
+    "salle",
+    "de",
+    "bains",
+    "toilettes",
+    "jardin",
+    "maison",
+    "chambres",
+    "douche",
+    "Il",
+    "y",
+    "a",
+    "table",
+    "chaises",
+    "canapé",
+    "L'armoire",
+    "lampe",
+    "fenêtre",
+    "porte",
+    "il",
+    "à",
+    "côté",
+    "en",
+    "face",
+    "près",
+    "loin",
+    "mur",
+    "l'étage",
+    "haut",
+    "bas",
+    "loue",
+    "loyer",
+    "quartier",
+    "clair",
+    "propre",
+    "sale",
+    "cherche",
+    "cher",
+    "clé",
+    "L'ordinateur",
+    "livre",
+    "sac",
+    "portable",
+    "range",
+    "trouve",
+    "mets"
+   ]
+  },
+  {
+   "id": "fr-a1-maison-l5",
+   "unit": "fr-a1-maison",
+   "title": "Mis cosas",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-cle",
+    "fr-w-ordinateur",
+    "fr-w-livre",
+    "fr-w-sac",
+    "fr-w-portable",
+    "fr-w-ranger",
+    "fr-w-trouver",
+    "fr-w-mettre"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Où est ma [clé] ?",
+     "tr": "¿Dónde está mi llave?"
+    },
+    {
+     "text": "[L'ordinateur] est sur la table.",
+     "tr": "El computador está sobre la mesa."
+    },
+    {
+     "text": "J'ai un [livre] de français.",
+     "tr": "Tengo un libro de francés."
+    },
+    {
+     "text": "Mon [sac] est sous la chaise.",
+     "tr": "Mi bolso está debajo de la silla."
+    },
+    {
+     "text": "Tu as ton [portable] ?",
+     "tr": "¿Tienes tu celular?"
+    },
+    {
+     "text": "Je [range] ma chambre le samedi.",
+     "tr": "Ordeno mi habitación los sábados."
+    },
+    {
+     "text": "Je ne [trouve] pas ma clé !",
+     "tr": "¡No encuentro mi llave!"
+    },
+    {
+     "text": "Je [mets] le livre dans mon sac.",
+     "tr": "Meto el libro en mi bolso."
+    },
+    {
+     "text": "Voici votre [clé].",
+     "tr": "Aquí está su llave."
+    }
+   ],
+   "choices": [
+    "appartement",
+    "chambre",
+    "cuisine",
+    "salon",
+    "salle",
+    "de",
+    "bains",
+    "toilettes",
+    "jardin",
+    "maison",
+    "chambres",
+    "douche",
+    "Il",
+    "y",
+    "a",
+    "table",
+    "chaises",
+    "canapé",
+    "L'armoire",
+    "lampe",
+    "fenêtre",
+    "porte",
+    "il",
+    "à",
+    "côté",
+    "en",
+    "face",
+    "près",
+    "loin",
+    "mur",
+    "l'étage",
+    "haut",
+    "bas",
+    "loue",
+    "loyer",
+    "quartier",
+    "clair",
+    "propre",
+    "sale",
+    "cherche",
+    "cher",
+    "clé",
+    "L'ordinateur",
+    "livre",
+    "sac",
+    "portable",
+    "range",
+    "trouve",
+    "mets"
+   ]
+  },
+  {
+   "id": "fr-a1-e-escucha-la-maison",
+   "unit": "fr-a1-maison",
+   "title": "Escucha: la maison",
+   "level": "A1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "L'appartement a deux chambres, une cuisine et un salon."
+      },
+      {
+       "s": "M",
+       "text": "Il y a un jardin ?"
+      },
+      {
+       "s": "F",
+       "text": "Non, il n'y a pas de jardin."
+      }
+     ],
+     "question": "Qu'est-ce qu'il n'y a pas ?",
+     "options": [
+      "un jardin",
+      "une cuisine",
+      "un salon"
+     ],
+     "answer": 0,
+     "tr": "Una mujer describe un apartamento."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Où est ma clé ?"
+      },
+      {
+       "s": "F",
+       "text": "Elle est sur la table, à côté de la lampe."
+      }
+     ],
+     "question": "Où est la clé ?",
+     "options": [
+      "sur la table",
+      "sous la table",
+      "dans le sac"
+     ],
+     "answer": 0,
+     "tr": "Un hombre busca su llave."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Le loyer est cher ?"
+      },
+      {
+       "s": "M",
+       "text": "Non, et le quartier est calme. L'appartement est clair et propre."
+      }
+     ],
+     "question": "Comment est l'appartement ?",
+     "options": [
+      "clair et propre",
+      "sale et cher",
+      "petit et sale"
+     ],
+     "answer": 0,
+     "tr": "Dos personas hablan de un apartamento para alquilar."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "La salle de bains est en haut ?"
+      },
+      {
+       "s": "F",
+       "text": "Non, elle est en bas, en face de la cuisine."
+      }
+     ],
+     "question": "Où est la salle de bains ?",
+     "options": [
+      "en bas, en face de la cuisine",
+      "en haut, à côté de la chambre",
+      "en bas, à côté du salon"
+     ],
+     "answer": 0,
+     "tr": "Una pregunta sobre una casa."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-r-appartement-a-louer",
+   "unit": "fr-a1-maison",
+   "title": "Lectura: Appartement à louer",
+   "level": "A1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Appartement à louer",
+     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face de la maison. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
+     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el tercer piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente de la casa. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
+     "question": "¿Cuántas habitaciones tiene el apartamento?",
+     "options": [
+      "Dos",
+      "Tres",
+      "Una"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Appartement à louer",
+     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face de la maison. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
+     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el tercer piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente de la casa. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
+     "question": "¿Qué hay enfrente?",
+     "options": [
+      "Un parque",
+      "Un jardín",
+      "La estación"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Appartement à louer",
+     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face de la maison. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
+     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el tercer piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente de la casa. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
+     "question": "¿Cómo es el barrio?",
+     "options": [
+      "Tranquilo",
+      "Ruidoso",
+      "Lejos de la estación"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Describe tu casa o tu apartamento: qué hay y dónde están las cosas.",
+     "must": [
+      "chambre",
+      "cuisine",
+      "salon"
+     ],
+     "mustForms": [
+      [
+       "chambre",
+       "chambres"
+      ],
+      [
+       "cuisine",
+       "cuisines"
+      ],
+      [
+       "salon",
+       "salons"
+      ]
+     ],
+     "minWords": 25,
+     "model": "J'habite dans un petit appartement. Il y a une chambre, une cuisine et un salon. Dans ma chambre, il y a un lit et une table. La cuisine est à côté du salon.",
+     "modelTr": "Vivo en un apartamento pequeño. Hay una habitación, una cocina y una sala. En mi habitación hay una cama y una mesa. La cocina está al lado de la sala."
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-maison-rep",
+   "unit": "fr-a1-maison",
+   "title": "Repaso: La casa",
+   "level": "A1",
+   "kind": "review"
+  }
+ ]
+}

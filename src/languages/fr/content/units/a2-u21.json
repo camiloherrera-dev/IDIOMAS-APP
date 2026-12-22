@@ -1,0 +1,754 @@
+{
+ "id": "fr-a2-sante",
+ "title": "Salud y deporte",
+ "description": "Habla de tus hábitos, del gimnasio, de la farmacia y de golpes leves.",
+ "level": "A2",
+ "lessons": [
+  {
+   "id": "fr-a2-sante-l1",
+   "unit": "fr-a2-sante",
+   "title": "Hábitos",
+   "level": "A2",
+   "kind": "vocab",
+   "intro": "coi-pronoms",
+   "vocab": [
+    "fr-w-corps",
+    "fr-w-poids",
+    "fr-w-sain",
+    "fr-w-regime",
+    "fr-w-grossir",
+    "fr-w-maigrir",
+    "fr-w-se-sentir",
+    "fr-w-eviter"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Le sport est bon pour le [corps].",
+     "tr": "El deporte es bueno para el cuerpo."
+    },
+    {
+     "text": "Le médecin vérifie mon [poids].",
+     "tr": "El médico revisa mi peso."
+    },
+    {
+     "text": "Les légumes sont bons et [sains].",
+     "tr": "Las verduras son ricas y saludables."
+    },
+    {
+     "text": "Je ne fais pas de [régime].",
+     "tr": "No hago dieta."
+    },
+    {
+     "text": "On [grossit] quand on mange trop de sucre.",
+     "tr": "Uno engorda cuando come demasiada azúcar."
+    },
+    {
+     "text": "Elle veut [maigrir] un peu.",
+     "tr": "Ella quiere adelgazar un poco."
+    },
+    {
+     "text": "Je me [sens] mieux aujourd'hui.",
+     "tr": "Hoy me siento mejor."
+    },
+    {
+     "text": "Il faut [éviter] de fumer.",
+     "tr": "Hay que evitar fumar."
+    }
+   ],
+   "choices": [
+    "corps",
+    "poids",
+    "sains",
+    "régime",
+    "grossit",
+    "maigrir",
+    "sens",
+    "éviter",
+    "salle",
+    "de",
+    "sport",
+    "L'entraînement",
+    "L'abonnement",
+    "séance",
+    "montrer",
+    "soulève",
+    "ordonnance",
+    "comprimé",
+    "sirop",
+    "pansement",
+    "crème",
+    "soigne",
+    "avaler",
+    "cassé",
+    "sang",
+    "coup",
+    "soleil",
+    "L'infirmière",
+    "urgences",
+    "prêter",
+    "guérir",
+    "Attention",
+    "interdit"
+   ]
+  },
+  {
+   "id": "fr-a2-sante-l2",
+   "unit": "fr-a2-sante",
+   "title": "En el gimnasio",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-salle-de-sport",
+    "fr-w-entrainement",
+    "fr-w-abonnement",
+    "fr-w-seance",
+    "fr-w-montrer",
+    "fr-w-soulever"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je vais à la [salle] [de] [sport] le mardi.",
+     "tr": "Voy al gimnasio los martes."
+    },
+    {
+     "text": "[L'entraînement] commence à sept heures.",
+     "tr": "El entrenamiento empieza a las siete."
+    },
+    {
+     "text": "[L'abonnement] coûte trente euros par mois.",
+     "tr": "La mensualidad cuesta treinta euros al mes."
+    },
+    {
+     "text": "La [séance] dure une heure.",
+     "tr": "La sesión dura una hora."
+    },
+    {
+     "text": "Je vais vous [montrer] l'exercice.",
+     "tr": "Le voy a mostrar el ejercicio."
+    },
+    {
+     "text": "Ne [soulève] pas trop lourd.",
+     "tr": "No levantes demasiado peso."
+    },
+    {
+     "text": "La [séance] commence à vingt heures.",
+     "tr": "La función empieza a las ocho de la noche."
+    }
+   ],
+   "choices": [
+    "corps",
+    "poids",
+    "sains",
+    "régime",
+    "grossit",
+    "maigrir",
+    "sens",
+    "éviter",
+    "salle",
+    "de",
+    "sport",
+    "L'entraînement",
+    "L'abonnement",
+    "séance",
+    "montrer",
+    "soulève",
+    "ordonnance",
+    "comprimé",
+    "sirop",
+    "pansement",
+    "crème",
+    "soigne",
+    "avaler",
+    "cassé",
+    "sang",
+    "coup",
+    "soleil",
+    "L'infirmière",
+    "urgences",
+    "prêter",
+    "guérir",
+    "Attention",
+    "interdit"
+   ]
+  },
+  {
+   "id": "fr-g-coi-pronoms",
+   "unit": "fr-a2-sante",
+   "title": "Pronombres de objeto indirecto",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "coi-pronoms",
+   "skill": "coi-pronoms",
+   "sentences": [
+    {
+     "text": "Ma mère ? Je [lui] téléphone ce soir.",
+     "tr": "¿Mi mamá? La llamo esta noche."
+    },
+    {
+     "text": "Mes parents ? Je [leur] demande leur avis.",
+     "tr": "¿Mis papás? Les pido su opinión."
+    },
+    {
+     "text": "Le professeur [me] montre l'exercice.",
+     "tr": "El profesor me muestra el ejercicio."
+    },
+    {
+     "text": "Je vais [te] donner un conseil.",
+     "tr": "Te voy a dar un consejo."
+    },
+    {
+     "text": "Il [nous] parle de son régime.",
+     "tr": "Nos habla de su dieta."
+    },
+    {
+     "text": "Je [vous] conseille cette salle de sport.",
+     "tr": "Les recomiendo este gimnasio."
+    },
+    {
+     "text": "Tu peux [leur] demander.",
+     "tr": "Puedes preguntarles."
+    }
+   ],
+   "choices": [
+    "me",
+    "te",
+    "lui",
+    "nous",
+    "vous",
+    "leur"
+   ]
+  },
+  {
+   "id": "fr-a2-sante-l3",
+   "unit": "fr-a2-sante",
+   "title": "En la farmacia",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-ordonnance",
+    "fr-w-comprime",
+    "fr-w-sirop",
+    "fr-w-pansement",
+    "fr-w-creme",
+    "fr-w-soigner",
+    "fr-w-avaler"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Il faut une [ordonnance] pour ce médicament.",
+     "tr": "Se necesita fórmula para este medicamento."
+    },
+    {
+     "text": "Prenez un [comprimé] après le repas.",
+     "tr": "Tome una pastilla después de comer."
+    },
+    {
+     "text": "Ce [sirop] est pour la gorge.",
+     "tr": "Este jarabe es para la garganta."
+    },
+    {
+     "text": "Je mets un [pansement] sur mon doigt.",
+     "tr": "Me pongo una curita en el dedo."
+    },
+    {
+     "text": "Cette [crème] est pour les mains.",
+     "tr": "Esta crema es para las manos."
+    },
+    {
+     "text": "Le médecin [soigne] les malades.",
+     "tr": "El médico atiende a los enfermos."
+    },
+    {
+     "text": "J'ai du mal à [avaler].",
+     "tr": "Me cuesta tragar."
+    }
+   ],
+   "choices": [
+    "corps",
+    "poids",
+    "sains",
+    "régime",
+    "grossit",
+    "maigrir",
+    "sens",
+    "éviter",
+    "salle",
+    "de",
+    "sport",
+    "L'entraînement",
+    "L'abonnement",
+    "séance",
+    "montrer",
+    "soulève",
+    "ordonnance",
+    "comprimé",
+    "sirop",
+    "pansement",
+    "crème",
+    "soigne",
+    "avaler",
+    "cassé",
+    "sang",
+    "coup",
+    "soleil",
+    "L'infirmière",
+    "urgences",
+    "prêter",
+    "guérir",
+    "Attention",
+    "interdit"
+   ]
+  },
+  {
+   "id": "fr-a2-sante-l4",
+   "unit": "fr-a2-sante",
+   "title": "Golpes y accidentes leves",
+   "level": "A2",
+   "kind": "vocab",
+   "intro": "devoir-conseil",
+   "vocab": [
+    "fr-w-se-casser",
+    "fr-w-sang",
+    "fr-w-se-bruler",
+    "fr-w-coup-de-soleil"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Elle s'est [cassé] le bras.",
+     "tr": "Ella se rompió el brazo."
+    },
+    {
+     "text": "Il y a du [sang] sur ton genou.",
+     "tr": "Tienes sangre en la rodilla."
+    },
+    {
+     "text": "J'ai pris un [coup] [de] [soleil] à la plage.",
+     "tr": "Me quemé con el sol en la playa."
+    }
+   ],
+   "choices": [
+    "corps",
+    "poids",
+    "sains",
+    "régime",
+    "grossit",
+    "maigrir",
+    "sens",
+    "éviter",
+    "salle",
+    "de",
+    "sport",
+    "L'entraînement",
+    "L'abonnement",
+    "séance",
+    "montrer",
+    "soulève",
+    "ordonnance",
+    "comprimé",
+    "sirop",
+    "pansement",
+    "crème",
+    "soigne",
+    "avaler",
+    "cassé",
+    "sang",
+    "coup",
+    "soleil",
+    "L'infirmière",
+    "urgences",
+    "prêter",
+    "guérir",
+    "Attention",
+    "interdit"
+   ]
+  },
+  {
+   "id": "fr-g-devoir-conseil",
+   "unit": "fr-a2-sante",
+   "title": "Devoir",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "devoir-conseil",
+   "skill": "devoir-conseil",
+   "sentences": [
+    {
+     "text": "Je [dois] prendre ce sirop.",
+     "tr": "Tengo que tomar este jarabe."
+    },
+    {
+     "text": "Tu [dois] te reposer.",
+     "tr": "Tienes que descansar."
+    },
+    {
+     "text": "Il [doit] éviter le sucre.",
+     "tr": "Él debe evitar el azúcar."
+    },
+    {
+     "text": "Nous [devons] attendre aux urgences.",
+     "tr": "Tenemos que esperar en urgencias."
+    },
+    {
+     "text": "Vous [devez] avaler ce comprimé avec de l'eau.",
+     "tr": "Debe tragar esta pastilla con agua."
+    },
+    {
+     "text": "Ils [doivent] dormir huit heures.",
+     "tr": "Ellos deben dormir ocho horas."
+    },
+    {
+     "text": "Tu [devrais] voir un médecin.",
+     "tr": "Deberías ver a un médico."
+    }
+   ],
+   "choices": [
+    "dois",
+    "doit",
+    "devons",
+    "devez",
+    "doivent",
+    "devrais"
+   ]
+  },
+  {
+   "id": "fr-a2-sante-l5",
+   "unit": "fr-a2-sante",
+   "title": "Ayudar",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-infirmier",
+    "fr-w-urgences",
+    "fr-w-preter",
+    "fr-w-guerir",
+    "fr-w-attention",
+    "fr-w-interdit"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[L'infirmière] est très gentille.",
+     "tr": "La enfermera es muy amable."
+    },
+    {
+     "text": "Il est aux [urgences] depuis ce matin.",
+     "tr": "Está en urgencias desde esta mañana."
+    },
+    {
+     "text": "Je peux te [prêter] ma crème.",
+     "tr": "Te puedo prestar mi crema."
+    },
+    {
+     "text": "Tu vas [guérir] vite.",
+     "tr": "Te vas a curar rápido."
+    },
+    {
+     "text": "[Attention] à la marche !",
+     "tr": "¡Cuidado con el escalón!"
+    },
+    {
+     "text": "Il est [interdit] de fumer ici.",
+     "tr": "Está prohibido fumar aquí."
+    },
+    {
+     "text": "Tu peux me [prêter] une chaise ?",
+     "tr": "¿Me puedes prestar una silla?"
+    },
+    {
+     "text": "Tu peux me [prêter] ton chargeur ?",
+     "tr": "¿Me puedes prestar tu cargador?"
+    }
+   ],
+   "choices": [
+    "corps",
+    "poids",
+    "sains",
+    "régime",
+    "grossit",
+    "maigrir",
+    "sens",
+    "éviter",
+    "salle",
+    "de",
+    "sport",
+    "L'entraînement",
+    "L'abonnement",
+    "séance",
+    "montrer",
+    "soulève",
+    "ordonnance",
+    "comprimé",
+    "sirop",
+    "pansement",
+    "crème",
+    "soigne",
+    "avaler",
+    "cassé",
+    "sang",
+    "coup",
+    "soleil",
+    "L'infirmière",
+    "urgences",
+    "prêter",
+    "guérir",
+    "Attention",
+    "interdit"
+   ]
+  },
+  {
+   "id": "fr-a2-e-escucha-a-la-pharmacie",
+   "unit": "fr-a2-sante",
+   "title": "Escucha: à la pharmacie",
+   "level": "A2",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Bonjour, j'ai mal à la gorge depuis hier."
+      },
+      {
+       "s": "M",
+       "text": "Prenez ce sirop trois fois par jour. Si ça ne va pas mieux, voyez un médecin."
+      }
+     ],
+     "question": "Qu'est-ce que le pharmacien propose ?",
+     "options": [
+      "un sirop",
+      "un pansement",
+      "une crème"
+     ],
+     "answer": 0,
+     "tr": "Una clienta consulta en la farmacia."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Qu'est-ce que tu as à la cheville ?"
+      },
+      {
+       "s": "F",
+       "text": "J'ai glissé à la salle de sport. Ça fait très mal."
+      }
+     ],
+     "question": "Comment est-ce que la femme s'est blessée ?",
+     "options": [
+      "elle a glissé à la salle de sport",
+      "elle est tombée dans la rue",
+      "elle s'est brûlée dans la cuisine"
+     ],
+     "answer": 0,
+     "tr": "Una mujer cuenta cómo se lastimó."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Je voudrais maigrir. Qu'est-ce que vous me conseillez ?"
+      },
+      {
+       "s": "M",
+       "text": "Évitez le sucre et venez à la salle de sport deux fois par semaine."
+      }
+     ],
+     "question": "Combien de fois par semaine la femme doit faire du sport ?",
+     "options": [
+      "deux fois",
+      "trois fois",
+      "tous les jours"
+     ],
+     "answer": 0,
+     "tr": "Una mujer pide consejo para bajar de peso."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "Attention ! Le thé est très chaud, tu vas te brûler."
+      },
+      {
+       "s": "F",
+       "text": "Merci, je vais attendre un peu."
+      }
+     ],
+     "question": "Quel est le danger ?",
+     "options": [
+      "se brûler",
+      "tomber",
+      "se casser le bras"
+     ],
+     "answer": 0,
+     "tr": "Alguien advierte que el té está muy caliente."
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-r-hugo-reprend-le-sport",
+   "unit": "fr-a2-sante",
+   "title": "Lectura: Hugo reprend le sport",
+   "level": "A2",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Hugo reprend le sport",
+     "text": "Depuis janvier, Hugo se sent fatigué. Il dort mal et il a pris du poids. Son médecin lui conseille de faire du sport et d'éviter le sucre. Hugo s'inscrit à la salle de sport à côté de chez lui. La première semaine, il s'entraîne tous les jours. C'est trop ! Il a des douleurs dans les jambes et dans le dos. Le professeur de sport lui montre des exercices simples. Maintenant, Hugo fait trois séances par semaine et il va beaucoup mieux.",
+     "tr": "Desde enero, Hugo se siente cansado. Duerme mal y ha subido de peso. Su médico le aconseja hacer deporte y evitar el azúcar. Hugo se inscribe en el gimnasio al lado de su casa. La primera semana entrena todos los días. ¡Es demasiado! Le duelen las piernas y la espalda. El profesor de deporte le muestra ejercicios sencillos. Ahora Hugo hace tres sesiones por semana y está mucho mejor.",
+     "question": "Qu'est-ce que le médecin conseille à Hugo ?",
+     "options": [
+      "de faire du sport",
+      "de prendre un sirop",
+      "de changer de travail"
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Hugo reprend le sport",
+     "text": "Depuis janvier, Hugo se sent fatigué. Il dort mal et il a pris du poids. Son médecin lui conseille de faire du sport et d'éviter le sucre. Hugo s'inscrit à la salle de sport à côté de chez lui. La première semaine, il s'entraîne tous les jours. C'est trop ! Il a des douleurs dans les jambes et dans le dos. Le professeur de sport lui montre des exercices simples. Maintenant, Hugo fait trois séances par semaine et il va beaucoup mieux.",
+     "tr": "Desde enero, Hugo se siente cansado. Duerme mal y ha subido de peso. Su médico le aconseja hacer deporte y evitar el azúcar. Hugo se inscribe en el gimnasio al lado de su casa. La primera semana entrena todos los días. ¡Es demasiado! Le duelen las piernas y la espalda. El profesor de deporte le muestra ejercicios sencillos. Ahora Hugo hace tres sesiones por semana y está mucho mejor.",
+     "question": "Quel est le problème la première semaine ?",
+     "options": [
+      "il s'entraîne trop",
+      "il mange trop de sucre",
+      "la salle de sport est fermée"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Hugo reprend le sport",
+     "text": "Depuis janvier, Hugo se sent fatigué. Il dort mal et il a pris du poids. Son médecin lui conseille de faire du sport et d'éviter le sucre. Hugo s'inscrit à la salle de sport à côté de chez lui. La première semaine, il s'entraîne tous les jours. C'est trop ! Il a des douleurs dans les jambes et dans le dos. Le professeur de sport lui montre des exercices simples. Maintenant, Hugo fait trois séances par semaine et il va beaucoup mieux.",
+     "tr": "Desde enero, Hugo se siente cansado. Duerme mal y ha subido de peso. Su médico le aconseja hacer deporte y evitar el azúcar. Hugo se inscribe en el gimnasio al lado de su casa. La primera semana entrena todos los días. ¡Es demasiado! Le duelen las piernas y la espalda. El profesor de deporte le muestra ejercicios sencillos. Ahora Hugo hace tres sesiones por semana y está mucho mejor.",
+     "question": "Combien de séances est-ce qu'il fait maintenant ?",
+     "options": [
+      "trois par semaine",
+      "une par jour",
+      "deux par mois"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe a un amigo que quiere estar en forma: cuéntale qué debe hacer y qué debe evitar.",
+     "must": [
+      "devoir",
+      "éviter",
+      "sain"
+     ],
+     "mustForms": [
+      [
+       "devaient",
+       "devais",
+       "devait",
+       "devant",
+       "devez",
+       "deviez",
+       "devions",
+       "devoir",
+       "devons",
+       "devra",
+       "devrai",
+       "devraient",
+       "devrais",
+       "devrait",
+       "devras",
+       "devrez",
+       "devriez",
+       "devrions",
+       "devrons",
+       "devront",
+       "dois",
+       "doit",
+       "doive",
+       "doivent",
+       "doives",
+       "due",
+       "dues",
+       "durent",
+       "dus",
+       "dut",
+       "dû",
+       "dûmes",
+       "dûs",
+       "dûtes"
+      ],
+      [
+       "évita",
+       "évitai",
+       "évitaient",
+       "évitais",
+       "évitait",
+       "évitant",
+       "évitas",
+       "évite",
+       "évitent",
+       "éviter",
+       "évitera",
+       "éviterai",
+       "éviteraient",
+       "éviterais",
+       "éviterait",
+       "éviteras",
+       "éviterez",
+       "éviteriez",
+       "éviterions",
+       "éviterons",
+       "éviteront",
+       "évites",
+       "évitez",
+       "évitiez",
+       "évitions",
+       "évitons",
+       "évitâmes",
+       "évitâtes",
+       "évitèrent",
+       "évité",
+       "évitée",
+       "évitées",
+       "évités"
+      ],
+      [
+       "sain",
+       "saine",
+       "sainement",
+       "saines",
+       "sains"
+      ]
+     ],
+     "minWords": 35,
+     "model": "Salut ! Pour te sentir bien, tu dois faire du sport deux ou trois fois par semaine. Tu dois aussi manger des repas sains et dormir huit heures. Il faut éviter les boissons avec beaucoup de sucre. À bientôt !",
+     "modelTr": "¡Hola! Para sentirte bien debes hacer deporte dos o tres veces por semana. También debes comer comidas saludables y dormir ocho horas. Hay que evitar las bebidas con mucha azúcar. ¡Hasta pronto!"
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-sante-rep",
+   "unit": "fr-a2-sante",
+   "title": "Repaso: Salud y deporte",
+   "level": "A2",
+   "kind": "review"
+  }
+ ]
+}

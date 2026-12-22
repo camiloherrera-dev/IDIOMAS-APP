@@ -505,7 +505,7 @@
     },
     {
      "text": "Ele tem [dormido] pouco.",
-     "tr": "Él ha dormido poco."
+     "tr": "Él ha venido durmiendo poco."
     },
     {
      "text": "Eu tenho [bebido] mais água.",
@@ -538,7 +538,7 @@
       },
       {
        "s": "M",
-       "text": "Tenho sim. Nos últimos meses, eu faço musculação três vezes por semana."
+       "text": "Tenho sim. Nos últimos meses, eu tenho feito musculação três vezes por semana."
       }
      ],
      "question": "Quantas vezes por semana o homem treina?",
@@ -630,8 +630,8 @@
      "question": "Por que a pessoa decidiu mudar a rotina?",
      "options": [
       "estava esgotada e sem disposição",
-      "queria emagrecer",
-      "o médico mandou"
+      "queria perder peso para uma festa",
+      "o médico mandou fazer exercício"
      ],
      "answer": 0,
      "part": [
@@ -648,8 +648,8 @@
      "question": "O que ela tem evitado?",
      "options": [
       "refrigerante e fritura",
-      "pão integral",
-      "caminhada"
+      "pão integral e suco",
+      "doce e café"
      ],
      "answer": 0,
      "part": [
@@ -734,8 +734,8 @@
       ]
      ],
      "minWords": 50,
-     "model": "Oi, Lucas! Nos últimos meses eu tenho cuidado mais de mim. Eu tenho feito treino três vezes por semana e tenho evitado refrigerante. Desde então, sinto cada vez mais disposição. Quero manter esse ritmo, mas exige esforço. Tenho dormido melhor e sinto menos tensão. E você, tem se cuidado? Um abraço, Rita.",
-     "modelTr": "Hola, Lucas. En los últimos meses me he cuidado más. He venido haciendo entrenamiento tres veces por semana y he evitado la gaseosa. Desde entonces, siento cada vez más energía. Quiero mantener ese ritmo, pero exige esfuerzo. He dormido mejor y siento menos tensión. ¿Y tú, te has cuidado? Un abrazo, Rita."
+     "model": "Oi, Lucas! Nos últimos meses eu tenho cuidado mais de mim. Eu tenho feito musculação três vezes por semana e tenho evitado refrigerante. Desde então, sinto cada vez mais disposição. O treino exige esforço, mas quero manter esse ritmo. Tenho dormido melhor e sinto menos tensão. E você, tem se cuidado? Um abraço, Rita.",
+     "modelTr": "Hola, Lucas. En los últimos meses me he cuidado más. He venido haciendo pesas tres veces por semana y evitando la gaseosa. Desde entonces, siento cada vez más energía. El entrenamiento exige esfuerzo, pero quiero mantener ese ritmo. He dormido mejor y siento menos tensión. ¿Y tú, te has cuidado? Un abrazo, Rita."
     }
    ]
   },
