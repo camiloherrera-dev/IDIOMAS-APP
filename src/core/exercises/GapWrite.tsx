@@ -107,10 +107,13 @@ function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: Exer
 
       {data.keyword && (
         <p className="flex items-center gap-2 text-sm text-ink-2">
-          {data.lead ? 'Palabra clave' : 'Palabra'}
+          {data.strict ? 'Pista' : data.lead ? 'Palabra clave' : 'Palabra'}
           <span
             lang={lang.locale}
-            className="rounded-md bg-accent-soft px-2.5 py-1 font-mono text-base font-bold tracking-wider text-accent"
+            className={cn(
+              'rounded-md bg-accent-soft px-2.5 py-1 font-bold text-accent',
+              data.strict ? 'text-sm' : 'font-mono text-base tracking-wider',
+            )}
           >
             {data.keyword}
           </span>
