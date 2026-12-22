@@ -1,0 +1,152 @@
+MUESTRAS DE VOCES DE FRANCÉS PARA HANKO
+
+Las mismas 10 frases con cada voz. Archivo: <voz>_<número de frase>.mp3 (MP3 mono, 64 kbps).
+No es asesoría legal: revisar la licencia de cada modelo y voz antes de vender la app.
+
+VOCES
+
+- magpie_sofia: NVIDIA Magpie TTS Multilingual 357M, hablante 1 (CPU)
+    Licencia: NVIDIA Open Model License: permite uso comercial (revisar condiciones)
+    Tiempo de generación de las 10 frases en el runner (CPU): 407.6 s
+- magpie_jason: NVIDIA Magpie TTS Multilingual 357M, hablante 3 (CPU)
+    Licencia: NVIDIA Open Model License: permite uso comercial (revisar condiciones)
+    Tiempo de generación de las 10 frases en el runner (CPU): 404.8 s
+- piper_mls_medium: Piper fr_FR-mls-medium, hablante 0 (piper-tts; mls_1840 ya no está en rhasspy/piper-voices)
+    Licencia: CC BY 4.0: atribución (Multilingual LibriSpeech)
+    Tiempo de generación de las 10 frases en el runner (CPU): 3.3 s
+- pocket_estelle: Kyutai Pocket TTS french_24l (voz precalculada, sin clonación)
+    Licencia: pesos CC BY 4.0 (Kyutai); voz CC0
+    Voz de referencia: mujer francesa; kyutai/tts-voices/unmute-prod-website/developpeuse-3.wav, grabación propia de Kyutai, CC0
+    Tiempo de generación de las 10 frases en el runner (CPU): 20.6 s
+- pocket_marius: Kyutai Pocket TTS french_24l (voz precalculada, sin clonación)
+    Licencia: pesos CC BY 4.0 (Kyutai); voz CC0
+    Voz de referencia: hombre; kyutai/tts-voices/voice-donations/Selfie.wav, CC0 (donante probablemente anglófono)
+    Tiempo de generación de las 10 frases en el runner (CPU): 22.1 s
+- pocket_javert: Kyutai Pocket TTS french_24l (voz precalculada, sin clonación)
+    Licencia: pesos CC BY 4.0 (Kyutai); voz CC0
+    Voz de referencia: hombre; kyutai/tts-voices/voice-donations/Butter.wav, CC0 (donante probablemente anglófono)
+    Tiempo de generación de las 10 frases en el runner (CPU): 29.6 s
+- piper_gilles_low: Piper fr_FR-gilles-low (sherpa-onnx)
+    Licencia: CC0 (dominio público)
+    Tiempo de generación de las 10 frases en el runner (CPU): 2.1 s
+- piper_siwis_medium: Piper fr_FR-siwis-medium (sherpa-onnx)
+    Licencia: CC BY 4.0: atribución
+    Tiempo de generación de las 10 frases en el runner (CPU): 1.8 s
+- kokoro_ff_siwis: Kokoro kokoro-multi-lang-v1_0, ff_siwis (sid 30)
+    Licencia: pesos Apache-2.0; voz entrenada con SIWIS (CC BY 4.0)
+    Tiempo de generación de las 10 frases en el runner (CPU): 9.5 s
+
+FRASES
+
+01. Bonjour, je m'appelle Camille. Je suis étudiante à Lyon.
+02. Il est huit heures et demie, le train part dans dix minutes.
+03. Les enfants ont six ans et dix ans. Nous avons vingt-six euros.
+04. Les amis arrivent ce soir. Ils ont un grand appartement.
+05. Le héros est arrivé hier avec les haricots.
+06. Est-ce que tu peux répéter plus lentement, s'il te plaît ?
+07. Mes fils ont acheté des fils rouges.
+08. Quand j'étais petit, je passais mes vacances à la mer.
+09. Si j'avais le temps, je partirais au Québec l'année prochaine.
+10. Ça, c'est vraiment génial !
+
+LO QUE ENTIENDE WHISPER SMALL (aproximado; los homófonos y la puntuación no cuentan como error)
+
+magpie_sofia
+  01. Bonjour, je m'appelle Camille, je suis étudiante à Lyon.
+  02. Il est 8h30, le train part dans 10 minutes.
+  03. Les enfants ont 6 ans et 10 ans. Nous avons 26 euros.
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. Le héros est arrivé hier avec les Arikko.
+  06. Est-ce que tu peux répéter plus lentement, s'il te pla
+  07. Les fils ont acheté des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer.
+  09. Si j'avais le temps, je partirai au Québec l'année prochaine.
+  10. Ça, c'est vraiment génial !
+magpie_jason
+  01. Bonjour, je m'appelle Camille. Je suis étudiante à Lyon.
+  02. Il est 8h30, le train part dans 10 minutes.
+  03. Les enfants ont 6 ans et 10 ans. Nous avons 26 euros.
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. Le héros est arrivé hier avec les Haricots.
+  06. Est-ce que tu peux répéter plus lentement s'il te
+  07. Mes fils ont acheté des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer.
+  09. Si j'avais le temps, je partirais au Québec l'année prochaine.
+  10. Ça, c'est vraiment génial !
+piper_mls_medium
+  01. Bonjour, je vous remercie. Je vous remercie. Je vous remercie. Je vous remercie. Je vous remercie. Je vous remercie. Je
+  02. 8h30, le train part dans 10 minutes.
+  03. [Propos inaudibles]
+  04. [Propos inaudibles]
+  05. et Rho est arrivé avec Zari.
+  06. Est-ce que tu peux répéter plus lentement s'il te plaît ?
+  07. Ah non, je pense en t'acheter, oui.
+  08. - Oh, j'étais petite. Je passais mes vacances à la mer.
+  09. Si j'allais le temps, je parsirais au Québec l'année prochaine.
+  10. (Pas à zé, à zé, à zé, à zé, à zé,
+pocket_estelle
+  01. Bonjour, je m'appelle Camille, je suis étudiante à Lyon.
+  02. Il est 8h30, le train part dans 10 minutes.
+  03. Les enfants ont 6 ans et 10 ans. Nous avons 26 euros.
+  04. Les amis arrivent ce soir, ils ont un grand appartement.
+  05. Le héros est arrivé hier avec Eariko.
+  06. Est-ce que tu peux répéter plus lentement s'il
+  07. Mes fils m'ont acheté des fils rouges
+  08. Bon j'étais petit, je passais mes vacances à la
+  09. Si j'avais le temps, je partirais au Québec l'année prochaine.
+  10. ça c'est vraiment génial
+pocket_marius
+  01. Ma chose m'appelle Camille, je suis étudiante à Lyon.
+  02. Il est 8h30 quand il parle dans 10 minutes.
+  03. Les enfants ont 6 ans et 10 ans. Nous avons 26 euros.
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. et on va toujours y aller.
+  06. Est-ce que tu peux être plus lentement si tu blés?
+  07. mais fais sans acheter des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer
+  09. Si j'avais le temps, je partais au Québec l'année prochaine
+  10. Ça c'est vraiment génial.
+pocket_javert
+  01. Bonjour, je m'appelle Camille. Je suis étudiante à Lyon.
+  02. Il est huit heures et demie. Le train part dans dix minutes.
+  03. Les enfants six ans et dix ans, nous avons 26 euros.
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. Le héros est arrivé hier avec les aricots.
+  06. Est-ce que tu peux répéter plus lentement s'il te plaît
+  07. Mes filles sont achetées des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer.
+  09. Si j'avais le temps, je partirai au Québec l'année prochaine.
+  10. Ça, c'est vraiment génial.
+piper_gilles_low
+  01. Bonjour, je m'appelle Camille. Je suis étudiant Allian.
+  02. Il est vuteur et demi le train part dans 10 minutes.
+  03. Les enfants sont silents et disant "Nous avons 26€"
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. Le Ero arrivé hier avec l'aricot.
+  06. Est-ce que tu peux répéter plus lentement, s'
+  07. Mes fies ont acheté des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer.
+  09. Si j'avais le temps, je partirai au Québec l'année prochaine.
+  10. Ça, c'est vraiment génial !
+piper_siwis_medium
+  01. Bonjour, je m'appelle Camille. Je suis étudiante à Lyon.
+  02. Il est 8h30, le train part dans 10 minutes.
+  03. Les enfants ont 6 ans et 10 ans. Nous avons 26 euros.
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. Le Léro est arrivé hier avec les Haricots.
+  06. Est-ce que tu peux répéter plus lentement s'il
+  07. Mes fils ont acheté des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer
+  09. Si j'avais le temps, je partirai au Québec l'année prochaine.
+  10. Ça, c'est vraiment génial !
+kokoro_ff_siwis
+  01. Bonjour, je m'appelle Camille. Je suis étudiante à Lyon.
+  02. Il est 8h30, le train part dans 10 minutes.
+  03. Les enfants ont 6 ans et 10 ans. Nous avons 26 euros.
+  04. Les amis arrivent ce soir. Ils ont un grand appartement.
+  05. Le héros est arrivé hier avec les haricots.
+  06. Est-ce que tu peux répéter plus lentement s'il te
+  07. Mes fils ont acheté des fils rouges.
+  08. Quand j'étais petit, je passais mes vacances à la mer.
+  09. Si j'avais le temps, je partirais au Québec l'année prochaine.
+  10. Ça c'est vraiment génial !
