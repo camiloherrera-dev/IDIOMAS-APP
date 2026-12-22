@@ -36,8 +36,8 @@ Por ahora basta reconocerlos; el patrón de duración se practica en HSK 2.
 他在和老师说话。 | Tā zài hé lǎoshī shuōhuà. | Está hablando con el profesor.
 孩子九点睡觉。 | Háizi jiǔ diǎn shuìjiào. | El niño se duerme a las nueve.
 我今天晚上十点睡觉。 | Wǒ jīntiān wǎnshang shí diǎn shuìjiào. | Esta noche me acuesto a las diez.
-他们上课了。 | Tāmen shàngkè le. | Ya han empezado la clase.
+他们上课了。 | Tāmen shàngkè le. | Ya empezaron la clase.
 我明天上班。 | Wǒ míngtiān shàngbān. | Mañana trabajo.
-他生病了。 | Tā shēngbìng le. | Se puso enfermo.
+他生病了。 | Tā shēngbìng le. | Se enfermó.
 我们八点下课。 | Wǒmen bā diǎn xiàkè. | Salimos de clase a las ocho.
 ```

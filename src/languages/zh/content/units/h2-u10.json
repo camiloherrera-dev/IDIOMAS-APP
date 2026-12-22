@@ -82,7 +82,7 @@
    "sentences": [
     {
      "text": "他 高兴 [地] 笑 了。",
-     "tr": "Se rió con alegría.",
+     "tr": "Se rio con alegría.",
      "reading": "Tā gāoxìng de xiào le."
     },
     {
@@ -213,9 +213,9 @@
      "reading": "Mén kāi zhe."
     },
     {
-     "text": "我 [正] 在 吃 饭。",
-     "tr": "Justo estoy comiendo.",
-     "reading": "Wǒ zhèng zài chī fàn."
+     "text": "他 来 的 时候， 我 [正] 吃 饭 呢。",
+     "tr": "Cuando llegó, yo justo estaba comiendo.",
+     "reading": "Tā lái de shíhou, wǒ zhèng chī fàn ne."
     },
     {
      "text": "我 [最] 喜欢 吃 饺子。",
@@ -239,9 +239,9 @@
      "reading": "Zhè běn shū wǒ kàn wán le."
     },
     {
-     "text": "老师 说 的 汉语 我 听 [懂] 了。",
-     "tr": "Entendí el chino que habló el profesor.",
-     "reading": "Lǎoshī shuō de Hànyǔ wǒ tīng dǒng le."
+     "text": "老师 说 的 我 听 [懂] 了。",
+     "tr": "Entendí lo que dijo el profesor.",
+     "reading": "Lǎoshī shuō de wǒ tīng dǒng le."
     },
     {
      "text": "饭 做 [好] 了， 快 来 吃 吧。",
@@ -270,22 +270,22 @@
     },
     {
      "text": "你 听 [懂] 了 吗？",
-     "tr": "¿Has entendido?",
+     "tr": "¿Entendiste?",
      "reading": "Nǐ tīng dǒng le ma?"
     },
     {
-     "text": "我 做 [完] 工作 了。",
-     "tr": "Ya terminé el trabajo.",
-     "reading": "Wǒ zuò wán gōngzuò le."
+     "text": "今天 的 工作 我 做 [完] 了。",
+     "tr": "Ya terminé el trabajo de hoy.",
+     "reading": "Jīntiān de gōngzuò wǒ zuò wán le."
     },
     {
      "text": "你 写 [错] 了。",
-     "tr": "Has escrito mal.",
+     "tr": "Lo escribiste mal.",
      "reading": "Nǐ xiě cuò le."
     },
     {
      "text": "我 看 [见] 他 了。",
-     "tr": "Lo he visto.",
+     "tr": "Lo vi.",
      "reading": "Wǒ kàn jiàn tā le."
     },
     {
@@ -300,8 +300,7 @@
     "好",
     "错",
     "会",
-    "见",
-    "到"
+    "见"
    ]
   },
   {
@@ -394,9 +393,9 @@
     {
      "type": "reading",
      "title": "La compañera nueva",
-     "text": "我们 班 来 了 一 个 新 同学， 她 叫 玛丽， 是 从 外国 来 的。 她 个子 很 高， 眼睛 很 大， 经常 穿 着 一 件 红色 的 衣服。 她 学 汉语 学 了 两 年， 说 得 很 好， 但是 写 汉字 写 得 很 慢。 老师 让 我 帮 她。 我们 一起 上课， 一起 吃 午饭， 现在 已经 是 好 朋友 了。",
-     "tr": "A nuestro curso llegó una compañera nueva; se llama Mary y viene del extranjero. Es muy alta, de ojos grandes, y suele llevar una prenda roja. Lleva dos años estudiando chino y habla muy bien, pero escribe los caracteres muy despacio. El profesor me pidió ayudarla. Vamos juntas a clase, almorzamos juntas y ya somos buenas amigas.",
-     "py": "wǒmen bān lái le yí gè xīn tóngxué tā jiào mǎlì shì cóng wàiguó lái de tā gèzi hěn gāo yǎnjing hěn dà jīngcháng chuān zhe yí jiàn hóngsè de yīfu tā xué Hànyǔ xué le liǎng nián shuō dé hěn hǎo dànshì xiě Hànzì xiě dé hěn màn lǎoshī ràng wǒ bāng tā wǒmen yìqǐ shàngkè yìqǐ chī wǔfàn xiànzài yǐjīng shì hǎo péngyou le",
+     "text": "我们 班 来 了 一 个 新 同学， 她 叫 玛丽， 是 从 外国 来 的。 她 个子 很 高， 眼睛 很 大， 经常 穿 红色 的 衣服。 她 学 汉语 学 了 两 年 了， 说 得 很 好， 但是 写 汉字 写 得 很 慢。 老师 让 我 帮 她。 我们 一起 上课， 一起 吃 午饭， 现在 已经 是 好 朋友 了。",
+     "tr": "A nuestro curso llegó una compañera nueva; se llama Mary y viene del extranjero. Es muy alta, de ojos grandes, y suele vestir de rojo. Lleva dos años estudiando chino y habla muy bien, pero escribe los caracteres muy despacio. El profesor me pidió ayudarla. Vamos juntas a clase, almorzamos juntas y ya somos buenas amigas.",
+     "py": "wǒmen bān lái le yí gè xīn tóngxué tā jiào mǎlì shì cóng wàiguó lái de tā gèzi hěn gāo yǎnjing hěn dà jīngcháng chuān hóngsè de yīfu tā xué Hànyǔ xué le liǎng nián le shuō dé hěn hǎo dànshì xiě Hànzì xiě dé hěn màn lǎoshī ràng wǒ bāng tā wǒmen yìqǐ shàngkè yìqǐ chī wǔfàn xiànzài yǐjīng shì hǎo péngyou le",
      "question": "¿Cómo es Mary?",
      "options": [
       "个子很高",
@@ -412,9 +411,9 @@
     {
      "type": "reading",
      "title": "La compañera nueva",
-     "text": "我们 班 来 了 一 个 新 同学， 她 叫 玛丽， 是 从 外国 来 的。 她 个子 很 高， 眼睛 很 大， 经常 穿 着 一 件 红色 的 衣服。 她 学 汉语 学 了 两 年， 说 得 很 好， 但是 写 汉字 写 得 很 慢。 老师 让 我 帮 她。 我们 一起 上课， 一起 吃 午饭， 现在 已经 是 好 朋友 了。",
-     "tr": "A nuestro curso llegó una compañera nueva; se llama Mary y viene del extranjero. Es muy alta, de ojos grandes, y suele llevar una prenda roja. Lleva dos años estudiando chino y habla muy bien, pero escribe los caracteres muy despacio. El profesor me pidió ayudarla. Vamos juntas a clase, almorzamos juntas y ya somos buenas amigas.",
-     "py": "wǒmen bān lái le yí gè xīn tóngxué tā jiào mǎlì shì cóng wàiguó lái de tā gèzi hěn gāo yǎnjing hěn dà jīngcháng chuān zhe yí jiàn hóngsè de yīfu tā xué Hànyǔ xué le liǎng nián shuō dé hěn hǎo dànshì xiě Hànzì xiě dé hěn màn lǎoshī ràng wǒ bāng tā wǒmen yìqǐ shàngkè yìqǐ chī wǔfàn xiànzài yǐjīng shì hǎo péngyou le",
+     "text": "我们 班 来 了 一 个 新 同学， 她 叫 玛丽， 是 从 外国 来 的。 她 个子 很 高， 眼睛 很 大， 经常 穿 红色 的 衣服。 她 学 汉语 学 了 两 年 了， 说 得 很 好， 但是 写 汉字 写 得 很 慢。 老师 让 我 帮 她。 我们 一起 上课， 一起 吃 午饭， 现在 已经 是 好 朋友 了。",
+     "tr": "A nuestro curso llegó una compañera nueva; se llama Mary y viene del extranjero. Es muy alta, de ojos grandes, y suele vestir de rojo. Lleva dos años estudiando chino y habla muy bien, pero escribe los caracteres muy despacio. El profesor me pidió ayudarla. Vamos juntas a clase, almorzamos juntas y ya somos buenas amigas.",
+     "py": "wǒmen bān lái le yí gè xīn tóngxué tā jiào mǎlì shì cóng wàiguó lái de tā gèzi hěn gāo yǎnjing hěn dà jīngcháng chuān hóngsè de yīfu tā xué Hànyǔ xué le liǎng nián le shuō dé hěn hǎo dànshì xiě Hànzì xiě dé hěn màn lǎoshī ràng wǒ bāng tā wǒmen yìqǐ shàngkè yìqǐ chī wǔfàn xiànzài yǐjīng shì hǎo péngyou le",
      "question": "¿Qué le cuesta más?",
      "options": [
       "写汉字",
@@ -437,7 +436,7 @@
      ],
      "minChars": 25,
      "model": "我的同学小李个子不高，经常穿白色的衣服。他篮球打得很好，我们经常一起运动。",
-     "modelTr": "Mi compañero Xiao Li no es alto y suele vestir de blanco. Juega muy bien al baloncesto; hacemos deporte juntos a menudo."
+     "modelTr": "Mi compañero Xiao Li no es alto y suele vestir de blanco. Juega muy bien baloncesto; hacemos deporte juntos a menudo."
     }
    ]
   },

@@ -31,7 +31,7 @@ En la escucha del HSK 3 la respuesta casi siempre está **después** de estas pa
 他以前在上海工作，后来去了北京。 | Antes trabajaba en Shanghái; después se fue a Beijing.
 手机坏了，我只好用电脑。 | Se dañó el celular, me tocó usar el computador.
 我本来想走路去，结果下雨了。 | Quería ir a pie, pero llovió.
-没有车了，我们只好走回去。 | Ya no hay autobús, no queda otra que volver andando.
+没有车了，我们只好走回去。 | Ya no hay bus, nos toca devolvernos a pie.
 我们还是坐地铁吧，比较快。 | Mejor vayamos en metro, es más rápido.
 他本来不想来，后来还是来了。 | No quería venir, pero al final vino.
 ```

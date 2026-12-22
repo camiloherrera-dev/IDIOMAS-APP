@@ -11,7 +11,7 @@ order: 330
 
 ## Adjetivo + 得很
 
-贵**得很** (carísimo). 高兴**得很**. Algo más formal.
+贵**得很** (carísimo). 高兴**得很**. Enfático y propio del habla.
 
 ## Adjetivo o verbo + 坏了
 
@@ -35,5 +35,5 @@ order: 330
 这个电影好看极了。 | Esta película es buenísima.
 我饿坏了。 | Estoy muerto de hambre.
 今天的菜好吃得很。 | La comida de hoy está riquísima.
-他的房间干净得很。 | Su habitación está limpísima.
+他的房间干净得很。 | Su cuarto está limpísimo.
 ```

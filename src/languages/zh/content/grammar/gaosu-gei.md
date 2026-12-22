@@ -37,6 +37,6 @@ Con otros verbos, la persona se introduce con **给** antes del verbo: 我**给�
 他告诉我他的名字。 | Tā gàosu wǒ tā de míngzi. | Me dijo su nombre.
 我送朋友一本书。 | Wǒ sòng péngyou yì běn shū. | Le regalo un libro a mi amigo.
 老师教我们汉语。 | Lǎoshī jiāo wǒmen Hànyǔ. | La profesora nos enseña chino.
-爸爸给我一个手机。 | Bàba gěi wǒ yí gè shǒujī. | Mi padre me dio un móvil.
+爸爸给我一个手机。 | Bàba gěi wǒ yí gè shǒujī. | Mi papá me dio un celular.
 这本书是我送给他的。 | Zhè běn shū shì wǒ sònggěi tā de. | Este libro se lo regalé a él.
 ```

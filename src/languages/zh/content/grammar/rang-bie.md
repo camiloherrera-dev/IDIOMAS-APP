@@ -35,6 +35,6 @@ La negación va antes de 让: 医生**不让**他喝咖啡.
 老师让我们看书。 | Lǎoshī ràng wǒmen kàn shū. | La profesora nos manda leer.
 你别说话了。 | Nǐ bié shuōhuà le. | Deja de hablar.
 请坐。 | Qǐng zuò. | Siéntese, por favor.
-妈妈不让我喝咖啡。 | Māma bú ràng wǒ hē kāfēi. | Mi madre no me deja tomar café.
-别忘了你的手机。 | Bié wàng le nǐ de shǒujī. | No olvides tu móvil.
+妈妈不让我喝咖啡。 | Māma bú ràng wǒ hē kāfēi. | Mi mamá no me deja tomar café.
+别忘了你的手机。 | Bié wàng le nǐ de shǒujī. | No olvides tu celular.
 ```

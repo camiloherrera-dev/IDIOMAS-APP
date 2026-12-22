@@ -37,7 +37,7 @@ Antes del primer verbo: 我**不**去商店买东西. 我**想**去中国学汉�
 他开车去公司。 | Tā kāichē qù gōngsī. | Va a la empresa en carro.
 我想回家睡觉。 | Wǒ xiǎng huí jiā shuìjiào. | Quiero volver a casa a dormir.
 他坐出租车去学校。 | Tā zuò chūzūchē qù xuéxiào. | Va a la escuela en taxi.
-我来你家看你。 | Wǒ lái nǐ jiā kàn nǐ. | Vengo a tu casa a verte.
+他来我家看我。 | Tā lái wǒ jiā kàn wǒ. | Viene a mi casa a verme.
 他们回家吃饭。 | Tāmen huí jiā chī fàn. | Vuelven a casa a comer.
 我想去中国学汉语。 | Wǒ xiǎng qù Zhōngguó xué Hànyǔ. | Quiero ir a China a estudiar chino.
 ```

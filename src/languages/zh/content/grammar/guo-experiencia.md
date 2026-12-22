@@ -30,11 +30,11 @@ Con 过 es frecuente contar veces: 我看**过**两**次**.
 你吃过饺子吗？ | Nǐ chī guò jiǎozi ma? | ¿Has comido jiaozi?
 我没看过这个电影。 | Wǒ méi kàn guò zhège diànyǐng. | No he visto esta película.
 我们见过一次。 | Wǒmen jiàn guò yí cì. | Nos hemos visto una vez.
-他学过两年汉语。 | Tā xué guò liǎng nián Hànyǔ. | Estudió chino dos años.
+他学过汉语，但是现在不学了。 | Tā xué guò Hànyǔ, dànshì xiànzài bù xué le. | Estudió chino alguna vez, pero ya no.
 我昨天买了一个包。 | Wǒ zuótiān mǎi le yí gè bāo. | Ayer compré un bolso.
 我吃过中国菜。 | Wǒ chī guò Zhōngguó cài. | He comido comida china.
 你看过这个电影吗？ | Nǐ kàn guò zhège diànyǐng ma? | ¿Has visto esta película?
 他没去过上海。 | Tā méi qù guò Shànghǎi. | Nunca ha estado en Shanghái.
-我去年学过汉语。 | Wǒ qùnián xué guò Hànyǔ. | El año pasado estudié chino.
+我没学过汉语。 | Wǒ méi xué guò Hànyǔ. | Nunca he estudiado chino.
 我们见过面。 | Wǒmen jiàn guò miàn. | Nos hemos visto antes.
 ```

@@ -29,10 +29,10 @@ Además de «cómo», 怎么 pregunta con sorpresa «¿por qué?»: 你**怎么*
 他可能不来了。 | Tā kěnéng bù lái le. | Puede que ya no venga.
 你怎么没去上课？ | Nǐ zěnme méi qù shàngkè? | ¿Cómo así que no fuiste a clase?
 他是我们班最高的。 | Tā shì wǒmen bān zuì gāo de. | Es el más alto de nuestra clase.
-你怎么来得那么早？ | Nǐ zěnme lái de nàme zǎo? | ¿Cómo es que llegaste tan temprano?
+你怎么来得这么早？ | Nǐ zěnme lái de zhème zǎo? | ¿Cómo es que llegaste tan temprano?
 我最喜欢吃面条。 | Wǒ zuì xǐhuan chī miàn tiáo. | Lo que más me gusta comer son los fideos.
 你怎么这么晚回来？ | Nǐ zěnme zhème wǎn huílái? | ¿Cómo es que vuelves tan tarde?
-他那么忙，可能没时间。 | Tā nàme máng, kěnéng méi shíjiān. | Está tan ocupado que quizá no tenga tiempo.
+他这么忙，可能没时间。 | Tā zhème máng, kěnéng méi shíjiān. | Está tan ocupado que quizá no tenga tiempo.
 这个最便宜。 | Zhège zuì piányi. | Este es el más barato.
 天这么冷，你多穿点儿。 | Tiān zhème lěng, nǐ duō chuān diǎn ér. | Con este frío, abrígate más.
 ```

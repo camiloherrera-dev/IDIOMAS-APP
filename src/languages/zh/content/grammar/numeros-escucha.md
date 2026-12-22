@@ -44,8 +44,8 @@ Practica con la herramienta **Números** de la app hasta que salgan sin pensar.
 这个手机三千五百块。 | Este celular cuesta tres mil quinientos yuanes.
 这个城市有三百万人。 | Esta ciudad tiene tres millones de habitantes.
 现在是两点三刻。 | Son las dos y cuarenta y cinco.
-现在是八点差五分。 | Son las ocho menos cinco.
-这些水果一共三十五块八。 | Estas frutas son treinta y cinco con ocho en total.
+现在是八点差五分。 | Faltan cinco para las ocho.
+这些水果一共三十五块八。 | Estas frutas cuestan treinta y cinco con ochenta en total.
 这本书八块五毛。 | Este libro cuesta ocho con cincuenta.
 现在九点一刻，快迟到了。 | Son las nueve y cuarto, ya vamos a llegar tarde.
 这个城市有五万人。 | Esta ciudad tiene cincuenta mil habitantes.

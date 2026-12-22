@@ -35,7 +35,7 @@ order: 323
 我终于找到我的护照了。 | Por fin encontré mi pasaporte.
 他刚从中国回来。 | Acaba de volver de China.
 刚才有人给你打电话。 | Hace un momento alguien te llamó.
-他刚才还在这儿，现在不见了。 | Hace un momento estaba aquí y ahora no se le ve.
+他刚才还在这儿，现在不见了。 | Hace un momento estaba aquí y ahora ya no está.
 我马上到，你等我一下。 | Llego enseguida, espérame un momento.
 天突然下雨了。 | De repente se puso a llover.
 他终于找到工作了。 | Por fin encontró trabajo.

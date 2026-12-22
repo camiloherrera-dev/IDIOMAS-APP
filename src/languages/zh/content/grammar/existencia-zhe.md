@@ -38,5 +38,5 @@ El lugar va **primero y sin 在**. La cosa es indefinida (一个人, 一只猫).
 门口站着两个人。 | Ménkǒu zhàn zhe liǎng gè rén. | En la puerta hay dos personas de pie.
 楼下站着很多人。 | Lóu xià zhàn zhe hěn duō rén. | Abajo hay mucha gente de pie.
 书上写着我的名字。 | Shū shàng xiě zhe wǒ de míngzi. | En el libro está escrito mi nombre.
-车里坐着一个女孩儿。 | Chē lǐ zuò zhe yí gè nǚháir. | Dentro del coche está sentada una chica.
+车里坐着一个女孩儿。 | Chē lǐ zuò zhe yí gè nǚháir. | Dentro del carro está sentada una niña.
 ```

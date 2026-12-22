@@ -40,7 +40,7 @@ En HSK 2 viste 完, 懂, 好, 错 y 会. Estos completan el grupo. En chino «bu
 外面很冷，穿上这件衣服吧。 | Afuera hace frío, ponte esta prenda.
 我听见有人在叫我。 | Oigo que alguien me llama.
 请把你的名字写清楚。 | Escribe tu nombre con claridad, por favor.
-衣服洗得很干净。 | La ropa quedó muy limpia.
+我把盘子洗干净了。 | Dejé los platos limpios.
 请记住这个电话号码。 | Recuerda este número de teléfono, por favor.
-他买到火车票了。 | Consiguió el billete de tren.
+他买到火车票了。 | Consiguió el tiquete de tren.
 ```

@@ -35,14 +35,14 @@ Con 着 no hay movimiento en curso: la puerta no «se está abriendo», **está 
 
 ```ejemplos
 他正在打电话。 | Tā zhèngzài dǎdiànhuà. | Está hablando por teléfono.
-我在吃饭呢。 | Wǒ zài chī fàn ne. | Estoy comiendo.
+我正在吃饭呢。 | Wǒ zhèngzài chī fàn ne. | Estoy comiendo.
 门开着。 | Mén kāi zhe. | La puerta está abierta.
 她笑着说：“谢谢！” | Tā xiào zhe shuō:" xièxie!" | Dijo sonriendo: «¡Gracias!».
 外面正在下雨。 | Wàimiàn zhèngzài xiàyǔ. | Afuera está lloviendo.
 他穿着一件白色的衣服。 | Tā chuān zhe yí jiàn báisè de yīfu. | Lleva puesta una prenda blanca.
 他正在看电视。 | Tā zhèngzài kàn diànshì. | Está viendo la tele.
 门开着，你进来吧。 | Mén kāi zhe, nǐ jìnlái ba. | La puerta está abierta, pasa.
-妈妈在做饭呢。 | Māma zài zuòfàn ne. | Mi madre está cocinando.
+妈妈正在做饭呢。 | Māma zhèngzài zuòfàn ne. | Mi mamá está cocinando.
 她正在跟朋友说话。 | Tā zhèngzài gēn péngyou shuōhuà. | Está hablando con una amiga.
-他手里拿着一个包。 | Tā shǒu lǐ ná zhe yí gè bāo. | Lleva una bolsa en la mano.
+他手里拿着一个包。 | Tā shǒu lǐ ná zhe yí gè bāo. | Lleva un bolso en la mano.
 ```

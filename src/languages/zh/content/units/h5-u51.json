@@ -115,9 +115,9 @@
    ]
   },
   {
-   "id": "zh-h5-e11",
+   "id": "zh-h5-e18",
    "unit": "zh-h5-u51",
-   "title": "Escucha: vecinos y barrio",
+   "title": "Escucha larga: problema entre colegas",
    "level": "HSK5",
    "kind": "listening",
    "exercises": [
@@ -126,80 +126,136 @@
      "turns": [
       {
        "s": "F",
-       "text": "对不起，昨天晚上我们家的声音是不是影响你休息了？"
+       "text": "小刘，你有空吗？我想跟你聊聊这个项目的事。"
       },
       {
        "s": "M",
-       "text": "有一点儿，不过没关系。以后晚上十点以后小声一点儿就行。"
+       "text": "好啊，怎么了？看你好像不太高兴。"
+      },
+      {
+       "s": "F",
+       "text": "上个星期我们说好了，这份报告由你写前半部分，我写后半部分。可是我昨天才发现，你的部分到现在还没有交。"
+      },
+      {
+       "s": "M",
+       "text": "真对不起，我最近家里有点儿事，所以没写完。"
+      },
+      {
+       "s": "F",
+       "text": "我理解，但是你应该提前告诉我一声。我一直等着你的内容，以至于自己的部分也没法儿修改。"
+      },
+      {
+       "s": "M",
+       "text": "你说得对，是我没有考虑到你的情况。我晚上加班，明天一早一定交给你。"
+      },
+      {
+       "s": "F",
+       "text": "经理后天就要看了，时间已经很紧了。"
+      },
+      {
+       "s": "M",
+       "text": "放心，我保证。以后有什么变化，我会第一时间告诉你。"
+      },
+      {
+       "s": "F",
+       "text": "好，我相信你。毕竟我们是一个团队，互相帮助才能把事情做好。"
       }
      ],
-     "question": "男的希望女的怎么做？",
+     "question": "女的最不满意男的哪一点？",
      "options": [
-      "十点以后小声一点儿",
-      "让他尽快搬家",
-      "以后不要再请客"
+      "报告写得不够好",
+      "事先没有通知她会晚交",
+      "常常在家里处理家里的事"
      ],
-     "answer": 0,
-     "tr": "Perdona, ¿anoche te molestó el ruido de casa? / Un poco, pero no pasa nada. Solo baja la voz después de las diez."
+     "answer": 1,
+     "tr": "F: Xiao Liu, ¿tienes un momento? Quiero hablar contigo del proyecto. / M: Claro, ¿qué pasó? Te ves algo molesta. / F: La semana pasada quedamos en que tú escribías la primera mitad del informe y yo la segunda. Pero ayer descubrí que tu parte todavía no ha sido entregada. / M: Lo siento mucho; últimamente tengo asuntos en casa y me retrasé. / F: Te entiendo, pero debiste avisarme con tiempo. Yo estaba esperando tu contenido, tanto que ni siquiera pude revisar mi parte. / M: Tienes razón; no pensé en tu situación. Hoy me quedo hasta tarde y mañana a primera hora te lo entrego. / F: El gerente lo verá pasado mañana y el tiempo ya es muy justo. / M: Tranquila, te lo aseguro. En adelante, si algo cambia, te aviso de inmediato. / F: Bien, confío en ti. Al fin y al cabo somos un equipo, y solo ayudándonos haremos bien las cosas."
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "M",
-       "text": "社区准备下个月办一次活动，让邻居们互相认识一下。"
+       "text": "小王，我觉得小马最近有点儿奇怪，上班总是迟到。"
       },
       {
        "s": "F",
-       "text": "好主意！我可以带一些自己做的点心。"
+       "text": "我也注意到了。你知道是什么原因吗？"
+      },
+      {
+       "s": "M",
+       "text": "听说他搬家了，现在每天要坐两个小时的车才能到公司。"
+      },
+      {
+       "s": "F",
+       "text": "原来是这样。难怪他这几天看起来特别累。"
+      },
+      {
+       "s": "M",
+       "text": "我本来想直接跟经理说，可是又怕他误会，以为我是在打小报告。"
+      },
+      {
+       "s": "F",
+       "text": "你先别急着去找经理。不如我们先问问小马，看他需不需要帮助。"
+      },
+      {
+       "s": "M",
+       "text": "可是公司有规定，迟到三次就要少给工资。"
+      },
+      {
+       "s": "F",
+       "text": "规定是规定，不过经理也是讲道理的人。如果我们帮他说明情况，也许可以让他晚一点儿上班。"
+      },
+      {
+       "s": "M",
+       "text": "这个办法好。那我下午去跟他谈，你觉得怎么说比较合适？"
+      },
+      {
+       "s": "F",
+       "text": "直接一点儿，让他知道我们是关心他，而不是批评他。"
       }
      ],
-     "question": "女的打算做什么？",
+     "question": "女的建议男的怎么做？",
      "options": [
-      "带自己做的点心",
-      "报名参加比赛",
-      "帮忙打扫活动场地"
+      "立刻向经理报告小马迟到",
+      "假装什么都没有发现",
+      "先和小马谈谈，了解他的困难"
      ],
-     "answer": 0,
-     "tr": "El barrio organiza el mes que viene una actividad para que los vecinos se conozcan. / ¡Buena idea! Puedo llevar dulces hechos por mí."
+     "answer": 2,
+     "tr": "M: Xiao Wang, creo que Xiao Zhao anda un poco raro; siempre llega tarde. / F: Yo también lo noté. ¿Sabes por qué? / M: Dicen que se mudó y ahora le toma dos horas en carro llegar a la empresa. / F: Ah, así que era eso. Con razón estos días se ve tan cansado. / M: Yo quería decírselo directamente al gerente, pero temo que piense que estoy acusándolo. / F: No corras a hablar con el gerente. Mejor primero preguntémosle a Xiao Zhao si necesita ayuda. / M: Pero la empresa tiene una norma: tres retardos y se descuenta el sueldo. / F: La norma es la norma, pero el gerente es una persona razonable. Si le explicamos la situación, quizá lo deje entrar un poco más tarde. / M: Buena idea. Entonces hablaré con él esta tarde; ¿cómo crees que sea mejor decírselo? / F: De forma directa, para que sepa que nos importa y no lo estamos criticando."
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "N",
-       "text": "楼下的王奶奶一个人住，邻居们轮流去看她，帮她买菜、打扫房间。王奶奶说，虽然孩子不在身边，但是有这些好邻居，她一点儿也不觉得孤单。"
+       "text": "小李和小周在同一个办公室工作，两个人的关系一直不错。可是最近，经理把一个重要的项目交给了小周，却没有给小李。小李心里很不高兴，觉得自己的能力并不比小周差，居然没有得到机会。有一天，他在公司里遇到小周，两个人说了几句话，却都有点儿不自然。后来，小周主动找他，请他帮忙提意见，还说这个项目需要两个人一起完成。小李听了以后，心里舒服多了，也明白了：竞争并不意味着不能合作。"
       }
      ],
-     "question": "王奶奶为什么不觉得孤单？",
+     "question": "小李的心情后来为什么变好了？",
      "options": [
-      "邻居们经常照顾她",
-      "孩子们就住在附近",
-      "她有很多老朋友"
+      "经理把项目交给了他",
+      "小周向他道歉了",
+      "小周请他一起参加这个项目"
      ],
-     "answer": 0,
-     "tr": "La señora Wang vive sola; los vecinos se turnan para visitarla, comprarle comida y limpiar. Dice que aunque sus hijos no están cerca, no se siente sola gracias a ellos."
+     "answer": 2,
+     "tr": "Xiao Li y Xiao Zhou trabajan en la misma oficina y su relación siempre ha sido buena. Pero últimamente el gerente le dio un proyecto importante a Xiao Zhou y no a Xiao Li. A Xiao Li le sentó mal; creía que su capacidad no era inferior a la de Xiao Zhou y, sin embargo, no le dieron la oportunidad. Un día se encontró con Xiao Zhou en la empresa y hablaron unas frases, pero ambos se sintieron algo incómodos. Después Xiao Zhou lo buscó por iniciativa propia para pedirle opiniones y dijo que el proyecto necesitaba a dos personas. Al oírlo, Xiao Li se sintió mucho mejor y entendió que competir no significa que no se pueda colaborar."
     },
     {
      "type": "dialogue",
      "turns": [
       {
-       "s": "M",
-       "text": "你们小区的环境越来越好了。"
-      },
-      {
-       "s": "F",
-       "text": "是啊，去年种了很多树，还新建了一个小公园。"
+       "s": "N",
+       "text": "在公司里，同事之间有矛盾是很正常的事。与其把不满放在心里，不如找一个合适的机会，平静地说出来。说话的时候，要注意不要批评对方的性格，而要说具体的事情，比如\"这份文件希望你下午五点以前交给我\"。这样，对方更容易接受。另外，也不要在别的同事面前说对方的坏话，因为这样做不但解决不了问题，反而会让事情变得更复杂。"
       }
      ],
-     "question": "小区去年有什么变化？",
+     "question": "说话人最不赞成哪种做法？",
      "options": [
-      "种了树，建了小公园",
-      "搬来了很多新邻居",
-      "小区里的路变窄了"
+      "找机会平静地交流",
+      "在别人面前说同事的坏话",
+      "说出具体的要求"
      ],
-     "answer": 0,
-     "tr": "El entorno de vuestra urbanización mejora. / Sí, el año pasado plantaron árboles y construyeron un parquecito."
+     "answer": 1,
+     "tr": "En una empresa es muy normal que haya conflictos entre colegas. Más que guardarse la inconformidad, es mejor buscar un momento adecuado y decirla con calma. Al hablar, hay que evitar criticar el carácter de la otra persona y hablar de cosas concretas, por ejemplo: «Quisiera que me entregaras este documento antes de las cinco de la tarde». Así al otro le resultará más fácil aceptarlo. Además, tampoco hay que hablar mal del colega delante de otros, porque eso no solo no resuelve el problema sino que, al contrario, lo vuelve más complicado."
     }
    ]
   },

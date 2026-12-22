@@ -86,9 +86,9 @@
    ]
   },
   {
-   "id": "zh-h5-e2",
+   "id": "zh-h5-e3",
    "unit": "zh-h5-u08",
-   "title": "Escucha: contraste y sorpresa",
+   "title": "Escucha: tiempo y secuencia",
    "level": "HSK5",
    "kind": "listening",
    "exercises": [
@@ -96,85 +96,85 @@
      "type": "dialogue",
      "turns": [
       {
-       "s": "M",
-       "text": "你的感冒好了吗？"
-      },
-      {
        "s": "F",
-       "text": "不但没好，反而更严重了，我今天打算去医院看看。"
-      }
-     ],
-     "question": "女的现在怎么样？",
-     "options": [
-      "感冒更严重了",
-      "感冒已经完全好了",
-      "现在在一家医院工作"
-     ],
-     "answer": 0,
-     "tr": "¿Ya se te quitó el resfriado? / No solo no, sino que empeoró; hoy pienso ir al hospital.",
-     "skill": "nashang-faner"
-    },
-    {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "F",
-       "text": "他居然没通知我就搬家了！"
+       "text": "火车即将到站，请准备下车。"
       },
       {
        "s": "M",
-       "text": "毕竟他最近事情太多，可能忘了。"
+       "text": "知道了，我马上把东西收拾好。"
       }
      ],
-     "question": "男的是什么意思？",
+     "question": "男的接下来要做什么？",
      "options": [
-      "他可能是忘了",
-      "他一定是故意这样做的",
-      "他还没有搬家"
+      "下车",
+      "买票",
+      "换座位"
      ],
      "answer": 0,
-     "tr": "¡Se mudó sin avisarme! / Al fin y al cabo estos días tiene demasiado, quizá se olvidó.",
-     "skill": "biji-juran"
+     "tr": "El tren está a punto de llegar; prepárese. / Entendido, enseguida recogí mis cosas.",
+     "skill": "bian-jishi"
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "N",
-       "text": "这家店的菜相当好吃，价格也较低，所以每到周末，门口总是排着长长的队。有人甚至等了两个小时。"
+       "text": "自从搬到北京以后，他的汉语渐渐好了起来。刚开始，他连菜单都看不懂，现在已经可以和朋友聊很久了。"
       }
      ],
-     "question": "为什么这家店周末人多？",
+     "question": "他的汉语怎么样？",
      "options": [
-      "菜好吃，价格较低",
-      "离大家的住处很近",
-      "服务员对客人很热情"
+      "越来越好",
+      "越来越差",
+      "没有变化"
      ],
      "answer": 0,
-     "tr": "Los platos de este restaurante son bastante buenos y los precios más bajos, así que los fines de semana siempre hay cola. Alguien incluso esperó dos horas.",
-     "skill": "guoyu-xiangdang"
+     "tr": "Desde que se mudó a Beijing, su chino fue mejorando poco a poco. Al principio no entendía ni el menú; ahora puede charlar mucho rato con amigos.",
+     "skill": "jieci-zicong"
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "M",
-       "text": "他说他根本不知道这件事。"
+       "text": "您好，请问去火车站怎么走？"
       },
       {
        "s": "F",
-       "text": "我才不信呢，反正他当时也在场。"
+       "text": "沿着这条路一直走，到红绿灯向右拐，朝东走大概五分钟就到了。"
       }
      ],
-     "question": "女的相信他说的话吗？",
+     "question": "去火车站，先要怎么走？",
      "options": [
-      "不相信",
-      "相信",
-      "不太确定"
+      "沿着这条路一直走",
+      "先马上向右拐",
+      "先坐地铁再换车"
      ],
      "answer": 0,
-     "tr": "Dice que no sabía nada de esto. / Yo no lo creo; de todos modos él estaba allí.",
-     "skill": "biji-juran"
+     "tr": "Disculpe, ¿cómo se va a la estación? / Siga esta calle recto, en el semáforo gire a la derecha y camine hacia el este unos cinco minutos.",
+     "skill": "jieci-zicong"
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "你的手机怎么了？"
+      },
+      {
+       "s": "M",
+       "text": "我把它放在桌子上，后来才发现被我弟弟给弄坏了。"
+      }
+     ],
+     "question": "手机是怎么坏的？",
+     "options": [
+      "弟弟弄坏的",
+      "掉到水里了",
+      "被偷了"
+     ],
+     "answer": 0,
+     "tr": "¿Qué le pasa a tu móvil? / Lo dejé en el bolsillo y luego descubrí que mi hermano lo había roto.",
+     "skill": "you-zhe"
     }
    ]
   },

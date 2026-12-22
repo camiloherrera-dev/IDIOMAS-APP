@@ -20,9 +20,9 @@
    "drill": true,
    "sentences": [
     {
-     "text": "我 在 一 个 [公司] [工作]。",
+     "text": "我 在 一 家 [公司] [工作]。",
      "tr": "Trabajo en una empresa.",
-     "reading": "Wǒ zài yí gè gōngsī gōngzuò."
+     "reading": "Wǒ zài yì jiā gōngsī gōngzuò."
     },
     {
      "text": "我 八 点 [上班]， 五 点 [下班]。",
@@ -92,7 +92,7 @@
     },
     {
      "text": "他们 [上课] 了。",
-     "tr": "Ya han empezado la clase.",
+     "tr": "Ya empezaron la clase.",
      "reading": "Tāmen shàngkè le."
     },
     {
@@ -102,7 +102,7 @@
     },
     {
      "text": "他 [生病] 了。",
-     "tr": "Se puso enfermo.",
+     "tr": "Se enfermó.",
      "reading": "Tā shēngbìng le."
     },
     {
@@ -148,7 +148,7 @@
     },
     {
      "text": "妈妈 [正在] 做饭。",
-     "tr": "Mamá está cocinando.",
+     "tr": "Mamá está cocinando en este momento.",
      "reading": "Māma zhèngzài zuòfàn."
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "text": "老师 [正在] 上课。",
-     "tr": "El profesor está dando clase.",
+     "tr": "El profesor está dando clase en este momento.",
      "reading": "Lǎoshī zhèngzài shàngkè."
     },
     {
@@ -173,17 +173,17 @@
     },
     {
      "text": "我 [正在] 打电话。",
-     "tr": "Estoy hablando por teléfono.",
+     "tr": "En este momento estoy hablando por teléfono.",
      "reading": "Wǒ zhèngzài dǎdiànhuà."
     },
     {
      "text": "妈妈 [在] 做饭。",
-     "tr": "Mi madre está cocinando.",
+     "tr": "Mi mamá está cocinando.",
      "reading": "Māma zài zuòfàn."
     },
     {
      "text": "他们 [正在] 吃 饭 呢。",
-     "tr": "Están comiendo.",
+     "tr": "Justo ahora están comiendo.",
      "reading": "Tāmen zhèngzài chī fàn ne."
     },
     {
@@ -211,9 +211,9 @@
     {
      "type": "reading",
      "title": "Mi familia",
-     "text": "我 叫 小明， 今年 二 十 岁， 是 大学生。 我 家 有 四 口 人： 爸爸、 妈妈、 姐姐 和 我。 爸爸 是 医生， 在 医院 工作。 妈妈 是 老师。 姐姐 在 一 个 公司 上班。 我们 家 还 有 一 只 小 狗， 我 很 喜欢 它。",
+     "text": "我 叫 小明， 今年 二 十 岁， 是 大学生。 我 家 有 四 口 人： 爸爸、 妈妈、 姐姐 和 我。 爸爸 是 医生， 在 医院 工作。 妈妈 是 老师。 姐姐 在 一 家 公司 上班。 我们 家 还 有 一 只 小 狗， 我 很 喜欢 它。",
      "tr": "Me llamo Xiao Ming, tengo veinte años y soy universitario. En mi casa somos cuatro: papá, mamá, mi hermana mayor y yo. Papá es médico y trabaja en un hospital. Mamá es profesora. Mi hermana trabaja en una empresa. También tenemos un perrito; lo quiero mucho.",
-     "py": "wǒ jiào xiǎomíng jīnnián èr shí suì shì dàxuéshēng wǒ jiā yǒu sì kǒu rén bàba māma jiějie hé wǒ bàba shì yīshēng zài yīyuàn gōngzuò māma shì lǎoshī jiějie zài yí gè gōngsī shàngbān wǒmen jiā hái yǒu yì zhī xiǎo gǒu wǒ hěn xǐhuan tā",
+     "py": "wǒ jiào xiǎomíng jīnnián èr shí suì shì dàxuéshēng wǒ jiā yǒu sì kǒu rén bàba māma jiějie hé wǒ bàba shì yīshēng zài yīyuàn gōngzuò māma shì lǎoshī jiějie zài yì jiā gōngsī shàngbān wǒmen jiā hái yǒu yì zhī xiǎo gǒu wǒ hěn xǐhuan tā",
      "question": "¿Dónde trabaja el papá de Xiao Ming?",
      "options": [
       "在医院",
@@ -229,9 +229,9 @@
     {
      "type": "reading",
      "title": "Mi familia",
-     "text": "我 叫 小明， 今年 二 十 岁， 是 大学生。 我 家 有 四 口 人： 爸爸、 妈妈、 姐姐 和 我。 爸爸 是 医生， 在 医院 工作。 妈妈 是 老师。 姐姐 在 一 个 公司 上班。 我们 家 还 有 一 只 小 狗， 我 很 喜欢 它。",
+     "text": "我 叫 小明， 今年 二 十 岁， 是 大学生。 我 家 有 四 口 人： 爸爸、 妈妈、 姐姐 和 我。 爸爸 是 医生， 在 医院 工作。 妈妈 是 老师。 姐姐 在 一 家 公司 上班。 我们 家 还 有 一 只 小 狗， 我 很 喜欢 它。",
      "tr": "Me llamo Xiao Ming, tengo veinte años y soy universitario. En mi casa somos cuatro: papá, mamá, mi hermana mayor y yo. Papá es médico y trabaja en un hospital. Mamá es profesora. Mi hermana trabaja en una empresa. También tenemos un perrito; lo quiero mucho.",
-     "py": "wǒ jiào xiǎomíng jīnnián èr shí suì shì dàxuéshēng wǒ jiā yǒu sì kǒu rén bàba māma jiějie hé wǒ bàba shì yīshēng zài yīyuàn gōngzuò māma shì lǎoshī jiějie zài yí gè gōngsī shàngbān wǒmen jiā hái yǒu yì zhī xiǎo gǒu wǒ hěn xǐhuan tā",
+     "py": "wǒ jiào xiǎomíng jīnnián èr shí suì shì dàxuéshēng wǒ jiā yǒu sì kǒu rén bàba māma jiějie hé wǒ bàba shì yīshēng zài yīyuàn gōngzuò māma shì lǎoshī jiějie zài yì jiā gōngsī shàngbān wǒmen jiā hái yǒu yì zhī xiǎo gǒu wǒ hěn xǐhuan tā",
      "question": "¿Cuántas personas hay en la familia?",
      "options": [
       "四个",

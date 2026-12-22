@@ -73,9 +73,9 @@
      "reading": "Tā zhèngzài dǎdiànhuà."
     },
     {
-     "text": "我 [在] 吃 饭 呢。",
+     "text": "我 [正在] 吃 饭 呢。",
      "tr": "Estoy comiendo.",
-     "reading": "Wǒ zài chī fàn ne."
+     "reading": "Wǒ zhèngzài chī fàn ne."
     },
     {
      "text": "门 开 [着]。",
@@ -108,9 +108,9 @@
      "reading": "Mén kāi zhe, nǐ jìnlái ba."
     },
     {
-     "text": "妈妈 [在] 做饭 [呢]。",
-     "tr": "Mi madre está cocinando.",
-     "reading": "Māma zài zuòfàn ne."
+     "text": "妈妈 [正在] 做饭 [呢]。",
+     "tr": "Mi mamá está cocinando.",
+     "reading": "Māma zhèngzài zuòfàn ne."
     },
     {
      "text": "她 [正在] 跟 朋友 说话。",
@@ -119,17 +119,17 @@
     },
     {
      "text": "他 手 里 拿 [着] 一 个 包。",
-     "tr": "Lleva una bolsa en la mano.",
+     "tr": "Lleva un bolso en la mano.",
      "reading": "Tā shǒu lǐ ná zhe yí gè bāo."
     }
    ],
    "choices": [
     "正在",
-    "在",
     "着",
     "了",
     "过",
-    "呢"
+    "呢",
+    "得"
    ]
   },
   {
@@ -173,9 +173,9 @@
        "text": "不远，走路十分钟就到了。"
       }
      ],
-     "question": "女的家离学校怎么样？",
+     "question": "女的家离学校远吗？",
      "options": [
-      "很近",
+      "不远，很近",
       "很远",
       "要坐车"
      ],

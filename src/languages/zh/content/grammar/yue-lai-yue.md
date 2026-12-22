@@ -27,7 +27,7 @@ Con dos sujetos: 你**越**着急，我**越**紧张.
 汉语越学越有意思。 | El chino, entre más se estudia, más interesante es.
 学汉语的人越来越多。 | Cada vez hay más gente que estudia chino.
 他的汉语越来越好了。 | Su chino es cada vez mejor.
-天越来越晚了，我们回家吧。 | Cada vez es más tarde, vámonos a casa.
+天气越来越热了，我们去游泳吧。 | Cada vez hace más calor, vamos a nadar.
 你越着急，越做不好。 | Cuanto más te apuras, peor te sale.
 这个城市越来越漂亮了。 | Esta ciudad es cada vez más bonita.
 这个歌我越听越喜欢。 | Cuanto más oigo esta canción, más me gusta.
