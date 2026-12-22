@@ -515,6 +515,39 @@ for lv in LEVELS:
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
 
+# Unidad 0 de cada nivel (desde A2): repaso de la gramática de los niveles anteriores, una frase por punto y
+# distinta cada vez (cada punto aporta todas sus frases; la app elige una por sesión). No bloquea nada, no tiene
+# jefe y lo fallado queda como punto débil en «Refuerza». Los niveles largos se parten en lecciones de ~12 puntos.
+REPASO_SIN = {'correo-informal', 'telefono', 'pedir-ayuda', 'cantidades-receta', 'puntuacion-c1'}   # frases hechas o puntuación, no estructura
+REPASO_PUNTOS = 12
+for li, lv in enumerate(LEVELS[:5]):
+    if li < 1: continue
+    uid = f'en-{lv.lower()}-u00'
+    lessons = []
+    for k in range(li):
+        prev = LEVELS[k]
+        pts = [g for g in grammar[prev] if g['id'] not in REPASO_SIN and len(g['sentences']) >= 4]
+        parts = -(-len(pts) // REPASO_PUNTOS)
+        size = -(-len(pts) // parts)
+        for c in range(parts):
+            chunk = pts[c * size:(c + 1) * size]
+            sents, chs = [], []
+            for g in chunk:
+                # las 5 frases más largas del punto (más contexto, más exigente que «I am a friend»); sin perder el orden
+                longest = sorted(sorted(g['sentences'], key=lambda sn: -len(sn['text'].split()))[:5], key=g['sentences'].index)
+                for sn in longest: sents.append({**sn, 'skill': g['id']})
+                chs += g['choices']
+            lid = f'{uid}-g{k + 1}-{c + 1}'
+            if lid in all_ids: errors.append(f'id de lección repetido: {lid}')
+            all_ids.add(lid)
+            title = f'Repaso de gramática: {prev}' + (f' ({c + 1} de {parts})' if parts > 1 else '')
+            lessons.append({'id': lid, 'unit': uid, 'title': title, 'level': lv, 'kind': 'grammar', 'sentences': sents,
+                            'choices': list(dict.fromkeys(chs))[:80], 'sampleBySkill': True, 'optional': True, 'questions': len(chunk)})
+            n_lessons[f'{lv} repaso-gramatica'] += 1
+    dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'),
+         {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': lv, 'lessons': lessons,
+          'description': 'Una pregunta por cada punto de gramática de los niveles anteriores. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
+
 # ids del curso anterior → ids actuales (las tarjetas y el progreso guardados siguen valiendo)
 def load_map(name, exists, what):
     path = src(name)
