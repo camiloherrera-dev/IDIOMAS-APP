@@ -30,6 +30,7 @@ const fr: LanguagePack = {
     { id: 'A1', name: 'A1 · Principiante' },
     { id: 'A2', name: 'A2 · Básico' },
     { id: 'B1', name: 'B1 · Intermedio' },
+    { id: 'B2', name: 'B2 · Intermedio alto' },
   ],
   // en francés las tildes cambian el sentido (a / à, ou / où): una tilde mal es un error con pista
   answerCheck: {

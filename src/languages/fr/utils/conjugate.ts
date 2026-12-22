@@ -333,6 +333,11 @@ const IRREGULAR: Record<string, Irregular> = {
     pp: 'convaincu',
     ps: ['convainqu', 'i'],
   },
+  suffire: {
+    present: F('suffis suffis suffit suffisons suffisez suffisent'),
+    pp: 'suffi',
+    ps: ['suff', 'i'],
+  },
   émouvoir: {
     present: F('émeus émeus émeut émouvons émouvez émeuvent'),
     futur: 'émouvr',
