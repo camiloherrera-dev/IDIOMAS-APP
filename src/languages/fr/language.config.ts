@@ -13,7 +13,7 @@ const fr: LanguagePack = {
   id: 'fr',
   preparing: {
     upcoming: [],
-    note: 'Mientras grabamos el audio, las palabras y frases suenan con la voz francesa de tu dispositivo.',
+    note: 'El audio ya está grabado; falta la revisión completa del contenido y las pruebas de nivel.',
   },
   name: 'Francés',
   nativeName: 'Français',

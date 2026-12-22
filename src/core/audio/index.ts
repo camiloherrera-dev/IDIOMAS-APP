@@ -181,7 +181,7 @@ function stopClips() {
 
 const langOf = (locale: string) => locale.toLowerCase().split(/[-_]/)[0];
 /** idiomas con audio pregrabado en public/audio/<idioma>/ (los demás usan siempre la voz del navegador) */
-const PRERECORDED = new Set(['zh', 'de', 'pt', 'en']);
+const PRERECORDED = new Set(['zh', 'de', 'pt', 'en', 'fr']);
 
 /**
  * la clave con la que el generador guardó el texto. En chino los espacios y corchetes de las frases marcadas

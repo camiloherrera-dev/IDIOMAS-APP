@@ -15,7 +15,7 @@ interface Credit {
 const VOICES: Credit[] = [
   {
     name: 'Kokoro',
-    use: 'Voces del chino, el portugués y el inglés',
+    use: 'Voces del chino, el portugués y el inglés; voz de respaldo del francés (ff_siwis)',
     author: 'hexgrad, ejecutado con sherpa-onnx (k2-fsa)',
     license: 'Apache 2.0',
     url: 'https://huggingface.co/hexgrad/Kokoro-82M',
@@ -40,6 +40,21 @@ const VOICES: Credit[] = [
     author: 'Entrenadas con el M-AILABS Speech Dataset',
     license: 'Licencia de M-AILABS (permite uso comercial; aviso abajo)',
     url: 'https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/',
+  },
+  {
+    name: 'Piper · siwis',
+    use: 'Voz principal del francés',
+    author:
+      'Entrenada con la SIWIS French Speech Synthesis Database (P.-E. Honnet, A. Lazaridis, P. N. Garner y J. Yamagishi) y el proyecto Piper (Rhasspy)',
+    license: 'CC BY 4.0',
+    url: 'https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/siwis',
+  },
+  {
+    name: 'NVIDIA Magpie TTS Multilingual',
+    use: 'Voz masculina de los diálogos en francés',
+    author: 'NVIDIA',
+    license: 'NVIDIA Open Model License',
+    url: 'https://huggingface.co/nvidia/magpie_tts_multilingual_357m',
   },
 ];
 
