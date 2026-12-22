@@ -23,6 +23,7 @@ const pt: LanguagePack = {
     { id: 'A1', name: 'A1 · Principiante' },
     { id: 'A2', name: 'A2 · Básico' },
     { id: 'B1', name: 'B1 · Intermedio' },
+    { id: 'B2', name: 'B2 · Intermedio alto' },
   ],
   answerCheck: { diacritics: 'lenient', typoTolerance: true },
   loadContent: () =>
