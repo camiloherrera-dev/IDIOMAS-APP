@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Genera el audio pregrabado de un idioma con alfabeto latino (alemán con voces de Piper; portugués con Kokoro).
+"""Genera el audio pregrabado de un idioma con alfabeto latino (alemán con voces de Piper; portugués e inglés con Kokoro;
+francés con Piper y NVIDIA Magpie).
 
 Uso:  python3 -I scripts/audio/gen_audio.py IDIOMA MODELOS_DIR [--check WHISPER_DIR] [opciones] a1 [a2 ...]
 Opciones: --out DIR (por defecto public/audio/IDIOMA), --shard I/N (solo la parte I de N), --failed ARCHIVO
@@ -8,6 +9,9 @@ En GitHub Actions lo corre .github/workflows/audio.yml y scripts/audio/merge_aud
 
   MODELOS_DIR: carpeta con las voces de sherpa-onnx, según scripts/audio/voices-IDIOMA.json: vits-piper-de_DE-<voz>/
   (motor «piper», el de por defecto) o kokoro-multi-lang-v1_0/ (motor «kokoro», con «lang» para el espeak del idioma)
+  Una voz puede llevar su motor delante del nombre: «kokoro:ff_siwis», «magpie:jason» (NVIDIA Magpie TTS Multilingual
+  357M con NeMo; el número de la voz es el speaker_index). Con «"plain": "female"» en voices-IDIOMA.json las palabras y
+  frases sueltas van con la voz de mujer (por defecto, con la de hombre).
 Salida: public/audio/IDIOMA/<id>.mp3 y manifest.json  { "texto": "id", "texto|p1.15": "id" }
 La clave es el texto tal como lo pide la app, sin corchetes y con los espacios normalizados (igual que
 clipUrl en src/core/audio). En los diálogos, el hablante F (|p1.15) usa una voz de mujer y M (|p0.85) una de hombre.
@@ -96,18 +100,23 @@ def load_cfg(lang):
     return json.load(open(f'{ROOT}/scripts/audio/voices-{lang}.json', encoding='utf-8'))
 
 
-def pool_for(key, fem, mas):
+PLAIN_FEMALE = set()  # idiomas cuyas palabras y frases sueltas van con la voz de mujer («plain»: «female»)
+
+
+def pool_for(key, fem, mas, lang=None):
     _, _, p = key.partition('|p')
-    return fem if p == str(PITCH['F']) else mas if p == str(PITCH['M']) else mas + fem
+    if p == str(PITCH['F']): return fem
+    if p == str(PITCH['M']): return mas
+    return fem + mas if lang in PLAIN_FEMALE else mas + fem
 
 
-def voice_order(key, fem, mas, fem_b=(), mas_b=(), rescue=False):
+def voice_order(key, fem, mas, fem_b=(), mas_b=(), rescue=False, lang=None):
     """intentos (voz, velocidad, ruido) en orden: la voz fija del texto (por su hash) y las demás de su grupo;
     al rescatar, más velocidades y variantes de ruido y, al final, las voces de respaldo del grupo"""
     text, _, p = key.partition('|p')
     # siempre la primera voz del grupo (la de mejor calidad) y las demás solo si esa no pasa la verificación:
     # así cada personaje de un diálogo suena siempre igual y las palabras y frases sueltas van con thorsten-high
-    order = list(pool_for(key, fem, mas))
+    order = list(pool_for(key, fem, mas, lang))
     if not rescue: return [(v, BASE_SPEED, NOISE[0]) for v in order[:3]]
     backup = list(fem_b) if p == str(PITCH['F']) else list(mas_b) if p == str(PITCH['M']) else list(fem_b) + list(mas_b)
     main = [(v, s, n) for n in NOISE for s in (BASE_SPEED, 1.0, 0.8, 1.1) for v in order]
@@ -124,9 +133,22 @@ def kid(lang, key):
 # decimales y las unidades, y qué grafías equivalentes se igualan (Whisper escribe cifras, el texto lleva letras)
 # al rescatar, las palabras y frases muy cortas se verifican dentro de una frase portadora («Eu digo oi.»): Whisper
 # alucina con un audio de una sola palabra aunque esté bien dicho, y con una frase normal casi no se equivoca
-CARRIER = {'pt': 'Eu digo', 'en': 'I say'}
-NUM = {'de': 'de', 'pt': 'pt_BR', 'en': 'en'}
-KOMMA = {'de': ' komma ', 'pt': ' vírgula ', 'en': ' point '}
+CARRIER = {'pt': 'Eu digo', 'en': 'I say', 'fr': 'Je dis'}
+NUM = {'de': 'de', 'pt': 'pt_BR', 'en': 'en', 'fr': 'fr'}
+KOMMA = {'de': ' komma ', 'pt': ' vírgula ', 'en': ' point ', 'fr': ' virgule '}
+
+
+def fr_sound(t):
+    """francés: se compara por sonido aproximado y no por ortografía, porque parle, parles y parlent suenan igual y
+    Whisper elige cualquiera. Por palabra se quitan la -ent del plural verbal y las consonantes y la e finales mudas"""
+    out = []
+    for w in t.split():
+        if len(w) > 4 and w.endswith('ent'): w = w[:-3]
+        w = re.sub(r'[sxztdp]+$', '', w)
+        if len(w) > 2: w = re.sub(r'e+$', '', w)
+        w = re.sub(r'(er|ez|ai|ais|ait|aient)$', 'e', w)  # parler, parlez, parlé y parlait se oyen casi igual
+        out.append(w)
+    return ' '.join(out)
 
 
 EN_DIGITS = dict(zip('0123456789', 'zero one two three four five six seven eight nine'.split()))
@@ -177,6 +199,13 @@ def letters(t, lang):
         # «século XVIII» = século dezoito
         t = re.sub(r'(?<=século )[xvi]+\b', lambda m: str(roman(m[0])), t)
         t = re.sub(r'\b(\d{1,2})\s*h\s*(\d{2})?\b', lambda m: f'{m[1]} horas' + (f' {m[2]}' if m[2] else ''), t)
+    elif lang == 'fr':
+        t = t.replace('%', ' pour cent ').replace('€', ' euros ').replace('’', "'")
+        t = re.sub(r'\b(\d{1,2})\s*h\s*(\d{2})\b', r'\1 heures \2', t)  # 8h30 = huit heures trente
+        t = re.sub(r'\b(\d{1,2})\s*h\b', r'\1 heures', t)
+        t = t.replace(' et demie', ' trente').replace(' et quart', ' quinze').replace(' et demi', ' trente')
+        t = re.sub(r"(?<=\w)'(?=\w)", ' ', t)  # j'ai = j ai
+        t = re.sub(r'(?<=\w)-(?=\w)', ' ', t)  # vingt-six, est-ce
     elif lang == 'en':
         # Whisper escribe cifras, símbolos y a veces la ortografía británica: se igualan con el texto en letras
         t = re.sub(r'\$\s*(\d[\d,.]*)(\s+(?:million|billion|thousand))?', lambda m: m[1] + (m[2] or '') + ' dollars', t)
@@ -208,6 +237,11 @@ def letters(t, lang):
         # homófonos: Whisper elige una grafía cualquiera aunque el audio esté bien («há»/«a», «cê»/«se», «passo»/«paço»)
         t = re.sub(r'\bh', '', t)
         t = re.sub(r'c(?=[eiéêí])', 's', t.replace('ç', 's')).replace('ss', 's')
+    if lang == 'fr':
+        t = (number_words(t, lang) if re.search(r'\d', t) else t).replace('-', ' ')
+        t = unicodedata.normalize('NFD', t)
+        t = ''.join(c for c in t if (c.isalnum() or c == ' ') and not unicodedata.combining(c))
+        return fr_sound(t.replace('œ', 'oe')).replace(' ', '')
     t = unicodedata.normalize('NFD', t)
     return ''.join(c for c in t if c.isalnum() and not unicodedata.combining(c))
 
@@ -271,13 +305,45 @@ def main():
     fem, mas, fem_b, mas_b = load_voices(lang)
     engines = {}
 
-    kokoro = load_cfg(lang).get('engine') == 'kokoro'
-    LANG_CODE = {'pt': 'pt-br', 'en': 'en-us'}  # código de espeak-ng de Kokoro
+    cfg = load_cfg(lang)
+    if cfg.get('plain') == 'female': PLAIN_FEMALE.add(lang)
+    kokoro = cfg.get('engine') == 'kokoro'
+    LANG_CODE = {'pt': 'pt-br', 'en': 'en-us', 'fr': 'fr-fr'}  # código de espeak-ng de Kokoro
+
+    class Magpie:
+        """NVIDIA Magpie TTS Multilingual 357M (NeMo, CPU). Misma interfaz que sherpa: generate(texto, sid, speed);
+        la velocidad se aplica después con atempo de ffmpeg, porque el modelo no la trae"""
+        model = None
+
+        def generate(self, text, sid=0, speed=1.0):
+            import torch
+            if Magpie.model is None:
+                from nemo.collections.tts.models import MagpieTTSModel
+                torch.set_num_threads(threads)
+                Magpie.model = MagpieTTSModel.from_pretrained('nvidia/magpie_tts_multilingual_357m', map_location='cpu').eval()
+            m = Magpie.model
+            sr = getattr(m, 'sample_rate', None) or getattr(getattr(m, 'cfg', None), 'sample_rate', 22050)
+            with torch.no_grad():
+                a, n = m.do_tts(text, language=lang, apply_TN=False, speaker_index=sid)
+            x = a[0, :int(n[0])].float().cpu().numpy()
+            if abs(speed - 1.0) > 1e-3 and len(x):
+                with tempfile.TemporaryDirectory() as tmp:
+                    sf.write(f'{tmp}/i.wav', x, sr)
+                    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{tmp}/i.wav', '-filter:a', f'atempo={speed}',
+                                    f'{tmp}/o.wav'], check=True)
+                    x, sr = sf.read(f'{tmp}/o.wav', dtype='float32')
+            return type('Audio', (), {'samples': x, 'sample_rate': sr})()
 
     def tts_for(name, noise):
-        if kokoro: noise = None  # Kokoro no tiene variantes de ruido: un solo motor para todas las voces
+        engine, _, voice = name.rpartition(':')
+        if engine == 'magpie':
+            if 'magpie' not in engines: engines['magpie'] = Magpie()
+            return engines['magpie']
+        use_kokoro = engine == 'kokoro' or (kokoro and not engine)
+        if use_kokoro: noise = None  # Kokoro no tiene variantes de ruido: un solo motor para todas las voces
+        name = voice
         if (name, noise) not in engines:
-            if kokoro:
+            if use_kokoro:
                 d = glob.glob(f'{models}/kokoro-multi-lang-*')[0]
                 engines[name, noise] = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
                     kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=f'{d}/model.onnx', voices=f'{d}/voices.bin', tokens=f'{d}/tokens.txt',
@@ -341,9 +407,10 @@ def main():
         if key in failed and not rescue: continue
         chosen = None
         tried = set()
-        for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue):
-            if (name, sid, speed, None if kokoro else noise) in tried: continue
-            tried.add((name, sid, speed, None if kokoro else noise))
+        for (name, sid), speed, noise in voice_order(key, fem, mas, fem_b, mas_b, rescue, lang):
+            fixed_noise = kokoro or name.startswith(('kokoro:', 'magpie:'))
+            if (name, sid, speed, None if fixed_noise else noise) in tried: continue
+            tried.add((name, sid, speed, None if fixed_noise else noise))
             if len(text.split()) > 45:
                 r = synth_long(text, name, sid, speed, noise)
                 if r:

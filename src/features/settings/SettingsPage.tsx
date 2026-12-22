@@ -29,6 +29,7 @@ const VOICE_SAMPLES: Record<string, string> = {
   pt: 'Olá, tudo bem? Muito prazer.',
   zh: '你好，很高兴认识你。',
   de: 'Hallo, wie geht es dir? Freut mich.',
+  fr: 'Bonjour, comment ça va ? Enchanté.',
 };
 
 /** por defecto, seis semanas desde hoy */

@@ -1,0 +1,137 @@
+# Genera el audio pregrabado del francés (Piper siwis para las palabras, frases y la mujer de los diálogos; NVIDIA Magpie Jason para el hombre; Kokoro ff_siwis de respaldo; verificación con Whisper) en
+# GitHub Actions. Es el mismo flujo que el del alemán (audio.yml), con otro motor de voz. Gratis en repos públicos. No toca main: deja el resultado
+# en una rama `audio-out/...` para revisarla.
+#
+# Cómo lanzarlo (cualquiera de los dos):
+#   - Actions → «Audio francés» → Run workflow, con los niveles (p. ej. "a1 a2"), o
+#   - subir una rama llamada audio-fr/a1 o audio-fr/a1-a2-b1-b2-extra (el nombre indica los niveles; «extra» son
+#     las guías, tablas y lecturas de scripts/audio/extra-fr.json).
+# Si la rama de la que se lanza ya tiene audios en public/audio/fr, solo se generan los que faltan; con «todo» en
+# el nombre (audio-fr/a1-a2-b1-b2-extra-todo) se regenera todo, p. ej. tras cambiar de voz.
+name: Audio francés
+
+on:
+  workflow_dispatch:
+    inputs:
+      levels:
+        description: 'Niveles separados por espacio (p. ej. "a1 a2")'
+        default: 'a1'
+  push:
+    branches: ['audio-fr/**']
+
+permissions:
+  contents: write
+
+env:
+  LANG_ID: fr
+  LEVELS: ${{ github.event.inputs.levels || '' }}
+  SHARDS: 16
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Niveles
+        run: |
+          if [ -z "$LEVELS" ]; then
+            L="${GITHUB_REF_NAME#audio-fr/}"; LEVELS="${L//-/ }"
+          fi
+          # solo los niveles (a1, b2…): el resto del nombre de la rama (p. ej. «-r2») se ignora
+          case " $LEVELS " in *" todo "*) echo "TODO=1" >> "$GITHUB_ENV";; esac
+          LEVELS=$(echo $LEVELS | tr ' ' '\n' | grep -E '^([abc][12]|extra)$' | tr '\n' ' ')
+          echo "LEVELS=$LEVELS" >> "$GITHUB_ENV"
+          echo "Niveles: $LEVELS"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          # sherpa-onnx 2.x ya no trae el frontend de espeak que usan las voces de Piper y Kokoro
+          pip install -q "sherpa-onnx<2" soundfile numpy num2words
+          # NVIDIA Magpie (voz de hombre): torch de CPU y NeMo, como en las muestras (scripts de audio-out/muestras-fr-gen)
+          pip install -q "torch==2.9.1" "torchaudio==2.9.1" --index-url https://download.pytorch.org/whl/cpu
+          echo "torch==2.9.1" > c.txt; echo "torchaudio==2.9.1" >> c.txt
+          pip install -q "nemo_toolkit[tts]" peft -c c.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          for i in 1 2 3 4 5 6; do
+            m=$(python3 -c "from nemo.collections.tts.models import MagpieTTSModel" 2>&1 | grep -oP "No module named '\K[^'.]+" | head -1)
+            [ -z "$m" ] && break
+            echo "Falta $m"; pip install -q "$m" -c c.txt
+          done
+          # sherpa-onnx necesita numpy<2 en algunas versiones; se comprueba que los dos se importen
+          python3 -c "import sherpa_onnx, nemo; print('ok')"
+
+      - name: Caché de Magpie (Hugging Face)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-magpie-tts-multilingual-357m-v1
+
+      - name: Modelos (con caché)
+        id: modelos
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: modelos-${{ env.LANG_ID }}-${{ hashFiles('scripts/audio/voices-fr.json') }}-piper-siwis-kokoro-v1_0-whisper-small-v1
+
+      - name: Descargar modelos
+        if: steps.modelos.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models && cd models
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download
+          curl -sSL --fail $B/tts-models/vits-piper-fr_FR-siwis-medium.tar.bz2 | tar xj
+          curl -sSL --fail $B/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
+          curl -sSL --fail $B/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj
+          rm -f sherpa-onnx-whisper-small/small-encoder.onnx sherpa-onnx-whisper-small/small-decoder.onnx
+
+      - name: Audios que ya existen
+        run: |
+          # cada parte parte de los MP3 que ya hay: así solo se generan los textos nuevos o cambiados
+          mkdir -p parte-${{ matrix.shard }}
+          if [ -f public/audio/fr/manifest.json ] && [ -z "$TODO" ]; then cp public/audio/fr/*.mp3 public/audio/fr/manifest.json parte-${{ matrix.shard }}/; fi
+
+      - name: Generar y verificar (parte ${{ matrix.shard }} de 16)
+        run: |
+          OUT=parte-${{ matrix.shard }}
+          python3 -I scripts/audio/gen_audio.py fr models --check models/sherpa-onnx-whisper-small --out "$OUT" \
+            --failed "$OUT/failed.json" --shard ${{ matrix.shard }}/$SHARDS $LEVELS
+          python3 -I scripts/audio/gen_audio.py fr models --check models/sherpa-onnx-whisper-small --out "$OUT" \
+            --failed "$OUT/failed.json" --shard ${{ matrix.shard }}/$SHARDS --rescue $LEVELS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.shard }}
+          path: parte-${{ matrix.shard }}
+          retention-days: 3
+
+  unir:
+    needs: generar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unir y subir a una rama
+        run: |
+          python3 scripts/audio/merge_audio.py fr partes
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          RAMA="audio-out/${{ github.run_id }}"
+          git checkout -b "$RAMA"
+          git add public/audio/fr scripts/audio/failed-fr.json
+          git commit -q -m "Audio del francés generado en GitHub Actions (run ${{ github.run_id }})"
+          git push origin "$RAMA"
+          echo "Rama con el resultado: $RAMA" >> "$GITHUB_STEP_SUMMARY"
