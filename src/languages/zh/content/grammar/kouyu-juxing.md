@@ -32,5 +32,5 @@ Son de **registro hablado**: en un texto formal no aparecen.
 叫你来你就来，别想那么多。 | Si te digo que vengas, vienes, y no le des vueltas.
 贵就贵点儿吧，质量好最重要。 | Pues que sea más caro, lo importante es la calidad.
 慢就慢点儿吧，安全最重要。 | Pues que sea más lento, lo importante es la seguridad.
-你就在这儿住下吧。 | Quédate a dormir aquí, anda.
+远就远点儿吧，房租便宜最重要。 | Pues que quede más lejos; lo importante es que el arriendo sea barato.
 ```

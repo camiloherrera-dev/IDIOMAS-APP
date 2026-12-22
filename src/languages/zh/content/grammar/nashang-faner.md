@@ -22,7 +22,7 @@ order: 512
 哪怕只有一个人，他也会坚持。 | Aunque sea solo una persona, él perseverará.
 哪怕再累，我也要做完。 | Por muy cansado que esté, tengo que acabarlo.
 哪怕大家都不同意，他也不改变主意。 | Aunque nadie esté de acuerdo, no cambia de idea.
-他吃了药，不但不好，反而更难受了。 | Tomó la medicina y no solo no mejoró, sino que se encontró peor.
+他吃了药，不但没好，反而更难受了。 | Tomó la medicina y no solo no mejoró, sino que se encontró peor.
 你不帮他，反而说他不对，这样不好。 | No lo ayudas y encima dices que se equivoca; así no está bien.
 下雨以后，天气不但没有变凉，反而更热了。 | Tras la lluvia no refrescó, al contrario, hizo más calor.
 不是我不想去，而是没有时间。 | No es que no quiera ir, es que no tengo tiempo.

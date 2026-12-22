@@ -28,6 +28,6 @@ Son frases muy de lengua hablada; en el examen aparecen en diálogos.
 我不挑，有什么吃什么。 | No soy exigente con la comida; como lo que haya.
 他带了什么，就用什么。 | Usa lo que él haya traído.
 你一个人把这件事做完了，真有你的！ | ¡Lo acabaste tú solo, eres increíble!
-他说什么我都不同意。 | No estoy de acuerdo con nada de lo que diga.
+走什么走？饭还没吃完呢。 | ¿Qué es eso de irse? Si todavía no hemos terminado de comer.
 既然是免费的，不看白不看。 | Ya que es gratis, hay que verlo.
 ```

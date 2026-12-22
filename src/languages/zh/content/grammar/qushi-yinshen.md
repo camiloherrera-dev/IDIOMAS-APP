@@ -27,7 +27,7 @@ order: 522
 听到这个故事，大家都笑起来。 | Al oír esta historia, todos se echaron a reír.
 他睡了很久才醒过来。 | Tardó mucho en despertarse.
 大家终于明白过来了。 | Por fin todos se dieron cuenta.
-这一年很快就过去了。 | Este año pasó muy rápido.
-这件事我们不能就这样算过去。 | No podemos dejar pasar este asunto así.
+汽车从桥上开过去了。 | El carro pasó por el puente.
+他从我身边跑过去了。 | Pasó corriendo a mi lado.
 天黑下来，路上的人少了。 | Anochece y hay menos gente en la calle.
 ```

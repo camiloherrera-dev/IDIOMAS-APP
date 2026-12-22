@@ -29,7 +29,7 @@ order: 435
 两个人一来一往，谁也不让谁。 | Se dan réplica uno a otro y ninguno cede.
 孩子们在教室里大喊大叫。 | Los niños gritan a voz en cuello en el aula.
 他们有说有笑地走进来。 | Entraron charlando y riendo.
-他无时无刻都在想家人。 | Echa de menos a su familia a todas horas.
+他无时无刻不在想家人。 | Echa de menos a su familia a todas horas.
 孩子们一个一个地走上台。 | Los niños suben al escenario uno por uno.
 说不定他已经到了。 | A lo mejor ya ha llegado.
 说不定明天会下雪。 | Puede que mañana nieve.

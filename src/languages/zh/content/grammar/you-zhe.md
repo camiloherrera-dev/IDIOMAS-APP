@@ -25,7 +25,7 @@ Con **把**, el verbo no va solo; con **被…给**, el 给 refuerza que el resu
 他把门一关，转身走了。 | Cerró la puerta de un golpe y se marchó.
 她把头一低，不说话了。 | Bajó la cabeza y se quedó callada.
 他把那本书还给了我。 | Me devolvió ese libro.
-我把一件礼物送给了朋友。 | Le di un regalo a un amigo.
+我把那件礼物送给了朋友。 | Le di aquel regalo a un amigo.
 我的手机被弟弟给弄坏了。 | Mi hermano estropeó mi móvil.
 这块蛋糕叫孩子给吃了。 | El niño se comió este pastel.
 他的钱包让人给拿走了。 | Alguien le llevó la cartera.

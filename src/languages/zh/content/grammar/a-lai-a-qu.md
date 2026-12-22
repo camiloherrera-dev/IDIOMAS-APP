@@ -28,6 +28,6 @@ En **A着A着**, la frase siguiente suele traer un cambio inesperado.
 他是个说干就干的人。 | Es de los que lo dicen y lo hacen.
 这点小事，用不着这么着急。 | Para esta tontería no hace falta tener tanta prisa.
 你用不着这么客气，这是应该做的。 | No hace falta tanta cortesía; es lo que debía hacer.
-这里的风景好得不得了。 | El paisaje de aquí es hermosísimo.
-我累得不得了，想早点休息。 | Estoy agotado y quiero descansar pronto.
+他忙得没日没夜。 | Está tan ocupado que no distingue el día de la noche.
+他们说来说去，还是没有办法。 | Hablan y hablan y aun así no hay solución.
 ```
