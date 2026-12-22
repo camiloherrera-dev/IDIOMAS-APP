@@ -1,0 +1,833 @@
+{
+ "id": "fr-b1-argent",
+ "title": "Dinero y consumo",
+ "description": "Maneja el banco, haz un presupuesto, compra con cuidado y reclama.",
+ "level": "B1",
+ "lessons": [
+  {
+   "id": "fr-b1-argent-l1",
+   "unit": "fr-b1-argent",
+   "title": "En el banco",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "double-pronom",
+   "vocab": [
+    "fr-w-pret-n",
+    "fr-w-frais-n",
+    "fr-w-virement",
+    "fr-w-retrait",
+    "fr-w-retirer",
+    "fr-w-distributeur",
+    "fr-w-especes",
+    "fr-w-monnaie",
+    "fr-w-cheque",
+    "fr-w-decouvert"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Le [virement] arrive en deux jours.",
+     "tr": "La transferencia llega en dos días."
+    },
+    {
+     "text": "La banque refuse les [retraits] de plus de cinq cents euros.",
+     "tr": "El banco no permite retiros de más de quinientos euros."
+    },
+    {
+     "text": "Je voudrais [retirer] cinquante euros.",
+     "tr": "Quisiera retirar cincuenta euros."
+    },
+    {
+     "text": "Il y a un [distributeur] à côté de la poste.",
+     "tr": "Hay un cajero al lado del correo."
+    },
+    {
+     "text": "Vous payez par carte ou en [espèces] ?",
+     "tr": "¿Paga con tarjeta o en efectivo?"
+    },
+    {
+     "text": "Désolé, je n'ai pas de [monnaie].",
+     "tr": "Lo siento, no tengo sencillo."
+    },
+    {
+     "text": "Ma grand-mère paie encore par [chèque].",
+     "tr": "Mi abuela todavía paga con cheque."
+    },
+    {
+     "text": "À la fin du mois, je suis souvent à [découvert].",
+     "tr": "A fin de mes suelo quedar en sobregiro."
+    },
+    {
+     "text": "La banque m'a accordé un [prêt] pour mes études.",
+     "tr": "El banco me dio un préstamo para mis estudios."
+    },
+    {
+     "text": "Les [frais] d'inscription sont assez élevés.",
+     "tr": "Los costos de inscripción son bastante altos."
+    }
+   ],
+   "choices": [
+    "virement",
+    "retraits",
+    "retirer",
+    "distributeur",
+    "espèces",
+    "monnaie",
+    "chèque",
+    "découvert",
+    "prêt",
+    "frais",
+    "l'épargne",
+    "dépense",
+    "revenu",
+    "facture",
+    "impôts",
+    "emprunt",
+    "dettes",
+    "publicité",
+    "consommateur",
+    "arnaque",
+    "profité",
+    "dépensier",
+    "radin",
+    "inutile",
+    "réclamation",
+    "plaignent",
+    "défectueux",
+    "abîmée",
+    "service",
+    "après-vente",
+    "remboursement",
+    "courrier",
+    "recommandé",
+    "se",
+    "abîmé",
+    "conseiller",
+    "montant",
+    "somme",
+    "taux",
+    "d'intérêts",
+    "économies",
+    "moyens",
+    "moitié"
+   ]
+  },
+  {
+   "id": "fr-g-double-pronom",
+   "unit": "fr-b1-argent",
+   "title": "Dos pronombres juntos",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "double-pronom",
+   "skill": "double-pronom",
+   "sentences": [
+    {
+     "text": "La facture ? Je la [lui] envoie ce soir.",
+     "tr": "¿La factura? Se la envío esta noche."
+    },
+    {
+     "text": "Le chèque ? Je [le] lui ai donné hier.",
+     "tr": "¿El cheque? Se lo di ayer."
+    },
+    {
+     "text": "Le montant ? Il [me] l'a dit au téléphone.",
+     "tr": "¿El monto? Me lo dijo por teléfono."
+    },
+    {
+     "text": "Tu as mon ticket ? [Donne-le-moi].",
+     "tr": "¿Tienes mi recibo? Dámelo."
+    },
+    {
+     "text": "Les espèces ? Je [les] leur ai rendues.",
+     "tr": "¿El efectivo? Se lo devolví a ellos."
+    },
+    {
+     "text": "Ta voiture ? Tu peux [me] la prêter ?",
+     "tr": "¿Tu carro? ¿Me lo puedes prestar?"
+    },
+    {
+     "text": "Mes parents veulent les photos ; je vais les [leur] montrer.",
+     "tr": "Mis papás quieren las fotos; se las voy a mostrar."
+    }
+   ],
+   "choices": [
+    "le",
+    "la",
+    "les",
+    "lui",
+    "leur",
+    "moi",
+    "me",
+    "te"
+   ]
+  },
+  {
+   "id": "fr-b1-argent-l2",
+   "unit": "fr-b1-argent",
+   "title": "Ahorro y presupuesto",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "subjonctif-sentiments",
+   "vocab": [
+    "fr-w-epargne",
+    "fr-w-depense",
+    "fr-w-depenser",
+    "fr-w-revenu",
+    "fr-w-facture",
+    "fr-w-impots",
+    "fr-w-emprunt",
+    "fr-w-dette"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Mettre un peu d'argent chaque mois, c'est de [l'épargne].",
+     "tr": "Guardar un poco de plata cada mes es ahorro."
+    },
+    {
+     "text": "Le loyer est ma [dépense] la plus importante.",
+     "tr": "El arriendo es mi gasto más importante."
+    },
+    {
+     "text": "Il [dépense] tout son salaire en jeux vidéo.",
+     "tr": "Se gasta todo el sueldo en videojuegos."
+    },
+    {
+     "text": "Mon [revenu] a changé depuis que je travaille seul.",
+     "tr": "Mi ingreso cambió desde que trabajo solo."
+    },
+    {
+     "text": "J'ai reçu la [facture] du téléphone ce matin.",
+     "tr": "Esta mañana me llegó el recibo del teléfono."
+    },
+    {
+     "text": "Nous devons payer les [impôts] avant juin.",
+     "tr": "Tenemos que pagar los impuestos antes de junio."
+    },
+    {
+     "text": "Nous remboursons notre [emprunt] chaque mois.",
+     "tr": "Pagamos la cuota de nuestro préstamo cada mes."
+    },
+    {
+     "text": "Il a fini de payer ses [dettes] l'année dernière.",
+     "tr": "Terminó de pagar sus deudas el año pasado."
+    },
+    {
+     "text": "Pour acheter la maison, il faudra un [emprunt].",
+     "tr": "Para comprar la casa se va a necesitar un préstamo."
+    }
+   ],
+   "choices": [
+    "virement",
+    "retraits",
+    "retirer",
+    "distributeur",
+    "espèces",
+    "monnaie",
+    "chèque",
+    "découvert",
+    "prêt",
+    "frais",
+    "l'épargne",
+    "dépense",
+    "revenu",
+    "facture",
+    "impôts",
+    "emprunt",
+    "dettes",
+    "publicité",
+    "consommateur",
+    "arnaque",
+    "profité",
+    "dépensier",
+    "radin",
+    "inutile",
+    "réclamation",
+    "plaignent",
+    "défectueux",
+    "abîmée",
+    "service",
+    "après-vente",
+    "remboursement",
+    "courrier",
+    "recommandé",
+    "se",
+    "abîmé",
+    "conseiller",
+    "montant",
+    "somme",
+    "taux",
+    "d'intérêts",
+    "économies",
+    "moyens",
+    "moitié"
+   ]
+  },
+  {
+   "id": "fr-g-subjonctif-sentiments",
+   "unit": "fr-b1-argent",
+   "title": "Subjuntivo con sentimientos y duda",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "subjonctif-sentiments",
+   "skill": "subjonctif-sentiments",
+   "sentences": [
+    {
+     "text": "Je suis content que tu [sois] là.",
+     "tr": "Me alegra que estés aquí."
+    },
+    {
+     "text": "J'ai peur qu'il y [ait] d'autres frais.",
+     "tr": "Me temo que haya otros costos."
+    },
+    {
+     "text": "Je doute que la banque [puisse] accepter.",
+     "tr": "Dudo que el banco pueda aceptar."
+    },
+    {
+     "text": "Je ne crois pas que le remboursement [vienne] cette semaine.",
+     "tr": "No creo que el reembolso llegue esta semana."
+    },
+    {
+     "text": "C'est dommage que tu [fasses] tellement de dépenses.",
+     "tr": "Es una lástima que hagas tantos gastos."
+    },
+    {
+     "text": "Je suis triste que ce [soit] une arnaque.",
+     "tr": "Me da tristeza que sea una estafa."
+    },
+    {
+     "text": "Je crois que tu [vas] trop vite.",
+     "tr": "Creo que vas demasiado rápido."
+    }
+   ],
+   "choices": [
+    "sois",
+    "soit",
+    "ait",
+    "puisse",
+    "vienne",
+    "fasses",
+    "vas"
+   ]
+  },
+  {
+   "id": "fr-b1-argent-l3",
+   "unit": "fr-b1-argent",
+   "title": "Comprar con cabeza",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-publicite",
+    "fr-w-consommateur",
+    "fr-w-arnaque",
+    "fr-w-profiter",
+    "fr-w-se-permettre",
+    "fr-w-depensier",
+    "fr-w-radin",
+    "fr-w-inutile"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "La [publicité] promet toujours trop de choses.",
+     "tr": "La publicidad siempre promete demasiadas cosas."
+    },
+    {
+     "text": "Le [consommateur] veut des produits moins chers.",
+     "tr": "El consumidor quiere productos más baratos."
+    },
+    {
+     "text": "Ne paie rien avant, c'est une [arnaque].",
+     "tr": "No pagues nada por adelantado, es una estafa."
+    },
+    {
+     "text": "J'ai [profité] des soldes pour acheter un manteau.",
+     "tr": "Aproveché las rebajas para comprar un abrigo."
+    },
+    {
+     "text": "Mon copain est un peu trop [dépensier].",
+     "tr": "Mi novio es un poco demasiado gastador."
+    },
+    {
+     "text": "Il est tellement [radin] qu'il n'offre jamais de cadeaux.",
+     "tr": "Es tan tacaño que nunca da regalos."
+    },
+    {
+     "text": "Cet appareil est joli, mais complètement [inutile].",
+     "tr": "Este aparato es bonito, pero totalmente inútil."
+    }
+   ],
+   "choices": [
+    "virement",
+    "retraits",
+    "retirer",
+    "distributeur",
+    "espèces",
+    "monnaie",
+    "chèque",
+    "découvert",
+    "prêt",
+    "frais",
+    "l'épargne",
+    "dépense",
+    "revenu",
+    "facture",
+    "impôts",
+    "emprunt",
+    "dettes",
+    "publicité",
+    "consommateur",
+    "arnaque",
+    "profité",
+    "dépensier",
+    "radin",
+    "inutile",
+    "réclamation",
+    "plaignent",
+    "défectueux",
+    "abîmée",
+    "service",
+    "après-vente",
+    "remboursement",
+    "courrier",
+    "recommandé",
+    "se",
+    "abîmé",
+    "conseiller",
+    "montant",
+    "somme",
+    "taux",
+    "d'intérêts",
+    "économies",
+    "moyens",
+    "moitié"
+   ]
+  },
+  {
+   "id": "fr-b1-argent-l4",
+   "unit": "fr-b1-argent",
+   "title": "Reclamos",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-reclamation",
+    "fr-w-se-plaindre",
+    "fr-w-defectueux",
+    "fr-w-abime",
+    "fr-w-service-apres-vente",
+    "fr-w-remboursement",
+    "fr-w-courrier",
+    "fr-w-recommande"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "J'ai fait une [réclamation] parce que le colis n'est pas arrivé.",
+     "tr": "Hice un reclamo porque el paquete no llegó."
+    },
+    {
+     "text": "Les clients se [plaignent] du service.",
+     "tr": "Los clientes se quejan del servicio."
+    },
+    {
+     "text": "Le chargeur que j'ai reçu est [défectueux].",
+     "tr": "El cargador que recibí está defectuoso."
+    },
+    {
+     "text": "La boîte était [abîmée] quand elle est arrivée.",
+     "tr": "La caja estaba dañada cuando llegó."
+    },
+    {
+     "text": "Appelez le [service] [après-vente] pour la garantie.",
+     "tr": "Llame al servicio posventa para la garantía."
+    },
+    {
+     "text": "J'attends le [remboursement] depuis trois semaines.",
+     "tr": "Espero el reembolso desde hace tres semanas."
+    },
+    {
+     "text": "Ce matin, j'ai reçu un [courrier] de la banque.",
+     "tr": "Esta mañana recibí una carta del banco."
+    },
+    {
+     "text": "Envoyez votre réclamation par courrier [recommandé].",
+     "tr": "Envíe su reclamo por correo certificado."
+    },
+    {
+     "text": "Les clients [se] [plaignent] parce que personne ne répond.",
+     "tr": "Los clientes se quejan porque nadie contesta."
+    },
+    {
+     "text": "Le trottoir est tellement [abîmé] qu'on peut tomber.",
+     "tr": "El andén está tan dañado que uno se puede caer."
+    }
+   ],
+   "choices": [
+    "virement",
+    "retraits",
+    "retirer",
+    "distributeur",
+    "espèces",
+    "monnaie",
+    "chèque",
+    "découvert",
+    "prêt",
+    "frais",
+    "l'épargne",
+    "dépense",
+    "revenu",
+    "facture",
+    "impôts",
+    "emprunt",
+    "dettes",
+    "publicité",
+    "consommateur",
+    "arnaque",
+    "profité",
+    "dépensier",
+    "radin",
+    "inutile",
+    "réclamation",
+    "plaignent",
+    "défectueux",
+    "abîmée",
+    "service",
+    "après-vente",
+    "remboursement",
+    "courrier",
+    "recommandé",
+    "se",
+    "abîmé",
+    "conseiller",
+    "montant",
+    "somme",
+    "taux",
+    "d'intérêts",
+    "économies",
+    "moyens",
+    "moitié"
+   ]
+  },
+  {
+   "id": "fr-b1-argent-l5",
+   "unit": "fr-b1-argent",
+   "title": "Préstamos y cuentas",
+   "level": "B1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-conseiller-n",
+    "fr-w-montant",
+    "fr-w-somme",
+    "fr-w-taux",
+    "fr-w-interets",
+    "fr-w-economies",
+    "fr-w-moyens",
+    "fr-w-moitie"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Mon [conseiller] à la banque est très patient.",
+     "tr": "Mi asesor del banco es muy paciente."
+    },
+    {
+     "text": "Quel est le [montant] de la facture ?",
+     "tr": "¿De cuánto es la factura?"
+    },
+    {
+     "text": "C'est une grande [somme] pour un étudiant.",
+     "tr": "Es una suma grande para un estudiante."
+    },
+    {
+     "text": "Le [taux] de ce crédit est assez bas.",
+     "tr": "La tasa de este crédito es bastante baja."
+    },
+    {
+     "text": "Avec ce crédit, on paie beaucoup [d'intérêts].",
+     "tr": "Con este crédito se pagan muchos intereses."
+    },
+    {
+     "text": "J'ai mis toutes mes [économies] dans ce projet.",
+     "tr": "Puse todos mis ahorros en este proyecto."
+    },
+    {
+     "text": "Nous n'avons pas les [moyens] d'acheter une maison.",
+     "tr": "No nos alcanza la plata para comprar una casa."
+    },
+    {
+     "text": "Je paie la [moitié] du loyer.",
+     "tr": "Yo pago la mitad del arriendo."
+    }
+   ],
+   "choices": [
+    "virement",
+    "retraits",
+    "retirer",
+    "distributeur",
+    "espèces",
+    "monnaie",
+    "chèque",
+    "découvert",
+    "prêt",
+    "frais",
+    "l'épargne",
+    "dépense",
+    "revenu",
+    "facture",
+    "impôts",
+    "emprunt",
+    "dettes",
+    "publicité",
+    "consommateur",
+    "arnaque",
+    "profité",
+    "dépensier",
+    "radin",
+    "inutile",
+    "réclamation",
+    "plaignent",
+    "défectueux",
+    "abîmée",
+    "service",
+    "après-vente",
+    "remboursement",
+    "courrier",
+    "recommandé",
+    "se",
+    "abîmé",
+    "conseiller",
+    "montant",
+    "somme",
+    "taux",
+    "d'intérêts",
+    "économies",
+    "moyens",
+    "moitié"
+   ]
+  },
+  {
+   "id": "fr-b1-e-escucha-a-la-banque-et-au-magasin",
+   "unit": "fr-b1-argent",
+   "title": "Escucha: à la banque et au magasin",
+   "level": "B1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Bonjour, je voudrais faire un virement à l'étranger."
+      },
+      {
+       "s": "M",
+       "text": "Très bien. Quel est le montant ?"
+      },
+      {
+       "s": "F",
+       "text": "Trois cents euros."
+      },
+      {
+       "s": "M",
+       "text": "Alors, les frais sont de cinq euros."
+      }
+     ],
+     "question": "Qu'est-ce que la femme veut faire ?",
+     "options": [
+      "un virement",
+      "un prêt",
+      "un retrait"
+     ],
+     "answer": 0,
+     "tr": "En el banco."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "J'ai un problème : ce téléphone est défectueux."
+      },
+      {
+       "s": "F",
+       "text": "Vous avez le ticket ?"
+      },
+      {
+       "s": "M",
+       "text": "Oui, le voilà. Je voudrais un remboursement."
+      },
+      {
+       "s": "F",
+       "text": "Je doute que ce soit possible, mais on peut l'échanger."
+      }
+     ],
+     "question": "Qu'est-ce que la femme propose ?",
+     "options": [
+      "d'échanger le téléphone",
+      "de rembourser tout de suite",
+      "de réparer l'écran gratuitement"
+     ],
+     "answer": 0,
+     "tr": "Un reclamo en una tienda."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "F",
+       "text": "Tu viens en vacances avec nous ?"
+      },
+      {
+       "s": "M",
+       "text": "Je ne peux pas, je n'ai pas les moyens."
+      },
+      {
+       "s": "F",
+       "text": "Je peux te prêter la somme, si tu veux."
+      },
+      {
+       "s": "M",
+       "text": "C'est gentil, mais je ne veux pas avoir de dettes."
+      }
+     ],
+     "question": "Pourquoi est-ce que l'homme ne veut pas emprunter ?",
+     "options": [
+      "Il ne veut pas avoir de dettes.",
+      "Il n'aime pas les vacances.",
+      "Il a déjà assez d'argent."
+     ],
+     "answer": 0,
+     "tr": "Plata para las vacaciones."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "J'ai reçu un message : j'ai gagné dix mille euros !"
+      },
+      {
+       "s": "F",
+       "text": "Ne réponds pas, c'est sûrement une arnaque."
+      },
+      {
+       "s": "M",
+       "text": "Ils demandent seulement mon code de carte."
+      },
+      {
+       "s": "F",
+       "text": "Surtout, ne le leur donne pas !"
+      }
+     ],
+     "question": "Qu'est-ce que la femme conseille ?",
+     "options": [
+      "de ne pas donner le code",
+      "de répondre tout de suite",
+      "d'aller à la banque avec l'argent"
+     ],
+     "answer": 0,
+     "tr": "Un intento de estafa."
+    }
+   ]
+  },
+  {
+   "id": "fr-b1-r-une-reclamation",
+   "unit": "fr-b1-argent",
+   "title": "Lectura: Une réclamation",
+   "level": "B1",
+   "kind": "reading",
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Une réclamation",
+     "text": "Madame, Monsieur, le 3 mars, j'ai commandé un ordinateur sur votre site et j'ai payé 600 euros par carte. Le colis est arrivé dix jours plus tard. La boîte était abîmée et l'écran ne s'allume pas. J'ai appelé votre service après-vente deux fois, mais personne ne m'a répondu. Je ne pense pas que ce soit normal. J'ai fait des économies pendant un an pour cet ordinateur et je n'ai pas les moyens d'en acheter un autre. Je voudrais que vous échangiez l'appareil ou que vous me remboursiez avant le 30 mars. Vous trouverez la facture en pièce jointe. Cordialement, Nicolas Roux.",
+     "tr": "Señora, señor: el 3 de marzo pedí un computador en su sitio y pagué 600 euros con tarjeta. El paquete llegó diez días después. La caja estaba dañada y la pantalla no enciende. Llamé dos veces a su servicio posventa, pero nadie me respondió. No creo que esto sea normal. Ahorré durante un año para este computador y no me alcanza para comprar otro. Quisiera que cambien el aparato o que me reembolsen antes del 30 de marzo. Encontrarán la factura adjunta. Cordialmente, Nicolas Roux.",
+     "question": "Quel est le problème ?",
+     "options": [
+      "L'ordinateur ne marche pas.",
+      "Le colis n'est jamais arrivé.",
+      "Il a payé deux fois."
+     ],
+     "answer": 0,
+     "part": [
+      1,
+      3
+     ],
+     "seconds": 105
+    },
+    {
+     "type": "reading",
+     "title": "Une réclamation",
+     "text": "Madame, Monsieur, le 3 mars, j'ai commandé un ordinateur sur votre site et j'ai payé 600 euros par carte. Le colis est arrivé dix jours plus tard. La boîte était abîmée et l'écran ne s'allume pas. J'ai appelé votre service après-vente deux fois, mais personne ne m'a répondu. Je ne pense pas que ce soit normal. J'ai fait des économies pendant un an pour cet ordinateur et je n'ai pas les moyens d'en acheter un autre. Je voudrais que vous échangiez l'appareil ou que vous me remboursiez avant le 30 mars. Vous trouverez la facture en pièce jointe. Cordialement, Nicolas Roux.",
+     "tr": "Señora, señor: el 3 de marzo pedí un computador en su sitio y pagué 600 euros con tarjeta. El paquete llegó diez días después. La caja estaba dañada y la pantalla no enciende. Llamé dos veces a su servicio posventa, pero nadie me respondió. No creo que esto sea normal. Ahorré durante un año para este computador y no me alcanza para comprar otro. Quisiera que cambien el aparato o que me reembolsen antes del 30 de marzo. Encontrarán la factura adjunta. Cordialmente, Nicolas Roux.",
+     "question": "Combien de fois a-t-il appelé ?",
+     "options": [
+      "deux fois",
+      "une fois",
+      "dix fois"
+     ],
+     "answer": 0,
+     "part": [
+      2,
+      3
+     ],
+     "seconds": 30
+    },
+    {
+     "type": "reading",
+     "title": "Une réclamation",
+     "text": "Madame, Monsieur, le 3 mars, j'ai commandé un ordinateur sur votre site et j'ai payé 600 euros par carte. Le colis est arrivé dix jours plus tard. La boîte était abîmée et l'écran ne s'allume pas. J'ai appelé votre service après-vente deux fois, mais personne ne m'a répondu. Je ne pense pas que ce soit normal. J'ai fait des économies pendant un an pour cet ordinateur et je n'ai pas les moyens d'en acheter un autre. Je voudrais que vous échangiez l'appareil ou que vous me remboursiez avant le 30 mars. Vous trouverez la facture en pièce jointe. Cordialement, Nicolas Roux.",
+     "tr": "Señora, señor: el 3 de marzo pedí un computador en su sitio y pagué 600 euros con tarjeta. El paquete llegó diez días después. La caja estaba dañada y la pantalla no enciende. Llamé dos veces a su servicio posventa, pero nadie me respondió. No creo que esto sea normal. Ahorré durante un año para este computador y no me alcanza para comprar otro. Quisiera que cambien el aparato o que me reembolsen antes del 30 de marzo. Encontrarán la factura adjunta. Cordialmente, Nicolas Roux.",
+     "question": "Qu'est-ce qu'il demande ?",
+     "options": [
+      "un échange ou un remboursement",
+      "une réduction sur le prix",
+      "un nouveau chargeur"
+     ],
+     "answer": 0,
+     "part": [
+      3,
+      3
+     ],
+     "seconds": 30
+    },
+    {
+     "type": "compose",
+     "prompt": "Escribe una reclamación a una tienda: di qué compraste, qué problema hay y qué quieres que hagan.",
+     "must": [
+      "facture",
+      "remboursement",
+      "défectueux"
+     ],
+     "mustForms": [
+      [
+       "facture",
+       "factures"
+      ],
+      [
+       "remboursement",
+       "remboursements"
+      ],
+      [
+       "défectueuse",
+       "défectueusement",
+       "défectueuses",
+       "défectueux"
+      ]
+     ],
+     "minWords": 60,
+     "model": "Madame, Monsieur, la semaine dernière, j'ai acheté des écouteurs dans votre magasin. Malheureusement, ils sont défectueux : je n'entends rien du côté gauche. Je suis retourné au magasin, mais le vendeur a refusé de les échanger. Je voudrais un remboursement complet avant la fin du mois, s'il vous plaît. Vous trouverez la facture en pièce jointe. Cordialement, Camilo.",
+     "modelTr": "Señora, señor: la semana pasada compré unos audífonos en su tienda. Lamentablemente están defectuosos: no oigo nada por el lado izquierdo. Volví a la tienda, pero el vendedor se negó a cambiarlos. Quisiera un reembolso completo antes de fin de mes, por favor. Encontrarán la factura adjunta. Cordialmente, Camilo."
+    }
+   ]
+  },
+  {
+   "id": "fr-b1-argent-rep",
+   "unit": "fr-b1-argent",
+   "title": "Repaso: Dinero y consumo",
+   "level": "B1",
+   "kind": "review"
+  }
+ ]
+}

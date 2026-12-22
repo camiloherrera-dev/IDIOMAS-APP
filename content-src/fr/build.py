@@ -151,7 +151,9 @@ for t in terms:
     by_bare[bare(t['term'])].append(t)
 
 for key, same in by_bare.items():
-    if len(same) > 1 and len({t['pos'] for t in same}) < len(same) and any(t['id'].startswith('fr-w-') for t in same):
+    # le poste / la poste, le mémoire / la mémoire: mismo sustantivo con distinto género son dos palabras
+    kinds = {(t['pos'], (t['extra'] or {}).get('gender')) for t in same}
+    if len(same) > 1 and len(kinds) < len(same) and any(t['id'].startswith('fr-w-') for t in same):
         errors.append(f"«{key}» está dos veces en el curso ({', '.join(t['id'] for t in same)}): deja una y usa «+ id» en la otra lección")
 lessons_flat = [(u, l) for u in units for l in u['lessons']]
 lesson_order = {l['id']: i for i, (u, l) in enumerate(lessons_flat)}
