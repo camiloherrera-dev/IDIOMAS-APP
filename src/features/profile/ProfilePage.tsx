@@ -1,11 +1,11 @@
-import { CaretRight, ChatsCircle, GearSix, Info, type Icon } from '@phosphor-icons/react';
+import { CaretRight, GearSix, Info, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { toast } from 'sonner';
 import { CoverageCard } from '@/components/CoverageCard';
 import { useCoverage } from '@/hooks/useCoverage';
-import { buildTutorContext } from './tutorContext';
+import { TutorCard } from './TutorCard';
+import { useTrial } from '@/hooks/useTrial';
 import { IconButton } from '@/components/ui/IconButton';
 import { cn } from '@/components/ui/cn';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
@@ -44,6 +44,7 @@ export function ProfilePage() {
   const navigate = useNavigate();
   const { lang, profile, content } = useActiveLanguage();
   const rank = useRank(lang, content);
+  const trial = useTrial();
   const coverage = useCoverage(lang, content);
   const data = useLiveQuery(async () => {
     if (!lang) return undefined;
@@ -97,30 +98,11 @@ export function ProfilePage() {
   const cover = coverage && coverage.length > 0 && <CoverageCard rows={coverage} />;
   const heatmap = <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />;
   const forecastCard = <Forecast buckets={data.fc} />;
+  const tutor = <TutorCard lang={lang} content={content} profile={profile} locked={trial !== false} />;
   const links = (
     <ul className="card mb-2 divide-y divide-line overflow-hidden">
       <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
       <LinkRow to="/creditos" icon={Info} label="Créditos y licencias" />
-      <li>
-        <button
-          type="button"
-          disabled={!content}
-          onClick={() => {
-            if (!content) return;
-            void buildTutorContext(lang, content, profile)
-              .then((text) => navigator.clipboard.writeText(text))
-              .then(() => toast.success('Contexto copiado', { description: 'Pégalo al empezar la sesión con tu tutor.' }))
-              .catch(() => toast.error('No se pudo copiar el contexto.'));
-          }}
-          className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors hover:bg-sunken active:bg-sunken"
-        >
-          <ChatsCircle size={22} weight="fill" className="text-accent" />
-          <span className="flex-1">
-            <span className="block font-semibold">Copiar contexto para el tutor</span>
-            <span className="block text-sm text-ink-3">Nivel, palabras en aprendizaje y puntos débiles, listo para pegar</span>
-          </span>
-        </button>
-      </li>
     </ul>
   );
 
@@ -143,6 +125,7 @@ export function ProfilePage() {
           <div className="flex flex-col gap-5">
             {account}
             {stats}
+            {tutor}
             {forecastCard}
             {cover}
             {links}
@@ -154,6 +137,7 @@ export function ProfilePage() {
           <div className="mt-3">{account}</div>
           {stats}
           {showcase}
+          {tutor}
           {cover}
           {heatmap}
           {forecastCard}
