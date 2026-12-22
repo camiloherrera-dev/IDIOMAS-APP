@@ -37,5 +37,5 @@ order: 327
 天气慢慢热起来了。 | El tiempo se va poniendo caluroso.
 这件事我想起来了。 | Ya me acuerdo de este asunto.
 大家都安静下来了。 | Todos se quedaron en silencio.
-孩子一看到蛋糕就高兴起来了。 | El niño se alegró al ver el pastel.
+孩子一看到蛋糕就高兴起来了。 | El niño se puso contento apenas vio la torta.
 ```

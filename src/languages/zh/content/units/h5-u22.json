@@ -169,9 +169,9 @@
    ]
   },
   {
-   "id": "zh-h5-e5",
+   "id": "zh-h5-e8",
    "unit": "zh-h5-u22",
-   "title": "Escucha: trabajo y negocios",
+   "title": "Escucha: avisos y normas",
    "level": "HSK5",
    "kind": "listening",
    "exercises": [
@@ -179,85 +179,81 @@
      "type": "dialogue",
      "turns": [
       {
-       "s": "M",
-       "text": "听说你们公司最近要引进新技术？"
-      },
-      {
-       "s": "F",
-       "text": "对，产品的销量一直不好，老板想从这个方面改变。"
+       "s": "N",
+       "text": "各位乘客，欢迎乘坐本次列车。列车将在五分钟后到达北京站，请带好您的行李，从右边的门下车。谢谢您的合作。"
       }
      ],
-     "question": "公司为什么要引进新技术？",
+     "question": "乘客应该从哪边下车？",
      "options": [
-      "产品销量不好",
-      "公司的员工太多了",
-      "员工的工资太高了"
+      "右边",
+      "左边",
+      "前边"
      ],
      "answer": 0,
-     "tr": "Dicen que vuestra empresa va a incorporar tecnología nueva. / Sí; las ventas no van bien y el jefe quiere cambiarlo por ahí.",
-     "skill": "you-zhe"
+     "tr": "Estimados pasajeros, bienvenidos. El tren llegará en cinco minutos a la estación de Beijing; lleven su equipaje y bajen por la puerta de la derecha. Gracias por su colaboración.",
+     "skill": "jieci-zicong"
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "N",
-       "text": "一个人想要成功，不但需要能力，还需要机会和运气。可是更重要的是，遇到困难的时候，要有勇气坚持下去。"
+       "text": "请各位同学注意，因为天气原因，明天的运动会改到下个星期六举行。请大家互相转告，不要来错时间。"
       }
      ],
-     "question": "说话人认为更重要的是什么？",
+     "question": "运动会改到什么时候？",
      "options": [
-      "遇到困难时坚持",
-      "要有很好的运气",
-      "要有很多的钱"
+      "下个星期六",
+      "改到明天上午",
+      "推迟到下个月"
      ],
      "answer": 0,
-     "tr": "Para triunfar no solo hace falta capacidad, también oportunidad y suerte. Pero lo más importante es tener el valor de perseverar ante las dificultades.",
-     "skill": "nashang-faner"
+     "tr": "Atención, alumnos: por el tiempo, la competición de mañana pasa al sábado de la semana que viene. Avísense unos a otros para no equivocarse de hora.",
+     "skill": "yidan-jiaru"
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "M",
+       "text": "请问，这个包能退吗？"
+      },
+      {
+       "s": "F",
+       "text": "可以，不过要在七天以内，而且包装不能被破坏。"
+      }
+     ],
+     "question": "退包有什么要求？",
+     "options": [
+      "七天以内，包装完整",
+      "必须带着发票和银行卡",
+      "任何情况都不能退"
+     ],
+     "answer": 0,
+     "tr": "Perdone, ¿puedo devolver este bolso? / Sí, pero dentro de siete días y sin dañar el embalaje.",
+     "skill": "you-zhe"
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "F",
-       "text": "你为什么辞职了？"
+       "text": "你的名字我怎么没在名单上看到？"
       },
       {
        "s": "M",
-       "text": "不是工资低，而是工作压力太大，我常常失眠。"
+       "text": "不好意思，我还没有注册。注册以后才能参加。"
       }
      ],
-     "question": "男的为什么辞职？",
+     "question": "男的现在不能做什么？",
      "options": [
-      "压力太大",
-      "工资太低",
-      "找到更好的工作"
+      "参加活动",
+      "重新注册账号",
+      "提前交钱报名"
      ],
      "answer": 0,
-     "tr": "¿Por qué renunciaste? / No es que el sueldo fuera bajo, es que la presión era demasiada y a menudo no dormía.",
-     "skill": "nashang-faner"
-    },
-    {
-     "type": "dialogue",
-     "turns": [
-      {
-       "s": "F",
-       "text": "请问，我可以应聘这份工作吗？"
-      },
-      {
-       "s": "M",
-       "text": "当然可以，您先填一下这张表，再把简历放在这里。"
-      }
-     ],
-     "question": "女的接下来要做什么？",
-     "options": [
-      "填表",
-      "参加面试",
-      "签合同"
-     ],
-     "answer": 0,
-     "tr": "Perdone, ¿puedo presentarme a este puesto? / Claro; rellene primero este formulario y deje aquí su currículum.",
-     "skill": "biji-juran"
+     "tr": "No veo tu nombre en la lista. / Perdón, aún no me he registrado; solo después podré participar.",
+     "skill": "buzhi-de"
     }
    ]
   },

@@ -38,7 +38,7 @@ La negación va en el adjetivo: 说得**不**好. Pregunta: 他说得**怎么样
 我跑得不快。 | Wǒ pǎo dé bú kuài. | No corro rápido.
 她唱歌唱得很好听。 | Tā chàng gē chàng dé hěn hǎotīng. | Canta muy bonito.
 这是我的笔。 | Zhè shì wǒ de bǐ. | Este es mi lápiz.
-他高兴地笑了。 | Tā gāoxìng dì xiào le. | Se rió con alegría.
+他高兴地笑了。 | Tā gāoxìng dì xiào le. | Se rio con alegría.
 你昨天睡得怎么样？ | Nǐ zuótiān shuì dé zěnmeyàng? | ¿Qué tal dormiste ayer?
 他唱歌唱得很好。 | Tā chàng gē chàng dé hěn hǎo. | Canta muy bien.
 你说得太快了。 | Nǐ shuō dé tài kuài le. | Hablas demasiado rápido.

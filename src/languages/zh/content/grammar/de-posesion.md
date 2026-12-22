@@ -31,8 +31,8 @@ Si ya se sabe de qué se habla, el sustantivo se cae: 这是**我的** (esto es 
 这个杯子是我的。 | Zhège bēizi shì wǒ de. | Este vaso es mío.
 他是我哥哥的朋友。 | Tā shì wǒ gēge de péngyou. | Él es amigo de mi hermano mayor.
 我喜欢大的。 | Wǒ xǐhuan dà de. | Me gusta el grande.
-这是我的手机。 | Zhè shì wǒ de shǒujī. | Este es mi móvil.
-他的妈妈是医生。 | Tā de māma shì yīshēng. | Su madre es médica.
+这是我的手机。 | Zhè shì wǒ de shǒujī. | Este es mi celular.
+他的妈妈是医生。 | Tā de māma shì yīshēng. | Su mamá es médica.
 这是谁的书？ | Zhè shì shéi de shū? | ¿De quién es este libro?
 我的朋友很多。 | Wǒ de péngyou hěn duō. | Tengo muchos amigos.
 ```

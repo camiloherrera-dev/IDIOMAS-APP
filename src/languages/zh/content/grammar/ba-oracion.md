@@ -38,9 +38,9 @@ Busca 把: lo que va justo detrás es el objeto; el verbo y su «cola» van al f
 我把房间打扫干净了。 | Dejé el cuarto limpio.
 请把护照给我看一下。 | Por favor muéstreme el pasaporte.
 我还没把这本书看完。 | Todavía no he terminado de leer este libro.
-请你把书放在桌子上。 | Pon el libro sobre la mesa, por favor.
-我把手机忘在家里了。 | Me dejé el móvil en casa.
+请你把这些盘子洗干净。 | Por favor lava bien estos platos.
+我把手机忘在家里了。 | Se me quedó el celular en la casa.
 他把那杯水喝完了。 | Se bebió todo el vaso de agua.
-你把作业给老师了吗？ | ¿Le has dado la tarea al profesor?
-妈妈把房间打扫得很干净。 | Mi madre dejó la habitación muy limpia.
+你把作业给老师了吗？ | ¿Ya le diste la tarea al profesor?
+妈妈把房间打扫得很干净。 | Mi mamá dejó el cuarto muy limpio.
 ```

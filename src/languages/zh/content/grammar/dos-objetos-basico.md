@@ -30,7 +30,7 @@ Antes de otro verbo, 给 introduce a la persona: 我**给**妈妈打电话。 (l
 老师问我叫什么名字。 | Lǎoshī wèn wǒ jiào shénme míngzi. | El profesor me preguntó cómo me llamo.
 他给我一本书。 | Tā gěi wǒ yì běn shū. | Me dio un libro.
 我问老师一个问题。 | Wǒ wèn lǎoshī yí gè wèntí. | Le hago una pregunta al profesor.
-爸爸给我五十块钱。 | Bàba gěi wǒ wǔ shí kuài qián. | Mi padre me da cincuenta yuanes.
+爸爸给我五十块钱。 | Bàba gěi wǒ wǔ shí kuài qián. | Mi papá me da cincuenta yuanes.
 同学们叫他小明。 | Tóngxué men jiào tā xiǎomíng. | Los compañeros lo llaman Xiao Ming.
-我给妈妈打电话。 | Wǒ gěi māma dǎdiànhuà. | Llamo por teléfono a mi madre.
+我给妈妈打电话。 | Wǒ gěi māma dǎdiànhuà. | Llamo por teléfono a mi mamá.
 ```

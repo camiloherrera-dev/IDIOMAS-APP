@@ -38,7 +38,7 @@ Con 吗 (你忙吗？) o con 怎么样 (天气怎么样？).
 我的学校不大。 | Wǒ de xuéxiào bú dà. | Mi escuela no es grande.
 今天很热。 | Jīntiān hěn rè. | Hoy hace mucho calor.
 这个太贵了。 | Zhège tài guì le. | Esto es demasiado caro.
-他非常高兴。 | Tā fēicháng gāoxìng. | Está muy contento.
-她真漂亮！ | Tā zhēn piàoliang! | ¡Qué guapa es!
+他非常高兴。 | Tā fēicháng gāoxìng. | Está contentísimo.
+她真漂亮！ | Tā zhēn piàoliang! | ¡Qué linda es!
 这个苹果很大。 | Zhège píngguǒ hěn dà. | Esta manzana es muy grande.
 ```

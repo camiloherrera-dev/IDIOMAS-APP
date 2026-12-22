@@ -35,5 +35,5 @@ Cada sujeto va **antes** de 一 y de 就: 妈妈**一**回来，我们**就**吃
 我一看就懂了。 | Wǒ yí kàn jiù dǒng le. | Con solo mirar lo entendí.
 她一下班就回家。 | Tā yí xiàbān jiù huí jiā. | En cuanto sale del trabajo, vuelve a casa.
 我一喝咖啡就睡不着。 | Wǒ yì hē kāfēi jiù shuì bù zhe. | Si tomo café, no puedo dormir.
-孩子一看见妈妈就笑了。 | Háizi yí kànjiàn māma jiù xiào le. | En cuanto el niño vio a su madre, se rió.
+孩子一看见妈妈就笑了。 | Háizi yí kànjiàn māma jiù xiào le. | En cuanto el niño vio a su mamá, se rio.
 ```

@@ -9,7 +9,7 @@ order: 132
 
 Hace la acción breve y la petición más amable: 请看**一下** (mire un momento), 我问**一下**老师.
 
-Con objeto, 一下 va antes: 我看**一下**你的书. Si el objeto es un pronombre, después: 请你来**一下**.
+Con objeto, 一下 va antes: 我看**一下**你的书. Si el objeto es un pronombre, después: 我问他**一下**.
 
 ## 再 + verbo
 
@@ -27,7 +27,7 @@ De ahí viene **再见**: «volver a verse».
 请再说一下。 | Qǐng zài shuō yíxià. | Por favor dilo otra vez.
 今天太晚了，明天再来吧。 | Jīntiān tài wǎn le, míngtiān zài lái ba. | Hoy ya es muy tarde, vuelve mañana.
 我想再喝一杯茶。 | Wǒ xiǎng zài hē yì bēi chá. | Quiero tomar otra taza de té.
-请写一下你的名字。 | Qǐng xiě yíxià nǐ de míngzi. | Escriba su nombre un momento, por favor.
+请写一下你的名字。 | Qǐng xiě yíxià nǐ de míngzi. | Escriba aquí su nombre, por favor.
 明天我们再见。 | Míngtiān wǒmen zài jiàn. | Hasta mañana (nos vemos de nuevo).
 你再吃一个吧。 | Nǐ zài chī yí gè ba. | Come otro más.
 我想问一下。 | Wǒ xiǎng wèn yíxià. | Quisiera preguntar una cosa.

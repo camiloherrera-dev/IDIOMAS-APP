@@ -127,7 +127,7 @@
     },
     {
      "text": "他 [的] 妈妈 是 医生。",
-     "tr": "Su madre es médica.",
+     "tr": "Su mamá es médica.",
      "reading": "Tā de māma shì yīshēng.",
      "skill": "de-posesion"
     },
@@ -199,7 +199,7 @@
     },
     {
      "text": "他 [非常] 高兴。",
-     "tr": "Está muy contento.",
+     "tr": "Está contentísimo.",
      "reading": "Tā fēicháng gāoxìng.",
      "skill": "adjetivos-hen"
     },
@@ -253,13 +253,13 @@
     },
     {
      "text": "我 [想] 去 中国。",
-     "tr": "Quiero ir a China.",
+     "tr": "Tengo ganas de ir a China.",
      "reading": "Wǒ xiǎng qù Zhōngguó.",
      "skill": "verbos-modales"
     },
     {
      "text": "你 明天 [能] 来 吗？",
-     "tr": "¿Puedes venir mañana?",
+     "tr": "¿Te queda posible venir mañana?",
      "reading": "Nǐ míngtiān néng lái ma?",
      "skill": "verbos-modales"
     },
@@ -271,7 +271,7 @@
     },
     {
      "text": "我 [想] 吃 苹果。",
-     "tr": "Quiero comer una manzana.",
+     "tr": "Tengo ganas de comer manzana.",
      "reading": "Wǒ xiǎng chī píngguǒ.",
      "skill": "verbos-modales"
     },
@@ -295,7 +295,7 @@
     },
     {
      "text": "天 冷 [了]。",
-     "tr": "Ha hecho frío.",
+     "tr": "Ya empezó a hacer frío.",
      "reading": "Tiān lěng le.",
      "skill": "le-basico"
     },
@@ -336,9 +336,9 @@
      "skill": "ne-ba"
     },
     {
-     "text": "你 是 学生 [吗]？",
-     "tr": "¿Eres estudiante?",
-     "reading": "Nǐ shì xuéshēng ma?",
+     "text": "我 是 哥伦比亚 人， 你 [呢]？",
+     "tr": "Soy colombiano, ¿y tú?",
+     "reading": "Wǒ shì Gēlúnbǐyà rén, nǐ ne?",
      "skill": "ne-ba"
     },
     {
@@ -414,9 +414,9 @@
      "skill": "verbos-serie"
     },
     {
-     "text": "我 [来] 你 家 看 你。",
-     "tr": "Vengo a tu casa a verte.",
-     "reading": "Wǒ lái nǐ jiā kàn nǐ.",
+     "text": "他 [来] 我 家 看 我。",
+     "tr": "Viene a mi casa a verme.",
+     "reading": "Tā lái wǒ jiā kàn wǒ.",
      "skill": "verbos-serie"
     },
     {
@@ -439,7 +439,7 @@
     },
     {
      "text": "他们 [上课] 了。",
-     "tr": "Ya han empezado la clase.",
+     "tr": "Ya empezaron la clase.",
      "reading": "Tāmen shàngkè le.",
      "skill": "verbos-separables"
     },
@@ -451,19 +451,19 @@
     },
     {
      "text": "妈妈 [正在] 做饭。",
-     "tr": "Mamá está cocinando.",
+     "tr": "Mamá está cocinando en este momento.",
      "reading": "Māma zhèngzài zuòfàn.",
      "skill": "zhengzai-accion"
     },
     {
      "text": "老师 [正在] 上课。",
-     "tr": "El profesor está dando clase.",
+     "tr": "El profesor está dando clase en este momento.",
      "reading": "Lǎoshī zhèngzài shàngkè.",
      "skill": "zhengzai-accion"
     },
     {
      "text": "妈妈 [在] 做饭。",
-     "tr": "Mi madre está cocinando.",
+     "tr": "Mi mamá está cocinando.",
      "reading": "Māma zài zuòfàn.",
      "skill": "zhengzai-accion"
     },
@@ -487,7 +487,7 @@
     },
     {
      "text": "爸爸 [给] 我 五 十 块 钱。",
-     "tr": "Mi padre me da cincuenta yuanes.",
+     "tr": "Mi papá me da cincuenta yuanes.",
      "reading": "Bàba gěi wǒ wǔ shí kuài qián.",
      "skill": "dos-objetos-basico"
     },
@@ -525,10 +525,10 @@
     "叫",
     "吗",
     "呢",
-    "吧",
     "的",
     "了",
     "不",
+    "很",
     "一",
     "二",
     "两",
@@ -544,7 +544,6 @@
     "口",
     "块",
     "些",
-    "很",
     "没",
     "也",
     "去",
@@ -578,7 +577,7 @@
     "星期",
     "年",
     "小时",
-    "啊",
+    "吧",
     "下",
     "外",
     "前",
@@ -587,6 +586,7 @@
     "坐",
     "回",
     "开车",
+    "看",
     "上班",
     "下班",
     "上课",
@@ -700,13 +700,13 @@
      "skill": "zhe-zhengzai"
     },
     {
-     "text": "妈妈 [在] 做饭 [呢]。",
-     "tr": "Mi madre está cocinando.",
-     "reading": "Māma zài zuòfàn ne.",
+     "text": "妈妈 [正在] 做饭 [呢]。",
+     "tr": "Mi mamá está cocinando.",
+     "reading": "Māma zhèngzài zuòfàn ne.",
      "skill": "zhe-zhengzai"
     },
     {
-     "text": "[快要] 下雨 了。",
+     "text": "快要 下雨 [了]。",
      "tr": "Ya casi va a llover.",
      "reading": "Kuàiyào xiàyǔ le.",
      "skill": "yao-le"
@@ -718,13 +718,13 @@
      "skill": "yao-le"
     },
     {
-     "text": "飞机 [快要] 到 了。",
+     "text": "飞机 快要 到 [了]。",
      "tr": "El avión ya casi llega.",
      "reading": "Fēijī kuàiyào dào le.",
      "skill": "yao-le"
     },
     {
-     "text": "电影 [快要] 开始 了。",
+     "text": "电影 快要 开始 [了]。",
      "tr": "La película está a punto de empezar.",
      "reading": "Diànyǐng kuàiyào kāishǐ le.",
      "skill": "yao-le"
@@ -790,9 +790,9 @@
      "skill": "haishi-pregunta"
     },
     {
-     "text": "他 [还] 没 来。",
-     "tr": "Todavía no ha llegado.",
-     "reading": "Tā hái méi lái.",
+     "text": "太 晚 了， 我们 [还是] 明天 去 吧。",
+     "tr": "Ya es muy tarde, mejor vamos mañana.",
+     "reading": "Tài wǎn le, wǒmen háishi míngtiān qù ba.",
      "skill": "haishi-pregunta"
     },
     {
@@ -839,13 +839,13 @@
     },
     {
      "text": "我 想 [回去] 休息。",
-     "tr": "Quiero volver a descansar.",
+     "tr": "Quiero irme a descansar.",
      "reading": "Wǒ xiǎng huíqù xiūxi.",
      "skill": "direccion-simple"
     },
     {
      "text": "他们 [出去] 了。",
-     "tr": "Han salido.",
+     "tr": "Salieron.",
      "reading": "Tāmen chūqù le.",
      "skill": "direccion-simple"
     },
@@ -886,15 +886,15 @@
      "skill": "zui-zenme"
     },
     {
-     "text": "你 怎么 来 得 [那么] 早？",
+     "text": "你 怎么 来 得 [这么] 早？",
      "tr": "¿Cómo es que llegaste tan temprano?",
-     "reading": "Nǐ zěnme lái de nàme zǎo?",
+     "reading": "Nǐ zěnme lái de zhème zǎo?",
      "skill": "zui-zenme"
     },
     {
-     "text": "他 [那么] 忙， [可能] 没 时间。",
+     "text": "他 [这么] 忙， [可能] 没 时间。",
      "tr": "Está tan ocupado que quizá no tenga tiempo.",
-     "reading": "Tā nàme máng, kěnéng méi shíjiān.",
+     "reading": "Tā zhème máng, kěnéng méi shíjiān.",
      "skill": "zui-zenme"
     },
     {
@@ -917,7 +917,7 @@
     },
     {
      "text": "你 写 [错] 了。",
-     "tr": "Has escrito mal.",
+     "tr": "Lo escribiste mal.",
      "reading": "Nǐ xiě cuò le.",
      "skill": "resultado-basico"
     },
@@ -953,7 +953,7 @@
     },
     {
      "text": "这 是 我 [的] 书包。",
-     "tr": "Esta es mi maleta.",
+     "tr": "Esta es mi mochila.",
      "reading": "Zhè shì wǒ de shūbāo.",
      "skill": "de-tres"
     },
@@ -1154,10 +1154,7 @@
     "没",
     "不",
     "正在",
-    "在",
     "呢",
-    "要",
-    "快要",
     "就",
     "已经",
     "还",
@@ -1166,6 +1163,7 @@
     "从",
     "到",
     "往",
+    "在",
     "因为",
     "所以",
     "虽然",
@@ -1178,9 +1176,8 @@
     "让",
     "别",
     "请",
-    "不要",
     "给",
-    "叫",
+    "对",
     "进来",
     "进去",
     "出来",
@@ -1191,12 +1188,11 @@
     "下去",
     "过来",
     "一起",
-    "对",
     "告诉",
     "这么",
-    "那么",
     "可能",
     "怎么",
+    "太",
     "完",
     "懂",
     "好",
@@ -1218,7 +1214,11 @@
     "两",
     "些",
     "点",
-    "送"
+    "送",
+    "教",
+    "问",
+    "说",
+    "起来"
    ],
    "sampleBySkill": true,
    "optional": true,

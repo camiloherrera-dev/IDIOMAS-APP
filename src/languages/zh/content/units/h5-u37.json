@@ -117,9 +117,9 @@
    ]
   },
   {
-   "id": "zh-h5-e8",
+   "id": "zh-h5-e13",
    "unit": "zh-h5-u37",
-   "title": "Escucha: avisos y normas",
+   "title": "Escucha larga: entrevista de trabajo",
    "level": "HSK5",
    "kind": "listening",
    "exercises": [
@@ -127,81 +127,125 @@
      "type": "dialogue",
      "turns": [
       {
-       "s": "N",
-       "text": "各位乘客，欢迎乘坐本次列车。列车将在五分钟后到达北京站，请带好您的行李，从右边的门下车。谢谢您的合作。"
-      }
-     ],
-     "question": "乘客应该从哪边下车？",
-     "options": [
-      "右边",
-      "左边",
-      "前边"
-     ],
-     "answer": 0,
-     "tr": "Estimados pasajeros, bienvenidos. El tren llegará en cinco minutos a la estación de Beijing; lleven su equipaje y bajen por la puerta de la derecha. Gracias por su colaboración.",
-     "skill": "jieci-zicong"
-    },
-    {
-     "type": "dialogue",
-     "turns": [
+       "s": "F",
+       "text": "请坐。先请你简单介绍一下自己吧。"
+      },
       {
-       "s": "N",
-       "text": "请各位同学注意，因为天气原因，明天的运动会改到下个星期六举行。请大家互相转告，不要来错时间。"
+       "s": "M",
+       "text": "好的。我大学学的是经济，毕业以后在一家公司工作了三年，主要负责联系客户和安排运输。"
+      },
+      {
+       "s": "F",
+       "text": "听起来经验不少。那你为什么想离开原来的公司呢？"
+      },
+      {
+       "s": "M",
+       "text": "其实，原来的公司待遇并不差，同事也很友好。但是我在那儿做了三年同样的工作，已经学不到新东西了，所以想换一个能锻炼自己的环境。"
+      },
+      {
+       "s": "F",
+       "text": "我们这个工作经常要出差，有时候一个月要在外面待两个星期。你觉得这样的工作你能适应吗？"
+      },
+      {
+       "s": "M",
+       "text": "没问题。我一直喜欢到不同的地方去，何况我还没有结婚，时间比较自由。"
+      },
+      {
+       "s": "F",
+       "text": "那你觉得自己最大的缺点是什么？"
+      },
+      {
+       "s": "M",
+       "text": "我做事有点儿太认真，有时候为了一个小问题，会花很多时间。不过我正在学着先完成，再慢慢改进。"
       }
      ],
-     "question": "运动会改到什么时候？",
+     "question": "男的为什么想换工作？",
      "options": [
-      "下个星期六",
-      "改到明天上午",
-      "推迟到下个月"
+      "想在新的环境里学到新东西",
+      "原来的公司工资太低了",
+      "和原来的同事关系不好"
      ],
      "answer": 0,
-     "tr": "Atención, alumnos: por el tiempo, la competición de mañana pasa al sábado de la semana que viene. Avísense unos a otros para no equivocarse de hora.",
-     "skill": "yidan-jiaru"
+     "tr": "F: Siéntese, por favor. Primero preséntese brevemente. / M: Claro. Estudié economía en la universidad y, al graduarme, trabajé tres años en una empresa, encargándome de contactar a los clientes y organizar el transporte. / F: Suena a bastante experiencia. ¿Y por qué quiere dejar su empresa anterior? / M: En realidad, el sueldo en la empresa anterior no era malo y los compañeros eran amables. Pero llevo tres años haciendo el mismo trabajo y ya no aprendo nada nuevo, así que quiero cambiar a un ambiente que me exija más. / F: Este puesto implica viajar con frecuencia, a veces dos semanas al mes fuera. ¿Cree que se adaptaría? / M: Sin problema. Siempre me ha gustado ir a distintos lugares y, además, todavía no me he casado, así que tengo más libertad de tiempo. / F: ¿Y cuál cree que es su mayor defecto? / M: Soy un poco demasiado cuidadoso; a veces, por un problema pequeño, gasto mucho tiempo. Pero estoy aprendiendo a terminar primero y mejorar después."
     },
     {
      "type": "dialogue",
      "turns": [
       {
        "s": "M",
-       "text": "请问，这个包能退吗？"
+       "text": "经理，面试到这里，我还想问一下工资的事。"
       },
       {
        "s": "F",
-       "text": "可以，不过要在七天以内，而且包装不能被破坏。"
+       "text": "当然可以。试用期三个月，每个月六千，转正以后涨到八千。"
+      },
+      {
+       "s": "M",
+       "text": "我原来的公司给我一万，所以八千比我想的低一些。"
+      },
+      {
+       "s": "F",
+       "text": "我理解。不过我们公司有很多培训机会，每年还有十五天的假期，工资照发。"
+      },
+      {
+       "s": "M",
+       "text": "这些确实很有吸引力。那加班费是怎么算的呢？"
+      },
+      {
+       "s": "F",
+       "text": "我们不鼓励加班，如果一定要加班，会按小时算钱，或者用休息时间来换。"
+      },
+      {
+       "s": "M",
+       "text": "听起来比较合理。我回去再认真考虑一下，两天以内给您回电话，可以吗？"
+      },
+      {
+       "s": "F",
+       "text": "当然。我们也还要再面试几个人，所以尽快告诉我们就好。"
       }
      ],
-     "question": "退包有什么要求？",
+     "question": "从对话可以知道，男的对这份工作的态度是什么？",
      "options": [
-      "七天以内，包装完整",
-      "必须带着发票和银行卡",
-      "任何情况都不能退"
+      "觉得工资太低，已经拒绝了",
+      "有兴趣，但需要再想一想",
+      "想马上上班，不再考虑了"
      ],
-     "answer": 0,
-     "tr": "Perdone, ¿puedo devolver este bolso? / Sí, pero dentro de siete días y sin dañar el embalaje.",
-     "skill": "you-zhe"
+     "answer": 1,
+     "tr": "M: Gerente, ya que llegamos aquí en la entrevista, quisiera preguntar por el sueldo. / F: Claro. Periodo de prueba de tres meses con seis mil al mes y, al quedar fijo, sube a ocho mil. / M: En mi empresa anterior me pagaban diez mil, así que ocho mil es algo menos de lo que esperaba. / F: Lo entiendo. Pero nuestra empresa ofrece muchas capacitaciones y cada año quince días de vacaciones pagadas. / M: Eso sí es muy atractivo. ¿Y cómo se cuentan las horas extra? / F: No fomentamos las horas extra; si son inevitables, se pagan por hora o se cambian por descanso. / M: Me parece razonable. Voy a pensarlo con calma y le devuelvo la llamada en dos días, ¿le parece? / F: Por supuesto. Todavía entrevistaremos a otras personas, así que avísenos cuanto antes."
     },
     {
      "type": "dialogue",
      "turns": [
       {
-       "s": "F",
-       "text": "你的名字我怎么没在名单上看到？"
-      },
-      {
-       "s": "M",
-       "text": "不好意思，我还没有注册。注册以后才能参加。"
+       "s": "N",
+       "text": "小王昨天去一家公司面试。尽管他事先准备了很久，可是面试的时候还是非常紧张，回答问题时声音很小，以至于经理需要请他重复好几次。面试结束后，他觉得自己表现得很差，一点儿希望也没有。没想到今天上午公司居然打来电话，说请他下个星期一去上班。经理说，虽然他有点儿紧张，但是回答得很诚实，而且对工作很有兴趣，这一点比什么都重要。小王听了以后，高兴得一晚上都没睡好。"
       }
      ],
-     "question": "男的现在不能做什么？",
+     "question": "经理为什么决定要小王？",
      "options": [
-      "参加活动",
-      "重新注册账号",
-      "提前交钱报名"
+      "他回答问题的声音很大",
+      "他很诚实，对工作有兴趣",
+      "他以前在这家公司工作过"
      ],
-     "answer": 0,
-     "tr": "No veo tu nombre en la lista. / Perdón, aún no me he registrado; solo después podré participar.",
-     "skill": "buzhi-de"
+     "answer": 1,
+     "tr": "Ayer Xiao Wang fue a una entrevista en una empresa. Aunque se había preparado mucho de antemano, en la entrevista estaba muy nervioso y hablaba tan bajito que el gerente tuvo que pedirle que repitiera varias veces. Al terminar, sintió que le había ido muy mal y que no había ninguna esperanza. Pero esta mañana, increíblemente, la empresa llamó para decirle que empezara a trabajar el próximo lunes. El gerente dijo que, aunque estaba un poco nervioso, respondió con honestidad y mostró interés por el trabajo, y eso importa más que cualquier otra cosa. Al oírlo, Xiao Wang quedó tan feliz que no pudo dormir bien en toda la noche."
+    },
+    {
+     "type": "dialogue",
+     "turns": [
+      {
+       "s": "N",
+       "text": "找工作的时候，很多人只看工资高不高，其实这并不是最重要的。与其选一份钱多却不喜欢的工作，不如选一份能让自己不断进步的工作。因为工资可以慢慢提高，但是浪费掉的时间却不会回来。何况，如果你对工作感兴趣，就不会觉得累，做得也会更好。由此可见，选择工作时应该先考虑自己的兴趣和发展。"
+      }
+     ],
+     "question": "说话人建议怎样选择工作？",
+     "options": [
+      "先选工资最高的工作",
+      "选离家最近的工作",
+      "先考虑兴趣和发展机会"
+     ],
+     "answer": 2,
+     "tr": "Al buscar trabajo, mucha gente solo mira si el sueldo es alto, pero eso en realidad no es lo más importante. Más que elegir un trabajo bien pagado que no te gusta, es mejor elegir uno que te permita progresar continuamente, porque el sueldo puede subir poco a poco, pero el tiempo desperdiciado no vuelve. Además, si el trabajo te interesa, no te cansarás y lo harás mejor. Por eso se ve que, al elegir trabajo, primero hay que pensar en los intereses y en el desarrollo personal."
     }
    ]
   },

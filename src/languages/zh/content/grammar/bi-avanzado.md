@@ -33,6 +33,6 @@ Con 比 no caben 很 / 非常 / 太. La diferencia se dice **después** del adje
 这本书没有那本那么有意思。 | Este libro no es tan interesante como aquel.
 他比较喜欢吃面条。 | Le gustan bastante los fideos.
 今天比昨天更热。 | Hoy hace aún más calor que ayer.
-我的房间跟你的一样大。 | Mi habitación es igual de grande que la tuya.
+我的房间跟你的一样大。 | Mi cuarto es igual de grande que la tuya.
 这是我去过的城市里最干净的一个。 | Es la ciudad más limpia de las que he visitado.
 ```

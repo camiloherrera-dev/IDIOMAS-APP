@@ -27,7 +27,7 @@ order: 322
 
 ```ejemplos
 你应该多休息。 | Deberías descansar más.
-时间不早了，我得#3走了。 | Ya es tarde, tengo que irme.
+时间不早了，我得走了。 | Ya es tarde, tengo que irme.
 明天必须完成作业。 | Mañana hay que terminar la tarea sin falta.
 我需要你的帮助。 | Necesito tu ayuda.
 你不用担心，我没事。 | No tienes que preocuparte, estoy bien.
@@ -37,5 +37,5 @@ order: 322
 这个问题我们得想一想。 | Este problema tenemos que pensarlo.
 你病了，不用来上班了。 | Estás enfermo, no hace falta que vengas a trabajar.
 学汉语需要很多时间。 | Aprender chino necesita mucho tiempo.
-你愿意和我们一起去吗？ | ¿Te apetece ir con nosotros?
+你愿意和我们一起去吗？ | ¿Quieres ir con nosotros?
 ```

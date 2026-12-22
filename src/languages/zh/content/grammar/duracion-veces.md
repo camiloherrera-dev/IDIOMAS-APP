@@ -41,8 +41,8 @@ La duración va **antes** si la acción no ocurre: 我**三天没**睡好觉了.
 我在北京住了三年。 | Wǒ zài Běijīng zhù le sān nián. | Viví tres años en Beijing.
 他每天睡八个小时。 | Tā měi tiān shuì bā gè xiǎoshí. | Duerme ocho horas diarias.
 我已经一个月没看电影了。 | Wǒ yǐjīng yí gè yuè méi kàn diànyǐng le. | Ya llevo un mes sin ver películas.
-我学汉语学了三年。 | Wǒ xué Hànyǔ xué le sān nián. | Llevo tres años estudiando chino.
-我去过两次北京。 | Wǒ qù guò liǎng cì Běijīng. | He estado dos veces en Pekín.
+我学汉语学了三年。 | Wǒ xué Hànyǔ xué le sān nián. | Estudié chino tres años.
+我去过两次北京。 | Wǒ qù guò liǎng cì Běijīng. | He estado dos veces en Beijing.
 我等了他二十分钟。 | Wǒ děng le tā èr shí fēnzhōng. | Lo esperé veinte minutos.
 她来过这儿三次。 | Tā lái guò zhèr sān cì. | Ha venido aquí tres veces.
 我每天学习两个小时。 | Wǒ měi tiān xuéxí liǎng gè xiǎoshí. | Estudio dos horas al día.

@@ -1,5 +1,5 @@
 ---
-title: Preposiciones: 对, 关于, 为了, 向, 除了
+title: Preposiciones: 对, 关于, 为了, 为, 向, 根据, 除了
 summary: «Hacia», «sobre», «para»…
 level: HSK3
 order: 321
@@ -14,6 +14,7 @@ order: 321
 | **为** | por, para (alguien) | 我**为**你高兴 |
 | **向** | hacia; a (alguien) | **向**左走 · **向**他学习 |
 | **根据** | según | **根据**天气预报，明天有雨 |
+| **除了** | excepto; además de | **除了**周末，我每天都上班 |
 
 ## 对…感兴趣
 

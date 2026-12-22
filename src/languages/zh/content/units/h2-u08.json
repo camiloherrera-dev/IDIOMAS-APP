@@ -85,7 +85,7 @@
     },
     {
      "text": "我 的 [书包] 里 有 三 本 书。",
-     "tr": "En mi maleta hay tres libros.",
+     "tr": "En mi mochila hay tres libros.",
      "reading": "Wǒ de shūbāo lǐ yǒu sān běn shū."
     },
     {
@@ -136,13 +136,13 @@
     },
     {
      "text": "我 [跟] 妈妈 去 商店。",
-     "tr": "Voy a la tienda con mi madre.",
+     "tr": "Voy a la tienda con mi mamá.",
      "reading": "Wǒ gēn māma qù shāngdiàn."
     },
     {
-     "text": "我 [和] 朋友 [一起] 吃 饭。",
+     "text": "我 [跟] 朋友 [一起] 吃 饭。",
      "tr": "Como con mis amigos.",
-     "reading": "Wǒ hé péngyou yìqǐ chī fàn."
+     "reading": "Wǒ gēn péngyou yìqǐ chī fàn."
     },
     {
      "text": "他 [给] 我 打电话 了。",
@@ -150,9 +150,9 @@
      "reading": "Tā gěi wǒ dǎdiànhuà le."
     },
     {
-     "text": "你 [对] 我 真 好。",
-     "tr": "Eres muy bueno conmigo.",
-     "reading": "Nǐ duì wǒ zhēn hǎo."
+     "text": "我 [给] 朋友 买 了 一 本 书。",
+     "tr": "Le compré un libro a un amigo.",
+     "reading": "Wǒ gěi péngyou mǎi le yì běn shū."
     },
     {
      "text": "我 想 [跟] 你 [一起] 去。",
@@ -162,12 +162,12 @@
    ],
    "choices": [
     "跟",
-    "和",
     "给",
     "一起",
     "对",
     "在",
-    "告诉"
+    "告诉",
+    "从"
    ]
   },
   {
@@ -222,8 +222,8 @@
       "准备"
      ],
      "minChars": 25,
-     "model": "考试前我每天学习两个小时。我看书，也做题。我准备得很好，所以不累。",
-     "modelTr": "Antes de un examen estudio dos horas diarias. Leo y también hago ejercicios. Me preparo bien, así que no me canso."
+     "model": "考试前我每天学习两个小时。我看书，也做题。我准备得很好，所以考得不错。",
+     "modelTr": "Antes de un examen estudio dos horas diarias. Leo y también hago ejercicios. Me preparo bien, así que me va bien."
     }
    ]
   },

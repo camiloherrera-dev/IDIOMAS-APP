@@ -28,7 +28,7 @@ En el examen aparecen en las preguntas de completar y de ordenar la frase.
 ```ejemplos
 他跑得很快。 | Tā pǎo dé hěn kuài. | Corre muy rápido.
 她高兴地笑了。 | Tā gāoxìng dì xiào le. | Se rio contenta.
-这是我的书包。 | Zhè shì wǒ de shūbāo. | Esta es mi maleta.
+这是我的书包。 | Zhè shì wǒ de shūbāo. | Esta es mi mochila.
 孩子们快乐地唱歌。 | Háizi men kuàilè dì chàng gē. | Los niños cantan felices.
 你汉语说得真好。 | Nǐ Hànyǔ shuō dé zhēn hǎo. | Hablas chino muy bien.
 他慢慢地走进教室。 | Tā màn màn dì zǒu jìn jiàoshì. | Entró despacio al salón.

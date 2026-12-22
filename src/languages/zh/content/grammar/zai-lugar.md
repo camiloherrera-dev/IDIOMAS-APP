@@ -37,6 +37,6 @@ Para «sobre la mesa», «dentro del vaso»: sustantivo + 上 / 下 / 里 / 前(
 我在学校学习汉语。 | Wǒ zài xuéxiào xuéxí Hànyǔ. | Estudio chino en la escuela.
 他在商店买东西。 | Tā zài shāngdiàn mǎi dōngxi. | Compra cosas en la tienda.
 我的书在桌子上。 | Wǒ de shū zài zhuōzi shàng. | Mi libro está sobre la mesa.
-妈妈在家做饭。 | Māma zài jiā zuòfàn. | Mi madre cocina en casa.
+妈妈在家做饭。 | Māma zài jiā zuòfàn. | Mi mamá cocina en casa.
 你在哪儿工作？ | Nǐ zài nǎr gōngzuò? | ¿Dónde trabajas?
 ```
