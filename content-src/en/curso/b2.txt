@@ -23,11 +23,12 @@ undergraduate = estudiante de pregrado #s
   id: en-b2-0004
   def: a student who is studying for a first degree
   col: an undergraduate student
-postgraduate = estudiante de posgrado #s
+graduate student = estudiante de posgrado #s
   id: en-b2-0005
-  ipa: ˌpoʊstˈɡrædʒuət
+  uk: postgraduate
+  ipa: ˈɡrædʒuət ˈstudənt
   def: a student who has a degree and studies for a higher one
-  col: a postgraduate course
+  col: a graduate student at a big university
   n: En Estados Unidos se dice graduate student; postgraduate es más británico.
 scholarship = beca #s
   id: en-b2-0006
@@ -284,10 +285,10 @@ foster = fomentar, cultivar #v
   col: foster creativity
 
 -- en-b2-educacion-l9 | Colocaciones de educación
-acquire knowledge = adquirir conocimientos #expr
+learn by heart = aprender de memoria #expr
   id: en-b2-0061
-  def: to learn facts and ideas
-  col: acquire knowledge and skills
+  def: to learn something so well that you can say it without reading
+  col: learn a poem by heart
 meet the requirements = cumplir los requisitos #expr
   id: en-b2-0062
   def: to have everything that is needed
@@ -329,12 +330,12 @@ recruitment = contratación, reclutamiento #s
   def: the process of finding new people to work for a company
   col: a recruitment agency
   inc: sí
-redundancy = despido por reducción de personal #s
+layoff = despido por reducción de personal #s
   id: en-b2-0071
-  ff: sí
+  uk: redundancy
   def: the loss of a job because the company does not need the worker
-  col: face redundancy
-  n: Cuidado: redundancy aquí no es «redundancia» (repetición). Es un despido por recorte de personal; en Estados Unidos se dice layoff.
+  col: face a layoff
+  n: En el Reino Unido se dice redundancy, que aquí no es «redundancia» (repetición).
 perks = beneficios extra, ventajas del puesto #s
   id: en-b2-0072
   def: extra things that a company gives you with your job
@@ -363,12 +364,13 @@ entrepreneur = emprendedor #s
   ipa: ˌɑntrəprəˈnɜr
   def: a person who starts a new business and takes risks
   col: a young entrepreneur
-start-up = empresa emergente #s
+startup = empresa emergente #s
   id: en-b2-0078
-  ipa: ˈstɑrt ʌp
+  uk: start-up
+  ipa: ˈstɑrtˌʌp
   def: a new small company
-  col: a tech start-up
-  n: En Estados Unidos se escribe también startup (sin guion).
+  col: a tech startup
+  n: En Estados Unidos se escribe startup (sin guion); start-up es la forma británica.
 revenue = ingresos de una empresa #s
   id: en-b2-0079
   def: the money that a company receives
@@ -966,12 +968,13 @@ intake = consumo, ingesta #s
   def: the amount of food or drink that you take into your body
   col: reduce your sugar intake
   inc: sí
-wholegrain = integral #adj
+whole-grain = integral #adj
   id: en-b2-0208
-  ipa: ˈhoʊlˌɡreɪn
+  uk: wholegrain
+  ipa: ˈhoʊl ˈɡreɪn
   def: made with the whole seed of the plant, not only the white part
-  col: wholegrain bread
-  n: En Estados Unidos se escribe whole-grain (o whole grain). Wholegrain, junto, es británico.
+  col: whole-grain bread
+  n: En Estados Unidos se escribe whole-grain (con guion). Wholegrain, junto, es británico.
 protein = proteína #s
   id: en-b2-0209
   def: a substance in meat, fish, eggs and beans that builds the body
@@ -1061,12 +1064,13 @@ anxiety = ansiedad #s
   def: a strong feeling of worry or fear
   col: suffer from anxiety
   inc: sí
-wellbeing = bienestar #s
+well-being = bienestar #s
   id: en-b2-0227
+  uk: wellbeing
   def: the state of being healthy and happy
-  col: mental wellbeing
+  col: mental well-being
   inc: sí
-  n: En Estados Unidos se escribe well-being (con guion).
+  n: En Estados Unidos se escribe well-being (con guion); wellbeing, junto, es británico.
 resilience = resiliencia #s
   id: en-b2-0228
   def: the ability to feel better quickly after a hard time
@@ -1224,11 +1228,12 @@ lead a healthy lifestyle = llevar un estilo de vida saludable #expr
   ipa: lid ə ˈhɛlθi ˈlaɪfˌstaɪl
   def: to live in a way that keeps you well
   col: lead a healthy lifestyle every day
-take regular exercise = hacer ejercicio con regularidad #expr
+get regular exercise = hacer ejercicio con regularidad #expr
   id: en-b2-0261
-  def: to do sport or activity often
-  col: take regular exercise to stay fit
-  n: En Estados Unidos se dice get regular exercise (take exercise es británico).
+  uk: take regular exercise
+  def: to be physically active often
+  col: get regular exercise to stay fit
+  n: En Estados Unidos se dice get exercise; take exercise es británico.
 be prone to = ser propenso a #expr
   id: en-b2-0262
   def: to be likely to suffer from something
@@ -1288,11 +1293,15 @@ urbanization = urbanización, crecimiento de las ciudades #s
   def: the growth of towns and cities
   col: rapid urbanization
   inc: sí
-cycle lane = ciclovía (inglés británico) #s
+carpool = compartir el carro para ir al trabajo #v
   id: en-b2-0274
-  def: the British name for a bike lane
-  col: build a cycle lane
-  n: En Estados Unidos se dice bike lane (ya la viste en B1). Cycle lane es la forma británica.
+  ipa: ˈkɑrˌpul
+  def: to travel to work in one car with other people
+  col: carpool to work every day
+roof = techo (de un edificio), tejado #s
+  id: en-b2-0789
+  def: the top part of a building
+  col: on the roof of the house
 
 -- en-b2-ciudades-l2 | Moverse por la ciudad
 overcrowding = hacinamiento, exceso de gente #s
@@ -1440,6 +1449,12 @@ phenomenon = fenómeno #s
   col: a natural phenomenon
   pl: phenomena
   n: El plural es phenomena.
+facility = instalación #s
+  id: en-b2-0785
+  ff: sí
+  def: a building or place that is made for a special use
+  col: a sports facility
+  n: Cuidado: facility no es «facilidad». Es un lugar o una instalación; «facilidad» (sin esfuerzo) se dice ease.
 
 -- en-b2-ciudades-l6 | Verbos de uso y cambio
 incorporate = incorporar #v
@@ -1503,6 +1518,12 @@ parallel = paralelo #adj
   id: en-b2-0318
   def: going in the same direction and always at the same distance
   col: parallel lines
+ordinary = normal, común y corriente #adj
+  id: en-b2-0787
+  ff: sí
+  def: not special and not different from what is usual
+  col: an ordinary day
+  n: Cuidado: ordinary no es «ordinario» (grosero). Es normal, nada especial; «grosero» se dice rude.
 
 -- en-b2-ciudades-l8 | Conectores
 whereas = mientras que #conj
@@ -1599,12 +1620,12 @@ glacier = glaciar #s
   ipa: ˈɡleɪʃər
   def: a very large mass of ice that moves slowly
   col: a melting glacier
-heatwave = ola de calor #s
+heat wave = ola de calor #s
   id: en-b2-0340
-  ipa: ˈhitˌweɪv
+  uk: heatwave
   def: a period of very hot weather
-  col: survive a heatwave
-  n: En Estados Unidos se escribe heat wave (en dos palabras).
+  col: survive a heat wave
+  n: En Estados Unidos se escribe heat wave (en dos palabras); heatwave, junto, es británico.
 ice cap = casquete de hielo #s
   id: en-b2-0341
   def: a large area of ice at the top or bottom of the earth
@@ -1686,6 +1707,10 @@ pesticide = pesticida #s
   id: en-b2-0357
   def: a chemical that kills insects that harm plants
   col: use pesticides on crops
+pipe = tubería, tubo #s
+  id: en-b2-0788
+  def: a long tube that carries water or gas
+  col: a water pipe
 
 -- en-b2-ambiente-l4 | Soluciones sostenibles
 sustainable = sostenible #adj
@@ -2204,7 +2229,7 @@ peer influence = influencia de los pares #s
   def: the effect that friends of the same age have on you
   col: strong peer influence
   inc: sí
-a mass audience = una audiencia masiva #s
+mass audience = audiencia masiva #s
   id: en-b2-0466
   def: a very large group of viewers or readers
   col: reach a mass audience
@@ -2329,10 +2354,10 @@ proverb = proverbio #s
   id: en-b2-0491
   def: a short, well-known sentence that gives advice
   col: an old proverb
-subtitles = subtítulos #s
+mother tongue = lengua materna #s
   id: en-b2-0492
-  def: words at the bottom of a movie that translate what people say
-  col: a movie with subtitles
+  def: the first language that you learn as a child
+  col: speak your mother tongue
 
 -- en-b2-viajes-l4 | Emigrar y vivir fuera
 immigrant = inmigrante #s
@@ -2484,11 +2509,12 @@ broaden one's horizons = ampliar los horizontes #expr
   id: en-b2-0525
   def: to learn new things and have new experiences
   col: broaden your horizons
-off the beaten track = fuera de las rutas habituales #expr
+off the beaten path = fuera de las rutas habituales #expr
   id: en-b2-0526
+  uk: off the beaten track
   def: far from the places most people go
-  col: a village off the beaten track
-  n: En Estados Unidos se dice off the beaten path.
+  col: a village off the beaten path
+  n: En Estados Unidos se dice off the beaten path; off the beaten track es británico.
 preserve traditions = preservar las tradiciones #expr
   id: en-b2-0527
   def: to keep old customs alive
@@ -2497,11 +2523,12 @@ cultural exchange = intercambio cultural #s
   id: en-b2-0528
   def: the sharing of ideas and ways of life between countries
   col: a cultural exchange program
-adapt to = adaptarse a #expr
+culture shock = choque cultural #s
   id: en-b2-0529
-  def: to change so that you can live well in a new situation
-  col: adapt to a new culture
-a melting pot = un crisol de culturas #s
+  def: the confused feeling when you arrive in a very different culture
+  col: suffer culture shock
+  inc: sí
+melting pot = crisol de culturas #s
   id: en-b2-0530
   def: a place where people of many cultures live together
   col: a melting pot of cultures
@@ -2756,6 +2783,20 @@ solidarity = solidaridad #s
   def: support between people who have the same aims
   col: show solidarity
   inc: sí
+sympathy = compasión, lástima #s
+  id: en-b2-0784
+  ff: sí
+  def: the feeling of being sorry for someone who has a problem
+  col: show sympathy for someone
+  inc: sí
+  n: Cuidado: sympathy no es «simpatía». Es compasión por lo que le pasa a otro; «simpático» se dice nice o friendly.
+confidence = confianza en uno mismo, seguridad #s
+  id: en-b2-0786
+  ff: sí
+  def: the feeling that you can do something well
+  col: have confidence in yourself
+  inc: sí
+  n: Cuidado: confidence no es «confidencia» (secreto). Es seguridad en ti mismo; un secreto se dice secret.
 
 -- en-b2-relaciones-l8 | Adverbios académicos: manera
 reluctantly = a regañadientes #adv
@@ -2811,11 +2852,11 @@ burst into tears = echarse a llorar #expr
   def: to suddenly start to cry
   col: burst into tears at the news
   formas: burst burst
-let someone down = decepcionar a alguien #expr
+grow apart = distanciarse (dos personas) #expr
   id: en-b2-0596
-  def: to disappoint someone by not doing what you promised
-  col: let a friend down
-  formas: let let
+  def: to slowly become less close to someone
+  col: grow apart from a friend
+  formas: grew grown
 take it personally = tomarlo como algo personal #expr
   id: en-b2-0597
   def: to feel hurt by something that was not meant for you
@@ -2951,8 +2992,10 @@ mysterious = misterioso #adj
   col: a mysterious noise
 bizarre = extraño, raro #adj
   id: en-b2-0626
+  ff: sí
   def: very strange
   col: a bizarre story
+  n: Cuidado: bizarre no es «bizarro» (valiente, generoso). Es muy raro, fuera de lo normal.
 dramatic = dramático #adj
   id: en-b2-0627
   def: sudden and very big
@@ -2972,11 +3015,12 @@ eerie = inquietante #adj
   ipa: ˈɪri
 
 -- en-b2-historias-l5 | Adverbios de tiempo
-afterwards = después #adv
+afterward = después #adv
   id: en-b2-0631
+  uk: afterwards
   def: at a later time
-  col: soon afterwards
-  n: En Estados Unidos se dice afterward (sin -s).
+  col: soon afterward
+  n: En Estados Unidos se dice afterward (sin -s); afterwards es más británico.
 initially = al principio #adv
   id: en-b2-0632
   def: at the beginning
@@ -3063,10 +3107,11 @@ ordeal = calvario #s
   id: en-b2-0651
   def: a very difficult experience
   col: a terrible ordeal
-episode = episodio #s
+cliffhanger = final de suspenso, final abierto #s
   id: en-b2-0652
-  def: one part of a story or of a TV series
-  col: the last episode
+  ipa: ˈklɪfˌhæŋɚ
+  def: an exciting ending that makes you want to know what happens next
+  col: end with a cliffhanger
 incident = incidente #s
   id: en-b2-0653
   def: something that happens, often something bad
@@ -3114,10 +3159,10 @@ it turns out that = resulta que #expr
   id: en-b2-0663
   def: used to give a surprising fact
   col: it turns out that he was right
-tell a story = contar una historia #expr
+long story short = para no alargar el cuento #expr
   id: en-b2-0664
-  def: to give an account of events
-  col: tell a funny story
+  def: used to give the main point of a story quickly
+  col: long story short, we missed the flight
 
 == en-b2-oficina | B2 | Inglés en el trabajo | Habla de correos formales, reuniones, llamadas y registro formal.
 
@@ -3249,10 +3294,11 @@ put someone through = pasarle la llamada a alguien #expr
   id: en-b2-0692
   def: to connect someone on the phone
   col: put me through to
-call back = devolver la llamada #expr
+get cut off = cortarse la llamada #expr
   id: en-b2-0693
-  def: to call someone again, or to return a call
-  col: call back later
+  def: to lose the connection during a phone call
+  col: we got cut off
+  formas: got cut
 
 -- en-b2-oficina-l5 | Verbos académicos: gestión
 coordinate = coordinar #v
@@ -3355,19 +3401,19 @@ notify = notificar #v
   col: notify the police
 
 -- en-b2-oficina-l9 | Colocaciones
-get back to someone = responder a alguien más tarde #expr
+touch base = ponerse en contacto un momento #expr
   id: en-b2-0716
-  def: to reply to someone later
-  col: get back to you
+  def: to talk to someone for a short time to share news
+  col: touch base with the team
 bear in mind = tener en cuenta #expr
   id: en-b2-0717
   def: to remember something when you decide
   col: bear in mind that
   n: Casi igual que take into account. Bear in mind suele ir seguido de that: bear in mind that it is late.
-follow up on = dar seguimiento a #expr
+behind schedule = atrasado, con retraso #expr
   id: en-b2-0718
-  def: to do more about something that you started
-  col: follow up on an email
+  def: later than the plan says
+  col: be behind schedule
 in advance = con anticipación #expr
   id: en-b2-0719
   def: before something happens
@@ -3629,11 +3675,12 @@ entirely = completamente, del todo #adv
   col: entirely different
 
 -- en-b2-debate-l9 | Colocaciones
-weigh up the pros and cons = sopesar pros y contras #expr
+weigh the pros and cons = sopesar los pros y los contras #expr
   id: en-b2-0777
-  def: to think about the good and bad sides
-  col: weigh up the pros and cons
-  n: En Estados Unidos se dice weigh the pros and cons (weigh up es británico).
+  uk: weigh up the pros and cons
+  def: to think about the good and bad sides before you decide
+  col: weigh the pros and cons of moving
+  n: En Estados Unidos se dice weigh the pros and cons; weigh up es británico.
 make a case for = argumentar a favor de #expr
   id: en-b2-0778
   def: to give reasons why something is right
