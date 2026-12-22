@@ -4368,7 +4368,8 @@
   "extra": {
    "gender": "m",
    "plural": "sin plural"
-  }
+  },
+  "notes": "En Alemania la planta baja (Erdgeschoss) no se cuenta: der erste Stock es el segundo piso colombiano. En el curso se traduce literal: im dritten Stock = en el tercer piso."
  },
  {
   "id": "de-w-oben",
@@ -5915,6 +5916,26 @@
    "praeteritum": "bekam"
   },
   "notes": "Falso amigo: bekommen NO significa 'convertirse' (eso es werden). Prefijo be-: participio sin ge-."
+ },
+ {
+  "id": "de-w-zahlen",
+  "term": "zahlen",
+  "meaning": {
+   "es": "pagar"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Ich zahle zwanzig Euro.",
+    "translation": "Pago veinte euros."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "present3": "er zahlt",
+   "perfekt": "hat gezahlt"
+  }
  },
  {
   "id": "de-w-geschaeft",
@@ -9179,7 +9200,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Der Zug nach Berlin fährt auf Gleis drei.",
+    "text": "Der Zug nach Berlin fährt von Gleis drei.",
     "translation": "El tren a Berlín sale por la vía tres."
    }
   ],
@@ -11509,6 +11530,26 @@
   }
  },
  {
+  "id": "de-w-beispiel",
+  "term": "das Beispiel",
+  "meaning": {
+   "es": "el ejemplo"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ich esse gern Obst, zum Beispiel Bananen.",
+    "translation": "Me gusta comer fruta, por ejemplo bananos."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "n",
+   "plural": "die Beispiele"
+  }
+ },
+ {
   "id": "de-w-pruefung",
   "term": "die Prüfung",
   "meaning": {
@@ -11818,6 +11859,26 @@
    "separable": true,
    "present3": "er macht mit",
    "perfekt": "hat mitgemacht"
+  }
+ },
+ {
+  "id": "de-w-woerterbuch",
+  "term": "das Wörterbuch",
+  "meaning": {
+   "es": "el diccionario"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ich suche das Wort im Wörterbuch.",
+    "translation": "Busco la palabra en el diccionario."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "n",
+   "plural": "die Wörterbücher"
   }
  },
  {
@@ -13887,8 +13948,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Wie viel Gewicht hat der Koffer?",
-    "translation": "¿Cuánto pesa la maleta?"
+    "text": "Das Gewicht ist in Ordnung: Der Koffer hat zwanzig Kilo.",
+    "translation": "El peso está bien: la maleta pesa veinte kilos."
    }
   ],
   "tags": [],

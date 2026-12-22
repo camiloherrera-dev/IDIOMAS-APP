@@ -34,6 +34,8 @@ Können Sie das bitte buchstabieren? | ¿Puede deletrearlo, por favor?
 Mein Name ist Ana, A wie Anton, N wie Nordpol, A wie Anton. | Mi nombre es Ana, A de Anton, N de Nordpol, A de Anton.
 ```
 
+Desde 2022 la norma oficial (DIN 5009) deletrea con ciudades (**A wie Aachen**, **N wie Nürnberg**), pero en la calle y por teléfono se siguen oyendo los nombres de siempre (Anton, Berta, Cäsar…).
+
 ## Las vocales y los Umlaute
 
 Las vocales **a, e, i, o, u** suenan casi como en español, pero pueden ser **largas** o **cortas**. Son largas si van antes de una sola consonante, antes de **h** o duplicadas: **Name**, **Bahn**, **Tee**, **Boot**. Son cortas antes de dos consonantes: **Mann**, **Bett**, **Stadt**.
