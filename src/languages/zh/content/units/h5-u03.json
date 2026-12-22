@@ -32,6 +32,10 @@
     {
      "text": "今年 的 [产量] [大于] 去年， [大批] 水果 已经 运 出去 了。",
      "tr": "La producción de este año supera la del año pasado y ya se ha enviado gran cantidad de fruta."
+    },
+    {
+     "text": "今天 的 气温 是 三 十 [度]。",
+     "tr": "Hoy la temperatura es de treinta grados."
     }
    ]
   },
@@ -90,6 +94,14 @@
     {
      "text": "这 [届] 比赛 有 一 [伙] 年轻 人 参加， 他们 都 是 高 [级] 班 的 学生。",
      "tr": "En esta edición participa un grupo de jóvenes, todos del nivel avanzado."
+    },
+    {
+     "text": "这 是 一 本 小说 [集]。",
+     "tr": "Es una colección de novelas."
+    },
+    {
+     "text": "一 [架] 飞机 飞 过 天空。",
+     "tr": "Un avión cruza el cielo."
     }
    ]
   },
@@ -137,8 +149,8 @@
      "question": "如果明天下雨，运动会会怎么样？",
      "options": [
       "改到下个星期",
-      "照常举行",
-      "取消"
+      "按原来的时间照常举行",
+      "运动会被取消了"
      ],
      "answer": 0,
      "tr": "¿Y si mañana llueve, qué pasa con la competición? / Pasa a la semana que viene; el aviso ya se envió.",
@@ -155,8 +167,8 @@
      "question": "他为什么很少生病？",
      "options": [
       "坚持运动，注意饮食",
-      "经常吃药",
-      "很少工作"
+      "常常吃药，不吃别的",
+      "工作很少，所以很轻松"
      ],
      "answer": 0,
      "tr": "Hace ejercicio a diario y cuida su alimentación, por eso casi no enferma. El médico dice que se ve que esos hábitos son muy buenos.",
@@ -173,8 +185,8 @@
      "question": "这段话说明什么？",
      "options": [
       "公司的服务变好了",
-      "价格变贵了",
-      "客户越来越少"
+      "价格比以前变贵了",
+      "来的客户越来越少"
      ],
      "answer": 0,
      "tr": "La empresa mejoró el servicio, así los clientes están más satisfechos. En resumen, tanto el precio como la calidad son mejores que antes.",

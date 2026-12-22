@@ -41,6 +41,10 @@
     {
      "text": "你 周末 [干] 什么？",
      "tr": "¿Qué haces el fin de semana?"
+    },
+    {
+     "text": "[工作日] 我 七 点 起床。",
+     "tr": "En días laborables me levanto a las siete."
     }
    ]
   },
@@ -81,6 +85,18 @@
     {
      "text": "老师 的 [要求] 很 高。",
      "tr": "Las exigencias del profesor son muy altas."
+    },
+    {
+     "text": "老师 在 看 学生 的 [名单]。",
+     "tr": "El profesor mira la lista de alumnos."
+    },
+    {
+     "text": "他 下 个 月 要 [休假]。",
+     "tr": "El mes que viene se va de vacaciones."
+    },
+    {
+     "text": "他 是 这 家 饭馆 的 服务 [员]。",
+     "tr": "Es camarero de este restaurante."
     }
    ]
   },
@@ -191,8 +207,8 @@
      "question": "女的为什么走路来？",
      "options": [
       "自行车被弟弟骑走了",
-      "自行车坏了",
-      "她喜欢走路"
+      "她的自行车坏掉了",
+      "她平时喜欢走路"
      ],
      "answer": 0,
      "tr": "¿Por qué viniste a pie al trabajo? / Mi hermano menor se llevó mi bicicleta.",

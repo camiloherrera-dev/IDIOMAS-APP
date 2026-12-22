@@ -36,6 +36,18 @@
     {
      "text": "你 [午餐] 吃 了 什么？",
      "tr": "¿Qué almorzaste?"
+    },
+    {
+     "text": "我们 一起 吃 [晚餐] 吧。",
+     "tr": "Cenemos juntos."
+    },
+    {
+     "text": "这个 菜 的 [味] 很 特别。",
+     "tr": "El sabor de este plato es especial."
+    },
+    {
+     "text": "这 条 鱼 很 新 [鲜]。",
+     "tr": "Este pescado es muy fresco."
     }
    ]
   },
@@ -71,6 +83,14 @@
     {
      "text": "菜 里 少 放 点 儿 [油] 和 [盐]。",
      "tr": "Ponle menos aceite y sal a la comida."
+    },
+    {
+     "text": "酒店 的 [早餐] 很 丰富。",
+     "tr": "El desayuno del hotel es muy variado."
+    },
+    {
+     "text": "我 今天 中午 想 吃 [中餐]。",
+     "tr": "Hoy al mediodía quiero comer comida china."
     }
    ]
   },
@@ -211,8 +231,8 @@
      "question": "女的觉得这家饭店怎么样？",
      "options": [
       "菜好吃但要排队",
-      "菜不好吃",
-      "价格太贵"
+      "菜做得不好吃",
+      "价格有点儿太贵"
      ],
      "answer": 0,
      "tr": "¿Qué tal la comida de este restaurante? / El sabor es bueno, pero hay tanta gente que siempre hay que esperar una hora.",
