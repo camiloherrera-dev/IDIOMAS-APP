@@ -11,6 +11,7 @@ Construye el curso de portugués de Brasil a partir de las fuentes de esta carpe
   base.txt                  palabras gramaticales y sus formas (no son tarjetas, pero se pueden usar)
   cognados.txt              cognados transparentes: se aceptan en las frases sin tarjeta (decisión 3 del plan)
   nombres.txt               nombres propios
+  repaso/<nivel>.txt        banco de preguntas del repaso de gramática (unidad 0 de los niveles siguientes)
   glosas.txt                significado de las palabras sin tarjeta, para el glosario de las lecturas
   legacy-terms.json         ids antiguos de términos → id actual
   legacy-lecciones.json     ids antiguos de lecciones → id actual
@@ -481,6 +482,49 @@ for lv in LEVELS:
         if 'sin-repaso' not in u['flags']: add(f"{u['id']}-rep", 'review', f"Repaso: {u['title']}")
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
+
+# ---------------------------------------------------------------- repaso de gramática (unidad 0)
+# Al inicio de cada nivel desde el A2: un repaso por cada nivel anterior, con una pregunta por punto. No salen de
+# las frases de las guías sino de un banco propio (repaso/<nivel>.txt), con errores típicos como opciones.
+# Es opcional: no bloquea nada, no tiene jefe y lo fallado queda como punto débil.
+FREE_ORDER = re.compile(r'\b(hoje|ontem|amanhã|agora|aqui|lá|cedo|tarde|sempre|todo dia|este ano|ano passado|domingo|noite|'
+                        r'janeiro|maio|semana|já|ainda|bairro|às \w+|anos|muito|normalmente|bem|talvez)\b', re.I)
+review = {}
+for lv in LEVELS:
+    known, out, cur = {g['id'] for g in grammar[lv]}, collections.OrderedDict(), None
+    for where, line in read_lines('repaso', lv):
+        if line.startswith('=='):
+            cur = line[2:].strip()
+            if cur not in known: warnings.append(f'{where}: «{cur}» no es una guía de {lv}')
+            if cur in out: warnings.append(f'{where}: el punto «{cur}» está repetido')
+            out[cur] = []
+            continue
+        parts = [x.strip() for x in line.split('|')]
+        if len(parts) not in (3, 4) or len(re.findall(r'\[[^\]]+\]', parts[0])) != 1:
+            warnings.append(f'{where}: se espera «frase con [un hueco] | traducción | mal / mal / mal | pista»'); continue
+        text, es = parts[0], parts[1]
+        wrong = [w.strip() for w in parts[2].split(' / ')]
+        right = re.search(r'\[([^\]]+)\]', text).group(1)
+        if len(wrong) != 3 or len({w.lower() for w in wrong + [right]}) != 4: warnings.append(f'{where}: hacen falta 3 opciones malas distintas: {line}')
+        plain = re.sub(r'[\[\]]', '', text)
+        lx.check(plain, lv, where, warnings, cognates_used)
+        item = {'text': FOCUS.sub(lambda m: ' '.join(f'[{w}]' for w in m.group(1).split()), text), 'tr': es, 'skill': cur, 'wrong': wrong}
+        if len(parts) == 4: item['hint'] = parts[3]
+        if FREE_ORDER.search(plain): item['freeOrder'] = True
+        out[cur].append(item)
+    for gid in known:
+        if out and len(out.get(gid, [])) < 6: warnings.append(f'repaso/{lv.lower()}.txt: «{gid}» tiene {len(out.get(gid, []))} preguntas (mínimo 6)')
+    # en el orden del curso
+    review[lv] = [(g['id'], out[g['id']]) for g in grammar[lv] if g['id'] in out]
+for i, lv in enumerate(LEVELS):
+    prev = [p for p in LEVELS[:i] if review[p]]
+    if not prev or not any(u['level'] == lv for u in units): continue
+    uid = f'pt-{lv.lower()}-u00'
+    out = [{'id': f'{uid}-{p.lower()}', 'unit': uid, 'title': f'Repaso de gramática: {p}', 'level': lv, 'kind': 'grammar',
+            'sentences': [s for _, ss in review[p] for s in ss], 'sampleBySkill': True, 'optional': True, 'questions': len(review[p])} for p in prev]
+    dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'),
+         {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': lv, 'lessons': out,
+          'description': 'Una pregunta por cada punto de los niveles anteriores, distintas cada vez que lo repites. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
 
 # ---------------------------------------------------------------- glosario de las lecturas
 # al tocar una palabra de una lectura la app muestra qué significa, también en forma flexionada

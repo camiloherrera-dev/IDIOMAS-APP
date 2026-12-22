@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLessonSession, flattenLessons, type SessionItem } from '@/core/lessons';
+import { markSeen, seenCounts } from '@/core/lessons/seen';
 import { termsInDeck } from '@/core/srs';
 import { db, updateProfile } from '@/db';
 import { getLanguage, languages } from '@/languages';
@@ -49,7 +50,14 @@ export function LessonPage() {
 
   useEffect(() => {
     if (!ref || !content || known === undefined || items) return;
-    setItems(buildLessonSession(ref.lesson, content, { introduce: known < ref.lesson.vocab.length, lang }));
+    setItems(
+      buildLessonSession(ref.lesson, content, {
+        introduce: known < ref.lesson.vocab.length,
+        lang,
+        seen: ref.lesson.sampleBySkill ? seenCounts(ref.lesson.id) : undefined,
+        onChosen: (texts) => markSeen(ref.lesson.id, texts),
+      }),
+    );
   }, [ref, content, known, items, lang]);
 
   if (entry?.status === 'error' || (content && !ref)) {

@@ -1,3 +1,4 @@
+import { reviewItems } from './review';
 import { shuffleArray } from './random';
 import { gapSentence, parseSentence, plainSentence } from './sentences';
 import {
@@ -395,7 +396,11 @@ export function contentIndex(content: LanguageContent): ContentIndex {
       }
     }
     byLevel.set(lesson.level, list);
-    sentencesByLevel.set(lesson.level, [...(sentencesByLevel.get(lesson.level) ?? []), ...lesson.sentences]);
+    sentencesByLevel.set(lesson.level, [
+      ...(sentencesByLevel.get(lesson.level) ?? []),
+      // las del banco de repaso son de otros niveles: no entran en las pruebas de este
+      ...lesson.sentences.filter((s) => !s.wrong),
+    ]);
   }
   const index = { byLevel, sentencesByLevel };
   indexCache.set(content, index);
@@ -421,11 +426,18 @@ function tag(data: ExerciseData | undefined, skill: string | undefined): Exercis
   return [skill ? { ...data, skill } : data];
 }
 
-/** una frase al azar de cada punto (`skill`); las que no tienen punto se quedan */
-export function onePerSkill(sentences: Sentence[], rand: Rand): Sentence[] {
+/**
+ * Una frase al azar de cada punto (`skill`); las que no tienen punto se quedan. Con `seen` (veces que ya salió
+ * cada frase) se elige entre las que menos han salido: no se repite ninguna hasta agotar las de su punto.
+ */
+export function onePerSkill(sentences: Sentence[], rand: Rand, seen: Record<string, number> = {}): Sentence[] {
   const groups = new Map<string, Sentence[]>();
   for (const s of sentences) groups.set(s.skill ?? s.text, [...(groups.get(s.skill ?? s.text) ?? []), s]);
-  return [...groups.values()].map((g) => g[Math.floor(rand() * g.length)]);
+  return [...groups.values()].map((all) => {
+    const least = Math.min(...all.map((s) => seen[s.text] ?? 0));
+    const g = all.filter((s) => (seen[s.text] ?? 0) === least);
+    return g[Math.floor(rand() * g.length)];
+  });
 }
 
 function sentenceItems(
@@ -462,6 +474,10 @@ export interface LessonSessionOptions {
   introduce: boolean;
   lang: LanguagePack;
   rand?: Rand;
+  /** repaso de gramática: cuántas veces ha salido ya cada frase (ver `seen.ts`) */
+  seen?: Record<string, number>;
+  /** repaso de gramática: avisa qué frases se eligieron para esta sesión */
+  onChosen?: (texts: string[]) => void;
 }
 
 /**
@@ -570,17 +586,20 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
           ];
     const limit = lesson.questions ?? (lesson.kind === 'grammar' ? 14 : 8);
     // repaso de varios puntos: una sola frase por punto, distinta cada vez
-    const chosen = lesson.sampleBySkill ? onePerSkill(lesson.sentences, rand) : lesson.sentences;
-    items.push(
-      ...sentenceItems(
-        chosen,
-        lesson.sampleBySkill ? [['cloze', 'order', 'meaning']] : rounds,
-        ctx,
-        lesson.skill,
-        lesson.id,
-        limit,
-      ),
-    );
+    const chosen = lesson.sampleBySkill ? onePerSkill(lesson.sentences, rand, opts.seen) : lesson.sentences;
+    if (lesson.sampleBySkill) opts.onChosen?.(chosen.map((s) => s.text));
+    if (chosen.every((s) => s.wrong)) items.push(...reviewItems(chosen, lang, rand, lesson.id));
+    else
+      items.push(
+        ...sentenceItems(
+          chosen,
+          lesson.sampleBySkill ? [['cloze', 'order', 'meaning']] : rounds,
+          ctx,
+          lesson.skill,
+          lesson.id,
+          limit,
+        ),
+      );
   }
 
   lesson.exercises.forEach((data, i) =>

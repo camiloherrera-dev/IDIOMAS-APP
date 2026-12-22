@@ -39,6 +39,12 @@ export const sentenceSchema = z.object({
   reading: z.string().optional(),
   /** punto de gramática que practica esta frase (en un repaso que mezcla varios puntos) */
   skill: z.string().optional(),
+  /** opciones incorrectas escritas a mano para el tramo entre corchetes (banco del repaso de gramática) */
+  wrong: z.array(z.string().min(1)).min(2).optional(),
+  /** pista para escribir el tramo entre corchetes, p. ej. el infinitivo; sin ella no se pide escribirlo */
+  hint: z.string().optional(),
+  /** la frase admite más de un orden («hoje», «aqui»…): no se pide ordenarla */
+  freeOrder: z.boolean().optional(),
 });
 
 export const lessonSchema = z
@@ -126,6 +132,14 @@ export const translateWriteSchema = z.object({
   /** to-target: escribir en el idioma que se estudia; to-native: escribir en español */
   direction: z.enum(['to-target', 'to-native']).default('to-target'),
   hint: z.string().optional(),
+  /** título propio del ejercicio (p. ej. «Escribe la forma que falta») */
+  question: z.string().optional(),
+  /** el enunciado está en el idioma meta (una frase con hueco) y esta es su traducción */
+  context: z.string().optional(),
+  /** frase completa que se muestra, con audio, al comprobar */
+  reveal: z.string().optional(),
+  /** una letra de más o de menos cuenta como error: se evalúa la forma («fiz», no «fez») */
+  exact: z.boolean().optional(),
 });
 
 export const wordOrderSchema = z.object({

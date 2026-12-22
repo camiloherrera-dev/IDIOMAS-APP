@@ -19,17 +19,20 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
 
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>{toTarget ? `Escríbelo en ${lang.name.toLowerCase()}` : 'Escríbelo en español'}</ExerciseHeading>
+      <ExerciseHeading>
+        {data.question ? data.question : toTarget ? `Escríbelo en ${lang.name.toLowerCase()}` : 'Escríbelo en español'}
+      </ExerciseHeading>
 
       <div className="flex items-center gap-4 py-1">
         {!toTarget && <SpeakButton text={data.prompt} locale={lang.locale} />}
         <p
-          lang={toTarget ? 'es' : lang.locale}
+          lang={toTarget && !data.context ? 'es' : lang.locale}
           className={cn('font-semibold tracking-tight', !toTarget && lang.script === 'hanzi' ? 'text-3xl' : 'text-2xl')}
         >
           {data.prompt}
         </p>
       </div>
+      {data.context && <p className="-mt-3 text-ink-2">{data.context}</p>}
 
       <label className="flex flex-col gap-2">
         <span className="text-sm font-medium text-ink-2">Tu respuesta</span>
@@ -62,9 +65,9 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
 
       {status === 'checked' && toTarget && result?.solution && (
         <div className="flex items-center gap-3">
-          <SpeakButton text={result.solution} locale={lang.locale} size="sm" />
+          <SpeakButton text={data.reveal ?? result.solution} locale={lang.locale} size="sm" />
           <span lang={lang.locale} className="text-ink-2">
-            {result.solution}
+            {data.reveal ?? result.solution}
           </span>
         </div>
       )}
@@ -82,6 +85,7 @@ export const translateWritePlugin: ExercisePlugin<TranslateWriteData> = {
     if (data.direction === 'to-native') {
       return checkText(input, data.answers, { diacritics: 'lenient', typoTolerance: true });
     }
-    return checkText(input, data.answers, lang.answerCheck, lang.normalizeAnswer);
+    const options = data.exact ? { ...lang.answerCheck, typoTolerance: false } : lang.answerCheck;
+    return checkText(input, data.answers, options, lang.normalizeAnswer);
   },
 };

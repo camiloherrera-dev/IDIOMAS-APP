@@ -1,0 +1,2259 @@
+{
+ "id": "pt-b1-u00",
+ "title": "Repaso de gramática",
+ "boss": false,
+ "level": "B1",
+ "lessons": [
+  {
+   "id": "pt-b1-u00-a1",
+   "unit": "pt-b1-u00",
+   "title": "Repaso de gramática: A1",
+   "level": "B1",
+   "kind": "grammar",
+   "sentences": [
+    {
+     "text": "Eu [não] [falo] inglês.",
+     "tr": "No hablo inglés.",
+     "skill": "perguntas-negacao",
+     "wrong": [
+      "falo não",
+      "no falo",
+      "não falar"
+     ],
+     "hint": "não + falar"
+    },
+    {
+     "text": "[Onde] você mora?",
+     "tr": "¿Dónde vives?",
+     "skill": "perguntas-negacao",
+     "wrong": [
+      "Quando",
+      "Quem",
+      "Como"
+     ]
+    },
+    {
+     "text": "[Qual] é o seu nome?",
+     "tr": "¿Cuál es tu nombre?",
+     "skill": "perguntas-negacao",
+     "wrong": [
+      "Que",
+      "Quem",
+      "Quanto"
+     ]
+    },
+    {
+     "text": "[Quantos] anos você tem?",
+     "tr": "¿Cuántos años tienes?",
+     "skill": "perguntas-negacao",
+     "wrong": [
+      "Quanto",
+      "Quantas",
+      "Quais"
+     ],
+     "hint": "quanto",
+     "freeOrder": true
+    },
+    {
+     "text": "[Por] [que] você estuda português?",
+     "tr": "¿Por qué estudias portugués?",
+     "skill": "perguntas-negacao",
+     "wrong": [
+      "Porque",
+      "Porquê",
+      "Para"
+     ]
+    },
+    {
+     "text": "Você [não] [quer] café?",
+     "tr": "¿No quieres café?",
+     "skill": "perguntas-negacao",
+     "wrong": [
+      "quer não",
+      "não querer",
+      "no quer"
+     ],
+     "hint": "não + querer"
+    },
+    {
+     "text": "Eu gosto [da] viagem.",
+     "tr": "Me gusta el viaje.",
+     "skill": "artigos-genero-plural",
+     "wrong": [
+      "do",
+      "de o",
+      "a"
+     ]
+    },
+    {
+     "text": "[Os] [homens] estão na praia.",
+     "tr": "Los hombres están en la playa.",
+     "skill": "artigos-genero-plural",
+     "wrong": [
+      "Os homems",
+      "Os homen",
+      "Os homes"
+     ],
+     "hint": "plural de «o homem»"
+    },
+    {
+     "text": "Eu tenho dois [irmãos].",
+     "tr": "Tengo dos hermanos.",
+     "skill": "artigos-genero-plural",
+     "wrong": [
+      "irmões",
+      "irmães",
+      "irmão"
+     ],
+     "hint": "plural de «irmão»"
+    },
+    {
+     "text": "[O] [leite] está na mesa.",
+     "tr": "La leche está en la mesa.",
+     "skill": "artigos-genero-plural",
+     "wrong": [
+      "A leite",
+      "La leite",
+      "Os leite"
+     ],
+     "hint": "«leite» con su artículo"
+    },
+    {
+     "text": "Eu quero três [pães].",
+     "tr": "Quiero tres panes.",
+     "skill": "artigos-genero-plural",
+     "wrong": [
+      "pãos",
+      "pões",
+      "pão"
+     ],
+     "hint": "plural de «pão»"
+    },
+    {
+     "text": "[Os] [hotéis] são caros.",
+     "tr": "Los hoteles son caros.",
+     "skill": "artigos-genero-plural",
+     "wrong": [
+      "Os hotels",
+      "Os hoteles",
+      "Os hotelis"
+     ],
+     "hint": "plural de «o hotel»"
+    },
+    {
+     "text": "Eu [faço] café todo dia.",
+     "tr": "Hago café todos los días.",
+     "skill": "presente-irregulares",
+     "wrong": [
+      "fazo",
+      "faz",
+      "fazer"
+     ],
+     "hint": "fazer",
+     "freeOrder": true
+    },
+    {
+     "text": "Eles [vão] para a praia.",
+     "tr": "Ellos van a la playa.",
+     "skill": "presente-irregulares",
+     "wrong": [
+      "vai",
+      "vamos",
+      "van"
+     ],
+     "hint": "ir"
+    },
+    {
+     "text": "Eu não [sei] o nome dela.",
+     "tr": "No sé el nombre de ella.",
+     "skill": "presente-irregulares",
+     "wrong": [
+      "sabo",
+      "sabe",
+      "saber"
+     ],
+     "hint": "saber"
+    },
+    {
+     "text": "Nós [temos] uma casa grande.",
+     "tr": "Tenemos una casa grande.",
+     "skill": "presente-irregulares",
+     "wrong": [
+      "tenemos",
+      "tem",
+      "têm"
+     ],
+     "hint": "ter"
+    },
+    {
+     "text": "Eles [têm] dois filhos.",
+     "tr": "Ellos tienen dos hijos.",
+     "skill": "presente-irregulares",
+     "wrong": [
+      "tem",
+      "temos",
+      "tenhem"
+     ]
+    },
+    {
+     "text": "Eu [venho] de ônibus.",
+     "tr": "Vengo en bus.",
+     "skill": "presente-irregulares",
+     "wrong": [
+      "vejo",
+      "vem",
+      "vengo"
+     ],
+     "hint": "vir"
+    },
+    {
+     "text": "Ela [está] [dormindo] agora.",
+     "tr": "Ella está durmiendo ahora.",
+     "skill": "estar-gerundio",
+     "wrong": [
+      "é dormindo",
+      "está dormir",
+      "estou dormindo"
+     ],
+     "hint": "estar + dormir",
+     "freeOrder": true
+    },
+    {
+     "text": "Nós [estamos] [comendo] arroz.",
+     "tr": "Estamos comiendo arroz.",
+     "skill": "estar-gerundio",
+     "wrong": [
+      "somos comendo",
+      "estamos comer",
+      "estão comendo"
+     ],
+     "hint": "estar + comer"
+    },
+    {
+     "text": "Eu [estou] [procurando] o banheiro.",
+     "tr": "Estoy buscando el baño.",
+     "skill": "estar-gerundio",
+     "wrong": [
+      "sou procurando",
+      "estou procurar",
+      "está procurando"
+     ],
+     "hint": "estar + procurar"
+    },
+    {
+     "text": "O que você [está] [fazendo]?",
+     "tr": "¿Qué estás haciendo?",
+     "skill": "estar-gerundio",
+     "wrong": [
+      "é fazendo",
+      "está fazer",
+      "está fazindo"
+     ],
+     "hint": "estar + fazer"
+    },
+    {
+     "text": "Eles [estão] [abrindo] a porta.",
+     "tr": "Ellos están abriendo la puerta.",
+     "skill": "estar-gerundio",
+     "wrong": [
+      "estão abrendo",
+      "são abrindo",
+      "está abrindo"
+     ],
+     "hint": "estar + abrir"
+    },
+    {
+     "text": "Eu não [estou] [entendendo].",
+     "tr": "No estoy entendiendo.",
+     "skill": "estar-gerundio",
+     "wrong": [
+      "sou entendendo",
+      "estou entender",
+      "estou entendindo"
+     ],
+     "hint": "estar + entender"
+    },
+    {
+     "text": "[Tem] um banco na praça?",
+     "tr": "¿Hay un banco en la plaza?",
+     "skill": "tem-existencial",
+     "wrong": [
+      "Tenho",
+      "É",
+      "Está"
+     ]
+    },
+    {
+     "text": "Não [tem] leite em casa.",
+     "tr": "No hay leche en la casa.",
+     "skill": "tem-existencial",
+     "wrong": [
+      "está",
+      "é",
+      "temos"
+     ]
+    },
+    {
+     "text": "O banheiro [fica] à direita.",
+     "tr": "El baño queda a la derecha.",
+     "skill": "tem-existencial",
+     "wrong": [
+      "tem",
+      "tenho",
+      "ficam"
+     ],
+     "hint": "ficar"
+    },
+    {
+     "text": "[Tem] muitas pessoas na rua.",
+     "tr": "Hay muchas personas en la calle.",
+     "skill": "tem-existencial",
+     "wrong": [
+      "Têm",
+      "São",
+      "É"
+     ]
+    },
+    {
+     "text": "Onde [fica] a farmácia?",
+     "tr": "¿Dónde queda la farmacia?",
+     "skill": "tem-existencial",
+     "wrong": [
+      "tem",
+      "ficar",
+      "ficam"
+     ],
+     "hint": "ficar"
+    },
+    {
+     "text": "No meu bairro [tem] duas escolas.",
+     "tr": "En mi barrio hay dos escuelas.",
+     "skill": "tem-existencial",
+     "wrong": [
+      "têm",
+      "são",
+      "ficam"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu moro [no] centro.",
+     "tr": "Vivo en el centro.",
+     "skill": "contracoes",
+     "wrong": [
+      "em o",
+      "na",
+      "ao"
+     ],
+     "hint": "em + o"
+    },
+    {
+     "text": "O livro [da] Ana é novo.",
+     "tr": "El libro de Ana es nuevo.",
+     "skill": "contracoes",
+     "wrong": [
+      "de a",
+      "do",
+      "na"
+     ]
+    },
+    {
+     "text": "Ele vai [ao] banco.",
+     "tr": "Él va al banco.",
+     "skill": "contracoes",
+     "wrong": [
+      "a o",
+      "à",
+      "do"
+     ],
+     "hint": "a + o"
+    },
+    {
+     "text": "As chaves estão [na] mesa.",
+     "tr": "Las llaves están en la mesa.",
+     "skill": "contracoes",
+     "wrong": [
+      "em a",
+      "no",
+      "à"
+     ],
+     "hint": "em + a"
+    },
+    {
+     "text": "Eu gosto [do] meu trabalho.",
+     "tr": "Me gusta mi trabajo.",
+     "skill": "contracoes",
+     "wrong": [
+      "de o",
+      "da",
+      "no"
+     ],
+     "hint": "de + o"
+    },
+    {
+     "text": "As camisas estão [nas] cadeiras.",
+     "tr": "Las camisas están en las sillas.",
+     "skill": "contracoes",
+     "wrong": [
+      "em as",
+      "nos",
+      "às"
+     ],
+     "hint": "em + as"
+    },
+    {
+     "text": "Esta é a [minha] casa.",
+     "tr": "Esta es mi casa.",
+     "skill": "posesivos",
+     "wrong": [
+      "meu",
+      "mia",
+      "meus"
+     ],
+     "hint": "de mí (yo)"
+    },
+    {
+     "text": "Onde estão as [suas] chaves?",
+     "tr": "¿Dónde están tus llaves?",
+     "skill": "posesivos",
+     "wrong": [
+      "seus",
+      "sua",
+      "seu"
+     ],
+     "hint": "de ti (você)"
+    },
+    {
+     "text": "O [nosso] filho estuda aqui.",
+     "tr": "Nuestro hijo estudia aquí.",
+     "skill": "posesivos",
+     "wrong": [
+      "nossa",
+      "nossos",
+      "nuestro"
+     ],
+     "hint": "de nosotros (nós)",
+     "freeOrder": true
+    },
+    {
+     "text": "O carro [dele] é novo.",
+     "tr": "El carro de él es nuevo.",
+     "skill": "posesivos",
+     "wrong": [
+      "de ele",
+      "dela",
+      "deles"
+     ],
+     "hint": "de + ele"
+    },
+    {
+     "text": "Os [meus] pais moram aqui.",
+     "tr": "Mis papás viven aquí.",
+     "skill": "posesivos",
+     "wrong": [
+      "minhas",
+      "meu",
+      "mis"
+     ],
+     "hint": "de mí (yo)",
+     "freeOrder": true
+    },
+    {
+     "text": "A casa [deles] é grande.",
+     "tr": "La casa de ellos es grande.",
+     "skill": "posesivos",
+     "wrong": [
+      "de eles",
+      "delas",
+      "dele"
+     ],
+     "hint": "de + eles"
+    },
+    {
+     "text": "[Vire] à direita.",
+     "tr": "Gira a la derecha.",
+     "skill": "direcoes",
+     "wrong": [
+      "Virar",
+      "Viro",
+      "Viram"
+     ],
+     "hint": "virar"
+    },
+    {
+     "text": "[Siga] em frente.",
+     "tr": "Sigue derecho.",
+     "skill": "direcoes",
+     "wrong": [
+      "Sigo",
+      "Seguir",
+      "Seguindo"
+     ],
+     "hint": "seguir"
+    },
+    {
+     "text": "A farmácia fica [na] esquina.",
+     "tr": "La farmacia queda en la esquina.",
+     "skill": "direcoes",
+     "wrong": [
+      "em a",
+      "no",
+      "à"
+     ]
+    },
+    {
+     "text": "O banco fica [ao] [lado] [do] hotel.",
+     "tr": "El banco queda al lado del hotel.",
+     "skill": "direcoes",
+     "wrong": [
+      "no lado do",
+      "ao lado de o",
+      "a lado do"
+     ]
+    },
+    {
+     "text": "A escola fica [perto] [da] praça.",
+     "tr": "La escuela queda cerca de la plaza.",
+     "skill": "direcoes",
+     "wrong": [
+      "perto a",
+      "perto de a",
+      "perto na"
+     ]
+    },
+    {
+     "text": "Vire [à] esquerda.",
+     "tr": "Gira a la izquierda.",
+     "skill": "direcoes",
+     "wrong": [
+      "a",
+      "na",
+      "ao"
+     ]
+    },
+    {
+     "text": "A bolsa está [embaixo] [da] mesa.",
+     "tr": "El bolso está debajo de la mesa.",
+     "skill": "lugares-preposicoes",
+     "wrong": [
+      "embaixo na",
+      "embaixo de a",
+      "em cima da"
+     ]
+    },
+    {
+     "text": "O livro está [em] [cima] [da] mesa.",
+     "tr": "El libro está encima de la mesa.",
+     "skill": "lugares-preposicoes",
+     "wrong": [
+      "em cima na",
+      "embaixo da",
+      "em cima de a"
+     ]
+    },
+    {
+     "text": "A farmácia fica [em] [frente] [ao] banco.",
+     "tr": "La farmacia queda frente al banco.",
+     "skill": "lugares-preposicoes",
+     "wrong": [
+      "em frente o",
+      "em frente a o",
+      "em frente no"
+     ]
+    },
+    {
+     "text": "Eu moro [entre] o banco e a praça.",
+     "tr": "Vivo entre el banco y la plaza.",
+     "skill": "lugares-preposicoes",
+     "wrong": [
+      "dentro",
+      "em",
+      "até"
+     ]
+    },
+    {
+     "text": "O dinheiro está [dentro] [da] bolsa.",
+     "tr": "La plata está dentro del bolso.",
+     "skill": "lugares-preposicoes",
+     "wrong": [
+      "dentro na",
+      "dentro de a",
+      "fora da"
+     ]
+    },
+    {
+     "text": "O banheiro fica [atrás] [da] cozinha.",
+     "tr": "El baño queda detrás de la cocina.",
+     "skill": "lugares-preposicoes",
+     "wrong": [
+      "atrás de a",
+      "atrás na",
+      "atrás a"
+     ]
+    },
+    {
+     "text": "[Este] livro aqui é meu.",
+     "tr": "Este libro de aquí es mío.",
+     "skill": "demonstrativos",
+     "wrong": [
+      "Esta",
+      "Isto",
+      "Aquele"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "[Aquela] casa lá é bonita.",
+     "tr": "Aquella casa de allá es bonita.",
+     "skill": "demonstrativos",
+     "wrong": [
+      "Aquele",
+      "Aquilo",
+      "Esta"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "O que é [isso]?",
+     "tr": "¿Qué es eso?",
+     "skill": "demonstrativos",
+     "wrong": [
+      "esse",
+      "essa",
+      "esses"
+     ]
+    },
+    {
+     "text": "[Essas] chaves são suas?",
+     "tr": "¿Esas llaves son tuyas?",
+     "skill": "demonstrativos",
+     "wrong": [
+      "Esses",
+      "Isso",
+      "Essa"
+     ]
+    },
+    {
+     "text": "Eu gosto [desta] cidade.",
+     "tr": "Me gusta esta ciudad.",
+     "skill": "demonstrativos",
+     "wrong": [
+      "deste",
+      "nesta",
+      "disto"
+     ],
+     "hint": "de + esta"
+    },
+    {
+     "text": "Eu moro [naquele] prédio.",
+     "tr": "Vivo en aquel edificio.",
+     "skill": "demonstrativos",
+     "wrong": [
+      "em aquele",
+      "naquela",
+      "daquele"
+     ],
+     "hint": "em + aquele"
+    },
+    {
+     "text": "Eu [queria] um café, por favor.",
+     "tr": "Quisiera un café, por favor.",
+     "skill": "pedir-pagar",
+     "wrong": [
+      "querer",
+      "queriam",
+      "quero que"
+     ]
+    },
+    {
+     "text": "Quanto [custam] os sapatos?",
+     "tr": "¿Cuánto cuestan los zapatos?",
+     "skill": "pedir-pagar",
+     "wrong": [
+      "custa",
+      "custar",
+      "custo"
+     ],
+     "hint": "custar"
+    },
+    {
+     "text": "Quanto [é] tudo?",
+     "tr": "¿Cuánto es todo?",
+     "skill": "pedir-pagar",
+     "wrong": [
+      "ser",
+      "sou",
+      "tem"
+     ]
+    },
+    {
+     "text": "Posso pagar [com] cartão?",
+     "tr": "¿Puedo pagar con tarjeta?",
+     "skill": "pedir-pagar",
+     "wrong": [
+      "de",
+      "em",
+      "por"
+     ]
+    },
+    {
+     "text": "Eu quero [pagar] a conta.",
+     "tr": "Quiero pagar la cuenta.",
+     "skill": "pedir-pagar",
+     "wrong": [
+      "pago",
+      "a pagar",
+      "pagando"
+     ],
+     "hint": "pagar"
+    },
+    {
+     "text": "Eu [vou] [querer] o frango.",
+     "tr": "Voy a querer el pollo.",
+     "skill": "pedir-pagar",
+     "wrong": [
+      "vou quero",
+      "vai querer",
+      "vou a querer"
+     ],
+     "hint": "ir + querer"
+    },
+    {
+     "text": "A minha irmã é muito [bonita].",
+     "tr": "Mi hermana es muy bonita.",
+     "skill": "adjetivos-concordancia",
+     "wrong": [
+      "bonito",
+      "bonitas",
+      "bonitos"
+     ],
+     "hint": "bonito",
+     "freeOrder": true
+    },
+    {
+     "text": "As camisas são [azuis].",
+     "tr": "Las camisas son azules.",
+     "skill": "adjetivos-concordancia",
+     "wrong": [
+      "azul",
+      "azules",
+      "azuls"
+     ],
+     "hint": "azul"
+    },
+    {
+     "text": "Eu tenho duas camisas [brancas].",
+     "tr": "Tengo dos camisas blancas.",
+     "skill": "adjetivos-concordancia",
+     "wrong": [
+      "brancos",
+      "branca",
+      "branco"
+     ],
+     "hint": "branco"
+    },
+    {
+     "text": "A comida está [boa].",
+     "tr": "La comida está buena.",
+     "skill": "adjetivos-concordancia",
+     "wrong": [
+      "bom",
+      "boas",
+      "buena"
+     ],
+     "hint": "bom"
+    },
+    {
+     "text": "As perguntas são [fáceis].",
+     "tr": "Las preguntas son fáciles.",
+     "skill": "adjetivos-concordancia",
+     "wrong": [
+      "fácil",
+      "fáciles",
+      "fácils"
+     ],
+     "hint": "fácil"
+    },
+    {
+     "text": "Ela tem um carro [velho] e uma casa nova.",
+     "tr": "Ella tiene un carro viejo y una casa nueva.",
+     "skill": "adjetivos-concordancia",
+     "wrong": [
+      "velha",
+      "velhos",
+      "viejo"
+     ],
+     "hint": "velho"
+    },
+    {
+     "text": "Hoje é [primeiro] de maio.",
+     "tr": "Hoy es primero de mayo.",
+     "skill": "datas",
+     "wrong": [
+      "primeira",
+      "primer",
+      "primeiros"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Meu aniversário é [em] maio.",
+     "tr": "Mi cumpleaños es en mayo.",
+     "skill": "datas",
+     "wrong": [
+      "no",
+      "na",
+      "ao"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu trabalho [na] segunda-feira.",
+     "tr": "Trabajo el lunes.",
+     "skill": "datas",
+     "wrong": [
+      "em",
+      "no",
+      "o"
+     ]
+    },
+    {
+     "text": "A festa é [no] dia dez.",
+     "tr": "La fiesta es el día diez.",
+     "skill": "datas",
+     "wrong": [
+      "na",
+      "em",
+      "o"
+     ]
+    },
+    {
+     "text": "Ele chega [no] domingo.",
+     "tr": "Él llega el domingo.",
+     "skill": "datas",
+     "wrong": [
+      "na",
+      "em",
+      "o"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "A prova é [na] sexta-feira.",
+     "tr": "El examen es el viernes.",
+     "skill": "datas",
+     "wrong": [
+      "no",
+      "em",
+      "o"
+     ]
+    },
+    {
+     "text": "Eu [vou] [estudar] hoje à noite.",
+     "tr": "Voy a estudiar esta noche.",
+     "skill": "ir-mais-infinitivo",
+     "wrong": [
+      "vou a estudar",
+      "vou estudo",
+      "vai estudar"
+     ],
+     "hint": "ir + estudar",
+     "freeOrder": true
+    },
+    {
+     "text": "Nós [vamos] [jantar] em casa.",
+     "tr": "Vamos a cenar en la casa.",
+     "skill": "ir-mais-infinitivo",
+     "wrong": [
+      "vamos a jantar",
+      "vão jantar",
+      "vamos jantamos"
+     ],
+     "hint": "ir + jantar"
+    },
+    {
+     "text": "O que você [vai] [fazer] amanhã?",
+     "tr": "¿Qué vas a hacer mañana?",
+     "skill": "ir-mais-infinitivo",
+     "wrong": [
+      "vai a fazer",
+      "vai faz",
+      "vou fazer"
+     ],
+     "hint": "ir + fazer",
+     "freeOrder": true
+    },
+    {
+     "text": "Eles não [vão] [viajar] este ano.",
+     "tr": "Ellos no van a viajar este año.",
+     "skill": "ir-mais-infinitivo",
+     "wrong": [
+      "vão a viajar",
+      "vai viajar",
+      "vão viajam"
+     ],
+     "hint": "ir + viajar",
+     "freeOrder": true
+    },
+    {
+     "text": "Ela [vai] [comprar] um carro novo.",
+     "tr": "Ella va a comprar un carro nuevo.",
+     "skill": "ir-mais-infinitivo",
+     "wrong": [
+      "vai a comprar",
+      "vai compra",
+      "ir comprar"
+     ],
+     "hint": "ir + comprar"
+    },
+    {
+     "text": "Amanhã eu não [vou] [trabalhar].",
+     "tr": "Mañana no voy a trabajar.",
+     "skill": "ir-mais-infinitivo",
+     "wrong": [
+      "vou a trabalhar",
+      "vou trabalho",
+      "vai trabalhar"
+     ],
+     "hint": "ir + trabalhar",
+     "freeOrder": true
+    },
+    {
+     "text": "Eu [gosto] [de] café.",
+     "tr": "Me gusta el café.",
+     "skill": "gostos",
+     "wrong": [
+      "gosto",
+      "me gosta",
+      "gosto a"
+     ],
+     "hint": "gostar"
+    },
+    {
+     "text": "Ela não [gosta] [de] cozinhar.",
+     "tr": "A ella no le gusta cocinar.",
+     "skill": "gostos",
+     "wrong": [
+      "gosta",
+      "gosta a",
+      "se gosta"
+     ],
+     "hint": "gostar"
+    },
+    {
+     "text": "Nós [gostamos] [da] praia.",
+     "tr": "Nos gusta la playa.",
+     "skill": "gostos",
+     "wrong": [
+      "gostamos a",
+      "nos gosta a",
+      "gostamos na"
+     ],
+     "hint": "gostar"
+    },
+    {
+     "text": "Você [gosta] [de] música?",
+     "tr": "¿Te gusta la música?",
+     "skill": "gostos",
+     "wrong": [
+      "gosta",
+      "gosta a",
+      "te gosta"
+     ],
+     "hint": "gostar"
+    },
+    {
+     "text": "Eu [prefiro] café.",
+     "tr": "Prefiero café.",
+     "skill": "gostos",
+     "wrong": [
+      "prefero",
+      "prefere",
+      "prefiero"
+     ],
+     "hint": "preferir"
+    },
+    {
+     "text": "Eles [adoram] música.",
+     "tr": "A ellos les encanta la música.",
+     "skill": "gostos",
+     "wrong": [
+      "adoram de",
+      "adora",
+      "se adoram"
+     ],
+     "hint": "adorar"
+    },
+    {
+     "text": "Eu [preciso] [de] ajuda.",
+     "tr": "Necesito ayuda.",
+     "skill": "querer-poder-precisar-saber",
+     "wrong": [
+      "preciso",
+      "precisa de",
+      "preciso a"
+     ],
+     "hint": "precisar"
+    },
+    {
+     "text": "Você [pode] me ajudar?",
+     "tr": "¿Puedes ayudarme?",
+     "skill": "querer-poder-precisar-saber",
+     "wrong": [
+      "posso",
+      "poder",
+      "puede"
+     ],
+     "hint": "poder"
+    },
+    {
+     "text": "Eu [preciso] [trabalhar] hoje.",
+     "tr": "Necesito trabajar hoy.",
+     "skill": "querer-poder-precisar-saber",
+     "wrong": [
+      "preciso a trabalhar",
+      "preciso trabalho",
+      "precisa trabalhar"
+     ],
+     "hint": "precisar + trabalhar",
+     "freeOrder": true
+    },
+    {
+     "text": "Eu não [posso] sair agora.",
+     "tr": "No puedo salir ahora.",
+     "skill": "querer-poder-precisar-saber",
+     "wrong": [
+      "puedo",
+      "pode",
+      "podo"
+     ],
+     "hint": "poder",
+     "freeOrder": true
+    },
+    {
+     "text": "Ela [sabe] cozinhar.",
+     "tr": "Ella sabe cocinar.",
+     "skill": "querer-poder-precisar-saber",
+     "wrong": [
+      "sei",
+      "conhece",
+      "saber"
+     ],
+     "hint": "saber"
+    },
+    {
+     "text": "Nós [queremos] comprar pão.",
+     "tr": "Queremos comprar pan.",
+     "skill": "querer-poder-precisar-saber",
+     "wrong": [
+      "quer",
+      "querem",
+      "queremos de"
+     ],
+     "hint": "querer"
+    },
+    {
+     "text": "Eu estou com [dor] [de] cabeça.",
+     "tr": "Tengo dolor de cabeza.",
+     "skill": "dor-e-doenca",
+     "wrong": [
+      "dor",
+      "dor a",
+      "dói"
+     ]
+    },
+    {
+     "text": "Ele [está] [com] febre.",
+     "tr": "Él tiene fiebre.",
+     "skill": "dor-e-doenca",
+     "wrong": [
+      "é com",
+      "está",
+      "está de"
+     ]
+    },
+    {
+     "text": "Minhas costas [doem].",
+     "tr": "Me duele la espalda.",
+     "skill": "dor-e-doenca",
+     "wrong": [
+      "dói",
+      "doer",
+      "duelem"
+     ],
+     "hint": "doer"
+    },
+    {
+     "text": "Minha cabeça [dói] muito.",
+     "tr": "Me duele mucho la cabeza.",
+     "skill": "dor-e-doenca",
+     "wrong": [
+      "doem",
+      "doe",
+      "duele"
+     ],
+     "hint": "doer",
+     "freeOrder": true
+    },
+    {
+     "text": "Eu [preciso] [de] um médico.",
+     "tr": "Necesito un médico.",
+     "skill": "dor-e-doenca",
+     "wrong": [
+      "preciso",
+      "preciso a",
+      "precisa de"
+     ],
+     "hint": "precisar"
+    },
+    {
+     "text": "Ela está com dor [nas] costas.",
+     "tr": "Ella tiene dolor de espalda.",
+     "skill": "dor-e-doenca",
+     "wrong": [
+      "em as",
+      "nos",
+      "às"
+     ]
+    },
+    {
+     "text": "Eu [estou] [com] fome.",
+     "tr": "Tengo hambre.",
+     "skill": "estar-com",
+     "wrong": [
+      "sou com",
+      "estou",
+      "estou de"
+     ]
+    },
+    {
+     "text": "Ela está com [muita] sede.",
+     "tr": "Ella tiene mucha sed.",
+     "skill": "estar-com",
+     "wrong": [
+      "muito",
+      "muitas",
+      "muy"
+     ],
+     "hint": "muito"
+    },
+    {
+     "text": "Nós [estamos] [com] sono.",
+     "tr": "Tenemos sueño.",
+     "skill": "estar-com",
+     "wrong": [
+      "somos com",
+      "estamos",
+      "temos com"
+     ]
+    },
+    {
+     "text": "Ele está com [muito] medo.",
+     "tr": "Él tiene mucho miedo.",
+     "skill": "estar-com",
+     "wrong": [
+      "muita",
+      "muitos",
+      "muy"
+     ],
+     "hint": "muito",
+     "freeOrder": true
+    },
+    {
+     "text": "Você [está] [com] pressa?",
+     "tr": "¿Tienes afán?",
+     "skill": "estar-com",
+     "wrong": [
+      "é com",
+      "está",
+      "está de"
+     ]
+    },
+    {
+     "text": "Ela [tem] vinte anos.",
+     "tr": "Ella tiene veinte años.",
+     "skill": "estar-com",
+     "wrong": [
+      "está com",
+      "é",
+      "está"
+     ],
+     "hint": "ter",
+     "freeOrder": true
+    },
+    {
+     "text": "Eu vou [de] ônibus.",
+     "tr": "Voy en bus.",
+     "skill": "transporte-pegar-ir-de",
+     "wrong": [
+      "em",
+      "a",
+      "com"
+     ]
+    },
+    {
+     "text": "Nós vamos [a] pé.",
+     "tr": "Vamos a pie.",
+     "skill": "transporte-pegar-ir-de",
+     "wrong": [
+      "de",
+      "em",
+      "ao"
+     ]
+    },
+    {
+     "text": "Ela [pega] o metrô às oito.",
+     "tr": "Ella coge el metro a las ocho.",
+     "skill": "transporte-pegar-ir-de",
+     "wrong": [
+      "pego",
+      "pegar",
+      "pegam"
+     ],
+     "hint": "pegar",
+     "freeOrder": true
+    },
+    {
+     "text": "Eu vou [para] casa agora.",
+     "tr": "Voy para la casa ahora.",
+     "skill": "transporte-pegar-ir-de",
+     "wrong": [
+      "em",
+      "na",
+      "de"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eles vão para o trabalho [de] carro.",
+     "tr": "Ellos van al trabajo en carro.",
+     "skill": "transporte-pegar-ir-de",
+     "wrong": [
+      "em",
+      "a",
+      "por"
+     ]
+    },
+    {
+     "text": "Nós [pegamos] um táxi.",
+     "tr": "Cogemos un taxi.",
+     "skill": "transporte-pegar-ir-de",
+     "wrong": [
+      "pega",
+      "pegam",
+      "pegar"
+     ],
+     "hint": "pegar"
+    },
+    {
+     "text": "Eu queria [reservar] um quarto.",
+     "tr": "Quisiera reservar una habitación.",
+     "skill": "pedir-quarto-passagem",
+     "wrong": [
+      "reserva",
+      "reservo",
+      "a reservar"
+     ]
+    },
+    {
+     "text": "Tem um quarto [para] duas pessoas?",
+     "tr": "¿Hay una habitación para dos personas?",
+     "skill": "pedir-quarto-passagem",
+     "wrong": [
+      "por",
+      "a",
+      "em"
+     ]
+    },
+    {
+     "text": "Eu queria uma passagem [para] Salvador.",
+     "tr": "Quisiera un tiquete para Salvador.",
+     "skill": "pedir-quarto-passagem",
+     "wrong": [
+      "por",
+      "em",
+      "com"
+     ]
+    },
+    {
+     "text": "A que horas [sai] o ônibus?",
+     "tr": "¿A qué hora sale el bus?",
+     "skill": "pedir-quarto-passagem",
+     "wrong": [
+      "saem",
+      "sair",
+      "saio"
+     ],
+     "hint": "sair"
+    },
+    {
+     "text": "Eu quero uma passagem [de] ida e volta.",
+     "tr": "Quiero un tiquete de ida y vuelta.",
+     "skill": "pedir-quarto-passagem",
+     "wrong": [
+      "em",
+      "a",
+      "por"
+     ]
+    },
+    {
+     "text": "Nós vamos [ficar] três noites.",
+     "tr": "Vamos a quedarnos tres noches.",
+     "skill": "pedir-quarto-passagem",
+     "wrong": [
+      "ficamos",
+      "a ficar",
+      "ficar-se"
+     ],
+     "hint": "ficar"
+    },
+    {
+     "text": "Minha irmã é [médica].",
+     "tr": "Mi hermana es médica.",
+     "skill": "profissoes",
+     "wrong": [
+      "médico",
+      "médicas",
+      "medicina"
+     ],
+     "hint": "médico"
+    },
+    {
+     "text": "Eu [sou] professor.",
+     "tr": "Soy profesor.",
+     "skill": "profissoes",
+     "wrong": [
+      "estou",
+      "é",
+      "ser"
+     ],
+     "hint": "ser"
+    },
+    {
+     "text": "O que você [faz]?",
+     "tr": "¿A qué te dedicas?",
+     "skill": "profissoes",
+     "wrong": [
+      "é",
+      "está",
+      "faço"
+     ],
+     "hint": "fazer"
+    },
+    {
+     "text": "Meu pai trabalha [como] motorista.",
+     "tr": "Mi papá trabaja como conductor.",
+     "skill": "profissoes",
+     "wrong": [
+      "por",
+      "com",
+      "em"
+     ]
+    },
+    {
+     "text": "Ela [é] professora.",
+     "tr": "Ella es profesora.",
+     "skill": "profissoes",
+     "wrong": [
+      "está",
+      "são",
+      "sou"
+     ],
+     "hint": "ser"
+    },
+    {
+     "text": "Eu trabalho [em] um hospital.",
+     "tr": "Trabajo en un hospital.",
+     "skill": "profissoes",
+     "wrong": [
+      "de",
+      "a",
+      "por"
+     ]
+    },
+    {
+     "text": "[O] [senhor] quer um café?",
+     "tr": "¿Usted quiere un café? (a un hombre mayor)",
+     "skill": "tratamento-formal",
+     "wrong": [
+      "O senhora",
+      "Os senhor",
+      "Senhor o"
+     ]
+    },
+    {
+     "text": "[A] [senhora] fala espanhol?",
+     "tr": "¿Usted habla español? (a una mujer mayor)",
+     "skill": "tratamento-formal",
+     "wrong": [
+      "A senhor",
+      "O senhora",
+      "Senhora a"
+     ]
+    },
+    {
+     "text": "O senhor [pode] esperar?",
+     "tr": "¿Usted puede esperar?",
+     "skill": "tratamento-formal",
+     "wrong": [
+      "podem",
+      "posso",
+      "poder"
+     ],
+     "hint": "poder"
+    },
+    {
+     "text": "Ela diz: muito [obrigada]!",
+     "tr": "Ella dice: ¡muchas gracias!",
+     "skill": "tratamento-formal",
+     "wrong": [
+      "obrigado",
+      "obrigadas",
+      "obrigar"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Como [a] [senhora] está?",
+     "tr": "¿Cómo está usted? (a una mujer mayor)",
+     "skill": "tratamento-formal",
+     "wrong": [
+      "o senhora",
+      "a senhor",
+      "você senhora"
+     ]
+    },
+    {
+     "text": "A senhora [tem] reserva?",
+     "tr": "¿Usted tiene reserva?",
+     "skill": "tratamento-formal",
+     "wrong": [
+      "têm",
+      "tenho",
+      "tens que"
+     ],
+     "hint": "ter"
+    }
+   ],
+   "sampleBySkill": true,
+   "optional": true,
+   "questions": 22
+  },
+  {
+   "id": "pt-b1-u00-a2",
+   "unit": "pt-b1-u00",
+   "title": "Repaso de gramática: A2",
+   "level": "B1",
+   "kind": "grammar",
+   "sentences": [
+    {
+     "text": "Ontem eu [fui] ao cinema.",
+     "tr": "Ayer fui al cine.",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "foi",
+      "ia",
+      "vou"
+     ],
+     "hint": "ir",
+     "freeOrder": true
+    },
+    {
+     "text": "Nós [fizemos] um bolo.",
+     "tr": "Hicimos una torta.",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "fazemos",
+      "fizimos",
+      "fizeram"
+     ],
+     "hint": "fazer"
+    },
+    {
+     "text": "Eles não [vieram] à festa.",
+     "tr": "Ellos no vinieron a la fiesta.",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "veio",
+      "vinham",
+      "viram"
+     ],
+     "hint": "vir"
+    },
+    {
+     "text": "Eu [estive] em casa ontem.",
+     "tr": "Estuve en la casa ayer.",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "esteve",
+      "tive",
+      "estivi"
+     ],
+     "hint": "estar",
+     "freeOrder": true
+    },
+    {
+     "text": "Ela [trouxe] o jantar.",
+     "tr": "Ella trajo la cena.",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "trazeu",
+      "trouxeu",
+      "trouxi"
+     ],
+     "hint": "trazer"
+    },
+    {
+     "text": "Você [viu] o meu celular?",
+     "tr": "¿Viste mi celular?",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "vi",
+      "veio",
+      "viram"
+     ],
+     "hint": "ver"
+    },
+    {
+     "text": "Eu [tive] um problema no trabalho.",
+     "tr": "Tuve un problema en el trabajo.",
+     "skill": "preterito-perfeito",
+     "wrong": [
+      "teve",
+      "tivi",
+      "tenho"
+     ],
+     "hint": "ter"
+    },
+    {
+     "text": "Quando eu era criança, [morava] no campo.",
+     "tr": "Cuando era niño, vivía en el campo.",
+     "skill": "preterito-imperfeito",
+     "wrong": [
+      "morei",
+      "moro",
+      "moraba"
+     ],
+     "hint": "morar"
+    },
+    {
+     "text": "Nós [íamos] à escola a pé.",
+     "tr": "Íbamos a la escuela a pie.",
+     "skill": "preterito-imperfeito",
+     "wrong": [
+      "fomos",
+      "iam",
+      "ibamos"
+     ],
+     "hint": "ir"
+    },
+    {
+     "text": "Ela sempre [fazia] bolo no domingo.",
+     "tr": "Ella siempre hacía torta los domingos.",
+     "skill": "preterito-imperfeito",
+     "wrong": [
+      "fazeu",
+      "fez",
+      "faziam"
+     ],
+     "hint": "fazer",
+     "freeOrder": true
+    },
+    {
+     "text": "Eles [tinham] uma casa grande.",
+     "tr": "Ellos tenían una casa grande.",
+     "skill": "preterito-imperfeito",
+     "wrong": [
+      "tiveram",
+      "tinham de",
+      "tinha"
+     ],
+     "hint": "ter"
+    },
+    {
+     "text": "A minha avó [era] professora.",
+     "tr": "Mi abuela era profesora.",
+     "skill": "preterito-imperfeito",
+     "wrong": [
+      "foi",
+      "estava",
+      "eram"
+     ],
+     "hint": "ser"
+    },
+    {
+     "text": "Antes, eu não [gostava] [de] café.",
+     "tr": "Antes no me gustaba el café.",
+     "skill": "preterito-imperfeito",
+     "wrong": [
+      "gostei de",
+      "gostava",
+      "gostaba de"
+     ],
+     "hint": "gostar"
+    },
+    {
+     "text": "Eu dormia quando você [ligou].",
+     "tr": "Yo dormía cuando llamaste.",
+     "skill": "perfeito-vs-imperfeito",
+     "wrong": [
+      "ligava",
+      "liga",
+      "ligar"
+     ],
+     "hint": "ligar"
+    },
+    {
+     "text": "Quando eu cheguei, ela [estava] em casa.",
+     "tr": "Cuando llegué, ella estaba en la casa.",
+     "skill": "perfeito-vs-imperfeito",
+     "wrong": [
+      "esteve",
+      "está",
+      "estive"
+     ],
+     "hint": "estar"
+    },
+    {
+     "text": "Eu sempre acordava cedo, mas ontem [acordei] tarde.",
+     "tr": "Siempre me despertaba temprano, pero ayer me desperté tarde.",
+     "skill": "perfeito-vs-imperfeito",
+     "wrong": [
+      "acordava",
+      "acordo",
+      "acordou"
+     ],
+     "hint": "acordar",
+     "freeOrder": true
+    },
+    {
+     "text": "Enquanto eu cozinhava, ele [lia] um livro.",
+     "tr": "Mientras yo cocinaba, él leía un libro.",
+     "skill": "perfeito-vs-imperfeito",
+     "wrong": [
+      "leu",
+      "lê",
+      "liam"
+     ],
+     "hint": "ler"
+    },
+    {
+     "text": "Eu [tinha] dez anos quando mudei de cidade.",
+     "tr": "Tenía diez años cuando cambié de ciudad.",
+     "skill": "perfeito-vs-imperfeito",
+     "wrong": [
+      "tive",
+      "tenho",
+      "era"
+     ],
+     "hint": "ter",
+     "freeOrder": true
+    },
+    {
+     "text": "[Eram] oito horas quando ele saiu.",
+     "tr": "Eran las ocho cuando él salió.",
+     "skill": "perfeito-vs-imperfeito",
+     "wrong": [
+      "Foram",
+      "Era",
+      "Estavam"
+     ],
+     "hint": "ser"
+    },
+    {
+     "text": "Amanhã eu [terei] uma prova.",
+     "tr": "Mañana tendré un examen.",
+     "skill": "futuro-do-presente",
+     "wrong": [
+      "tenerei",
+      "teria",
+      "terá"
+     ],
+     "hint": "ter, en una sola palabra",
+     "freeOrder": true
+    },
+    {
+     "text": "Eles [farão] uma festa.",
+     "tr": "Ellos harán una fiesta.",
+     "skill": "futuro-do-presente",
+     "wrong": [
+      "fazerão",
+      "fariam",
+      "fará"
+     ],
+     "hint": "fazer, en una sola palabra"
+    },
+    {
+     "text": "Ela [dirá] o preço.",
+     "tr": "Ella dirá el precio.",
+     "skill": "futuro-do-presente",
+     "wrong": [
+      "dizerá",
+      "diria",
+      "direi"
+     ],
+     "hint": "dizer, en una sola palabra"
+    },
+    {
+     "text": "Nós [viajaremos] no verão.",
+     "tr": "Viajaremos en el verano.",
+     "skill": "futuro-do-presente",
+     "wrong": [
+      "viajaríamos",
+      "viajarão",
+      "viajamos"
+     ],
+     "hint": "viajar, en una sola palabra"
+    },
+    {
+     "text": "Você [vai] [trazer] o livro?",
+     "tr": "¿Vas a traer el libro?",
+     "skill": "futuro-do-presente",
+     "wrong": [
+      "vai a trazer",
+      "vai traz",
+      "vou trazer"
+     ],
+     "hint": "ir + trazer"
+    },
+    {
+     "text": "Eu [estarei] em casa às oito.",
+     "tr": "Estaré en la casa a las ocho.",
+     "skill": "futuro-do-presente",
+     "wrong": [
+      "estaria",
+      "estará",
+      "serei"
+     ],
+     "hint": "estar, en una sola palabra",
+     "freeOrder": true
+    },
+    {
+     "text": "O meu carro é [maior] que o seu.",
+     "tr": "Mi carro es más grande que el tuyo.",
+     "skill": "comparativos",
+     "wrong": [
+      "mais grande",
+      "mais maior",
+      "melhor"
+     ],
+     "hint": "grande"
+    },
+    {
+     "text": "Esta comida é [melhor] que aquela.",
+     "tr": "Esta comida es mejor que aquella.",
+     "skill": "comparativos",
+     "wrong": [
+      "mais boa",
+      "mais melhor",
+      "maior"
+     ],
+     "hint": "bom"
+    },
+    {
+     "text": "Ela é tão alta [quanto] o irmão.",
+     "tr": "Ella es tan alta como el hermano.",
+     "skill": "comparativos",
+     "wrong": [
+      "que",
+      "de",
+      "mais"
+     ]
+    },
+    {
+     "text": "O trânsito está [pior] do que ontem.",
+     "tr": "El tráfico está peor que ayer.",
+     "skill": "comparativos",
+     "wrong": [
+      "mais ruim",
+      "mais pior",
+      "menor"
+     ],
+     "hint": "ruim",
+     "freeOrder": true
+    },
+    {
+     "text": "Ele trabalha [menos] [do] [que] eu.",
+     "tr": "Él trabaja menos que yo.",
+     "skill": "comparativos",
+     "wrong": [
+      "menos de que",
+      "menor que",
+      "menos como"
+     ]
+    },
+    {
+     "text": "Eu tenho [tantos] livros quanto você.",
+     "tr": "Tengo tantos libros como tú.",
+     "skill": "comparativos",
+     "wrong": [
+      "tão",
+      "tanto",
+      "tantas"
+     ],
+     "hint": "tanto"
+    },
+    {
+     "text": "[Faça] o jantar, por favor.",
+     "tr": "Haga la cena, por favor.",
+     "skill": "imperativo",
+     "wrong": [
+      "Fazer",
+      "Faço",
+      "Fazem"
+     ],
+     "hint": "fazer"
+    },
+    {
+     "text": "Não [esqueça] a chave.",
+     "tr": "No olvide la llave.",
+     "skill": "imperativo",
+     "wrong": [
+      "esquecer",
+      "esqueço",
+      "esqueceu"
+     ],
+     "hint": "esquecer"
+    },
+    {
+     "text": "[Abra] a janela.",
+     "tr": "Abra la ventana.",
+     "skill": "imperativo",
+     "wrong": [
+      "Abrir",
+      "Abro",
+      "Abriu"
+     ],
+     "hint": "abrir"
+    },
+    {
+     "text": "Não [venha] tarde.",
+     "tr": "No venga tarde.",
+     "skill": "imperativo",
+     "wrong": [
+      "vir",
+      "venho",
+      "vinha"
+     ],
+     "hint": "vir",
+     "freeOrder": true
+    },
+    {
+     "text": "[Coloque] o sal no molho.",
+     "tr": "Ponga la sal en la salsa.",
+     "skill": "imperativo",
+     "wrong": [
+      "Colocar",
+      "Coloco",
+      "Colocou"
+     ],
+     "hint": "colocar"
+    },
+    {
+     "text": "[Traga] a conta, por favor.",
+     "tr": "Traiga la cuenta, por favor.",
+     "skill": "imperativo",
+     "wrong": [
+      "Trazer",
+      "Trago",
+      "Traza"
+     ],
+     "hint": "trazer"
+    },
+    {
+     "text": "Eu [te] ligo amanhã.",
+     "tr": "Te llamo mañana.",
+     "skill": "pronomes-objeto",
+     "wrong": [
+      "tu",
+      "ti",
+      "si"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Ela [me] deu um presente.",
+     "tr": "Ella me dio un regalo.",
+     "skill": "pronomes-objeto",
+     "wrong": [
+      "eu",
+      "mim",
+      "se"
+     ]
+    },
+    {
+     "text": "Esse presente é para [mim].",
+     "tr": "Ese regalo es para mí.",
+     "skill": "pronomes-objeto",
+     "wrong": [
+      "me",
+      "eu",
+      "meu"
+     ]
+    },
+    {
+     "text": "Eu [lhe] dei o livro.",
+     "tr": "Le di el libro.",
+     "skill": "pronomes-objeto",
+     "wrong": [
+      "o",
+      "ele",
+      "le"
+     ]
+    },
+    {
+     "text": "Eles [nos] ajudaram muito.",
+     "tr": "Ellos nos ayudaron mucho.",
+     "skill": "pronomes-objeto",
+     "wrong": [
+      "nós",
+      "a nós",
+      "nosso"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "O Pedro? Eu [o] vi ontem.",
+     "tr": "¿Pedro? Lo vi ayer.",
+     "skill": "pronomes-objeto",
+     "wrong": [
+      "lhe",
+      "lo",
+      "se"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu moro aqui [há] dois anos.",
+     "tr": "Vivo aquí hace dos años.",
+     "skill": "tempo-ja-ainda",
+     "wrong": [
+      "desde",
+      "em",
+      "ainda"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Ela trabalha aqui [desde] janeiro.",
+     "tr": "Ella trabaja aquí desde enero.",
+     "skill": "tempo-ja-ainda",
+     "wrong": [
+      "há",
+      "de",
+      "já"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu [ainda] [não] terminei.",
+     "tr": "Todavía no he terminado.",
+     "skill": "tempo-ja-ainda",
+     "wrong": [
+      "já não",
+      "ainda",
+      "não já"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Você [já] comeu?",
+     "tr": "¿Ya comiste?",
+     "skill": "tempo-ja-ainda",
+     "wrong": [
+      "ainda",
+      "desde",
+      "há"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Ele [ainda] está dormindo.",
+     "tr": "Él todavía está durmiendo.",
+     "skill": "tempo-ja-ainda",
+     "wrong": [
+      "já",
+      "nunca",
+      "desde"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Ela não mora [mais] aqui.",
+     "tr": "Ella ya no vive aquí.",
+     "skill": "tempo-ja-ainda",
+     "wrong": [
+      "já",
+      "ainda",
+      "desde"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu sonhei [com] você.",
+     "tr": "Soñé contigo.",
+     "skill": "verbos-preposicao",
+     "wrong": [
+      "em",
+      "de",
+      "a"
+     ]
+    },
+    {
+     "text": "Nós confiamos [em] você.",
+     "tr": "Confiamos en ti.",
+     "skill": "verbos-preposicao",
+     "wrong": [
+      "de",
+      "com",
+      "a"
+     ]
+    },
+    {
+     "text": "Eu penso [em] você todo dia.",
+     "tr": "Pienso en ti todos los días.",
+     "skill": "verbos-preposicao",
+     "wrong": [
+      "com",
+      "a",
+      "por"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Ele gosta [de] dormir tarde.",
+     "tr": "A él le gusta dormir tarde.",
+     "skill": "verbos-preposicao",
+     "wrong": [
+      "a",
+      "em",
+      "com"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu preciso [de] um favor.",
+     "tr": "Necesito un favor.",
+     "skill": "verbos-preposicao",
+     "wrong": [
+      "a",
+      "em",
+      "por"
+     ]
+    },
+    {
+     "text": "Nós participamos [da] festa.",
+     "tr": "Participamos en la fiesta.",
+     "skill": "verbos-preposicao",
+     "wrong": [
+      "a",
+      "com a",
+      "à"
+     ]
+    },
+    {
+     "text": "Estava com febre, [por] [isso] eu fiquei em casa.",
+     "tr": "Tenía fiebre, por eso me quedé en la casa.",
+     "skill": "conectores-a2",
+     "wrong": [
+      "porque",
+      "mas",
+      "embora"
+     ]
+    },
+    {
+     "text": "Eu gosto da casa, [mas] é cara.",
+     "tr": "Me gusta la casa, pero es cara.",
+     "skill": "conectores-a2",
+     "wrong": [
+      "porque",
+      "por isso",
+      "embora"
+     ]
+    },
+    {
+     "text": "[Embora] seja caro, eu vou comprar.",
+     "tr": "Aunque sea caro, lo voy a comprar.",
+     "skill": "conectores-a2",
+     "wrong": [
+      "Mas",
+      "Porém",
+      "Porque"
+     ]
+    },
+    {
+     "text": "Eu fui à festa [apesar] [do] cansaço.",
+     "tr": "Fui a la fiesta a pesar del cansancio.",
+     "skill": "conectores-a2",
+     "wrong": [
+      "apesar o",
+      "embora o",
+      "apesar de o"
+     ]
+    },
+    {
+     "text": "Ele lê [enquanto] come.",
+     "tr": "Él lee mientras come.",
+     "skill": "conectores-a2",
+     "wrong": [
+      "portanto",
+      "embora",
+      "porém"
+     ]
+    },
+    {
+     "text": "Eu estudo [porque] quero viajar.",
+     "tr": "Estudio porque quiero viajar.",
+     "skill": "conectores-a2",
+     "wrong": [
+      "por que",
+      "por isso",
+      "mas"
+     ]
+    },
+    {
+     "text": "Ele fala [lentamente].",
+     "tr": "Él habla lentamente.",
+     "skill": "adverbios-mente",
+     "wrong": [
+      "lentomente",
+      "lentamento",
+      "lentemente"
+     ],
+     "hint": "lento"
+    },
+    {
+     "text": "Ela terminou [facilmente].",
+     "tr": "Ella terminó fácilmente.",
+     "skill": "adverbios-mente",
+     "wrong": [
+      "facilemente",
+      "facilamente",
+      "fáceis"
+     ],
+     "hint": "fácil"
+    },
+    {
+     "text": "[Felizmente], ele chegou bem.",
+     "tr": "Afortunadamente, él llegó bien.",
+     "skill": "adverbios-mente",
+     "wrong": [
+      "Felizemente",
+      "Felizamente",
+      "Felizes"
+     ],
+     "hint": "feliz",
+     "freeOrder": true
+    },
+    {
+     "text": "Nós comemos [rapidamente].",
+     "tr": "Comimos rápidamente.",
+     "skill": "adverbios-mente",
+     "wrong": [
+      "rapidomente",
+      "rapidemente",
+      "rápida"
+     ],
+     "hint": "rápido"
+    },
+    {
+     "text": "Ela dirige [muito] [bem].",
+     "tr": "Ella maneja muy bien.",
+     "skill": "adverbios-mente",
+     "wrong": [
+      "muito boa",
+      "bem muito",
+      "muita bem"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Eu [normalmente] acordo cedo.",
+     "tr": "Normalmente me despierto temprano.",
+     "skill": "adverbios-mente",
+     "wrong": [
+      "normalemente",
+      "normalamente",
+      "normais"
+     ],
+     "hint": "normal",
+     "freeOrder": true
+    },
+    {
+     "text": "Quando eu cheguei, ela já [tinha] [saído].",
+     "tr": "Cuando llegué, ella ya había salido.",
+     "skill": "participio-mais-que-perfeito",
+     "wrong": [
+      "tinha sair",
+      "tem saído",
+      "era saído"
+     ],
+     "hint": "ter + sair",
+     "freeOrder": true
+    },
+    {
+     "text": "A porta está [aberta].",
+     "tr": "La puerta está abierta.",
+     "skill": "participio-mais-que-perfeito",
+     "wrong": [
+      "abrida",
+      "aberto",
+      "abrindo"
+     ],
+     "hint": "abrir"
+    },
+    {
+     "text": "Nós já [tínhamos] [comido].",
+     "tr": "Ya habíamos comido.",
+     "skill": "participio-mais-que-perfeito",
+     "wrong": [
+      "tínhamos comer",
+      "temos comido",
+      "tinham comido"
+     ],
+     "hint": "ter + comer",
+     "freeOrder": true
+    },
+    {
+     "text": "Eu nunca [tinha] [visto] esse filme.",
+     "tr": "Nunca había visto esa película.",
+     "skill": "participio-mais-que-perfeito",
+     "wrong": [
+      "tinha vido",
+      "tinha ver",
+      "tenho visto"
+     ],
+     "hint": "ter + ver"
+    },
+    {
+     "text": "Eles já [tinham] [feito] o jantar.",
+     "tr": "Ellos ya habían hecho la cena.",
+     "skill": "participio-mais-que-perfeito",
+     "wrong": [
+      "tinham fazido",
+      "tinha feito",
+      "tinham fazer"
+     ],
+     "hint": "ter + fazer",
+     "freeOrder": true
+    },
+    {
+     "text": "Ela já [tinha] [escrito] a mensagem.",
+     "tr": "Ella ya había escrito el mensaje.",
+     "skill": "participio-mais-que-perfeito",
+     "wrong": [
+      "tinha escrevido",
+      "tinha escrever",
+      "tem escrito"
+     ],
+     "hint": "ter + escrever",
+     "freeOrder": true
+    }
+   ],
+   "sampleBySkill": true,
+   "optional": true,
+   "questions": 12
+  }
+ ],
+ "description": "Una pregunta por cada punto de los niveles anteriores, distintas cada vez que lo repites. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar."
+}
