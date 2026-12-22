@@ -196,6 +196,24 @@ export const PALETTES: Palette[] = [
       edge: 'oklch(0.72 0.13 52 / 0.36)',
     },
   ),
+  palette(
+    {
+      id: 'ciudad-prohibida',
+      name: 'Ciudad Prohibida',
+      native: '紫禁城',
+      group: 'zh',
+      description: 'Laca roja de los muros y el verde azulado de los aleros.',
+    },
+    neutrals(30, 2.2, 20),
+    { accent: 'oklch(0.48 0.17 28)', secondary: 'oklch(0.55 0.09 190)', edge: 'oklch(0.55 0.09 190 / 0.4)' },
+    { accent: 'oklch(0.72 0.14 30)', secondary: 'oklch(0.74 0.09 188)', edge: 'oklch(0.74 0.09 188 / 0.34)', ...deep(25, 0.03) },
+  ),
+  palette(
+    { id: 'oolong', name: 'Té oolong', native: '乌龙茶', group: 'zh', description: 'Té tostado en tazas de celadón.' },
+    neutrals(75, 2.4, 55),
+    { accent: 'oklch(0.42 0.07 55)', secondary: 'oklch(0.58 0.08 160)', edge: 'oklch(0.58 0.08 160 / 0.4)' },
+    { accent: 'oklch(0.76 0.08 65)', secondary: 'oklch(0.74 0.08 160)', edge: 'oklch(0.74 0.08 160 / 0.34)', ...deep(55, 0.025) },
+  ),
   // ---------- portugués ----------
   palette(
     {
@@ -241,6 +259,41 @@ export const PALETTES: Palette[] = [
       line: 'oklch(0.305 0.022 215)',
     },
   ),
+  palette(
+    { id: 'amazonia', name: 'Amazonia', native: 'Amazônia', group: 'pt', description: 'Selva profunda y el azul del guacamayo.' },
+    neutrals(145, 2.2, 155),
+    { accent: 'oklch(0.42 0.09 152)', secondary: 'oklch(0.52 0.14 248)', edge: 'oklch(0.52 0.14 248 / 0.4)' },
+    {
+      accent: 'oklch(0.76 0.11 152)',
+      secondary: 'oklch(0.72 0.11 245)',
+      edge: 'oklch(0.72 0.11 245 / 0.34)',
+      ...deep(155, 0.03),
+    },
+  ),
+  palette(
+    {
+      id: 'carnaval',
+      name: 'Carnaval',
+      native: 'Carnaval',
+      group: 'pt',
+      description: 'Plumas magenta y turquesa del sambódromo.',
+    },
+    neutrals(340, 2.2, 340),
+    { accent: 'oklch(0.5 0.2 340)', secondary: 'oklch(0.58 0.1 195)', edge: 'oklch(0.58 0.1 195 / 0.4)' },
+    { accent: 'oklch(0.74 0.15 340)', secondary: 'oklch(0.76 0.1 195)', edge: 'oklch(0.76 0.1 195 / 0.34)', ...deep(330, 0.035) },
+  ),
+  palette(
+    {
+      id: 'douro',
+      name: 'Duero',
+      native: 'Douro',
+      group: 'pt',
+      description: 'Barricas de roble del vino de Oporto y el río Duero.',
+    },
+    neutrals(65, 2.2, 50),
+    { accent: 'oklch(0.44 0.08 55)', secondary: 'oklch(0.57 0.08 205)', edge: 'oklch(0.57 0.08 205 / 0.4)' },
+    { accent: 'oklch(0.76 0.08 60)', secondary: 'oklch(0.74 0.08 205)', edge: 'oklch(0.74 0.08 205 / 0.34)', ...deep(50, 0.025) },
+  ),
   // ---------- alemán ----------
   palette(
     {
@@ -272,6 +325,36 @@ export const PALETTES: Palette[] = [
     neutrals(125, 0.9, 150),
     { accent: 'oklch(0.45 0.08 158)', secondary: 'oklch(0.58 0.16 15)' },
     { accent: 'oklch(0.76 0.1 155)', secondary: 'oklch(0.68 0.15 15)' },
+  ),
+  palette(
+    {
+      id: 'hamburgo',
+      name: 'Hamburgo',
+      native: 'Speicherstadt',
+      group: 'de',
+      description: 'Ladrillo de los almacenes del puerto y techos de cobre verde.',
+    },
+    neutrals(40, 2, 30),
+    { accent: 'oklch(0.46 0.13 32)', secondary: 'oklch(0.58 0.08 178)', edge: 'oklch(0.58 0.08 178 / 0.4)' },
+    { accent: 'oklch(0.72 0.12 34)', secondary: 'oklch(0.75 0.08 178)', edge: 'oklch(0.75 0.08 178 / 0.34)', ...deep(30, 0.028) },
+  ),
+  palette(
+    {
+      id: 'baviera',
+      name: 'Baviera',
+      native: 'Bayern',
+      group: 'de',
+      description: 'Cielo azul y blanco de Baviera y prados de los Alpes.',
+    },
+    neutrals(235, 2, 245),
+    { accent: 'oklch(0.48 0.13 242)', secondary: 'oklch(0.57 0.11 145)', edge: 'oklch(0.57 0.11 145 / 0.4)' },
+    { accent: 'oklch(0.76 0.1 240)', secondary: 'oklch(0.74 0.1 145)', edge: 'oklch(0.74 0.1 145 / 0.34)', ...deep(245, 0.035) },
+  ),
+  palette(
+    { id: 'rin', name: 'Valle del Rin', native: 'Rheintal', group: 'de', description: 'Pizarra de las laderas y uva riesling.' },
+    neutrals(115, 1.6, 260),
+    { accent: 'oklch(0.38 0.035 262)', secondary: 'oklch(0.58 0.11 125)', edge: 'oklch(0.58 0.11 125 / 0.4)' },
+    { accent: 'oklch(0.8 0.035 255)', secondary: 'oklch(0.74 0.1 125)', edge: 'oklch(0.74 0.1 125 / 0.34)', ...deep(260, 0.02) },
   ),
   // ---------- inglés ----------
   palette(
