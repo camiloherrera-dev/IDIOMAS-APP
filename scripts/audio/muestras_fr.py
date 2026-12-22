@@ -43,6 +43,7 @@ def generar(out, voz, fn, sr):
     t0 = time.time(); dur = 0.0
     for i, frase in enumerate(FRASES, 1):
         a = fn(frase)
+        if len(a) == 0: sys.exit(f'{voz}: audio vacío para «{frase}»')
         dur += len(a) / sr
         to_mp3(a, sr, f'{out}/{voz}_{i:02d}.mp3')
     print(f'{voz}: {dur:.1f} s de audio en {time.time() - t0:.1f} s', flush=True)
@@ -142,7 +143,7 @@ def sherpa(out, models):
     tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
         kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=f'{d}/model.onnx', voices=f'{d}/voices.bin', tokens=f'{d}/tokens.txt',
                                                        data_dir=f'{d}/espeak-ng-data', dict_dir=f'{d}/dict',
-                                                       lexicon=f'{d}/lexicon-us-en.txt,{d}/lexicon-zh.txt', lang='fr-fr'),
+                                                       lexicon=f'{d}/lexicon-us-en.txt,{d}/lexicon-zh.txt', lang='fr'),
         num_threads=th)))
     seg = generar(out, 'kokoro_ff_siwis', lambda t: tts.generate(t, sid=30, speed=1.0).samples, tts.sample_rate)
     voces.append(dict(voz='kokoro_ff_siwis', motor='Kokoro kokoro-multi-lang-v1_0, ff_siwis (sid 30)', segundos=seg,
@@ -190,7 +191,7 @@ def magpie(out):
 def leeme(carpeta, whisper=None):
     voces = []
     for j in sorted(glob.glob(f'{carpeta}/*.json')):
-        voces += json.load(open(j)); os.remove(j)
+        voces += json.load(open(j))
     trans = {}
     if whisper:
         import sherpa_onnx, numpy as np

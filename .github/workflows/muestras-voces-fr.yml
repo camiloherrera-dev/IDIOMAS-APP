@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   pocket:
+    if: ${{ !contains(github.event.head_commit.message, '[solo-sherpa]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -59,6 +60,7 @@ jobs:
           retention-days: 3
 
   piper:
+    if: ${{ !contains(github.event.head_commit.message, '[solo-sherpa]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -91,6 +93,7 @@ jobs:
           retention-days: 3
 
   magpie:
+    if: ${{ !contains(github.event.head_commit.message, '[solo-sherpa]') }}
     # opcional: si NeMo no se instala o va demasiado lento en CPU, el resto sigue
     runs-on: ubuntu-latest
     timeout-minutes: 50
@@ -143,7 +146,13 @@ jobs:
           pip install -q "sherpa-onnx<2" numpy
           mkdir -p models && cd models
           curl -sSL --fail https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj
-          cd .. && python3 -I scripts/audio/muestras_fr.py leeme partes models/sherpa-onnx-whisper-small
+          cd ..
+          # conservar las muestras de corridas anteriores que esta corrida no regeneró
+          if git fetch -q origin audio-out/muestras-fr; then
+            git archive FETCH_HEAD muestras-voces-fr | tar x && cp -n muestras-voces-fr/* partes/ && rm -rf muestras-voces-fr
+          fi
+          rm -f partes/LEEME.txt
+          python3 -I scripts/audio/muestras_fr.py leeme partes models/sherpa-onnx-whisper-small
       - uses: actions/upload-artifact@v4
         with:
           name: muestras-voces-fr
