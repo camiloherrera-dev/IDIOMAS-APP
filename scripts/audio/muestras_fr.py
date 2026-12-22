@@ -136,7 +136,7 @@ def sherpa(out, models):
 def piper(out, models):
     from piper import PiperVoice
     import numpy as np
-    v = PiperVoice.load(f'{models}/fr_FR-mls_1840-low.onnx')
+    v = PiperVoice.load(glob.glob(f'{models}/*mls_1840*.onnx')[0])
     sr = v.config.sample_rate
 
     def fn(t):

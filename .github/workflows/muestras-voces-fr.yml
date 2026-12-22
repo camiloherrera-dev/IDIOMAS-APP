@@ -25,7 +25,7 @@ jobs:
       - name: Dependencias
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q pocket-tts soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q pocket-tts "tokenizers<1" soundfile --extra-index-url https://download.pytorch.org/whl/cpu
       - name: Generar
         run: python3 -I scripts/audio/muestras_fr.py pocket salida
       - uses: actions/upload-artifact@v4
@@ -69,11 +69,19 @@ jobs:
       - name: Dependencias y modelo
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q "piper-tts>=1.3" soundfile numpy
-          mkdir -p models
-          H=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/mls_1840/low
-          curl -sSL --fail -o models/fr_FR-mls_1840-low.onnx $H/fr_FR-mls_1840-low.onnx
-          curl -sSL --fail -o models/fr_FR-mls_1840-low.onnx.json $H/fr_FR-mls_1840-low.onnx.json
+          pip install -q "piper-tts>=1.3" soundfile numpy huggingface_hub
+          python3 - <<'PY'
+          from huggingface_hub import list_repo_files, hf_hub_download
+          import shutil, os
+          fs = [f for f in list_repo_files('rhasspy/piper-voices') if f.startswith('fr/') and f.endswith(('.onnx', '.onnx.json', '.md'))]
+          print('\n'.join(fs))
+          os.makedirs('models', exist_ok=True)
+          for f in fs:
+              if 'mls_1840' in f:
+                  shutil.copy(hf_hub_download('rhasspy/piper-voices', f), 'models/' + f.split('/')[-1])
+                  if f.endswith('.md'): print(open('models/' + f.split('/')[-1]).read())
+          PY
+          ls -la models
       - name: Generar
         run: python3 -I scripts/audio/muestras_fr.py piper salida models
       - uses: actions/upload-artifact@v4
@@ -95,8 +103,10 @@ jobs:
       - name: Dependencias
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "nemo_toolkit[tts]" soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+          # torch.jit.script ya no existe en las torch más nuevas y NeMo lo usa al importar
+          pip install -q "torch==2.9.1" "torchaudio==2.9.1" --index-url https://download.pytorch.org/whl/cpu
+          echo "torch==2.9.1" > c.txt; echo "torchaudio==2.9.1" >> c.txt
+          pip install -q "nemo_toolkit[tts]" soundfile -c c.txt --extra-index-url https://download.pytorch.org/whl/cpu
       - name: Generar (máximo 25 minutos)
         timeout-minutes: 25
         run: python3 -I scripts/audio/muestras_fr.py magpie salida
