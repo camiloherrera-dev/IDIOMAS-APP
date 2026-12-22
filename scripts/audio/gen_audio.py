@@ -141,6 +141,11 @@ def number_words(t, lang):
     return re.sub(r'\d[\d.]*(,\d+)?', rep, t)
 
 
+def roman(r):
+    v = [{'i': 1, 'v': 5, 'x': 10}[c] for c in r]
+    return sum(-a if a < b else a for a, b in zip(v, v[1:] + [0]))
+
+
 def letters(t, lang):
     t = t.lower()
     if lang == 'de':
@@ -148,6 +153,8 @@ def letters(t, lang):
         t = re.sub(r'\b(\d{1,2})[:.](\d{2})(\s*uhr)?', r'\1 uhr \2', t)  # 8:15 Uhr y 8.15 Uhr = acht Uhr fünfzehn
     elif lang == 'pt':
         t = re.sub(r'r\$\s*(\d[\d.,]*)', r'\1 reais', t).replace('%', ' por cento ').replace('€', ' euros ')
+        # «século XVIII» = século dezoito
+        t = re.sub(r'(?<=século )[xvi]+\b', lambda m: str(roman(m[0])), t)
         t = re.sub(r'\b(\d{1,2})\s*h\s*(\d{2})?\b', lambda m: f'{m[1]} horas' + (f' {m[2]}' if m[2] else ''), t)
     elif lang == 'en':
         # Whisper escribe cifras, símbolos y a veces la ortografía británica: se igualan con el texto en letras
@@ -169,6 +176,9 @@ def letters(t, lang):
         t = re.sub(r'\buma\b', 'um', t)
         # Whisper oye «tem» (la forma de «ele tem» en el habla de Brasil) como «tenho» o «tenha»: se igualan
         t = re.sub(r'\btenh[oa]\b', 'tem', t)
+        # homófonos: Whisper elige una grafía cualquiera aunque el audio esté bien («há»/«a», «cê»/«se», «passo»/«paço»)
+        t = re.sub(r'\bh', '', t)
+        t = re.sub(r'c(?=[eiéêí])', 's', t.replace('ç', 's')).replace('ss', 's')
     t = unicodedata.normalize('NFD', t)
     return ''.join(c for c in t if c.isalnum() and not unicodedata.combining(c))
 

@@ -19,6 +19,8 @@ export interface LanguageContent {
   units: Unit[];
   vocab: Term[];
   guides: Guide[];
+  /** forma de una palabra (en minúscula) → significado, para tocar cualquier palabra de una lectura («deixei») */
+  glossary?: Record<string, string>;
   /** ids de términos de versiones anteriores del curso → id actual (las tarjetas viejas siguen sirviendo) */
   legacy?: Record<string, string>;
   /** ids de lecciones de versiones anteriores → id actual (para conservar el progreso) */

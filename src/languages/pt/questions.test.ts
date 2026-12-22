@@ -1,5 +1,14 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { buildLessonSession, contentIndex, drillFor, flattenLessons, sentenceExercise, termMap } from '@/core/lessons';
+import { readingTokens } from '@/core/exercises/Reading';
+import {
+  buildLessonSession,
+  contentIndex,
+  drillFor,
+  flattenLessons,
+  readingsOf,
+  sentenceExercise,
+  termMap,
+} from '@/core/lessons';
 import { sameSense } from '@/core/lessons/hard';
 import type { LanguageContent, Term } from '@/core/types';
 import pt from './language.config';
@@ -56,5 +65,33 @@ describe('preguntas del curso de portugués', () => {
     const find = (w: string) => pool.find((t) => t.term === w)!;
     expect(drillFor('write', find('rodovia'), pool, pt)!.answers).toContain('estrada');
     expect(drillFor('write', find('autocarro'), pool, pt)!.answers).toEqual(['autocarro']);
+  });
+});
+
+describe('glosario de las lecturas en portugués', () => {
+  it('tocar cualquier palabra de una lectura muestra su significado', () => {
+    const names = new Set<string>();
+    const missing = new Set<string>();
+    let total = 0;
+    for (const set of readingsOf(content))
+      for (const token of readingTokens({ text: String(set.exercises[0].text) }).flat()) {
+        if (!/\p{L}/u.test(token.word)) continue;
+        total++;
+        if (content.glossary?.[token.word.toLowerCase()]) continue;
+        if (/^\p{Lu}/u.test(token.word)) names.add(token.word);
+        else missing.add(token.word);
+      }
+    expect(total).toBeGreaterThan(4000);
+    expect([...missing]).toEqual([]);
+    expect(names.size).toBeLessThan(30); // Marta, Salvador, Manaus…
+    expect(content.glossary?.deixei).toBe('de «deixar»: dejar');
+  });
+
+  it('el guion de adentro de una palabra se conserva', () => {
+    expect(readingTokens({ text: 'Na segunda-feira, «disse-me».' })[0].map((t) => t.word)).toEqual([
+      'Na',
+      'segunda-feira',
+      'disse-me',
+    ]);
   });
 });
