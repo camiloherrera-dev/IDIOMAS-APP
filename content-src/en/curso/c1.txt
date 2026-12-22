@@ -6,6 +6,7 @@ variable = variable #s
   id: en-c1-0001
   def: a thing in an experiment that can change
   col: control a variable
+  n: Suena «vériabol».
 control group = grupo de control #s
   id: en-c1-0002
   def: the people or things in an experiment that are not changed
@@ -41,10 +42,12 @@ survey = encuesta #s
   id: en-c1-0009
   def: a set of questions asked to many people
   col: carry out a survey
+  ipa: ˈsɜrˌveɪ
 questionnaire = cuestionario #s
   id: en-c1-0010
-  def: a list of questions that people fill in
-  col: fill in a questionnaire
+  def: a list of questions that people fill out
+  col: fill out a questionnaire
+  n: El acento va al final: «kueschonér».
 quantitative = cuantitativo #adj
   id: en-c1-0011
   def: about numbers and how much there is
@@ -93,7 +96,7 @@ inconclusive = no concluyente #adj
   col: inconclusive evidence
 validity = validez #s
   id: en-c1-0022
-  def: how true and correct a result is
+  def: how well a study measures what it says it measures
   col: the validity of the results
   inc: sí
 precise = preciso, exacto #adj
@@ -131,10 +134,14 @@ journal = revista académica #s
   id: en-c1-0030
   def: a magazine with studies and articles for experts
   col: a scientific journal
+  ff: sí
+  n: Cuidado: journal no es «jornal». Es una revista académica o un diario.
 scholar = académico, estudioso #s
   id: en-c1-0031
   def: a person who studies a subject at a high level
   col: a leading scholar
+  ff: sí
+  n: Cuidado: scholar no es «escolar» (niño de colegio). Eso se dice schoolchild o student.
 academic = académico #adj
   id: en-c1-0032
   def: about education and studying, especially at a university
@@ -169,6 +176,7 @@ negligible = insignificante, despreciable #adj
   id: en-c1-0039
   def: so small that it does not matter
   col: a negligible effect
+  n: No confundir con negligent («negligente, descuidado»).
 
 -- en-c1-ciencia-l6 | Verbos de la investigación
 postulate = postular, plantear #v
@@ -196,10 +204,11 @@ compile = recopilar, compilar #v
   id: en-c1-0045
   def: to collect information and put it together
   col: compile a report
-presume = suponer, presumir #v
+presume = suponer, dar por hecho #v
   id: en-c1-0046
   def: to think that something is true without being sure
-  col: presume innocent
+  col: be presumed innocent
+  n: «Presumir» (alardear) se dice show off o brag.
 
 -- en-c1-ciencia-l7 | Matices y precisión
 nuance = matiz #s
@@ -236,6 +245,7 @@ paradigm = paradigma #s
   id: en-c1-0054
   def: a model or main way of thinking about something
   col: a paradigm shift
+  n: La g no se pronuncia: suena «páradaim».
 parameter = parámetro #s
   id: en-c1-0055
   def: a limit or a fixed factor that defines how something works
@@ -243,19 +253,23 @@ parameter = parámetro #s
 domain = ámbito, dominio #s
   id: en-c1-0056
   def: an area of knowledge or activity
-  col: in the public domain
+  col: outside my domain
 ratio = proporción, razón #s
   id: en-c1-0057
   def: the relation between two numbers
   col: a ratio of two to one
+  n: Suena «réishiou».
 integral = fundamental, esencial #adj
   id: en-c1-0058
   def: being a necessary part of something
   col: an integral part
+  ff: sí
+  n: Cuidado: integral no es «integral» (completo; pan integral). Eso se dice comprehensive o whole wheat. Se acentúa al principio: «íntegral».
 finite = finito, limitado #adj
   id: en-c1-0059
   def: having an end or a limit
   col: a finite number
+  n: Suena «fáinait», pero infinite suena «ínfinit».
 implicit = implícito #adj
   id: en-c1-0060
   def: suggested but not said in a direct way
@@ -277,7 +291,7 @@ conduct an experiment = realizar un experimento #expr
   col: conduct an experiment in a lab
 statistically significant = estadísticamente significativo #expr
   id: en-c1-0064
-  def: too big to be only chance
+  def: too large to be explained by chance alone
   col: a statistically significant result
 a growing body of evidence = un conjunto creciente de pruebas #expr
   id: en-c1-0065
@@ -291,7 +305,7 @@ to a large extent = en gran medida #expr
   id: en-c1-0067
   def: mostly, but not completely
   col: to a large extent true
-rule out = descartar #expr
+rule out = descartar #v
   id: en-c1-0068
   def: to decide that something is not possible
   col: rule out other causes
@@ -311,7 +325,8 @@ parliament = parlamento #s
   id: en-c1-0071
   def: the group of people who make the laws of a country
   col: a vote in parliament
-ballot = papeleta de voto, votación #s
+  n: La i no se pronuncia: suena «párlament».
+ballot = tarjetón, papeleta (de votación) #s
   id: en-c1-0072
   def: a secret vote, or the paper you vote on
   col: a secret ballot
@@ -341,10 +356,11 @@ sentence = condena, sentencia #s
   id: en-c1-0078
   def: the punishment that a judge gives
   col: a long sentence
-deterrent = elemento disuasorio #s
+deterrent = factor disuasivo #s
   id: en-c1-0079
   def: something that makes people not want to do something
   col: act as a deterrent
+  ipa: dɪˈtɜrənt
 juvenile = menor de edad, juvenil #adj
   id: en-c1-0080
   def: young, or for young people
@@ -408,6 +424,7 @@ human rights = derechos humanos #s
   def: the basic rights that every person should have
   col: protect human rights
   inc: sí
+  n: Siempre en plural y con verbo en plural: human rights are…
 freedom of speech = libertad de expresión #s
   id: en-c1-0093
   def: the right to say what you think
@@ -417,7 +434,7 @@ enforce = hacer cumplir #v
   id: en-c1-0094
   def: to make people obey a law
   col: enforce the law
-comply with = acatar, cumplir con #expr
+comply with = acatar, cumplir con #v
   id: en-c1-0095
   def: to do what a rule or law says
   col: comply with the rules
@@ -425,15 +442,16 @@ rally = manifestación, mitin #s
   id: en-c1-0096
   def: a large public meeting to support an idea
   col: a political rally
-boycott = boicot, boicotear #s
+boycott = boicot #s
   id: en-c1-0097
   def: a refusal to buy or use something as a protest
   col: a boycott of the products
 asylum = asilo #s
   id: en-c1-0098
-  def: protection that a country gives to people who leave their own country
+  def: protection that a country gives to people who are in danger in their own country
   col: seek asylum
   inc: sí
+  n: Suena «asáilam».
 oppress = oprimir #v
   id: en-c1-0099
   def: to treat people in a cruel and unfair way
@@ -444,9 +462,10 @@ compel = obligar, forzar #v
   id: en-c1-0100
   def: to force someone to do something
   col: feel compelled to act
+  pat: + obj. + to + inf.
 curtail = recortar, restringir #v
   id: en-c1-0101
-  def: to make something shorter or smaller
+  def: to limit or reduce something
   col: curtail the right to protest
 dismantle = desmantelar #v
   id: en-c1-0102
@@ -458,7 +477,7 @@ relinquish = renunciar a, ceder #v
   col: relinquish control
 stipulate = estipular #v
   id: en-c1-0104
-  def: to say clearly what is needed
+  def: to say exactly what must be done, as a rule or a condition
   col: the law stipulates that
 safeguard = salvaguardar, proteger #v
   id: en-c1-0105
@@ -529,12 +548,13 @@ viable = viable #adj
   def: able to work well
   col: a viable plan
 
--- en-c1-gobierno-l8 | Verbos de fondo
+-- en-c1-gobierno-l8 | Supervisar y justificar
 oversight = supervisión #s
   id: en-c1-0121
   def: the act of watching a process to make sure it is done well
   col: government oversight
   inc: sí
+  n: También puede ser «descuido» (an oversight, contable): el contexto lo aclara.
 warrant = justificar, merecer #v
   id: en-c1-0122
   def: to be a good reason for something
@@ -545,7 +565,7 @@ preclude = impedir, excluir #v
   col: preclude a deal
 entail = implicar, conllevar #v
   id: en-c1-0124
-  def: to make something necessary as a result
+  def: to involve something as a necessary part or result
   col: entail a risk
 encompass = abarcar #v
   id: en-c1-0125
@@ -601,6 +621,8 @@ tariff = arancel #s
   id: en-c1-0136
   def: a tax that a country puts on goods from other countries
   col: a tariff on steel
+  ff: sí
+  n: Cuidado: tariff no es «tarifa» (precio de un servicio). Eso se dice rate o fare.
 supply chain = cadena de suministro #s
   id: en-c1-0137
   def: all the steps that take a product from the maker to the buyer
@@ -609,6 +631,8 @@ cargo = carga, cargamento #s
   id: en-c1-0138
   def: the goods that a ship or plane carries
   col: a cargo of oil
+  ff: sí
+  n: Cuidado: cargo no es «cargo» (puesto de trabajo). Eso se dice position o post.
 merchant = comerciante #s
   id: en-c1-0139
   def: a person who buys and sells goods in large amounts
@@ -617,9 +641,9 @@ currency = moneda, divisa #s
   id: en-c1-0140
   def: the money that a country uses
   col: a foreign currency
-exchange rate = tipo de cambio #s
+exchange rate = tasa de cambio, tipo de cambio #s
   id: en-c1-0141
-  def: the price of one money in another money
+  def: the value of one currency when you change it into another
   col: a high exchange rate
 surplus = excedente, superávit #s
   id: en-c1-0142
@@ -634,7 +658,7 @@ bailout = rescate financiero #s
 developing country = país en desarrollo #s
   id: en-c1-0144
   def: a poor country that is trying to grow its economy
-  col: a developing country
+  col: aid for developing countries
 foreign aid = ayuda exterior #s
   id: en-c1-0145
   def: money and help that rich countries give to poor ones
@@ -649,7 +673,7 @@ GDP = PIB #s
   id: en-c1-0147
   def: the total value of all that a country makes in a year
   col: GDP per person
-  ipa: dʒiː diː piː
+  ipa: ˌdʒi di ˈpi
 living standards = nivel de vida #s
   id: en-c1-0148
   def: the level of money and comfort that people have
@@ -665,9 +689,10 @@ poverty line = línea de pobreza #s
   col: live below the poverty line
 debt relief = alivio de la deuda #s
   id: en-c1-0151
-  def: the act of cancelling or reducing the money that a country owes
+  def: the act of canceling or reducing the money that a country owes
   col: ask for debt relief
   inc: sí
+  n: La b de debt no se pronuncia: suena «det».
 
 -- en-c1-globalizacion-l3 | Diplomacia
 treaty = tratado #s
@@ -679,7 +704,8 @@ sovereignty = soberanía #s
   def: the power of a country to govern itself
   col: national sovereignty
   inc: sí
-ceasefire = alto el fuego #s
+  n: La g no se pronuncia: suena «sóvrenti».
+ceasefire = cese al fuego, alto el fuego #s
   id: en-c1-0154
   def: an agreement to stop fighting for a time
   col: agree to a ceasefire
@@ -691,6 +717,7 @@ mediate = mediar #v
   id: en-c1-0156
   def: to help two sides to reach an agreement
   col: mediate between the two sides
+  pat: + between
 alliance = alianza #s
   id: en-c1-0157
   def: an agreement between countries to help each other
@@ -708,7 +735,7 @@ ultimatum = ultimátum #s
 rural exodus = éxodo rural #s
   id: en-c1-0160
   def: the movement of many people from villages to cities
-  col: a rural exodus
+  col: the rural exodus to the cities
 subsistence = subsistencia #s
   id: en-c1-0161
   def: the state of having only just enough food or money to live
@@ -722,6 +749,7 @@ famine = hambruna #s
   id: en-c1-0163
   def: a time when many people have no food
   col: a terrible famine
+  n: Suena «fámin», no «feimáin».
 food security = seguridad alimentaria #s
   id: en-c1-0164
   def: the state of having enough food at all times
@@ -732,6 +760,7 @@ livestock = ganado #s
   def: animals that are kept on a farm
   col: raise livestock
   inc: sí
+  n: Suena «láivstok», no «lívstok».
 harvest = cosecha #s
   id: en-c1-0166
   def: the time when crops are picked, or the crops themselves
@@ -740,11 +769,12 @@ fertilizer = fertilizante #s
   id: en-c1-0167
   def: a substance that makes plants grow better
   col: use fertilizer
+  uk: fertiliser
 
--- en-c1-globalizacion-l5 | Verbos de respaldo y trámite
+-- en-c1-globalizacion-l5 | Respaldo y trámite
 bolster = reforzar, impulsar #v
   id: en-c1-0168
-  def: to make something stronger
+  def: to support something and make it stronger
   col: bolster confidence
 ascertain = averiguar, determinar #v
   id: en-c1-0169
@@ -754,14 +784,19 @@ expedite = agilizar, acelerar #v
   id: en-c1-0170
   def: to make a process faster
   col: expedite the process
+  ff: sí
+  n: Cuidado: expedite no es «expedir» un documento. Eso se dice issue.
 withstand = resistir, soportar #v
   id: en-c1-0171
   def: to survive something difficult without damage
   col: withstand pressure
-elaborate = elaborar, ampliar #v
+elaborate = explicar con más detalle, ampliar #v
   id: en-c1-0172
   def: to give more details about something
   col: elaborate on a point
+  ff: sí
+  ipa: ɪˈlæbəˌreɪt
+  n: Cuidado: elaborate no es «elaborar» (hacer, fabricar). Eso se dice make o produce. El adjetivo elaborate («complicado») suena distinto: «ilábrat».
 proliferate = proliferar #v
   id: en-c1-0173
   def: to increase quickly in number
@@ -780,7 +815,7 @@ pitfall = escollo, trampa #s
   id: en-c1-0176
   def: a hidden danger or problem
   col: a common pitfall
-crux = punto clave, quid #s
+crux = meollo, punto clave #s
   id: en-c1-0177
   def: the most important part of a problem
   col: the crux of the matter
@@ -818,6 +853,7 @@ diverge = divergir #v
   id: en-c1-0185
   def: to separate and go in different directions
   col: diverge from the plan
+  pat: + from
 imminent = inminente #adj
   id: en-c1-0186
   def: about to happen very soon
@@ -846,20 +882,21 @@ stagnant = estancado #adj
   col: a stagnant economy
 stringent = estricto, riguroso #adj
   id: en-c1-0192
-  def: very strict and hard to follow
+  def: very strict, so that it must be followed exactly
   col: stringent rules
 turbulent = turbulento, agitado #adj
   id: en-c1-0193
   def: full of sudden changes and trouble
   col: a turbulent period
-hamper = entorpecer, obstaculizar #v
+hamper = entorpecer, estorbar #v
   id: en-c1-0194
   def: to make it hard to move or to do something
   col: hamper growth
-impede = impedir, estorbar #v
+impede = dificultar, entorpecer #v
   id: en-c1-0195
   def: to make progress slower or harder
   col: impede development
+  n: Impede no es «impedir» del todo: solo hace algo más lento o difícil. «Impedir» es prevent.
 
 -- en-c1-globalizacion-l9 | Colocaciones de globalización
 bridge the gap = acortar la brecha #expr
@@ -894,7 +931,7 @@ a double-edged sword = un arma de doble filo #expr
   id: en-c1-0203
   ipa: ə ˈdʌbəl ɛdʒd sɔrd
   def: something with good and bad effects
-  col: Fame is a double-edged sword.
+  col: prove to be a double-edged sword
 
 == en-c1-energia | C1 | Energía y recursos | Habla de cómo se produce la energía, de los recursos que se acaban y del agua.
 
@@ -911,7 +948,7 @@ wind turbine = turbina eólica #s
 nuclear power = energía nuclear #s
   id: en-c1-0206
   def: electricity that comes from the energy inside atoms
-  col: a nuclear power station
+  col: a nuclear power plant
   inc: sí
 power grid = red eléctrica #s
   id: en-c1-0207
@@ -925,7 +962,7 @@ fuel efficiency = eficiencia de combustible #s
 power plant = central eléctrica #s
   id: en-c1-0209
   def: a large building where electricity is made
-  col: a coal power plant
+  col: a coal-fired power plant
 coal = carbón #s
   id: en-c1-0210
   def: a hard black rock that people burn to make heat and power
@@ -934,7 +971,7 @@ coal = carbón #s
 blackout = apagón #s
   id: en-c1-0211
   def: a time when the electricity stops in a large area
-  col: a city-wide blackout
+  col: a citywide blackout
 
 -- en-c1-energia-l2 | Recursos que se acaban
 scarce = escaso #adj
@@ -975,18 +1012,20 @@ ration = racionar #v
 freshwater = agua dulce #s
   id: en-c1-0220
   def: water that is not salty, as in lakes and rivers
-  col: a source of freshwater
+  col: freshwater fish
   inc: sí
+  n: Como sustantivo suele escribirse en dos palabras (fresh water); junto, freshwater es sobre todo adjetivo: freshwater fish.
 reservoir = embalse, depósito #s
   id: en-c1-0221
   def: a large lake where water is kept for people to use
   col: a reservoir near the city
+  ipa: ˈrɛzərvˌwɑr
 groundwater = agua subterránea #s
   id: en-c1-0222
   def: water that is under the ground
   col: pump groundwater
   inc: sí
-shortage = escasez #s
+shortage = escasez (temporal), desabastecimiento #s
   id: en-c1-0223
   def: a situation in which there is not enough of something
   col: a water shortage
@@ -994,7 +1033,7 @@ purify = purificar #v
   id: en-c1-0224
   def: to remove dirty or bad things from something
   col: purify water
-dam = presa, represa #s
+dam = represa, presa #s
   id: en-c1-0225
   def: a wall built across a river to hold the water
   col: build a dam
@@ -1017,9 +1056,9 @@ battery storage = almacenamiento en baterías #s
   def: the keeping of electricity in batteries for later use
   col: invest in battery storage
   inc: sí
-carbon neutral = neutro en carbono #adj
+carbon neutral = carbono neutral, neutro en carbono #adj
   id: en-c1-0230
-  def: not adding any carbon to the air
+  def: adding no more carbon to the air than it takes out
   col: become carbon neutral
 subsidy = subsidio #s
   id: en-c1-0231
@@ -1038,21 +1077,23 @@ emission-free = sin emisiones #adj
   ipa: ɪˈmɪʃən fri
   def: giving off no harmful gases
   col: emission-free transport
-utility = servicio público #s
+utility = empresa de servicios públicos, servicio público #s
   id: en-c1-0235
   def: a company that supplies water, gas or electricity
   col: a utility company
+  ff: sí
+  n: Cuidado: utility no es «utilidad» (ganancia, o que algo sirva). Aquí es un servicio público (agua, luz, gas). La ganancia es profit.
 
 -- en-c1-energia-l5 | Crecer y caer
-thrive = prosperar, florecer #v
+thrive = prosperar, crecer con fuerza #v
   id: en-c1-0236
   def: to grow and be healthy or successful
   col: thrive in a new city
-flourish = florecer, prosperar #v
+flourish = florecer, estar en auge #v
   id: en-c1-0237
   def: to grow strongly and well
-  col: flourish under pressure
-plunge = desplomarse, caer en picada #v
+  col: the arts flourish
+plunge = caer en picada, hundirse #v
   id: en-c1-0238
   def: to fall very fast
   col: plunge in value
@@ -1063,7 +1104,7 @@ surge = aumentar de golpe #v
 soar = dispararse, subir mucho #v
   id: en-c1-0240
   def: to rise very high or very fast
-  col: soar to a record
+  col: soar to a record high
 plummet = desplomarse #v
   id: en-c1-0241
   def: to fall quickly and by a large amount
@@ -1096,12 +1137,13 @@ harness = aprovechar, controlar #v
   col: harness the wind
 fortify = fortalecer, reforzar #v
   id: en-c1-0248
-  def: to make something stronger
+  def: to make a place or a thing stronger against attack or damage
   col: fortify the walls
 overhaul = reformar a fondo #v
   id: en-c1-0249
   def: to change a system completely to make it better
   col: overhaul the system
+  ipa: ˌoʊvərˈhɔl
 
 -- en-c1-energia-l7 | Ritmo y forma del cambio
 erratic = irregular, errático #adj
@@ -1116,6 +1158,7 @@ gradual = gradual #adj
   id: en-c1-0252
   def: happening slowly over a long time
   col: a gradual increase
+  n: Suena «gráchual».
 sustained = sostenido, prolongado #adj
   id: en-c1-0253
   def: continuing for a long time without stopping
@@ -1128,7 +1171,7 @@ rampant = descontrolado, desenfrenado #adj
   id: en-c1-0255
   def: growing or spreading fast in a way that is hard to control
   col: rampant inflation
-pervasive = omnipresente, generalizado #adj
+pervasive = generalizado, extendido #adj
   id: en-c1-0256
   def: present in every part of something
   col: a pervasive problem
@@ -1160,7 +1203,7 @@ leverage = influencia, poder de presión #s
   def: the power to make other people do what you want
   col: have leverage
   inc: sí
-scarcity = escasez #s
+scarcity = escasez (de un recurso), carestía #s
   id: en-c1-0263
   def: a situation in which something is hard to find
   col: the scarcity of water
@@ -1171,11 +1214,11 @@ meet demand = satisfacer la demanda #expr
   id: en-c1-0264
   def: to supply as much as people need
   col: meet the demand for energy
-run out of = quedarse sin #expr
+run out of = quedarse sin #v
   id: en-c1-0265
   def: to have no more of something
   col: run out of oil
-switch to = cambiarse a #expr
+switch to = cambiarse a #v
   id: en-c1-0266
   def: to change to a different thing
   col: switch to renewable energy
@@ -1262,7 +1305,7 @@ nectar = néctar #s
 pollen = polen #s
   id: en-c1-0285
   def: the fine yellow powder in flowers
-  col: pollen allergy
+  col: a pollen allergy
   inc: sí
 petal = pétalo #s
   id: en-c1-0286
@@ -1302,6 +1345,7 @@ offspring = cría, descendencia #s
   id: en-c1-0293
   def: the young animals or plants that a parent produces
   col: produce offspring
+  n: No cambia en plural: one offspring, many offspring (nunca offsprings).
 herd = manada, rebaño #s
   id: en-c1-0294
   def: a large group of animals of the same kind
@@ -1348,11 +1392,11 @@ reef = arrecife #s
   col: a coral reef
 
 -- en-c1-biologia-l5 | Cambios en la naturaleza
-dwindle = disminuir, menguar #v
+dwindle = disminuir poco a poco, reducirse #v
   id: en-c1-0304
   def: to become smaller or fewer over time
   col: numbers dwindle
-wane = menguar, decaer #v
+wane = decaer, menguar #v
   id: en-c1-0305
   def: to become weaker or less important
   col: interest began to wane
@@ -1360,7 +1404,7 @@ wither = marchitarse #v
   id: en-c1-0306
   def: to become dry and die, as a plant does
   col: flowers wither
-dormant = latente, inactivo #adj
+dormant = inactivo, dormido #adj
   id: en-c1-0307
   def: not active now, but able to become active later
   col: a dormant volcano
@@ -1378,7 +1422,7 @@ restore = restaurar, restablecer #v
   col: restore a forest
 
 -- en-c1-biologia-l6 | Adaptación y límites
-susceptible = susceptible, propenso #adj
+susceptible = propenso, vulnerable #adj
   id: en-c1-0311
   def: easily harmed or affected by something
   col: susceptible to disease
@@ -1390,10 +1434,11 @@ intact = intacto #adj
   id: en-c1-0313
   def: whole, with nothing broken or missing
   col: remain intact
-formidable = formidable, temible #adj
+formidable = temible, imponente #adj
   id: en-c1-0314
   def: strong and difficult to defeat
   col: a formidable enemy
+  n: En inglés no es «estupendo»: es algo que impone respeto o miedo por su fuerza o dificultad.
 vigorous = vigoroso, enérgico #adj
   id: en-c1-0315
   def: strong, healthy and full of energy
@@ -1424,6 +1469,7 @@ gauge = medir, calibrar #v
   id: en-c1-0321
   def: to judge or measure something
   col: gauge public opinion
+  n: Suena «geich»: la u no se pronuncia.
 decipher = descifrar #v
   id: en-c1-0322
   def: to read or understand something that is hard to read
@@ -1432,20 +1478,24 @@ grasp = comprender, captar #v
   id: en-c1-0323
   def: to understand something difficult
   col: grasp an idea
-manifest = manifestarse, mostrar #v
+manifest = manifestar, mostrar; manifestarse (un síntoma) #v
   id: en-c1-0324
   def: to show something clearly
   col: manifest itself
+  n: «Manifestarse» en la calle (protestar) se dice protest o demonstrate.
 
 -- en-c1-biologia-l8 | Relaciones y procesos
 complement = complementar #v
   id: en-c1-0325
   def: to go well with something and make it better
   col: complement each other
+  ipa: ˈkɑmpləˌmɛnt
+  n: No confundir con compliment («cumplido, elogiar»): suenan casi igual.
 coincide = coincidir #v
   id: en-c1-0326
   def: to happen at the same time
   col: coincide with the holiday
+  pat: + with
 compatible = compatible #adj
   id: en-c1-0327
   def: able to exist or work well with something
@@ -1462,6 +1512,7 @@ culminate = culminar #v
   id: en-c1-0330
   def: to reach the highest or final point
   col: culminate in a victory
+  pat: + in
 sever = cortar, romper #v
   id: en-c1-0331
   def: to cut or break a link
@@ -1477,7 +1528,7 @@ adapt to the environment = adaptarse al entorno #expr
   id: en-c1-0333
   def: to change in order to live well in a place
   col: adapt to the environment quickly
-feed on = alimentarse de #expr
+feed on = alimentarse de #v
   id: en-c1-0334
   def: to eat a certain kind of food
   col: feed on insects
@@ -1485,7 +1536,7 @@ be exposed to = estar expuesto a #expr
   id: en-c1-0335
   def: to be in a place where something can affect you
   col: be exposed to danger
-die out = extinguirse #expr
+die out = extinguirse #v
   id: en-c1-0336
   def: to stop existing completely
   col: die out in the wild
@@ -1517,10 +1568,11 @@ conquer = conquistar #v
   id: en-c1-0342
   def: to take a place by force
   col: conquer a country
-reign = reinado; reinar #s
+reign = reinado #s
   id: en-c1-0343
   def: the time when a king or a queen rules
   col: during his reign
+  n: Suena igual que rain: «rein».
 monarch = monarca #s
   id: en-c1-0344
   def: a king or a queen
@@ -1529,15 +1581,17 @@ siege = asedio #s
   id: en-c1-0345
   def: an attack in which an army surrounds a place and waits
   col: lay siege to a city
+  n: Suena «siich».
 invade = invadir #v
   id: en-c1-0346
   def: to enter a country with an army in order to take it
   col: invade a country
-rebel = rebelde; rebelarse #s
+rebel = rebelde #s
   id: en-c1-0347
   def: a person who fights against the people in power
   col: rebels took the city
   ipa: ˈrɛbəl
+  n: El verbo («rebelarse») se acentúa al final: «ribél».
 
 -- en-c1-historia-l2 | Sociedad antigua
 emperor = emperador #s
@@ -1561,10 +1615,11 @@ peasant = campesino #s
   id: en-c1-0352
   def: a poor person who worked on the land in the past
   col: a peasant family
+  n: Suena «pésant», no «písant». Es una palabra histórica: hoy un campesino es farmer.
 noble = noble #s
   id: en-c1-0353
   def: a person of high rank in society
-  col: a noble family
+  col: the nobles and the king
 slave = esclavo #s
   id: en-c1-0354
   def: a person who is owned by someone and must work without pay
@@ -1592,6 +1647,7 @@ uprising = levantamiento #s
   id: en-c1-0359
   def: an event in which many people fight against those in power
   col: put down an uprising
+  ipa: ˈʌpˌraɪzɪŋ
 battle = batalla #s
   id: en-c1-0360
   def: a fight between armies
@@ -1616,6 +1672,7 @@ remains = restos #s
   def: what is left of something after a long time
   col: human remains
   inc: sí
+  n: Siempre en plural: the remains were found.
 ruins = ruinas #s
   id: en-c1-0365
   def: what is left of an old building that has fallen down
@@ -1634,7 +1691,7 @@ pottery = cerámica, alfarería #s
   def: pots and other objects made from baked clay
   col: ancient pottery
   inc: sí
-date back to = datar de #v
+date back to = remontarse a, datar de #v
   id: en-c1-0369
   def: to have existed since a time in the past
   col: date back to Roman times
@@ -1642,6 +1699,7 @@ archaeologist = arqueólogo #s
   id: en-c1-0370
   def: a person who studies the past by digging up old things
   col: a team of archaeologists
+  n: La ch suena k: «arkiólochist».
 
 -- en-c1-historia-l5 | Poder y decisiones
 enact = promulgar, decretar #v
@@ -1650,20 +1708,23 @@ enact = promulgar, decretar #v
   col: enact a law
 ratify = ratificar #v
   id: en-c1-0372
-  def: to make an agreement official by signing it
+  def: to make an agreement official by voting for it or signing it
   col: ratify a treaty
 convene = convocar, reunirse #v
   id: en-c1-0373
   def: to call people to a formal meeting
   col: convene a meeting
-pledge = prometer, compromiso #v
+  ff: sí
+  n: Cuidado: convene no es «convenir» (ser conveniente, acordar). Eso se dice suit o agree.
+pledge = comprometerse a, prometer #v
   id: en-c1-0374
   def: to make a serious promise
   col: pledge support
-vow = jurar, prometer #v
+vow = jurar #v
   id: en-c1-0375
   def: to promise very seriously
   col: vow to fight
+  pat: + to + inf.
 entrenched = arraigado #adj
   id: en-c1-0376
   def: so firmly fixed that it is very hard to change
@@ -1672,24 +1733,28 @@ eminent = eminente, distinguido #adj
   id: en-c1-0377
   def: famous and respected, especially in a job
   col: an eminent scientist
+  n: No confundir con imminent («inminente»).
 
--- en-c1-historia-l6 | Cómo se ve lo que se ve
+-- en-c1-historia-l6 | Claro, oscuro y visible
 vague = vago, impreciso #adj
   id: en-c1-0378
   def: not clear or not exact
   col: a vague idea
-obscure = oscuro, poco conocido #adj
+obscure = poco conocido, difícil de entender #adj
   id: en-c1-0379
   def: not well known or hard to understand
   col: an obscure poet
+  n: «Oscuro» (sin luz) es dark.
 conspicuous = llamativo, visible #adj
   id: en-c1-0380
   def: easy to see or notice
   col: conspicuous by its absence
-mundane = mundano, rutinario #adj
+mundane = rutinario, banal #adj
   id: en-c1-0381
   def: ordinary and not interesting
   col: a mundane task
+  ff: sí
+  n: Cuidado: mundane no es «mundano» (de la alta sociedad o de los placeres). Es lo corriente y aburrido.
 nominal = simbólico, nominal #adj
   id: en-c1-0382
   def: existing in name only, or very small
@@ -1701,26 +1766,29 @@ prominent = destacado, prominente #adj
 ubiquitous = omnipresente, ubicuo #adj
   id: en-c1-0384
   def: seen or found everywhere
-  col: ubiquitous smartphones
+  col: become ubiquitous
 
 -- en-c1-historia-l7 | Esforzarse y vencer
 strive = esforzarse #v
   id: en-c1-0385
   def: to try very hard
   col: strive for perfection
-endeavor = esforzarse; empeño #v
+  pat: + for / + to + inf.
+endeavor = procurar, empeñarse en #v
   id: en-c1-0386
   def: to try hard to do something
   col: endeavor to improve
+  uk: endeavour
 aspire = aspirar #v
   id: en-c1-0387
   def: to want very much to achieve something
   col: aspire to greatness
+  pat: + to
 attain = alcanzar, lograr #v
   id: en-c1-0388
   def: to succeed in getting something
   col: attain a goal
-thwart = frustrar, impedir #v
+thwart = frustrar, desbaratar #v
   id: en-c1-0389
   def: to stop someone from doing what they plan
   col: thwart a plan
@@ -1732,6 +1800,8 @@ succumb = sucumbir #v
   id: en-c1-0391
   def: to stop fighting and give in
   col: succumb to pressure
+  pat: + to
+  n: La b final no se pronuncia: suena «sakám».
 
 -- en-c1-historia-l8 | Juzgar el pasado
 vindicate = reivindicar, dar la razón #v
@@ -1744,7 +1814,7 @@ deplore = deplorar, lamentar #v
   col: deplore the violence
 deem = considerar, juzgar #v
   id: en-c1-0394
-  def: to have an opinion about something
+  def: to judge that something has a certain quality
   col: deem it necessary
 invoke = invocar #v
   id: en-c1-0395
@@ -1762,6 +1832,7 @@ enigma = enigma #s
   id: en-c1-0398
   def: a person or thing that is hard to understand
   col: remain an enigma
+  n: Suena «inígma».
 
 -- en-c1-historia-l9 | Colocaciones de historia
 stand the test of time = resistir el paso del tiempo #expr
@@ -1786,7 +1857,7 @@ rise and fall = auge y caída #expr
   col: the rise and fall of an empire
 in honor of = en honor a #expr
   id: en-c1-0404
-  def: to show respect for someone
+  def: in order to show respect for someone
   col: a statue in honor of the king
   uk: in honour of
 preserve for posterity = conservar para la posteridad #expr
@@ -1795,7 +1866,7 @@ preserve for posterity = conservar para la posteridad #expr
   col: preserve it for posterity
 as early as = ya en #expr
   id: en-c1-0406
-  def: not later than a time that is early
+  def: used to say that something happened surprisingly early
   col: as early as the 5th century
 
 == en-c1-psicologia | C1 | Psicología y comportamiento | Habla de la mente, de la memoria, de la conducta social y del desarrollo de las personas.
@@ -1851,6 +1922,7 @@ cue = señal, pista #s
   id: en-c1-0417
   def: a sign that reminds you of something or tells you to act
   col: a memory cue
+  n: Suena «kiu», igual que queue y la letra Q.
 interference = interferencia #s
   id: en-c1-0418
   def: something that stops a process from working well
@@ -1868,10 +1940,10 @@ self-esteem = autoestima #s
   inc: sí
 
 -- en-c1-psicologia-l3 | Conducta social
-conformity = conformidad #s
+conformity = conformismo, conformidad (con el grupo) #s
   id: en-c1-0421
   def: the act of behaving like the other people in a group
-  col: pressure to conform
+  col: social conformity
   inc: sí
   ipa: kənˈfɔrməti
 obedience = obediencia #s
@@ -1883,6 +1955,7 @@ prejudice = prejuicio #s
   id: en-c1-0423
   def: an unfair opinion about people that is not based on facts
   col: racial prejudice
+  n: No confundir con «perjuicio», que se dice harm o damage.
 altruism = altruismo #s
   id: en-c1-0424
   def: caring about the needs of other people before your own
@@ -1898,15 +1971,17 @@ upbringing = crianza #s
   id: en-c1-0426
   def: the way that parents take care of a child and teach them
   col: a strict upbringing
-infancy = infancia #s
+infancy = primera infancia #s
   id: en-c1-0427
   def: the first years of a child's life
   col: in early infancy
   inc: sí
+  ff: sí
+  n: Cuidado: infancy son solo los primeros uno o dos años de vida. La «infancia» en general es childhood.
 adolescent = adolescente #s
   id: en-c1-0428
   def: a young person who is no longer a child but not yet an adult
-  col: a teenage adolescent
+  col: adolescents and young adults
 maturity = madurez #s
   id: en-c1-0429
   def: the state of being fully grown or wise
@@ -1930,6 +2005,7 @@ envisage = prever, imaginar #v
   id: en-c1-0433
   def: to think that something is possible in the future
   col: envisage a problem
+  n: Es más británica; en Estados Unidos se prefiere envision.
 hypocrisy = hipocresía #s
   id: en-c1-0434
   def: saying that you believe one thing but doing another
@@ -1940,6 +2016,7 @@ inertia = inercia #s
   def: a feeling of not wanting to change or to do anything
   col: overcome inertia
   inc: sí
+  n: Suena «inérsha».
 whim = capricho #s
   id: en-c1-0436
   def: a sudden wish to do something that has no good reason
@@ -1948,12 +2025,15 @@ yearn = anhelar #v
   id: en-c1-0437
   def: to want something very much
   col: yearn for home
+  pat: + for
 
 -- en-c1-psicologia-l6 | Carácter y actitud
 candid = franco, sincero #adj
   id: en-c1-0438
   def: honest and direct, even when the truth is hard
   col: a candid answer
+  ff: sí
+  n: Cuidado: candid no es «cándido» (ingenuo). Eso se dice naive.
 prudent = prudente #adj
   id: en-c1-0439
   def: careful and wise about what you do
@@ -1978,13 +2058,15 @@ spontaneous = espontáneo #adj
 haphazard = desordenado, al azar #adj
   id: en-c1-0444
   def: with no clear plan or order
-  col: a haphazard way
+  col: in a haphazard way
+  n: La p y la h se dicen separadas: «jap-jázard», no «jafázard».
 
 -- en-c1-psicologia-l7 | Grupos y desacuerdo
 hierarchy = jerarquía #s
   id: en-c1-0445
   def: a system in which people are ranked from high to low
   col: a rigid hierarchy
+  n: Suena «háierarki»: la ch suena k.
 cohesive = cohesionado, unido #adj
   id: en-c1-0446
   def: sticking together and forming a united whole
@@ -2042,12 +2124,15 @@ refrain = abstenerse #v
   id: en-c1-0458
   def: to stop yourself from doing something
   col: refrain from smoking
+  ff: sí
+  pat: + from
+  n: Cuidado: refrain no es «refrán». Un refrán es a saying o a proverb.
 
 -- en-c1-psicologia-l9 | Colocaciones de psicología
-nature versus nurture = naturaleza frente a crianza #expr
+nature versus nurture = lo innato frente a lo adquirido #expr
   id: en-c1-0459
   def: the question of whether we are shaped by genes or by our life
-  col: the debate of nature versus nurture
+  col: the nature versus nurture debate
   inc: sí
 form a habit = crear un hábito #expr
   id: en-c1-0460
@@ -2067,7 +2152,7 @@ gain insight into = comprender mejor #expr
   col: gain insight into human behavior
 lose track of = perder la noción de #expr
   id: en-c1-0464
-  def: to forget where or when something is
+  def: to stop knowing where something is or how much time has passed
   col: lose track of time
 peer approval = aprobación de los compañeros #expr
   id: en-c1-0465
@@ -2078,7 +2163,7 @@ self-fulfilling prophecy = profecía autocumplida #expr
   id: en-c1-0466
   ipa: ˌsɛlf fʊlˈfɪlɪŋ ˈprɑfəsi
   def: something that happens because you expected it to happen
-  col: a self-fulfilling prophecy
+  col: become a self-fulfilling prophecy
 
 == en-c1-ia | C1 | Inteligencia artificial e ingeniería | Habla de máquinas que aprenden, de piezas y de la ética de la tecnología.
 
@@ -2090,7 +2175,7 @@ machine learning = aprendizaje automático #s
   inc: sí
 neural network = red neuronal #s
   id: en-c1-0468
-  def: a computer system that works like the brain
+  def: a computer system built in layers, loosely based on the brain
   col: train a neural network
 train a model = entrenar un modelo #expr
   id: en-c1-0469
@@ -2125,6 +2210,7 @@ circuit = circuito #s
   def: the path that an electric current follows
   col: an electric circuit
   ipa: ˈsɜrkət
+  n: La u no se pronuncia: suena «sérkit».
 specification = especificación #s
   id: en-c1-0476
   def: a detailed description of what a product must be or do
@@ -2155,6 +2241,7 @@ misuse = mal uso #s
   def: the use of something in a wrong or bad way
   col: the misuse of data
   inc: sí
+  ipa: ˌmɪsˈjus
 fairness = justicia, equidad #s
   id: en-c1-0482
   def: the quality of treating people in an equal way
@@ -2167,6 +2254,7 @@ thesis = tesis #s
   def: a long piece of writing for a university degree
   col: write a thesis
   formas: theses
+  n: Suena «zísis»; el plural theses, «zísiis».
 publication = publicación #s
   id: en-c1-0484
   def: the act of printing a book or a paper, or the work itself
@@ -2189,11 +2277,13 @@ intricate = intrincado, complejo #adj
   id: en-c1-0488
   def: having many small parts that are connected
   col: an intricate design
-discrete = discreto, separado #adj
+discrete = separado, diferenciado #adj
   id: en-c1-0489
   def: separate and clearly different from other things
   col: discrete units
   ipa: dɪˈskrit
+  ff: sí
+  n: Cuidado: discrete no es «discreto» (prudente). Ese es discreet, que suena igual. Discrete solo es «discreto» en matemáticas.
 ongoing = en curso, continuo #adj
   id: en-c1-0490
   def: still happening now
@@ -2219,7 +2309,7 @@ constrain = limitar, restringir #v
 confine = limitar, confinar #v
   id: en-c1-0495
   def: to keep something inside a limit
-  col: confine to one area
+  col: be confined to one area
 consolidate = consolidar #v
   id: en-c1-0496
   def: to make something stronger or more solid
@@ -2228,10 +2318,12 @@ augment = aumentar, ampliar #v
   id: en-c1-0497
   def: to make something larger or better by adding to it
   col: augment the data
-supplant = reemplazar, suplantar #v
+supplant = reemplazar, desbancar #v
   id: en-c1-0498
   def: to take the place of something
   col: supplant the old method
+  ff: sí
+  n: Cuidado: supplant no es «suplantar» a alguien con engaño. Eso se dice impersonate.
 surpass = superar #v
   id: en-c1-0499
   def: to be better or greater than something
@@ -2247,11 +2339,12 @@ jeopardize = poner en peligro #v
   def: to put something in danger of being lost or harmed
   col: jeopardize a project
   ipa: ˈdʒɛpərdaɪz
+  uk: jeopardise
 incur = incurrir en, contraer #v
   id: en-c1-0502
   def: to have to pay or suffer something because of your actions
   col: incur a cost
-exempt = exento, eximir #adj
+exempt = exento #adj
   id: en-c1-0503
   def: not required to do something that others must do
   col: exempt from tax
@@ -2282,15 +2375,18 @@ revert = volver (a un estado anterior) #v
   id: en-c1-0509
   def: to go back to an earlier state
   col: revert to the old system
+  pat: + to
 remedy = remedio, solución #s
   id: en-c1-0510
   def: a way of solving a problem
   col: a remedy for the problem
   ipa: ˈrɛmədi
-lapse = lapso, fallo #s
+lapse = descuido, falla momentánea, lapsus #s
   id: en-c1-0511
   def: a short time when something is wrong or is forgotten
   col: a lapse of memory
+  ff: sí
+  n: Cuidado: lapse no es un «lapso» de tiempo (eso es period o span). Es una falla breve de memoria o de atención.
 magnitude = magnitud, escala #s
   id: en-c1-0512
   def: the size or the importance of something
@@ -2310,7 +2406,7 @@ raise ethical concerns = plantear dudas éticas #expr
   id: en-c1-0515
   def: to make people worry about what is right or wrong
   col: raise ethical concerns about data
-a trade-off between = un equilibrio entre dos cosas opuestas #expr
+a trade-off between = una disyuntiva entre, un sacrificio de una cosa por otra #expr
   id: en-c1-0516
   def: a situation in which you must give up one thing to get another
   col: a trade-off between speed and cost
@@ -2320,7 +2416,7 @@ state-of-the-art = de última generación #expr
   col: a state-of-the-art lab
 at scale = a gran escala #expr
   id: en-c1-0518
-  def: on a very large size
+  def: with very large numbers of users or products
   col: work at scale
 cutting-edge research = investigación de vanguardia #expr
   id: en-c1-0519
@@ -2347,7 +2443,7 @@ introduction = introducción #s
   id: en-c1-0523
   def: the first part of a piece of writing
   col: write an introduction
-outline = esquema; resumir #s
+outline = esquema #s
   id: en-c1-0524
   def: a plan that shows the main points of a text
   col: make an outline
@@ -2355,14 +2451,17 @@ draft = borrador #s
   id: en-c1-0525
   def: a first version of a piece of writing
   col: a first draft
-revise = revisar, corregir #v
+revise = corregir, modificar (un texto) #v
   id: en-c1-0526
   def: to read a text again and change it to make it better
   col: revise an essay
+  n: «Revisar» (mirar si algo está bien) es check o review. Revise es cambiar el texto para mejorarlo.
 proofread = corregir (errores) #v
   id: en-c1-0527
   def: to read a text to find and correct small mistakes
   col: proofread the final text
+  formas: proofread proofread
+  n: El pasado se escribe igual pero suena «prúfred».
 footnote = nota al pie #s
   id: en-c1-0528
   def: a note at the bottom of a page
@@ -2376,6 +2475,8 @@ abstract = resumen (de un artículo) #s
   def: a short text that tells the main points of a paper
   col: write an abstract
   ipa: ˈæbstrækt
+  ff: sí
+  n: Cuidado: abstract como sustantivo no es «abstracto». Es el resumen de un artículo.
 
 -- en-c1-escribir-l2 | Citar y razonar
 cite = citar #v
@@ -2406,7 +2507,7 @@ stalemate = punto muerto, estancamiento #s
   id: en-c1-0536
   def: a situation in which neither side can win or move
   col: reach a stalemate
-deadlock = bloqueo, punto muerto #s
+deadlock = bloqueo (en una negociación) #s
   id: en-c1-0537
   def: a situation in which no agreement is possible
   col: break the deadlock
@@ -2438,6 +2539,8 @@ affluent = acomodado, próspero #adj
   id: en-c1-0543
   def: having a lot of money
   col: an affluent area
+  ff: sí
+  n: Cuidado: affluent no es «afluente» (río). Eso se dice tributary. Significa «adinerado».
 prerequisite = requisito previo #s
   id: en-c1-0544
   def: something that must happen before something else can
@@ -2454,7 +2557,7 @@ advent = llegada, aparición #s
   id: en-c1-0547
   def: the arrival of an important thing or person
   col: the advent of the internet
-undertaking = empresa, tarea #s
+undertaking = tarea de envergadura, proyecto #s
   id: en-c1-0548
   def: a big or serious job that you agree to do
   col: a major undertaking
@@ -2489,7 +2592,7 @@ stifle = sofocar, reprimir #v
   def: to stop something from developing
   col: stifle new ideas
 
--- en-c1-escribir-l6 | Verbos de comunicación
+-- en-c1-escribir-l6 | Verbos de influencia y esfuerzo
 disclose = revelar, divulgar #v
   id: en-c1-0556
   def: to make something known that was secret
@@ -2523,7 +2626,8 @@ to sum up = en resumen #expr
 in a nutshell = en pocas palabras #expr
   id: en-c1-0563
   def: in a very short way
-  col: put it in a nutshell
+  col: to put it in a nutshell
+  n: Es informal: sirve al hablar, pero en un ensayo académico usa in short o to sum up.
 the key point is = el punto clave es #expr
   id: en-c1-0564
   def: used to introduce the most important idea
@@ -2540,10 +2644,12 @@ with regard to = con respecto a #expr
 == en-c1-clases | C1 | Escuchar clases y tomar apuntes | Entiende una clase universitaria, sus señales y cómo tomar apuntes.
 
 -- en-c1-clases-l1 | En la universidad
-lecturer = profesor universitario, conferenciante #s
+lecturer = profesor universitario, conferencista #s
   id: en-c1-0567
   def: a teacher at a university
   col: a guest lecturer
+  ff: sí
+  n: Cuidado: lecturer no es «lector». Eso se dice reader. Viene de lecture («clase, conferencia»).
 handout = material impreso, hoja de apoyo #s
   id: en-c1-0568
   def: a paper that a teacher gives to students
@@ -2556,7 +2662,7 @@ tutorial = tutoría, tutorial #s
   id: en-c1-0570
   def: a small class or a lesson in which a teacher helps students
   col: a weekly tutorial
-recap = recapitular; resumen #v
+recap = recapitular #v
   id: en-c1-0571
   def: to say again the main points
   col: recap the lesson
@@ -2606,17 +2712,17 @@ moving on to = pasando a #expr
   id: en-c1-0581
   def: used to start a new topic
   col: moving on to the next topic
-let me give you an example = déjame darte un ejemplo #expr
+let me give you an example = déjenme darles un ejemplo #expr
   id: en-c1-0582
   def: used to show that an example will follow
-  col: let me give you an example
-bear in mind that = ten en cuenta que #expr
+  col: let me give you an example of this
+bear in mind that = tengan en cuenta que #expr
   id: en-c1-0583
   def: used to remind someone of an important fact
   col: bear in mind that the study is old
 as we saw last week = como vimos la semana pasada #expr
   id: en-c1-0584
-  def: used to link to a former lesson
+  def: used to link to an earlier lesson
   col: as we saw last week in class
 to put it another way = dicho de otro modo #expr
   id: en-c1-0585
