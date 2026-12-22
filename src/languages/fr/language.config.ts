@@ -1,6 +1,7 @@
 import { lazy } from 'react';
 import { buildContent } from '@/core/content/build';
 import type { LanguagePack } from '@/core/types';
+import { frGenderPlugin } from './exercises/Gender';
 import { frenchIntroFacts, frenchWordGrammar } from './utils/grammar';
 
 /**
@@ -53,6 +54,24 @@ const fr: LanguagePack = {
       { value: 'm', label: 'masculino' },
       { value: 'f', label: 'femenino' },
     ],
+  },
+  exercises: [frGenderPlugin],
+  // el género se aprende produciéndolo: cada sustantivo trae un ejercicio de un / une (también los de l')
+  drills: (term) => {
+    const x = (term.extra ?? {}) as { gender?: string; plural?: string };
+    const m = /^(le |la |l')(.+)$/.exec(term.term);
+    if (term.pos !== 'sustantivo' || !m || !['m', 'f'].includes(x.gender ?? '') || x.plural === 'solo plural') return [];
+    const differs = /En francés es (masculino|femenino)/.test(term.notes ?? '');
+    return [
+      {
+        type: 'fr-gender',
+        noun: m[2],
+        meaning: term.meaning.es,
+        article: x.gender === 'm' ? 'un' : 'une',
+        shown: term.term,
+        ...(differs ? { differs } : {}),
+      },
+    ];
   },
   tools: [
     {
