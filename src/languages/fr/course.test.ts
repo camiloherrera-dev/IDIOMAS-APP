@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { buildContent } from '@/core/content/build';
 import { CORE_PLUGINS } from '@/core/exercises';
-import { buildLessonSession, flattenLessons } from '@/core/lessons';
+import { buildLessonSession, flattenLessons, isUnlocked } from '@/core/lessons';
 import { seeded } from '@/core/lessons/random';
 import { parseSentence } from '@/core/lessons/sentences';
 import type { LanguageContent } from '@/core/types';
@@ -74,6 +74,58 @@ describe('curso de francés', () => {
           parseSentence(s).some((t) => t.focus),
           `${lesson.id}: ${s.text}`,
         ).toBe(true);
+  });
+
+  it('el repaso de gramática de niveles anteriores: una pregunta por punto, distinta cada vez y sin bloquear', () => {
+    const all = flattenLessons(content);
+    const repaso = all.filter((r) => r.lesson.sampleBySkill);
+    expect(repaso.map((r) => r.lesson.title)).toEqual([
+      'Repaso de gramática: A1',
+      'Repaso de gramática: A1',
+      'Repaso de gramática: A2',
+      'Repaso de gramática: A1',
+      'Repaso de gramática: A2',
+      'Repaso de gramática: B1',
+    ]);
+    const none = new Set<string>();
+    for (const r of repaso) {
+      expect(r.lesson.optional).toBe(true);
+      expect(isUnlocked(r, all, none)).toBe(true);
+      // ninguna frase usa gramática de un nivel posterior al que repasa
+      const reviewed = r.lesson.title.slice(-2);
+      const points = new Set(r.lesson.sentences.map((s) => s.skill));
+      const own = all.filter((x) => x.lesson.level === reviewed && x.lesson.kind === 'grammar' && !x.lesson.sampleBySkill);
+      expect(points).toEqual(new Set(own.map((x) => x.lesson.skill)));
+    }
+    // la primera lección de B1 sigue abierta aunque el repaso no se haga
+    const firstB1 = all.find((r) => r.lesson.level === 'B1' && !r.lesson.optional)!;
+    expect(isUnlocked(firstB1, all, none)).toBe(true);
+
+    const b2a1 = repaso.find((r) => r.lesson.level === 'B2' && r.lesson.title.endsWith('A1'))!.lesson;
+    const sessions = [1, 2, 3, 4].map((seed) =>
+      buildLessonSession(b2a1, content, { introduce: false, lang: fr, rand: seeded(seed) }).filter((i) => i.kind === 'exercise'),
+    );
+    const points = new Set(b2a1.sentences.map((s) => s.skill)).size;
+    for (const items of sessions) {
+      // una pregunta por punto de A1, cada una de un punto distinto
+      expect(items).toHaveLength(points);
+      const skills = items.map((i) => (i.kind === 'exercise' ? i.data.skill : ''));
+      expect(new Set(skills).size).toBe(points);
+    }
+    // cada intento es distinto: otras frases y otros tipos de ejercicio
+    const sig = sessions.map((items) => items.map((i) => (i.kind === 'exercise' ? JSON.stringify(i.data) : '')).join('|'));
+    expect(new Set(sig).size).toBe(4);
+    // huecos, significado, ordenar y ordenar oyendo (dictado), con palabras de sobra al ordenar
+    const kinds = new Set(
+      sessions.flat().map((i) => {
+        if (i.kind !== 'exercise') return '';
+        const d = i.data as { type: string; question?: string; audioText?: string };
+        return `${d.type} ${d.question ?? ''} ${d.audioText ? 'audio' : ''}`;
+      }),
+    );
+    expect(kinds.size).toBe(4);
+    const orders = sessions.flat().filter((i) => i.kind === 'exercise' && i.data.type === 'word-order');
+    expect(orders.every((i) => i.kind === 'exercise' && (i.data as { distractors?: string[] }).distractors?.length)).toBe(true);
   });
 
   it('las guías enlazadas existen', () => {

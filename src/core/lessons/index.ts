@@ -435,6 +435,8 @@ function sentenceItems(
   skill: string | undefined,
   keyPrefix: string,
   limit: number,
+  /** el tipo de ejercicio de cada frase se sortea (si no, depende de su posición y se repite) */
+  randomKind = false,
 ): SessionItem[] {
   const out: SessionItem[] = [];
   const order = shuffleArray(
@@ -445,7 +447,7 @@ function sentenceItems(
     for (const { s, i } of order) {
       if (out.length >= limit) return;
       // prueba los tipos de la ronda en orden rotado hasta que uno sea posible
-      const start = (i + r) % round.length;
+      const start = (randomKind ? Math.floor(ctx.rand() * round.length) : i + r) % round.length;
       for (let k = 0; k < round.length; k++) {
         const [data] = tag(sentenceExercise(round[(start + k) % round.length], s, ctx), s.skill ?? skill);
         if (data) {
@@ -560,7 +562,16 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
       ...focusWords,
       ...(lesson.kind === 'vocab' && !lesson.choices.length ? own.map((t) => t.term) : []),
     ];
-    const ctx: SentenceCtx = { lang, others, fillers, showReading, rand, termByWord: new Map(pool.map((t) => [t.term, t])) };
+    const ctx: SentenceCtx = {
+      lang,
+      others,
+      fillers,
+      showReading,
+      rand,
+      termByWord: new Map(pool.map((t) => [t.term, t])),
+      // el repaso de gramática de niveles anteriores usa las opciones difíciles de las pruebas
+      hard: lesson.sampleBySkill,
+    };
     const rounds: SentenceKind[][] =
       lesson.kind === 'grammar'
         ? [['cloze'], ['order', 'meaning', 'dictation', 'listen']]
@@ -569,16 +580,20 @@ export function buildLessonSession(lesson: Lesson, content: LanguageContent, opt
             ['order', 'listen', 'dictation'],
           ];
     const limit = lesson.questions ?? (lesson.kind === 'grammar' ? 14 : 8);
-    // repaso de varios puntos: una sola frase por punto, distinta cada vez
+    // repaso de varios puntos: una sola frase por punto, distinta cada vez, con el tipo de ejercicio sorteado
+    // (en los idiomas de alfabeto latino también dictado de la frase entera)
     const chosen = lesson.sampleBySkill ? onePerSkill(lesson.sentences, rand) : lesson.sentences;
+    const review: SentenceKind[] =
+      lang.script === 'latin' ? ['cloze', 'order', 'meaning', 'dictation'] : ['cloze', 'order', 'meaning'];
     items.push(
       ...sentenceItems(
         chosen,
-        lesson.sampleBySkill ? [['cloze', 'order', 'meaning']] : rounds,
+        lesson.sampleBySkill ? [review] : rounds,
         ctx,
         lesson.skill,
         lesson.id,
         limit,
+        lesson.sampleBySkill,
       ),
     );
   }
