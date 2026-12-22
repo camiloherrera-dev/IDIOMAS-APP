@@ -527,6 +527,7 @@ for li, lv in enumerate(LEVELS[:5]):
     for k in range(li):
         prev = LEVELS[k]
         pts = [g for g in grammar[prev] if g['id'] not in REPASO_SIN and len(g['sentences']) >= 4]
+        if not pts: continue
         parts = -(-len(pts) // REPASO_PUNTOS)
         size = -(-len(pts) // parts)
         for c in range(parts):
@@ -544,6 +545,7 @@ for li, lv in enumerate(LEVELS[:5]):
             lessons.append({'id': lid, 'unit': uid, 'title': title, 'level': lv, 'kind': 'grammar', 'sentences': sents,
                             'choices': list(dict.fromkeys(chs))[:80], 'sampleBySkill': True, 'optional': True, 'questions': len(chunk)})
             n_lessons[f'{lv} repaso-gramatica'] += 1
+    if not lessons: continue
     dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'),
          {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': lv, 'lessons': lessons,
           'description': 'Una pregunta por cada punto de gramática de los niveles anteriores. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
