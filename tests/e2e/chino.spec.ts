@@ -74,7 +74,7 @@ test('chino: niveles, lección generada, gramática, prueba de nivel, refuerzo y
   await shot(page, 'zh-12-numeros');
 
   await page.goto('/perfil');
-  await expect(page.getByRole('button', { name: /Copiar contexto para el tutor/ })).toBeVisible();
+  await expect(page.getByText(/Tu tutor con IA/).first()).toBeVisible();
   await shot(page, 'zh-13-perfil');
 
   await page.goto('/ajustes');

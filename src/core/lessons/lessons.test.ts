@@ -64,6 +64,15 @@ describe('repaso de gramática', () => {
     }
   });
 
+  it('al ordenar no sobra la misma palabra con otra mayúscula', () => {
+    const data = sentenceExercise(
+      'order',
+      { text: 'These shoes are cheap', tr: 'x' },
+      { lang, others: [], fillers: ['these', 'Are', 'this', 'shoe'], showReading: false, rand: seeded(1), hard: true },
+    );
+    expect([...(data?.distractors as string[])].sort()).toEqual(['shoe', 'this']);
+  });
+
   it('con otra semilla puede salir otra frase del mismo punto', () => {
     const sentences = Array.from({ length: 8 }, (_, i) => ({ text: `a${i}`, tr: 'x', skill: 'a' }));
     const seen = new Set(Array.from({ length: 30 }, (_, seed) => sampleSkills(sentences, 1, seeded(seed))[0].text));

@@ -13,13 +13,14 @@ test('francés: aparece en preparación en la bienvenida', async ({ page }) => {
 });
 
 test('francés: primera lección completa y ruta de A1', async ({ page }) => {
+  test.setTimeout(300_000); // en WebKit la lección completa pasa de dos minutos
   await onboard(page, 'Francés');
   await shot(page, 'fr-01-hoy');
   await page.getByRole('link', { name: /Ruta/ }).first().click();
   await expect(page.getByText('Bonjour ! Saludos y presentaciones').first()).toBeVisible();
   await expect(page.getByTestId('path-preparing')).toContainText('en preparación');
   await shot(page, 'fr-02-ruta');
-  await page.getByText('Saludos y despedidas').first().click();
+  await page.getByRole('button', { name: /Saludos y despedidas/ }).click();
   await playLesson(page);
   await shot(page, 'fr-03-fin');
 });

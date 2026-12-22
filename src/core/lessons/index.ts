@@ -358,10 +358,11 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
 
   const words = tokens.map((t) => t.word).filter(Boolean);
   if (words.length < 3 || words.length > 9) return undefined;
-  // en pruebas, dos palabras de sobra parecidas a las de la frase
+  // en pruebas, dos palabras de sobra parecidas a las de la frase (nunca la misma con otra mayúscula)
+  const lower = new Set(words.map((w) => w.toLowerCase()));
   const extra = ctx.hard
     ? hardest(
-        [...new Set(ctx.fillers)].filter((w) => !words.includes(w)),
+        [...new Set(ctx.fillers)].filter((w) => !lower.has(w.toLowerCase())),
         (w) =>
           Math.max(...words.map((x) => formSimilarity(x, w, ctx.termByWord?.get(x)?.reading, ctx.termByWord?.get(w)?.reading))),
         2,
