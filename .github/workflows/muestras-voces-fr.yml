@@ -1,0 +1,145 @@
+# Muestras de voces de francés para elegirlas a oído: las mismas 10 frases con Kyutai Pocket TTS (voces CML-TTS),
+# Piper (gilles, siwis, mls_1840), Kokoro ff_siwis y, si se puede en CPU, NVIDIA Magpie. No toca main: deja los MP3
+# como artifact y en la rama audio-out/muestras-fr (Vercel no despliega audio-out/*).
+name: Muestras de voces de francés
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['audio-out/muestras-fr-gen']
+
+permissions:
+  contents: write
+
+jobs:
+  pocket:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pocket-tts soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Generar
+        run: python3 -I scripts/audio/muestras_fr.py pocket salida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m-pocket
+          path: salida
+          retention-days: 3
+
+  sherpa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencias y modelos
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "sherpa-onnx<2" soundfile numpy
+          mkdir -p models && cd models
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models
+          for v in gilles-low siwis-medium; do curl -sSL --fail $B/vits-piper-fr_FR-$v.tar.bz2 | tar xj; done
+          curl -sSL --fail $B/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
+      - name: Generar
+        run: python3 -I scripts/audio/muestras_fr.py sherpa salida models
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m-sherpa
+          path: salida
+          retention-days: 3
+
+  piper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencias y modelo
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "piper-tts>=1.3" soundfile numpy
+          mkdir -p models
+          H=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/mls_1840/low
+          curl -sSL --fail -o models/fr_FR-mls_1840-low.onnx $H/fr_FR-mls_1840-low.onnx
+          curl -sSL --fail -o models/fr_FR-mls_1840-low.onnx.json $H/fr_FR-mls_1840-low.onnx.json
+      - name: Generar
+        run: python3 -I scripts/audio/muestras_fr.py piper salida models
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m-piper
+          path: salida
+          retention-days: 3
+
+  magpie:
+    # opcional: si NeMo no se instala o va demasiado lento en CPU, el resto sigue
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "nemo_toolkit[tts]" soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Generar (máximo 25 minutos)
+        timeout-minutes: 25
+        run: python3 -I scripts/audio/muestras_fr.py magpie salida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m-magpie
+          path: salida
+          retention-days: 3
+
+  unir:
+    needs: [pocket, sherpa, piper, magpie]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+          pattern: m-*
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: LEEME y transcripción con Whisper
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "sherpa-onnx<2" numpy
+          mkdir -p models && cd models
+          curl -sSL --fail https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj
+          cd .. && python3 -I scripts/audio/muestras_fr.py leeme partes models/sherpa-onnx-whisper-small
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muestras-voces-fr
+          path: partes
+          retention-days: 30
+      - name: Subir a la rama audio-out/muestras-fr
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan audio-out/muestras-fr
+          git rm -rq --cached .
+          mkdir -p muestras-voces-fr && cp partes/* muestras-voces-fr/
+          git add muestras-voces-fr
+          git commit -q -m "Muestras de voces de francés (run ${{ github.run_id }})"
+          git push -f origin audio-out/muestras-fr
+          echo "Rama con el resultado: audio-out/muestras-fr" >> "$GITHUB_STEP_SUMMARY"
