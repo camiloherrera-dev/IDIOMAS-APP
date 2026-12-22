@@ -182,7 +182,7 @@
      "tr": "La tasa de criminalidad es baja en este barrio."
     },
     {
-     "text": "[Gentrification] makes the old neighbors leave.",
+     "text": "[Gentrification] makes long-term residents leave.",
      "tr": "La gentrificación hace que los antiguos vecinos se vayan."
     },
     {
@@ -301,7 +301,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "The [zoning] rules say that you cannot build a factory here.",
+     "text": "The [zoning] rules say that you can't build a factory here.",
      "tr": "Las reglas de zonificación dicen que no se puede construir una fábrica aquí."
     },
     {
@@ -574,7 +574,7 @@
    "sentences": [
     {
      "text": "The [foundation] of the house is made of stone.",
-     "tr": "La base de la casa es de piedra."
+     "tr": "Los cimientos de la casa son de piedra."
     },
     {
      "text": "Every machine has a [mechanism] that makes it work.",
@@ -841,19 +841,19 @@
    "drill": true,
    "sentences": [
     {
-     "text": "It is a [diverse] city with people from many countries.",
+     "text": "It's a [diverse] city with people from many countries.",
      "tr": "Es una ciudad diversa con gente de muchos países."
     },
     {
-     "text": "The two cities have a [distinct] style.",
-     "tr": "Las dos ciudades tienen un estilo distinto."
+     "text": "Each city has its own [distinct] style.",
+     "tr": "Cada ciudad tiene su propio estilo, bien diferenciado."
     },
     {
      "text": "Bogotá is a [dynamic] city.",
      "tr": "Bogotá es una ciudad dinámica."
     },
     {
-     "text": "There is an [immense] park in the center.",
+     "text": "There's an [immense] park in the center.",
      "tr": "Hay un parque inmenso en el centro."
     },
     {
@@ -979,7 +979,7 @@
      "tr": "A algunos les gustan las ciudades grandes, mientras que otros prefieren los pueblos."
     },
     {
-     "text": "It is a system [whereby] people pay less if they travel at night.",
+     "text": "It's a system [whereby] people pay less if they travel at night.",
      "tr": "Es un sistema mediante el cual la gente paga menos si viaja de noche."
     },
     {
@@ -991,12 +991,12 @@
      "tr": "Estaba lloviendo; sin embargo, fuimos al parque."
     },
     {
-     "text": "The plan is not perfect; [nonetheless], it is a good start.",
+     "text": "The plan isn't perfect; [nonetheless], it's a good start.",
      "tr": "El plan no es perfecto; no obstante, es un buen comienzo."
     },
     {
-     "text": "She is always kind, and her brother is [likewise].",
-     "tr": "Ella siempre es amable y su hermano también."
+     "text": "She helped us, and her brother did [likewise].",
+     "tr": "Ella nos ayudó y su hermano hizo lo mismo."
     },
     {
      "text": "It was [merely] a small mistake.",
@@ -1256,8 +1256,8 @@
      "tr": "El puente nuevo es casi tan largo como el viejo."
     },
     {
-     "text": "Bus tickets are [much] cheaper than taxis.",
-     "tr": "Los tiquetes de bus son mucho más baratos que los taxis."
+     "text": "Bus tickets are [considerably] cheaper than taxis.",
+     "tr": "Los tiquetes de bus son bastante más baratos que los taxis."
     },
     {
      "text": "It is by [far] the biggest city in the country.",
@@ -1269,7 +1269,7 @@
     "far",
     "slightly",
     "almost",
-    "much"
+    "considerably"
    ]
   },
   {
@@ -1292,7 +1292,7 @@
       },
       {
        "s": "F",
-       "text": "Yes, we pay a small mortgage, but the infrastructure is poor. There is no cycle lane."
+       "text": "Yes, we pay a small mortgage, but the infrastructure is poor. There's no cycle lane."
       },
       {
        "s": "M",
@@ -1303,7 +1303,7 @@
      "options": [
       "She gets stuck in traffic every morning",
       "She cannot pay her mortgage",
-      "She lost her flat",
+      "She lost her apartment",
       "She has no neighbors"
      ],
      "answer": 0,
@@ -1314,7 +1314,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "The old market is a famous landmark, but it is in bad condition."
+       "text": "The old market is a famous landmark, but it's in bad condition."
       },
       {
        "s": "F",
@@ -1322,7 +1322,7 @@
       },
       {
        "s": "M",
-       "text": "Good. Gentrification is making the center expensive for the old neighbors."
+       "text": "Good. Gentrification is making the center expensive for long-term residents."
       },
       {
        "s": "F",
@@ -1344,24 +1344,24 @@
      "turns": [
       {
        "s": "F",
-       "text": "There is a lot of litter and graffiti in our street."
+       "text": "There's a lot of litter and graffiti in our street."
       },
       {
        "s": "M",
-       "text": "Vandalism is a nuisance, but it is also expensive for the city."
+       "text": "Vandalism is a nuisance, but it's also expensive for the city."
       },
       {
        "s": "F",
-       "text": "A new ordinance says that people will pay a fine."
+       "text": "A new ordinance says that people who drop litter will pay a fine."
       },
       {
        "s": "M",
-       "text": "I hope that helps. A good park creates a sense of community."
+       "text": "I hope that helps. A clean street creates a sense of community."
       }
      ],
      "question": "What will people pay a fine for?",
      "options": [
-      "Breaking the new rule",
+      "Dropping litter",
       "Painting their houses",
       "Using the bus",
       "Living in the center"
@@ -1382,7 +1382,7 @@
       },
       {
        "s": "M",
-       "text": "Whereas small towns are quiet, the big cities are dynamic."
+       "text": "Small towns are quiet, whereas big cities are dynamic."
       },
       {
        "s": "F",
@@ -1393,7 +1393,7 @@
      "options": [
       "A smaller place",
       "A bigger city",
-      "A flat in the center",
+      "An apartment in the center",
       "A house near the airport"
      ],
      "answer": 0,
@@ -1404,15 +1404,15 @@
   {
    "id": "en-b2-r-lectura-ciudades-para-vivir",
    "unit": "en-b2-ciudades",
-   "title": "Lectura: Lectura: ciudades para vivir",
+   "title": "Lectura: ciudades para vivir",
    "level": "B2",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: ciudades para vivir",
-     "text": "Every year, more people leave the villages and go to the big cities. Fast urbanization brings many benefits: jobs, schools and a dynamic culture. However, it also causes problems. Housing is expensive, and many families cannot pay the mortgage. Overcrowding on the metro is a daily problem, and the cost of living is high. Some cities have a plan to ease congestion with a new cycle lane and more green space. Other cities want to renovate the old districts, whereas some prefer to build new districts on the outskirts. Experts say that gentrification is a risk, because the old neighbors cannot pay the rent and must leave. A good city must offer cheap housing, good infrastructure and a sense of community. Nevertheless, there is no perfect plan, and every city must find its own way.",
-     "tr": "Cada año, más personas dejan los pueblos y se van a las grandes ciudades. La urbanización rápida trae muchos beneficios: empleos, escuelas y una cultura dinámica. Sin embargo, también causa problemas. La vivienda es cara y muchas familias no pueden pagar la hipoteca. El exceso de gente en el metro es un problema diario y el costo de vida es alto. Algunas ciudades tienen un plan para aliviar la congestión con una nueva ciclovía y más zonas verdes. Otras ciudades quieren renovar los barrios viejos, mientras que algunas prefieren construir barrios nuevos en las afueras. Los expertos dicen que la gentrificación es un riesgo, porque los antiguos vecinos no pueden pagar el alquiler y deben irse. Una buena ciudad debe ofrecer vivienda barata, buena infraestructura y un sentido de comunidad. Sin embargo, no hay un plan perfecto y cada ciudad debe encontrar su propio camino.",
+     "text": "Every year, more people leave the villages and go to the big cities. Fast urbanization brings many benefits: jobs, schools and a dynamic culture. However, it also causes problems. Housing is expensive, and many families cannot pay the mortgage. Overcrowding on the metro is a daily problem, and the cost of living is high. Some cities have a plan to ease congestion with a new cycle lane and more green space. Other cities want to renovate the old districts, whereas some prefer to build new districts on the outskirts. Experts say that gentrification is a risk, because long-term residents cannot pay the rent and must leave. A good city must offer cheap housing, good infrastructure and a sense of community. Nevertheless, there is no perfect plan, and every city must find its own way.",
+     "tr": "Cada año, más personas dejan los pueblos y se van a las grandes ciudades. La urbanización rápida trae muchos beneficios: empleos, escuelas y una cultura dinámica. Sin embargo, también causa problemas. La vivienda es cara y muchas familias no pueden pagar la hipoteca. El exceso de gente en el metro es un problema diario y el costo de vida es alto. Algunas ciudades tienen un plan para aliviar la congestión con una nueva ciclovía y más zonas verdes. Otras ciudades quieren renovar los barrios viejos, mientras que algunas prefieren construir barrios nuevos en las afueras. Los expertos dicen que la gentrificación es un riesgo, porque los residentes de toda la vida no pueden pagar el alquiler y deben irse. Una buena ciudad debe ofrecer vivienda barata, buena infraestructura y un sentido de comunidad. Sin embargo, no hay un plan perfecto y cada ciudad debe encontrar su propio camino.",
      "question": "What is a benefit of urbanization?",
      "options": [
       "A dynamic culture",
@@ -1430,11 +1430,11 @@
     {
      "type": "reading",
      "title": "Lectura: ciudades para vivir",
-     "text": "Every year, more people leave the villages and go to the big cities. Fast urbanization brings many benefits: jobs, schools and a dynamic culture. However, it also causes problems. Housing is expensive, and many families cannot pay the mortgage. Overcrowding on the metro is a daily problem, and the cost of living is high. Some cities have a plan to ease congestion with a new cycle lane and more green space. Other cities want to renovate the old districts, whereas some prefer to build new districts on the outskirts. Experts say that gentrification is a risk, because the old neighbors cannot pay the rent and must leave. A good city must offer cheap housing, good infrastructure and a sense of community. Nevertheless, there is no perfect plan, and every city must find its own way.",
-     "tr": "Cada año, más personas dejan los pueblos y se van a las grandes ciudades. La urbanización rápida trae muchos beneficios: empleos, escuelas y una cultura dinámica. Sin embargo, también causa problemas. La vivienda es cara y muchas familias no pueden pagar la hipoteca. El exceso de gente en el metro es un problema diario y el costo de vida es alto. Algunas ciudades tienen un plan para aliviar la congestión con una nueva ciclovía y más zonas verdes. Otras ciudades quieren renovar los barrios viejos, mientras que algunas prefieren construir barrios nuevos en las afueras. Los expertos dicen que la gentrificación es un riesgo, porque los antiguos vecinos no pueden pagar el alquiler y deben irse. Una buena ciudad debe ofrecer vivienda barata, buena infraestructura y un sentido de comunidad. Sin embargo, no hay un plan perfecto y cada ciudad debe encontrar su propio camino.",
+     "text": "Every year, more people leave the villages and go to the big cities. Fast urbanization brings many benefits: jobs, schools and a dynamic culture. However, it also causes problems. Housing is expensive, and many families cannot pay the mortgage. Overcrowding on the metro is a daily problem, and the cost of living is high. Some cities have a plan to ease congestion with a new cycle lane and more green space. Other cities want to renovate the old districts, whereas some prefer to build new districts on the outskirts. Experts say that gentrification is a risk, because long-term residents cannot pay the rent and must leave. A good city must offer cheap housing, good infrastructure and a sense of community. Nevertheless, there is no perfect plan, and every city must find its own way.",
+     "tr": "Cada año, más personas dejan los pueblos y se van a las grandes ciudades. La urbanización rápida trae muchos beneficios: empleos, escuelas y una cultura dinámica. Sin embargo, también causa problemas. La vivienda es cara y muchas familias no pueden pagar la hipoteca. El exceso de gente en el metro es un problema diario y el costo de vida es alto. Algunas ciudades tienen un plan para aliviar la congestión con una nueva ciclovía y más zonas verdes. Otras ciudades quieren renovar los barrios viejos, mientras que algunas prefieren construir barrios nuevos en las afueras. Los expertos dicen que la gentrificación es un riesgo, porque los residentes de toda la vida no pueden pagar el alquiler y deben irse. Una buena ciudad debe ofrecer vivienda barata, buena infraestructura y un sentido de comunidad. Sin embargo, no hay un plan perfecto y cada ciudad debe encontrar su propio camino.",
      "question": "What is a risk of gentrification?",
      "options": [
-      "Old neighbors must leave",
+      "Long-term residents must leave",
       "The metro closes",
       "The rent goes down",
       "The parks disappear"
@@ -1449,8 +1449,8 @@
     {
      "type": "reading",
      "title": "Lectura: ciudades para vivir",
-     "text": "Every year, more people leave the villages and go to the big cities. Fast urbanization brings many benefits: jobs, schools and a dynamic culture. However, it also causes problems. Housing is expensive, and many families cannot pay the mortgage. Overcrowding on the metro is a daily problem, and the cost of living is high. Some cities have a plan to ease congestion with a new cycle lane and more green space. Other cities want to renovate the old districts, whereas some prefer to build new districts on the outskirts. Experts say that gentrification is a risk, because the old neighbors cannot pay the rent and must leave. A good city must offer cheap housing, good infrastructure and a sense of community. Nevertheless, there is no perfect plan, and every city must find its own way.",
-     "tr": "Cada año, más personas dejan los pueblos y se van a las grandes ciudades. La urbanización rápida trae muchos beneficios: empleos, escuelas y una cultura dinámica. Sin embargo, también causa problemas. La vivienda es cara y muchas familias no pueden pagar la hipoteca. El exceso de gente en el metro es un problema diario y el costo de vida es alto. Algunas ciudades tienen un plan para aliviar la congestión con una nueva ciclovía y más zonas verdes. Otras ciudades quieren renovar los barrios viejos, mientras que algunas prefieren construir barrios nuevos en las afueras. Los expertos dicen que la gentrificación es un riesgo, porque los antiguos vecinos no pueden pagar el alquiler y deben irse. Una buena ciudad debe ofrecer vivienda barata, buena infraestructura y un sentido de comunidad. Sin embargo, no hay un plan perfecto y cada ciudad debe encontrar su propio camino.",
+     "text": "Every year, more people leave the villages and go to the big cities. Fast urbanization brings many benefits: jobs, schools and a dynamic culture. However, it also causes problems. Housing is expensive, and many families cannot pay the mortgage. Overcrowding on the metro is a daily problem, and the cost of living is high. Some cities have a plan to ease congestion with a new cycle lane and more green space. Other cities want to renovate the old districts, whereas some prefer to build new districts on the outskirts. Experts say that gentrification is a risk, because long-term residents cannot pay the rent and must leave. A good city must offer cheap housing, good infrastructure and a sense of community. Nevertheless, there is no perfect plan, and every city must find its own way.",
+     "tr": "Cada año, más personas dejan los pueblos y se van a las grandes ciudades. La urbanización rápida trae muchos beneficios: empleos, escuelas y una cultura dinámica. Sin embargo, también causa problemas. La vivienda es cara y muchas familias no pueden pagar la hipoteca. El exceso de gente en el metro es un problema diario y el costo de vida es alto. Algunas ciudades tienen un plan para aliviar la congestión con una nueva ciclovía y más zonas verdes. Otras ciudades quieren renovar los barrios viejos, mientras que algunas prefieren construir barrios nuevos en las afueras. Los expertos dicen que la gentrificación es un riesgo, porque los residentes de toda la vida no pueden pagar el alquiler y deben irse. Una buena ciudad debe ofrecer vivienda barata, buena infraestructura y un sentido de comunidad. Sin embargo, no hay un plan perfecto y cada ciudad debe encontrar su propio camino.",
      "question": "What must a good city offer?",
      "options": [
       "Cheap housing and a sense of community",
@@ -1486,7 +1486,7 @@
       ]
      ],
      "minWords": 80,
-     "model": "I live in a big city, and I like many things about it. There are many jobs, and the culture is dynamic. However, housing is expensive, and the traffic is terrible in the morning. I always get stuck in traffic on my way to work, and the metro is very crowded. I think that the city needs more green space and a better cycle lane. If the government spent more money on infrastructure, the quality of life would be better. Nevertheless, I do not want to live anywhere else, because my family and friends are here.",
+     "model": "I live in a big city, and I like many things about it. There are many jobs, and the culture is dynamic. However, housing is expensive, and the traffic is terrible in the morning. I always get stuck in traffic on my way to work, and the metro is very crowded. I think that the city needs more green space and a better cycle lane. If the government spent more money on infrastructure, the quality of life would be better. Nevertheless, I don't want to live anywhere else, because my family and friends are here.",
      "modelTr": "Vivo en una ciudad grande y me gustan muchas cosas de ella. Hay muchos empleos y la cultura es dinámica. Sin embargo, la vivienda es cara y el tráfico es terrible en la mañana. Siempre quedo atascado en el tráfico camino al trabajo y el metro está muy lleno. Creo que la ciudad necesita más zonas verdes y una mejor ciclovía. Si el gobierno gastara más dinero en infraestructura, la calidad de vida sería mejor. Sin embargo, no quiero vivir en otro lugar, porque mi familia y mis amigos están aquí."
     }
    ]

@@ -10,8 +10,8 @@ Para decir más con menos palabras se **reducen** las cláusulas relativas con u
 - **-ing** (voz activa): *Animals that live in the wild* → *Animals living in the wild*.
 - **-ed** (voz pasiva): *Seeds that are carried by the wind* → *Seeds carried by the wind*.
 - También como cláusula adverbial: *Exposed to danger, the animal ran away* (= *Because it was exposed to danger…*).
-- El sujeto del participio debe ser el mismo que el de la oración principal.
-En español: «los animales que viven en estado salvaje» → «los animales que viven…» (aquí casi no se reduce, por eso cuesta).
+- En la cláusula adverbial, el sujeto del participio debe ser el mismo que el de la oración principal: *Exposed to danger, the animal ran away* (el animal es el expuesto).
+En español la forma activa no se reduce: se dice «los animales que viven en estado salvaje», nunca «los animales viviendo…». La pasiva sí: «semillas llevadas por el viento». Por eso cuesta más la forma en *-ing*.
 
 ## Ejemplos
 

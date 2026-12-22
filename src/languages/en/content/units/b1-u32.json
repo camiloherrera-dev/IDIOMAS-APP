@@ -148,7 +148,7 @@
      "tr": "Uso un cupón para ahorrar dinero."
     },
     {
-     "text": "That is a great [deal].",
+     "text": "That's a great [deal].",
      "tr": "Eso es una gran oferta."
     },
     {
@@ -242,7 +242,7 @@
     },
     {
      "text": "She has a small [income].",
-     "tr": "Ella tiene ingresos pequeños."
+     "tr": "Ella tiene ingresos bajos."
     },
     {
      "text": "The bank asks for a small [fee].",
@@ -250,7 +250,7 @@
     },
     {
      "text": "They [charge] ten dollars for a ticket.",
-     "tr": "Cobran diez dólares por un boleto."
+     "tr": "Cobran diez dólares por un tiquete."
     },
     {
      "text": "The store makes a [profit] every month.",
@@ -334,7 +334,7 @@
      "tr": "Los precios son asequibles."
     },
     {
-     "text": "It is a [reasonable] price.",
+     "text": "It's a [reasonable] price.",
      "tr": "Es un precio razonable."
     },
     {
@@ -346,15 +346,15 @@
      "tr": "El cuadro es valioso."
     },
     {
-     "text": "They are a [wealthy] family.",
+     "text": "They're a [wealthy] family.",
      "tr": "Ellos son una familia adinerada."
     },
     {
-     "text": "They are [poor], but they are happy.",
+     "text": "They're [poor], but they are happy.",
      "tr": "Son pobres, pero son felices."
     },
     {
-     "text": "I am [broke] this week.",
+     "text": "I'm [broke] this week.",
      "tr": "Estoy sin dinero esta semana."
     }
    ],
@@ -450,8 +450,8 @@
      "tr": "Puedes tomar cualquiera de los dos buses."
     },
     {
-     "text": "The bill was [enormous].",
-     "tr": "La cuenta fue enorme."
+     "text": "The phone bill was [enormous].",
+     "tr": "El recibo del teléfono fue enorme."
     }
    ],
    "choices": [
@@ -569,7 +569,7 @@
      "tr": "Puedes usar cualquiera de las dos tarjetas."
     },
     {
-     "text": "I have [barely] any time.",
+     "text": "I have barely [any] time.",
      "tr": "Apenas tengo tiempo."
     },
     {
@@ -580,9 +580,10 @@
    "choices": [
     "several",
     "hardly",
-    "barely",
     "neither",
-    "either"
+    "either",
+    "some",
+    "no"
    ]
   },
   {
@@ -604,7 +605,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "I saw an [advertisement] in the street.",
+     "text": "I saw an [advertisement] on the street.",
      "tr": "Vi un anuncio en la calle."
     },
     {
@@ -628,7 +629,7 @@
      "tr": "Fue una compra por impulso."
     },
     {
-     "text": "He is a [loyal] customer.",
+     "text": "He's a [loyal] customer.",
      "tr": "Él es un cliente leal."
     },
     {
@@ -710,7 +711,7 @@
       },
       {
        "s": "M",
-       "text": "Yes, and I stick to it. I am not in debt."
+       "text": "Yes, and I stick to it. I'm not in debt."
       }
      ],
      "question": "What does the man say about his money?",
@@ -735,11 +736,11 @@
       },
       {
        "s": "M",
-       "text": "Yes, here it is. The label says it is new, but it is old."
+       "text": "Yes, here it is. The label says it is new, but it is dirty."
       },
       {
        "s": "F",
-       "text": "I am sorry. I can give you a voucher or exchange it."
+       "text": "I'm sorry. I can give you a voucher or exchange it."
       }
      ],
      "question": "What can the woman give him?",
@@ -789,7 +790,7 @@
       },
       {
        "s": "F",
-       "text": "Yes, and the prices here are not affordable for us."
+       "text": "Yes, and the prices here aren't affordable for us."
       },
       {
        "s": "M",
@@ -814,18 +815,18 @@
   {
    "id": "en-b1-r-lectura-mi-primer-presupuesto",
    "unit": "en-b1-dinero",
-   "title": "Lectura: Lectura: mi primer presupuesto",
+   "title": "Lectura: mi primer presupuesto",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: mi primer presupuesto",
-     "text": "When I started my first job, I used my whole salary in two weeks. I bought shoes, ate out, and paid for a lot of small things. At the end of the month, I was broke and had to ask my father for a loan. That was a lesson. Now I have a budget. I write all my expenses in a notebook, and I put some money in my savings every month. I use coupons, and I buy second-hand books. I do not follow every trend, and I think before an impulse buy. It is not easy, but I feel more relaxed, and I have hardly any stress about money.",
-     "tr": "Cuando empecé mi primer trabajo, gasté todo mi salario en dos semanas. Compré ropa, comí fuera y pagué muchas cosas pequeñas. A fin de mes estaba sin dinero y tuve que pedirle un préstamo a mi papá. Eso fue una lección. Ahora tengo un presupuesto. Escribo todos mis gastos en un cuaderno y pongo algo de dinero en mis ahorros cada mes. Uso cupones y compro libros de segunda mano. No sigo todas las tendencias y pienso antes de una compra por impulso. No es fácil, pero me siento más relajado y casi no tengo estrés por el dinero.",
+     "text": "When I started my first job, I spent my whole salary in two weeks. I bought shoes, ate out, and paid for a lot of small things. At the end of the month, I was broke and had to ask my father for a loan. That was a lesson. Now I have a budget. I write all my expenses in a notebook, and I put some money in my savings every month. I use coupons, and I buy second-hand books. I do not follow every trend, and I think before an impulse buy. It is not easy, but I feel more relaxed, and I have hardly any stress about money.",
+     "tr": "Cuando empecé mi primer trabajo, gasté todo mi salario en dos semanas. Compré zapatos, comí fuera y pagué muchas cosas pequeñas. A fin de mes estaba sin dinero y tuve que pedirle un préstamo a mi papá. Eso fue una lección. Ahora tengo un presupuesto. Escribo todos mis gastos en un cuaderno y pongo algo de dinero en mis ahorros cada mes. Uso cupones y compro libros de segunda mano. No sigo todas las tendencias y pienso antes de una compra por impulso. No es fácil, pero me siento más relajado y casi no tengo estrés por el dinero.",
      "question": "Why did the man need a loan?",
      "options": [
-      "He used all his salary",
+      "He spent all his salary",
       "He lost his job",
       "He bought a car"
      ],
@@ -839,8 +840,8 @@
     {
      "type": "reading",
      "title": "Lectura: mi primer presupuesto",
-     "text": "When I started my first job, I used my whole salary in two weeks. I bought shoes, ate out, and paid for a lot of small things. At the end of the month, I was broke and had to ask my father for a loan. That was a lesson. Now I have a budget. I write all my expenses in a notebook, and I put some money in my savings every month. I use coupons, and I buy second-hand books. I do not follow every trend, and I think before an impulse buy. It is not easy, but I feel more relaxed, and I have hardly any stress about money.",
-     "tr": "Cuando empecé mi primer trabajo, gasté todo mi salario en dos semanas. Compré ropa, comí fuera y pagué muchas cosas pequeñas. A fin de mes estaba sin dinero y tuve que pedirle un préstamo a mi papá. Eso fue una lección. Ahora tengo un presupuesto. Escribo todos mis gastos en un cuaderno y pongo algo de dinero en mis ahorros cada mes. Uso cupones y compro libros de segunda mano. No sigo todas las tendencias y pienso antes de una compra por impulso. No es fácil, pero me siento más relajado y casi no tengo estrés por el dinero.",
+     "text": "When I started my first job, I spent my whole salary in two weeks. I bought shoes, ate out, and paid for a lot of small things. At the end of the month, I was broke and had to ask my father for a loan. That was a lesson. Now I have a budget. I write all my expenses in a notebook, and I put some money in my savings every month. I use coupons, and I buy second-hand books. I do not follow every trend, and I think before an impulse buy. It is not easy, but I feel more relaxed, and I have hardly any stress about money.",
+     "tr": "Cuando empecé mi primer trabajo, gasté todo mi salario en dos semanas. Compré zapatos, comí fuera y pagué muchas cosas pequeñas. A fin de mes estaba sin dinero y tuve que pedirle un préstamo a mi papá. Eso fue una lección. Ahora tengo un presupuesto. Escribo todos mis gastos en un cuaderno y pongo algo de dinero en mis ahorros cada mes. Uso cupones y compro libros de segunda mano. No sigo todas las tendencias y pienso antes de una compra por impulso. No es fácil, pero me siento más relajado y casi no tengo estrés por el dinero.",
      "question": "What does he do now?",
      "options": [
       "He writes his expenses in a notebook",
@@ -857,8 +858,8 @@
     {
      "type": "reading",
      "title": "Lectura: mi primer presupuesto",
-     "text": "When I started my first job, I used my whole salary in two weeks. I bought shoes, ate out, and paid for a lot of small things. At the end of the month, I was broke and had to ask my father for a loan. That was a lesson. Now I have a budget. I write all my expenses in a notebook, and I put some money in my savings every month. I use coupons, and I buy second-hand books. I do not follow every trend, and I think before an impulse buy. It is not easy, but I feel more relaxed, and I have hardly any stress about money.",
-     "tr": "Cuando empecé mi primer trabajo, gasté todo mi salario en dos semanas. Compré ropa, comí fuera y pagué muchas cosas pequeñas. A fin de mes estaba sin dinero y tuve que pedirle un préstamo a mi papá. Eso fue una lección. Ahora tengo un presupuesto. Escribo todos mis gastos en un cuaderno y pongo algo de dinero en mis ahorros cada mes. Uso cupones y compro libros de segunda mano. No sigo todas las tendencias y pienso antes de una compra por impulso. No es fácil, pero me siento más relajado y casi no tengo estrés por el dinero.",
+     "text": "When I started my first job, I spent my whole salary in two weeks. I bought shoes, ate out, and paid for a lot of small things. At the end of the month, I was broke and had to ask my father for a loan. That was a lesson. Now I have a budget. I write all my expenses in a notebook, and I put some money in my savings every month. I use coupons, and I buy second-hand books. I do not follow every trend, and I think before an impulse buy. It is not easy, but I feel more relaxed, and I have hardly any stress about money.",
+     "tr": "Cuando empecé mi primer trabajo, gasté todo mi salario en dos semanas. Compré zapatos, comí fuera y pagué muchas cosas pequeñas. A fin de mes estaba sin dinero y tuve que pedirle un préstamo a mi papá. Eso fue una lección. Ahora tengo un presupuesto. Escribo todos mis gastos en un cuaderno y pongo algo de dinero en mis ahorros cada mes. Uso cupones y compro libros de segunda mano. No sigo todas las tendencias y pienso antes de una compra por impulso. No es fácil, pero me siento más relajado y casi no tengo estrés por el dinero.",
      "question": "How does he feel about money now?",
      "options": [
       "More relaxed",
@@ -896,7 +897,7 @@
       ]
      ],
      "minWords": 40,
-     "model": "I try to take care of my money. I have a budget, and I write my expenses every week. I put a little money in my savings each month. I use coupons, and I do not buy things I do not need. It is not easy, but I feel safe.",
+     "model": "I try to take care of my money. I have a budget, and I write my expenses every week. I put a little money in my savings each month. I use coupons, and I don't buy things I don't need. It isn't easy, but I feel safe.",
      "modelTr": "Trato de cuidar mi dinero. Tengo un presupuesto y escribo mis gastos cada semana. Pongo un poco de dinero en mis ahorros cada mes. Uso cupones y no compro cosas que no necesito. No es fácil, pero me siento seguro."
     }
    ]

@@ -22,5 +22,5 @@ Although it rained, we went out. | Aunque llovió, salimos.
 Despite the rain, we went out. | A pesar de la lluvia, salimos.
 Some like cities, whereas others like villages. | A algunos les gustan las ciudades, mientras que otros prefieren los pueblos.
 In spite of the cost, we bought it. | A pesar del costo, lo compramos.
-He was tired; nevertheless, he kept working. | Estaba cansado; sin embargo, siguió trabajando.
+Even though he was tired, he kept working. | Aunque estaba cansado, siguió trabajando.
 ```

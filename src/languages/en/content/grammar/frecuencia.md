@@ -17,4 +17,5 @@ She is never late. | Ella nunca llega tarde.
 We sometimes watch television. | A veces vemos televisión.
 He usually eats at home. | Él normalmente come en casa.
 They often call me. | Ellos me llaman a menudo.
+My father is always busy. | Mi papá siempre está ocupado.
 ```

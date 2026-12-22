@@ -21,5 +21,5 @@ It is reported that two people were hurt. | Se informa que dos personas resultar
 The company is believed to have lost a lot of money. | Se cree que la empresa perdió mucho dinero.
 The actor is known to be a very humble man. | Se sabe que el actor es un hombre muy humilde.
 It is thought that the news is true. | Se piensa que la noticia es verdadera.
-It is said that the editorial will change. | Se dice que el editorial cambiará.
+It is said that the editor will leave soon. | Se dice que el editor se irá pronto.
 ```

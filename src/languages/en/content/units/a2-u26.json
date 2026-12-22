@@ -90,7 +90,7 @@
     "flood",
     "lightning",
     "thunder",
-    "wave",
+    "waves",
     "sand",
     "damage",
     "danger",
@@ -186,7 +186,7 @@
     "flood",
     "lightning",
     "thunder",
-    "wave",
+    "waves",
     "sand",
     "damage",
     "danger",
@@ -239,12 +239,12 @@
      "tr": "Las hojas son verdes."
     },
     {
-     "text": "Put the [seed] in a small bowl.",
-     "tr": "Pon la semilla en un plato hondo pequeño."
+     "text": "Put the [seed] in the ground.",
+     "tr": "Pon la semilla en la tierra."
     },
     {
-     "text": "We play soccer in the [field].",
-     "tr": "Jugamos fútbol en el campo."
+     "text": "We play soccer on the [field].",
+     "tr": "Jugamos fútbol en la cancha."
     },
     {
      "text": "Our house is in a green [valley].",
@@ -286,7 +286,7 @@
     "flood",
     "lightning",
     "thunder",
-    "wave",
+    "waves",
     "sand",
     "damage",
     "danger",
@@ -335,8 +335,8 @@
      "tr": "El trueno fue fuerte."
     },
     {
-     "text": "The [wave] is big today.",
-     "tr": "La ola está grande hoy."
+     "text": "The [waves] are big today.",
+     "tr": "Las olas están grandes hoy."
     },
     {
      "text": "The children play in the [sand].",
@@ -382,7 +382,7 @@
     "flood",
     "lightning",
     "thunder",
-    "wave",
+    "waves",
     "sand",
     "damage",
     "danger",
@@ -473,7 +473,7 @@
     "flood",
     "lightning",
     "thunder",
-    "wave",
+    "waves",
     "sand",
     "damage",
     "danger",
@@ -559,7 +559,7 @@
      "tr": "Si no duermo, me siento cansado."
     },
     {
-     "text": "If you mix yellow and blue, you [get] green.",
+     "text": "If you mix yellow and blue, you [make] green.",
      "tr": "Si mezclas amarillo y azul, sale verde."
     }
    ],
@@ -567,7 +567,11 @@
     "heat",
     "melts",
     "boils",
-    "floats"
+    "floats",
+    "melt",
+    "melted",
+    "boil",
+    "float"
    ]
   },
   {
@@ -593,7 +597,7 @@
        "text": "It is a turtle. It is very slow."
       }
      ],
-     "question": "What animal is slow?",
+     "question": "Which animal is slow?",
      "options": [
       "The turtle",
       "The monkey",
@@ -645,7 +649,7 @@
      ],
      "question": "What will they do if it doesn't rain?",
      "options": [
-      "Play soccer in the field",
+      "Play soccer on the field",
       "Stay at home",
       "Go to the beach"
      ],
@@ -657,7 +661,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Please listen. There is a flood near the river. Please avoid the road and stay away from the water. It is a big danger."
+       "text": "Please listen. There is a flood near the river. Please avoid the road and stay away from the water. It is not safe."
       }
      ],
      "question": "What should you avoid?",
@@ -674,15 +678,15 @@
   {
    "id": "en-a2-r-lectura-un-dia-en-la-finca",
    "unit": "en-a2-naturaleza",
-   "title": "Lectura: Lectura: un día en la finca",
+   "title": "Lectura: un día en la finca",
    "level": "A2",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: un día en la finca",
-     "text": "My grandfather has a farm in a green valley. There are cows, horses and a few sheep in the field. On Sunday, we walk near the river and see frogs and turtles. If it rains, we stay at home and cook, but if it is sunny, we play in the sand by the lake. Last year there was a flood, and the water did a lot of damage. Now my grandfather says, \"As soon as the sky is dark, we go inside.\" The country is beautiful, but there is always some danger.",
-     "tr": "Mi abuelo tiene una finca en un valle verde. Hay vacas, caballos y unas pocas ovejas en el campo. El domingo caminamos cerca del río y vemos ranas y tortugas. Si llueve, nos quedamos en casa y cocinamos, pero si hace sol, jugamos en la arena junto al lago. El año pasado hubo una inundación y el agua hizo mucho daño. Ahora mi abuelo dice: «En cuanto el cielo esté oscuro, entramos». El campo es hermoso, pero siempre hay algo de peligro.",
+     "text": "My grandfather has a farm in a green valley. There are cows, horses and a few sheep in the field. On Sundays, we walk near the river and see frogs and turtles. If it rains, we stay at home and cook, but if it is sunny, we play in the sand by the lake. Last year there was a flood, and the water did a lot of damage. Now my grandfather says, \"As soon as the sky is dark, we go inside.\" The country is beautiful, but there is always some danger.",
+     "tr": "Mi abuelo tiene una finca en un valle verde. Hay vacas, caballos y unas pocas ovejas en el campo. Los domingos caminamos cerca del río y vemos ranas y tortugas. Si llueve, nos quedamos en casa y cocinamos, pero si hace sol, jugamos en la arena junto al lago. El año pasado hubo una inundación y el agua hizo mucho daño. Ahora mi abuelo dice: «En cuanto el cielo esté oscuro, entramos». El campo es hermoso, pero siempre hay algo de peligro.",
      "question": "Where is the farm?",
      "options": [
       "In a green valley",
@@ -698,13 +702,13 @@
     {
      "type": "reading",
      "title": "Lectura: un día en la finca",
-     "text": "My grandfather has a farm in a green valley. There are cows, horses and a few sheep in the field. On Sunday, we walk near the river and see frogs and turtles. If it rains, we stay at home and cook, but if it is sunny, we play in the sand by the lake. Last year there was a flood, and the water did a lot of damage. Now my grandfather says, \"As soon as the sky is dark, we go inside.\" The country is beautiful, but there is always some danger.",
-     "tr": "Mi abuelo tiene una finca en un valle verde. Hay vacas, caballos y unas pocas ovejas en el campo. El domingo caminamos cerca del río y vemos ranas y tortugas. Si llueve, nos quedamos en casa y cocinamos, pero si hace sol, jugamos en la arena junto al lago. El año pasado hubo una inundación y el agua hizo mucho daño. Ahora mi abuelo dice: «En cuanto el cielo esté oscuro, entramos». El campo es hermoso, pero siempre hay algo de peligro.",
-     "question": "What do we do if it rains?",
+     "text": "My grandfather has a farm in a green valley. There are cows, horses and a few sheep in the field. On Sundays, we walk near the river and see frogs and turtles. If it rains, we stay at home and cook, but if it is sunny, we play in the sand by the lake. Last year there was a flood, and the water did a lot of damage. Now my grandfather says, \"As soon as the sky is dark, we go inside.\" The country is beautiful, but there is always some danger.",
+     "tr": "Mi abuelo tiene una finca en un valle verde. Hay vacas, caballos y unas pocas ovejas en el campo. Los domingos caminamos cerca del río y vemos ranas y tortugas. Si llueve, nos quedamos en casa y cocinamos, pero si hace sol, jugamos en la arena junto al lago. El año pasado hubo una inundación y el agua hizo mucho daño. Ahora mi abuelo dice: «En cuanto el cielo esté oscuro, entramos». El campo es hermoso, pero siempre hay algo de peligro.",
+     "question": "What do they do if it rains?",
      "options": [
-      "We stay at home and cook",
-      "We play in the sand",
-      "We walk near the river"
+      "They stay at home and cook",
+      "They play in the sand",
+      "They walk near the river"
      ],
      "answer": 0,
      "part": [
@@ -715,8 +719,8 @@
     {
      "type": "reading",
      "title": "Lectura: un día en la finca",
-     "text": "My grandfather has a farm in a green valley. There are cows, horses and a few sheep in the field. On Sunday, we walk near the river and see frogs and turtles. If it rains, we stay at home and cook, but if it is sunny, we play in the sand by the lake. Last year there was a flood, and the water did a lot of damage. Now my grandfather says, \"As soon as the sky is dark, we go inside.\" The country is beautiful, but there is always some danger.",
-     "tr": "Mi abuelo tiene una finca en un valle verde. Hay vacas, caballos y unas pocas ovejas en el campo. El domingo caminamos cerca del río y vemos ranas y tortugas. Si llueve, nos quedamos en casa y cocinamos, pero si hace sol, jugamos en la arena junto al lago. El año pasado hubo una inundación y el agua hizo mucho daño. Ahora mi abuelo dice: «En cuanto el cielo esté oscuro, entramos». El campo es hermoso, pero siempre hay algo de peligro.",
+     "text": "My grandfather has a farm in a green valley. There are cows, horses and a few sheep in the field. On Sundays, we walk near the river and see frogs and turtles. If it rains, we stay at home and cook, but if it is sunny, we play in the sand by the lake. Last year there was a flood, and the water did a lot of damage. Now my grandfather says, \"As soon as the sky is dark, we go inside.\" The country is beautiful, but there is always some danger.",
+     "tr": "Mi abuelo tiene una finca en un valle verde. Hay vacas, caballos y unas pocas ovejas en el campo. Los domingos caminamos cerca del río y vemos ranas y tortugas. Si llueve, nos quedamos en casa y cocinamos, pero si hace sol, jugamos en la arena junto al lago. El año pasado hubo una inundación y el agua hizo mucho daño. Ahora mi abuelo dice: «En cuanto el cielo esté oscuro, entramos». El campo es hermoso, pero siempre hay algo de peligro.",
      "question": "What happened last year?",
      "options": [
       "There was a flood",

@@ -123,7 +123,7 @@
     },
     {
      "text": "[Stop] at the [traffic] [light].",
-     "tr": "Párate en el semáforo."
+     "tr": "Para en el semáforo."
     },
     {
      "text": "[Follow] this street to the park.",
@@ -443,7 +443,7 @@
     },
     {
      "text": "Please [stop] at the light.",
-     "tr": "Por favor, párate en el semáforo."
+     "tr": "Por favor, para en el semáforo."
     }
    ],
    "choices": [
@@ -479,6 +479,14 @@
     {
      "text": "Where [are] my keys?",
      "tr": "¿Dónde están mis llaves?"
+    },
+    {
+     "text": "Where [is] my phone?",
+     "tr": "¿Dónde está mi celular?"
+    },
+    {
+     "text": "Where [are] the children?",
+     "tr": "¿Dónde están los niños?"
     }
    ],
    "choices": [
@@ -508,8 +516,8 @@
      "question": "¿Qué debe hacer la mujer?",
      "options": [
       "Seguir dos cuadras y girar a la izquierda en el banco",
-      "Girar a la derecha en la iglesia",
-      "Cruzar el puente"
+      "Seguir dos cuadras y girar a la derecha en el banco",
+      "Seguir tres cuadras y girar a la izquierda en el banco"
      ],
      "answer": 0,
      "tr": "Un hombre da indicaciones."
@@ -561,7 +569,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Hello. The market is on this street, next to the church. It starts at eight o'clock."
+       "text": "Hello. The market is on this street, next to the church. It opens at eight o'clock."
       }
      ],
      "question": "¿Dónde está el mercado?",
@@ -578,7 +586,7 @@
   {
    "id": "en-a1-r-lectura-mi-pueblo",
    "unit": "en-a1-ciudad",
-   "title": "Lectura: Lectura: mi pueblo",
+   "title": "Lectura: mi pueblo",
    "level": "A1",
    "kind": "reading",
    "exercises": [

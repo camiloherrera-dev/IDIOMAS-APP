@@ -9,9 +9,9 @@ order: 423
 El inglés cambia según la situación:
 - **Informal**: *Hi, thanks for your email. Can you send me the file?*
 - **Formal**: *Dear Mr. Smith, thank you for your email. Could you please send me the file?*
-- Formal: verbos más largos (*inform, request, commence*), frases completas y sin abreviaturas (*I would like*, no *I'd like*).
-- Informal: verbos con partícula (*find out, ask for, start*) y abreviaturas.
-- Cierres: **Kind regards / Yours sincerely** (formal) y **Best / Thanks** (informal).
+- Formal: verbos más largos (*inform, request, commence*), frases completas y sin contracciones (*I would like*, no *I'd like*).
+- Informal: verbos cortos o con partícula (*find out, ask for, start*) y contracciones.
+- Cierres: **Sincerely / Kind regards** (formal; *Yours sincerely* es británico) y **Best / Thanks** (informal).
 
 ## Ejemplos
 

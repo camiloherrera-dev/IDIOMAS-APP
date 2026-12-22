@@ -42,8 +42,16 @@
      "tr": "Ella tiene una quemadura en la mano."
     },
     {
+     "text": "I [burned] my hand yesterday.",
+     "tr": "Ayer me quemé la mano."
+    },
+    {
      "text": "I have a [cut] on my finger.",
      "tr": "Tengo una cortada en el dedo."
+    },
+    {
+     "text": "Be careful, don't [cut] your finger.",
+     "tr": "Ten cuidado, no te cortes el dedo."
     },
     {
      "text": "My brother has a [toothache].",
@@ -56,6 +64,7 @@
     "sneeze",
     "dizzy",
     "burn",
+    "burned",
     "cut",
     "toothache",
     "prescription",
@@ -121,16 +130,16 @@
      "tr": "Este jarabe es bueno para la tos."
     },
     {
-     "text": "He has a bad [injury] in his leg.",
-     "tr": "Tiene una lesión fuerte en la pierna."
+     "text": "He has a bad leg [injury].",
+     "tr": "Tiene una lesión grave en la pierna."
     },
     {
      "text": "The nurse took some [blood].",
      "tr": "La enfermera tomó un poco de sangre."
     },
     {
-     "text": "I think my arm has a broken [bone].",
-     "tr": "Creo que mi brazo tiene un hueso roto."
+     "text": "I think I have a broken [bone] in my arm.",
+     "tr": "Creo que tengo un hueso roto en el brazo."
     }
    ],
    "choices": [
@@ -139,6 +148,7 @@
     "sneeze",
     "dizzy",
     "burn",
+    "burned",
     "cut",
     "toothache",
     "prescription",
@@ -211,7 +221,7 @@
     },
     {
      "text": "We [warm] [up] before the game.",
-     "tr": "Calentamos antes del juego."
+     "tr": "Calentamos antes del partido."
     },
     {
      "text": "Our [coach] is very kind.",
@@ -228,6 +238,7 @@
     "sneeze",
     "dizzy",
     "burn",
+    "burned",
     "cut",
     "toothache",
     "prescription",
@@ -357,6 +368,7 @@
     "sneeze",
     "dizzy",
     "burn",
+    "burned",
     "cut",
     "toothache",
     "prescription",
@@ -440,6 +452,7 @@
     "sneeze",
     "dizzy",
     "burn",
+    "burned",
     "cut",
     "toothache",
     "prescription",
@@ -620,7 +633,7 @@
   {
    "id": "en-a2-r-lectura-mi-nueva-rutina",
    "unit": "en-a2-salud",
-   "title": "Lectura: Lectura: mi nueva rutina",
+   "title": "Lectura: mi nueva rutina",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -629,7 +642,7 @@
      "title": "Lectura: mi nueva rutina",
      "text": "I wanted to be fit, so I made a new plan. I go to the gym three times a week. First, I warm up and stretch. Then I do my workout with my coach. I also stopped eating junk food, and now I eat a healthy snack at four. I try to drink plenty of water, and I never skip breakfast. After two months, I have lost some weight and I feel strong. My advice is easy: take care of your health.",
      "tr": "Quería estar en forma, así que hice un plan nuevo. Voy al gimnasio tres veces a la semana. Primero caliento y estiro. Luego hago mi rutina con mi entrenador. También dejé de comer comida chatarra y ahora como una merienda saludable a las cuatro. Trato de tomar mucha agua y nunca me salto el desayuno. Después de dos meses he bajado de peso y me siento fuerte. Mi consejo es fácil: cuida tu salud.",
-     "question": "How often do I go to the gym?",
+     "question": "How often does the writer go to the gym?",
      "options": [
       "Three times a week",
       "Every day",
@@ -646,7 +659,7 @@
      "title": "Lectura: mi nueva rutina",
      "text": "I wanted to be fit, so I made a new plan. I go to the gym three times a week. First, I warm up and stretch. Then I do my workout with my coach. I also stopped eating junk food, and now I eat a healthy snack at four. I try to drink plenty of water, and I never skip breakfast. After two months, I have lost some weight and I feel strong. My advice is easy: take care of your health.",
      "tr": "Quería estar en forma, así que hice un plan nuevo. Voy al gimnasio tres veces a la semana. Primero caliento y estiro. Luego hago mi rutina con mi entrenador. También dejé de comer comida chatarra y ahora como una merienda saludable a las cuatro. Trato de tomar mucha agua y nunca me salto el desayuno. Después de dos meses he bajado de peso y me siento fuerte. Mi consejo es fácil: cuida tu salud.",
-     "question": "What do I eat at four?",
+     "question": "What does the writer eat at four?",
      "options": [
       "A healthy snack",
       "Junk food",
@@ -665,9 +678,9 @@
      "tr": "Quería estar en forma, así que hice un plan nuevo. Voy al gimnasio tres veces a la semana. Primero caliento y estiro. Luego hago mi rutina con mi entrenador. También dejé de comer comida chatarra y ahora como una merienda saludable a las cuatro. Trato de tomar mucha agua y nunca me salto el desayuno. Después de dos meses he bajado de peso y me siento fuerte. Mi consejo es fácil: cuida tu salud.",
      "question": "What happened after two months?",
      "options": [
-      "I lost some weight and I feel strong",
-      "I quit the gym",
-      "I got the flu"
+      "The writer lost some weight and feels strong",
+      "The writer quit the gym",
+      "The writer got the flu"
      ],
      "answer": 0,
      "part": [

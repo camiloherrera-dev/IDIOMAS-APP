@@ -51,8 +51,8 @@
      "tr": "Quiero descargar esta canción."
     },
     {
-     "text": "I [search] for a cheap hotel online.",
-     "tr": "Busco un hotel barato en internet."
+     "text": "I always [search] for cheap hotels online.",
+     "tr": "Siempre busco hoteles baratos en internet."
     }
    ],
    "choices": [
@@ -138,7 +138,7 @@
    "sentences": [
     {
      "text": "This bag is good [quality].",
-     "tr": "Esta bolsa es de buena calidad."
+     "tr": "Este bolso es de buena calidad."
     },
     {
      "text": "What [brand] is your phone?",
@@ -166,7 +166,7 @@
     },
     {
      "text": "This bag is [fake]. It is very cheap.",
-     "tr": "Esta bolsa es falsa. Es muy barata."
+     "tr": "Este bolso es de imitación. Es muy barato."
     }
    ],
    "choices": [
@@ -252,7 +252,7 @@
    "sentences": [
     {
      "text": "This suitcase is too [heavy].",
-     "tr": "Esta maleta es muy pesada."
+     "tr": "Esta maleta es demasiado pesada."
     },
     {
      "text": "The paper is very [thin].",
@@ -357,7 +357,7 @@
    "sentences": [
     {
      "text": "This bag is [cheaper] than that bag.",
-     "tr": "Esta bolsa es más barata que esa."
+     "tr": "Este bolso es más barato que ese."
     },
     {
      "text": "My phone is [bigger] than yours.",
@@ -392,7 +392,10 @@
     "expensive",
     "hotter",
     "wider",
-    "heavier"
+    "heavier",
+    "cheap",
+    "most",
+    "expensiver"
    ]
   },
   {
@@ -410,7 +413,7 @@
     },
     {
      "text": "It is the [cheapest] bag in the store.",
-     "tr": "Es la bolsa más barata de la tienda."
+     "tr": "Es el bolso más barato de la tienda."
     },
     {
      "text": "He is the [tallest] boy in my class.",
@@ -436,7 +439,10 @@
     "most",
     "expensive",
     "strongest",
-    "comfortable"
+    "comfortable",
+    "better",
+    "more",
+    "goodest"
    ]
   },
   {
@@ -465,8 +471,8 @@
      "tr": "Necesito un cargador para mi celular."
     },
     {
-     "text": "The [battery] is empty.",
-     "tr": "La batería está vacía."
+     "text": "The [battery] is low.",
+     "tr": "La batería está baja."
     },
     {
      "text": "Her [headphones] are black.",
@@ -687,8 +693,8 @@
      "tr": "Recógelo, por favor."
     },
     {
-     "text": "I have my keys. Please don't pick them [up].",
-     "tr": "Tengo mis llaves. Por favor, no las recojas."
+     "text": "Your shoes are on the floor. Please pick them [up].",
+     "tr": "Tus zapatos están en el piso. Por favor, recógelos."
     },
     {
      "text": "Plug [it] in, please.",
@@ -750,8 +756,8 @@
      "tr": "La enfermera le dio primeros auxilios al niño."
     },
     {
-     "text": "We are a nice [couple].",
-     "tr": "Somos una linda pareja."
+     "text": "They are a nice [couple].",
+     "tr": "Son una linda pareja."
     }
    ],
    "choices": [
@@ -848,8 +854,8 @@
      "tr": "El sol nos da energía."
     },
     {
-     "text": "It is not a big [matter].",
-     "tr": "No es un asunto grande."
+     "text": "This is an important [matter].",
+     "tr": "Este es un asunto importante."
     },
     {
      "text": "That man is [strange].",
@@ -962,7 +968,7 @@
      "options": [
       "There is a discount",
       "The delivery is free",
-      "The laptop is fake"
+      "The laptop is new"
      ],
      "answer": 0,
      "tr": "Una clienta pregunta por un computador portátil."
@@ -990,7 +996,7 @@
      "question": "When is the delivery?",
      "options": [
       "Tomorrow morning",
-      "Today at night",
+      "Tonight",
       "On Friday"
      ],
      "answer": 0,
@@ -1043,7 +1049,7 @@
   {
    "id": "en-a2-r-lectura-mis-audifonos-nuevos",
    "unit": "en-a2-compras",
-   "title": "Lectura: Lectura: mis audífonos nuevos",
+   "title": "Lectura: mis audífonos nuevos",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -1051,8 +1057,8 @@
      "type": "reading",
      "title": "Lectura: mis audífonos nuevos",
      "text": "Last week, I needed new headphones, so I looked for them online. I found two good brands. The first one was cheaper, but the second one was more comfortable and had a one-year warranty. I clicked on the second one and put it in the cart. There was a big discount, so it was worth the money. The delivery was free, and the package came in two days. Now I listen to music every day. They are the best headphones I have ever had.",
-     "tr": "La semana pasada necesitaba audífonos nuevos, así que los busqué en línea. Encontré dos buenas marcas. El primero era más barato, pero el segundo era más cómodo y tenía un año de garantía. Hice clic en el segundo y lo puse en el carrito. Había un gran descuento, así que valía lo que costaba. La entrega fue gratis y el paquete llegó en dos días. Ahora escucho música todos los días. Son los mejores audífonos que he tenido.",
-     "question": "Why did I want the second one?",
+     "tr": "La semana pasada necesitaba audífonos nuevos, así que los busqué en línea. Encontré dos buenas marcas. La primera era más barata, pero la segunda era más cómoda y tenía un año de garantía. Hice clic en la segunda y la puse en el carrito. Había un gran descuento, así que valía lo que costaba. La entrega fue gratis y el paquete llegó en dos días. Ahora escucho música todos los días. Son los mejores audífonos que he tenido.",
+     "question": "Why did the writer want the second one?",
      "options": [
       "It was more comfortable and had a warranty",
       "It was cheaper",
@@ -1068,7 +1074,7 @@
      "type": "reading",
      "title": "Lectura: mis audífonos nuevos",
      "text": "Last week, I needed new headphones, so I looked for them online. I found two good brands. The first one was cheaper, but the second one was more comfortable and had a one-year warranty. I clicked on the second one and put it in the cart. There was a big discount, so it was worth the money. The delivery was free, and the package came in two days. Now I listen to music every day. They are the best headphones I have ever had.",
-     "tr": "La semana pasada necesitaba audífonos nuevos, así que los busqué en línea. Encontré dos buenas marcas. El primero era más barato, pero el segundo era más cómodo y tenía un año de garantía. Hice clic en el segundo y lo puse en el carrito. Había un gran descuento, así que valía lo que costaba. La entrega fue gratis y el paquete llegó en dos días. Ahora escucho música todos los días. Son los mejores audífonos que he tenido.",
+     "tr": "La semana pasada necesitaba audífonos nuevos, así que los busqué en línea. Encontré dos buenas marcas. La primera era más barata, pero la segunda era más cómoda y tenía un año de garantía. Hice clic en la segunda y la puse en el carrito. Había un gran descuento, así que valía lo que costaba. La entrega fue gratis y el paquete llegó en dos días. Ahora escucho música todos los días. Son los mejores audífonos que he tenido.",
      "question": "How long did the delivery take?",
      "options": [
       "Two days",
@@ -1085,10 +1091,10 @@
      "type": "reading",
      "title": "Lectura: mis audífonos nuevos",
      "text": "Last week, I needed new headphones, so I looked for them online. I found two good brands. The first one was cheaper, but the second one was more comfortable and had a one-year warranty. I clicked on the second one and put it in the cart. There was a big discount, so it was worth the money. The delivery was free, and the package came in two days. Now I listen to music every day. They are the best headphones I have ever had.",
-     "tr": "La semana pasada necesitaba audífonos nuevos, así que los busqué en línea. Encontré dos buenas marcas. El primero era más barato, pero el segundo era más cómodo y tenía un año de garantía. Hice clic en el segundo y lo puse en el carrito. Había un gran descuento, así que valía lo que costaba. La entrega fue gratis y el paquete llegó en dos días. Ahora escucho música todos los días. Son los mejores audífonos que he tenido.",
-     "question": "What do I think about the headphones?",
+     "tr": "La semana pasada necesitaba audífonos nuevos, así que los busqué en línea. Encontré dos buenas marcas. La primera era más barata, pero la segunda era más cómoda y tenía un año de garantía. Hice clic en la segunda y la puse en el carrito. Había un gran descuento, así que valía lo que costaba. La entrega fue gratis y el paquete llegó en dos días. Ahora escucho música todos los días. Son los mejores audífonos que he tenido.",
+     "question": "What does the writer think about the headphones?",
      "options": [
-      "They are the best I have ever had",
+      "They are the best the writer has ever had",
       "They are too heavy",
       "They are not worth the money"
      ],

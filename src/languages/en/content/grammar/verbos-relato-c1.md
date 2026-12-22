@@ -19,7 +19,7 @@ En español: «señaló que», «afirmó que», «se negó a».
 She pointed out that the data were partial. | Ella señaló que los datos eran parciales.
 He refused to disclose the numbers. | Él se negó a revelar las cifras.
 She admitted making a mistake. | Ella admitió haber cometido un error.
-The lecturer claimed that the plan was cheap. | El profesor afirmó que el plan era barato.
+He claimed that he was not guilty, but nobody believed him. | Afirmó que no era culpable, pero nadie le creyó.
 He refused to cite the source. | Él se negó a citar la fuente.
-The teacher pointed out that the key point was the data. | El profesor señaló que el punto clave eran los datos.
+The teacher pointed out that the sample was too small. | El profesor señaló que la muestra era demasiado pequeña.
 ```

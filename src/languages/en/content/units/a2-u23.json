@@ -24,7 +24,7 @@
    "sentences": [
     {
      "text": "The [landlord] is a kind old man.",
-     "tr": "El dueño del apartamento es un señor amable."
+     "tr": "El dueño del apartamento es un señor mayor muy amable."
     },
     {
      "text": "I want a [furnished] apartment.",
@@ -44,7 +44,7 @@
     },
     {
      "text": "She will [move] [out] on Friday.",
-     "tr": "Ella se mudará el viernes."
+     "tr": "Ella se va del apartamento el viernes."
     },
     {
      "text": "Is this street [safe]?",
@@ -387,7 +387,7 @@
     },
     {
      "text": "I ate the [whole] cake!",
-     "tr": "¡Me comí todo el pastel!"
+     "tr": "¡Me comí toda la torta!"
     },
     {
      "text": "[None] of my friends came.",
@@ -403,7 +403,7 @@
     },
     {
      "text": "Give me a [piece] of cake.",
-     "tr": "Dame un pedazo de pastel."
+     "tr": "Dame un pedazo de torta."
     },
     {
      "text": "She cut a [slice] of cheese.",
@@ -824,12 +824,12 @@
      "tr": "Es un lindo lugar para vivir."
     },
     {
-     "text": "The book is on the [top] of the shelf.",
-     "tr": "El libro está en la parte de arriba del estante."
+     "text": "Write your name at the [top] of the page.",
+     "tr": "Escribe tu nombre en la parte de arriba de la página."
     },
     {
      "text": "The key is at the [bottom] of the bag.",
-     "tr": "La llave está en el fondo de la bolsa."
+     "tr": "La llave está en el fondo del bolso."
     },
     {
      "text": "Please sign [below].",
@@ -949,8 +949,8 @@
      "question": "What is good about the neighborhood?",
      "options": [
       "It is safe and quiet",
-      "It is noisy",
-      "It is far from downtown"
+      "It is cheap and new",
+      "It is near the bus stop"
      ],
      "answer": 0,
      "tr": "Una mujer pregunta por un apartamento."
@@ -964,7 +964,7 @@
       },
       {
        "s": "F",
-       "text": "Only a few things: a sofa, a closet and a small table."
+       "text": "Only a few things: a sofa, a bed and a small table."
       }
      ],
      "question": "How much furniture does she have?",
@@ -985,7 +985,7 @@
       },
       {
        "s": "M",
-       "text": "Walk on the sidewalk to the parking lot. It is next to the gas station."
+       "text": "Walk on the sidewalk to the parking lot. The bus stop is next to the gas station."
       },
       {
        "s": "F",
@@ -1006,7 +1006,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Hello, neighbors! There is a party in the playground on Saturday. Please bring a snack and make new friends."
+       "text": "Hello, neighbors! There is a party at the playground on Saturday. Please bring a snack and make new friends."
       }
      ],
      "question": "What should you bring?",
@@ -1023,7 +1023,7 @@
   {
    "id": "en-a2-r-lectura-mi-nuevo-barrio",
    "unit": "en-a2-ciudad",
-   "title": "Lectura: Lectura: mi nuevo barrio",
+   "title": "Lectura: mi nuevo barrio",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -1051,9 +1051,9 @@
      "tr": "Me mudé el mes pasado con un compañero de apartamento. Nuestro apartamento es pequeño y amoblado, y queda en el centro. El barrio es seguro, pero ruidoso porque hay muchos carros y a menudo un trancón. Hay una parada de bus cerca de nuestro edificio y unas pocas tiendas en la esquina. Al principio me perdí muchas veces. Ahora conozco el camino. Nuestra vecina tocó la puerta y nos saludó. Queremos hacer amigos aquí.",
      "question": "What happened at first?",
      "options": [
-      "I got lost many times",
-      "I lost my keys",
-      "I knew the way"
+      "The writer got lost many times",
+      "The writer lost the keys",
+      "The writer knew the way"
      ],
      "answer": 0,
      "part": [
@@ -1068,7 +1068,7 @@
      "tr": "Me mudé el mes pasado con un compañero de apartamento. Nuestro apartamento es pequeño y amoblado, y queda en el centro. El barrio es seguro, pero ruidoso porque hay muchos carros y a menudo un trancón. Hay una parada de bus cerca de nuestro edificio y unas pocas tiendas en la esquina. Al principio me perdí muchas veces. Ahora conozco el camino. Nuestra vecina tocó la puerta y nos saludó. Queremos hacer amigos aquí.",
      "question": "What did the neighbor do?",
      "options": [
-      "She knocked on the door and greeted us",
+      "She knocked on the door and greeted them",
       "She called the landlord",
       "She brought some furniture"
      ],

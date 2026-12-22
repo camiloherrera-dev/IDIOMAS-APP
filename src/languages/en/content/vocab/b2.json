@@ -15,10 +15,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "all the subjects that a school or course teaches",
    "collocation": "the national curriculum",
    "ipa": "kərˈɪkjələm"
-  }
+  },
+  "notes": "Cuidado: curriculum no es el «currículum» (hoja de vida). Esa es resume o CV. Curriculum es el plan de estudios."
  },
  {
   "id": "en-b2-0002",
@@ -95,7 +97,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "He is a postgraduate, and he is studying for a higher degree.",
+    "text": "He's a postgraduate, and he's studying for a higher degree.",
     "translation": "Él es estudiante de posgrado y estudia para un título más alto."
    }
   ],
@@ -105,7 +107,8 @@
    "ipa": "ˌpoʊstˈɡrædʒuət",
    "def": "a student who has a degree and studies for a higher one",
    "collocation": "a postgraduate course"
-  }
+  },
+  "notes": "En Estados Unidos se dice graduate student; postgraduate es más británico."
  },
  {
   "id": "en-b2-0006",
@@ -116,14 +119,14 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "She won a scholarship because her marks were very high.",
+    "text": "She won a scholarship because her grades were very high.",
     "translation": "Ella ganó una beca porque sus notas eran muy altas."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "money that a school gives to a good student",
+   "def": "money that helps a good student to pay for school",
    "collocation": "win a scholarship",
    "ipa": "ˈskɑlərˌʃɪp"
   }
@@ -179,7 +182,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Rote learning does not help you understand the lesson.",
+    "text": "Rote learning doesn't help you understand the lesson.",
     "translation": "El aprendizaje de memoria no te ayuda a entender la lección."
    }
   ],
@@ -223,7 +226,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "Adults often prefer self-directed learning because they choose their own time.",
+    "text": "Adults often prefer self-directed learning because they choose their own schedule.",
     "translation": "Los adultos suelen preferir el aprendizaje autónomo porque eligen su propio horario."
    }
   ],
@@ -347,7 +350,7 @@
   "id": "en-b2-0017",
   "term": "dropout",
   "meaning": {
-   "es": "persona que abandona los estudios"
+   "es": "desertor escolar, persona que abandona los estudios"
   },
   "pos": "sustantivo",
   "examples": [
@@ -439,14 +442,14 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Some people worry about grade inflation because everyone gets a high mark.",
+    "text": "Some people worry about grade inflation because everyone gets a high grade.",
     "translation": "A algunas personas les preocupa la inflación de notas porque todos sacan una nota alta."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "a situation in which students get higher marks for the same work",
+   "def": "a situation in which students get higher grades for the same work",
    "collocation": "fight grade inflation",
    "uncountable": true,
    "ipa": "ɡreɪd ˌɪnˈfleɪʃən"
@@ -483,7 +486,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Some bright students underachieve because they are bored.",
+    "text": "Some bright students underachieve because they're bored.",
     "translation": "Algunos estudiantes brillantes rinden menos de lo esperado porque se aburren."
    }
   ],
@@ -520,13 +523,13 @@
   "id": "en-b2-0025",
   "term": "vocational",
   "meaning": {
-   "es": "profesional, técnico (de formación)"
+   "es": "técnico, de formación para el trabajo"
   },
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He wants to do vocational training to become a teacher.",
-    "translation": "Él quiere hacer formación técnica para ser profesor."
+    "text": "He wants to do vocational training to become a plumber.",
+    "translation": "Él quiere hacer formación técnica para ser plomero."
    }
   ],
   "tags": [],
@@ -590,7 +593,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "I play football in an extracurricular club after school.",
+    "text": "I play soccer in an extracurricular club after school.",
     "translation": "Juego fútbol en un club extracurricular después de la escuela."
    }
   ],
@@ -633,7 +636,7 @@
   "examples": [
    {
     "text": "He did an apprenticeship in a garage and learned to fix cars.",
-    "translation": "Hizo un aprendizaje en un taller y aprendió a arreglar carros."
+    "translation": "Fue aprendiz en un taller y aprendió a arreglar carros."
    }
   ],
   "tags": [],
@@ -695,7 +698,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "That is a difficult concept for young children.",
+    "text": "That's a difficult concept for young children.",
     "translation": "Ese es un concepto difícil para los niños pequeños."
    }
   ],
@@ -727,7 +730,8 @@
    "def": "the standards you use to judge something",
    "collocation": "meet the criteria",
    "formas": "criterion"
-  }
+  },
+  "notes": "Es plural. El singular es criterion: one criterion, two criteria."
  },
  {
   "id": "en-b2-0035",
@@ -822,7 +826,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "You cannot understand the word without the context.",
+    "text": "You can't understand the word without the context.",
     "translation": "No puedes entender la palabra sin el contexto."
    }
   ],
@@ -1210,7 +1214,8 @@
    "def": "to make certain that something happens",
    "collocation": "ensure safety",
    "ipa": "ɛnˈʃʊr"
-  }
+  },
+  "notes": "No lo confundas con insure (asegurar con un seguro) ni assure (asegurarle algo a alguien)."
  },
  {
   "id": "en-b2-0058",
@@ -1306,7 +1311,7 @@
   "examples": [
    {
     "text": "You must meet the requirements before you apply.",
-    "translation": "Debes cumplir los requisitos antes de postular."
+    "translation": "Debes cumplir los requisitos antes de postularte."
    }
   ],
   "tags": [],
@@ -1375,7 +1380,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "to study for a university title",
+   "def": "to study at a university in order to graduate",
    "collocation": "pursue a degree in law",
    "ipa": "pərˈsu ə dɪˈɡri"
   }
@@ -1410,7 +1415,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It is hard to keep up with the homework this week.",
+    "text": "It's hard to keep up with the homework this week.",
     "translation": "Es difícil mantenerse al día con la tarea esta semana."
    }
   ],
@@ -1495,17 +1500,19 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Many workers got redundancy after the bank closed.",
-    "translation": "Muchos trabajadores recibieron un despido por reducción de personal después de que el banco cerró."
+    "text": "Many workers are worried about redundancy because the bank is closing.",
+    "translation": "Muchos trabajadores temen el despido por recorte de personal porque el banco cierra."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "the loss of a job because the company does not need the worker",
    "collocation": "face redundancy",
    "ipa": "rɪˈdʌndənsi"
-  }
+  },
+  "notes": "Cuidado: redundancy aquí no es «redundancia» (repetición). Es un despido por recorte de personal; en Estados Unidos se dice layoff."
  },
  {
   "id": "en-b2-0072",
@@ -1544,7 +1551,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "the feeling that you will not lose your job",
+   "def": "the state of having a job that you are not likely to lose",
    "collocation": "have job security",
    "uncountable": true,
    "ipa": "dʒɑb sɪˈkjʊrəti"
@@ -1602,7 +1609,7 @@
   "examples": [
    {
     "text": "The company pays everyone on the payroll on the last day of the month.",
-    "translation": "La empresa le paga a todos los de la nómina el último día del mes."
+    "translation": "La empresa les paga a todos los de la nómina el último día del mes."
    }
   ],
   "tags": [],
@@ -1653,7 +1660,8 @@
    "ipa": "ˈstɑrt ʌp",
    "def": "a new small company",
    "collocation": "a tech start-up"
-  }
+  },
+  "notes": "En Estados Unidos se escribe también startup (sin guion)."
  },
  {
   "id": "en-b2-0079",
@@ -1707,7 +1715,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "It is good to invest your money in a good business.",
+    "text": "It's good to invest your money in a good business.",
     "translation": "Es bueno invertir tu dinero en un buen negocio."
    }
   ],
@@ -1816,7 +1824,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Telecommuting saves time because you do not travel to the office.",
+    "text": "Telecommuting saves time because you don't travel to the office.",
     "translation": "El teletrabajo ahorra tiempo porque no viajas a la oficina."
    }
   ],
@@ -1827,7 +1835,8 @@
    "collocation": "telecommuting from home",
    "uncountable": true,
    "ipa": "tɛləkəˈmjutɪŋ"
-  }
+  },
+  "notes": "Hoy se oye más remote work o working from home."
  },
  {
   "id": "en-b2-0087",
@@ -1912,7 +1921,8 @@
    "collocation": "reduce staff turnover",
    "uncountable": true,
    "ipa": "stæf ˈtɜrˌnoʊvər"
-  }
+  },
+  "notes": "En Estados Unidos también se dice employee turnover."
  },
  {
   "id": "en-b2-0091",
@@ -1923,8 +1933,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "They did not dismiss him; he left by himself.",
-    "translation": "No lo despidieron; se fue él solo."
+    "text": "They didn't dismiss him; he quit.",
+    "translation": "No lo despidieron; él renunció."
    }
   ],
   "tags": [],
@@ -1939,7 +1949,7 @@
   "id": "en-b2-0092",
   "term": "skilled",
   "meaning": {
-   "es": "cualificado, hábil"
+   "es": "calificado, hábil"
   },
   "pos": "adjetivo",
   "examples": [
@@ -2046,12 +2056,12 @@
   "id": "en-b2-0097",
   "term": "skills shortage",
   "meaning": {
-   "es": "escasez de personal cualificado"
+   "es": "escasez de personal calificado"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The hospital has a skills shortage; there are not enough nurses.",
+    "text": "The hospital has a skills shortage; there aren't enough nurses.",
     "translation": "El hospital tiene escasez de personal cualificado; no hay suficientes enfermeras."
    }
   ],
@@ -2179,7 +2189,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The private sector gives many people a job.",
+    "text": "The private sector gives jobs to many people.",
     "translation": "El sector privado le da trabajo a mucha gente."
    }
   ],
@@ -2208,7 +2218,7 @@
   "level": "B2",
   "extra": {
    "def": "the power to give orders, or an official group that has that power",
-   "collocation": "the local authority",
+   "collocation": "the local authorities",
    "ipa": "əˈθɔrəti"
   }
  },
@@ -2284,8 +2294,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "You need a paper to obtain a passport.",
-    "translation": "Necesitas un papel para obtener un pasaporte."
+    "text": "You need two photos to obtain a passport.",
+    "translation": "Necesitas dos fotos para obtener un pasaporte."
    }
   ],
   "tags": [],
@@ -2305,7 +2315,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "It is hard to maintain a garden in the winter.",
+    "text": "It's hard to maintain a garden in the winter.",
     "translation": "Es difícil mantener un jardín en el invierno."
    }
   ],
@@ -2347,7 +2357,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "A small shop cannot sustain a big staff.",
+    "text": "A small shop can't sustain a big staff.",
     "translation": "Una tienda pequeña no puede sostener a un personal grande."
    }
   ],
@@ -2412,8 +2422,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "They commit to finish the work by Friday.",
-    "translation": "Se comprometen a terminar el trabajo el viernes."
+    "text": "They commit to finishing the work by Friday.",
+    "translation": "Se comprometen a terminar el trabajo para el viernes."
    }
   ],
   "tags": [],
@@ -2435,7 +2445,7 @@
   "examples": [
    {
     "text": "The price of gold can fluctuate every day.",
-    "translation": "El precio del oro puede variar cada día."
+    "translation": "El precio del oro puede fluctuar cada día."
    }
   ],
   "tags": [],
@@ -2450,7 +2460,7 @@
   "id": "en-b2-0116",
   "term": "decline",
   "meaning": {
-   "es": "disminuir; declive"
+   "es": "disminuir, decaer"
   },
   "pos": "verbo",
   "examples": [
@@ -2463,7 +2473,7 @@
   "level": "B2",
   "extra": {
    "def": "to become smaller, weaker or fewer",
-   "collocation": "a sharp decline",
+   "collocation": "decline sharply",
    "ipa": "dɪˈklaɪn"
   }
  },
@@ -2624,8 +2634,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Do not exceed the money that you have.",
-    "translation": "No excedas el dinero que tienes."
+    "text": "Don't exceed your budget.",
+    "translation": "No te pases del presupuesto."
    }
   ],
   "tags": [],
@@ -2729,7 +2739,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It is hard to earn a living as a teacher.",
+    "text": "It's hard to earn a living as a teacher.",
     "translation": "Es difícil ganarse la vida como profesor."
    }
   ],
@@ -2778,7 +2788,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "to manage a company or a shop",
+   "def": "to manage a company or a store",
    "collocation": "run a small business",
    "ipa": "rʌn ə ˈbɪznəs"
   }
@@ -2792,7 +2802,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It is hard to make ends meet with a small pay.",
+    "text": "It's hard to make ends meet on a small salary.",
     "translation": "Es difícil llegar a fin de mes con un sueldo pequeño."
    }
   ],
@@ -2852,7 +2862,7 @@
   "meaning": {
    "es": "satisfacción laboral"
   },
-  "pos": "expresión",
+  "pos": "sustantivo",
   "examples": [
    {
     "text": "Job satisfaction is as important as pay.",
@@ -2864,6 +2874,7 @@
   "extra": {
    "def": "the feeling of being happy with your work",
    "collocation": "high job satisfaction",
+   "uncountable": true,
    "ipa": "dʒɑb ˌsætəsˈfækʃən"
   }
  },
@@ -2935,7 +2946,7 @@
   "id": "en-b2-0139",
   "term": "gadget",
   "meaning": {
-   "es": "aparato, artilugio"
+   "es": "aparato, dispositivo"
   },
   "pos": "sustantivo",
   "examples": [
@@ -3024,7 +3035,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "My brother wears a wearable that counts his steps.",
+    "text": "My brother has a wearable that counts his steps.",
     "translation": "Mi hermano lleva un dispositivo que cuenta sus pasos."
    }
   ],
@@ -3358,7 +3369,7 @@
    "def": "the crime of using another person's name and details",
    "collocation": "be a victim of identity theft",
    "uncountable": true,
-   "ipa": "aɪˈdɛntɪˌti θɛft"
+   "ipa": "aɪˈdɛntɪti θɛft"
   }
  },
  {
@@ -3484,7 +3495,7 @@
   "extra": {
    "ipa": "ˈi ˈkɑmərs",
    "def": "buying and selling things on the internet",
-   "collocation": "grow in e-commerce",
+   "collocation": "the growth of e-commerce",
    "uncountable": true
   }
  },
@@ -3497,8 +3508,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I use a streaming service to watch films.",
-    "translation": "Uso un servicio de transmisión para ver películas."
+    "text": "I use a streaming service to watch movies.",
+    "translation": "Uso un servicio de streaming para ver películas."
    }
   ],
   "tags": [],
@@ -3519,7 +3530,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is apparent that the plan does not work.",
+    "text": "It's apparent that the plan doesn't work.",
     "translation": "Es evidente que el plan no funciona."
    }
   ],
@@ -3540,7 +3551,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is evident that he is tired.",
+    "text": "It's evident that he's tired.",
     "translation": "Es evidente que está cansado."
    }
   ],
@@ -3624,7 +3635,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a sophisticated system with many parts.",
+    "text": "It's a sophisticated system with many parts.",
     "translation": "Es un sistema sofisticado con muchas partes."
    }
   ],
@@ -3682,7 +3693,7 @@
   "id": "en-b2-0174",
   "term": "imply",
   "meaning": {
-   "es": "implicar, dar a entender"
+   "es": "dar a entender, insinuar; implicar"
   },
   "pos": "verbo",
   "examples": [
@@ -4002,8 +4013,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "You can convert the file to a different shape.",
-    "translation": "Puedes convertir el archivo a otro formato."
+    "text": "We can convert the garage into a bedroom.",
+    "translation": "Podemos convertir el garaje en un cuarto."
    }
   ],
   "tags": [],
@@ -4118,7 +4129,8 @@
    "def": "to move or change as fast as something else",
    "collocation": "keep pace with technology",
    "ipa": "kip peɪs wɪð"
-  }
+  },
+  "notes": "Casi igual que keep up with; keep pace with es más formal."
  },
  {
   "id": "en-b2-0195",
@@ -4234,7 +4246,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It is easy to keep in touch with friends by phone.",
+    "text": "It's easy to keep in touch with friends by phone.",
     "translation": "Es fácil mantenerse en contacto con los amigos por teléfono."
    }
   ],
@@ -4415,7 +4427,8 @@
    "ipa": "ˈhoʊlˌɡreɪn",
    "def": "made with the whole seed of the plant, not only the white part",
    "collocation": "wholegrain bread"
-  }
+  },
+  "notes": "En Estados Unidos se escribe whole-grain (o whole grain). Wholegrain, junto, es británico."
  },
  {
   "id": "en-b2-0209",
@@ -4454,7 +4467,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "a bad effect that a medicine has, besides its main one",
+   "def": "a bad effect that a medicine has, in addition to its main one",
    "collocation": "have a side effect",
    "ipa": "saɪd ɪˈfɛkt"
   }
@@ -4478,7 +4491,8 @@
    "ipa": "ˈkrɑnɪk",
    "def": "lasting for a long time or happening again and again",
    "collocation": "a chronic disease"
-  }
+  },
+  "notes": "La ch suena k: “cró-nic”."
  },
  {
   "id": "en-b2-0212",
@@ -4526,12 +4540,12 @@
   "id": "en-b2-0214",
   "term": "cure",
   "meaning": {
-   "es": "cura; curar"
+   "es": "cura"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is no cure for the common cold.",
+    "text": "There's no cure for the common cold.",
     "translation": "No hay cura para el resfriado común."
    }
   ],
@@ -4573,15 +4587,15 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I have a food allergy, so I cannot eat eggs.",
-    "translation": "Tengo una alergia a la comida, así que no puedo comer huevos."
+    "text": "I have a food allergy, so I can't eat eggs.",
+    "translation": "Tengo una alergia alimentaria, así que no puedo comer huevos."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
    "ipa": "ˈælərdʒi",
-   "def": "a bad reaction of the body to something like pollen or food",
+   "def": "a bad reaction of the body to something like dust or a food",
    "collocation": "a food allergy"
   }
  },
@@ -4651,24 +4665,24 @@
  },
  {
   "id": "en-b2-0220",
-  "term": "ageing population",
+  "term": "aging population",
   "meaning": {
-   "es": "población que envejece"
+   "es": "envejecimiento de la población, población que envejece"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Spain has an ageing population, so it needs more nurses.",
+    "text": "Spain has an aging population, so it needs more nurses.",
     "translation": "España tiene una población que envejece, así que necesita más enfermeras."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
-   "uk": "aging population",
+   "uk": "ageing population",
    "ipa": "ˈeɪdʒɪŋ ˌpɑpjəˈleɪʃən",
-   "def": "a country in which more and more people are old",
-   "collocation": "deal with an ageing population"
+   "def": "a population in which the number of old people is growing",
+   "collocation": "deal with an aging population"
   }
  },
  {
@@ -4767,7 +4781,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is a long waiting list for the operation.",
+    "text": "There's a long waiting list for the operation.",
     "translation": "Hay una larga lista de espera para la operación."
    }
   ],
@@ -4810,8 +4824,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Sport is good for your wellbeing.",
-    "translation": "El deporte es bueno para tu bienestar."
+    "text": "Running is good for your wellbeing.",
+    "translation": "Correr es bueno para tu bienestar."
    }
   ],
   "tags": [],
@@ -4821,7 +4835,8 @@
    "collocation": "mental wellbeing",
    "uncountable": true,
    "ipa": "ˌwɛlˈbiɪŋ"
-  }
+  },
+  "notes": "En Estados Unidos se escribe well-being (con guion)."
  },
  {
   "id": "en-b2-0228",
@@ -4919,7 +4934,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "It is hard to cope with stress at work.",
+    "text": "It's hard to cope with stress at work.",
     "translation": "Es difícil sobrellevar el estrés en el trabajo."
    }
   ],
@@ -5006,14 +5021,14 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Sport can diminish the risk of a heart problem.",
-    "translation": "El deporte puede disminuir el riesgo de un problema del corazón."
+    "text": "Running can diminish the risk of a heart problem.",
+    "translation": "Correr puede disminuir el riesgo de un problema del corazón."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "to become smaller or less important",
+   "def": "to become, or to make something, smaller or less important",
    "collocation": "diminish the risk",
    "ipa": "dɪˈmɪnɪʃ"
   }
@@ -5153,7 +5168,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "After the tests, the doctor will conclude that it is a simple infection.",
+    "text": "After the tests, the doctor will conclude that it's a simple infection.",
     "translation": "Después de las pruebas, el médico concluirá que es una infección simple."
    }
   ],
@@ -5174,7 +5189,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "From his symptoms, I can deduce that he is tired.",
+    "text": "From his symptoms, I can deduce that he's tired.",
     "translation": "Por sus síntomas, puedo deducir que está cansado."
    }
   ],
@@ -5195,7 +5210,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "You can infer from her face that she is worried.",
+    "text": "You can infer from her face that she's worried.",
     "translation": "Puedes inferir por su cara que está preocupada."
    }
   ],
@@ -5216,7 +5231,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "It is not useful to speculate about the cause.",
+    "text": "It isn't useful to speculate about the cause.",
     "translation": "No es útil especular sobre la causa."
    }
   ],
@@ -5307,10 +5322,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "including everything that is important",
    "collocation": "a comprehensive guide",
    "ipa": "ˌkɑmpriˈhɛnsɪv"
-  }
+  },
+  "notes": "Cuidado: comprehensive no es «comprensivo». Comprensivo se dice understanding o sympathetic."
  },
  {
   "id": "en-b2-0251",
@@ -5331,7 +5348,8 @@
    "ipa": "ˈθɜroʊ",
    "def": "done with great care and with all the details",
    "collocation": "a thorough check"
-  }
+  },
+  "notes": "No lo confundas con through (a través de) ni though (aunque)."
  },
  {
   "id": "en-b2-0252",
@@ -5342,7 +5360,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "The patient is in a stable condition.",
+    "text": "The patient is in stable condition.",
     "translation": "El paciente está en condición estable."
    }
   ],
@@ -5384,7 +5402,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "It is hard to concentrate when you are tired.",
+    "text": "It's hard to concentrate when you're tired.",
     "translation": "Es difícil concentrarse cuando estás cansado."
    }
   ],
@@ -5413,7 +5431,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "to show something that is usually hidden, or to put a person in a danger",
+   "def": "to show something that is usually hidden, or to put a person in danger",
    "collocation": "be exposed to danger",
    "ipa": "ɪkˈspoʊz"
   }
@@ -5512,7 +5530,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It is important to lead a healthy lifestyle.",
+    "text": "It's important to lead a healthy lifestyle.",
     "translation": "Es importante llevar un estilo de vida saludable."
    }
   ],
@@ -5543,7 +5561,8 @@
    "def": "to do sport or activity often",
    "collocation": "take regular exercise to stay fit",
    "ipa": "teɪk ˈrɛɡjələr ˈɛksərˌsaɪz"
-  }
+  },
+  "notes": "En Estados Unidos se dice get regular exercise (take exercise es británico)."
  },
  {
   "id": "en-b2-0262",
@@ -5730,7 +5749,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "houses and flats where people live",
+   "def": "houses and apartments where people live",
    "collocation": "affordable housing",
    "uncountable": true,
    "ipa": "ˈhaʊzɪŋ"
@@ -5755,13 +5774,14 @@
    "ipa": "ˈmɔrɡɪdʒ",
    "def": "money that you borrow from a bank to buy a house",
    "collocation": "pay off a mortgage"
-  }
+  },
+  "notes": "La t no suena: “mór-guich”."
  },
  {
   "id": "en-b2-0272",
   "term": "flat",
   "meaning": {
-   "es": "apartamento, plano"
+   "es": "apartamento (inglés británico)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5776,7 +5796,8 @@
    "def": "a set of rooms to live in, on one floor of a building",
    "collocation": "rent a flat",
    "ipa": "flæt"
-  }
+  },
+  "notes": "En Estados Unidos se dice apartment. Como adjetivo, flat es «plano»."
  },
  {
   "id": "en-b2-0273",
@@ -5805,7 +5826,7 @@
   "id": "en-b2-0274",
   "term": "cycle lane",
   "meaning": {
-   "es": "ciclovía"
+   "es": "ciclovía (inglés británico)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5817,10 +5838,11 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "a part of the road for bicycles only",
+   "def": "the British name for a bike lane",
    "collocation": "build a cycle lane",
    "ipa": "ˈsaɪkəl leɪn"
-  }
+  },
+  "notes": "En Estados Unidos se dice bike lane (ya la viste en B1). Cycle lane es la forma británica."
  },
  {
   "id": "en-b2-0275",
@@ -5848,7 +5870,7 @@
   "id": "en-b2-0276",
   "term": "homelessness",
   "meaning": {
-   "es": "falta de vivienda"
+   "es": "falta de hogar, vida en la calle"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5934,12 +5956,12 @@
   "id": "en-b2-0280",
   "term": "gentrification",
   "meaning": {
-   "es": "aburguesamiento (gentrificación)"
+   "es": "gentrificación"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Gentrification makes the old neighbors leave.",
+    "text": "Gentrification makes long-term residents leave.",
     "translation": "La gentrificación hace que los antiguos vecinos se vayan."
    }
   ],
@@ -6005,7 +6027,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The zoning rules say that you cannot build a factory here.",
+    "text": "The zoning rules say that you can't build a factory here.",
     "translation": "Las reglas de zonificación dicen que no se puede construir una fábrica aquí."
    }
   ],
@@ -6182,7 +6204,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "rubbish that people leave in public places",
+   "def": "trash that people leave in public places",
    "collocation": "pick up litter",
    "uncountable": true,
    "ipa": "ˈlɪtər"
@@ -6320,13 +6342,13 @@
   "id": "en-b2-0298",
   "term": "foundation",
   "meaning": {
-   "es": "base, fundamento; fundación"
+   "es": "cimientos, base; fundación"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "The foundation of the house is made of stone.",
-    "translation": "La base de la casa es de piedra."
+    "translation": "Los cimientos de la casa son de piedra."
    }
   ],
   "tags": [],
@@ -6461,8 +6483,9 @@
    "ipa": "fɪˈnɑməˌnɑn",
    "def": "something that happens or exists in nature or society, often a surprising thing",
    "collocation": "a natural phenomenon",
-   "formas": "phenomena"
-  }
+   "plural": "phenomena"
+  },
+  "notes": "El plural es phenomena."
  },
  {
   "id": "en-b2-0305",
@@ -6504,7 +6527,8 @@
    "def": "to use something well, or to use a person unfairly",
    "collocation": "exploit resources",
    "ipa": "ˈɛkˌsplɔɪt"
-  }
+  },
+  "notes": "No es «explotar» de estallar: eso es explode o blow up."
  },
  {
   "id": "en-b2-0307",
@@ -6543,10 +6567,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "to have enough space for someone or something",
    "collocation": "accommodate guests",
    "ipa": "əˈkɑməˌdeɪt"
-  }
+  },
+  "notes": "Cuidado: accommodate no es «acomodar» (ordenar). Eso se dice arrange."
  },
  {
   "id": "en-b2-0309",
@@ -6620,7 +6646,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a diverse city with people from many countries.",
+    "text": "It's a diverse city with people from many countries.",
     "translation": "Es una ciudad diversa con gente de muchos países."
    }
   ],
@@ -6641,8 +6667,8 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "The two cities have a distinct style.",
-    "translation": "Las dos ciudades tienen un estilo distinto."
+    "text": "Each city has its own distinct style.",
+    "translation": "Cada ciudad tiene su propio estilo, bien diferenciado."
    }
   ],
   "tags": [],
@@ -6683,7 +6709,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "There is an immense park in the center.",
+    "text": "There's an immense park in the center.",
     "translation": "Hay un parque inmenso en el centro."
    }
   ],
@@ -6788,7 +6814,7 @@
   "pos": "conjunción",
   "examples": [
    {
-    "text": "It is a system whereby people pay less if they travel at night.",
+    "text": "It's a system whereby people pay less if they travel at night.",
     "translation": "Es un sistema mediante el cual la gente paga menos si viaja de noche."
    }
   ],
@@ -6798,7 +6824,8 @@
    "def": "by which, used for a system or a rule",
    "collocation": "a system whereby people pay less",
    "ipa": "wɛrˈbaɪ"
-  }
+  },
+  "notes": "Muy formal; se ve sobre todo en textos legales y académicos."
  },
  {
   "id": "en-b2-0321",
@@ -6851,7 +6878,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "The plan is not perfect; nonetheless, it is a good start.",
+    "text": "The plan isn't perfect; nonetheless, it's a good start.",
     "translation": "El plan no es perfecto; no obstante, es un buen comienzo."
    }
   ],
@@ -6872,8 +6899,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "She is always kind, and her brother is likewise.",
-    "translation": "Ella siempre es amable y su hermano también."
+    "text": "She helped us, and her brother did likewise.",
+    "translation": "Ella nos ayudó y su hermano hizo lo mismo."
    }
   ],
   "tags": [],
@@ -7218,7 +7245,8 @@
    "ipa": "ˈhitˌweɪv",
    "def": "a period of very hot weather",
    "collocation": "survive a heatwave"
-  }
+  },
+  "notes": "En Estados Unidos se escribe heat wave (en dos palabras)."
  },
  {
   "id": "en-b2-0341",
@@ -7388,7 +7416,6 @@
   "extra": {
    "def": "a large area where animals and plants are protected",
    "collocation": "visit a nature reserve",
-   "uk": "nature reserve",
    "ipa": "ˈneɪtʃər rɪˈzɜrv"
   }
  },
@@ -7546,7 +7573,7 @@
   "id": "en-b2-0356",
   "term": "dump",
   "meaning": {
-   "es": "vertedero; tirar"
+   "es": "botadero, basurero"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7558,8 +7585,8 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "a place where people leave their rubbish",
-   "collocation": "a rubbish dump",
+   "def": "a place where people leave their trash",
+   "collocation": "a garbage dump",
    "ipa": "dʌmp"
   }
  },
@@ -7642,7 +7669,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "ipa": "ˌiːkoʊ ˈfrɛndli",
+   "ipa": "ˌikoʊ ˈfrɛndli",
    "def": "not harmful to the environment",
    "collocation": "eco-friendly products"
   }
@@ -7665,6 +7692,7 @@
   "extra": {
    "def": "to balance a bad effect with a good one",
    "collocation": "offset emissions",
+   "formas": "offset offset",
    "ipa": "ɔfˈsɛt"
   }
  },
@@ -7770,10 +7798,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "ipa": "ˈædvəˌkeɪt",
    "def": "to say in public that you support something",
    "collocation": "advocate change"
-  }
+  },
+  "notes": "Cuidado: advocate no es «abogado». Abogado se dice lawyer."
  },
  {
   "id": "en-b2-0367",
@@ -7847,7 +7877,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a legitimate question.",
+    "text": "It's a legitimate question.",
     "translation": "Es una pregunta legítima."
    }
   ],
@@ -7868,7 +7898,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "In some countries, there is a convention to eat late in the evening.",
+    "text": "In some countries, it's the convention to eat late in the evening.",
     "translation": "En algunos países hay la costumbre de comer tarde en la noche."
    }
   ],
@@ -7939,7 +7969,7 @@
   "level": "B2",
   "extra": {
    "def": "the chance that something good will happen in the future",
-   "collocation": "a bright prospect",
+   "collocation": "good job prospects",
    "ipa": "ˈprɑspɛkt"
   }
  },
@@ -8025,7 +8055,7 @@
    "ipa": "haɪˈpɑθəsɪs",
    "def": "an idea that you test to see if it is true",
    "collocation": "test a hypothesis",
-   "formas": "hypotheses"
+   "plural": "hypotheses"
   }
  },
  {
@@ -8038,7 +8068,7 @@
   "examples": [
    {
     "text": "One mile is equivalent to about one point six kilometers.",
-    "translation": "Una milla equivale a casi uno coma seis kilómetros."
+    "translation": "Una milla equivale a aproximadamente uno coma seis kilómetros."
    }
   ],
   "tags": [],
@@ -8058,7 +8088,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "He will assert that he is right.",
+    "text": "He will assert that he's right.",
     "translation": "Él sostendrá que tiene razón."
    }
   ],
@@ -8214,9 +8244,10 @@
   "level": "B2",
   "extra": {
    "ipa": "kənˈdʌkt",
-   "def": "to organize and do something, such as a test or a survey",
-   "collocation": "conduct a survey"
-  }
+   "def": "to organize and do something, such as a test or a study",
+   "collocation": "conduct an experiment"
+  },
+  "notes": "No es «conducir» un carro: eso es drive."
  },
  {
   "id": "en-b2-0388",
@@ -8328,12 +8359,12 @@
   "id": "en-b2-0393",
   "term": "anticipate",
   "meaning": {
-   "es": "anticipar, prever"
+   "es": "prever, anticipar"
   },
   "pos": "verbo",
   "examples": [
    {
-    "text": "We cannot anticipate every problem.",
+    "text": "We can't anticipate every problem.",
     "translation": "No podemos anticipar todos los problemas."
    }
   ],
@@ -8480,7 +8511,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "An environmentally friendly car does not pollute the air.",
+    "text": "An environmentally friendly car doesn't pollute the air.",
     "translation": "Un carro respetuoso con el ambiente no contamina el aire."
    }
   ],
@@ -8572,7 +8603,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "a newspaper with small pages, short stories and many pictures",
+   "def": "a newspaper with short, exciting stories about famous people and little serious news",
    "collocation": "a tabloid newspaper",
    "ipa": "ˈtæblɔɪd"
   }
@@ -8608,7 +8639,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "She is a columnist for a big newspaper.",
+    "text": "She's a columnist for a big newspaper.",
     "translation": "Ella es columnista de un periódico grande."
    }
   ],
@@ -8636,11 +8667,13 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "information that is often false and is used to win support for an idea",
    "collocation": "political propaganda",
    "uncountable": true,
    "ipa": "ˌprɑpəˈɡændə"
-  }
+  },
+  "notes": "Cuidado: en inglés propaganda es solo política o ideológica. La propaganda comercial es advertising."
  },
  {
   "id": "en-b2-0408",
@@ -8651,7 +8684,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "He is a correspondent for a TV channel in Asia.",
+    "text": "He's a correspondent for a TV channel in Asia.",
     "translation": "Él es corresponsal de un canal de televisión en Asia."
    }
   ],
@@ -8751,12 +8784,12 @@
   "id": "en-b2-0413",
   "term": "sponsor",
   "meaning": {
-   "es": "patrocinador; patrocinar"
+   "es": "patrocinador"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The bank is the main sponsor of the football team.",
+    "text": "The bank is the main sponsor of the soccer team.",
     "translation": "El banco es el principal patrocinador del equipo de fútbol."
    }
   ],
@@ -8777,7 +8810,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is a huge billboard by the road.",
+    "text": "There's a huge billboard by the road.",
     "translation": "Hay una valla publicitaria enorme junto a la carretera."
    }
   ],
@@ -8793,13 +8826,13 @@
   "id": "en-b2-0415",
   "term": "jingle",
   "meaning": {
-   "es": "tonadilla publicitaria"
+   "es": "jingle, canción publicitaria"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I cannot forget the jingle from that advertisement.",
-    "translation": "No puedo olvidar la tonadilla de ese anuncio."
+    "text": "I can't forget the jingle from that advertisement.",
+    "translation": "No puedo olvidar el jingle de ese comercial."
    }
   ],
   "tags": [],
@@ -8814,7 +8847,7 @@
   "id": "en-b2-0416",
   "term": "publicity",
   "meaning": {
-   "es": "publicidad, difusión"
+   "es": "difusión, atención de los medios"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8826,11 +8859,13 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "attention that the media give to a person or a product",
    "collocation": "bad publicity",
    "uncountable": true,
    "ipa": "pəˈblɪsəti"
-  }
+  },
+  "notes": "Cuidado: publicity no es «publicidad» pagada: eso es advertising. Publicity es la atención que te dan los medios."
  },
  {
   "id": "en-b2-0417",
@@ -8862,7 +8897,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Consumerism makes people buy things that they do not need.",
+    "text": "Consumerism makes people buy things that they don't need.",
     "translation": "El consumismo hace que la gente compre cosas que no necesita."
    }
   ],
@@ -8884,7 +8919,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is very materialistic and only talks about money.",
+    "text": "He's very materialistic and only talks about money.",
     "translation": "Él es muy materialista y solo habla de dinero."
    }
   ],
@@ -8912,10 +8947,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "spending too much money or costing too much",
    "collocation": "an extravagant gift",
    "ipa": "ɛkˈstrævəɡənt"
-  }
+  },
+  "notes": "Cuidado: extravagant casi siempre habla de gastar demasiado. Para alguien raro o excéntrico se dice eccentric."
  },
  {
   "id": "en-b2-0421",
@@ -8926,7 +8963,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "My grandmother has a frugal life, and she saves every peso.",
+    "text": "My grandmother leads a frugal life, and she saves every peso.",
     "translation": "Mi abuela tiene una vida frugal y ahorra cada peso."
    }
   ],
@@ -8997,7 +9034,7 @@
   "level": "B2",
   "extra": {
    "def": "to spend more money than you can afford",
-   "collocation": "overspend on holidays",
+   "collocation": "overspend on gifts",
    "formas": "overspent overspent",
    "ipa": "ˈoʊvərˌspɛnd"
   }
@@ -9018,7 +9055,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "a famous person, especially in entertainment or sport",
+   "def": "a famous person, especially in entertainment or sports",
    "collocation": "a TV celebrity",
    "ipa": "səˈlɛbrɪti"
   }
@@ -9048,7 +9085,7 @@
   "id": "en-b2-0427",
   "term": "binge-watch",
   "meaning": {
-   "es": "ver series de un tirón"
+   "es": "ver series de corrido, maratonear"
   },
   "pos": "verbo",
   "examples": [
@@ -9074,7 +9111,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "She did not want fame; she only wanted to sing.",
+    "text": "She didn't want fame; she only wanted to sing.",
     "translation": "Ella no quería la fama; solo quería cantar."
    }
   ],
@@ -9139,7 +9176,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The actor does not like to be in the spotlight.",
+    "text": "The actor doesn't like to be in the spotlight.",
     "translation": "Al actor no le gusta estar en el foco de atención."
    }
   ],
@@ -9160,7 +9197,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a trending topic on the Internet today.",
+    "text": "It's a trending topic on the internet today.",
     "translation": "Es un tema de moda en Internet hoy."
    }
   ],
@@ -9224,7 +9261,7 @@
   "examples": [
    {
     "text": "The city will undergo big changes next year.",
-    "translation": "La ciudad se someterá a grandes cambios el año que viene."
+    "translation": "La ciudad experimentará grandes cambios el año que viene."
    }
   ],
   "tags": [],
@@ -9268,7 +9305,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "The station will transmit the match at nine.",
+    "text": "The station will transmit the game at nine.",
     "translation": "La estación transmitirá el partido a las nueve."
    }
   ],
@@ -9361,7 +9398,7 @@
   "extra": {
    "def": "mostly",
    "collocation": "predominantly young",
-   "ipa": "ˌprɪˈdɑmənəntˌli"
+   "ipa": "ˌprɪˈdɑmənəntli"
   }
  },
  {
@@ -9389,7 +9426,7 @@
   "id": "en-b2-0443",
   "term": "accordingly",
   "meaning": {
-   "es": "en consecuencia"
+   "es": "como corresponde; en consecuencia"
   },
   "pos": "adverbio",
   "examples": [
@@ -9422,10 +9459,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "after everything has been considered",
    "collocation": "ultimately responsible",
    "ipa": "ˈʌltəmətli"
-  }
+  },
+  "notes": "Cuidado: ultimately no es «últimamente». Últimamente se dice lately o recently."
  },
  {
   "id": "en-b2-0445",
@@ -9436,17 +9475,19 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "It is virtually impossible to find a cheap flat here.",
+    "text": "It's virtually impossible to find a cheap apartment here.",
     "translation": "Es prácticamente imposible encontrar un apartamento barato aquí."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "almost",
    "collocation": "virtually impossible",
    "ipa": "ˈvɜrtʃuəli"
-  }
+  },
+  "notes": "Cuidado: virtually casi nunca es «virtualmente» (en línea). Significa «prácticamente, casi», no «por internet»."
  },
  {
   "id": "en-b2-0446",
@@ -9485,10 +9526,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "the best or the most important of its kind",
+   "falseFriend": true,
+   "def": "final, at the end of a process; also the best of its kind",
    "collocation": "the ultimate goal",
    "ipa": "ˈʌltəmət"
-  }
+  },
+  "notes": "Cuidado: ultimate no es «el último de una fila» (eso es last). Es el final o el máximo: the ultimate goal."
  },
  {
   "id": "en-b2-0448",
@@ -9499,17 +9542,19 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is notorious for his lies.",
-    "translation": "Él es famoso por sus mentiras."
+    "text": "He's notorious for his lies.",
+    "translation": "Él tiene mala fama por sus mentiras."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "well known for something bad",
    "collocation": "notorious for",
    "ipa": "noʊˈtɔriəs"
-  }
+  },
+  "notes": "Cuidado: notorious no es «notorio» (evidente). Siempre es fama negativa."
  },
  {
   "id": "en-b2-0449",
@@ -9520,7 +9565,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "There is a subtle difference between the two words.",
+    "text": "There's a subtle difference between the two words.",
     "translation": "Hay una diferencia sutil entre las dos palabras."
    }
   ],
@@ -9529,8 +9574,9 @@
   "extra": {
    "def": "not obvious; difficult to notice",
    "collocation": "a subtle difference",
-   "ipa": "ˈsʌtl"
-  }
+   "ipa": "ˈsʌtəl"
+  },
+  "notes": "La b no suena: “sá-tol”."
  },
  {
   "id": "en-b2-0450",
@@ -9541,7 +9587,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "The film has explicit scenes, so it is not for children.",
+    "text": "The film has explicit scenes, so it isn't for children.",
     "translation": "La película tiene escenas explícitas, así que no es para niños."
    }
   ],
@@ -9562,7 +9608,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a trivial problem, so do not worry.",
+    "text": "It's a trivial problem, so don't worry.",
     "translation": "Es un problema trivial, así que no te preocupes."
    }
   ],
@@ -9583,13 +9629,14 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "I am skeptical about this offer.",
+    "text": "I'm skeptical about this offer.",
     "translation": "Soy escéptico sobre esta oferta."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
+   "uk": "sceptical",
    "def": "not ready to believe what people tell you",
    "collocation": "skeptical about",
    "ipa": "ˈskɛptəkəl"
@@ -9625,7 +9672,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "That is a negative stereotype about young people.",
+    "text": "That's a negative stereotype about young people.",
     "translation": "Eso es un estereotipo negativo sobre los jóvenes."
    }
   ],
@@ -9733,7 +9780,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "It is a small news outlet with many people online.",
+    "text": "It's a small news outlet with many followers online.",
     "translation": "Es un medio de comunicación pequeño con mucha gente en línea."
    }
   ],
@@ -9783,21 +9830,22 @@
   "level": "B2",
   "extra": {
    "def": "to become an important news story",
-   "collocation": "hit the headlines",
+   "collocation": "hit the headlines around the world",
    "ipa": "hɪt ðə ˈhɛdˌlaɪnz"
-  }
+  },
+  "notes": "En Estados Unidos es más común make headlines."
  },
  {
   "id": "en-b2-0462",
   "term": "word of mouth",
   "meaning": {
-   "es": "el boca a boca"
+   "es": "el voz a voz, el boca a boca"
   },
   "pos": "expresión",
   "examples": [
    {
     "text": "We found the restaurant by word of mouth.",
-    "translation": "Encontramos el restaurante por el boca a boca."
+    "translation": "Encontramos el restaurante por el voz a voz."
    }
   ],
   "tags": [],
@@ -9860,7 +9908,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Peer influence is strong when you are a teenager.",
+    "text": "Peer influence is strong when you're a teenager.",
     "translation": "La influencia de los pares es fuerte cuando eres adolescente."
    }
   ],
@@ -9903,7 +9951,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "Bad news can spread rapidly on the Internet.",
+    "text": "Bad news can spread rapidly on the internet.",
     "translation": "Las malas noticias pueden propagarse rápidamente por Internet."
    }
   ],
@@ -9920,9 +9968,9 @@
   "id": "en-b2-0468",
   "term": "value for money",
   "meaning": {
-   "es": "buena relación calidad-precio"
+   "es": "relación calidad-precio"
   },
-  "pos": "expresión",
+  "pos": "sustantivo",
   "examples": [
    {
     "text": "This phone is good value for money.",
@@ -9936,7 +9984,8 @@
    "collocation": "good value for money",
    "uncountable": true,
    "ipa": "ˈvælju fɔr ˈmʌni"
-  }
+  },
+  "notes": "Es más británico; en Estados Unidos se dice a good value o worth the money."
  },
  {
   "id": "en-b2-0469",
@@ -10001,7 +10050,8 @@
    "collocation": "book accommodation",
    "uncountable": true,
    "ipa": "əˌkɑməˈdeɪʃən"
-  }
+  },
+  "notes": "En Estados Unidos suele decirse en plural: accommodations. Ojo con la doble c y la doble m."
  },
  {
   "id": "en-b2-0472",
@@ -10044,7 +10094,7 @@
    "def": "tourism that tries not to harm nature",
    "collocation": "a form of ecotourism",
    "uncountable": true,
-   "ipa": "ˈiːkoʊˌtʊrɪzəm"
+   "ipa": "ˈikoʊˌtʊrɪzəm"
   }
  },
  {
@@ -10085,7 +10135,7 @@
   "level": "B2",
   "extra": {
    "def": "the time of the year with the most tourists",
-   "collocation": "in the peak season",
+   "collocation": "during peak season",
    "ipa": "pik ˈsizən"
   }
  },
@@ -10099,7 +10149,7 @@
   "examples": [
    {
     "text": "The young backpacker carried everything in one bag.",
-    "translation": "El joven mochilero llevaba todo en una sola maleta."
+    "translation": "El joven mochilero llevaba todo en un solo morral."
    }
   ],
   "tags": [],
@@ -10140,7 +10190,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a multicultural city with people from every country.",
+    "text": "It's a multicultural city with people from every country.",
     "translation": "Es una ciudad multicultural con gente de todos los países."
    }
   ],
@@ -10161,7 +10211,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "It is not easy to assimilate into a new society.",
+    "text": "It isn't easy to assimilate into a new society.",
     "translation": "No es fácil asimilarse a una nueva sociedad."
    }
   ],
@@ -10245,7 +10295,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "She is a native speaker of English.",
+    "text": "She's a native speaker of English.",
     "translation": "Ella es hablante nativa de inglés."
    }
   ],
@@ -10304,12 +10354,12 @@
   "id": "en-b2-0486",
   "term": "fluent",
   "meaning": {
-   "es": "fluido"
+   "es": "que habla con fluidez"
   },
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is fluent in three languages.",
+    "text": "He's fluent in three languages.",
     "translation": "Él habla con fluidez tres idiomas."
    }
   ],
@@ -10318,6 +10368,7 @@
   "extra": {
    "def": "able to speak a language easily and well",
    "collocation": "fluent in English",
+   "pattern": "+ in",
    "ipa": "ˈfluənt"
   }
  },
@@ -10394,7 +10445,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I do not understand the legal jargon.",
+    "text": "I don't understand the legal jargon.",
     "translation": "No entiendo la jerga legal."
    }
   ],
@@ -10416,7 +10467,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is a proverb that says that time is money.",
+    "text": "There's a proverb that says that time is money.",
     "translation": "Hay un proverbio que dice que el tiempo es dinero."
    }
   ],
@@ -10437,15 +10488,15 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I like to watch films with subtitles.",
+    "text": "I like to watch movies with subtitles.",
     "translation": "Me gusta ver películas con subtítulos."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "words at the bottom of a film that translate what people say",
-   "collocation": "a film with subtitles",
+   "def": "words at the bottom of a movie that translate what people say",
+   "collocation": "a movie with subtitles",
    "ipa": "ˈsʌbˌtaɪtəlz"
   }
  },
@@ -10458,7 +10509,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "He is an immigrant from Peru.",
+    "text": "He's an immigrant from Peru.",
     "translation": "Él es un inmigrante de Perú."
    }
   ],
@@ -10466,7 +10517,7 @@
   "level": "B2",
   "extra": {
    "def": "a person who comes to live in a country from another one",
-   "collocation": "an illegal immigrant",
+   "collocation": "a recent immigrant",
    "ipa": "ˈɪməɡrənt"
   }
  },
@@ -10521,7 +10572,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is a large expatriate community in this city.",
+    "text": "There's a large expatriate community in this city.",
     "translation": "Hay una gran comunidad de expatriados en esta ciudad."
    }
   ],
@@ -10625,7 +10676,12 @@
    "es": "apreciar, atesorar"
   },
   "pos": "verbo",
-  "examples": [],
+  "examples": [
+   {
+    "text": "I'll always cherish this memory.",
+    "translation": "Siempre atesoraré este recuerdo."
+   }
+  ],
   "tags": [],
   "level": "B2",
   "extra": {
@@ -10672,7 +10728,7 @@
   "level": "B2",
   "extra": {
    "def": "to mix two things so that they become one",
-   "collocation": "blend in",
+   "collocation": "blend two styles",
    "ipa": "blɛnd"
   }
  },
@@ -10772,7 +10828,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is an exotic fruit from Asia.",
+    "text": "It's an exotic fruit from Asia.",
     "translation": "Es una fruta exótica de Asia."
    }
   ],
@@ -10814,7 +10870,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a vibrant city with many young people.",
+    "text": "It's a vibrant city with many young people.",
     "translation": "Es una ciudad vibrante con muchos jóvenes."
    }
   ],
@@ -10835,7 +10891,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a picturesque village with old houses and a river.",
+    "text": "It's a picturesque village with old houses and a river.",
     "translation": "Es un pueblo pintoresco con casas viejas y un río."
    }
   ],
@@ -10863,10 +10919,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "very old",
    "collocation": "an ancient city",
    "ipa": "ˈeɪntʃənt"
-  }
+  },
+  "notes": "Cuidado: ancient no es «anciano». Una persona anciana es elderly u old."
  },
  {
   "id": "en-b2-0513",
@@ -10887,7 +10945,8 @@
    "def": "full of people who are busy",
    "collocation": "a bustling market",
    "ipa": "ˈbʌsəlɪŋ"
-  }
+  },
+  "notes": "La t no suena: “bá-sling”."
  },
  {
   "id": "en-b2-0514",
@@ -10898,7 +10957,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Every morning, he does the same ritual: he drinks tea and reads the news.",
+    "text": "Every morning, he follows the same ritual: he drinks tea and reads the news.",
     "translation": "Cada mañana hace el mismo ritual: toma té y lee las noticias."
    }
   ],
@@ -10919,7 +10978,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "She is a descendant of a famous king.",
+    "text": "She's a descendant of a famous king.",
     "translation": "Ella es descendiente de un rey famoso."
    }
   ],
@@ -10927,7 +10986,7 @@
   "level": "B2",
   "extra": {
    "def": "a person whose family comes from someone who lived long ago",
-   "collocation": "a descendant of slaves",
+   "collocation": "a direct descendant",
    "ipa": "dɪˈsɛndənt"
   }
  },
@@ -11003,8 +11062,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "The south is cold; notably in the winter.",
-    "translation": "El sur es frío; en particular en el invierno."
+    "text": "The south is cold, notably in the winter.",
+    "translation": "El sur es frío, sobre todo en invierno."
    }
   ],
   "tags": [],
@@ -11045,7 +11104,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "The hotel is cheap; moreover, it is near the beach.",
+    "text": "The hotel is cheap; moreover, it's near the beach.",
     "translation": "El hotel es barato; además, está cerca de la playa."
    }
   ],
@@ -11097,7 +11156,8 @@
    "def": "although",
    "collocation": "albeit slowly",
    "ipa": "ɔlˈbiɪt"
-  }
+  },
+  "notes": "Muy formal y solo escrita. Se pronuncia en tres sílabas: ol-BI-it."
  },
  {
   "id": "en-b2-0524",
@@ -11160,7 +11220,8 @@
    "def": "far from the places most people go",
    "collocation": "a village off the beaten track",
    "ipa": "ɔf ðə ˈbitən træk"
-  }
+  },
+  "notes": "En Estados Unidos se dice off the beaten path."
  },
  {
   "id": "en-b2-0527",
@@ -11318,7 +11379,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "He is a business rival of my father.",
+    "text": "He's a business rival of my father.",
     "translation": "Él es un rival de negocios de mi padre."
    }
   ],
@@ -11360,7 +11421,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is a strong bond between the two sisters.",
+    "text": "There's a strong bond between the two sisters.",
     "translation": "Hay un fuerte vínculo entre las dos hermanas."
    }
   ],
@@ -11424,7 +11485,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is an intimate friend of my family.",
+    "text": "He's an intimate friend of my family.",
     "translation": "Él es un amigo íntimo de mi familia."
    }
   ],
@@ -11432,7 +11493,7 @@
   "level": "B2",
   "extra": {
    "def": "very close and personal",
-   "collocation": "an intimate friend",
+   "collocation": "an intimate dinner",
    "ipa": "ˈɪntəmət"
   }
  },
@@ -11495,7 +11556,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "an unhappy feeling because you want what someone else has",
+   "def": "an unhappy feeling because you think that someone you love likes another person more",
    "collocation": "a feeling of jealousy",
    "uncountable": true,
    "ipa": "ˈdʒɛləsi"
@@ -11540,7 +11601,7 @@
   "level": "B2",
   "extra": {
    "def": "an unhappy feeling because you did something wrong",
-   "collocation": "feel guilt",
+   "collocation": "a sense of guilt",
    "uncountable": true,
    "ipa": "ɡɪlt"
   }
@@ -11561,11 +11622,13 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "a happy feeling when something bad did not happen",
    "collocation": "a sigh of relief",
    "uncountable": true,
    "ipa": "rɪˈlif"
-  }
+  },
+  "notes": "Cuidado: relief no es «relieve». Es «alivio»."
  },
  {
   "id": "en-b2-0546",
@@ -11576,8 +11639,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "She has a lot of pride in her work.",
-    "translation": "Ella tiene mucho orgullo por su trabajo."
+    "text": "She takes a lot of pride in her work.",
+    "translation": "Ella se siente muy orgullosa de su trabajo."
    }
   ],
   "tags": [],
@@ -11663,7 +11726,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "She still has a grudge against her old boss.",
+    "text": "She still holds a grudge against her old boss.",
     "translation": "Ella todavía le guarda rencor a su antiguo jefe."
    }
   ],
@@ -11700,7 +11763,7 @@
   "id": "en-b2-0552",
   "term": "insult",
   "meaning": {
-   "es": "insulto; insultar"
+   "es": "insulto"
   },
   "pos": "sustantivo",
   "examples": [
@@ -11714,7 +11777,7 @@
   "extra": {
    "def": "a rude word or action that hurts someone",
    "collocation": "a terrible insult",
-   "ipa": "ˌɪnˈsʌlt"
+   "ipa": "ˈɪnˌsʌlt"
   }
  },
  {
@@ -11748,7 +11811,7 @@
   "examples": [
    {
     "text": "You must confront him about the problem.",
-    "translation": "Debes hablar con él sobre el problema."
+    "translation": "Debes encararlo por el problema."
    }
   ],
   "tags": [],
@@ -11768,7 +11831,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "I cannot tolerate lies.",
+    "text": "I can't tolerate lies.",
     "translation": "No puedo tolerar las mentiras."
    }
   ],
@@ -11784,7 +11847,7 @@
   "id": "en-b2-0556",
   "term": "resent",
   "meaning": {
-   "es": "resentir, molestarse por"
+   "es": "tomar a mal, guardar rencor por"
   },
   "pos": "verbo",
   "examples": [
@@ -11796,10 +11859,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "to feel angry about something that seems unfair",
    "collocation": "resent a decision",
    "ipa": "rɪˈzɛnt"
-  }
+  },
+  "notes": "Cuidado: resent no es «resentir». Es sentir rabia por algo que te parece injusto: I resent his comments."
  },
  {
   "id": "en-b2-0557",
@@ -11810,17 +11875,19 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is very sensitive and cries easily.",
+    "text": "He's very sensitive and cries easily.",
     "translation": "Él es muy sensible y llora fácilmente."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "easily upset or hurt",
    "collocation": "a sensitive person",
    "ipa": "ˈsɛnsətɪv"
-  }
+  },
+  "notes": "Cuidado: sensitive es «sensible». No lo confundas con sensible, que es «sensato» (B1)."
  },
  {
   "id": "en-b2-0558",
@@ -11831,7 +11898,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is a humble man who never talks about his money.",
+    "text": "He's a humble man who never talks about his money.",
     "translation": "Es un hombre humilde que nunca habla de su dinero."
    }
   ],
@@ -11852,7 +11919,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is an arrogant boss who never listens.",
+    "text": "He's an arrogant boss who never listens.",
     "translation": "Es un jefe arrogante que nunca escucha."
    }
   ],
@@ -11873,7 +11940,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "She is mature for her age.",
+    "text": "She's mature for her age.",
     "translation": "Ella es madura para su edad."
    }
   ],
@@ -11889,7 +11956,7 @@
   "id": "en-b2-0561",
   "term": "supportive",
   "meaning": {
-   "es": "que apoya"
+   "es": "que apoya, comprensivo"
   },
   "pos": "adjetivo",
   "examples": [
@@ -11915,7 +11982,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "Be considerate and do not make noise at night.",
+    "text": "Be considerate and don't make noise at night.",
     "translation": "Sé considerado y no hagas ruido en la noche."
    }
   ],
@@ -11936,7 +12003,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "She is outgoing and has many friends.",
+    "text": "She's outgoing and has many friends.",
     "translation": "Ella es extrovertida y tiene muchos amigos."
    }
   ],
@@ -11957,7 +12024,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is possessive and does not like her to see her friends.",
+    "text": "He's possessive and doesn't like her to see her friends.",
     "translation": "Él es posesivo y no quiere que ella vea a sus amigos."
    }
   ],
@@ -11973,7 +12040,7 @@
   "id": "en-b2-0565",
   "term": "nurture",
   "meaning": {
-   "es": "cultivar, nutrir"
+   "es": "cultivar, cuidar"
   },
   "pos": "verbo",
   "examples": [
@@ -12021,7 +12088,7 @@
   "examples": [
    {
     "text": "Distance can strain a relationship.",
-    "translation": "La distancia puede poner a prueba una relación."
+    "translation": "La distancia puede desgastar una relación."
    }
   ],
   "tags": [],
@@ -12146,7 +12213,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "I am ambivalent about moving to another city.",
+    "text": "I'm ambivalent about moving to another city.",
     "translation": "Tengo sentimientos encontrados sobre mudarme a otra ciudad."
    }
   ],
@@ -12167,7 +12234,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "She is an affectionate child who loves to hug.",
+    "text": "She's an affectionate child who loves to hug.",
     "translation": "Es una niña cariñosa a la que le encanta abrazar."
    }
   ],
@@ -12284,7 +12351,8 @@
    "collocation": "emotional intimacy",
    "uncountable": true,
    "ipa": "ˈɪntəməsi"
-  }
+  },
+  "notes": "No es «intimidad» en el sentido de vida privada: eso es privacy."
  },
  {
   "id": "en-b2-0580",
@@ -12337,7 +12405,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "It is important to build rapport with your clients.",
+    "text": "It's important to build rapport with your clients.",
     "translation": "Es importante construir una buena relación con tus clientes."
    }
   ],
@@ -12348,7 +12416,8 @@
    "collocation": "build rapport",
    "uncountable": true,
    "ipa": "ræˈpɔr"
-  }
+  },
+  "notes": "La t final no suena: “ra-pór”."
  },
  {
   "id": "en-b2-0583",
@@ -12359,7 +12428,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The workers showed solidarity with the strike.",
+    "text": "The workers showed solidarity with the nurses on strike.",
     "translation": "Los trabajadores mostraron solidaridad con la huelga."
    }
   ],
@@ -12397,12 +12466,12 @@
   "id": "en-b2-0585",
   "term": "genuinely",
   "meaning": {
-   "es": "genuinamente"
+   "es": "sinceramente, de verdad"
   },
   "pos": "adverbio",
   "examples": [
    {
-    "text": "I am genuinely sorry for the mistake.",
+    "text": "I'm genuinely sorry for the mistake.",
     "translation": "Lamento de verdad el error."
    }
   ],
@@ -12560,7 +12629,8 @@
    "collocation": "fall out with a friend",
    "formas": "fell out fallen out",
    "ipa": "fɔl aʊt wɪð"
-  }
+  },
+  "notes": "Más británico; en Estados Unidos también se dice have a falling-out with."
  },
  {
   "id": "en-b2-0593",
@@ -12621,7 +12691,7 @@
   "level": "B2",
   "extra": {
    "def": "to suddenly start to cry",
-   "collocation": "burst into tears",
+   "collocation": "burst into tears at the news",
    "formas": "burst burst",
    "ipa": "bɜrst ˈɪntu tɛrz"
   }
@@ -12633,7 +12703,12 @@
    "es": "decepcionar a alguien"
   },
   "pos": "expresión",
-  "examples": [],
+  "examples": [
+   {
+    "text": "I don't want to let you down.",
+    "translation": "No quiero decepcionarte."
+   }
+  ],
   "tags": [],
   "level": "B2",
   "extra": {
@@ -12652,7 +12727,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "Do not take it personally; he is tired.",
+    "text": "Don't take it personally; he's tired.",
     "translation": "No lo tomes como algo personal; está cansado."
    }
   ],
@@ -12681,7 +12756,7 @@
   "level": "B2",
   "extra": {
    "def": "to treat someone in an unfriendly way on purpose",
-   "collocation": "give someone the cold shoulder",
+   "collocation": "give an old friend the cold shoulder",
    "ipa": "ɡɪv ˈsʌmˌwʌn ðə koʊld ˈʃoʊldər"
   }
  },
@@ -12744,7 +12819,7 @@
   "level": "B2",
   "extra": {
    "def": "the feeling of waiting to know what will happen",
-   "collocation": "a film full of suspense",
+   "collocation": "a movie full of suspense",
    "uncountable": true,
    "ipa": "səˈspɛns"
   }
@@ -12821,7 +12896,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is an old legend about a lost city.",
+    "text": "There's an old legend about a lost city.",
     "translation": "Hay una leyenda antigua sobre una ciudad perdida."
    }
   ],
@@ -12842,7 +12917,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "It is a myth that we use only a part of our brain.",
+    "text": "It's a myth that we use only a part of our brain.",
     "translation": "Es un mito que usamos solo una parte de nuestro cerebro."
    }
   ],
@@ -12863,7 +12938,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "I cannot recall his name.",
+    "text": "I can't recall his name.",
     "translation": "No logro recordar su nombre."
    }
   ],
@@ -12872,7 +12947,7 @@
   "extra": {
    "def": "to remember something",
    "collocation": "recall a memory",
-   "ipa": "ˈriˌkɔl"
+   "ipa": "rɪˈkɔl"
   }
  },
  {
@@ -12891,10 +12966,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "to remember something with some effort",
    "collocation": "recollect the details",
    "ipa": "ˌrɛkəˈlɛkt"
-  }
+  },
+  "notes": "Cuidado: recollect no es «recolectar». Recolectar se dice collect o gather."
  },
  {
   "id": "en-b2-0609",
@@ -13053,7 +13130,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "The accident did not occur at night.",
+    "text": "The accident didn't occur at night.",
     "translation": "El accidente no ocurrió de noche."
    }
   ],
@@ -13128,7 +13205,7 @@
   "level": "B2",
   "extra": {
    "def": "to hit your foot on something and almost fall",
-   "collocation": "stumble on a stone",
+   "collocation": "stumble over a rock",
    "ipa": "ˈstʌmbəl"
   }
  },
@@ -13186,8 +13263,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The men waited for the bus in an ambush.",
-    "translation": "Los hombres esperaban el bus en una emboscada."
+    "text": "The soldiers walked into an ambush.",
+    "translation": "Los soldados cayeron en una emboscada."
    }
   ],
   "tags": [],
@@ -13292,7 +13369,7 @@
   "examples": [
    {
     "text": "There was a dramatic change in the weather.",
-    "translation": "Hubo un cambio dramático en el clima."
+    "translation": "Hubo un cambio drástico en el clima."
    }
   ],
   "tags": [],
@@ -13375,7 +13452,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "We had dinner, and afterwards we watched a film.",
+    "text": "We had dinner, and afterwards we watched a movie.",
     "translation": "Cenamos y después vimos una película."
    }
   ],
@@ -13385,7 +13462,8 @@
    "def": "at a later time",
    "collocation": "soon afterwards",
    "ipa": "ˈæftərwərdz"
-  }
+  },
+  "notes": "En Estados Unidos se dice afterward (sin -s)."
  },
  {
   "id": "en-b2-0632",
@@ -13396,7 +13474,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "Initially, I did not like the city.",
+    "text": "Initially, I didn't like the city.",
     "translation": "Al principio no me gustaba la ciudad."
    }
   ],
@@ -13418,7 +13496,7 @@
   "examples": [
    {
     "text": "The place was previously a hospital.",
-    "translation": "El lugar era previamente un hospital."
+    "translation": "El lugar antes era un hospital."
    }
   ],
   "tags": [],
@@ -13601,7 +13679,7 @@
   "id": "en-b2-0642",
   "term": "linger",
   "meaning": {
-   "es": "permanecer"
+   "es": "quedarse, persistir"
   },
   "pos": "verbo",
   "examples": [
@@ -13690,7 +13768,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is ironic that the doctor is always sick.",
+    "text": "It's ironic that the doctor is always sick.",
     "translation": "Es irónico que el médico siempre esté enfermo."
    }
   ],
@@ -13706,7 +13784,7 @@
   "id": "en-b2-0647",
   "term": "humorous",
   "meaning": {
-   "es": "humorístico"
+   "es": "gracioso, cómico"
   },
   "pos": "adjetivo",
   "examples": [
@@ -13727,7 +13805,7 @@
   "id": "en-b2-0648",
   "term": "haunting",
   "meaning": {
-   "es": "inolvidable, que persigue"
+   "es": "conmovedor e inolvidable"
   },
   "pos": "adjetivo",
   "examples": [
@@ -13782,7 +13860,7 @@
   "level": "B2",
   "extra": {
    "def": "the main character in a story",
-   "collocation": "the protagonist of the film",
+   "collocation": "the protagonist of the movie",
    "ipa": "proʊˈtæɡənəst"
   }
  },
@@ -13901,7 +13979,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "It is a long family saga in ten books.",
+    "text": "It's a long family saga in ten books.",
     "translation": "Es una larga saga familiar en diez libros."
    }
   ],
@@ -13930,7 +14008,7 @@
   "level": "B2",
   "extra": {
    "def": "used when you suddenly remember something",
-   "collocation": "come to think of it",
+   "collocation": "come to think of it, you are right",
    "ipa": "kʌm tu θɪŋk ʌv ɪt"
   }
  },
@@ -13993,7 +14071,7 @@
   "level": "B2",
   "extra": {
    "def": "used to add another bad thing",
-   "collocation": "to make matters worse",
+   "collocation": "to make matters worse, it started to rain",
    "ipa": "tu meɪk ˈmætərz wɜrs"
   }
  },
@@ -14001,7 +14079,7 @@
   "id": "en-b2-0661",
   "term": "as luck would have it",
   "meaning": {
-   "es": "por suerte"
+   "es": "quiso la suerte que, por casualidad"
   },
   "pos": "expresión",
   "examples": [
@@ -14014,7 +14092,7 @@
   "level": "B2",
   "extra": {
    "def": "used to say that something happened by chance",
-   "collocation": "as luck would have it",
+   "collocation": "as luck would have it, a taxi was passing",
    "ipa": "æz lʌk wʊd hæv ɪt"
   }
  },
@@ -14048,7 +14126,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It turns out that he is my cousin.",
+    "text": "It turns out that he's my cousin.",
     "translation": "Resulta que él es mi primo."
    }
   ],
@@ -14056,7 +14134,7 @@
   "level": "B2",
   "extra": {
    "def": "used to give a surprising fact",
-   "collocation": "it turns out that",
+   "collocation": "it turns out that he was right",
    "ipa": "ɪt tɜrnz aʊt ðæt"
   }
  },
@@ -14077,7 +14155,7 @@
   "level": "B2",
   "extra": {
    "def": "to give an account of events",
-   "collocation": "tell a story",
+   "collocation": "tell a funny story",
    "ipa": "tɛl ə ˈstɔri"
   }
  },
@@ -14097,10 +14175,11 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "to send something in the same envelope or email",
+   "def": "to put something in the same envelope as a letter",
    "collocation": "enclose a copy",
    "ipa": "ɪnˈkloʊz"
-  }
+  },
+  "notes": "En un correo electrónico no se dice enclose sino attach (A2)."
  },
  {
   "id": "en-b2-0666",
@@ -14118,6 +14197,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "uk": "enquire",
    "def": "to ask for information",
    "collocation": "inquire about a price",
    "ipa": "ˌɪnˈkwaɪr"
@@ -14163,7 +14243,8 @@
    "def": "a statement of how much a job will cost",
    "collocation": "ask for a quotation",
    "ipa": "kwoʊˈteɪʃən"
-  }
+  },
+  "notes": "En el trabajo suele acortarse a quote. También significa «cita» (de un texto)."
  },
  {
   "id": "en-b2-0669",
@@ -14175,7 +14256,7 @@
   "examples": [
    {
     "text": "The invoice says that we must pay by Friday.",
-    "translation": "La factura dice que debemos pagar el viernes."
+    "translation": "La factura dice que debemos pagar a más tardar el viernes."
    }
   ],
   "tags": [],
@@ -14202,10 +14283,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "not certain or not final",
    "collocation": "a tentative plan",
    "ipa": "ˈtɛntətɪv"
-  }
+  },
+  "notes": "Cuidado: tentative no es «tentativa». Una tentativa es an attempt."
  },
  {
   "id": "en-b2-0671",
@@ -14426,7 +14509,7 @@
   "pos": "preposición",
   "examples": [
    {
-    "text": "I am writing regarding your message of Monday.",
+    "text": "I am writing regarding your message from Monday.",
     "translation": "Le escribo con respecto a su mensaje del lunes."
    }
   ],
@@ -14457,7 +14540,8 @@
    "def": "used in formal documents to say that something is done by this document",
    "collocation": "I hereby confirm",
    "ipa": "hɪrˈbaɪ"
-  }
+  },
+  "notes": "Muy formal; casi solo en textos legales. Basta con reconocerla."
  },
  {
   "id": "en-b2-0683",
@@ -14560,9 +14644,10 @@
   "level": "B2",
   "extra": {
    "def": "the person who signs a formal document",
-   "collocation": "the undersigned",
-   "ipa": "ʌnˈdɜrˌsaɪnd"
-  }
+   "collocation": "we, the undersigned",
+   "ipa": "ˌʌndərˈsaɪnd"
+  },
+  "notes": "Solo aparece en contratos y cartas legales. Basta con reconocerla."
  },
  {
   "id": "en-b2-0688",
@@ -14589,13 +14674,13 @@
   "id": "en-b2-0689",
   "term": "switchboard",
   "meaning": {
-   "es": "centralita"
+   "es": "conmutador"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "The company switchboard closes at six.",
-    "translation": "La centralita de la empresa cierra a las seis."
+    "translation": "El conmutador de la empresa cierra a las seis."
    }
   ],
   "tags": [],
@@ -14646,13 +14731,14 @@
    "def": "to wait on the phone",
    "collocation": "please hold the line",
    "ipa": "hoʊld ðə laɪn"
-  }
+  },
+  "notes": "En Estados Unidos es más común decir solo Please hold."
  },
  {
   "id": "en-b2-0692",
   "term": "put someone through",
   "meaning": {
-   "es": "comunicar a alguien"
+   "es": "pasarle la llamada a alguien"
   },
   "pos": "expresión",
   "examples": [
@@ -14680,7 +14766,7 @@
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "to phone again",
+   "def": "to call someone again, or to return a call",
    "collocation": "call back later",
    "ipa": "kɔl bæk"
   }
@@ -14752,7 +14838,7 @@
   "id": "en-b2-0697",
   "term": "finalize",
   "meaning": {
-   "es": "finalizar"
+   "es": "ultimar, dejar en firme"
   },
   "pos": "verbo",
   "examples": [
@@ -14764,10 +14850,12 @@
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "to make a plan or a decision final",
    "collocation": "finalize a contract",
    "ipa": "ˈfaɪnəˌlaɪz"
-  }
+  },
+  "notes": "Cuidado: finalize no es «finalizar» (terminar): eso es finish o end. Finalize es cerrar los últimos detalles."
  },
  {
   "id": "en-b2-0698",
@@ -15047,13 +15135,13 @@
   "id": "en-b2-0711",
   "term": "expertise",
   "meaning": {
-   "es": "experiencia, pericia"
+   "es": "pericia, conocimiento experto"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "She has a lot of expertise in finance.",
-    "translation": "Ella tiene mucha experiencia en finanzas."
+    "translation": "Ella tiene muchos conocimientos especializados en finanzas."
    }
   ],
   "tags": [],
@@ -15145,7 +15233,7 @@
   "level": "B2",
   "extra": {
    "def": "to tell someone officially about something",
-   "collocation": "notify the staff",
+   "collocation": "notify the police",
    "ipa": "ˈnoʊtəˌfaɪ"
   }
  },
@@ -15189,7 +15277,8 @@
    "def": "to remember something when you decide",
    "collocation": "bear in mind that",
    "ipa": "bɛr ɪn maɪnd"
-  }
+  },
+  "notes": "Casi igual que take into account. Bear in mind suele ir seguido de that: bear in mind that it is late."
  },
  {
   "id": "en-b2-0718",
@@ -15279,7 +15368,7 @@
   "id": "en-b2-0722",
   "term": "at your earliest convenience",
   "meaning": {
-   "es": "a la brevedad"
+   "es": "a la mayor brevedad posible"
   },
   "pos": "expresión",
   "examples": [
@@ -15300,7 +15389,7 @@
   "id": "en-b2-0723",
   "term": "look forward to hearing from you",
   "meaning": {
-   "es": "espero su respuesta"
+   "es": "quedo atento a su respuesta"
   },
   "pos": "expresión",
   "examples": [
@@ -15390,7 +15479,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "That is a valid point.",
+    "text": "That's a valid point.",
     "translation": "Ese es un punto válido."
    }
   ],
@@ -15411,7 +15500,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "It is a common fallacy that money brings happiness.",
+    "text": "It's a common fallacy that money brings happiness.",
     "translation": "Es una falacia común que el dinero trae felicidad."
    }
   ],
@@ -15427,13 +15516,13 @@
   "id": "en-b2-0729",
   "term": "flawed",
   "meaning": {
-   "es": "defectuoso"
+   "es": "con fallas, erróneo"
   },
   "pos": "adjetivo",
   "examples": [
    {
     "text": "The argument is flawed.",
-    "translation": "El argumento es defectuoso."
+    "translation": "El argumento tiene fallas."
    }
   ],
   "tags": [],
@@ -15537,7 +15626,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "I must concede that you are right.",
+    "text": "I must concede that you're right.",
     "translation": "Debo admitir que tienes razón."
    }
   ],
@@ -15664,7 +15753,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "Admittedly, the hotel is not cheap.",
+    "text": "Admittedly, the hotel isn't cheap.",
     "translation": "Es cierto que el hotel no es barato."
    }
   ],
@@ -15680,13 +15769,13 @@
   "id": "en-b2-0741",
   "term": "arguably",
   "meaning": {
-   "es": "posiblemente"
+   "es": "podría decirse que"
   },
   "pos": "adverbio",
   "examples": [
    {
-    "text": "He is arguably the best player in the world.",
-    "translation": "Él es posiblemente el mejor jugador del mundo."
+    "text": "He's arguably the best player in the world.",
+    "translation": "Podría decirse que él es el mejor jugador del mundo."
    }
   ],
   "tags": [],
@@ -15706,7 +15795,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "It is undeniably true.",
+    "text": "It's undeniably true.",
     "translation": "Es innegablemente cierto."
    }
   ],
@@ -15722,7 +15811,7 @@
   "id": "en-b2-0743",
   "term": "presumably",
   "meaning": {
-   "es": "presumiblemente"
+   "es": "es de suponer que, supongo"
   },
   "pos": "adverbio",
   "examples": [
@@ -15769,7 +15858,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "I firmly believe that you are right.",
+    "text": "I firmly believe that you're right.",
     "translation": "Creo firmemente que tienes razón."
    }
   ],
@@ -15790,8 +15879,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "It was ostensibly a trip for safety, but it was for fun.",
-    "translation": "Era aparentemente un viaje por seguridad, pero era por diversión."
+    "text": "It was ostensibly a business trip, but it was really a vacation.",
+    "translation": "Supuestamente era un viaje de negocios, pero en realidad eran vacaciones."
    }
   ],
   "tags": [],
@@ -15832,7 +15921,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "He is a persuasive speaker.",
+    "text": "He's a persuasive speaker.",
     "translation": "Él es un orador persuasivo."
    }
   ],
@@ -15853,7 +15942,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a plausible reason.",
+    "text": "It's a plausible reason.",
     "translation": "Es una razón plausible."
    }
   ],
@@ -15874,8 +15963,8 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "She is adamant that she is right.",
-    "translation": "Ella es inflexible en que tiene razón."
+    "text": "She's adamant that she's right.",
+    "translation": "Ella insiste rotundamente en que tiene razón."
    }
   ],
   "tags": [],
@@ -15916,7 +16005,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a far-fetched idea.",
+    "text": "It's a far-fetched idea.",
     "translation": "Es una idea inverosímil."
    }
   ],
@@ -15937,7 +16026,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "That is a sweeping statement.",
+    "text": "That's a sweeping statement.",
     "translation": "Esa es una afirmación demasiado general."
    }
   ],
@@ -15958,7 +16047,7 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "It is a one-sided report.",
+    "text": "It's a one-sided report.",
     "translation": "Es un informe parcial."
    }
   ],
@@ -15979,7 +16068,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Some people contend that money is not important.",
+    "text": "Some people contend that money isn't important.",
     "translation": "Algunas personas sostienen que el dinero no es importante."
    }
   ],
@@ -16001,7 +16090,7 @@
   "examples": [
    {
     "text": "We must uphold the law.",
-    "translation": "Debemos defender la ley."
+    "translation": "Debemos hacer respetar la ley."
    }
   ],
   "tags": [],
@@ -16017,7 +16106,7 @@
   "id": "en-b2-0757",
   "term": "counter",
   "meaning": {
-   "es": "contrarrestar"
+   "es": "rebatir, replicar"
   },
   "pos": "verbo",
   "examples": [
@@ -16106,7 +16195,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "What is the rationale behind this decision?",
+    "text": "What's the rationale behind this decision?",
     "translation": "¿Cuál es el fundamento de esta decisión?"
    }
   ],
@@ -16164,13 +16253,13 @@
   "id": "en-b2-0764",
   "term": "trade-off",
   "meaning": {
-   "es": "compensación, equilibrio"
+   "es": "sacrificio de una cosa por otra, disyuntiva"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "There is a trade-off between price and quality.",
-    "translation": "Hay un equilibrio entre precio y calidad."
+    "text": "There's a trade-off between price and quality.",
+    "translation": "Entre precio y calidad hay que sacrificar algo."
    }
   ],
   "tags": [],
@@ -16190,7 +16279,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "Conversely, some people say that it is a bad idea.",
+    "text": "Conversely, some people say that it's a bad idea.",
     "translation": "Por el contrario, algunas personas dicen que es mala idea."
    }
   ],
@@ -16221,18 +16310,19 @@
    "def": "in spite of (formal)",
    "collocation": "notwithstanding the cost",
    "ipa": "ˌnɑtwɪθˈstændɪŋ"
-  }
+  },
+  "notes": "Muy formal; casi solo en textos legales. Basta con reconocerla."
  },
  {
   "id": "en-b2-0767",
   "term": "whilst",
   "meaning": {
-   "es": "mientras que (formal)"
+   "es": "mientras que (británico, formal)"
   },
   "pos": "conjunción",
   "examples": [
    {
-    "text": "Whilst some agree, others do not.",
+    "text": "Whilst some agree, others don't.",
     "translation": "Mientras algunos están de acuerdo, otros no."
    }
   ],
@@ -16242,7 +16332,8 @@
    "def": "while",
    "collocation": "whilst some agree",
    "ipa": "waɪlst"
-  }
+  },
+  "notes": "Es británico. En Estados Unidos se usa while; whilst suena anticuado."
  },
  {
   "id": "en-b2-0768",
@@ -16254,7 +16345,7 @@
   "examples": [
    {
     "text": "The plan failed; thus, we must try again.",
-    "translation": "El plan fracasó; por lo tanto, debemos intentar de nuevo."
+    "translation": "El plan fracasó; por lo tanto, debemos intentarlo de nuevo."
    }
   ],
   "tags": [],
@@ -16269,12 +16360,12 @@
   "id": "en-b2-0769",
   "term": "besides",
   "meaning": {
-   "es": "además, por otro lado"
+   "es": "además, aparte de eso"
   },
   "pos": "adverbio",
   "examples": [
    {
-    "text": "The hotel is old; besides, it is far from the center.",
+    "text": "The hotel is old; besides, it's far from the center.",
     "translation": "El hotel es viejo; además, está lejos del centro."
    }
   ],
@@ -16337,7 +16428,7 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "I am deeply worried about the exam.",
+    "text": "I'm deeply worried about the exam.",
     "translation": "Estoy profundamente preocupado por el examen."
    }
   ],
@@ -16400,23 +16491,25 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "He failed largely because he did not study.",
+    "text": "He failed largely because he didn't study.",
     "translation": "Él fracasó en gran parte porque no estudió."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
+   "falseFriend": true,
    "def": "mostly",
    "collocation": "largely because of",
    "ipa": "ˈlɑrdʒli"
-  }
+  },
+  "notes": "Cuidado: largely no es «largamente». Significa «en gran parte, sobre todo»."
  },
  {
   "id": "en-b2-0776",
   "term": "entirely",
   "meaning": {
-   "es": "enteramente"
+   "es": "completamente, del todo"
   },
   "pos": "adverbio",
   "examples": [
@@ -16452,7 +16545,8 @@
    "def": "to think about the good and bad sides",
    "collocation": "weigh up the pros and cons",
    "ipa": "weɪ ʌp ðə proʊz ənd kɑnz"
-  }
+  },
+  "notes": "En Estados Unidos se dice weigh the pros and cons (weigh up es británico)."
  },
  {
   "id": "en-b2-0778",
@@ -16492,7 +16586,7 @@
   "level": "B2",
   "extra": {
    "def": "to decide something after thinking about the facts",
-   "collocation": "draw a conclusion",
+   "collocation": "draw a conclusion from the data",
    "ipa": "drɔ ə kənˈkluʒən"
   }
  },
@@ -16513,7 +16607,7 @@
   "level": "B2",
   "extra": {
    "def": "to consider something when you decide",
-   "collocation": "take into account",
+   "collocation": "take the cost into account",
    "ipa": "teɪk ˈɪntu əˈkaʊnt"
   }
  },
@@ -16524,7 +16618,12 @@
    "es": "estar a favor de"
   },
   "pos": "expresión",
-  "examples": [],
+  "examples": [
+   {
+    "text": "I am in favor of the new plan.",
+    "translation": "Estoy a favor del nuevo plan."
+   }
+  ],
   "tags": [],
   "level": "B2",
   "extra": {
@@ -16542,7 +16641,7 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "I will play devil's advocate and say that the plan is bad.",
+    "text": "I'll play devil's advocate and say that the plan is bad.",
     "translation": "Haré de abogado del diablo y diré que el plan es malo."
    }
   ],
@@ -16550,7 +16649,7 @@
   "level": "B2",
   "extra": {
    "def": "to argue against something to test the idea",
-   "collocation": "play devil's advocate",
+   "collocation": "let me play devil's advocate",
    "ipa": "pleɪ ˈdɛvəlz ˈædvəkət"
   }
  },
@@ -16563,15 +16662,15 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "It is true beyond doubt.",
+    "text": "It's true beyond doubt.",
     "translation": "Es cierto sin lugar a dudas."
    }
   ],
   "tags": [],
   "level": "B2",
   "extra": {
-   "def": "certain",
-   "collocation": "proved beyond doubt",
+   "def": "in a way that is completely certain",
+   "collocation": "proven beyond doubt",
    "ipa": "bɪˈɑnd daʊt"
   }
  }

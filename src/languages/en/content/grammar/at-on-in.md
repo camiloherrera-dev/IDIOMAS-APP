@@ -14,8 +14,8 @@ Para decir **cuándo**, el inglés usa tres palabritas:
 | **on** | los días y las fechas | *on Monday*, *on March third* |
 | **in** | meses, años, partes del día | *in May*, *in the morning* |
 
-Ojo: en español usamos «a las», «el» y «en» según el caso; en inglés **no** se puede quitar la preposición:
-*I work on Monday* (no *I work Monday* en un texto formal).
+Ojo: en español decimos «el lunes», sin preposición; en inglés el día lleva **on**: *I work on Monday*
+(no *I work the Monday*). Y con las horas siempre **at**: *at ten*, no *in ten* ni *to ten*.
 
 ## Ejemplos
 

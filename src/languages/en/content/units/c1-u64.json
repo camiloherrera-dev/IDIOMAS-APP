@@ -47,7 +47,7 @@
     },
     {
      "text": "The [deepfake] looked so real that many people believed it.",
-     "tr": "El deepfake parecía tan real que mucha gente le creyó."
+     "tr": "El deepfake parecía tan real que mucha gente se lo creyó."
     }
    ],
    "choices": [
@@ -246,7 +246,7 @@
    "sentences": [
     {
      "text": "There is a lack of [accountability] in the system.",
-     "tr": "Hay una falta de responsabilidad en el sistema."
+     "tr": "Falta rendición de cuentas en el sistema."
     },
     {
      "text": "You must give your [consent] before we use your photo.",
@@ -262,7 +262,7 @@
     },
     {
      "text": "We must ensure [fairness] for all the students.",
-     "tr": "Debemos asegurar la justicia para todos los estudiantes."
+     "tr": "Debemos garantizar un trato justo para todos los estudiantes."
     }
    ],
    "choices": [
@@ -355,7 +355,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "She wrote her [thesis] on the sea.",
+     "text": "She wrote her [thesis] about the sea.",
      "tr": "Ella escribió su tesis sobre el mar."
     },
     {
@@ -364,7 +364,7 @@
     },
     {
      "text": "The school won a [grant] to build a new laboratory.",
-     "tr": "La escuela ganó una beca para construir un nuevo laboratorio."
+     "tr": "La escuela ganó una subvención para construir un nuevo laboratorio."
     },
     {
      "text": "It was an [interdisciplinary] team of doctors and engineers.",
@@ -835,7 +835,7 @@
     },
     {
      "text": "He had a [lapse] of memory during the exam.",
-     "tr": "Él tuvo un lapso de memoria durante el examen."
+     "tr": "Él tuvo una laguna mental durante el examen."
     },
     {
      "text": "We do not yet know the [magnitude] of the problem.",
@@ -843,11 +843,11 @@
     },
     {
      "text": "The result is only a [marginal] change.",
-     "tr": "El resultado es solo una cambio marginal."
+     "tr": "El resultado es solo un cambio marginal."
     },
     {
-     "text": "The soil here is [deficient] in water.",
-     "tr": "El suelo aquí es deficiente en agua."
+     "text": "His diet is [deficient] in iron.",
+     "tr": "Su dieta es deficiente en hierro."
     }
    ],
    "choices": [
@@ -948,7 +948,7 @@
     },
     {
      "text": "There is [a] [trade-off] [between] speed and cost.",
-     "tr": "Hay un equilibrio entre velocidad y costo."
+     "tr": "Hay que elegir entre velocidad y costo: si ganas en una, pierdes en la otra."
     },
     {
      "text": "The school has a [state-of-the-art] laboratory.",
@@ -956,7 +956,7 @@
     },
     {
      "text": "The system can work [at] [scale] with millions of people.",
-     "tr": "El sistema puede funcionar a gran escala con millones de usuarios."
+     "tr": "El sistema puede funcionar a gran escala con millones de personas."
     },
     {
      "text": "She does [cutting-edge] [research] on the brain.",
@@ -1059,35 +1059,35 @@
    "skill": "puntuacion-c1",
    "sentences": [
     {
-     "text": "The results, [which] were partial, are still ongoing.",
-     "tr": "Los resultados, que eran parciales, siguen en curso."
+     "text": "The study, [which] began last year, is still ongoing.",
+     "tr": "El estudio, que empezó el año pasado, sigue en curso."
     },
     {
      "text": "The model is fast; [however], its accuracy is low.",
      "tr": "El modelo es rápido; sin embargo, su precisión es baja."
     },
     {
-     "text": "We [need] three things: data, time and money.",
-     "tr": "Necesitamos tres cosas: datos, tiempo y dinero."
+     "text": "The dataset, [which] has one million photos, is still too small.",
+     "tr": "El conjunto de datos, que tiene un millón de fotos, todavía es demasiado pequeño."
     },
     {
      "text": "The test, [which] took a week, showed a lack of fairness.",
-     "tr": "La prueba, que tomó una semana, mostró una falta de justicia."
+     "tr": "La prueba, que tomó una semana, mostró una falta de equidad."
     },
     {
      "text": "The system is useful; [however], it can raise ethical concerns.",
      "tr": "El sistema es útil; sin embargo, puede plantear dudas éticas."
     },
     {
-     "text": "The study [took] two years, and the team learned a lot.",
-     "tr": "El estudio tomó dos años y el equipo aprendió mucho."
+     "text": "The first test failed; [however], the team did not give up.",
+     "tr": "La primera prueba falló; sin embargo, el equipo no se rindió."
     }
    ],
    "choices": [
     "which",
     "however",
-    "need",
-    "took"
+    "that",
+    "although"
    ]
   },
   {
@@ -1106,11 +1106,11 @@
       },
       {
        "s": "M",
-       "text": "Is it a problem of the data or of the network?"
+       "text": "Is the problem the data or the network?"
       },
       {
        "s": "F",
-       "text": "Probably the data. It is a partial and haphazard set. We should augment it and adhere to a clear specification."
+       "text": "Probably the data. It's a partial and haphazard set. We should augment it and adhere to a clear specification."
       },
       {
        "s": "M",
@@ -1120,9 +1120,9 @@
      "question": "What does the woman think is the main problem?",
      "options": [
       "The data are partial and not in order",
-      "The network is too small",
-      "The computers are old",
-      "The team has no grant"
+      "The network is too small for the data",
+      "The computers are old and too slow",
+      "The team has no grant for the work"
      ],
      "answer": 0,
      "tr": "Dos ingenieros hablan de la precisión de un modelo."
@@ -1138,9 +1138,9 @@
      "question": "What does the speaker say about companies?",
      "options": [
       "They must be answerable to the public",
-      "They should stop using machines",
+      "They should stop using machines at once",
       "They are exempt from the law",
-      "They should hide the data"
+      "They should hide the data from the public"
      ],
      "answer": 0,
      "tr": "Un profesor habla de la ética de la automatización."
@@ -1154,11 +1154,11 @@
       },
       {
        "s": "F",
-       "text": "Yes, it is a fellowship for two years, but it is contingent on a publication."
+       "text": "Yes, it's a fellowship for two years, but it's contingent on a publication."
       },
       {
        "s": "M",
-       "text": "That is good news! And is your project interdisciplinary?"
+       "text": "That's good news! And is your project interdisciplinary?"
       },
       {
        "s": "F",
@@ -1180,7 +1180,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "The system must be able to work at scale. It is a real-world application."
+       "text": "The system must be able to work at scale. It's a real-world application."
       },
       {
        "s": "M",
@@ -1188,7 +1188,7 @@
       },
       {
        "s": "F",
-       "text": "Then let us consolidate the results and write a publication."
+       "text": "Then let's consolidate the results and publish them."
       },
       {
        "s": "M",
@@ -1197,7 +1197,7 @@
      ],
      "question": "What do they want to do with the results?",
      "options": [
-      "Write a publication",
+      "Publish them",
       "Hide them",
       "Sell the system",
       "Train a new model"
@@ -1210,40 +1210,40 @@
   {
    "id": "en-c1-r-lectura-maquinas-que-aprenden",
    "unit": "en-c1-ia",
-   "title": "Lectura: Lectura: Máquinas que aprenden",
+   "title": "Lectura: Máquinas que aprenden",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: Máquinas que aprenden",
-     "text": "Machine learning is now ubiquitous. A neural network can read a photo, read a text or write a message, and it can often surpass a person at one task. To train a model, engineers need a large dataset, and the accuracy depends on the quality of the data. When the data are deficient or partial, the result can be unfair. This raises ethical concerns: who is answerable when a system makes a mistake? Who gives consent for the use of a photo? Some people fear job displacement, and others fear the misuse of a deepfake. Many experts say that rules must adhere to the idea of fairness, and that companies must accept liability. They also agree that there is a trade-off between speed and safety, and that the best systems are the ones that people can check.",
-     "tr": "El aprendizaje automático es hoy omnipresente. Una red neuronal puede leer una foto, leer un texto o escribir un mensaje, y a menudo puede superar a una persona en una sola tarea. Para entrenar un modelo, los ingenieros necesitan un gran conjunto de datos y la precisión depende de la calidad de los datos. Cuando los datos son deficientes o parciales, el resultado puede ser injusto. Esto plantea dudas éticas: ¿quién responde cuando un sistema comete un error? ¿Quién da el consentimiento para el uso de una foto? Algunas personas temen la pérdida de empleos por la tecnología y otras temen el mal uso de un deepfake. Muchos expertos dicen que las reglas deben respetar la idea de justicia y que las empresas deben aceptar la responsabilidad legal. También coinciden en que hay un equilibrio entre velocidad y seguridad, y en que los mejores sistemas son los que las personas pueden comprobar.",
+     "text": "Machine learning is now ubiquitous. A neural network can describe a photo, read a text or write a message, and it can often surpass a person at one task. To train a model, engineers need a large dataset, and the accuracy depends on the quality of the data. When the data are deficient or partial, the result can be unfair. For example, a system that learned mostly from the faces of one group may make more mistakes with the faces of another. This raises ethical concerns: who is answerable when a system makes a mistake? Who gives consent for the use of a photo? Some people fear job displacement, and others fear the misuse of a deepfake, a video that looks real but is not. Many experts say that rules must adhere to the idea of fairness, and that companies must accept liability. They also agree that there is a trade-off between speed and safety, and that the best systems are the ones that people can check. Technology is not good or bad in itself. What matters is who builds it, who controls it, and whether the public can ask questions and receive honest answers. If these conditions are met, machine learning can help doctors, teachers and engineers. If not, it may increase the gap between those who have power and those who do not.",
+     "tr": "El aprendizaje automático es hoy omnipresente. Una red neuronal puede describir una foto, leer un texto o escribir un mensaje, y a menudo puede superar a una persona en una sola tarea. Para entrenar un modelo, los ingenieros necesitan un gran conjunto de datos y la precisión depende de la calidad de los datos. Cuando los datos son deficientes o parciales, el resultado puede ser injusto. Por ejemplo, un sistema que aprendió sobre todo de las caras de un grupo puede cometer más errores con las caras de otro. Esto plantea dudas éticas: ¿quién responde cuando un sistema comete un error? ¿Quién da el consentimiento para el uso de una foto? Algunas personas temen la pérdida de empleos por la tecnología y otras temen el mal uso de un deepfake, un video que parece real pero no lo es. Muchos expertos dicen que las reglas deben respetar la idea de equidad y que las empresas deben aceptar la responsabilidad legal. También coinciden en que hay que sacrificar algo de velocidad o algo de seguridad, y en que los mejores sistemas son los que las personas pueden comprobar. La tecnología no es buena ni mala en sí misma. Lo que importa es quién la construye, quién la controla y si el público puede hacer preguntas y recibir respuestas honestas. Si se cumplen estas condiciones, el aprendizaje automático puede ayudar a médicos, maestros e ingenieros. Si no, puede aumentar la brecha entre quienes tienen poder y quienes no.",
      "question": "What does the accuracy of a model depend on?",
      "options": [
-      "The quality of the data",
-      "The size of the screen",
-      "The name of the model",
-      "The number of engineers"
+      "The quality of the data that the engineers use",
+      "The size of the screen of the computer",
+      "The name that the engineers give the model",
+      "The number of people who read the results"
      ],
      "answer": 0,
      "part": [
       1,
       3
      ],
-     "seconds": 130
+     "seconds": 195
     },
     {
      "type": "reading",
      "title": "Lectura: Máquinas que aprenden",
-     "text": "Machine learning is now ubiquitous. A neural network can read a photo, read a text or write a message, and it can often surpass a person at one task. To train a model, engineers need a large dataset, and the accuracy depends on the quality of the data. When the data are deficient or partial, the result can be unfair. This raises ethical concerns: who is answerable when a system makes a mistake? Who gives consent for the use of a photo? Some people fear job displacement, and others fear the misuse of a deepfake. Many experts say that rules must adhere to the idea of fairness, and that companies must accept liability. They also agree that there is a trade-off between speed and safety, and that the best systems are the ones that people can check.",
-     "tr": "El aprendizaje automático es hoy omnipresente. Una red neuronal puede leer una foto, leer un texto o escribir un mensaje, y a menudo puede superar a una persona en una sola tarea. Para entrenar un modelo, los ingenieros necesitan un gran conjunto de datos y la precisión depende de la calidad de los datos. Cuando los datos son deficientes o parciales, el resultado puede ser injusto. Esto plantea dudas éticas: ¿quién responde cuando un sistema comete un error? ¿Quién da el consentimiento para el uso de una foto? Algunas personas temen la pérdida de empleos por la tecnología y otras temen el mal uso de un deepfake. Muchos expertos dicen que las reglas deben respetar la idea de justicia y que las empresas deben aceptar la responsabilidad legal. También coinciden en que hay un equilibrio entre velocidad y seguridad, y en que los mejores sistemas son los que las personas pueden comprobar.",
+     "text": "Machine learning is now ubiquitous. A neural network can describe a photo, read a text or write a message, and it can often surpass a person at one task. To train a model, engineers need a large dataset, and the accuracy depends on the quality of the data. When the data are deficient or partial, the result can be unfair. For example, a system that learned mostly from the faces of one group may make more mistakes with the faces of another. This raises ethical concerns: who is answerable when a system makes a mistake? Who gives consent for the use of a photo? Some people fear job displacement, and others fear the misuse of a deepfake, a video that looks real but is not. Many experts say that rules must adhere to the idea of fairness, and that companies must accept liability. They also agree that there is a trade-off between speed and safety, and that the best systems are the ones that people can check. Technology is not good or bad in itself. What matters is who builds it, who controls it, and whether the public can ask questions and receive honest answers. If these conditions are met, machine learning can help doctors, teachers and engineers. If not, it may increase the gap between those who have power and those who do not.",
+     "tr": "El aprendizaje automático es hoy omnipresente. Una red neuronal puede describir una foto, leer un texto o escribir un mensaje, y a menudo puede superar a una persona en una sola tarea. Para entrenar un modelo, los ingenieros necesitan un gran conjunto de datos y la precisión depende de la calidad de los datos. Cuando los datos son deficientes o parciales, el resultado puede ser injusto. Por ejemplo, un sistema que aprendió sobre todo de las caras de un grupo puede cometer más errores con las caras de otro. Esto plantea dudas éticas: ¿quién responde cuando un sistema comete un error? ¿Quién da el consentimiento para el uso de una foto? Algunas personas temen la pérdida de empleos por la tecnología y otras temen el mal uso de un deepfake, un video que parece real pero no lo es. Muchos expertos dicen que las reglas deben respetar la idea de equidad y que las empresas deben aceptar la responsabilidad legal. También coinciden en que hay que sacrificar algo de velocidad o algo de seguridad, y en que los mejores sistemas son los que las personas pueden comprobar. La tecnología no es buena ni mala en sí misma. Lo que importa es quién la construye, quién la controla y si el público puede hacer preguntas y recibir respuestas honestas. Si se cumplen estas condiciones, el aprendizaje automático puede ayudar a médicos, maestros e ingenieros. Si no, puede aumentar la brecha entre quienes tienen poder y quienes no.",
      "question": "What ethical question does the text raise?",
      "options": [
       "Who is answerable when a system makes a mistake",
-      "Who is the best engineer",
-      "Which dataset is the biggest",
-      "How to build a circuit"
+      "Who is the best engineer in the world",
+      "Which dataset in the world is the biggest",
+      "How a new circuit can be built at home"
      ],
      "answer": 0,
      "part": [
@@ -1255,14 +1255,14 @@
     {
      "type": "reading",
      "title": "Lectura: Máquinas que aprenden",
-     "text": "Machine learning is now ubiquitous. A neural network can read a photo, read a text or write a message, and it can often surpass a person at one task. To train a model, engineers need a large dataset, and the accuracy depends on the quality of the data. When the data are deficient or partial, the result can be unfair. This raises ethical concerns: who is answerable when a system makes a mistake? Who gives consent for the use of a photo? Some people fear job displacement, and others fear the misuse of a deepfake. Many experts say that rules must adhere to the idea of fairness, and that companies must accept liability. They also agree that there is a trade-off between speed and safety, and that the best systems are the ones that people can check.",
-     "tr": "El aprendizaje automático es hoy omnipresente. Una red neuronal puede leer una foto, leer un texto o escribir un mensaje, y a menudo puede superar a una persona en una sola tarea. Para entrenar un modelo, los ingenieros necesitan un gran conjunto de datos y la precisión depende de la calidad de los datos. Cuando los datos son deficientes o parciales, el resultado puede ser injusto. Esto plantea dudas éticas: ¿quién responde cuando un sistema comete un error? ¿Quién da el consentimiento para el uso de una foto? Algunas personas temen la pérdida de empleos por la tecnología y otras temen el mal uso de un deepfake. Muchos expertos dicen que las reglas deben respetar la idea de justicia y que las empresas deben aceptar la responsabilidad legal. También coinciden en que hay un equilibrio entre velocidad y seguridad, y en que los mejores sistemas son los que las personas pueden comprobar.",
-     "question": "What do experts say about the best systems?",
+     "text": "Machine learning is now ubiquitous. A neural network can describe a photo, read a text or write a message, and it can often surpass a person at one task. To train a model, engineers need a large dataset, and the accuracy depends on the quality of the data. When the data are deficient or partial, the result can be unfair. For example, a system that learned mostly from the faces of one group may make more mistakes with the faces of another. This raises ethical concerns: who is answerable when a system makes a mistake? Who gives consent for the use of a photo? Some people fear job displacement, and others fear the misuse of a deepfake, a video that looks real but is not. Many experts say that rules must adhere to the idea of fairness, and that companies must accept liability. They also agree that there is a trade-off between speed and safety, and that the best systems are the ones that people can check. Technology is not good or bad in itself. What matters is who builds it, who controls it, and whether the public can ask questions and receive honest answers. If these conditions are met, machine learning can help doctors, teachers and engineers. If not, it may increase the gap between those who have power and those who do not.",
+     "tr": "El aprendizaje automático es hoy omnipresente. Una red neuronal puede describir una foto, leer un texto o escribir un mensaje, y a menudo puede superar a una persona en una sola tarea. Para entrenar un modelo, los ingenieros necesitan un gran conjunto de datos y la precisión depende de la calidad de los datos. Cuando los datos son deficientes o parciales, el resultado puede ser injusto. Por ejemplo, un sistema que aprendió sobre todo de las caras de un grupo puede cometer más errores con las caras de otro. Esto plantea dudas éticas: ¿quién responde cuando un sistema comete un error? ¿Quién da el consentimiento para el uso de una foto? Algunas personas temen la pérdida de empleos por la tecnología y otras temen el mal uso de un deepfake, un video que parece real pero no lo es. Muchos expertos dicen que las reglas deben respetar la idea de equidad y que las empresas deben aceptar la responsabilidad legal. También coinciden en que hay que sacrificar algo de velocidad o algo de seguridad, y en que los mejores sistemas son los que las personas pueden comprobar. La tecnología no es buena ni mala en sí misma. Lo que importa es quién la construye, quién la controla y si el público puede hacer preguntas y recibir respuestas honestas. Si se cumplen estas condiciones, el aprendizaje automático puede ayudar a médicos, maestros e ingenieros. Si no, puede aumentar la brecha entre quienes tienen poder y quienes no.",
+     "question": "What does the writer say matters most about technology?",
      "options": [
-      "People can check them",
-      "They are the fastest",
-      "They are the cheapest",
-      "They never make mistakes"
+      "Who builds it, who controls it and whether the public can ask questions",
+      "How fast it is compared with a person",
+      "How cheap it is for a small company",
+      "How many new jobs it can take away"
      ],
      "answer": 0,
      "part": [
@@ -1290,9 +1290,9 @@
        "consent"
       ]
      ],
-     "minWords": 40,
-     "model": "One risk of artificial intelligence is a lack of fairness. If the data are deficient or partial, a model can give an unfair result. For this reason, companies must ask for consent, accept liability and be answerable for the way that their systems work.",
-     "modelTr": "Escribe sobre un riesgo de la inteligencia artificial."
+     "minWords": 100,
+     "model": "One risk of artificial intelligence is a lack of fairness. If the data are deficient or partial, a model can give an unfair result. For this reason, companies must ask for consent, accept liability and be answerable for the way that their systems work. In my opinion, the public should also know how these systems make decisions, because they can affect a person's job, school or health. A system is only as good as the data that engineers give it. If we want machines that help everyone, we need clear rules, honest companies and people who are ready to check the results and to ask difficult questions.",
+     "modelTr": "Un riesgo de la inteligencia artificial es la falta de equidad. Si los datos son deficientes o parciales, un modelo puede dar un resultado injusto. Por eso las empresas deben pedir consentimiento, aceptar la responsabilidad legal y responder por la forma en que funcionan sus sistemas. En mi opinión, el público también debería saber cómo toman decisiones estos sistemas, porque pueden afectar el empleo, la escuela o la salud de una persona. Un sistema es tan bueno como los datos que le dan los ingenieros. Si queremos máquinas que ayuden a todos, necesitamos reglas claras, empresas honestas y personas dispuestas a comprobar los resultados y a hacer preguntas difíciles."
     }
    ]
   },

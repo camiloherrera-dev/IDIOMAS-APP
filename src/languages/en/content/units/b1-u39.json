@@ -145,11 +145,11 @@
      "tr": "La elección es en mayo."
     },
     {
-     "text": "It is a big [scandal].",
+     "text": "It's a big [scandal].",
      "tr": "Es un gran escándalo."
     },
     {
-     "text": "It is a [crime] to steal.",
+     "text": "It's a [crime] to steal.",
      "tr": "Es un delito robar."
     },
     {
@@ -161,7 +161,7 @@
      "tr": "Mira las noticias de última hora."
     },
     {
-     "text": "That is only a [rumor].",
+     "text": "That's only a [rumor].",
      "tr": "Eso es solo un rumor."
     },
     {
@@ -271,7 +271,7 @@
      "tr": "Por favor, explica el problema."
     },
     {
-     "text": "He did not [mention] my name.",
+     "text": "He didn't [mention] my name.",
      "tr": "Él no mencionó mi nombre."
     },
     {
@@ -375,10 +375,10 @@
     },
     {
      "text": "He was a [victim] of the crime.",
-     "tr": "Él fue víctima del crimen."
+     "tr": "Él fue víctima del delito."
     },
     {
-     "text": "She is the only [survivor].",
+     "text": "She's the only [survivor].",
      "tr": "Ella es la única sobreviviente."
     },
     {
@@ -394,7 +394,7 @@
      "tr": "El puente viejo se va a derrumbar."
     },
     {
-     "text": "There is an [outbreak] of flu.",
+     "text": "There's an [outbreak] of flu.",
      "tr": "Hay un brote de gripa."
     },
     {
@@ -499,11 +499,11 @@
      "tr": "Quería señalar un error."
     },
     {
-     "text": "Can you [let] [me] [know] the time?",
-     "tr": "¿Puedes avisarme la hora?"
+     "text": "Please [let] [me] [know] when you arrive.",
+     "tr": "Por favor, avísame cuando llegues."
     },
     {
-     "text": "This is a good [source] for the news.",
+     "text": "This is a good [source] of news.",
      "tr": "Esta es una buena fuente de noticias."
     },
     {
@@ -632,7 +632,7 @@
      "tr": "Él me preguntó si estaba cansado."
     },
     {
-     "text": "I wonder [whether] it is right.",
+     "text": "I wonder [if] it is right.",
      "tr": "Me pregunto si es correcto."
     },
     {
@@ -654,10 +654,10 @@
    ],
    "choices": [
     "if",
-    "whether",
     "where",
     "what",
-    "why"
+    "why",
+    "when"
    ]
   },
   {
@@ -687,7 +687,7 @@
      "tr": "Esta es una respuesta precisa."
     },
     {
-     "text": "It is a [misleading] headline.",
+     "text": "It's a [misleading] headline.",
      "tr": "Es un titular engañoso."
     },
     {
@@ -699,7 +699,7 @@
      "tr": "Necesitamos más pruebas."
     },
     {
-     "text": "That is a [fact].",
+     "text": "That's a [fact].",
      "tr": "Eso es un hecho."
     },
     {
@@ -707,7 +707,7 @@
      "tr": "En mi opinión, es bueno."
     },
     {
-     "text": "It is an [official] letter.",
+     "text": "It's an [official] letter.",
      "tr": "Es una carta oficial."
     }
    ],
@@ -802,7 +802,7 @@
      "tr": "El hombre mató una mosca con un periódico."
     },
     {
-     "text": "The police did not [shoot] anyone.",
+     "text": "The police didn't [shoot] anyone.",
      "tr": "La policía no le disparó a nadie."
     },
     {
@@ -822,12 +822,12 @@
      "tr": "Mi pareja vive en otra ciudad."
     },
     {
-     "text": "It is a serious [disease], but doctors can help.",
+     "text": "It's a serious [disease], but doctors can help.",
      "tr": "Es una enfermedad seria, pero los médicos pueden ayudar."
     },
     {
-     "text": "The [lack] of sleep made me tired.",
-     "tr": "La falta de sueño me cansó."
+     "text": "A [lack] of sleep makes me tired.",
+     "tr": "La falta de sueño me cansa."
     }
    ],
    "choices": [
@@ -929,7 +929,7 @@
      "tr": "El precio promedio de un tiquete es de veinte dólares."
     },
     {
-     "text": "What is the [current] price of bread?",
+     "text": "What's the [current] price of bread?",
      "tr": "¿Cuál es el precio actual del pan?"
     },
     {
@@ -937,8 +937,8 @@
      "tr": "Hubo mucho crecimiento en la ciudad el año pasado."
     },
     {
-     "text": "The company has a [billion] dollars.",
-     "tr": "La empresa tiene mil millones de dólares."
+     "text": "The company is worth a [billion] dollars.",
+     "tr": "La empresa vale mil millones de dólares."
     },
     {
      "text": "In my [youth], I lived in a small town.",
@@ -1095,11 +1095,11 @@
       },
       {
        "s": "F",
-       "text": "Two people were injured, but there were no victims."
+       "text": "Two people were injured, but nobody died."
       },
       {
        "s": "M",
-       "text": "That is good news."
+       "text": "That's good news."
       }
      ],
      "question": "What happened to the people?",
@@ -1124,7 +1124,7 @@
       },
       {
        "s": "M",
-       "text": "In a magazine. Its source is not reliable."
+       "text": "In a magazine. Its source isn't reliable."
       },
       {
        "s": "F",
@@ -1145,7 +1145,7 @@
   {
    "id": "en-b1-r-lectura-que-dicen-las-noticias",
    "unit": "en-b1-noticias",
-   "title": "Lectura: Lectura: ¿qué dicen las noticias?",
+   "title": "Lectura: ¿qué dicen las noticias?",
    "level": "B1",
    "kind": "reading",
    "exercises": [
@@ -1226,7 +1226,7 @@
       ]
      ],
      "minWords": 40,
-     "model": "I read the newspaper in the morning, and I listen to the radio at night. I always check the source because many headlines are misleading. I want accurate news, not rumors. If I am not sure, I ask a friend what he thinks.",
+     "model": "I read the newspaper in the morning, and I listen to the radio at night. I always check the source because many headlines are misleading. I want accurate news, not rumors. If I'm not sure, I ask a friend what he thinks.",
      "modelTr": "Leo el periódico en la mañana y escucho la radio en la noche. Siempre reviso la fuente porque muchos titulares son engañosos. Quiero noticias precisas, no rumores. Si no estoy seguro, le pregunto a un amigo qué piensa."
     }
    ]

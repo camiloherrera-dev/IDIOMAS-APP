@@ -29,17 +29,17 @@
     "question": "Elige la opción correcta",
     "prompt": "She was tired because she _____ all day.",
     "targetPrompt": true,
-    "reveal": "She was tired because she had been working all day.",
+    "reveal": "She was tired because she had worked all day.",
     "options": [
-     "had been working",
-     "has been working",
-     "had worked since",
+     "had worked",
+     "has worked",
+     "works",
      "was worked"
     ],
     "answer": 0
    },
    "guide": "pasado-perfecto",
-   "tr": "Estaba cansada porque había estado trabajando todo el día."
+   "tr": "Estaba cansada porque había trabajado todo el día."
   },
   {
    "id": "en-x-b1-gram-42d91c12",
@@ -219,7 +219,7 @@
     "answer": 0
    },
    "guide": "pasiva-modales",
-   "tr": "El trabajo tiene que estar terminado el viernes."
+   "tr": "El trabajo tiene que estar terminado para el viernes."
   },
   {
    "id": "en-x-b1-gram-a9da198e",
@@ -272,9 +272,9 @@
     "reveal": "She said she would call me the next day.",
     "options": [
      "would",
-     "will to",
-     "can to",
-     "shall to"
+     "was",
+     "did",
+     "has"
     ],
     "answer": 0
    },
@@ -533,8 +533,8 @@
     "options": [
      "could",
      "can",
-     "must to",
-     "should to"
+     "will",
+     "did"
     ],
     "answer": 0
    },
@@ -582,14 +582,14 @@
    "tr": "Mañana a esta hora estaré tumbado en una playa de Cartagena."
   },
   {
-   "id": "en-x-b1-gram-91a54781",
+   "id": "en-x-b1-gram-449e0d8b",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "I think it _____ rain tomorrow. The sky is very grey.",
+    "prompt": "I think it _____ rain tomorrow. The sky is very gray.",
     "targetPrompt": true,
-    "reveal": "I think it is likely to rain tomorrow. The sky is very grey.",
+    "reveal": "I think it is likely to rain tomorrow. The sky is very gray.",
     "options": [
      "is likely to",
      "is likely",
@@ -762,14 +762,14 @@
    "tr": "Había tanta gente en el concierto que no nos podíamos mover."
   },
   {
-   "id": "en-x-b1-gram-ae8ba079",
+   "id": "en-x-b1-gram-4ba8d68a",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "By the time we arrived, the film _____.",
+    "prompt": "By the time we arrived, the movie _____.",
     "targetPrompt": true,
-    "reveal": "By the time we arrived, the film had started.",
+    "reveal": "By the time we arrived, the movie had started.",
     "options": [
      "had started",
      "has started",
@@ -822,14 +822,14 @@
    "tr": "Me preguntó si podía ayudarlo."
   },
   {
-   "id": "en-x-b1-gram-74289554",
+   "id": "en-x-b1-gram-75eb065d",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "I wish I _____ speak French.",
+    "prompt": "If I _____ speak French, I would work in Paris.",
     "targetPrompt": true,
-    "reveal": "I wish I could speak French.",
+    "reveal": "If I could speak French, I would work in Paris.",
     "options": [
      "could",
      "can",
@@ -839,7 +839,67 @@
     "answer": 0
    },
    "guide": "segundo-condicional",
-   "tr": "Ojalá supiera hablar francés."
+   "tr": "Si supiera hablar francés, trabajaría en París."
+  },
+  {
+   "id": "en-x-b1-gram-f99b705f",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I can't talk now. I _____ her at six.",
+    "targetPrompt": true,
+    "reveal": "I can't talk now. I am meeting her at six.",
+    "options": [
+     "am meeting",
+     "meet",
+     "will meeting",
+     "am meet"
+    ],
+    "answer": 0
+   },
+   "guide": "repaso-futuros",
+   "tr": "No puedo hablar ahora. Me voy a encontrar con ella a las seis."
+  },
+  {
+   "id": "en-x-b1-gram-154b51fd",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "We _____ have a dog when I was a child.",
+    "targetPrompt": true,
+    "reveal": "We used to have a dog when I was a child.",
+    "options": [
+     "used to",
+     "would",
+     "use to",
+     "were used to"
+    ],
+    "answer": 0
+   },
+   "guide": "would-habitos",
+   "tr": "Teníamos un perro cuando yo era niño."
+  },
+  {
+   "id": "en-x-b1-gram-c4a884ac",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I love _____. I listen to it every day.",
+    "targetPrompt": true,
+    "reveal": "I love music. I listen to it every day.",
+    "options": [
+     "music",
+     "the music",
+     "a music",
+     "musics"
+    ],
+    "answer": 0
+   },
+   "guide": "articulos-the",
+   "tr": "Me encanta la música. La escucho todos los días."
   },
   {
    "id": "en-x-b1-huec-3ec88607",
@@ -880,7 +940,8 @@
     "instruction": "Escribe la palabra que falta",
     "text": "The thief ___ arrested last night.",
     "answers": [
-     "was"
+     "was",
+     "got"
     ],
     "solution": "The thief was arrested last night."
    },
@@ -944,7 +1005,8 @@
      "us",
      "him",
      "her",
-     "them"
+     "them",
+     "you"
     ],
     "solution": "My boss made me work on Saturday."
    },
@@ -967,19 +1029,19 @@
    "tr": "El agua no está suficientemente caliente para nadar."
   },
   {
-   "id": "en-x-b1-huec-c67d310d",
+   "id": "en-x-b1-huec-560440f4",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "He ___ have left already. His coat isn't here.",
+    "text": "I'm sure he has left. He ___ have left already: his coat isn't here.",
     "answers": [
      "must"
     ],
-    "solution": "He must have left already. His coat isn't here."
+    "solution": "I'm sure he has left. He must have left already: his coat isn't here."
    },
-   "guide": "deduccion",
-   "tr": "Debe de haberse ido ya. Su abrigo no está."
+   "guide": "modales-pasado",
+   "tr": "Estoy seguro de que se fue. Debe de haberse ido ya: su abrigo no está."
   },
   {
    "id": "en-x-b1-huec-125b1771",
@@ -1058,21 +1120,21 @@
    "tr": "Nos quedamos adentro por la tormenta."
   },
   {
-   "id": "en-x-b1-huec-88554ce0",
+   "id": "en-x-b1-huec-b91f8b86",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "If it hadn't rained, we ___ have gone to the beach.",
+    "text": "If she had studied, she ___ have passed the exam.",
     "answers": [
      "would",
      "could",
      "might"
     ],
-    "solution": "If it hadn't rained, we would have gone to the beach."
+    "solution": "If she had studied, she would have passed the exam."
    },
    "guide": "tercer-condicional",
-   "tr": "Si no hubiera llovido, habríamos ido a la playa."
+   "tr": "Si hubiera estudiado, habría aprobado el examen."
   },
   {
    "id": "en-x-b1-huec-a2a5d2c0",
@@ -1098,7 +1160,9 @@
     "instruction": "Escribe la palabra que falta",
     "text": "Both of my brothers ___ married.",
     "answers": [
-     "are"
+     "are",
+     "got",
+     "were"
     ],
     "solution": "Both of my brothers are married."
    },
@@ -1326,42 +1390,42 @@
    "tr": "No aguantaba más el ruido, así que me mudé."
   },
   {
-   "id": "en-x-b1-voca-65c7cc72",
+   "id": "en-x-b1-voca-15e6014d",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "We need to _____ a solution before Monday.",
+    "prompt": "Please _____ the problem and call me tomorrow.",
     "targetPrompt": true,
-    "reveal": "We need to come up with a solution before Monday.",
+    "reveal": "Please look into the problem and call me tomorrow.",
     "options": [
-     "come up with",
-     "come across",
-     "come out",
-     "come over"
+     "look into",
+     "look like",
+     "look for",
+     "look back"
     ],
     "answer": 0
    },
-   "tr": "Tenemos que encontrar una solución antes del lunes."
+   "tr": "Por favor, revisa el problema y llámame mañana."
   },
   {
-   "id": "en-x-b1-voca-6b3f70ec",
+   "id": "en-x-b1-voca-cf8c71fc",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "They _____ off the match until next week because of the rain.",
+    "prompt": "They _____ off the game because of the rain.",
     "targetPrompt": true,
-    "reveal": "They put off the match until next week because of the rain.",
+    "reveal": "They called off the game because of the rain.",
     "options": [
-     "put",
-     "took",
+     "called",
+     "put on",
      "gave",
      "turned"
     ],
     "answer": 0
    },
-   "tr": "Aplazaron el partido hasta la próxima semana por la lluvia."
+   "tr": "Cancelaron el partido por la lluvia."
   },
   {
    "id": "en-x-b1-trad-2cd1ec7d",
@@ -1371,31 +1435,31 @@
     "question": "¿Cuál es la traducción correcta?",
     "prompt": "En realidad, no me gusta mucho el fútbol.",
     "options": [
-     "Actually, I don't really like football.",
-     "Currently, I don't really like football.",
-     "In reality, I'm not liking football much.",
-     "Actually, I don't like very much football."
+     "Actually, I don't really like soccer.",
+     "Currently, I don't really like soccer.",
+     "In reality, I'm not liking soccer much.",
+     "Actually, I don't like very much soccer."
     ],
     "answer": 0
    },
-   "tr": "Actually, I don't really like football."
+   "tr": "Actually, I don't really like soccer."
   },
   {
-   "id": "en-x-b1-trad-4c79ef12",
+   "id": "en-x-b1-trad-8f363040",
    "task": "traduccion",
    "ex": {
     "type": "multiple-choice",
     "question": "¿Cuál es la traducción correcta?",
-    "prompt": "Mi hermana asiste a la universidad.",
+    "prompt": "Mi hermana asiste a todas las reuniones.",
     "options": [
-     "My sister attends the university.",
-     "My sister assists the university.",
-     "My sister assists to the university.",
-     "My sister attends to the university."
+     "My sister attends all the meetings.",
+     "My sister assists all the meetings.",
+     "My sister assists to all the meetings.",
+     "My sister attends to all the meetings."
     ],
     "answer": 0
    },
-   "tr": "My sister attends the university."
+   "tr": "My sister attends all the meetings."
   },
   {
    "id": "en-x-b1-trad-c4e7c673",
@@ -1541,14 +1605,14 @@
     "question": "¿Cuál es la traducción correcta?",
     "prompt": "Es la mejor película que he visto.",
     "options": [
-     "It's the best film I've ever seen.",
-     "It's the best film I ever saw it.",
-     "It's the better film I've seen.",
-     "Is the best film that I have seen ever."
+     "It's the best movie I've ever seen.",
+     "It's the best movie I ever saw it.",
+     "It's the better movie I've seen.",
+     "Is the best movie that I have seen ever."
     ],
     "answer": 0
    },
-   "tr": "It's the best film I've ever seen."
+   "tr": "It's the best movie I've ever seen."
   },
   {
    "id": "en-x-b1-trad-d7633da6",
@@ -1584,20 +1648,20 @@
    "tr": "Antes no me gustaban las verduras."
   },
   {
-   "id": "en-x-b1-erro-3ac5c646",
+   "id": "en-x-b1-erro-9f8f73a3",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "She asked me where did I live.",
+    "text": "He asked me why was I late.",
     "answers": [
-     "She asked me where I lived.",
-     "I lived"
+     "He asked me why I was late.",
+     "I was late"
     ],
-    "solution": "She asked me where I lived."
+    "solution": "He asked me why I was late."
    },
    "guide": "estilo-indirecto-preguntas",
-   "tr": "Me preguntó dónde vivía."
+   "tr": "Me preguntó por qué llegué tarde."
   },
   {
    "id": "en-x-b1-erro-eb565aef",
@@ -1742,7 +1806,7 @@
     ],
     "solution": "She must have been tired yesterday after the trip."
    },
-   "guide": "deduccion",
+   "guide": "modales-pasado",
    "tr": "Debía de estar cansada ayer después del viaje."
   },
   {
@@ -1882,17 +1946,17 @@
    "tr": "Cometió un error muy descuidado: dejó la puerta abierta toda la noche."
   },
   {
-   "id": "en-x-b1-form-c4891aee",
+   "id": "en-x-b1-form-f0cb34e9",
    "task": "forma",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
-    "text": "The ___ of the film was very sad.",
+    "text": "The ___ of the movie was very sad.",
     "keyword": "END",
     "answers": [
      "ending"
     ],
-    "solution": "The ending of the film was very sad."
+    "solution": "The ending of the movie was very sad."
    },
    "tr": "El final de la película fue muy triste."
   },
@@ -2157,7 +2221,7 @@
    "id": "en-x-b1-lect-93241a69",
    "title": "Aprender a los cuarenta",
    "text": "When Sandra turned forty, she decided to do something she had always wanted: learn to play the piano. Her friends thought it was a strange idea. \"Why now?\" they asked. \"Isn't it too late?\" Sandra had heard the same question many times, but she didn't let it stop her.\nShe found a teacher who gives lessons to adults, and she practiced for half an hour every evening after work. The first months were hard. Her fingers didn't do what she wanted, and she often compared herself with children who learned much faster.\nBut after a year, something changed. She played a short piece at a small concert for her teacher's students, and her family was there to listen. \"I was so nervous that I couldn't keep my hands still,\" she says, \"but when I finished, my son was crying. He told me he was proud of me.\" Sandra now believes that age is less important than patience.",
-   "tr": "Cuando Sandra cumplió cuarenta años, decidió hacer algo que siempre había querido: aprender a tocar piano. Sus amigos pensaron que era una idea extraña. «¿Por qué ahora?», le preguntaban. «¿No es muy tarde?». Sandra había oído la misma pregunta muchas veces, pero no dejó que eso la detuviera. Encontró una profesora que da clases a adultos y practicaba media hora todas las noches después del trabajo. Los primeros meses fueron frustrantes. Sus dedos no hacían lo que ella quería y a menudo se comparaba con niños que aprendían mucho más rápido. Pero después de un año algo cambió. Tocó una pieza corta en un pequeño concierto para los estudiantes de su profesora, y su familia estaba allí para escuchar. «Estaba tan nerviosa que no podía tener las manos quietas», dice, «pero cuando terminé, mi hijo estaba llorando. Me dijo que estaba orgulloso de mí». Ahora Sandra cree que la edad importa menos que la paciencia.",
+   "tr": "Cuando Sandra cumplió cuarenta años, decidió hacer algo que siempre había querido: aprender a tocar piano. Sus amigos pensaron que era una idea extraña. «¿Por qué ahora?», le preguntaban. «¿No es muy tarde?». Sandra había oído la misma pregunta muchas veces, pero no dejó que eso la detuviera. Encontró una profesora que da clases a adultos y practicaba media hora todas las noches después del trabajo. Los primeros meses fueron difíciles. Sus dedos no hacían lo que ella quería y a menudo se comparaba con niños que aprendían mucho más rápido. Pero después de un año algo cambió. Tocó una pieza corta en un pequeño concierto para los estudiantes de su profesora, y su familia estaba allí para escuchar. «Estaba tan nerviosa que no podía tener las manos quietas», dice, «pero cuando terminé, mi hijo estaba llorando. Me dijo que estaba orgulloso de mí». Ahora Sandra cree que la edad importa menos que la paciencia.",
    "words": 157,
    "questions": [
     {
@@ -2205,7 +2269,7 @@
   {
    "id": "en-x-b1-lect-abc1b687",
    "title": "La ciudad sin carros",
-   "text": "Five years ago, the center of a small European city was full of cars. Traffic was terrible, the air was dirty and the shops were losing customers to a big mall outside the town. Then the city council made a bold decision: cars were banned from the old center.\nMany people who had shops were furious at first. They were sure that nobody would come if they couldn't park outside. But the council built free car parks at the edge of the center and a bus that runs every five minutes. Wide sidewalks, trees and places to sit replaced the places to park.\nToday the streets are busy again, especially on weekends. People walk, ride bikes and sit in the new cafés. Sales in the center have gone up, and the air is cleaner. Not everyone is happy, though: some older people say it is now harder to visit their doctors, and the bus is crowded at rush hour.",
+   "text": "Five years ago, the center of a small European city was full of cars. Traffic was terrible, the air was dirty and the shops were losing customers to a big mall outside the town. Then the city council made a bold decision: cars were banned from the old center.\nMany people who had shops were furious at first. They were sure that nobody would come if they couldn't park outside. But the council built free parking lots at the edge of the center and a bus that runs every five minutes. Wide sidewalks, trees and places to sit replaced the places to park.\nToday the streets are busy again, especially on weekends. People walk, ride bikes and sit in the new cafés. Sales in the center have gone up, and the air is cleaner. Not everyone is happy, though: some older people say it is now harder to visit their doctors, and the bus is crowded at rush hour.",
    "tr": "Hace cinco años, el centro de una pequeña ciudad europea estaba lleno de carros. El tráfico era terrible, el aire estaba sucio y las tiendas perdían clientes frente a un gran centro comercial a las afueras. Entonces el concejo tomó una decisión audaz: se prohibieron los carros en el centro antiguo. Al principio, muchos dueños de tiendas estaban furiosos. Estaban seguros de que nadie vendría si no podía parquear al frente. Pero el concejo construyó parqueaderos gratis en el borde del centro y un bus que pasa cada cinco minutos. Andenes anchos, árboles y bancas reemplazaron los espacios de parqueo. Hoy las calles están llenas otra vez, sobre todo los fines de semana. La gente camina, anda en bicicleta y se sienta en los nuevos cafés. Las ventas en el centro han subido y el aire está más limpio. Sin embargo, no todos están contentos: algunas personas mayores dicen que ahora es más difícil ir al médico, y el bus va lleno en las horas pico.",
    "words": 159,
    "questions": [
@@ -2223,7 +2287,7 @@
      "question": "Why were the people who had shops angry at first?",
      "options": [
       "They thought customers would stop coming",
-      "They had to pay for the new car parks",
+      "They had to pay for the new parking lots",
       "They were not allowed to open on weekends",
       "The council closed their shops"
      ],
@@ -2254,8 +2318,8 @@
   {
    "id": "en-x-b1-lect-ce608752",
    "title": "Un error que salió bien",
-   "text": "In 1928, a scientist called Alexander Fleming went on holiday and left some dishes with bacteria in his laboratory. When he came back, he saw something strange: a green mold had grown on one of the dishes, and around it the bacteria had died.\nMany scientists would have thrown the dish away, but Fleming was curious. He studied the mold and discovered that it produced a substance that could kill bacteria. He called it penicillin. However, it was very difficult to produce in large amounts, and for more than ten years few people paid attention to it.\nDuring the Second World War, other scientists found a way to produce penicillin in large quantities, and it saved the lives of thousands of soldiers. Fleming later said that he had not invented penicillin: nature had made it, and he had only found it by accident.",
-   "tr": "En 1928, un científico llamado Alexander Fleming se fue de vacaciones y dejó unos platos con bacterias en su laboratorio. Cuando volvió, notó algo extraño: había crecido moho en uno de los platos y, alrededor de él, las bacterias habían muerto. Muchos científicos habrían botado el plato, pero Fleming tenía curiosidad. Estudió el moho y descubrió que producía una sustancia que podía matar bacterias. La llamó penicilina. Sin embargo, era muy difícil producirla en grandes cantidades y durante más de diez años poca gente le prestó atención. Durante la Segunda Guerra Mundial, otros científicos encontraron la forma de producir penicilina en grandes cantidades, y salvó la vida de miles de soldados. Fleming dijo después que él no había inventado la penicilina: la naturaleza la había hecho y él solo la había encontrado por casualidad.",
+   "text": "In 1928, a scientist called Alexander Fleming went on vacation and left some dishes with bacteria in his laboratory. When he came back, he saw something strange: a green mold had grown on one of the dishes, and around it the bacteria had died.\nMany scientists would have thrown the dish away, but Fleming was curious. He studied the mold and discovered that it produced a substance that could kill bacteria. He called it penicillin. However, it was very difficult to produce in large amounts, and for more than ten years few people paid attention to it.\nDuring the Second World War, other scientists found a way to produce penicillin in large quantities, and it saved the lives of thousands of soldiers. Fleming later said that he had not invented penicillin: nature had made it, and he had only found it by accident.",
+   "tr": "En 1928, un científico llamado Alexander Fleming se fue de vacaciones y dejó unos platos con bacterias en su laboratorio. Cuando volvió, vio algo extraño: había crecido un moho verde en uno de los platos y, alrededor de él, las bacterias habían muerto. Muchos científicos habrían botado el plato, pero Fleming tenía curiosidad. Estudió el moho y descubrió que producía una sustancia que podía matar bacterias. La llamó penicilina. Sin embargo, era muy difícil producirla en grandes cantidades y durante más de diez años poca gente le prestó atención. Durante la Segunda Guerra Mundial, otros científicos encontraron la forma de producir penicilina en grandes cantidades, y salvó la vida de miles de soldados. Fleming dijo después que él no había inventado la penicilina: la naturaleza la había hecho y él solo la había encontrado por casualidad.",
    "words": 142,
    "questions": [
     {
@@ -2272,7 +2336,7 @@
      "question": "What did Fleming do that other scientists might not have done?",
      "options": [
       "He studied the strange dish",
-      "He went on holiday",
+      "He went on vacation",
       "He threw the dish away",
       "He invented a new machine"
      ],
@@ -2352,7 +2416,7 @@
   {
    "id": "en-x-b1-lect-9287bef8",
    "title": "El voluntariado de Felipe",
-   "text": "Last summer, Felipe spent two months working as a volunteer in a small school in the mountains of Peru. He had just finished university and wanted to do something useful before looking for a job. He taught English and art to children between eight and twelve years old.\nLife there was very different from his life in Bogotá. There was electricity only a few hours a day, the internet hardly worked and he had to walk forty minutes to get to the school. At first he found it hard, but the people in the village were so friendly that he soon felt at home.\nFelipe says the experience changed the way he sees the world. \"I went there to teach, but I learned more than I taught,\" he explains. \"The children had very little, but they were happy and curious about everything.\" Now he works for a charity that supports rural schools in Colombia.",
+   "text": "Last summer, Felipe spent two months working as a volunteer in a small school in the mountains of Peru. He had just finished college and wanted to do something useful before looking for a job. He taught English and art to children between eight and twelve years old.\nLife there was very different from his life in Bogotá. There was electricity only a few hours a day, the internet hardly worked and he had to walk forty minutes to get to the school. At first he found it hard, but the people in the village were so friendly that he soon felt at home.\nFelipe says the experience changed the way he sees the world. \"I went there to teach, but I learned more than I taught,\" he explains. \"The children had very little, but they were happy and curious about everything.\" Now he works for a charity that supports rural schools in Colombia.",
    "tr": "El verano pasado, Felipe pasó dos meses trabajando como voluntario en una pequeña escuela en las montañas de Perú. Acababa de terminar la universidad y quería hacer algo útil antes de buscar trabajo. Enseñaba inglés y arte a niños de entre ocho y doce años. La vida allí era muy distinta de su vida en Bogotá. Había electricidad solo unas horas al día, el internet casi no funcionaba y tenía que caminar cuarenta minutos para llegar a la escuela. Al principio le pareció difícil, pero la gente del pueblo era tan acogedora que pronto se sintió en casa. Felipe dice que la experiencia cambió su forma de ver el mundo. «Fui a enseñar, pero aprendí más de lo que enseñé», explica. «Los niños tenían muy poco, pero eran felices y sentían curiosidad por todo». Ahora trabaja para una organización benéfica que apoya escuelas rurales en Colombia.",
    "words": 154,
    "questions": [
@@ -2392,7 +2456,7 @@
       "He works for an organization that helps rural schools",
       "He teaches in Peru",
       "He is looking for a job",
-      "He studies at university"
+      "He studies at a university"
      ],
      "answer": 0
     }

@@ -21,6 +21,6 @@ The plan is expensive; nonetheless, it is necessary. | El plan es caro; aun así
 It was a good result, albeit a small one. | Fue un buen resultado, aunque pequeño.
 Notwithstanding the costs, the plan went ahead. | A pesar de los costos, el plan siguió adelante.
 Some countries grew fast, whereas others stayed poor. | Algunos países crecieron rápido, mientras que otros siguieron siendo pobres.
-The trade deal was dangerous; nevertheless, both sides signed it. | El acuerdo comercial era peligroso; sin embargo, ambas partes lo firmaron.
+The economy grew, albeit slowly. | La economía creció, aunque lentamente.
 Even so, the project continued. | Aun así, el proyecto continuó.
 ```

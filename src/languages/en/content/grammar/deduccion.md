@@ -11,7 +11,7 @@ Para sacar una **conclusión** a partir de pruebas usamos modales:
 - **can't be** = seguro que no es / no está: *She can't be tired; she slept ten hours*.
 - **might / may / could be** = quizás: *He might be at the gym*.
 - No uses **mustn't** para deducir: lo contrario de *must be* es **can't be**.
-- Para el pasado: *must have been*, *can't have been* (ya lo verás en B2).
+- Para el pasado: *must have been*, *can't have been* (lo verás en la guía de modales en pasado).
 En español: «debe de estar», «no puede ser», «puede que esté».
 
 ## Ejemplos

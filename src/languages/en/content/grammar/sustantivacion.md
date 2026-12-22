@@ -22,5 +22,5 @@ The decision to close the factory surprised the workers. | La decisión de cerra
 A fall in prices helped many families. | Una caída de los precios ayudó a muchas familias.
 The growth of cities has created new problems. | El crecimiento de las ciudades ha creado nuevos problemas.
 The lack of jobs forced many people to leave. | La falta de empleos obligó a muchas personas a irse.
-The government explained the reasons for the change. | El gobierno explicó las razones del cambio.
+The growth in demand surprised the company. | El crecimiento de la demanda sorprendió a la empresa.
 ```

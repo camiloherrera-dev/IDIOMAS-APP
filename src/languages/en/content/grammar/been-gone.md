@@ -6,7 +6,7 @@ order: 214
 ---
 
 ## La regla
-**Have been to** = fuiste y ya volviste: *I have been to Cali* («estuve en Cali»). **Have gone to** = fue y todavía está allá: *She has gone to Cali* («se fue a Cali», sigue allá).
+**Have been to** = fuiste y ya volviste: *I have been to Cali* («he estado en Cali», «ya conozco Cali»). **Have gone to** = fue y todavía está allá: *She has gone to Cali* («se fue a Cali», sigue allá).
 Con **been** se piensa en la experiencia; con **gone**, en dónde está ahora.
 
 ## Ejemplos

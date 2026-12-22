@@ -14,7 +14,7 @@ Los **pronombres posesivos** reemplazan «mi + sustantivo»: *This is my bag* = 
 ## Ejemplos
 
 ```ejemplos
-This bag is mine. | Esta bolsa es mía.
+This bag is mine. | Este bolso es mío.
 Is this pen yours? | ¿Este lapicero es tuyo?
 That jacket is his. | Esa chaqueta es de él.
 The blue suitcase is hers. | La maleta azul es de ella.

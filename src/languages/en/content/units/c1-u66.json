@@ -297,16 +297,16 @@
      "tr": "Ella admitió haber cometido un error."
     },
     {
-     "text": "The lecturer [claimed] that the plan was cheap.",
-     "tr": "El profesor afirmó que el plan era barato."
+     "text": "He [claimed] that he was not guilty, but nobody believed him.",
+     "tr": "Afirmó que no era culpable, pero nadie le creyó."
     },
     {
      "text": "He [refused] to cite the source.",
      "tr": "Él se negó a citar la fuente."
     },
     {
-     "text": "The teacher [pointed] out that the key point was the data.",
-     "tr": "El profesor señaló que el punto clave eran los datos."
+     "text": "The teacher [pointed] out that the sample was too small.",
+     "tr": "El profesor señaló que la muestra era demasiado pequeña."
     }
    ],
    "choices": [
@@ -334,9 +334,9 @@
      "question": "Why does the speaker say \"write it down\"?",
      "options": [
       "Because the point will be on the exam",
-      "Because the handout is lost",
-      "Because the seminar is over",
-      "Because the class is cancelled"
+      "Because the handout is lost and he needs it",
+      "Because the seminar is over for today",
+      "Because the class is canceled for a week"
      ],
      "answer": 0,
      "tr": "Un profesor empieza una clase en la universidad."
@@ -364,9 +364,9 @@
      "question": "What does the man advise the woman to do?",
      "options": [
       "Read the handout first and then annotate it",
-      "Transcribe everything",
-      "Write in a different language",
-      "Ask for a tutorial"
+      "Transcribe everything in the lecture",
+      "Write every note in a different language",
+      "Ask for a tutorial after the lecture"
      ],
      "answer": 0,
      "tr": "Dos estudiantes hablan de cómo tomar apuntes."
@@ -376,11 +376,11 @@
      "turns": [
       {
        "s": "M",
-       "text": "Let me give you an example. A study of a thousand students showed that most of them could not recall a long list. Sorry, I will digress for a moment. By the way, the library is closed on Friday. To put it another way, if you use a cue, you recall more."
+       "text": "Let me give you an example. In one study, students tried to recall a long list of words, and most of them could not. Sorry, I'll digress for a moment: the library is closed on Friday. Back to the study. With a cue for each word, the same students could recall twice as many. To put it another way, a cue helps you recall more."
       },
       {
        "s": "F",
-       "text": "So bear in mind that practice helps."
+       "text": "So bear in mind that a cue helps."
       }
      ],
      "question": "What is the main point of the example?",
@@ -428,40 +428,40 @@
   {
    "id": "en-c1-r-lectura-como-aprender-en-la-universidad",
    "unit": "en-c1-clases",
-   "title": "Lectura: Lectura: Cómo aprender en la universidad",
+   "title": "Lectura: Cómo aprender en la universidad",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: Cómo aprender en la universidad",
-     "text": "Many first-year students are surprised by the university. A lecturer may talk for an hour and give a handout with only a few points. There is no teacher who checks every day whether you have done your work. To succeed, you must learn to take notes. Some students write in shorthand, others use bullet points and annotate the handout in the margin. It is useful to skim the reading before a class, so that you can follow the talk and flag the points you do not understand. In a seminar or a tutorial, you can ask questions. Bear in mind that a good note is not a copy of the talk: it is a short text that helps you recall the key points a week later.",
-     "tr": "A muchos estudiantes de primer año los sorprende la universidad. Un profesor puede hablar durante una hora y dar una hoja con solo unos pocos puntos. No hay un maestro que revise cada día si has hecho tu trabajo. Para tener éxito, debes aprender a tomar apuntes. Algunos estudiantes escriben en taquigrafía, otros usan viñetas y anotan la hoja en el margen. Es útil leer por encima la lectura antes de una clase para poder seguir la charla y marcar los puntos que no entiendes. En un seminario o una tutoría puedes hacer preguntas. Ten en cuenta que un buen apunte no es una copia de la charla: es un texto corto que te ayuda a recordar los puntos clave una semana después.",
+     "text": "Many first-year students are surprised by the university. A lecturer may talk for an hour and give a handout with only a few points. There is no teacher who checks every day whether you have done your work. To succeed, you must learn to take notes. Some students write in shorthand, others use bullet points and annotate the handout in the margin. It is useful to skim the reading before a class, so that you can follow the talk and flag the points you do not understand. In a seminar or a tutorial, you can ask questions, and a good lecturer will often welcome them. Some students try to transcribe every word, but this rarely works: they write so fast that they stop thinking. It is better to listen for signals, such as \"the key point is\" or \"as we saw last week\", because they show what matters most. Bear in mind that a good note is not a copy of the talk: it is a short text that helps you recall the key points a week later. Finally, read your notes again soon after the class. If you wait too long, you may not understand your own notes, and the effort of the lecture will be lost.",
+     "tr": "A muchos estudiantes de primer año los sorprende la universidad. Un profesor puede hablar durante una hora y dar una hoja con solo unos pocos puntos. No hay un maestro que revise cada día si has hecho tu trabajo. Para tener éxito, debes aprender a tomar apuntes. Algunos estudiantes escriben en taquigrafía, otros usan viñetas y anotan la hoja en el margen. Es útil leer por encima la lectura antes de una clase para poder seguir la charla y marcar los puntos que no entiendes. En un seminario o una tutoría puedes hacer preguntas, y un buen profesor a menudo las agradece. Algunos estudiantes intentan transcribir cada palabra, pero esto rara vez funciona: escriben tan rápido que dejan de pensar. Es mejor estar atento a las señales, como «el punto clave es» o «como vimos la semana pasada», porque muestran lo que más importa. Ten en cuenta que un buen apunte no es una copia de la charla: es un texto corto que te ayuda a recordar los puntos clave una semana después. Por último, vuelve a leer tus apuntes poco después de la clase. Si esperas demasiado, puede que no entiendas tus propios apuntes y el esfuerzo de la clase se perderá.",
      "question": "What does a lecturer usually give to students?",
      "options": [
-      "A handout with a few points",
-      "A full copy of the talk",
-      "A test every day",
-      "A list of all the answers"
+      "A handout with only a few points",
+      "A full copy of everything in the talk",
+      "A test that students must take every day",
+      "A list with all the answers to the exam"
      ],
      "answer": 0,
      "part": [
       1,
       3
      ],
-     "seconds": 120
+     "seconds": 180
     },
     {
      "type": "reading",
      "title": "Lectura: Cómo aprender en la universidad",
-     "text": "Many first-year students are surprised by the university. A lecturer may talk for an hour and give a handout with only a few points. There is no teacher who checks every day whether you have done your work. To succeed, you must learn to take notes. Some students write in shorthand, others use bullet points and annotate the handout in the margin. It is useful to skim the reading before a class, so that you can follow the talk and flag the points you do not understand. In a seminar or a tutorial, you can ask questions. Bear in mind that a good note is not a copy of the talk: it is a short text that helps you recall the key points a week later.",
-     "tr": "A muchos estudiantes de primer año los sorprende la universidad. Un profesor puede hablar durante una hora y dar una hoja con solo unos pocos puntos. No hay un maestro que revise cada día si has hecho tu trabajo. Para tener éxito, debes aprender a tomar apuntes. Algunos estudiantes escriben en taquigrafía, otros usan viñetas y anotan la hoja en el margen. Es útil leer por encima la lectura antes de una clase para poder seguir la charla y marcar los puntos que no entiendes. En un seminario o una tutoría puedes hacer preguntas. Ten en cuenta que un buen apunte no es una copia de la charla: es un texto corto que te ayuda a recordar los puntos clave una semana después.",
+     "text": "Many first-year students are surprised by the university. A lecturer may talk for an hour and give a handout with only a few points. There is no teacher who checks every day whether you have done your work. To succeed, you must learn to take notes. Some students write in shorthand, others use bullet points and annotate the handout in the margin. It is useful to skim the reading before a class, so that you can follow the talk and flag the points you do not understand. In a seminar or a tutorial, you can ask questions, and a good lecturer will often welcome them. Some students try to transcribe every word, but this rarely works: they write so fast that they stop thinking. It is better to listen for signals, such as \"the key point is\" or \"as we saw last week\", because they show what matters most. Bear in mind that a good note is not a copy of the talk: it is a short text that helps you recall the key points a week later. Finally, read your notes again soon after the class. If you wait too long, you may not understand your own notes, and the effort of the lecture will be lost.",
+     "tr": "A muchos estudiantes de primer año los sorprende la universidad. Un profesor puede hablar durante una hora y dar una hoja con solo unos pocos puntos. No hay un maestro que revise cada día si has hecho tu trabajo. Para tener éxito, debes aprender a tomar apuntes. Algunos estudiantes escriben en taquigrafía, otros usan viñetas y anotan la hoja en el margen. Es útil leer por encima la lectura antes de una clase para poder seguir la charla y marcar los puntos que no entiendes. En un seminario o una tutoría puedes hacer preguntas, y un buen profesor a menudo las agradece. Algunos estudiantes intentan transcribir cada palabra, pero esto rara vez funciona: escriben tan rápido que dejan de pensar. Es mejor estar atento a las señales, como «el punto clave es» o «como vimos la semana pasada», porque muestran lo que más importa. Ten en cuenta que un buen apunte no es una copia de la charla: es un texto corto que te ayuda a recordar los puntos clave una semana después. Por último, vuelve a leer tus apuntes poco después de la clase. Si esperas demasiado, puede que no entiendas tus propios apuntes y el esfuerzo de la clase se perderá.",
      "question": "Why is it useful to skim the reading before a class?",
      "options": [
       "To follow the talk and flag the points that are not clear",
-      "To avoid going to the class",
-      "To learn the talk by heart",
-      "To write the essay"
+      "To avoid going to the class on that day",
+      "To learn the whole talk by heart at home",
+      "To write the essay before the lecturer asks"
      ],
      "answer": 0,
      "part": [
@@ -473,14 +473,14 @@
     {
      "type": "reading",
      "title": "Lectura: Cómo aprender en la universidad",
-     "text": "Many first-year students are surprised by the university. A lecturer may talk for an hour and give a handout with only a few points. There is no teacher who checks every day whether you have done your work. To succeed, you must learn to take notes. Some students write in shorthand, others use bullet points and annotate the handout in the margin. It is useful to skim the reading before a class, so that you can follow the talk and flag the points you do not understand. In a seminar or a tutorial, you can ask questions. Bear in mind that a good note is not a copy of the talk: it is a short text that helps you recall the key points a week later.",
-     "tr": "A muchos estudiantes de primer año los sorprende la universidad. Un profesor puede hablar durante una hora y dar una hoja con solo unos pocos puntos. No hay un maestro que revise cada día si has hecho tu trabajo. Para tener éxito, debes aprender a tomar apuntes. Algunos estudiantes escriben en taquigrafía, otros usan viñetas y anotan la hoja en el margen. Es útil leer por encima la lectura antes de una clase para poder seguir la charla y marcar los puntos que no entiendes. En un seminario o una tutoría puedes hacer preguntas. Ten en cuenta que un buen apunte no es una copia de la charla: es un texto corto que te ayuda a recordar los puntos clave una semana después.",
-     "question": "What is a good note, according to the text?",
+     "text": "Many first-year students are surprised by the university. A lecturer may talk for an hour and give a handout with only a few points. There is no teacher who checks every day whether you have done your work. To succeed, you must learn to take notes. Some students write in shorthand, others use bullet points and annotate the handout in the margin. It is useful to skim the reading before a class, so that you can follow the talk and flag the points you do not understand. In a seminar or a tutorial, you can ask questions, and a good lecturer will often welcome them. Some students try to transcribe every word, but this rarely works: they write so fast that they stop thinking. It is better to listen for signals, such as \"the key point is\" or \"as we saw last week\", because they show what matters most. Bear in mind that a good note is not a copy of the talk: it is a short text that helps you recall the key points a week later. Finally, read your notes again soon after the class. If you wait too long, you may not understand your own notes, and the effort of the lecture will be lost.",
+     "tr": "A muchos estudiantes de primer año los sorprende la universidad. Un profesor puede hablar durante una hora y dar una hoja con solo unos pocos puntos. No hay un maestro que revise cada día si has hecho tu trabajo. Para tener éxito, debes aprender a tomar apuntes. Algunos estudiantes escriben en taquigrafía, otros usan viñetas y anotan la hoja en el margen. Es útil leer por encima la lectura antes de una clase para poder seguir la charla y marcar los puntos que no entiendes. En un seminario o una tutoría puedes hacer preguntas, y un buen profesor a menudo las agradece. Algunos estudiantes intentan transcribir cada palabra, pero esto rara vez funciona: escriben tan rápido que dejan de pensar. Es mejor estar atento a las señales, como «el punto clave es» o «como vimos la semana pasada», porque muestran lo que más importa. Ten en cuenta que un buen apunte no es una copia de la charla: es un texto corto que te ayuda a recordar los puntos clave una semana después. Por último, vuelve a leer tus apuntes poco después de la clase. Si esperas demasiado, puede que no entiendas tus propios apuntes y el esfuerzo de la clase se perderá.",
+     "question": "Why is it better to listen for signals than to transcribe every word?",
      "options": [
-      "A short text that helps you recall the key points",
-      "A copy of everything the lecturer said",
-      "A long essay",
-      "A list of questions"
+      "Signals show what matters most, and writing too fast stops you from thinking",
+      "Signals are always written on the handout",
+      "The lecturer repeats every word two times",
+      "Writing in shorthand is not allowed in class"
      ],
      "answer": 0,
      "part": [
@@ -513,9 +513,9 @@
        "annotating"
       ]
      ],
-     "minWords": 40,
-     "model": "A good note is short and clear. I use bullet points, and I annotate the handout in the margin. I flag the key points, and I read my notes again a week later so that I can recall what the lecturer said.",
-     "modelTr": "Escribe sobre cómo tomar buenos apuntes."
+     "minWords": 100,
+     "model": "A good note is short and clear. I use bullet points, and I annotate the handout in the margin. I flag the key points, and I read my notes again a week later so that I can recall what the lecturer said. I never try to write every word, because then I cannot listen. Instead, I listen for signals that show the main ideas, and I write only those. If I do not understand something, I mark it and ask a question after the class. In my opinion, taking good notes is a skill that takes practice, but it helps students to learn and to prepare for the exam.",
+     "modelTr": "Un buen apunte es corto y claro. Uso viñetas y anoto la hoja en el margen. Marco los puntos clave y vuelvo a leer mis apuntes una semana después para poder recordar lo que dijo el profesor. Nunca intento escribir cada palabra, porque entonces no puedo escuchar. En cambio, estoy atento a las señales que muestran las ideas principales y escribo solo esas. Si no entiendo algo, lo marco y hago una pregunta después de la clase. En mi opinión, tomar buenos apuntes es una habilidad que requiere práctica, pero ayuda a los estudiantes a aprender y a prepararse para el examen."
     }
    ]
   },

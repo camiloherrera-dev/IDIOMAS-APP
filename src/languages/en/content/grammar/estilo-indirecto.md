@@ -11,7 +11,7 @@ Para contar lo que alguien dijo, el verbo **retrocede un paso** en el tiempo:
 - *"I will call"* → *He told us that he would call*. (will → would)
 - *"I have finished"* → *She said she had finished*. (presente perfecto → pasado perfecto)
 - **say** no lleva persona: *He said that…*. **tell** sí: *He told me that…*.
-- Cambian también los pronombres y los tiempos como *today* → *that day*, *tomorrow* → *the next day*.
+- Cambian también los pronombres y las expresiones de tiempo: *today* → *that day*, *tomorrow* → *the next day*.
 **That** se puede omitir: *She said she was busy*.
 
 ## Ejemplos

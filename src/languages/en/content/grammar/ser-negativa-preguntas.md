@@ -1,6 +1,6 @@
 ---
 title: to be: negativa y preguntas
-summary: I am not, she isn't; ¿Is she…?
+summary: I am not, she isn't; Is she…?
 level: A1
 order: 112
 ---
@@ -9,8 +9,8 @@ order: 112
 **Negativa:** pon **not** después del verbo: *I am not*, *she is not*. Casi siempre se contrae:
 *she isn't*, *they aren't*, *I'm not*.
 **Pregunta:** el verbo pasa **antes** del sujeto: *You are tired* → *Are you tired?*
-**Respuestas cortas:** *Yes, I am.* / *No, she isn't.* No se repite todo: no digas *Yes, I am tired* si
-alguien solo quiere un sí o un no.
+**Respuestas cortas:** *Yes, I am.* / *No, she isn't.* En la respuesta afirmativa no se contrae:
+*Yes, I am* (no *Yes, I'm*), *Yes, she is* (no *Yes, she's*).
 
 ## Ejemplos
 

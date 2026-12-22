@@ -21,6 +21,6 @@ The center is far more expensive than the outskirts. | El centro es mucho más c
 The population is slightly higher this year. | La población es un poco mayor este año.
 There are twice as many cars as ten years ago. | Hay el doble de carros que hace diez años.
 The new bridge is almost as long as the old one. | El puente nuevo es casi tan largo como el viejo.
-Bus tickets are much cheaper than taxis. | Los tiquetes de bus son mucho más baratos que los taxis.
+Bus tickets are considerably cheaper than taxis. | Los tiquetes de bus son bastante más baratos que los taxis.
 It is by far the biggest city in the country. | Es con diferencia la ciudad más grande del país.
 ```

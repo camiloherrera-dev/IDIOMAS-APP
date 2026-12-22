@@ -92,8 +92,8 @@
     "reveal": "I have been to Mexico three times.",
     "options": [
      "have been",
-     "went",
-     "have gone",
+     "have went",
+     "has been",
      "am"
     ],
     "answer": 0
@@ -112,7 +112,7 @@
     "reveal": "She has lost her keys. She can't open the door.",
     "options": [
      "has lost",
-     "lost yesterday",
+     "has lose",
      "have lost",
      "is losing"
     ],
@@ -133,8 +133,8 @@
     "options": [
      "ever",
      "yet",
-     "already",
-     "never"
+     "since",
+     "ago"
     ],
     "answer": 0
    },
@@ -182,14 +182,14 @@
    "tr": "Paul no está. Se fue al banco."
   },
   {
-   "id": "en-x-a2-gram-857726be",
+   "id": "en-x-a2-gram-2e408e93",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "I _____ play football when I was a child.",
+    "prompt": "I _____ play soccer when I was a child.",
     "targetPrompt": true,
-    "reveal": "I used to play football when I was a child.",
+    "reveal": "I used to play soccer when I was a child.",
     "options": [
      "used to",
      "use to",
@@ -313,7 +313,7 @@
     "options": [
      "are going",
      "will going",
-     "go to",
+     "going",
      "are go"
     ],
     "answer": 0
@@ -502,14 +502,14 @@
    "tr": "Decidí comprar un teléfono nuevo."
   },
   {
-   "id": "en-x-a2-gram-5af28b1c",
+   "id": "en-x-a2-gram-26803fb7",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "She went to the shop _____ some milk.",
+    "prompt": "She went to the store _____ some milk.",
     "targetPrompt": true,
-    "reveal": "She went to the shop to buy some milk.",
+    "reveal": "She went to the store to buy some milk.",
     "options": [
      "to buy",
      "for buy",
@@ -522,14 +522,14 @@
    "tr": "Fue a la tienda a comprar leche."
   },
   {
-   "id": "en-x-a2-gram-24788e5c",
+   "id": "en-x-a2-gram-6ef7efaf",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The film was really _____. I almost went to sleep.",
+    "prompt": "The movie was really _____. I almost went to sleep.",
     "targetPrompt": true,
-    "reveal": "The film was really boring. I almost went to sleep.",
+    "reveal": "The movie was really boring. I almost went to sleep.",
     "options": [
      "boring",
      "bored",
@@ -693,7 +693,7 @@
     "options": [
      "don't",
      "not",
-     "won't",
+     "doesn't",
      "aren't"
     ],
     "answer": 0
@@ -772,7 +772,7 @@
     "reveal": "I usually go to the gym twice a week.",
     "options": [
      "twice",
-     "two times in",
+     "two time",
      "double",
      "two"
     ],
@@ -849,7 +849,8 @@
     "instruction": "Escribe la palabra que falta",
     "text": "I've ___ finished my work, so I can go out now.",
     "answers": [
-     "already"
+     "already",
+     "just"
     ],
     "solution": "I've already finished my work, so I can go out now."
    },
@@ -864,7 +865,8 @@
     "instruction": "Escribe la palabra que falta",
     "text": "Have you ___ been to Cartagena?",
     "answers": [
-     "ever"
+     "ever",
+     "already"
     ],
     "solution": "Have you ever been to Cartagena?"
    },
@@ -894,39 +896,44 @@
     "instruction": "Escribe la palabra que falta",
     "text": "It's the ___ expensive hotel in town.",
     "answers": [
-     "most"
+     "most",
+     "least"
     ],
     "solution": "It's the most expensive hotel in town."
    },
    "guide": "superlativos",
-   "tr": "Es el hotel más caro del pueblo."
+   "tr": "Es el hotel más caro de la ciudad."
   },
   {
-   "id": "en-x-a2-huec-75d5bdb4",
+   "id": "en-x-a2-huec-d1b13e7a",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "When I was young, I ___ to walk to school every day.",
+    "text": "This city ___ to be very quiet, but now it is noisy.",
     "answers": [
      "used"
     ],
-    "solution": "When I was young, I used to walk to school every day."
+    "solution": "This city used to be very quiet, but now it is noisy."
    },
    "guide": "used-to",
-   "tr": "Cuando era joven, caminaba al colegio todos los días."
+   "tr": "Esta ciudad antes era muy tranquila, pero ahora es ruidosa."
   },
   {
-   "id": "en-x-a2-huec-5d6f0d7b",
+   "id": "en-x-a2-huec-01f93e89",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "I was having a shower when you ___.",
+    "text": "I was taking a shower when you ___.",
     "answers": [
-     "called"
+     "called",
+     "arrived",
+     "came",
+     "texted",
+     "phoned"
     ],
-    "solution": "I was having a shower when you called."
+    "solution": "I was taking a shower when you called."
    },
    "guide": "pasado-continuo-vs-simple",
    "tr": "Me estaba duchando cuando llamaste."
@@ -939,7 +946,11 @@
     "instruction": "Escribe la palabra que falta",
     "text": "If you study, you ___ pass the exam.",
     "answers": [
-     "will"
+     "will",
+     "'ll",
+     "can",
+     "might",
+     "may"
     ],
     "solution": "If you study, you will pass the exam."
    },
@@ -1104,7 +1115,8 @@
     "instruction": "Escribe la palabra que falta",
     "text": "I'm sorry, I can't come. I ___ to work late tonight.",
     "answers": [
-     "have"
+     "have",
+     "need"
     ],
     "solution": "I'm sorry, I can't come. I have to work late tonight."
    },
@@ -1140,8 +1152,8 @@
     "options": [
      "make",
      "do",
-     "take",
-     "have"
+     "get",
+     "put"
     ],
     "answer": 0
    },
@@ -1164,7 +1176,7 @@
     ],
     "answer": 0
    },
-   "tr": "¿Me prestas tu esfero? Te lo devuelvo en un minuto."
+   "tr": "¿Me prestas tu lapicero? Te lo devuelvo en un minuto."
   },
   {
    "id": "en-x-a2-voca-354b9cc0",
@@ -1234,7 +1246,7 @@
     "reveal": "Please keep quiet. The children are sleeping.",
     "options": [
      "keep",
-     "stay down",
+     "do",
      "hold",
      "make"
     ],
@@ -1349,7 +1361,7 @@
     "options": [
      "size",
      "number",
-     "measure",
+     "tall",
      "long"
     ],
     "answer": 0
@@ -1374,12 +1386,12 @@
    "tr": "Yesterday I went to a very interesting talk."
   },
   {
-   "id": "en-x-a2-trad-2e5f1c2e",
+   "id": "en-x-a2-trad-10ccae23",
    "task": "traduccion",
    "ex": {
     "type": "multiple-choice",
     "question": "¿Cuál es la traducción correcta?",
-    "prompt": "Mis padres me apoyan mucho.",
+    "prompt": "Mis padres me ayudan mucho.",
     "options": [
      "My parents help me a lot.",
      "My fathers help me a lot.",
@@ -1669,7 +1681,6 @@
     ],
     "solution": "The people are very friendly here."
    },
-   "guide": "much-many",
    "tr": "La gente es muy amable aquí."
   },
   {
@@ -1701,7 +1712,6 @@
     ],
     "solution": "It depends on the price."
    },
-   "guide": "ing-o-to",
    "tr": "Depende del precio."
   },
   {
@@ -1733,7 +1743,6 @@
     ],
     "solution": "Can you tell me where the station is?"
    },
-   "guide": "pedir-ayuda",
    "tr": "¿Me puedes decir dónde está la estación?"
   },
   {
@@ -1771,16 +1780,16 @@
    "tr": "Hola, Ben: no puedo verte a las 6. Mi jefe quiere que me quede hasta tarde. ¿Te sirve a las 7:30? En el mismo lugar. Anna"
   },
   {
-   "id": "en-x-a2-avis-1ad1a553",
+   "id": "en-x-a2-avis-42bea235",
    "task": "aviso",
    "ex": {
     "type": "multiple-choice",
     "question": "What must you do?",
-    "prompt": "Beach club: please have a shower before you go in the water.",
+    "prompt": "Beach club: please take a shower before you go in the water.",
     "targetPrompt": true,
     "options": [
-     "Have a shower before you swim",
-     "Swim before you have a shower",
+     "Take a shower before you swim",
+     "Swim before you take a shower",
      "Use the shower after you swim",
      "Bring your own towel"
     ],
@@ -1825,11 +1834,11 @@
    "tr": "Los tiquetes comprados en línea no se pueden cambiar ni devolver."
   },
   {
-   "id": "en-x-a2-avis-b2b00929",
+   "id": "en-x-a2-avis-b502e7d9",
    "task": "aviso",
    "ex": {
     "type": "multiple-choice",
-    "question": "What is Sofi's problem?",
+    "question": "What does Sofi need?",
     "prompt": "Dad, the internet isn't working again. I called the company and they're coming tomorrow morning. Someone needs to be at home. Sofi",
     "targetPrompt": true,
     "options": [
@@ -1937,9 +1946,9 @@
   {
    "id": "en-x-a2-lect-02176034",
    "title": "Una casa en el campo",
-   "text": "Two years ago, Laura and her husband left their small apartment in Bogotá and moved to a house in the country. Laura used to work in an office in the city center, and every day she spent almost three hours on buses. \"I was always tired and I never had time for my children,\" she says.\nNow she works from home three days a week, and she only goes to the city on Tuesdays and Thursdays. The house is bigger and cheaper than the apartment, and the children can play in the garden. They have also got two dogs and a cat.\nBut life in the country isn't perfect. The internet is often slow, the supermarket is twenty minutes away by car, and in the rainy season the road is very bad. \"Sometimes I miss the restaurants and the movies,\" Laura says, \"but I'm happier here. I'm not going to move back.\"",
+   "text": "Two years ago, Laura and her husband left their small apartment in Bogota and moved to a house in the country. Laura used to work in an office downtown, and every day she spent almost three hours on buses. \"I was always tired and I never had time for my children,\" she says.\nNow she works from home three days a week, and she only goes to the city on Tuesdays and Thursdays. The house is bigger and cheaper than the apartment, and the children can play in the garden. They also have two dogs and a cat.\nBut life in the country isn't perfect. The internet is often slow, the supermarket is twenty minutes away by car, and in the rainy season the road is very bad. \"Sometimes I miss the restaurants and the movies,\" Laura says, \"but I'm happier here. I'm not going to move back.\"",
    "tr": "Hace dos años, Laura y su esposo dejaron su apartamento pequeño en Bogotá y se mudaron a una casa en el campo. Laura trabajaba en una oficina en el centro de la ciudad y todos los días pasaba casi tres horas en buses. «Siempre estaba cansada y nunca tenía tiempo para mis hijos», dice. Ahora trabaja desde la casa tres días a la semana y solo va a la ciudad los martes y jueves. La casa es más grande y más barata que el apartamento, y los niños pueden jugar en el jardín. También tienen dos perros y un gato. Pero la vida en el campo no es perfecta. El internet a menudo es lento, el supermercado está a veinte minutos en carro y en la temporada de lluvias la carretera está muy mala. «A veces extraño los restaurantes y los cines», dice Laura, «pero aquí soy más feliz. No voy a volver».",
-   "words": 152,
+   "words": 148,
    "questions": [
     {
      "question": "Why did Laura want to leave the city?",
@@ -1985,7 +1994,7 @@
      "question": "What are Laura's plans?",
      "options": [
       "To stay in the country",
-      "To move back to Bogotá",
+      "To move back to Bogota",
       "To buy a bigger house",
       "To find a job in the country"
      ],
@@ -1996,12 +2005,12 @@
   {
    "id": "en-x-a2-lect-9b13ba89",
    "title": "El primer trabajo de Andrés",
-   "text": "When Andrés finished school, he didn't want to go to university immediately. He wanted to earn some money first, so he got a job as a waiter in a busy restaurant near the beach. At first it was very hard. He had to carry heavy plates, remember a lot of orders and smile all the time, even when customers were angry.\nAfter a few weeks, things got better. He learned the names of the dishes, he got faster, and the cook started to teach him some recipes. The tips were good, especially on weekends, and he saved most of his money.\nAndrés worked there for a year. Now he is studying to be a cook. \"That job taught me a lot,\" he says. \"I learned to work in a team and to stay quiet and think when things go wrong. And I found that I love cooking more than serving.\"",
-   "tr": "Cuando Andrés terminó el colegio, no quería ir a la universidad de inmediato. Primero quería ganar algo de dinero, así que consiguió trabajo como mesero en un restaurante concurrido cerca de la playa. Al principio fue muy duro. Tenía que cargar platos pesados, recordar muchos pedidos y sonreír todo el tiempo, incluso cuando los clientes estaban enojados. Después de unas semanas, las cosas mejoraron. Aprendió los nombres de los platos, se volvió más rápido y el cocinero empezó a enseñarle algunas recetas. Las propinas eran buenas, sobre todo los fines de semana, y ahorró la mayor parte de su dinero. Andrés trabajó allí un año. Ahora estudia para ser cocinero. «Ese trabajo me enseñó mucho», dice. «Aprendí a trabajar en equipo y a quedarme tranquilo y pensar cuando las cosas salen mal. Y descubrí que me encanta más cocinar que servir».",
-   "words": 150,
+   "text": "When Andrés finished school, he didn't want to go to college right away. He wanted to earn some money first, so he got a job as a waiter in a busy restaurant near the beach. At first it was very hard. He had to carry heavy plates, remember a lot of orders and smile all the time, even when customers were angry.\nAfter a few weeks, things got better. He learned the names of the dishes, he got faster, and the cook started to teach him some recipes. The tips were good, especially on weekends, and he saved most of his money.\nAndrés worked there for a year. Now he is studying to be a cook. \"That job taught me a lot,\" he says. \"I learned to work on a team and to stay quiet and think when things go wrong. And I found that I love cooking more than serving.\"",
+   "tr": "Cuando Andrés terminó el colegio, no quería ir a la universidad de inmediato. Primero quería ganar algo de dinero, así que consiguió trabajo como mesero en un restaurante concurrido cerca de la playa. Al principio fue muy duro. Tenía que cargar platos pesados, recordar muchos pedidos y sonreír todo el tiempo, incluso cuando los clientes estaban enojados. Después de unas semanas, las cosas mejoraron. Aprendió los nombres de los platos, se volvió más rápido y el cocinero empezó a enseñarle algunas recetas. Las propinas eran buenas, sobre todo los fines de semana, y ahorró la mayor parte de su dinero. Andrés trabajó allí un año. Ahora estudia para ser cocinero. «Ese trabajo me enseñó mucho», dice. «Aprendí a trabajar en equipo y a quedarme callado y pensar cuando las cosas salen mal. Y descubrí que me encanta más cocinar que servir».",
+   "words": 151,
    "questions": [
     {
-     "question": "Why didn't Andrés go to university after school?",
+     "question": "Why didn't Andrés go to college after school?",
      "options": [
       "He wanted to save some money first",
       "He didn't pass his exams",
@@ -2026,7 +2035,7 @@
       "On weekends",
       "At lunch",
       "In the first weeks",
-      "On holidays only"
+      "Only on vacation"
      ],
      "answer": 0
     },
@@ -2035,7 +2044,7 @@
      "options": [
       "Studying to be a cook",
       "Working as a waiter",
-      "Studying at university to be a teacher",
+      "Studying in college to be a teacher",
       "Working in a hotel"
      ],
      "answer": 0
@@ -2055,9 +2064,9 @@
   {
    "id": "en-x-a2-lect-b21cf7bf",
    "title": "Un fin de semana desastroso",
-   "text": "Last weekend Diego and his friends went to the mountains. They were very excited because it was their first trip together. On Saturday morning they took a bus to a small village and then walked for four hours to a lake.\nWhile they were making a fire, it started to rain. They hadn't checked the weather, so nobody had a coat for the rain. To make things worse, Diego saw that he had left the food in the bus! For dinner they only had some cookies and two bananas.\nThe rain didn't stop all night and they slept in a small, wet house for tourists. On Sunday morning they decided to go back home early. \"It was a terrible weekend,\" Diego says, \"but we laughed a lot. Next time we'll check the weather and I'll keep the food in my bag.\"",
-   "tr": "El fin de semana pasado Diego y sus amigos fueron a las montañas. Estaban muy emocionados porque era su primer viaje juntos. El sábado en la mañana tomaron un bus hasta un pueblo pequeño y luego caminaron cuatro horas hasta un lago. Mientras hacían una fogata, empezó a llover. No habían revisado el clima, así que nadie tenía chaqueta para la lluvia. Para empeorar las cosas, Diego vio que había dejado la comida en el bus. Para la cena solo tenían unas galletas y dos bananos. La lluvia no paró en toda la noche y durmieron en una casita mojada para turistas. El domingo en la mañana decidieron volver a casa temprano. «Fue un fin de semana terrible», dice Diego, «pero nos reímos mucho. La próxima vez vamos a revisar el clima y voy a llevar la comida en mi maleta».",
-   "words": 141,
+   "text": "Last weekend Diego and his friends went to the mountains. They were very excited because it was their first trip together. On Saturday morning they took a bus to a small village and then walked for four hours to a lake.\nWhile they were making a fire, it started to rain. They didn't check the weather before the trip, so nobody had a coat for the rain. To make things worse, Diego saw that the food was still on the bus! For dinner they only had some cookies and two bananas.\nThe rain didn't stop all night and they slept in a small, wet house for tourists. On Sunday morning they decided to go back home early. \"It was a terrible weekend,\" Diego says, \"but we laughed a lot. Next time we'll check the weather and I'll keep the food in my bag.\"",
+   "tr": "El fin de semana pasado Diego y sus amigos fueron a las montañas. Estaban muy emocionados porque era su primer viaje juntos. El sábado en la mañana tomaron un bus hasta un pueblo pequeño y luego caminaron cuatro horas hasta un lago. Mientras hacían una fogata, empezó a llover. No revisaron el clima antes del viaje, así que nadie tenía chaqueta para la lluvia. Para empeorar las cosas, Diego vio que la comida seguía en el bus. Para la cena solo tenían unas galletas y dos bananos. La lluvia no paró en toda la noche y durmieron en una casita mojada para turistas. El domingo en la mañana decidieron volver a casa temprano. «Fue un fin de semana terrible», dice Diego, «pero nos reímos mucho. La próxima vez vamos a revisar el clima y voy a llevar la comida en mi maleta».",
+   "words": 143,
    "questions": [
     {
      "question": "How did they get to the lake?",
@@ -2114,7 +2123,7 @@
   {
    "id": "en-x-a2-lect-472b1013",
    "title": "Una compañera nueva",
-   "text": "Last month a new student joined our English class. Her name is Mei and she comes from China. On her first day she was very quiet and she sat alone at the back of the room. Our teacher asked me to help her, so I showed her the school and the library.\nAt first it was difficult to talk because her English was not very good and I don't speak any Chinese. We used an app on our phones that changes one language into another and we laughed a lot when it made mistakes. After a few weeks, her English got much better. She studies every evening and she watches films in English.\nNow Mei is one of my best friends. Last Saturday she cooked dinner for me and my family. She made a typical dish from her city with rice and chicken. My little brother ate three plates! Next month she's going to teach me how to make it.",
+   "text": "Last month a new student joined our English class. Her name is Mei and she comes from China. On her first day she was very quiet and she sat alone at the back of the room. Our teacher asked me to help her, so I showed her the school and the library.\nAt first it was difficult to talk because her English was not very good and I don't speak any Chinese. We used an app on our phones that changes one language into another and we laughed a lot when it made mistakes. After a few weeks, her English got much better. She studies every evening and she watches movies in English.\nNow Mei is one of my best friends. Last Saturday she cooked dinner for me and my family. She made a typical dish from her city with rice and chicken. My little brother ate three plates! Next month she's going to teach me how to make it.",
    "tr": "El mes pasado una estudiante nueva entró a nuestra clase de inglés. Se llama Mei y es de China. El primer día estaba muy callada y se sentó sola al fondo del salón. Nuestra profesora me pidió que la ayudara, así que le mostré el colegio y la biblioteca. Al principio era difícil hablar porque su inglés no era muy bueno y yo no hablo nada de chino. Usábamos una app en los teléfonos que pasa de un idioma a otro y nos reíamos mucho cuando se equivocaba. Después de unas semanas, su inglés mejoró mucho. Estudia todas las noches y ve películas en inglés. Ahora Mei es una de mis mejores amigas. El sábado pasado nos cocinó la cena a mí y a mi familia. Hizo un plato típico de su ciudad con arroz y pollo. ¡Mi hermano pequeño se comió tres platos! El mes que viene me va a enseñar a hacerlo.",
    "words": 160,
    "questions": [
@@ -2141,7 +2150,7 @@
     {
      "question": "Why did Mei's English get better?",
      "options": [
-      "She studies every evening and watches films",
+      "She studies every evening and watches movies",
       "She lives with an English family",
       "She has a private teacher",
       "She went to England"

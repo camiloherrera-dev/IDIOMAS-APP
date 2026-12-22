@@ -24,10 +24,10 @@
    "sentences": [
     {
      "text": "My sister is [reliable] and [honest].",
-     "tr": "Mi hermana es cumplida y honesta."
+     "tr": "Mi hermana es confiable y honesta."
     },
     {
-     "text": "He is always [cheerful] and [polite] with everyone.",
+     "text": "He's always [cheerful] and [polite] with everyone.",
      "tr": "Él siempre es alegre y educado con todos."
     },
     {
@@ -36,10 +36,10 @@
     },
     {
      "text": "It was a [thoughtful] gift.",
-     "tr": "Fue un regalo muy considerado."
+     "tr": "Fue un regalo muy atento."
     },
     {
-     "text": "That is a [sensible] idea. Please stay [calm].",
+     "text": "That's a [sensible] idea. Please stay [calm].",
      "tr": "Esa es una idea sensata. Por favor, mantén la calma."
     }
    ],
@@ -249,7 +249,7 @@
      "tr": "Puedes contar conmigo. Confío en ti."
     },
     {
-     "text": "He is only an [acquaintance], not a friend.",
+     "text": "He's only an [acquaintance], not a friend.",
      "tr": "Él es solo un conocido, no un amigo."
     }
    ],
@@ -448,7 +448,7 @@
     },
     {
      "text": "I [persuaded] my brother to come.",
-     "tr": "Persuadí a mi hermano de venir."
+     "tr": "Convencí a mi hermano de que viniera."
     },
     {
      "text": "The sign [warns] us about the dog.",
@@ -586,7 +586,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "She is tall and [slim].",
+     "text": "She's tall and [slim].",
      "tr": "Ella es alta y delgada."
     },
     {
@@ -686,22 +686,22 @@
       },
       {
        "s": "M",
-       "text": "Yes. He is honest and very reliable."
+       "text": "Yes. He's honest and very reliable."
       },
       {
        "s": "F",
-       "text": "What is he like?"
+       "text": "What's he like?"
       },
       {
        "s": "M",
-       "text": "He is calm and polite, and he is always cheerful."
+       "text": "He's calm and polite, and he is always cheerful."
       }
      ],
      "question": "What is Daniel like?",
      "options": [
       "Honest and reliable",
-      "Rude and moody",
-      "Bossy and selfish"
+      "Easygoing and thoughtful",
+      "Sensible and calm"
      ],
      "answer": 0,
      "tr": "Un hombre describe a su mejor amigo."
@@ -715,7 +715,7 @@
       },
       {
        "s": "F",
-       "text": "Not always. She is bossy, and I am stubborn."
+       "text": "Not always. She's bossy, and I'm stubborn."
       },
       {
        "s": "M",
@@ -752,7 +752,7 @@
       },
       {
        "s": "M",
-       "text": "He is bald, but he has a long beard."
+       "text": "He's bald, but he has a long beard."
       }
      ],
      "question": "Who does the man take after?",
@@ -777,7 +777,7 @@
       },
       {
        "s": "M",
-       "text": "You are lucky. My mother is very strict."
+       "text": "You're lucky. My mother is very strict."
       },
       {
        "s": "F",
@@ -798,15 +798,15 @@
   {
    "id": "en-b1-r-lectura-mi-mejor-amiga",
    "unit": "en-b1-personalidad",
-   "title": "Lectura: Lectura: mi mejor amiga",
+   "title": "Lectura: mi mejor amiga",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: mi mejor amiga",
-     "text": "I have known Camila for ten years, and she is my best friend. We are very different. She is easygoing and cheerful, but I am a little stubborn. When we argue, she is the first one to make up. She is also very thoughtful. Last year, I was sad because my grandmother was sick, and Camila came to my house with a small gift. She never gossips, and I can rely on her for everything. Many say that we look like sisters, but we do not take after the same parents. I trust her, and I hope we will always be friends.",
-     "tr": "Conozco a Camila desde hace diez años y es mi mejor amiga. Somos muy diferentes. Ella es tranquila y alegre, pero yo soy un poco terca. Cuando discutimos, ella es la primera en hacer las paces. También es muy considerada. El año pasado yo estaba triste porque mi abuela estaba enferma, y Camila llegó a mi casa con un pequeño regalo. Nunca chismea y puedo contar con ella para todo. La gente dice que parecemos hermanas, pero no salimos a los mismos padres. Confío en ella y espero que siempre seamos amigas.",
+     "text": "I have known Camila for ten years, and she is my best friend. We are very different. She is easygoing and cheerful, but I am a little stubborn. When we argue, she is the first one to make up. She is also very thoughtful. Last year, I was sad because my grandmother was sick, and Camila came to my house with a small gift. She never gossips, and I can rely on her for everything. Many people say that we look like sisters, but I take after my father, and she takes after her mother. I trust her, and I hope we will always be friends.",
+     "tr": "Conozco a Camila desde hace diez años y es mi mejor amiga. Somos muy diferentes. Ella es tranquila y alegre, pero yo soy un poco terca. Cuando discutimos, ella es la primera en hacer las paces. También es muy considerada. El año pasado yo estaba triste porque mi abuela estaba enferma, y Camila llegó a mi casa con un pequeño regalo. Nunca chismea y puedo contar con ella para todo. Mucha gente dice que parecemos hermanas, pero yo salí a mi papá y ella salió a su mamá. Confío en ella y espero que siempre seamos amigas.",
      "question": "How long has the girl known Camila?",
      "options": [
       "For ten years",
@@ -818,13 +818,13 @@
       1,
       3
      ],
-     "seconds": 100
+     "seconds": 105
     },
     {
      "type": "reading",
      "title": "Lectura: mi mejor amiga",
-     "text": "I have known Camila for ten years, and she is my best friend. We are very different. She is easygoing and cheerful, but I am a little stubborn. When we argue, she is the first one to make up. She is also very thoughtful. Last year, I was sad because my grandmother was sick, and Camila came to my house with a small gift. She never gossips, and I can rely on her for everything. Many say that we look like sisters, but we do not take after the same parents. I trust her, and I hope we will always be friends.",
-     "tr": "Conozco a Camila desde hace diez años y es mi mejor amiga. Somos muy diferentes. Ella es tranquila y alegre, pero yo soy un poco terca. Cuando discutimos, ella es la primera en hacer las paces. También es muy considerada. El año pasado yo estaba triste porque mi abuela estaba enferma, y Camila llegó a mi casa con un pequeño regalo. Nunca chismea y puedo contar con ella para todo. La gente dice que parecemos hermanas, pero no salimos a los mismos padres. Confío en ella y espero que siempre seamos amigas.",
+     "text": "I have known Camila for ten years, and she is my best friend. We are very different. She is easygoing and cheerful, but I am a little stubborn. When we argue, she is the first one to make up. She is also very thoughtful. Last year, I was sad because my grandmother was sick, and Camila came to my house with a small gift. She never gossips, and I can rely on her for everything. Many people say that we look like sisters, but I take after my father, and she takes after her mother. I trust her, and I hope we will always be friends.",
+     "tr": "Conozco a Camila desde hace diez años y es mi mejor amiga. Somos muy diferentes. Ella es tranquila y alegre, pero yo soy un poco terca. Cuando discutimos, ella es la primera en hacer las paces. También es muy considerada. El año pasado yo estaba triste porque mi abuela estaba enferma, y Camila llegó a mi casa con un pequeño regalo. Nunca chismea y puedo contar con ella para todo. Mucha gente dice que parecemos hermanas, pero yo salí a mi papá y ella salió a su mamá. Confío en ella y espero que siempre seamos amigas.",
      "question": "Who makes up first when they argue?",
      "options": [
       "Camila",
@@ -841,13 +841,13 @@
     {
      "type": "reading",
      "title": "Lectura: mi mejor amiga",
-     "text": "I have known Camila for ten years, and she is my best friend. We are very different. She is easygoing and cheerful, but I am a little stubborn. When we argue, she is the first one to make up. She is also very thoughtful. Last year, I was sad because my grandmother was sick, and Camila came to my house with a small gift. She never gossips, and I can rely on her for everything. Many say that we look like sisters, but we do not take after the same parents. I trust her, and I hope we will always be friends.",
-     "tr": "Conozco a Camila desde hace diez años y es mi mejor amiga. Somos muy diferentes. Ella es tranquila y alegre, pero yo soy un poco terca. Cuando discutimos, ella es la primera en hacer las paces. También es muy considerada. El año pasado yo estaba triste porque mi abuela estaba enferma, y Camila llegó a mi casa con un pequeño regalo. Nunca chismea y puedo contar con ella para todo. La gente dice que parecemos hermanas, pero no salimos a los mismos padres. Confío en ella y espero que siempre seamos amigas.",
+     "text": "I have known Camila for ten years, and she is my best friend. We are very different. She is easygoing and cheerful, but I am a little stubborn. When we argue, she is the first one to make up. She is also very thoughtful. Last year, I was sad because my grandmother was sick, and Camila came to my house with a small gift. She never gossips, and I can rely on her for everything. Many people say that we look like sisters, but I take after my father, and she takes after her mother. I trust her, and I hope we will always be friends.",
+     "tr": "Conozco a Camila desde hace diez años y es mi mejor amiga. Somos muy diferentes. Ella es tranquila y alegre, pero yo soy un poco terca. Cuando discutimos, ella es la primera en hacer las paces. También es muy considerada. El año pasado yo estaba triste porque mi abuela estaba enferma, y Camila llegó a mi casa con un pequeño regalo. Nunca chismea y puedo contar con ella para todo. Mucha gente dice que parecemos hermanas, pero yo salí a mi papá y ella salió a su mamá. Confío en ella y espero que siempre seamos amigas.",
      "question": "What is Camila like?",
      "options": [
       "Thoughtful and easygoing",
-      "Stubborn and bossy",
-      "Rude and moody"
+      "Stubborn and cheerful",
+      "Easygoing and stubborn"
      ],
      "answer": 0,
      "part": [
@@ -883,7 +883,7 @@
       ]
      ],
      "minWords": 40,
-     "model": "My best friend is honest and reliable. She is always cheerful, and she never lets me down. When I am sad, she makes me laugh. We argue sometimes, but we always make up. I can rely on her for everything, and I trust her.",
+     "model": "My best friend is honest and reliable. She's always cheerful, and she never lets me down. When I'm sad, she makes me laugh. We argue sometimes, but we always make up. I can rely on her for everything, and I trust her.",
      "modelTr": "Mi mejor amiga es honesta y confiable. Siempre está alegre y nunca me decepciona. Cuando estoy triste, me hace reír. A veces discutimos, pero siempre hacemos las paces. Puedo contar con ella para todo y confío en ella."
     }
    ]

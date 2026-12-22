@@ -10,7 +10,7 @@ Para **proponer** un plan:
 - **Let's** + verbo base: *Let's go to the party!* («vamos a…»). Negativa: *Let's not go.*
 - **How about** + -ing o sustantivo: *How about going to the beach?*
 - **Why don't we** + verbo base: *Why don't we stay in?*
-- **Shall we** es más formal: *Shall we start?*
+- **Shall we** es formal y poco común en Estados Unidos: *Shall we start?* Lo normal es *Should we start?* o *Let's start.*
 Respuestas: *Good idea!*, *Sounds good!*, *I'd rather not.*
 
 ## Ejemplos

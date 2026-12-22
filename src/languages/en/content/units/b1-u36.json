@@ -155,8 +155,8 @@
      "tr": "Deberíamos ahorrar energía."
     },
     {
-     "text": "Cars make [carbon] gas.",
-     "tr": "Los carros producen gas de carbono."
+     "text": "Cars put a lot of [carbon] into the air.",
+     "tr": "Los carros echan mucho carbono al aire."
     }
    ],
    "choices": [
@@ -235,12 +235,12 @@
      "tr": "Esta es una especie pequeña."
     },
     {
-     "text": "The bear is an [endangered] animal.",
-     "tr": "El oso es un animal en peligro de extinción."
+     "text": "This bear is an [endangered] animal.",
+     "tr": "Este oso es un animal en peligro de extinción."
     },
     {
-     "text": "Birds lose their [habitat].",
-     "tr": "Las aves pierden su hábitat."
+     "text": "Many birds are losing their [habitat].",
+     "tr": "Muchas aves están perdiendo su hábitat."
     },
     {
      "text": "We must protect [wildlife].",
@@ -351,7 +351,7 @@
      "tr": "Necesito cambiar el bombillo."
     },
     {
-     "text": "There is too much [packaging].",
+     "text": "There's too much [packaging].",
      "tr": "Hay demasiado empaque."
     },
     {
@@ -359,8 +359,8 @@
      "tr": "No me gustan los vasos desechables."
     },
     {
-     "text": "Put it in the [bin].",
-     "tr": "Ponlo en la caneca."
+     "text": "The recycling [bin] is full.",
+     "tr": "La caneca de reciclaje está llena."
     },
     {
      "text": "Please [switch] [off] the lights.",
@@ -443,11 +443,11 @@
      "tr": "Es probable que llueva."
     },
     {
-     "text": "I am [certain] about the answer.",
+     "text": "I'm [certain] about the answer.",
      "tr": "Estoy seguro de la respuesta."
     },
     {
-     "text": "There is no [doubt] about it.",
+     "text": "There's no [doubt] about it.",
      "tr": "No hay duda de eso."
     },
     {
@@ -455,7 +455,7 @@
      "tr": "Nadie puede predecir el clima."
     },
     {
-     "text": "That is a good [prediction].",
+     "text": "That's a good [prediction].",
      "tr": "Esa es una buena predicción."
     },
     {
@@ -467,7 +467,7 @@
      "tr": "Seguro que mañana hará frío."
     },
     {
-     "text": "It is a big [risk].",
+     "text": "It's a big [risk].",
      "tr": "Es un gran riesgo."
     }
    ],
@@ -542,8 +542,8 @@
      "tr": "Puede que llueva esta tarde."
     },
     {
-     "text": "We [might] not have enough water next year.",
-     "tr": "Puede que no tengamos suficiente agua el próximo año."
+     "text": "I think it [won't] rain tomorrow.",
+     "tr": "Creo que mañana no va a llover."
     },
     {
      "text": "Prices are [likely] to go up.",
@@ -560,8 +560,8 @@
    ],
    "choices": [
     "will",
+    "won't",
     "may",
-    "might",
     "likely",
     "unlikely"
    ]
@@ -589,7 +589,7 @@
      "tr": "Quieren unirse a una protesta."
     },
     {
-     "text": "We start a [campaign] next week.",
+     "text": "We're starting a [campaign] next week.",
      "tr": "Empezamos una campaña la próxima semana."
     },
     {
@@ -601,7 +601,7 @@
      "tr": "Quiero donar unos zapatos."
     },
     {
-     "text": "It is a big [organization].",
+     "text": "It's a big [organization].",
      "tr": "Es una organización grande."
     },
     {
@@ -609,7 +609,7 @@
      "tr": "Por favor, firma la petición."
     },
     {
-     "text": "He is an [activist] for the environment.",
+     "text": "He's an [activist] for the environment.",
      "tr": "Él es un activista del medio ambiente."
     },
     {
@@ -697,7 +697,7 @@
        "text": "And we should recycle more."
       }
      ],
-     "question": "What does the man say?",
+     "question": "What does the man think we should do?",
      "options": [
       "We should recycle more",
       "We should buy more cars",
@@ -748,11 +748,11 @@
       },
       {
        "s": "F",
-       "text": "That is great. I recycle paper and bottles."
+       "text": "That's great. I recycle paper and bottles."
       },
       {
        "s": "M",
-       "text": "There is hardly any garbage in my house."
+       "text": "There's hardly any garbage in my house."
       }
      ],
      "question": "What does the man do in the backyard?",
@@ -769,7 +769,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "I am a volunteer at an animal shelter."
+       "text": "I'm a volunteer at an animal shelter."
       },
       {
        "s": "F",
@@ -777,18 +777,18 @@
       },
       {
        "s": "M",
-       "text": "Sometimes. We usually organize a fundraiser."
+       "text": "Sometimes. We organize a fundraiser every year."
       },
       {
        "s": "F",
-       "text": "I would love to help."
+       "text": "I'd love to help."
       }
      ],
-     "question": "What does the organization do?",
+     "question": "What do the volunteers do?",
      "options": [
-      "It organizes a fundraiser",
-      "It starts a protest",
-      "It sells second-hand shoes"
+      "They organize a fundraiser",
+      "They start a protest",
+      "They sell second-hand shoes"
      ],
      "answer": 0,
      "tr": "Un voluntario habla de su trabajo."
@@ -798,15 +798,15 @@
   {
    "id": "en-b1-r-lectura-un-barrio-mas-verde",
    "unit": "en-b1-ambiente",
-   "title": "Lectura: Lectura: un barrio más verde",
+   "title": "Lectura: un barrio más verde",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: un barrio más verde",
-     "text": "Our neighborhood has a problem with garbage. Every week, people put too much plastic in the bin, and most of it goes to a landfill. Last year, some neighbors started a campaign to change this. They organized a fundraiser and bought a big bin for recycling. They also asked the council to build a bike lane, because the air pollution is bad. Now many residents recycle paper and bottles, and they use reusable bags. The campaign is likely to grow, and the mayor may support it. If everyone helps, our neighborhood will be cleaner and the environment will be safer.",
-     "tr": "Nuestro barrio tiene un problema con la basura. Cada semana la gente pone demasiado plástico en la caneca y casi todo va a un vertedero. El año pasado un grupo de vecinos empezó una campaña para cambiar esto. Organizaron un evento para recaudar fondos y compraron una caneca grande para reciclar. También le pidieron al concejo que construyera una ciclovía, porque la contaminación del aire es mala. Ahora muchos residentes reciclan papel y vidrio y usan bolsas reutilizables. Es probable que la campaña crezca y el alcalde puede apoyarla. Si todos ayudan, nuestro barrio estará más limpio y el medio ambiente será más seguro.",
+     "text": "Our neighborhood has a problem with garbage. Every week, people put too much plastic in the garbage, and most of it goes to a landfill. Last year, some neighbors started a campaign to change this. They organized a fundraiser and bought a big bin for recycling. They also asked the council to build a bike lane, because the air pollution is bad. Now many residents recycle paper and bottles, and they use reusable bags. The campaign is likely to grow, and the mayor may support it. If everyone helps, our neighborhood will be cleaner and the environment will be safer.",
+     "tr": "Nuestro barrio tiene un problema con la basura. Cada semana la gente pone demasiado plástico en la basura y casi todo va a un vertedero. El año pasado un grupo de vecinos empezó una campaña para cambiar esto. Organizaron un evento para recaudar fondos y compraron una caneca grande para reciclar. También le pidieron al concejo que construyera una ciclovía, porque la contaminación del aire es mala. Ahora muchos residentes reciclan papel y botellas y usan bolsas reutilizables. Es probable que la campaña crezca y el alcalde puede apoyarla. Si todos ayudan, nuestro barrio estará más limpio y el medio ambiente será más seguro.",
      "question": "What did the neighbors start?",
      "options": [
       "A campaign",
@@ -823,8 +823,8 @@
     {
      "type": "reading",
      "title": "Lectura: un barrio más verde",
-     "text": "Our neighborhood has a problem with garbage. Every week, people put too much plastic in the bin, and most of it goes to a landfill. Last year, some neighbors started a campaign to change this. They organized a fundraiser and bought a big bin for recycling. They also asked the council to build a bike lane, because the air pollution is bad. Now many residents recycle paper and bottles, and they use reusable bags. The campaign is likely to grow, and the mayor may support it. If everyone helps, our neighborhood will be cleaner and the environment will be safer.",
-     "tr": "Nuestro barrio tiene un problema con la basura. Cada semana la gente pone demasiado plástico en la caneca y casi todo va a un vertedero. El año pasado un grupo de vecinos empezó una campaña para cambiar esto. Organizaron un evento para recaudar fondos y compraron una caneca grande para reciclar. También le pidieron al concejo que construyera una ciclovía, porque la contaminación del aire es mala. Ahora muchos residentes reciclan papel y vidrio y usan bolsas reutilizables. Es probable que la campaña crezca y el alcalde puede apoyarla. Si todos ayudan, nuestro barrio estará más limpio y el medio ambiente será más seguro.",
+     "text": "Our neighborhood has a problem with garbage. Every week, people put too much plastic in the garbage, and most of it goes to a landfill. Last year, some neighbors started a campaign to change this. They organized a fundraiser and bought a big bin for recycling. They also asked the council to build a bike lane, because the air pollution is bad. Now many residents recycle paper and bottles, and they use reusable bags. The campaign is likely to grow, and the mayor may support it. If everyone helps, our neighborhood will be cleaner and the environment will be safer.",
+     "tr": "Nuestro barrio tiene un problema con la basura. Cada semana la gente pone demasiado plástico en la basura y casi todo va a un vertedero. El año pasado un grupo de vecinos empezó una campaña para cambiar esto. Organizaron un evento para recaudar fondos y compraron una caneca grande para reciclar. También le pidieron al concejo que construyera una ciclovía, porque la contaminación del aire es mala. Ahora muchos residentes reciclan papel y botellas y usan bolsas reutilizables. Es probable que la campaña crezca y el alcalde puede apoyarla. Si todos ayudan, nuestro barrio estará más limpio y el medio ambiente será más seguro.",
      "question": "What did they ask the council to build?",
      "options": [
       "A bike lane",
@@ -841,8 +841,8 @@
     {
      "type": "reading",
      "title": "Lectura: un barrio más verde",
-     "text": "Our neighborhood has a problem with garbage. Every week, people put too much plastic in the bin, and most of it goes to a landfill. Last year, some neighbors started a campaign to change this. They organized a fundraiser and bought a big bin for recycling. They also asked the council to build a bike lane, because the air pollution is bad. Now many residents recycle paper and bottles, and they use reusable bags. The campaign is likely to grow, and the mayor may support it. If everyone helps, our neighborhood will be cleaner and the environment will be safer.",
-     "tr": "Nuestro barrio tiene un problema con la basura. Cada semana la gente pone demasiado plástico en la caneca y casi todo va a un vertedero. El año pasado un grupo de vecinos empezó una campaña para cambiar esto. Organizaron un evento para recaudar fondos y compraron una caneca grande para reciclar. También le pidieron al concejo que construyera una ciclovía, porque la contaminación del aire es mala. Ahora muchos residentes reciclan papel y vidrio y usan bolsas reutilizables. Es probable que la campaña crezca y el alcalde puede apoyarla. Si todos ayudan, nuestro barrio estará más limpio y el medio ambiente será más seguro.",
+     "text": "Our neighborhood has a problem with garbage. Every week, people put too much plastic in the garbage, and most of it goes to a landfill. Last year, some neighbors started a campaign to change this. They organized a fundraiser and bought a big bin for recycling. They also asked the council to build a bike lane, because the air pollution is bad. Now many residents recycle paper and bottles, and they use reusable bags. The campaign is likely to grow, and the mayor may support it. If everyone helps, our neighborhood will be cleaner and the environment will be safer.",
+     "tr": "Nuestro barrio tiene un problema con la basura. Cada semana la gente pone demasiado plástico en la basura y casi todo va a un vertedero. El año pasado un grupo de vecinos empezó una campaña para cambiar esto. Organizaron un evento para recaudar fondos y compraron una caneca grande para reciclar. También le pidieron al concejo que construyera una ciclovía, porque la contaminación del aire es mala. Ahora muchos residentes reciclan papel y botellas y usan bolsas reutilizables. Es probable que la campaña crezca y el alcalde puede apoyarla. Si todos ayudan, nuestro barrio estará más limpio y el medio ambiente será más seguro.",
      "question": "What may the mayor do?",
      "options": [
       "Support the campaign",

@@ -11,6 +11,8 @@ igual para todos los sujetos: *I played, she played, they played*.
 Ortografía: si el verbo termina en **-e**, solo se añade **-d** (*move → moved*); consonante + **-y**
 cambia a **-ied** (*cry → cried*); a veces se duplica la consonante (*stop → stopped*).
 Se usa con palabras como **yesterday**, **last week**, **two days ago**.
+Pronunciación: la **-ed** casi nunca es una sílaba aparte. *watched* suena «uocht», *played* «pleid»;
+solo se pronuncia «id» después de **t** o **d**: *wanted*, *needed*.
 
 ## Ejemplos
 

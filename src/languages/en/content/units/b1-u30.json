@@ -383,7 +383,7 @@
      "tr": "Mi abuelo es anticuado."
     },
     {
-     "text": "I like to [look] [back] on my school days. I am [fond] of my old friends.",
+     "text": "I like to [look] [back] on my school days. I'm [fond] of my old friends.",
      "tr": "Me gusta recordar mis días de colegio. Les tengo cariño a mis viejos amigos."
     }
    ],
@@ -477,18 +477,18 @@
      "tr": "En aquellos días, mi mamá cocinaba todas las noches."
     },
     {
-     "text": "We [used] [to] have a small dog.",
+     "text": "We [used] to have a small dog.",
      "tr": "Teníamos un perro pequeño."
     },
     {
-     "text": "I [used] [to] be very shy.",
+     "text": "I [used] to be very shy.",
      "tr": "Yo era muy tímido."
     }
    ],
    "choices": [
     "would",
     "used",
-    "to"
+    "use"
    ]
   },
   {
@@ -765,7 +765,7 @@
       },
       {
        "s": "M",
-       "text": "I would play outside with my classmates."
+       "text": "I'd play outside with my classmates."
       },
       {
        "s": "F",
@@ -802,14 +802,14 @@
       },
       {
        "s": "F",
-       "text": "I had a pen pal, and I wrote in my diary every night."
+       "text": "I called them at home, and I wrote letters to my pen pal."
       }
      ],
-     "question": "How did the woman talk to her friend?",
+     "question": "Who did the woman write letters to?",
      "options": [
-      "She wrote letters",
-      "She called every night",
-      "She sent a message"
+      "Her pen pal",
+      "Her teacher",
+      "Her classmates"
      ],
      "answer": 0,
      "tr": "Una mujer habla de cómo era antes."
@@ -831,7 +831,7 @@
       },
       {
        "s": "M",
-       "text": "She scolded me, but she never spoiled me."
+       "text": "She scolded me, and she never spoiled me."
       }
      ],
      "question": "What did the mother do?",
@@ -848,7 +848,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "I am fond of my old school."
+       "text": "I'm fond of my old school."
       },
       {
        "s": "F",
@@ -856,7 +856,7 @@
       },
       {
        "s": "M",
-       "text": "Yes, but these days the children have a computer. We had chalk and a pencil."
+       "text": "Yes, but these days the children have computers. We had chalk and pencils."
       },
       {
        "s": "F",
@@ -865,8 +865,8 @@
      ],
      "question": "What did the children have in the old days?",
      "options": [
-      "Chalk and a pencil",
-      "A computer",
+      "Chalk and pencils",
+      "Computers",
       "A puzzle"
      ],
      "answer": 0,
@@ -877,7 +877,7 @@
   {
    "id": "en-b1-r-lectura-la-escuela-de-mi-abuelo",
    "unit": "en-b1-infancia",
-   "title": "Lectura: Lectura: la escuela de mi abuelo",
+   "title": "Lectura: la escuela de mi abuelo",
    "level": "B1",
    "kind": "reading",
    "exercises": [
@@ -961,8 +961,8 @@
       ]
      ],
      "minWords": 40,
-     "model": "When I was a child, I went to a small school near my house. My teacher was strict, but she was kind. At recess, I would play with my classmates in the garden. I was a good student, and I never got into trouble. I look back on those days with a smile.",
-     "modelTr": "Cuando era niño, iba a una escuela pequeña cerca de mi casa. Mi profesora era estricta, pero amable. En el recreo jugaba con mis compañeros en el patio. Era buen estudiante y nunca me metía en problemas. Recuerdo esos días con una sonrisa."
+     "model": "When I was a child, I went to a small school near my house. My teacher was strict, but she was kind. At recess, I'd play with my classmates on the playground. I was a good student, and I never got into trouble. I look back on those days with a smile.",
+     "modelTr": "Cuando era niño, iba a una escuela pequeña cerca de mi casa. Mi profesora era estricta, pero amable. En el recreo jugaba con mis compañeros en el patio de juegos. Era buen estudiante y nunca me metía en problemas. Recuerdo esos días con una sonrisa."
     }
    ]
   },

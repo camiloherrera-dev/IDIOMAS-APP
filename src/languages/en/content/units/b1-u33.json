@@ -27,12 +27,12 @@
      "tr": "Van a cancelar el vuelo."
     },
     {
-     "text": "There is a bus [strike] today.",
+     "text": "There's a bus [strike] today.",
      "tr": "Hay una huelga de buses hoy."
     },
     {
-     "text": "We had a car [breakdown].",
-     "tr": "Tuvimos un daño en el carro."
+     "text": "We had a [breakdown] on the road.",
+     "tr": "Nos varamos en la carretera."
     },
     {
      "text": "There was an [accident] on the road.",
@@ -78,7 +78,7 @@
     "detour",
     "seatbelt",
     "tire",
-    "brake",
+    "brakes",
     "steering",
     "wheel",
     "pickpockets",
@@ -189,7 +189,7 @@
     "detour",
     "seatbelt",
     "tire",
-    "brake",
+    "brakes",
     "steering",
     "wheel",
     "pickpockets",
@@ -265,12 +265,12 @@
      "tr": "Ponte el cinturón de seguridad."
     },
     {
-     "text": "The car has a bad [tire].",
-     "tr": "El carro tiene una llanta en mal estado."
+     "text": "The car has an old [tire].",
+     "tr": "El carro tiene una llanta vieja."
     },
     {
-     "text": "He hit the [brake].",
-     "tr": "Él frenó."
+     "text": "He hit the [brakes].",
+     "tr": "Él frenó en seco."
     },
     {
      "text": "Hold the [steering] [wheel] with two hands.",
@@ -300,7 +300,7 @@
     "detour",
     "seatbelt",
     "tire",
-    "brake",
+    "brakes",
     "steering",
     "wheel",
     "pickpockets",
@@ -356,7 +356,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "I am afraid of [pickpockets].",
+     "text": "I'm afraid of [pickpockets].",
      "tr": "Les tengo miedo a los carteristas."
     },
     {
@@ -376,8 +376,8 @@
      "tr": "Quiero denunciar un robo."
     },
     {
-     "text": "I want to [claim] on my insurance.",
-     "tr": "Quiero reclamar a mi seguro."
+     "text": "I want to [claim] the money from my insurance.",
+     "tr": "Quiero reclamarle la plata al seguro."
     },
     {
      "text": "Two men tried to [rob] the store.",
@@ -411,7 +411,7 @@
     "detour",
     "seatbelt",
     "tire",
-    "brake",
+    "brakes",
     "steering",
     "wheel",
     "pickpockets",
@@ -476,14 +476,14 @@
     },
     {
      "text": "[The] [previous] [day], it rained a lot.",
-     "tr": "El día previo, llovió mucho."
+     "tr": "El día anterior llovió mucho."
     },
     {
      "text": "[At] [that] [moment], I was sleeping.",
      "tr": "En ese momento, yo estaba durmiendo."
     },
     {
-     "text": "Wait here. [In] [the] [meantime], I will call a taxi.",
+     "text": "Wait here. [In] [the] [meantime], I'll call a taxi.",
      "tr": "Espera aquí. Mientras tanto, llamaré un taxi."
     },
     {
@@ -522,7 +522,7 @@
     "detour",
     "seatbelt",
     "tire",
-    "brake",
+    "brakes",
     "steering",
     "wheel",
     "pickpockets",
@@ -625,7 +625,7 @@
      "tr": "Me siento aliviado."
     },
     {
-     "text": "I am [disappointed] with the hotel.",
+     "text": "I'm [disappointed] with the hotel.",
      "tr": "Estoy decepcionado con el hotel."
     },
     {
@@ -672,7 +672,7 @@
     "detour",
     "seatbelt",
     "tire",
-    "brake",
+    "brakes",
     "steering",
     "wheel",
     "pickpockets",
@@ -791,15 +791,15 @@
      "turns": [
       {
        "s": "M",
-       "text": "We had a car breakdown on the highway."
+       "text": "We had a breakdown on the highway."
       },
       {
        "s": "F",
-       "text": "Had you checked the tire before the trip?"
+       "text": "Had you checked the tires before the trip?"
       },
       {
        "s": "M",
-       "text": "Yes, the day before. It was a bad tire, but luckily we had a new one."
+       "text": "Yes, the day before. One tire was bad, but luckily we had a new one."
       },
       {
        "s": "F",
@@ -849,7 +849,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "I regret that I did not book a hotel earlier."
+       "text": "I regret that I didn't book a hotel earlier."
       },
       {
        "s": "F",
@@ -857,11 +857,11 @@
       },
       {
        "s": "M",
-       "text": "There was no room available. If I had made a reservation, I would have had a bed."
+       "text": "There was no room available. Luckily, a hostel had a free bed."
       },
       {
        "s": "F",
-       "text": "Luckily, the hostel had a free bed."
+       "text": "If you had made a reservation, you would have had a room."
       }
      ],
      "question": "Why did the man have a problem?",
@@ -878,15 +878,15 @@
   {
    "id": "en-b1-r-lectura-un-viaje-que-salio-mal",
    "unit": "en-b1-imprevistos",
-   "title": "Lectura: Lectura: un viaje que salió mal",
+   "title": "Lectura: un viaje que salió mal",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: un viaje que salió mal",
-     "text": "Last summer, my sister and I made a plan for a trip to an island. We had a reservation at a hostel and bought the ferry tickets a month before. On the day of the trip, there was a bus strike, so we took a taxi to the station. By the time we arrived, the ferry had already left. We were furious. The next one was the day after, and the hostel had no free beds. Luckily, a kind woman told us about a cheap hotel. We stayed there, and the next day we arrived on the island. If we had checked the radio, we would have left a day earlier. In the end, the trip was great.",
-     "tr": "El verano pasado, mi hermana y yo planeamos un viaje a una isla. Habíamos reservado un hostal y comprado los boletos del ferri un mes antes. El día del viaje hubo una huelga de buses, así que tomamos un taxi a la estación. Para cuando llegamos, el ferri ya se había ido. Estábamos furiosas. El siguiente era al día siguiente y el hostal no tenía camas libres. Por suerte, una señora amable en el puerto nos habló de un hotel barato. Nos quedamos ahí y al otro día llegamos a la isla. Si hubiéramos mirado las noticias, habríamos salido un día antes. Al final, el viaje fue genial.",
+     "text": "Last summer, my sister and I made a plan for a trip to an island. We had a reservation at a hostel and bought the ferry tickets a month before. On the day of the trip, there was a bus strike, so we took a taxi to the station. By the time we arrived, the ferry had already left. We were furious. The next one was the day after, and the hostel had no free beds. Luckily, a kind woman told us about a cheap hotel. We stayed there, and the next day we arrived on the island. If we had listened to the radio, we would have left a day earlier. In the end, the trip was great.",
+     "tr": "El verano pasado, mi hermana y yo planeamos un viaje a una isla. Habíamos reservado un hostal y comprado los tiquetes del ferri un mes antes. El día del viaje hubo una huelga de buses, así que tomamos un taxi a la estación. Para cuando llegamos, el ferri ya se había ido. Estábamos furiosas. El siguiente era al día siguiente y el hostal no tenía camas libres. Por suerte, una señora amable nos habló de un hotel barato. Nos quedamos ahí y al otro día llegamos a la isla. Si hubiéramos escuchado la radio, habríamos salido un día antes. Al final, el viaje fue genial.",
      "question": "Why did the sisters take a taxi?",
      "options": [
       "There was a bus strike",
@@ -903,8 +903,8 @@
     {
      "type": "reading",
      "title": "Lectura: un viaje que salió mal",
-     "text": "Last summer, my sister and I made a plan for a trip to an island. We had a reservation at a hostel and bought the ferry tickets a month before. On the day of the trip, there was a bus strike, so we took a taxi to the station. By the time we arrived, the ferry had already left. We were furious. The next one was the day after, and the hostel had no free beds. Luckily, a kind woman told us about a cheap hotel. We stayed there, and the next day we arrived on the island. If we had checked the radio, we would have left a day earlier. In the end, the trip was great.",
-     "tr": "El verano pasado, mi hermana y yo planeamos un viaje a una isla. Habíamos reservado un hostal y comprado los boletos del ferri un mes antes. El día del viaje hubo una huelga de buses, así que tomamos un taxi a la estación. Para cuando llegamos, el ferri ya se había ido. Estábamos furiosas. El siguiente era al día siguiente y el hostal no tenía camas libres. Por suerte, una señora amable en el puerto nos habló de un hotel barato. Nos quedamos ahí y al otro día llegamos a la isla. Si hubiéramos mirado las noticias, habríamos salido un día antes. Al final, el viaje fue genial.",
+     "text": "Last summer, my sister and I made a plan for a trip to an island. We had a reservation at a hostel and bought the ferry tickets a month before. On the day of the trip, there was a bus strike, so we took a taxi to the station. By the time we arrived, the ferry had already left. We were furious. The next one was the day after, and the hostel had no free beds. Luckily, a kind woman told us about a cheap hotel. We stayed there, and the next day we arrived on the island. If we had listened to the radio, we would have left a day earlier. In the end, the trip was great.",
+     "tr": "El verano pasado, mi hermana y yo planeamos un viaje a una isla. Habíamos reservado un hostal y comprado los tiquetes del ferri un mes antes. El día del viaje hubo una huelga de buses, así que tomamos un taxi a la estación. Para cuando llegamos, el ferri ya se había ido. Estábamos furiosas. El siguiente era al día siguiente y el hostal no tenía camas libres. Por suerte, una señora amable nos habló de un hotel barato. Nos quedamos ahí y al otro día llegamos a la isla. Si hubiéramos escuchado la radio, habríamos salido un día antes. Al final, el viaje fue genial.",
      "question": "What had happened when they arrived?",
      "options": [
       "The ferry had already left",
@@ -921,8 +921,8 @@
     {
      "type": "reading",
      "title": "Lectura: un viaje que salió mal",
-     "text": "Last summer, my sister and I made a plan for a trip to an island. We had a reservation at a hostel and bought the ferry tickets a month before. On the day of the trip, there was a bus strike, so we took a taxi to the station. By the time we arrived, the ferry had already left. We were furious. The next one was the day after, and the hostel had no free beds. Luckily, a kind woman told us about a cheap hotel. We stayed there, and the next day we arrived on the island. If we had checked the radio, we would have left a day earlier. In the end, the trip was great.",
-     "tr": "El verano pasado, mi hermana y yo planeamos un viaje a una isla. Habíamos reservado un hostal y comprado los boletos del ferri un mes antes. El día del viaje hubo una huelga de buses, así que tomamos un taxi a la estación. Para cuando llegamos, el ferri ya se había ido. Estábamos furiosas. El siguiente era al día siguiente y el hostal no tenía camas libres. Por suerte, una señora amable en el puerto nos habló de un hotel barato. Nos quedamos ahí y al otro día llegamos a la isla. Si hubiéramos mirado las noticias, habríamos salido un día antes. Al final, el viaje fue genial.",
+     "text": "Last summer, my sister and I made a plan for a trip to an island. We had a reservation at a hostel and bought the ferry tickets a month before. On the day of the trip, there was a bus strike, so we took a taxi to the station. By the time we arrived, the ferry had already left. We were furious. The next one was the day after, and the hostel had no free beds. Luckily, a kind woman told us about a cheap hotel. We stayed there, and the next day we arrived on the island. If we had listened to the radio, we would have left a day earlier. In the end, the trip was great.",
+     "tr": "El verano pasado, mi hermana y yo planeamos un viaje a una isla. Habíamos reservado un hostal y comprado los tiquetes del ferri un mes antes. El día del viaje hubo una huelga de buses, así que tomamos un taxi a la estación. Para cuando llegamos, el ferri ya se había ido. Estábamos furiosas. El siguiente era al día siguiente y el hostal no tenía camas libres. Por suerte, una señora amable nos habló de un hotel barato. Nos quedamos ahí y al otro día llegamos a la isla. Si hubiéramos escuchado la radio, habríamos salido un día antes. Al final, el viaje fue genial.",
      "question": "What would they have done if they had listened to the radio?",
      "options": [
       "Left a day earlier",
@@ -962,7 +962,7 @@
       ]
      ],
      "minWords": 40,
-     "model": "Last year, my flight was canceled because of a strike. I had made a reservation at a hostel, and I was afraid to lose it. Luckily, the manager was kind, and I took a bus the next day. If I had known about the strike, I would have left earlier.",
+     "model": "Last year, my flight was canceled because of a strike. I had made a reservation at a hostel, and I was afraid of losing it. Luckily, the manager was kind, and I took a bus the next day. If I had known about the strike, I'd have left earlier.",
      "modelTr": "El año pasado cancelaron mi vuelo por una huelga. Había hecho una reserva en un hostal y tenía miedo de perderla. Por suerte, el gerente fue amable y tomé un bus al día siguiente. Si hubiera sabido de la huelga, habría salido más temprano."
     }
    ]

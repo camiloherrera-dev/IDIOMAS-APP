@@ -44,7 +44,7 @@
     },
     {
      "text": "This is a busy [district].",
-     "tr": "Esta es una zona muy ocupada."
+     "tr": "Esta es una zona muy movida."
     },
     {
      "text": "The [population] is large.",
@@ -146,7 +146,7 @@
      "tr": "Vamos al cine esta noche."
     },
     {
-     "text": "There is a game at the [stadium].",
+     "text": "There's a game at the [stadium].",
      "tr": "Hay un partido en el estadio."
     },
     {
@@ -251,8 +251,8 @@
      "tr": "Gira a la izquierda en la glorieta."
     },
     {
-     "text": "It is a busy [junction].",
-     "tr": "Es un cruce muy ocupado."
+     "text": "It's a busy [junction].",
+     "tr": "Es un cruce muy transitado."
     },
     {
      "text": "The [commuters] wait for the train.",
@@ -263,11 +263,11 @@
      "tr": "Revisa el horario."
     },
     {
-     "text": "The bus is full in the [rush] [hour].",
+     "text": "The bus is full during [rush] [hour].",
      "tr": "El bus va lleno en la hora pico."
     },
     {
-     "text": "There is a lot of [congestion] downtown.",
+     "text": "There's a lot of [congestion] downtown.",
      "tr": "Hay mucha congestión en el centro."
     }
    ],
@@ -464,11 +464,11 @@
    "drill": true,
    "sentences": [
     {
-     "text": "She is the woman [whose] dog is lost.",
+     "text": "She's the woman [whose] dog is lost.",
      "tr": "Ella es la mujer cuyo perro se perdió."
     },
     {
-     "text": "Who is the man with [whom] you work?",
+     "text": "Who's the man with [whom] you work?",
      "tr": "¿Quién es el hombre con quien trabajas?"
     },
     {
@@ -572,8 +572,8 @@
      "tr": "Este es el libro del que te hablé."
     },
     {
-     "text": "The phone [that] I bought is new.",
-     "tr": "El teléfono que compré es nuevo."
+     "text": "The man [who] called you is my uncle.",
+     "tr": "El hombre que te llamó es mi tío."
     },
     {
      "text": "This is the town [where] I was born.",
@@ -591,9 +591,9 @@
    "choices": [
     "who",
     "which",
-    "that",
     "where",
-    "whose"
+    "whose",
+    "what"
    ]
   },
   {
@@ -619,7 +619,7 @@
      "tr": "Doy dinero a una organización benéfica."
     },
     {
-     "text": "We organize a [fundraiser] on Saturday.",
+     "text": "We're organizing a [fundraiser] on Saturday.",
      "tr": "Organizamos un evento para recaudar fondos el sábado."
     },
     {
@@ -627,15 +627,15 @@
      "tr": "Trabajamos en un refugio de animales."
     },
     {
-     "text": "Many [homeless] men sleep here.",
-     "tr": "Muchos hombres sin hogar duermen aquí."
+     "text": "Many [homeless] people sleep here.",
+     "tr": "Muchas personas sin hogar duermen aquí."
     },
     {
      "text": "My father is a blood [donor].",
      "tr": "Mi papá es donante de sangre."
     },
     {
-     "text": "It is a big [event].",
+     "text": "It's a big [event].",
      "tr": "Es un gran evento."
     },
     {
@@ -827,11 +827,11 @@
       },
       {
        "s": "F",
-       "text": "How do you go to work?"
+       "text": "How do you get to work?"
       },
       {
        "s": "M",
-       "text": "I take the train in the rush hour. There is a train every ten minutes."
+       "text": "I take the train during rush hour. There's a train every ten minutes."
       }
      ],
      "question": "How often is there a train?",
@@ -866,7 +866,7 @@
      "question": "Where is the town hall?",
      "options": [
       "Next to the bakery",
-      "Next to the cinema",
+      "Next to the movies",
       "Behind the stadium"
      ],
      "answer": 0,
@@ -877,11 +877,11 @@
      "turns": [
       {
        "s": "F",
-       "text": "Who is your new neighbor?"
+       "text": "Who's your new neighbor?"
       },
       {
        "s": "M",
-       "text": "She is a tenant, the woman whose dog is always in the backyard."
+       "text": "She's a tenant, the woman whose dog is always in the backyard."
       },
       {
        "s": "F",
@@ -906,11 +906,11 @@
      "turns": [
       {
        "s": "F",
-       "text": "We organize a fundraiser on Saturday."
+       "text": "We're organizing a fundraiser on Saturday."
       },
       {
        "s": "M",
-       "text": "Where is it?"
+       "text": "Where's it?"
       },
       {
        "s": "F",
@@ -918,7 +918,7 @@
       },
       {
        "s": "M",
-       "text": "Great. I will attend."
+       "text": "Great. I'll attend."
       }
      ],
      "question": "Who gets the money?",
@@ -935,14 +935,14 @@
   {
    "id": "en-b1-r-lectura-mi-barrio",
    "unit": "en-b1-comunidad",
-   "title": "Lectura: Lectura: mi barrio",
+   "title": "Lectura: mi barrio",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: mi barrio",
-     "text": "I live in a suburb that is quiet and friendly. It is a community where everybody knows their neighbors. There is a bakery, a small supermarket, and a square with a fountain. The people who live here often meet at the town hall for events. Last Saturday, there was a fundraiser for the animal shelter, and more than two hundred residents attended. My neighbor, whose dog is very friendly, organized it. The only problem is the traffic congestion in the rush hour, because there is only one road to the city. The mayor says that the council will build a bike lane soon.",
+     "text": "I live in a suburb that is quiet and friendly. It is a community where everybody knows their neighbors. There is a bakery, a small supermarket, and a square with a fountain. The people who live here often meet at the town hall for events. Last Saturday, there was a fundraiser for the animal shelter, and more than two hundred residents attended. My neighbor, whose dog is very friendly, organized it. The only problem is the traffic congestion during rush hour, because there is only one road to the city. The mayor says that the council will build a bike lane soon.",
      "tr": "Vivo en un barrio periférico que es tranquilo y amable. Es una comunidad donde todos conocen a sus vecinos. Hay una panadería, un supermercado pequeño y una plaza con una fuente. La gente que vive aquí se reúne a menudo en la alcaldía para eventos. El sábado pasado hubo un evento para recaudar fondos para el refugio de animales y asistieron más de doscientos residentes. Mi vecina, cuyo perro es muy amigable, lo organizó. El único problema es la congestión en la hora pico, porque solo hay una carretera hacia la ciudad. El alcalde dice que el concejo construirá pronto una ciclovía.",
      "question": "What was the fundraiser for?",
      "options": [
@@ -960,7 +960,7 @@
     {
      "type": "reading",
      "title": "Lectura: mi barrio",
-     "text": "I live in a suburb that is quiet and friendly. It is a community where everybody knows their neighbors. There is a bakery, a small supermarket, and a square with a fountain. The people who live here often meet at the town hall for events. Last Saturday, there was a fundraiser for the animal shelter, and more than two hundred residents attended. My neighbor, whose dog is very friendly, organized it. The only problem is the traffic congestion in the rush hour, because there is only one road to the city. The mayor says that the council will build a bike lane soon.",
+     "text": "I live in a suburb that is quiet and friendly. It is a community where everybody knows their neighbors. There is a bakery, a small supermarket, and a square with a fountain. The people who live here often meet at the town hall for events. Last Saturday, there was a fundraiser for the animal shelter, and more than two hundred residents attended. My neighbor, whose dog is very friendly, organized it. The only problem is the traffic congestion during rush hour, because there is only one road to the city. The mayor says that the council will build a bike lane soon.",
      "tr": "Vivo en un barrio periférico que es tranquilo y amable. Es una comunidad donde todos conocen a sus vecinos. Hay una panadería, un supermercado pequeño y una plaza con una fuente. La gente que vive aquí se reúne a menudo en la alcaldía para eventos. El sábado pasado hubo un evento para recaudar fondos para el refugio de animales y asistieron más de doscientos residentes. Mi vecina, cuyo perro es muy amigable, lo organizó. El único problema es la congestión en la hora pico, porque solo hay una carretera hacia la ciudad. El alcalde dice que el concejo construirá pronto una ciclovía.",
      "question": "Who organized the fundraiser?",
      "options": [
@@ -978,11 +978,11 @@
     {
      "type": "reading",
      "title": "Lectura: mi barrio",
-     "text": "I live in a suburb that is quiet and friendly. It is a community where everybody knows their neighbors. There is a bakery, a small supermarket, and a square with a fountain. The people who live here often meet at the town hall for events. Last Saturday, there was a fundraiser for the animal shelter, and more than two hundred residents attended. My neighbor, whose dog is very friendly, organized it. The only problem is the traffic congestion in the rush hour, because there is only one road to the city. The mayor says that the council will build a bike lane soon.",
+     "text": "I live in a suburb that is quiet and friendly. It is a community where everybody knows their neighbors. There is a bakery, a small supermarket, and a square with a fountain. The people who live here often meet at the town hall for events. Last Saturday, there was a fundraiser for the animal shelter, and more than two hundred residents attended. My neighbor, whose dog is very friendly, organized it. The only problem is the traffic congestion during rush hour, because there is only one road to the city. The mayor says that the council will build a bike lane soon.",
      "tr": "Vivo en un barrio periférico que es tranquilo y amable. Es una comunidad donde todos conocen a sus vecinos. Hay una panadería, un supermercado pequeño y una plaza con una fuente. La gente que vive aquí se reúne a menudo en la alcaldía para eventos. El sábado pasado hubo un evento para recaudar fondos para el refugio de animales y asistieron más de doscientos residentes. Mi vecina, cuyo perro es muy amigable, lo organizó. El único problema es la congestión en la hora pico, porque solo hay una carretera hacia la ciudad. El alcalde dice que el concejo construirá pronto una ciclovía.",
      "question": "What is the problem in the neighborhood?",
      "options": [
-      "Traffic congestion in the rush hour",
+      "Traffic congestion during rush hour",
       "Too much garbage",
       "No supermarket"
      ],
@@ -1018,7 +1018,7 @@
       ]
      ],
      "minWords": 40,
-     "model": "I live in a small neighborhood. It is a friendly community, and my neighbors are kind. There is a bakery near my house, and I buy bread there every morning. In the evening, the children play in the square. I like my neighborhood because it is safe and quiet.",
+     "model": "I live in a small neighborhood. It's a friendly community, and my neighbors are kind. There's a bakery near my house, and I buy bread there every morning. In the evening, the children play in the square. I like my neighborhood because it is safe and quiet.",
      "modelTr": "Vivo en un barrio pequeño. Es una comunidad amable y mis vecinos son bondadosos. Hay una panadería cerca de mi casa y compro pan allí todas las mañanas. En la tarde los niños juegan en la plaza. Me gusta mi barrio porque es seguro y tranquilo."
     }
    ]

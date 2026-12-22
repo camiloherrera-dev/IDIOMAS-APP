@@ -6,7 +6,7 @@ order: 210
 ---
 
 ## La regla
-**Used to** + verbo habla de algo que pasaba **mucho tiempo atrás** y ya no pasa: *I used to live in a village* («yo vivía en un pueblo», «antes vivía»).
+**Used to** + verbo habla de una **costumbre o situación del pasado que ya no es así**: *I used to live in a village* («yo vivía en un pueblo», «antes vivía»). No sirve para algo que pasó una sola vez (*I went to Cali in 2020*, no *I used to go*).
 - Siempre es pasado y no cambia: *he used to*, *they used to* (sin -s).
 - Negativa y pregunta usan **did** y pierden la -d: *I didn't use to play*, *Did you use to play?*
 - No es lo mismo que **be used to** (estar acostumbrado), que verás en B1.

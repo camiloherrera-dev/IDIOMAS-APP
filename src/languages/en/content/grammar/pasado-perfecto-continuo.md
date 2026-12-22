@@ -19,6 +19,6 @@ When she arrived, I had been waiting for an hour. | Cuando ella llegó, yo lleva
 His eyes were red because he had been crying. | Tenía los ojos rojos porque había estado llorando.
 They had been walking for two hours. | Habían estado caminando durante dos horas.
 She had been working there since 2015. | Ella llevaba trabajando allí desde 2015.
-We had been talking when my sister called. | Estábamos hablando cuando llamó mi hermana.
+We had been talking for an hour when my sister called. | Llevábamos una hora hablando cuando llamó mi hermana.
 He was tired because he had been running. | Estaba cansado porque había estado corriendo.
 ```

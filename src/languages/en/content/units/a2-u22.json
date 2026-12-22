@@ -39,8 +39,8 @@
      "tr": "No deslices tan rápido."
     },
     {
-     "text": "Click the [link] here.",
-     "tr": "Haz clic en el enlace de aquí."
+     "text": "Click this [link].",
+     "tr": "Haz clic en este enlace."
     },
     {
      "text": "I took a [screenshot] of the message.",
@@ -136,8 +136,8 @@
      "tr": "El wifi está lento hoy."
     },
     {
-     "text": "My phone is [stuck].",
-     "tr": "Mi celular está trabado."
+     "text": "My phone is [stuck] on this screen.",
+     "tr": "Mi celular se quedó pegado en esta pantalla."
     },
     {
      "text": "I have a [backup] of my photos.",
@@ -214,7 +214,7 @@
    "sentences": [
     {
      "text": "Don't [give] [up] learning English.",
-     "tr": "No te rindas en aprender inglés."
+     "tr": "No dejes de aprender inglés."
     },
     {
      "text": "She [managed] to finish the report.",
@@ -302,11 +302,11 @@
      "tr": "Disfruto cocinar."
     },
     {
-     "text": "She wants [to] [cook] dinner.",
+     "text": "She wants to [cook] dinner.",
      "tr": "Ella quiere cocinar la cena."
     },
     {
-     "text": "We decided [to] [stay] at home.",
+     "text": "We decided to [stay] at home.",
      "tr": "Decidimos quedarnos en casa."
     },
     {
@@ -314,7 +314,7 @@
      "tr": "Él dejó de fumar."
     },
     {
-     "text": "I can't afford [to] [buy] a new laptop.",
+     "text": "I can't afford to [buy] a new laptop.",
      "tr": "No puedo pagar un portátil nuevo."
     },
     {
@@ -323,8 +323,16 @@
     }
    ],
    "choices": [
-    "-ing",
-    "to"
+    "cook",
+    "cooking",
+    "stay",
+    "staying",
+    "smoke",
+    "smoking",
+    "buy",
+    "buying",
+    "play",
+    "playing"
    ]
   },
   {
@@ -450,13 +458,15 @@
      "tr": "Este botón es para subir la música."
     },
     {
-     "text": "I use a tool [for] fixing things.",
-     "tr": "Uso una herramienta para arreglar cosas."
+     "text": "This tool is [for] fixing bikes.",
+     "tr": "Esta herramienta es para arreglar bicicletas."
     }
    ],
    "choices": [
     "to",
-    "for"
+    "for",
+    "of",
+    "at"
    ]
   },
   {
@@ -501,8 +511,8 @@
      "tr": "Pega el enlace aquí."
     },
     {
-     "text": "[Print] this paper, please.",
-     "tr": "Imprime este papel, por favor."
+     "text": "[Print] this page, please.",
+     "tr": "Imprime esta página, por favor."
     }
    ],
    "choices": [
@@ -660,7 +670,7 @@
       },
       {
        "s": "F",
-       "text": "I did, but the Wi-Fi is slow."
+       "text": "I did, but my app crashed again."
       },
       {
        "s": "M",
@@ -688,14 +698,14 @@
        "text": "I use it to write reports and to watch videos."
       }
      ],
-     "question": "Why does she use her laptop?",
+     "question": "What does the woman use her laptop for?",
      "options": [
       "To write reports and watch videos",
       "To play games",
       "To call her mother"
      ],
      "answer": 0,
-     "tr": "Un hombre pregunta para qué sirve un portátil."
+     "tr": "Un hombre pregunta para qué usa ella su portátil."
     },
     {
      "type": "dialogue",
@@ -748,7 +758,7 @@
   {
    "id": "en-a2-r-lectura-mi-celular",
    "unit": "en-a2-tecnologia",
-   "title": "Lectura: Lectura: mi celular",
+   "title": "Lectura: mi celular",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -757,7 +767,7 @@
      "title": "Lectura: mi celular",
      "text": "My phone is the most useful device I have. I use it to text my friends, to take photos and to listen to music. Every week, I post a photo and share a link with my family. Yesterday, my phone crashed, and I couldn't log in to my app. I restarted it, and then I updated the app. I managed to fix it in ten minutes. Now I have a backup of all my photos, so I don't have to worry.",
      "tr": "Mi celular es el aparato más útil que tengo. Lo uso para escribirles a mis amigos, para tomar fotos y para escuchar música. Cada semana publico una foto y comparto un enlace con mi familia. Ayer mi celular se colgó y no pude iniciar sesión en mi aplicación. Lo reinicié y luego actualicé la aplicación. Logré arreglarlo en diez minutos. Ahora tengo una copia de seguridad de todas mis fotos, así que no tengo que preocuparme.",
-     "question": "What do I use my phone for?",
+     "question": "What does the writer use the phone for?",
      "options": [
       "To text, take photos and listen to music",
       "To print files",
@@ -776,9 +786,9 @@
      "tr": "Mi celular es el aparato más útil que tengo. Lo uso para escribirles a mis amigos, para tomar fotos y para escuchar música. Cada semana publico una foto y comparto un enlace con mi familia. Ayer mi celular se colgó y no pude iniciar sesión en mi aplicación. Lo reinicié y luego actualicé la aplicación. Logré arreglarlo en diez minutos. Ahora tengo una copia de seguridad de todas mis fotos, así que no tengo que preocuparme.",
      "question": "What happened yesterday?",
      "options": [
-      "My phone crashed",
-      "My phone was lost",
-      "My charger broke"
+      "The writer's phone crashed",
+      "The writer's phone was lost",
+      "The writer's charger broke"
      ],
      "answer": 0,
      "part": [
@@ -791,10 +801,10 @@
      "title": "Lectura: mi celular",
      "text": "My phone is the most useful device I have. I use it to text my friends, to take photos and to listen to music. Every week, I post a photo and share a link with my family. Yesterday, my phone crashed, and I couldn't log in to my app. I restarted it, and then I updated the app. I managed to fix it in ten minutes. Now I have a backup of all my photos, so I don't have to worry.",
      "tr": "Mi celular es el aparato más útil que tengo. Lo uso para escribirles a mis amigos, para tomar fotos y para escuchar música. Cada semana publico una foto y comparto un enlace con mi familia. Ayer mi celular se colgó y no pude iniciar sesión en mi aplicación. Lo reinicié y luego actualicé la aplicación. Logré arreglarlo en diez minutos. Ahora tengo una copia de seguridad de todas mis fotos, así que no tengo que preocuparme.",
-     "question": "Why don't I have to worry now?",
+     "question": "Why doesn't the writer have to worry now?",
      "options": [
-      "I have a backup of my photos",
-      "My phone is new",
+      "The writer has a backup of the photos",
+      "The writer's phone is new",
       "The Wi-Fi is fast"
      ],
      "answer": 0,

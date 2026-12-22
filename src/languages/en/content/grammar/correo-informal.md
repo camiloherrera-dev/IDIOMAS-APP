@@ -8,7 +8,7 @@ order: 241
 ## La regla
 Un correo informal tiene cuatro partes:
 - **Saludo:** *Dear Ana,* (más cuidadoso) o *Hi Ana,* (con amigos), con **coma**.
-- **Motivo:** *Thanks for your message.* / *I am writing to ask for a favor.*
+- **Motivo:** *Thanks for your message.* / *I'm writing to ask for a favor.*
 - **Petición o noticia:** *Please reply as soon as you can.*
 - **Cierre:** *Best wishes,* / *Best regards,* / *See you soon!* y tu nombre.
 En inglés el correo informal usa contracciones (*I'm, can't*) y frases cortas.

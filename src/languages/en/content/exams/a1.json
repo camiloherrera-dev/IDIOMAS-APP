@@ -298,7 +298,7 @@
     ],
     "answer": 0
    },
-   "guide": "presente-simple-neg-preg",
+   "guide": "preguntas-wh",
    "tr": "¿Dónde viven tus padres?"
   },
   {
@@ -318,7 +318,7 @@
     ],
     "answer": 0
    },
-   "guide": "presente-simple-neg-preg",
+   "guide": "preguntas-wh",
    "tr": "¿A qué hora empieza la clase?"
   },
   {
@@ -562,14 +562,14 @@
    "tr": "La reunión es el lunes."
   },
   {
-   "id": "en-x-a1-gram-536bd07d",
+   "id": "en-x-a1-gram-e3e67f2b",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The film starts _____ eight o'clock.",
+    "prompt": "The movie starts _____ eight o'clock.",
     "targetPrompt": true,
-    "reveal": "The film starts at eight o'clock.",
+    "reveal": "The movie starts at eight o'clock.",
     "options": [
      "at",
      "in",
@@ -772,7 +772,7 @@
     "reveal": "I didn't see you at the party.",
     "options": [
      "didn't",
-     "don't",
+     "doesn't",
      "wasn't",
      "not"
     ],
@@ -840,6 +840,146 @@
    },
    "guide": "should",
    "tr": "Te ves cansado. Deberías acostarte temprano."
+  },
+  {
+   "id": "en-x-a1-gram-52967678",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "I don't have _____ money.",
+    "targetPrompt": true,
+    "reveal": "I don't have any money.",
+    "options": [
+     "any",
+     "some",
+     "a",
+     "many"
+    ],
+    "answer": 0
+   },
+   "guide": "contables-incontables",
+   "tr": "No tengo plata."
+  },
+  {
+   "id": "en-x-a1-gram-3d05c553",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Can I have _____ water, please?",
+    "targetPrompt": true,
+    "reveal": "Can I have some water, please?",
+    "options": [
+     "some",
+     "a",
+     "an",
+     "many"
+    ],
+    "answer": 0
+   },
+   "guide": "contables-incontables",
+   "tr": "¿Me das un poco de agua, por favor?"
+  },
+  {
+   "id": "en-x-a1-gram-3c4bf31f",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "It is half _____ seven.",
+    "targetPrompt": true,
+    "reveal": "It is half past seven.",
+    "options": [
+     "past",
+     "to",
+     "at",
+     "on"
+    ],
+    "answer": 0
+   },
+   "guide": "la-hora",
+   "tr": "Son las siete y media."
+  },
+  {
+   "id": "en-x-a1-gram-2aae8fb5",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "She _____ a headache.",
+    "targetPrompt": true,
+    "reveal": "She has a headache.",
+    "options": [
+     "has",
+     "is",
+     "have",
+     "hurts"
+    ],
+    "answer": 0
+   },
+   "guide": "have-dolor",
+   "tr": "Ella tiene dolor de cabeza."
+  },
+  {
+   "id": "en-x-a1-gram-023bce2b",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "My legs _____.",
+    "targetPrompt": true,
+    "reveal": "My legs hurt.",
+    "options": [
+     "hurt",
+     "hurts",
+     "have",
+     "pain"
+    ],
+    "answer": 0
+   },
+   "guide": "have-dolor",
+   "tr": "Me duelen las piernas."
+  },
+  {
+   "id": "en-x-a1-gram-ac2249a6",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Where _____ my keys?",
+    "targetPrompt": true,
+    "reveal": "Where are my keys?",
+    "options": [
+     "are",
+     "is",
+     "do",
+     "does"
+    ],
+    "answer": 0
+   },
+   "guide": "where-is",
+   "tr": "¿Dónde están mis llaves?"
+  },
+  {
+   "id": "en-x-a1-gram-c98c5cce",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "He is a _____.",
+    "targetPrompt": true,
+    "reveal": "He is a tall man.",
+    "options": [
+     "tall man",
+     "man tall",
+     "talls man",
+     "tall mans"
+    ],
+    "answer": 0
+   },
+   "guide": "adjetivo-antes",
+   "tr": "Él es un hombre alto."
   },
   {
    "id": "en-x-a1-huec-87086653",
@@ -970,7 +1110,9 @@
     "text": "We are ___ dinner right now.",
     "answers": [
      "having",
-     "eating"
+     "eating",
+     "cooking",
+     "making"
     ],
     "solution": "We are having dinner right now."
    },
@@ -1016,7 +1158,8 @@
     "text": "It's an old photo. These are my parents. And this is ___ house.",
     "answers": [
      "their",
-     "our"
+     "our",
+     "my"
     ],
     "solution": "It's an old photo. These are my parents. And this is their house."
    },
@@ -1032,7 +1175,9 @@
     "text": "I ___ speak German. I only speak Spanish and English.",
     "answers": [
      "can't",
-     "cannot"
+     "cannot",
+     "don't",
+     "do not"
     ],
     "solution": "I can't speak German. I only speak Spanish and English."
    },
@@ -1047,7 +1192,9 @@
     "instruction": "Escribe la palabra que falta",
     "text": "Last year I ___ in Medellín. Now I live in Cali.",
     "answers": [
-     "lived"
+     "lived",
+     "was",
+     "worked"
     ],
     "solution": "Last year I lived in Medellín. Now I live in Cali."
    },
@@ -1070,16 +1217,16 @@
    "tr": "Lo pasamos muy bien en la fiesta ayer."
   },
   {
-   "id": "en-x-a1-huec-82b663d6",
+   "id": "en-x-a1-huec-234a8db3",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "They ___ at the museum on Saturday.",
+    "text": "They ___ at the museum last Saturday.",
     "answers": [
      "were"
     ],
-    "solution": "They were at the museum on Saturday."
+    "solution": "They were at the museum last Saturday."
    },
    "guide": "was-were",
    "tr": "Estuvieron en el museo el sábado."
@@ -1107,7 +1254,9 @@
     "instruction": "Escribe la palabra que falta",
     "text": "Please ___ quiet. The baby is sleeping.",
     "answers": [
-     "be"
+     "be",
+     "keep",
+     "stay"
     ],
     "solution": "Please be quiet. The baby is sleeping."
    },
@@ -1206,14 +1355,14 @@
    "tr": "Mi hermano tiene diez años. Es un niño."
   },
   {
-   "id": "en-x-a1-voca-44580005",
+   "id": "en-x-a1-voca-d858b057",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "I am _____. Can I have a cup of water?",
+    "prompt": "I am _____. Can I have a bottle of water?",
     "targetPrompt": true,
-    "reveal": "I am thirsty. Can I have a cup of water?",
+    "reveal": "I am thirsty. Can I have a bottle of water?",
     "options": [
      "thirsty",
      "hungry",
@@ -1222,7 +1371,7 @@
     ],
     "answer": 0
    },
-   "tr": "Tengo sed. ¿Me das una taza de agua?"
+   "tr": "Tengo sed. ¿Me das una botella de agua?"
   },
   {
    "id": "en-x-a1-voca-abdd2a86",
@@ -1254,7 +1403,7 @@
     "reveal": "I don't have a car, so I go to work by bus.",
     "options": [
      "bus",
-     "foot",
+     "car",
      "walk",
      "feet"
     ],
@@ -1294,7 +1443,7 @@
      "have",
      "take",
      "do",
-     "make"
+     "drink"
     ],
     "answer": 0
    },
@@ -1320,14 +1469,14 @@
    "tr": "Disculpe, ¿dónde está el baño? Necesito lavarme las manos."
   },
   {
-   "id": "en-x-a1-voca-f42813e5",
+   "id": "en-x-a1-voca-3e18a748",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The _____ of my sister is Ana.",
+    "prompt": "My sister's _____ is Ana.",
     "targetPrompt": true,
-    "reveal": "The name of my sister is Ana.",
+    "reveal": "My sister's name is Ana.",
     "options": [
      "name",
      "number",
@@ -1418,7 +1567,7 @@
     "options": [
      "I like coffee a lot.",
      "I like a lot the coffee.",
-     "I like the coffee a lot.",
+     "Coffee likes me a lot.",
      "Me like coffee a lot."
     ],
     "answer": 0
@@ -1477,21 +1626,21 @@
    "tr": "I am cold."
   },
   {
-   "id": "en-x-a1-trad-f4fd73ec",
+   "id": "en-x-a1-trad-55667b85",
    "task": "traduccion",
    "ex": {
     "type": "multiple-choice",
     "question": "¿Cuál es la traducción correcta?",
-    "prompt": "Mi hermano es más alto que yo.",
+    "prompt": "Tengo hambre.",
     "options": [
-     "My brother is taller than me.",
-     "My brother is more tall than me.",
-     "My brother is taller that me.",
-     "My brother is more taller than me."
+     "I am hungry.",
+     "I have hungry.",
+     "I hungry.",
+     "I have a hungry."
     ],
     "answer": 0
    },
-   "tr": "My brother is taller than me."
+   "tr": "I am hungry."
   },
   {
    "id": "en-x-a1-trad-cb82e93d",
@@ -1692,19 +1841,19 @@
    "tr": "Estuvimos en el parque el domingo."
   },
   {
-   "id": "en-x-a1-erro-32aeaec8",
+   "id": "en-x-a1-erro-f3aad837",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "I like play football.",
+    "text": "I like play soccer.",
     "answers": [
-     "I like playing football.",
-     "I like to play football.",
+     "I like playing soccer.",
+     "I like to play soccer.",
      "playing",
      "to play"
     ],
-    "solution": "I like playing football."
+    "solution": "I like playing soccer."
    },
    "guide": "like-ing",
    "tr": "Me gusta jugar fútbol."
@@ -1769,7 +1918,7 @@
      "El domingo",
      "El sábado",
      "El lunes en la mañana",
-     "Todos los días después de las seis"
+     "El viernes en la tarde"
     ],
     "answer": 0
    },
@@ -2001,8 +2150,8 @@
   {
    "id": "en-x-a1-lect-765be1b9",
    "title": "Un día de Marta",
-   "text": "Marta is a nurse. She works at a hospital in Cali from Monday to Thursday. She works at night, from ten p.m. to six a.m. When she gets home in the morning, she has breakfast with her children and then she sleeps from seven to two.\nOn Fridays she doesn't work. In the morning she goes to the park with her dog, and in the afternoon she cooks for the week with her husband, Jorge. Jorge works in a bank. He works in the day, so he takes the children to school.\nMarta's favorite day is Saturday. The family goes to the river or to the park, and in the evening they watch a film at home. Marta says she is often tired, but she loves her job.",
-   "tr": "Marta es enfermera. Trabaja en un hospital en Cali de lunes a jueves. Trabaja de noche, de diez de la noche a seis de la mañana. Cuando llega a casa en la mañana, desayuna con sus hijos y luego duerme de siete a dos. Los viernes no trabaja. En la mañana va al parque con su perro y en la tarde cocina para la semana con su esposo, Jorge. Jorge trabaja en un banco. Trabaja de día, así que lleva a los niños al colegio. El día favorito de Marta es el sábado. La familia va al río o al parque, y en la noche ven una película en casa. Marta dice que a menudo está cansada, pero que le encanta su trabajo.",
+   "text": "Marta is a nurse. She works at a hospital in Cali from Monday to Thursday. She works at night, from ten p.m. to six a.m. When she gets home in the morning, she has breakfast with her children and then she sleeps from seven to two.\nOn Fridays she doesn't work. In the morning she goes to the park with her dog, and in the afternoon she cooks for the week with her husband, Jorge. Jorge works in a bank. He doesn't work at night, so he takes the children to school.\nMarta's favorite day is Saturday. The family goes to the river or to the park, and in the evening they watch a movie at home. Marta says she is often tired, but she loves her job.",
+   "tr": "Marta es enfermera. Trabaja en un hospital en Cali de lunes a jueves. Trabaja de noche, de diez de la noche a seis de la mañana. Cuando llega a casa en la mañana, desayuna con sus hijos y luego duerme de siete a dos. Los viernes no trabaja. En la mañana va al parque con su perro y en la tarde cocina para la semana con su esposo, Jorge. Jorge trabaja en un banco. No trabaja de noche, así que lleva a los niños al colegio. El día favorito de Marta es el sábado. La familia va al río o al parque, y en la noche ven una película en casa. Marta dice que a menudo está cansada, pero que le encanta su trabajo.",
    "words": 130,
    "questions": [
     {

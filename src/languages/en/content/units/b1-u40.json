@@ -31,11 +31,11 @@
      "tr": "El autor es famoso."
     },
     {
-     "text": "I am reading the first [chapter].",
+     "text": "I'm reading the first [chapter].",
      "tr": "Estoy leyendo el primer capítulo."
     },
     {
-     "text": "It is a [bestseller].",
+     "text": "It's a [bestseller].",
      "tr": "Es un éxito de ventas."
     },
     {
@@ -138,11 +138,11 @@
      "tr": "El director es joven."
     },
     {
-     "text": "He is a famous [actor].",
+     "text": "He's a famous [actor].",
      "tr": "Él es un actor famoso."
     },
     {
-     "text": "She is a good [actress].",
+     "text": "She's a good [actress].",
      "tr": "Ella es una buena actriz."
     },
     {
@@ -250,7 +250,7 @@
      "tr": "Su nuevo álbum es genial."
     },
     {
-     "text": "He is a famous [composer].",
+     "text": "He's a famous [composer].",
      "tr": "Él es un compositor famoso."
     },
     {
@@ -258,7 +258,7 @@
      "tr": "La orquesta toca esta noche."
     },
     {
-     "text": "It is a sweet [melody].",
+     "text": "It's a sweet [melody].",
      "tr": "Es una melodía dulce."
     },
     {
@@ -354,11 +354,11 @@
    "drill": true,
    "sentences": [
     {
-     "text": "It is a good [thriller].",
+     "text": "It's a good [thriller].",
      "tr": "Es un buen thriller."
     },
     {
-     "text": "It is a [mystery].",
+     "text": "It's a [mystery].",
      "tr": "Es un misterio."
     },
     {
@@ -370,7 +370,7 @@
      "tr": "No me gustan las películas de terror."
     },
     {
-     "text": "It is a [romance] novel.",
+     "text": "It's a [romance] novel.",
      "tr": "Es una novela romántica."
     },
     {
@@ -378,11 +378,11 @@
      "tr": "El final es predecible."
     },
     {
-     "text": "It is a [moving] story.",
+     "text": "It's a [moving] story.",
      "tr": "Es una historia conmovedora."
     },
     {
-     "text": "It is a [gripping] book.",
+     "text": "It's a [gripping] book.",
      "tr": "Es un libro que atrapa."
     }
    ],
@@ -474,8 +474,8 @@
      "tr": "Después de un rato, él se fue."
     },
     {
-     "text": "[All] [of] [a] [sudden], it rained.",
-     "tr": "De repente, llovió."
+     "text": "[All] [of] [a] [sudden], it started to rain.",
+     "tr": "De repente, empezó a llover."
     },
     {
      "text": "[Long] [ago], we lived in a village.",
@@ -585,11 +585,11 @@
      "tr": "Él caminaba a casa cuando vio un perro."
     },
     {
-     "text": "[As] I opened the door, the dog ran out.",
-     "tr": "Mientras abría la puerta, el perro salió corriendo."
+     "text": "[When] I opened the door, the dog ran out.",
+     "tr": "Cuando abrí la puerta, el perro salió corriendo."
     },
     {
-     "text": "After he finished work, he [went] to the cinema.",
+     "text": "After he finished work, he [went] to the movies.",
      "tr": "Después de terminar el trabajo, él fue al cine."
     }
    ],
@@ -597,8 +597,8 @@
     "was",
     "were",
     "had",
-    "while",
-    "as"
+    "when",
+    "after"
    ]
   },
   {
@@ -816,7 +816,7 @@
       },
       {
        "s": "M",
-       "text": "Yes. It is a gripping thriller. The author is very good."
+       "text": "Yes. It's a gripping thriller. The author is very good."
       },
       {
        "s": "F",
@@ -824,7 +824,7 @@
       },
       {
        "s": "M",
-       "text": "Yes, but the first chapter is the best."
+       "text": "Yes, but the first book is better."
       }
      ],
      "question": "What does the man think of the novel?",
@@ -895,7 +895,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "While I was reading, a dog came into the house. I did not move."
+       "text": "While I was reading, a dog came into the house. I didn't move."
       },
       {
        "s": "F",
@@ -907,7 +907,7 @@
       },
       {
        "s": "F",
-       "text": "What a story! Write a review."
+       "text": "What a story! You should write it in your diary."
       }
      ],
      "question": "What did the man do when the dog came in?",
@@ -924,16 +924,16 @@
   {
    "id": "en-b1-r-lectura-mi-libro-favorito",
    "unit": "en-b1-libros",
-   "title": "Lectura: Lectura: mi libro favorito",
+   "title": "Lectura: mi libro favorito",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: mi libro favorito",
-     "text": "My favorite book is a mystery novel by a famous author. It was written many years ago, but many people buy it today. The story begins when a woman finds a letter in an old house. While she was reading it, she heard a noise in the garden. All of a sudden, a man ran away. After a while, she understood that the letter had been her grandfather's, and he had left long ago. The plot is gripping, and the ending is not predictable. There is also a movie of the book, but I think it is overrated. I really recommend the book, because it is entertaining and worth reading.",
-     "tr": "Mi libro favorito es una novela de misterio de un autor famoso. Fue escrita hace muchos años, pero sigue siendo un éxito de ventas. La historia empieza cuando una mujer encuentra una carta en una casa vieja. Mientras la leía, oyó un ruido en el jardín. De repente, un hombre salió corriendo. Después de un rato, entendió que la carta había pertenecido a su abuelo, que había desaparecido hace mucho tiempo. La trama es absorbente y el final no es predecible. También hay una película del libro, pero creo que está sobrevalorada. Recomiendo mucho el libro, porque es entretenido y vale la pena leerlo.",
-     "question": "What does the woman find?",
+     "text": "My favorite book is a mystery novel by a famous author. It was written many years ago, but many people still buy it today. In the story, a woman found a letter in an old house. While she was reading it, she heard a noise in the garden. All of a sudden, a man ran away. After a while, she understood that the letter had been her grandfather's, and he had left long ago. The plot is gripping, and the ending is not predictable. There is also a movie of the book, but I think it is overrated. I really recommend the book, because it is entertaining and worth reading.",
+     "tr": "Mi libro favorito es una novela de misterio de un autor famoso. Fue escrita hace muchos años, pero mucha gente todavía lo compra. En la historia, una mujer encontró una carta en una casa vieja. Mientras la leía, oyó un ruido en el jardín. De repente, un hombre salió corriendo. Después de un rato, entendió que la carta había pertenecido a su abuelo, y que él se había ido hace mucho tiempo. La trama es absorbente y el final no es predecible. También hay una película del libro, pero creo que está sobrevalorada. Recomiendo mucho el libro, porque es entretenido y vale la pena leerlo.",
+     "question": "What did the woman find?",
      "options": [
       "A letter in an old house",
       "A book in a garden",
@@ -949,13 +949,13 @@
     {
      "type": "reading",
      "title": "Lectura: mi libro favorito",
-     "text": "My favorite book is a mystery novel by a famous author. It was written many years ago, but many people buy it today. The story begins when a woman finds a letter in an old house. While she was reading it, she heard a noise in the garden. All of a sudden, a man ran away. After a while, she understood that the letter had been her grandfather's, and he had left long ago. The plot is gripping, and the ending is not predictable. There is also a movie of the book, but I think it is overrated. I really recommend the book, because it is entertaining and worth reading.",
-     "tr": "Mi libro favorito es una novela de misterio de un autor famoso. Fue escrita hace muchos años, pero sigue siendo un éxito de ventas. La historia empieza cuando una mujer encuentra una carta en una casa vieja. Mientras la leía, oyó un ruido en el jardín. De repente, un hombre salió corriendo. Después de un rato, entendió que la carta había pertenecido a su abuelo, que había desaparecido hace mucho tiempo. La trama es absorbente y el final no es predecible. También hay una película del libro, pero creo que está sobrevalorada. Recomiendo mucho el libro, porque es entretenido y vale la pena leerlo.",
+     "text": "My favorite book is a mystery novel by a famous author. It was written many years ago, but many people still buy it today. In the story, a woman found a letter in an old house. While she was reading it, she heard a noise in the garden. All of a sudden, a man ran away. After a while, she understood that the letter had been her grandfather's, and he had left long ago. The plot is gripping, and the ending is not predictable. There is also a movie of the book, but I think it is overrated. I really recommend the book, because it is entertaining and worth reading.",
+     "tr": "Mi libro favorito es una novela de misterio de un autor famoso. Fue escrita hace muchos años, pero mucha gente todavía lo compra. En la historia, una mujer encontró una carta en una casa vieja. Mientras la leía, oyó un ruido en el jardín. De repente, un hombre salió corriendo. Después de un rato, entendió que la carta había pertenecido a su abuelo, y que él se había ido hace mucho tiempo. La trama es absorbente y el final no es predecible. También hay una película del libro, pero creo que está sobrevalorada. Recomiendo mucho el libro, porque es entretenido y vale la pena leerlo.",
      "question": "Whose letter was it?",
      "options": [
-      "Her grandfather",
-      "A neighbor",
-      "The man in the garden"
+      "Her grandfather's",
+      "A neighbor's",
+      "Her father's"
      ],
      "answer": 0,
      "part": [
@@ -967,9 +967,9 @@
     {
      "type": "reading",
      "title": "Lectura: mi libro favorito",
-     "text": "My favorite book is a mystery novel by a famous author. It was written many years ago, but many people buy it today. The story begins when a woman finds a letter in an old house. While she was reading it, she heard a noise in the garden. All of a sudden, a man ran away. After a while, she understood that the letter had been her grandfather's, and he had left long ago. The plot is gripping, and the ending is not predictable. There is also a movie of the book, but I think it is overrated. I really recommend the book, because it is entertaining and worth reading.",
-     "tr": "Mi libro favorito es una novela de misterio de un autor famoso. Fue escrita hace muchos años, pero sigue siendo un éxito de ventas. La historia empieza cuando una mujer encuentra una carta en una casa vieja. Mientras la leía, oyó un ruido en el jardín. De repente, un hombre salió corriendo. Después de un rato, entendió que la carta había pertenecido a su abuelo, que había desaparecido hace mucho tiempo. La trama es absorbente y el final no es predecible. También hay una película del libro, pero creo que está sobrevalorada. Recomiendo mucho el libro, porque es entretenido y vale la pena leerlo.",
-     "question": "What does the man think of the movie?",
+     "text": "My favorite book is a mystery novel by a famous author. It was written many years ago, but many people still buy it today. In the story, a woman found a letter in an old house. While she was reading it, she heard a noise in the garden. All of a sudden, a man ran away. After a while, she understood that the letter had been her grandfather's, and he had left long ago. The plot is gripping, and the ending is not predictable. There is also a movie of the book, but I think it is overrated. I really recommend the book, because it is entertaining and worth reading.",
+     "tr": "Mi libro favorito es una novela de misterio de un autor famoso. Fue escrita hace muchos años, pero mucha gente todavía lo compra. En la historia, una mujer encontró una carta en una casa vieja. Mientras la leía, oyó un ruido en el jardín. De repente, un hombre salió corriendo. Después de un rato, entendió que la carta había pertenecido a su abuelo, y que él se había ido hace mucho tiempo. La trama es absorbente y el final no es predecible. También hay una película del libro, pero creo que está sobrevalorada. Recomiendo mucho el libro, porque es entretenido y vale la pena leerlo.",
+     "question": "What does the text say about the movie?",
      "options": [
       "It is overrated",
       "It is a masterpiece",

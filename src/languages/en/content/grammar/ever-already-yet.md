@@ -7,7 +7,7 @@ order: 213
 
 ## La regla
 Estas palabras acompañan al presente perfecto:
-- **ever** («alguna vez») va en preguntas: *Have you ever eaten fish?* **never** («nunca») en respuestas: *I have never eaten fish.*
+- **ever** («alguna vez») va en preguntas: *Have you ever eaten fish?* **never** («nunca») en frases afirmativas (el verbo no lleva *not*): *I have never eaten fish.*
 - **already** («ya») va antes del participio, en frases afirmativas: *I have already eaten.*
 - **yet** («todavía, ya») va **al final**, en preguntas y negativas: *Have you eaten yet?* *I haven't eaten yet.*
 - **just** («acabo de») va antes del participio: *I have just arrived.*

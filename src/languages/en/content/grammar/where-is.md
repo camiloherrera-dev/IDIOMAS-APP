@@ -16,4 +16,6 @@ Where is the bank? | ¿Dónde está el banco?
 Where are the shoes? | ¿Dónde están los zapatos?
 Where is the post office? | ¿Dónde queda la oficina de correos?
 Where are my keys? | ¿Dónde están mis llaves?
+Where is my phone? | ¿Dónde está mi celular?
+Where are the children? | ¿Dónde están los niños?
 ```

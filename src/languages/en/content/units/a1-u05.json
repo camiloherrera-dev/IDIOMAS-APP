@@ -204,7 +204,7 @@
     },
     {
      "text": "I [clean] my home on Saturday.",
-     "tr": "Limpio mi casa el sábado."
+     "tr": "Limpio mi casa los sábados."
     },
     {
      "text": "My father [washes] the dog on Sunday.",
@@ -290,7 +290,7 @@
     },
     {
      "text": "We [sometimes] watch television on Sunday.",
-     "tr": "A veces vemos televisión el domingo."
+     "tr": "A veces vemos televisión los domingos."
     },
     {
      "text": "My brother is [never] [early].",
@@ -363,15 +363,15 @@
    "sentences": [
     {
      "text": "I [call] my mother on Sunday.",
-     "tr": "Llamo a mi mamá el domingo."
+     "tr": "Llamo a mi mamá los domingos."
     },
     {
      "text": "We [talk] about the class.",
      "tr": "Hablamos de la clase."
     },
     {
-     "text": "My teacher [asks] a question, and I [tell] the answer.",
-     "tr": "Mi profesora hace una pregunta y yo digo la respuesta."
+     "text": "My teacher [asks] a question, and I [tell] her the answer.",
+     "tr": "Mi profesora hace una pregunta y yo le digo la respuesta."
     },
     {
      "text": "I [listen] to music in the morning.",
@@ -543,6 +543,10 @@
     {
      "text": "They [often] call me.",
      "tr": "Ellos me llaman a menudo."
+    },
+    {
+     "text": "My father is [always] busy.",
+     "tr": "Mi papá siempre está ocupado."
     }
    ],
    "choices": [
@@ -661,15 +665,15 @@
   {
    "id": "en-a1-r-lectura-la-rutina-de-maria",
    "unit": "en-a1-rutina",
-   "title": "Lectura: Lectura: la rutina de María",
+   "title": "Lectura: la rutina de María",
    "level": "A1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: la rutina de María",
-     "text": "Maria is a nurse. She wakes up at six o'clock. She takes a shower and eats breakfast. She usually drinks tea, but sometimes she drinks coffee. She walks to the hospital. She starts work at seven and finishes at three. In the evening, she cooks dinner, watches television and sleeps early.",
-     "tr": "María es enfermera. Se despierta a las seis. Se ducha y desayuna. Normalmente toma té, pero a veces toma café. Camina al hospital. Empieza a trabajar a las siete y termina a las tres. En la noche cocina la cena, ve televisión y se duerme temprano.",
+     "text": "Maria is a nurse. She wakes up at six o'clock. She takes a shower and eats breakfast. She usually drinks tea, but sometimes she drinks coffee. She walks to the hospital. She starts work at seven and finishes at three. In the evening, she cooks dinner, watches television and goes to bed early.",
+     "tr": "María es enfermera. Se despierta a las seis. Se ducha y desayuna. Normalmente toma té, pero a veces toma café. Camina al hospital. Empieza a trabajar a las siete y termina a las tres. En la noche cocina la cena, ve televisión y se acuesta temprano.",
      "question": "¿A qué hora se despierta María?",
      "options": [
       "A las seis",
@@ -685,8 +689,8 @@
     {
      "type": "reading",
      "title": "Lectura: la rutina de María",
-     "text": "Maria is a nurse. She wakes up at six o'clock. She takes a shower and eats breakfast. She usually drinks tea, but sometimes she drinks coffee. She walks to the hospital. She starts work at seven and finishes at three. In the evening, she cooks dinner, watches television and sleeps early.",
-     "tr": "María es enfermera. Se despierta a las seis. Se ducha y desayuna. Normalmente toma té, pero a veces toma café. Camina al hospital. Empieza a trabajar a las siete y termina a las tres. En la noche cocina la cena, ve televisión y se duerme temprano.",
+     "text": "Maria is a nurse. She wakes up at six o'clock. She takes a shower and eats breakfast. She usually drinks tea, but sometimes she drinks coffee. She walks to the hospital. She starts work at seven and finishes at three. In the evening, she cooks dinner, watches television and goes to bed early.",
+     "tr": "María es enfermera. Se despierta a las seis. Se ducha y desayuna. Normalmente toma té, pero a veces toma café. Camina al hospital. Empieza a trabajar a las siete y termina a las tres. En la noche cocina la cena, ve televisión y se acuesta temprano.",
      "question": "¿Cómo va María al hospital?",
      "options": [
       "Caminando",
@@ -702,13 +706,13 @@
     {
      "type": "reading",
      "title": "Lectura: la rutina de María",
-     "text": "Maria is a nurse. She wakes up at six o'clock. She takes a shower and eats breakfast. She usually drinks tea, but sometimes she drinks coffee. She walks to the hospital. She starts work at seven and finishes at three. In the evening, she cooks dinner, watches television and sleeps early.",
-     "tr": "María es enfermera. Se despierta a las seis. Se ducha y desayuna. Normalmente toma té, pero a veces toma café. Camina al hospital. Empieza a trabajar a las siete y termina a las tres. En la noche cocina la cena, ve televisión y se duerme temprano.",
+     "text": "Maria is a nurse. She wakes up at six o'clock. She takes a shower and eats breakfast. She usually drinks tea, but sometimes she drinks coffee. She walks to the hospital. She starts work at seven and finishes at three. In the evening, she cooks dinner, watches television and goes to bed early.",
+     "tr": "María es enfermera. Se despierta a las seis. Se ducha y desayuna. Normalmente toma té, pero a veces toma café. Camina al hospital. Empieza a trabajar a las siete y termina a las tres. En la noche cocina la cena, ve televisión y se acuesta temprano.",
      "question": "¿Qué hace María en la noche?",
      "options": [
-      "Cocina, ve televisión y se duerme temprano",
-      "Estudia",
-      "Lee en la cama"
+      "Cocina, ve televisión y se acuesta temprano",
+      "Cocina, lee en la cama y se acuesta tarde",
+      "Estudia, ve televisión y se acuesta temprano"
      ],
      "answer": 0,
      "part": [
@@ -741,8 +745,8 @@
       ]
      ],
      "minWords": 30,
-     "model": "I usually wake up at seven. I eat breakfast and go to school. I have lunch at one o'clock. In the evening, I do my homework and watch television. I sleep at eleven.",
-     "modelTr": "Normalmente me despierto a las siete. Desayuno y voy a la escuela. Almuerzo a la una. En la noche hago mi tarea y veo televisión. Duermo a las once."
+     "model": "I usually wake up at seven. I eat breakfast and go to school. I have lunch at one o'clock. In the evening, I do my homework and watch television. I go to bed at eleven.",
+     "modelTr": "Normalmente me despierto a las siete. Desayuno y voy a la escuela. Almuerzo a la una. En la noche hago mi tarea y veo televisión. Me acuesto a las once."
     }
    ]
   },

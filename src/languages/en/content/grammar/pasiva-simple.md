@@ -21,5 +21,5 @@ These shoes are made in this city. | Estos zapatos se hacen en esta ciudad.
 English is spoken all over the world. | El inglés se habla en todo el mundo.
 My book was published last year. | Mi libro fue publicado el año pasado.
 Many apps are designed by young people. | Muchas aplicaciones son diseñadas por jóvenes.
-The first computers were very big. | Los primeros computadores eran muy grandes.
+These houses were built last year. | Estas casas fueron construidas el año pasado.
 ```

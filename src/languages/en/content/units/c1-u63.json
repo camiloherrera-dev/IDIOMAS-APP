@@ -35,7 +35,7 @@
     },
     {
      "text": "Patience is a good [trait] to have.",
-     "tr": "La paciencia es un buen rasgo que tener."
+     "tr": "La paciencia es una buena cualidad."
     },
     {
      "text": "A baby has the [instinct] to look for food.",
@@ -290,7 +290,7 @@
      "tr": "Dar tu comida a un desconocido es un acto de altruismo."
     },
     {
-     "text": "It is a [social] [norm] to say hello when you enter a shop.",
+     "text": "It is a [social] [norm] to say hello when you enter a store.",
      "tr": "Es una norma social saludar cuando entras en una tienda."
     }
    ],
@@ -662,7 +662,7 @@
     },
     {
      "text": "The files were in a [haphazard] order.",
-     "tr": "Los archivos estaban en un orden desordenado."
+     "tr": "Los archivos estaban sin ningún orden."
     }
    ],
    "choices": [
@@ -1150,11 +1150,11 @@
      "tr": "Lo que necesito es más motivación."
     },
     {
-     "text": "[Never] have I seen such a calm child.",
+     "text": "Never [have] I seen such a calm child.",
      "tr": "Nunca he visto un niño tan tranquilo."
     },
     {
-     "text": "[Rarely] does a person change at once.",
+     "text": "Rarely [does] a person change at once.",
      "tr": "Rara vez una persona cambia de golpe."
     },
     {
@@ -1169,8 +1169,8 @@
    "choices": [
     "was",
     "what",
-    "never",
-    "rarely"
+    "have",
+    "does"
    ]
   },
   {
@@ -1190,10 +1190,10 @@
      ],
      "question": "What can help information pass into long-term memory?",
      "options": [
-      "To rehearse it",
-      "To forget it at once",
-      "To hear a loud noise",
-      "To write it only once"
+      "Rehearsing it",
+      "Using a cue",
+      "Learning new facts at once",
+      "Keeping it in short-term memory"
      ],
      "answer": 0,
      "tr": "Una profesora explica cómo funciona la memoria."
@@ -1207,11 +1207,11 @@
       },
       {
        "s": "M",
-       "text": "It is normal at his age. What matters is his self-esteem. If you are too strict, he may lose motivation."
+       "text": "It's normal at his age. What matters is his self-esteem. If you are too strict, he may lose motivation."
       },
       {
        "s": "F",
-       "text": "I do not want to be lenient either."
+       "text": "I don't want to be lenient either."
       },
       {
        "s": "M",
@@ -1221,9 +1221,9 @@
      "question": "What does the man advise the woman to do?",
      "options": [
       "Be honest with the boy and give him a clear plan",
-      "Be very strict",
-      "Take the boy to a doctor",
-      "Let the boy do what he likes"
+      "Be very strict with him and say no",
+      "Take the boy to a doctor for a test",
+      "Let the boy do what he likes at home"
      ],
      "answer": 0,
      "tr": "Dos padres hablan de la atención y la autoestima de un niño."
@@ -1245,15 +1245,15 @@
       },
       {
        "s": "F",
-       "text": "So it is a kind of social norm, then."
+       "text": "So it's a kind of social norm, then."
       }
      ],
      "question": "Why did many students give the wrong answer?",
      "options": [
       "They wanted the approval of the group",
-      "They did not know the answer",
-      "The test was too hard",
-      "The teacher told them to"
+      "They did not know the answer to the question",
+      "The test was too hard for the group",
+      "The teacher told them to give it"
      ],
      "answer": 0,
      "tr": "Dos personas hablan de un estudio sobre la conformidad."
@@ -1267,11 +1267,11 @@
       },
       {
        "s": "F",
-       "text": "Maybe it is his temperament. Or his upbringing."
+       "text": "Maybe it's his temperament. Or his upbringing."
       },
       {
        "s": "M",
-       "text": "He also has a tendency to worry, and he is not spontaneous."
+       "text": "He also has a tendency to worry, and he isn't spontaneous."
       },
       {
        "s": "F",
@@ -1281,9 +1281,9 @@
      "question": "What does the woman advise?",
      "options": [
       "To talk to one new person each week",
-      "To change his friends",
-      "To ignore the problem",
-      "To see a lecturer"
+      "To change his friends this month",
+      "To ignore the problem for now",
+      "To see a lecturer about his worry"
      ],
      "answer": 0,
      "tr": "Dos amigos hablan de un chico con baja autoestima."
@@ -1293,40 +1293,40 @@
   {
    "id": "en-c1-r-lectura-por-que-hacemos-lo-que-hacemos",
    "unit": "en-c1-psicologia",
-   "title": "Lectura: Lectura: Por qué hacemos lo que hacemos",
+   "title": "Lectura: Por qué hacemos lo que hacemos",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: Por qué hacemos lo que hacemos",
-     "text": "Why do people behave as they do? For a long time, scientists have talked about nature versus nurture. Some traits, like temperament, are innate. But a person's upbringing and friends also have a strong effect. A teenager often acts under the influence of the group, because peer approval matters a lot. Studies of conformity show that many people give a wrong answer if everyone else does. Habits are also important. It takes time to form a habit, and inertia can make it hard to change. A prudent person tries to gain insight into their own behavior and to be candid about their weak points. Maturity does not mean that you have no whims or doubts; it means that you can ponder them before you act.",
-     "tr": "¿Por qué se comporta la gente como lo hace? Desde hace mucho tiempo los científicos han hablado sobre naturaleza frente a crianza. Algunos rasgos, como el temperamento, son innatos. Pero la crianza de una persona y sus amigos también tienen un fuerte efecto. Un adolescente a menudo actúa bajo la influencia del grupo, porque la aprobación de sus compañeros importa mucho. Los estudios sobre la conformidad muestran que mucha gente da una respuesta equivocada si todos los demás lo hacen. Los hábitos también son importantes. Se necesita tiempo para crear un hábito y la inercia puede hacer difícil el cambio. Una persona prudente intenta comprender mejor su propio comportamiento y ser franca sobre sus puntos débiles. La madurez no significa que no tengas caprichos o dudas; significa que puedes reflexionar sobre ellos antes de actuar.",
+     "text": "Why do people behave as they do? For a long time, scientists have talked about nature versus nurture. Some traits, like temperament, are innate. But a person's upbringing and friends also have a strong effect. A teenager often acts under the influence of the group, because peer approval matters a lot. Studies of conformity show that many people give a wrong answer if everyone else does, even when they know it is wrong. Habits are also important. It takes time to form a habit, and inertia can make it hard to change. A person who decides to exercise every morning may succeed for a week, and then slowly return to old habits. A prudent person tries to gain insight into their own behavior and to be candid about their weak points. This is not easy, because most of us prefer to believe that we act freely. Yet the evidence suggests that our choices depend on many forces that we hardly notice. Maturity does not mean that you have no whims or doubts; it means that you can ponder them before you act. In the end, understanding why we do what we do is the first step toward doing it differently.",
+     "tr": "¿Por qué se comporta la gente como lo hace? Desde hace mucho tiempo los científicos han hablado sobre naturaleza frente a crianza. Algunos rasgos, como el temperamento, son innatos. Pero la crianza de una persona y sus amigos también tienen un fuerte efecto. Un adolescente a menudo actúa bajo la influencia del grupo, porque la aprobación de sus compañeros importa mucho. Los estudios sobre la conformidad muestran que mucha gente da una respuesta equivocada si todos los demás lo hacen, incluso cuando saben que es incorrecta. Los hábitos también son importantes. Se necesita tiempo para crear un hábito y la inercia puede hacer difícil el cambio. Una persona que decide hacer ejercicio todas las mañanas puede lograrlo durante una semana y luego volver poco a poco a los viejos hábitos. Una persona prudente intenta comprender mejor su propio comportamiento y ser franca sobre sus puntos débiles. Esto no es fácil, porque la mayoría preferimos creer que actuamos con libertad. Sin embargo, las pruebas sugieren que nuestras decisiones dependen de muchas fuerzas que apenas notamos. La madurez no significa que no tengas caprichos o dudas; significa que puedes reflexionar sobre ellos antes de actuar. Al final, entender por qué hacemos lo que hacemos es el primer paso para hacerlo de otra manera.",
      "question": "What do studies of conformity show?",
      "options": [
       "Many people give a wrong answer if the others do",
-      "People never follow the group",
-      "Only teenagers follow the group",
-      "Groups are always right"
+      "People never follow what the group does",
+      "Only teenagers follow the group at school",
+      "Groups are always right in their answers"
      ],
      "answer": 0,
      "part": [
       1,
       3
      ],
-     "seconds": 120
+     "seconds": 175
     },
     {
      "type": "reading",
      "title": "Lectura: Por qué hacemos lo que hacemos",
-     "text": "Why do people behave as they do? For a long time, scientists have talked about nature versus nurture. Some traits, like temperament, are innate. But a person's upbringing and friends also have a strong effect. A teenager often acts under the influence of the group, because peer approval matters a lot. Studies of conformity show that many people give a wrong answer if everyone else does. Habits are also important. It takes time to form a habit, and inertia can make it hard to change. A prudent person tries to gain insight into their own behavior and to be candid about their weak points. Maturity does not mean that you have no whims or doubts; it means that you can ponder them before you act.",
-     "tr": "¿Por qué se comporta la gente como lo hace? Desde hace mucho tiempo los científicos han hablado sobre naturaleza frente a crianza. Algunos rasgos, como el temperamento, son innatos. Pero la crianza de una persona y sus amigos también tienen un fuerte efecto. Un adolescente a menudo actúa bajo la influencia del grupo, porque la aprobación de sus compañeros importa mucho. Los estudios sobre la conformidad muestran que mucha gente da una respuesta equivocada si todos los demás lo hacen. Los hábitos también son importantes. Se necesita tiempo para crear un hábito y la inercia puede hacer difícil el cambio. Una persona prudente intenta comprender mejor su propio comportamiento y ser franca sobre sus puntos débiles. La madurez no significa que no tengas caprichos o dudas; significa que puedes reflexionar sobre ellos antes de actuar.",
-     "question": "What can make it hard to change a habit?",
+     "text": "Why do people behave as they do? For a long time, scientists have talked about nature versus nurture. Some traits, like temperament, are innate. But a person's upbringing and friends also have a strong effect. A teenager often acts under the influence of the group, because peer approval matters a lot. Studies of conformity show that many people give a wrong answer if everyone else does, even when they know it is wrong. Habits are also important. It takes time to form a habit, and inertia can make it hard to change. A person who decides to exercise every morning may succeed for a week, and then slowly return to old habits. A prudent person tries to gain insight into their own behavior and to be candid about their weak points. This is not easy, because most of us prefer to believe that we act freely. Yet the evidence suggests that our choices depend on many forces that we hardly notice. Maturity does not mean that you have no whims or doubts; it means that you can ponder them before you act. In the end, understanding why we do what we do is the first step toward doing it differently.",
+     "tr": "¿Por qué se comporta la gente como lo hace? Desde hace mucho tiempo los científicos han hablado sobre naturaleza frente a crianza. Algunos rasgos, como el temperamento, son innatos. Pero la crianza de una persona y sus amigos también tienen un fuerte efecto. Un adolescente a menudo actúa bajo la influencia del grupo, porque la aprobación de sus compañeros importa mucho. Los estudios sobre la conformidad muestran que mucha gente da una respuesta equivocada si todos los demás lo hacen, incluso cuando saben que es incorrecta. Los hábitos también son importantes. Se necesita tiempo para crear un hábito y la inercia puede hacer difícil el cambio. Una persona que decide hacer ejercicio todas las mañanas puede lograrlo durante una semana y luego volver poco a poco a los viejos hábitos. Una persona prudente intenta comprender mejor su propio comportamiento y ser franca sobre sus puntos débiles. Esto no es fácil, porque la mayoría preferimos creer que actuamos con libertad. Sin embargo, las pruebas sugieren que nuestras decisiones dependen de muchas fuerzas que apenas notamos. La madurez no significa que no tengas caprichos o dudas; significa que puedes reflexionar sobre ellos antes de actuar. Al final, entender por qué hacemos lo que hacemos es el primer paso para hacerlo de otra manera.",
+     "question": "Why is it hard to change a habit, according to the text?",
      "options": [
-      "Inertia",
-      "Peer approval",
-      "Temperament",
-      "Prejudice"
+      "Because inertia pulls us back to old habits",
+      "Because peer approval is not important",
+      "Because our temperament is always the same",
+      "Because we do not have enough free time"
      ],
      "answer": 0,
      "part": [
@@ -1338,14 +1338,14 @@
     {
      "type": "reading",
      "title": "Lectura: Por qué hacemos lo que hacemos",
-     "text": "Why do people behave as they do? For a long time, scientists have talked about nature versus nurture. Some traits, like temperament, are innate. But a person's upbringing and friends also have a strong effect. A teenager often acts under the influence of the group, because peer approval matters a lot. Studies of conformity show that many people give a wrong answer if everyone else does. Habits are also important. It takes time to form a habit, and inertia can make it hard to change. A prudent person tries to gain insight into their own behavior and to be candid about their weak points. Maturity does not mean that you have no whims or doubts; it means that you can ponder them before you act.",
-     "tr": "¿Por qué se comporta la gente como lo hace? Desde hace mucho tiempo los científicos han hablado sobre naturaleza frente a crianza. Algunos rasgos, como el temperamento, son innatos. Pero la crianza de una persona y sus amigos también tienen un fuerte efecto. Un adolescente a menudo actúa bajo la influencia del grupo, porque la aprobación de sus compañeros importa mucho. Los estudios sobre la conformidad muestran que mucha gente da una respuesta equivocada si todos los demás lo hacen. Los hábitos también son importantes. Se necesita tiempo para crear un hábito y la inercia puede hacer difícil el cambio. Una persona prudente intenta comprender mejor su propio comportamiento y ser franca sobre sus puntos débiles. La madurez no significa que no tengas caprichos o dudas; significa que puedes reflexionar sobre ellos antes de actuar.",
-     "question": "What does maturity mean, according to the writer?",
+     "text": "Why do people behave as they do? For a long time, scientists have talked about nature versus nurture. Some traits, like temperament, are innate. But a person's upbringing and friends also have a strong effect. A teenager often acts under the influence of the group, because peer approval matters a lot. Studies of conformity show that many people give a wrong answer if everyone else does, even when they know it is wrong. Habits are also important. It takes time to form a habit, and inertia can make it hard to change. A person who decides to exercise every morning may succeed for a week, and then slowly return to old habits. A prudent person tries to gain insight into their own behavior and to be candid about their weak points. This is not easy, because most of us prefer to believe that we act freely. Yet the evidence suggests that our choices depend on many forces that we hardly notice. Maturity does not mean that you have no whims or doubts; it means that you can ponder them before you act. In the end, understanding why we do what we do is the first step toward doing it differently.",
+     "tr": "¿Por qué se comporta la gente como lo hace? Desde hace mucho tiempo los científicos han hablado sobre naturaleza frente a crianza. Algunos rasgos, como el temperamento, son innatos. Pero la crianza de una persona y sus amigos también tienen un fuerte efecto. Un adolescente a menudo actúa bajo la influencia del grupo, porque la aprobación de sus compañeros importa mucho. Los estudios sobre la conformidad muestran que mucha gente da una respuesta equivocada si todos los demás lo hacen, incluso cuando saben que es incorrecta. Los hábitos también son importantes. Se necesita tiempo para crear un hábito y la inercia puede hacer difícil el cambio. Una persona que decide hacer ejercicio todas las mañanas puede lograrlo durante una semana y luego volver poco a poco a los viejos hábitos. Una persona prudente intenta comprender mejor su propio comportamiento y ser franca sobre sus puntos débiles. Esto no es fácil, porque la mayoría preferimos creer que actuamos con libertad. Sin embargo, las pruebas sugieren que nuestras decisiones dependen de muchas fuerzas que apenas notamos. La madurez no significa que no tengas caprichos o dudas; significa que puedes reflexionar sobre ellos antes de actuar. Al final, entender por qué hacemos lo que hacemos es el primer paso para hacerlo de otra manera.",
+     "question": "What does the writer suggest about our choices?",
      "options": [
-      "Being able to think about your doubts before you act",
-      "Having no doubts at all",
-      "Following the group",
-      "Doing what you like at once"
+      "They depend on forces that we hardly notice",
+      "They are always free and chosen with care",
+      "They depend only on our upbringing",
+      "They never change as we grow older"
      ],
      "answer": 0,
      "part": [
@@ -1376,9 +1376,9 @@
        "behaviour"
       ]
      ],
-     "minWords": 40,
-     "model": "Many things change the behavior of a person. Their upbringing and their friends have a strong effect, and so does the group. It takes time to form a habit, and a person who wants to change must gain insight into their own behavior.",
-     "modelTr": "Escribe sobre qué influye en la conducta de una persona."
+     "minWords": 100,
+     "model": "Many things change the behavior of a person. Their upbringing and their friends have a strong effect, and so does the group. It takes time to form a habit, and a person who wants to change must gain insight into their own behavior. In my opinion, nobody is completely free, because we always learn from the people around us. However, this does not mean that we cannot change. A mature person can ponder their doubts and decide what to do, and with enough effort they can replace a bad habit with a good one. The first step is to be candid and to accept that change takes time.",
+     "modelTr": "Muchas cosas cambian el comportamiento de una persona. Su crianza y sus amigos tienen un fuerte efecto, y también el grupo. Se necesita tiempo para crear un hábito, y una persona que quiere cambiar debe comprender mejor su propio comportamiento. En mi opinión, nadie es completamente libre, porque siempre aprendemos de las personas que nos rodean. Sin embargo, esto no significa que no podamos cambiar. Una persona madura puede reflexionar sobre sus dudas y decidir qué hacer, y con suficiente esfuerzo puede reemplazar un mal hábito por uno bueno. El primer paso es ser franco y aceptar que el cambio toma tiempo."
     }
    ]
   },

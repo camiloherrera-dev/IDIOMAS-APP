@@ -17,9 +17,9 @@ No se dice *Could you to help me*: después de *could* va el verbo base.
 
 ```ejemplos
 Could you help me, please? | ¿Podría ayudarme, por favor?
-Can I have a towel, please? | ¿Me da una toalla, por favor?
+Could I have a towel, please? | ¿Me podría dar una toalla, por favor?
 Could I borrow your pen? | ¿Podría prestarme su lapicero?
-Would you like some water? | ¿Le gustaría un poco de agua?
+Could I have some water, please? | ¿Me podría dar un poco de agua, por favor?
 Do you mind if I sit here? | ¿Le molesta si me siento aquí?
 Could you say that again? | ¿Podría repetir eso?
 ```

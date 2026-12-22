@@ -30,7 +30,7 @@
     },
     {
      "text": "I haven't finished my homework [yet].",
-     "tr": "Todavía no termino mi tarea."
+     "tr": "Todavía no he terminado mi tarea."
     },
     {
      "text": "I have been there [twice].",
@@ -313,7 +313,10 @@
    ],
    "choices": [
     "been",
-    "gone"
+    "gone",
+    "went",
+    "go",
+    "was"
    ]
   },
   {
@@ -339,7 +342,7 @@
     },
     {
      "text": "This soup is too [spicy].",
-     "tr": "Esta sopa es muy picante."
+     "tr": "Esta sopa está demasiado picante."
     },
     {
      "text": "I like [sweet] coffee with milk.",
@@ -347,7 +350,7 @@
     },
     {
      "text": "The fish is too [salty].",
-     "tr": "El pescado está muy salado."
+     "tr": "El pescado está demasiado salado."
     },
     {
      "text": "The fruit is [fresh] today.",
@@ -359,7 +362,7 @@
     },
     {
      "text": "This coffee is [bitter].",
-     "tr": "Este café es amargo."
+     "tr": "Este café está amargo."
     }
    ],
    "choices": [
@@ -630,8 +633,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Where did you [spend] your last weekend?",
-     "tr": "¿Dónde pasaste tu último fin de semana?"
+     "text": "Where did you [spend] last weekend?",
+     "tr": "¿Dónde pasaste el fin de semana pasado?"
     },
     {
      "text": "I did not [spend] much money on shoes.",
@@ -659,7 +662,7 @@
     },
     {
      "text": "You will [gain] a lot from this class.",
-     "tr": "Vas a ganar mucho con esta clase."
+     "tr": "Vas a sacarle mucho provecho a esta clase."
     },
     {
      "text": "Please [enter] the room and sit down.",
@@ -827,16 +830,16 @@
   {
    "id": "en-a2-r-lectura-mi-mejor-viaje",
    "unit": "en-a2-experiencias",
-   "title": "Lectura: Lectura: mi mejor viaje",
+   "title": "Lectura: mi mejor viaje",
    "level": "A2",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: mi mejor viaje",
-     "text": "I love to travel. Last year, I went abroad for the first time. I visited a small island with my friends. We hiked in a forest and swam near a waterfall. I tried new fruit and some soup. The soup was too spicy, but the fruit was sweet and fresh. I have never been so proud of myself. So far, it is my best trip.",
-     "tr": "Me encanta viajar. El año pasado salí al extranjero por primera vez. Visité una isla pequeña con mis amigos. Caminamos por un bosque y nadamos cerca de una cascada. Probé fruta nueva y un poco de sopa. La sopa estaba muy picante, pero la fruta era dulce y fresca. Nunca me había sentido tan orgulloso de mí mismo. Hasta ahora es mi mejor viaje.",
-     "question": "Where did I go last year?",
+     "text": "I love to travel. Last year, I went abroad for the first time. I visited a small island with my friends. We hiked in a forest and swam near a waterfall. I tried new fruit and some soup. The soup was too spicy, but the fruit was sweet and fresh. On the last day, I climbed a big hill. I have never been so proud of myself. So far, it is my best trip.",
+     "tr": "Me encanta viajar. El año pasado salí al extranjero por primera vez. Visité una isla pequeña con mis amigos. Caminamos por un bosque y nadamos cerca de una cascada. Probé fruta nueva y un poco de sopa. La sopa estaba demasiado picante, pero la fruta era dulce y fresca. El último día subí una loma grande. Nunca me había sentido tan orgulloso de mí mismo. Hasta ahora es mi mejor viaje.",
+     "question": "Where did the writer go last year?",
      "options": [
       "To a small island abroad",
       "To a farm",
@@ -851,8 +854,8 @@
     {
      "type": "reading",
      "title": "Lectura: mi mejor viaje",
-     "text": "I love to travel. Last year, I went abroad for the first time. I visited a small island with my friends. We hiked in a forest and swam near a waterfall. I tried new fruit and some soup. The soup was too spicy, but the fruit was sweet and fresh. I have never been so proud of myself. So far, it is my best trip.",
-     "tr": "Me encanta viajar. El año pasado salí al extranjero por primera vez. Visité una isla pequeña con mis amigos. Caminamos por un bosque y nadamos cerca de una cascada. Probé fruta nueva y un poco de sopa. La sopa estaba muy picante, pero la fruta era dulce y fresca. Nunca me había sentido tan orgulloso de mí mismo. Hasta ahora es mi mejor viaje.",
+     "text": "I love to travel. Last year, I went abroad for the first time. I visited a small island with my friends. We hiked in a forest and swam near a waterfall. I tried new fruit and some soup. The soup was too spicy, but the fruit was sweet and fresh. On the last day, I climbed a big hill. I have never been so proud of myself. So far, it is my best trip.",
+     "tr": "Me encanta viajar. El año pasado salí al extranjero por primera vez. Visité una isla pequeña con mis amigos. Caminamos por un bosque y nadamos cerca de una cascada. Probé fruta nueva y un poco de sopa. La sopa estaba demasiado picante, pero la fruta era dulce y fresca. El último día subí una loma grande. Nunca me había sentido tan orgulloso de mí mismo. Hasta ahora es mi mejor viaje.",
      "question": "What did the friends do near the waterfall?",
      "options": [
       "They swam",
@@ -868,9 +871,9 @@
     {
      "type": "reading",
      "title": "Lectura: mi mejor viaje",
-     "text": "I love to travel. Last year, I went abroad for the first time. I visited a small island with my friends. We hiked in a forest and swam near a waterfall. I tried new fruit and some soup. The soup was too spicy, but the fruit was sweet and fresh. I have never been so proud of myself. So far, it is my best trip.",
-     "tr": "Me encanta viajar. El año pasado salí al extranjero por primera vez. Visité una isla pequeña con mis amigos. Caminamos por un bosque y nadamos cerca de una cascada. Probé fruta nueva y un poco de sopa. La sopa estaba muy picante, pero la fruta era dulce y fresca. Nunca me había sentido tan orgulloso de mí mismo. Hasta ahora es mi mejor viaje.",
-     "question": "How do I feel about the trip?",
+     "text": "I love to travel. Last year, I went abroad for the first time. I visited a small island with my friends. We hiked in a forest and swam near a waterfall. I tried new fruit and some soup. The soup was too spicy, but the fruit was sweet and fresh. On the last day, I climbed a big hill. I have never been so proud of myself. So far, it is my best trip.",
+     "tr": "Me encanta viajar. El año pasado salí al extranjero por primera vez. Visité una isla pequeña con mis amigos. Caminamos por un bosque y nadamos cerca de una cascada. Probé fruta nueva y un poco de sopa. La sopa estaba demasiado picante, pero la fruta era dulce y fresca. El último día subí una loma grande. Nunca me había sentido tan orgulloso de mí mismo. Hasta ahora es mi mejor viaje.",
+     "question": "How does the writer feel about the trip?",
      "options": [
       "Proud and happy",
       "Scared",

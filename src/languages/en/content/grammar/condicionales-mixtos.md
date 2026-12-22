@@ -9,7 +9,7 @@ order: 417
 Un **condicional mixto** mezcla un pasado con un resultado en el presente (o al revés):
 - **Pasado → presente**: **if + pasado perfecto, would + verbo**: *If we had started earlier, the climate would be better now*.
 - **Presente → pasado**: **if + pasado, would have + participio**: *If I were rich, I would have bought an electric car*.
-- El primer verbo dice lo que **no pasó** y el segundo dice el efecto **hoy**.
+- En el primer tipo, el verbo con *had* dice lo que **no pasó** y *would* + verbo dice el efecto **hoy**; en el segundo es al revés: una situación de siempre explica algo que no pasó.
 En español: «si hubiéramos empezado antes, el clima sería mejor hoy».
 
 ## Ejemplos

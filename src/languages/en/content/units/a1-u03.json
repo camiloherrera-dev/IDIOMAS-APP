@@ -552,6 +552,10 @@
     {
      "text": "The [boy's] cat is small.",
      "tr": "El gato del niño es pequeño."
+    },
+    {
+     "text": "The [girl's] hair is long.",
+     "tr": "El pelo de la niña es largo."
     }
    ],
    "choices": [
@@ -559,7 +563,8 @@
     "Carlos's",
     "mother's",
     "Sofia's",
-    "boy's"
+    "boy's",
+    "girl's"
    ]
   },
   {
@@ -674,7 +679,7 @@
   {
    "id": "en-a1-r-lectura-mi-familia",
    "unit": "en-a1-familia",
-   "title": "Lectura: Lectura: mi familia",
+   "title": "Lectura: mi familia",
    "level": "A1",
    "kind": "reading",
    "exercises": [
@@ -720,8 +725,8 @@
      "question": "¿Qué mascota tienen?",
      "options": [
       "Un perro grande y perezoso",
-      "Un gato",
-      "Un pájaro"
+      "Un gato pequeño y perezoso",
+      "Un perro pequeño y simpático"
      ],
      "answer": 0,
      "part": [

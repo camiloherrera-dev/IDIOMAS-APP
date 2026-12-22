@@ -22,7 +22,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "What is on the [agenda]?",
+     "text": "What's on the [agenda]?",
      "tr": "¿Qué hay en la agenda?"
     },
     {
@@ -38,11 +38,11 @@
      "tr": "Tengo una propuesta."
     },
     {
-     "text": "That is an interesting [topic].",
+     "text": "That's an interesting [topic].",
      "tr": "Ese es un tema interesante."
     },
     {
-     "text": "I will give a [presentation].",
+     "text": "I'll give a [presentation].",
      "tr": "Voy a dar una presentación."
     },
     {
@@ -148,11 +148,11 @@
      "tr": "Cada miembro del equipo es importante."
     },
     {
-     "text": "What is your [role]?",
+     "text": "What's your [role]?",
      "tr": "¿Cuál es tu función?"
     },
     {
-     "text": "It is my [responsibility].",
+     "text": "It's my [responsibility].",
      "tr": "Es mi responsabilidad."
     },
     {
@@ -255,11 +255,11 @@
      "tr": "El curso es opcional."
     },
     {
-     "text": "There is a new [regulation].",
+     "text": "There's a new [regulation].",
      "tr": "Hay una nueva norma."
     },
     {
-     "text": "It is a company [policy].",
+     "text": "It's a company [policy].",
      "tr": "Es una política de la empresa."
     },
     {
@@ -368,20 +368,15 @@
      "tr": "¿Puedo usar tu teléfono?"
     },
     {
-     "text": "Guests [may] come in after nine.",
-     "tr": "Los invitados pueden entrar después de las nueve."
+     "text": "You [mustn't] use your phone in class.",
+     "tr": "No debes usar el teléfono en clase."
     }
    ],
    "choices": [
     "must",
     "mustn't",
-    "don't",
-    "have",
-    "to",
-    "need",
-    "ought",
-    "can",
-    "may"
+    "should",
+    "can't"
    ]
   },
   {
@@ -402,7 +397,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "There is a [conflict] at work.",
+     "text": "There's a [conflict] at work.",
      "tr": "Hay un conflicto en el trabajo."
     },
     {
@@ -418,8 +413,8 @@
      "tr": "Necesitamos encontrar una solución."
     },
     {
-     "text": "We can find a [compromise].",
-     "tr": "Podemos encontrar un acuerdo."
+     "text": "We can reach a [compromise].",
+     "tr": "Podemos llegar a un acuerdo."
     },
     {
      "text": "Thank you for your [cooperation].",
@@ -509,11 +504,11 @@
    "drill": true,
    "sentences": [
     {
-     "text": "That is only an [excuse].",
+     "text": "That's only an [excuse].",
      "tr": "Eso es solo una excusa."
     },
     {
-     "text": "It is my [fault].",
+     "text": "It's my [fault].",
      "tr": "Es mi culpa."
     },
     {
@@ -525,20 +520,20 @@
      "tr": "Me siento culpable."
     },
     {
-     "text": "With [hindsight], I would go.",
-     "tr": "En retrospectiva, yo iría."
+     "text": "In [hindsight], I should have left earlier.",
+     "tr": "En retrospectiva, debí salir más temprano."
     },
     {
      "text": "We [learn] [from] our mistakes.",
      "tr": "Aprendemos de nuestros errores."
     },
     {
-     "text": "I will [make] [up] [for] the delay.",
+     "text": "I'll [make] [up] [for] the delay.",
      "tr": "Compensaré la demora."
     },
     {
-     "text": "I [should] [have] called you.",
-     "tr": "Debería haberte llamado."
+     "text": "We [should] [have] left earlier.",
+     "tr": "Debimos salir más temprano."
     },
     {
      "text": "He [might] [have] forgotten.",
@@ -665,11 +660,11 @@
    "drill": true,
    "sentences": [
     {
-     "text": "I will [get] [back] [to] you soon.",
+     "text": "I'll [get] [back] [to] you soon.",
      "tr": "Te responderé pronto."
     },
     {
-     "text": "I will [follow] [up] on the email.",
+     "text": "I'll [follow] [up] on the email.",
      "tr": "Daré seguimiento al correo."
     },
     {
@@ -776,7 +771,7 @@
       },
       {
        "s": "M",
-       "text": "I will. I have my notebook."
+       "text": "I'll. I have my notebook."
       }
      ],
      "question": "Who will take the minutes?",
@@ -805,14 +800,14 @@
       },
       {
        "s": "F",
-       "text": "When is it?"
+       "text": "OK. I'll be there."
       }
      ],
      "question": "What is compulsory?",
      "options": [
-      "Training",
-      "Money",
-      "Overtime"
+      "Going to the training",
+      "Paying for the training",
+      "Working overtime"
      ],
      "answer": 0,
      "tr": "Un jefe explica una norma."
@@ -826,7 +821,7 @@
       },
       {
        "s": "M",
-       "text": "It was a misunderstanding. It is not your fault."
+       "text": "It was a misunderstanding. It isn't your fault."
       },
       {
        "s": "F",
@@ -851,7 +846,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "I will get back to you tomorrow."
+       "text": "I'll get back to you tomorrow."
       },
       {
        "s": "F",
@@ -859,7 +854,7 @@
       },
       {
        "s": "M",
-       "text": "I will look into the problem and set up a meeting."
+       "text": "I'll look into the problem and set up a meeting."
       },
       {
        "s": "F",
@@ -880,14 +875,14 @@
   {
    "id": "en-b1-r-lectura-una-reunion-dificil",
    "unit": "en-b1-reuniones",
-   "title": "Lectura: Lectura: una reunión difícil",
+   "title": "Lectura: una reunión difícil",
    "level": "B1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: una reunión difícil",
-     "text": "On Monday, Andrés had an important meeting at work. He had prepared a presentation, but the projector did not work, so he could not show his slides. He should have checked it the day before. His colleague, who was the team leader, was not happy, and there was some tension in the room. However, Andrés did not make an excuse. He took responsibility and said that it was his fault. He asked for a few minutes, and he found a solution: he explained his ideas without slides. In the end, the team found a compromise, and the proposal was accepted. Andrés learned from his mistake, and now he always checks everything before a meeting.",
+     "text": "On Monday, Andrés had an important meeting at work. He had prepared a presentation, but the projector did not work, so he could not show his slides. He should have checked it the day before. His colleague, who was the team leader, was not happy, and there was some tension in the room. However, Andrés did not make an excuse. He took responsibility and said that it was his fault. He asked for a few minutes, and he found a solution: he explained his ideas without slides. In the end, the team reached a compromise, and the proposal was accepted. Andrés learned from his mistake, and now he always checks everything before a meeting.",
      "tr": "El lunes Andrés tuvo una reunión importante en el trabajo. Había preparado una presentación, pero el proyector no funcionó, así que no pudo mostrar sus diapositivas. Debería haberlo revisado el día anterior. Su colega, que era el líder del equipo, no estaba contento y había algo de tensión en la sala. Sin embargo, Andrés no puso una excusa. Asumió la responsabilidad y dijo que era su culpa. Pidió unos minutos y encontró una solución: explicó sus ideas sin diapositivas. Al final, el equipo llegó a un acuerdo y la propuesta fue aceptada. Andrés aprendió de su error y ahora siempre revisa todo antes de una reunión.",
      "question": "What was the problem at the meeting?",
      "options": [
@@ -905,7 +900,7 @@
     {
      "type": "reading",
      "title": "Lectura: una reunión difícil",
-     "text": "On Monday, Andrés had an important meeting at work. He had prepared a presentation, but the projector did not work, so he could not show his slides. He should have checked it the day before. His colleague, who was the team leader, was not happy, and there was some tension in the room. However, Andrés did not make an excuse. He took responsibility and said that it was his fault. He asked for a few minutes, and he found a solution: he explained his ideas without slides. In the end, the team found a compromise, and the proposal was accepted. Andrés learned from his mistake, and now he always checks everything before a meeting.",
+     "text": "On Monday, Andrés had an important meeting at work. He had prepared a presentation, but the projector did not work, so he could not show his slides. He should have checked it the day before. His colleague, who was the team leader, was not happy, and there was some tension in the room. However, Andrés did not make an excuse. He took responsibility and said that it was his fault. He asked for a few minutes, and he found a solution: he explained his ideas without slides. In the end, the team reached a compromise, and the proposal was accepted. Andrés learned from his mistake, and now he always checks everything before a meeting.",
      "tr": "El lunes Andrés tuvo una reunión importante en el trabajo. Había preparado una presentación, pero el proyector no funcionó, así que no pudo mostrar sus diapositivas. Debería haberlo revisado el día anterior. Su colega, que era el líder del equipo, no estaba contento y había algo de tensión en la sala. Sin embargo, Andrés no puso una excusa. Asumió la responsabilidad y dijo que era su culpa. Pidió unos minutos y encontró una solución: explicó sus ideas sin diapositivas. Al final, el equipo llegó a un acuerdo y la propuesta fue aceptada. Andrés aprendió de su error y ahora siempre revisa todo antes de una reunión.",
      "question": "What did Andrés do?",
      "options": [
@@ -923,7 +918,7 @@
     {
      "type": "reading",
      "title": "Lectura: una reunión difícil",
-     "text": "On Monday, Andrés had an important meeting at work. He had prepared a presentation, but the projector did not work, so he could not show his slides. He should have checked it the day before. His colleague, who was the team leader, was not happy, and there was some tension in the room. However, Andrés did not make an excuse. He took responsibility and said that it was his fault. He asked for a few minutes, and he found a solution: he explained his ideas without slides. In the end, the team found a compromise, and the proposal was accepted. Andrés learned from his mistake, and now he always checks everything before a meeting.",
+     "text": "On Monday, Andrés had an important meeting at work. He had prepared a presentation, but the projector did not work, so he could not show his slides. He should have checked it the day before. His colleague, who was the team leader, was not happy, and there was some tension in the room. However, Andrés did not make an excuse. He took responsibility and said that it was his fault. He asked for a few minutes, and he found a solution: he explained his ideas without slides. In the end, the team reached a compromise, and the proposal was accepted. Andrés learned from his mistake, and now he always checks everything before a meeting.",
      "tr": "El lunes Andrés tuvo una reunión importante en el trabajo. Había preparado una presentación, pero el proyector no funcionó, así que no pudo mostrar sus diapositivas. Debería haberlo revisado el día anterior. Su colega, que era el líder del equipo, no estaba contento y había algo de tensión en la sala. Sin embargo, Andrés no puso una excusa. Asumió la responsabilidad y dijo que era su culpa. Pidió unos minutos y encontró una solución: explicó sus ideas sin diapositivas. Al final, el equipo llegó a un acuerdo y la propuesta fue aceptada. Andrés aprendió de su error y ahora siempre revisa todo antes de una reunión.",
      "question": "What happened in the end?",
      "options": [
@@ -964,7 +959,7 @@
       ]
      ],
      "minWords": 40,
-     "model": "Last month, I made a mistake in my homework. I should have checked it before I sent it. I felt guilty, but I did not make an excuse. I was responsible, and I talked to my teacher. I learned from this mistake.",
+     "model": "Last month, I made a mistake in my homework. I should have checked it before I sent it. I felt guilty, but I didn't make an excuse. I was responsible, and I talked to my teacher. I learned from this mistake.",
      "modelTr": "El mes pasado cometí un error en mi tarea. Debería haberla revisado antes de enviarla. Me sentí culpable, pero no puse una excusa. Yo era responsable y hablé con mi profesor. Aprendí de este error."
     }
    ]

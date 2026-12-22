@@ -165,7 +165,10 @@
    ],
    "choices": [
     "will",
-    "won't"
+    "won't",
+    "am",
+    "are",
+    "wills"
    ]
   },
   {
@@ -199,8 +202,8 @@
      "tr": "¿Quieres salir esta noche?"
     },
     {
-     "text": "My friends and I [hang] [out] on Saturday.",
-     "tr": "Mis amigos y yo pasamos el rato el sábado."
+     "text": "My friends and I [hang] [out] on Saturdays.",
+     "tr": "Mis amigos y yo pasamos el rato los sábados."
     },
     {
      "text": "There is a big [mall] near my house.",
@@ -208,15 +211,15 @@
     },
     {
      "text": "My grandfather takes a [nap] after lunch.",
-     "tr": "Mi abuelo toma una siesta después del almuerzo."
+     "tr": "Mi abuelo hace una siesta después del almuerzo."
     },
     {
      "text": "We [chat] on the phone every night.",
      "tr": "Charlamos por teléfono todas las noches."
     },
     {
-     "text": "I have an [errand] to do in the afternoon.",
-     "tr": "Tengo una diligencia que hacer en la tarde."
+     "text": "I have to run an [errand] this afternoon.",
+     "tr": "Tengo que hacer una diligencia esta tarde."
     }
    ],
    "choices": [
@@ -295,7 +298,7 @@
     },
     {
      "text": "Are you [ready] to go?",
-     "tr": "¿Estás listo para irse?"
+     "tr": "¿Estás listo para irte?"
     },
     {
      "text": "I need to [pack] my suitcase tonight.",
@@ -501,7 +504,7 @@
      "tr": "Puede que llueva esta noche."
     },
     {
-     "text": "She [may] come to the party.",
+     "text": "She [might] come to the party.",
      "tr": "Puede que ella venga a la fiesta."
     },
     {
@@ -509,7 +512,7 @@
      "tr": "Puede que nos quedemos en casa este fin de semana."
     },
     {
-     "text": "They [may] not have time.",
+     "text": "They [might] not have time.",
      "tr": "Puede que ellos no tengan tiempo."
     },
     {
@@ -519,7 +522,9 @@
    ],
    "choices": [
     "might",
-    "may"
+    "mights",
+    "to",
+    "is"
    ]
   },
   {
@@ -644,7 +649,7 @@
        "text": "I might go to the mall with my sister."
       }
      ],
-     "question": "What will the man do on Saturday?",
+     "question": "What is the man going to do on Saturday?",
      "options": [
       "Sleep in",
       "Go to the mall",
@@ -704,12 +709,12 @@
      "turns": [
       {
        "s": "N",
-       "text": "Good morning. Our flight will take off at ten. Please board now and put your luggage under the seat."
+       "text": "Good morning. Our flight will take off at ten. Please board now and put your bag under the seat."
       }
      ],
-     "question": "What do they have to do now?",
+     "question": "What do people have to do now?",
      "options": [
-      "Board and put their luggage under the seat",
+      "Board and put their bags under the seat",
       "Wait outside",
       "Buy tickets"
      ],
@@ -721,7 +726,7 @@
   {
    "id": "en-a2-r-lectura-un-fin-de-semana-en-cali",
    "unit": "en-a2-planes",
-   "title": "Lectura: Lectura: un fin de semana en Cali",
+   "title": "Lectura: un fin de semana en Cali",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -730,7 +735,7 @@
      "title": "Lectura: un fin de semana en Cali",
      "text": "This weekend, I am going to visit my cousin in Cali. I am going to take the bus on Friday night, so I need to pack my luggage. The forecast says it will be hot, but there is a chance of rain on Sunday. On Saturday, we are going to hang out at the mall and play a match with his friends. I might sleep in on Sunday. I really look forward to seeing him.",
      "tr": "Este fin de semana voy a visitar a mi primo en Cali. Voy a tomar el bus el viernes en la noche, así que tengo que empacar mi equipaje. El pronóstico dice que hará calor, pero hay posibilidad de lluvia el domingo. El sábado vamos a pasar el rato en el centro comercial y a jugar un partido con sus amigos. Puede que duerma hasta tarde el domingo. Tengo muchas ganas de verlo.",
-     "question": "Where am I going?",
+     "question": "Where is the writer going?",
      "options": [
       "To Cali",
       "To Bogota",

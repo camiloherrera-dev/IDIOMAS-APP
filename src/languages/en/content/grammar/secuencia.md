@@ -8,7 +8,7 @@ order: 239
 ## La regla
 Para ordenar los pasos de una receta o de una historia:
 - **First** (primero), **then** o **next** (luego), **after that** (después de eso), **finally** (por último).
-- Después de la palabra de secuencia va una **coma**: *First, wash the potatoes.*
+- Después de la palabra de secuencia va una **coma**: *First, wash the potatoes.* Con **then** casi nunca se pone: *Then cut them.*
 - **Meanwhile** = «mientras tanto» (dos cosas a la vez). **Until** = «hasta que»: *Stir the soup until it is hot.*
 - En una receta se usa el **imperativo** (verbo base, sin *you*): *Chop the onion.*
 

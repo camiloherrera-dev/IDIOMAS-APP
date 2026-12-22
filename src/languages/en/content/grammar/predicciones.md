@@ -19,7 +19,7 @@ Es como «seguro que», «quizás» y «es probable que» en español.
 ```ejemplos
 It will be hot tomorrow. | Mañana hará calor.
 It may rain this afternoon. | Puede que llueva esta tarde.
-We might not have enough water next year. | Puede que no tengamos suficiente agua el próximo año.
+I think it won't rain tomorrow. | Creo que mañana no va a llover.
 Prices are likely to go up. | Es probable que los precios suban.
 I think cars will be cheaper. | Creo que los carros serán más baratos.
 The weather is unlikely to change. | Es poco probable que el clima cambie.

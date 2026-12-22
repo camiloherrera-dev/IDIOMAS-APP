@@ -21,5 +21,5 @@ We do not have much information about the company. | No tenemos mucha informaci√
 There are many jobs in the city. | Hay muchos trabajos en la ciudad.
 We have a little time before the meeting. | Tenemos un poco de tiempo antes de la reuni√≥n.
 She gave me some good news. | Ella me dio algunas buenas noticias.
-Much work is done at home now. | Hoy se hace mucho trabajo en casa.
+There is not much work today. | Hoy no hay mucho trabajo.
 ```

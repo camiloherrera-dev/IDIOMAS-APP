@@ -1,6 +1,6 @@
 ---
 title: Presente continuo: lo que pasa ahora
-summary: I am raining? No: It is raining
+summary: am, is, are + -ing: It is raining
 level: A1
 order: 132
 ---

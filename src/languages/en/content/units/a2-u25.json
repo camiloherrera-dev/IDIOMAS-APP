@@ -30,8 +30,8 @@
      "tr": "El perrito es mi personaje favorito."
     },
     {
-     "text": "The [plot] is very easy.",
-     "tr": "La trama es muy fácil."
+     "text": "The [plot] is easy to follow.",
+     "tr": "La trama es fácil de seguir."
     },
     {
      "text": "I love that [scene].",
@@ -124,7 +124,7 @@
     },
     {
      "text": "The game was very [exciting].",
-     "tr": "El juego fue muy emocionante."
+     "tr": "El partido fue muy emocionante."
     },
     {
      "text": "I am [bored].",
@@ -237,7 +237,9 @@
     "interested",
     "interesting",
     "surprised",
-    "confusing"
+    "confusing",
+    "surprising",
+    "confused"
    ]
   },
   {
@@ -748,7 +750,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "Who is your favorite singer?"
+       "text": "What music do you like?"
       },
       {
        "s": "M",
@@ -773,7 +775,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "And now, on channel five, the last show of our favorite season. The main character will find the villain. Don't miss the ending!"
+       "text": "And now, on channel five, the last show of the season. The main character will find the villain. Don't miss the ending!"
       }
      ],
      "question": "What will the main character do?",
@@ -790,7 +792,7 @@
   {
    "id": "en-a2-r-lectura-una-noche-de-cine",
    "unit": "en-a2-series",
-   "title": "Lectura: Lectura: una noche de cine",
+   "title": "Lectura: una noche de cine",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -799,11 +801,11 @@
      "title": "Lectura: una noche de cine",
      "text": "Last night, I was watching a movie on my laptop when the light went off. The movie was scary, and I was already a little scared. The main character was hiding from a villain, and I was hiding under a blanket! Then the light came back. At the end, the police trapped the villain. The ending was exciting, but the plot was a little confusing. I rate it four stars.",
      "tr": "Anoche estaba viendo una película en mi portátil cuando se fue la luz. La película daba miedo y yo ya estaba un poco asustado. El personaje principal se escondía de un villano ¡y yo me escondía debajo de una cobija! Luego volvió la luz. Al final, la policía atrapó al villano. El final fue emocionante, pero la trama fue un poco confusa. La califico con cuatro estrellas.",
-     "question": "What was I doing when the light went off?",
+     "question": "What was the writer doing when the light went off?",
      "options": [
-      "I was watching a movie",
-      "I was sleeping",
-      "I was cooking"
+      "The writer was watching a movie",
+      "The writer was sleeping",
+      "The writer was cooking"
      ],
      "answer": 0,
      "part": [
@@ -816,11 +818,11 @@
      "title": "Lectura: una noche de cine",
      "text": "Last night, I was watching a movie on my laptop when the light went off. The movie was scary, and I was already a little scared. The main character was hiding from a villain, and I was hiding under a blanket! Then the light came back. At the end, the police trapped the villain. The ending was exciting, but the plot was a little confusing. I rate it four stars.",
      "tr": "Anoche estaba viendo una película en mi portátil cuando se fue la luz. La película daba miedo y yo ya estaba un poco asustado. El personaje principal se escondía de un villano ¡y yo me escondía debajo de una cobija! Luego volvió la luz. Al final, la policía atrapó al villano. El final fue emocionante, pero la trama fue un poco confusa. La califico con cuatro estrellas.",
-     "question": "What did I do under the blanket?",
+     "question": "What did the writer do under the blanket?",
      "options": [
-      "I hid",
-      "I slept",
-      "I ate popcorn"
+      "The writer hid",
+      "The writer slept",
+      "The writer ate popcorn"
      ],
      "answer": 0,
      "part": [
@@ -833,7 +835,7 @@
      "title": "Lectura: una noche de cine",
      "text": "Last night, I was watching a movie on my laptop when the light went off. The movie was scary, and I was already a little scared. The main character was hiding from a villain, and I was hiding under a blanket! Then the light came back. At the end, the police trapped the villain. The ending was exciting, but the plot was a little confusing. I rate it four stars.",
      "tr": "Anoche estaba viendo una película en mi portátil cuando se fue la luz. La película daba miedo y yo ya estaba un poco asustado. El personaje principal se escondía de un villano ¡y yo me escondía debajo de una cobija! Luego volvió la luz. Al final, la policía atrapó al villano. El final fue emocionante, pero la trama fue un poco confusa. La califico con cuatro estrellas.",
-     "question": "What do I think of the plot?",
+     "question": "What does the writer think of the plot?",
      "options": [
       "It was a little confusing",
       "It was hilarious",
@@ -868,8 +870,8 @@
       ]
      ],
      "minWords": 35,
-     "model": "I watched a new show last week. The plot was easy and the main character was boring. It was a waste of time, so I only give it two stars. My brother likes it, but I prefer funny movies.",
-     "modelTr": "Vi una serie nueva la semana pasada. La trama era fácil y el personaje principal aburrido. Fue una pérdida de tiempo, así que solo le doy dos estrellas. A mi hermano le gusta, pero yo prefiero las películas graciosas."
+     "model": "I watched a new show last week. The plot was simple and the main character was boring. It was a waste of time, so I only give it two stars. My brother likes it, but I prefer funny movies.",
+     "modelTr": "Vi una serie nueva la semana pasada. La trama era sencilla y el personaje principal aburrido. Fue una pérdida de tiempo, así que solo le doy dos estrellas. A mi hermano le gusta, pero yo prefiero las películas graciosas."
     }
    ]
   },

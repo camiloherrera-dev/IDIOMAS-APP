@@ -316,7 +316,7 @@
     },
     {
      "text": "A [herd] of cows crossed the river.",
-     "tr": "Una manada de vacas cruzó el río."
+     "tr": "Un rebaño de vacas cruzó el río."
     },
     {
      "text": "A [swarm] of insects flew over the garden.",
@@ -950,7 +950,7 @@
     },
     {
      "text": "My birthday [coincides] with the holiday this year.",
-     "tr": "Mi cumpleaños coincide con el feriado este año."
+     "tr": "Mi cumpleaños cae en día festivo este año."
     },
     {
      "text": "This phone is [compatible] with all computers.",
@@ -958,7 +958,7 @@
     },
     {
      "text": "The two rivers [merge] near the city.",
-     "tr": "Los dos ríos se fusionan cerca de la ciudad."
+     "tr": "Los dos ríos se unen cerca de la ciudad."
     },
     {
      "text": "The wind helps the seeds [disperse].",
@@ -1075,8 +1075,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Life changes by [natural] [selection].",
-     "tr": "La vida cambia por selección natural."
+     "text": "Species change over time through [natural] [selection].",
+     "tr": "Las especies cambian con el tiempo por selección natural."
     },
     {
      "text": "Animals must [adapt] [to] [the] [environment] to live.",
@@ -1242,11 +1242,11 @@
      "turns": [
       {
        "s": "F",
-       "text": "Look, a small lizard. Its camouflage is very good. I almost did not discern it."
+       "text": "Look, a small lizard. Its camouflage is very good. I could hardly discern it."
       },
       {
        "s": "M",
-       "text": "It is a reptile, so it needs the sun. When it gets cold, it will hibernate."
+       "text": "It's a reptile, so it needs the sun. When it gets cold, it will hibernate."
       },
       {
        "s": "F",
@@ -1254,7 +1254,7 @@
       },
       {
        "s": "M",
-       "text": "Yes, it is its niche. If the insects die out, the bird will die too."
+       "text": "Yes, that's its niche. If the insects die out, the bird will die too."
       }
      ],
      "question": "Why does the man say the bird could die?",
@@ -1324,7 +1324,7 @@
       },
       {
        "s": "M",
-       "text": "And look at the swarm over there. They pollinate the flowers."
+       "text": "And look at that swarm of insects over there. They pollinate the flowers."
       },
       {
        "s": "F",
@@ -1332,15 +1332,15 @@
       },
       {
        "s": "M",
-       "text": "That is why we must restore this place."
+       "text": "That's why we must restore this place."
       }
      ],
      "question": "Why does the man want to restore the place?",
      "options": [
       "Because many plants could die out without the insects",
-      "Because the herd is too large",
-      "Because the grass is dry",
-      "Because the lizards are sick"
+      "Because the herd is too large for the grass",
+      "Because the grass is dry and the plants die",
+      "Because the lizards are sick and need help"
      ],
      "answer": 0,
      "tr": "Dos personas hablan de los animales y las plantas de un lugar."
@@ -1350,40 +1350,40 @@
   {
    "id": "en-c1-r-lectura-vida-al-limite",
    "unit": "en-c1-biologia",
-   "title": "Lectura: Lectura: Vida al límite",
+   "title": "Lectura: Vida al límite",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: Vida al límite",
-     "text": "Life on earth is always changing. Animals and plants must adapt to the environment, or they die out. This idea, known as natural selection, says that the living things that are best adapted to a place leave more offspring. A lizard with good camouflage is less likely to be eaten, and a bird with a long beak can feed on food that others cannot reach. But nature is precarious. When a reef is exposed to warm water, the life on it can wither. When an invasive species arrives, the balance of the food chain can change quickly. Scientists try to pinpoint the causes and restore the places that were hurt. Some species are dormant for years, and then return when the conditions are right. Others, sadly, dwindle until they disappear from the wild.",
-     "tr": "La vida en la Tierra cambia siempre. Los animales y las plantas deben adaptarse al entorno o se extinguen. Esta idea, conocida como selección natural, dice que los seres vivos mejor adaptados a un lugar dejan más crías. Un lagarto con buen camuflaje tiene menos probabilidad de ser comido, y un pájaro con un pico largo puede alimentarse de comida que otros no alcanzan. Pero la naturaleza es precaria. Cuando un arrecife está expuesto a agua caliente, la vida en él puede marchitarse. Cuando llega una especie invasora, el equilibrio de la cadena alimentaria puede cambiar rápido. Los científicos intentan identificar con precisión las causas y restaurar los lugares dañados. Algunas especies están latentes durante años y luego vuelven cuando las condiciones son adecuadas. Otras, por desgracia, disminuyen hasta desaparecer del estado salvaje.",
+     "text": "Life on earth is always changing. Animals and plants must adapt to the environment, or they die out. This idea, known as natural selection, says that the living things that are best adapted to a place leave more offspring. A lizard with good camouflage is less likely to be eaten, and a bird with a long beak can feed on food that others cannot reach. Over thousands of generations, small differences like these can produce very different species. But nature is precarious. When a reef is exposed to warm water, the life on it can wither, and the fish that depend on it may become rare as well. When an invasive species arrives, the balance of the food chain can change quickly, because the new species often have no natural enemies. Scientists try to pinpoint the causes and restore the places that were hurt, although the work is slow and expensive. Some species are dormant for years, and then return when the conditions are right. Others, sadly, dwindle until they disappear from the wild. Many experts warn that human activity has made this process much faster than before. If we want to protect the variety of life, we must act while there is still time.",
+     "tr": "La vida en la Tierra cambia siempre. Los animales y las plantas deben adaptarse al entorno o se extinguen. Esta idea, conocida como selección natural, dice que los seres vivos mejor adaptados a un lugar dejan más crías. Un lagarto con buen camuflaje tiene menos probabilidad de ser comido, y un pájaro con un pico largo puede alimentarse de comida que otros no alcanzan. Con miles de generaciones, pequeñas diferencias como estas pueden producir especies muy distintas. Pero la naturaleza es precaria. Cuando un arrecife está expuesto a agua caliente, la vida en él puede marchitarse, y los peces que dependen de él también pueden volverse escasos. Cuando llega una especie invasora, el equilibrio de la cadena alimentaria puede cambiar rápido, porque las especies nuevas a menudo no tienen enemigos naturales. Los científicos intentan identificar con precisión las causas y restaurar los lugares dañados, aunque el trabajo es lento y costoso. Algunas especies están latentes durante años y luego vuelven cuando las condiciones son adecuadas. Otras, por desgracia, disminuyen hasta desaparecer del estado salvaje. Muchos expertos advierten que la actividad humana ha hecho este proceso mucho más rápido que antes. Si queremos proteger la variedad de la vida, debemos actuar mientras todavía hay tiempo.",
      "question": "What does natural selection say?",
      "options": [
       "Living things best adapted to a place leave more offspring",
-      "Animals choose where they live",
-      "Only big animals live a long time",
-      "Plants and animals never change"
+      "Animals choose the place where they want to live",
+      "Only the biggest animals can live for a long time",
+      "Plants and animals never change in any way"
      ],
      "answer": 0,
      "part": [
       1,
       3
      ],
-     "seconds": 125
+     "seconds": 180
     },
     {
      "type": "reading",
      "title": "Lectura: Vida al límite",
-     "text": "Life on earth is always changing. Animals and plants must adapt to the environment, or they die out. This idea, known as natural selection, says that the living things that are best adapted to a place leave more offspring. A lizard with good camouflage is less likely to be eaten, and a bird with a long beak can feed on food that others cannot reach. But nature is precarious. When a reef is exposed to warm water, the life on it can wither. When an invasive species arrives, the balance of the food chain can change quickly. Scientists try to pinpoint the causes and restore the places that were hurt. Some species are dormant for years, and then return when the conditions are right. Others, sadly, dwindle until they disappear from the wild.",
-     "tr": "La vida en la Tierra cambia siempre. Los animales y las plantas deben adaptarse al entorno o se extinguen. Esta idea, conocida como selección natural, dice que los seres vivos mejor adaptados a un lugar dejan más crías. Un lagarto con buen camuflaje tiene menos probabilidad de ser comido, y un pájaro con un pico largo puede alimentarse de comida que otros no alcanzan. Pero la naturaleza es precaria. Cuando un arrecife está expuesto a agua caliente, la vida en él puede marchitarse. Cuando llega una especie invasora, el equilibrio de la cadena alimentaria puede cambiar rápido. Los científicos intentan identificar con precisión las causas y restaurar los lugares dañados. Algunas especies están latentes durante años y luego vuelven cuando las condiciones son adecuadas. Otras, por desgracia, disminuyen hasta desaparecer del estado salvaje.",
-     "question": "What can happen when an invasive species arrives?",
+     "text": "Life on earth is always changing. Animals and plants must adapt to the environment, or they die out. This idea, known as natural selection, says that the living things that are best adapted to a place leave more offspring. A lizard with good camouflage is less likely to be eaten, and a bird with a long beak can feed on food that others cannot reach. Over thousands of generations, small differences like these can produce very different species. But nature is precarious. When a reef is exposed to warm water, the life on it can wither, and the fish that depend on it may become rare as well. When an invasive species arrives, the balance of the food chain can change quickly, because the new species often have no natural enemies. Scientists try to pinpoint the causes and restore the places that were hurt, although the work is slow and expensive. Some species are dormant for years, and then return when the conditions are right. Others, sadly, dwindle until they disappear from the wild. Many experts warn that human activity has made this process much faster than before. If we want to protect the variety of life, we must act while there is still time.",
+     "tr": "La vida en la Tierra cambia siempre. Los animales y las plantas deben adaptarse al entorno o se extinguen. Esta idea, conocida como selección natural, dice que los seres vivos mejor adaptados a un lugar dejan más crías. Un lagarto con buen camuflaje tiene menos probabilidad de ser comido, y un pájaro con un pico largo puede alimentarse de comida que otros no alcanzan. Con miles de generaciones, pequeñas diferencias como estas pueden producir especies muy distintas. Pero la naturaleza es precaria. Cuando un arrecife está expuesto a agua caliente, la vida en él puede marchitarse, y los peces que dependen de él también pueden volverse escasos. Cuando llega una especie invasora, el equilibrio de la cadena alimentaria puede cambiar rápido, porque las especies nuevas a menudo no tienen enemigos naturales. Los científicos intentan identificar con precisión las causas y restaurar los lugares dañados, aunque el trabajo es lento y costoso. Algunas especies están latentes durante años y luego vuelven cuando las condiciones son adecuadas. Otras, por desgracia, disminuyen hasta desaparecer del estado salvaje. Muchos expertos advierten que la actividad humana ha hecho este proceso mucho más rápido que antes. Si queremos proteger la variedad de la vida, debemos actuar mientras todavía hay tiempo.",
+     "question": "Why can an invasive species change the food chain quickly?",
      "options": [
-      "The balance of the food chain can change quickly",
-      "The reef grows faster",
-      "The animals become dormant",
-      "The water gets cleaner"
+      "Because the new species often have no natural enemies",
+      "Because the reef grows faster in warm water",
+      "Because the other animals become dormant",
+      "Because the water in the place gets cleaner"
      ],
      "answer": 0,
      "part": [
@@ -1395,14 +1395,14 @@
     {
      "type": "reading",
      "title": "Lectura: Vida al límite",
-     "text": "Life on earth is always changing. Animals and plants must adapt to the environment, or they die out. This idea, known as natural selection, says that the living things that are best adapted to a place leave more offspring. A lizard with good camouflage is less likely to be eaten, and a bird with a long beak can feed on food that others cannot reach. But nature is precarious. When a reef is exposed to warm water, the life on it can wither. When an invasive species arrives, the balance of the food chain can change quickly. Scientists try to pinpoint the causes and restore the places that were hurt. Some species are dormant for years, and then return when the conditions are right. Others, sadly, dwindle until they disappear from the wild.",
-     "tr": "La vida en la Tierra cambia siempre. Los animales y las plantas deben adaptarse al entorno o se extinguen. Esta idea, conocida como selección natural, dice que los seres vivos mejor adaptados a un lugar dejan más crías. Un lagarto con buen camuflaje tiene menos probabilidad de ser comido, y un pájaro con un pico largo puede alimentarse de comida que otros no alcanzan. Pero la naturaleza es precaria. Cuando un arrecife está expuesto a agua caliente, la vida en él puede marchitarse. Cuando llega una especie invasora, el equilibrio de la cadena alimentaria puede cambiar rápido. Los científicos intentan identificar con precisión las causas y restaurar los lugares dañados. Algunas especies están latentes durante años y luego vuelven cuando las condiciones son adecuadas. Otras, por desgracia, disminuyen hasta desaparecer del estado salvaje.",
-     "question": "What do scientists try to do?",
+     "text": "Life on earth is always changing. Animals and plants must adapt to the environment, or they die out. This idea, known as natural selection, says that the living things that are best adapted to a place leave more offspring. A lizard with good camouflage is less likely to be eaten, and a bird with a long beak can feed on food that others cannot reach. Over thousands of generations, small differences like these can produce very different species. But nature is precarious. When a reef is exposed to warm water, the life on it can wither, and the fish that depend on it may become rare as well. When an invasive species arrives, the balance of the food chain can change quickly, because the new species often have no natural enemies. Scientists try to pinpoint the causes and restore the places that were hurt, although the work is slow and expensive. Some species are dormant for years, and then return when the conditions are right. Others, sadly, dwindle until they disappear from the wild. Many experts warn that human activity has made this process much faster than before. If we want to protect the variety of life, we must act while there is still time.",
+     "tr": "La vida en la Tierra cambia siempre. Los animales y las plantas deben adaptarse al entorno o se extinguen. Esta idea, conocida como selección natural, dice que los seres vivos mejor adaptados a un lugar dejan más crías. Un lagarto con buen camuflaje tiene menos probabilidad de ser comido, y un pájaro con un pico largo puede alimentarse de comida que otros no alcanzan. Con miles de generaciones, pequeñas diferencias como estas pueden producir especies muy distintas. Pero la naturaleza es precaria. Cuando un arrecife está expuesto a agua caliente, la vida en él puede marchitarse, y los peces que dependen de él también pueden volverse escasos. Cuando llega una especie invasora, el equilibrio de la cadena alimentaria puede cambiar rápido, porque las especies nuevas a menudo no tienen enemigos naturales. Los científicos intentan identificar con precisión las causas y restaurar los lugares dañados, aunque el trabajo es lento y costoso. Algunas especies están latentes durante años y luego vuelven cuando las condiciones son adecuadas. Otras, por desgracia, disminuyen hasta desaparecer del estado salvaje. Muchos expertos advierten que la actividad humana ha hecho este proceso mucho más rápido que antes. Si queremos proteger la variedad de la vida, debemos actuar mientras todavía hay tiempo.",
+     "question": "What does the writer suggest about human activity?",
      "options": [
-      "Find the causes and restore places that were hurt",
-      "Move all the animals to a farm",
-      "Stop the volcanoes",
-      "Count the feathers"
+      "It has made the loss of species much faster",
+      "It has helped most species to adapt",
+      "It has not changed anything in nature",
+      "It has stopped the problem of the reefs"
      ],
      "answer": 0,
      "part": [
@@ -1434,9 +1434,9 @@
        "adapts"
       ]
      ],
-     "minWords": 35,
-     "model": "Some species die out because they cannot adapt to the environment when it changes. If an invasive species arrives, or if the water gets too warm, they can be exposed to danger. Their numbers dwindle, and in the end they disappear from the wild.",
-     "modelTr": "Escribe sobre por qué algunas especies se extinguen."
+     "minWords": 100,
+     "model": "Some species die out because they cannot adapt to the environment when it changes. If an invasive species arrives, or if the water gets too warm, they can be exposed to danger. Their numbers dwindle, and in the end they disappear from the wild. Human activity makes the problem worse, because people change the places where animals and plants live. In my opinion, scientists should study each species carefully, so that they can pinpoint the cause of the danger. Governments also have an important role: they can protect the natural places and make laws against the misuse of the land. If we act soon, many of these species can still be saved.",
+     "modelTr": "Algunas especies se extinguen porque no pueden adaptarse al entorno cuando este cambia. Si llega una especie invasora, o si el agua se calienta demasiado, pueden quedar expuestas al peligro. Su número disminuye y, al final, desaparecen del estado salvaje. La actividad humana empeora el problema, porque las personas cambian los lugares donde viven los animales y las plantas. En mi opinión, los científicos deberían estudiar cada especie con cuidado para identificar con precisión la causa del peligro. Los gobiernos también tienen un papel importante: pueden proteger los lugares naturales y hacer leyes contra el mal uso de la tierra. Si actuamos pronto, muchas de estas especies todavía pueden salvarse."
     }
    ]
   },

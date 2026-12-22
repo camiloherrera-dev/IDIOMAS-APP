@@ -9,6 +9,7 @@ order: 119
 El **presente simple** sirve para rutinas y hechos: *I work in an office*. Con *I, you, we, they* el verbo
 no cambia. Con **he, she, it** añade **-s**: *he works*, *she eats*.
 Si el verbo termina en **-o, -ch, -sh, -s, -x** añade **-es**: *she goes*, *he watches*, *she washes*.
+Consonante + **-y** cambia a **-ies**: *carry → carries*, *try → tries*. Y *have* es irregular: *she has*.
 
 ## Ejemplos
 

@@ -12,6 +12,7 @@ Los artículos en inglés se usan distinto que en español:
 - **Sin artículo** para generalizar con plurales o incontables: *Education is important*, *I like music*, *Politics is interesting*.
 - Con **instituciones** (*prison, hospital, school, church*) se omite **the** cuando hablas de su función: *He is in prison* (cumple condena), pero *I am going to the prison* (el edificio). En inglés de EE. UU., *in the hospital* lleva **the**.
 En español dices «la historia es importante»; en inglés generalizando solo decimos *History is important*.
+Compara: *I love music* (la música en general) y *I love the music in this movie* (una música concreta).
 
 ## Ejemplos
 
@@ -19,7 +20,7 @@ En español dices «la historia es importante»; en inglés generalizando solo d
 The mayor is in the town hall. | El alcalde está en la alcaldía.
 My brother is in the hospital today. | Mi hermano está en el hospital hoy.
 The internet is very useful. | El internet es muy útil.
-I want to go to the cinema tonight. | Quiero ir al cine esta noche.
+My aunt is an artist. | Mi tía es artista.
 The sun is hot in summer. | El sol es caliente en verano.
-I read the newspaper every day. | Leo el periódico todos los días.
+I need a pen. | Necesito un lapicero.
 ```

@@ -9,10 +9,10 @@ order: 316
 Más palabras para hablar de cantidades:
 - **several** («varios») va con sustantivo plural: *I have several friends*.
 - **hardly any** («casi nada, casi ninguno»): *There is hardly any milk*. **Hardly ever** = «casi nunca».
-- **barely** es «apenas»: *I have barely any time*.
+- **barely** es «apenas»: *I barely have any time*.
 - **neither of** («ninguno de los dos») lleva verbo en singular: *Neither of my brothers has a car*.
-- **either of** («cualquiera de los dos»): *You can use either card*.
-Estas palabras ya son negativas, así que **no** uses *not* con ellas.
+- **either** («cualquiera de los dos») va con sustantivo singular: *You can use either card*. Con **of** va en plural: *either of the cards*.
+**Hardly**, **barely** y **neither** ya son negativas, así que **no** uses *not* con ellas: *I can hardly see*, no *I can't hardly see*. **Either** sí puede ir con *not*: *I don't like either of them*.
 
 ## Ejemplos
 

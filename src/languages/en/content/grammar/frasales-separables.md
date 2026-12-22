@@ -18,6 +18,6 @@ Please turn it on. | Por favor, enciéndelo.
 Plug the charger in. | Conecta el cargador.
 The light is on. Turn it off. | La luz está encendida. Apágala.
 Pick it up, please. | Recógelo, por favor.
-I have my keys. Please don't pick them up. | Tengo mis llaves. Por favor, no las recojas.
+Your shoes are on the floor. Please pick them up. | Tus zapatos están en el piso. Por favor, recógelos.
 Plug it in, please. | Conéctalo, por favor.
 ```

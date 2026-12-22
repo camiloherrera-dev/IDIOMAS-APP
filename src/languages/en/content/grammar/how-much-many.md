@@ -18,4 +18,5 @@ How much are these shoes? | ¿Cuánto cuestan estos zapatos?
 How many shoes do you have? | ¿Cuántos zapatos tienes?
 How much milk do you have? | ¿Cuánta leche tienes?
 How many books are there? | ¿Cuántos libros hay?
+How many children do you have? | ¿Cuántos hijos tienes?
 ```

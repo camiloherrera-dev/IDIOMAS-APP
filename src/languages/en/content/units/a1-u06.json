@@ -310,7 +310,7 @@
     },
     {
      "text": "The clock is [above] the door.",
-     "tr": "El reloj está sobre la puerta."
+     "tr": "El reloj está arriba de la puerta."
     },
     {
      "text": "The cat is [inside] the box, and the dog is [outside].",
@@ -399,8 +399,8 @@
      "tr": "Pongo mis llaves sobre la mesa."
     },
     {
-     "text": "I can't [find] my keys. [Look] at the desk!",
-     "tr": "No encuentro mis llaves. ¡Mira el escritorio!"
+     "text": "I can't [find] my keys. [Look] on the desk!",
+     "tr": "No encuentro mis llaves. ¡Mira en el escritorio!"
     },
     {
      "text": "I [need] my phone. Please [stand] next to the door.",
@@ -521,6 +521,10 @@
      "tr": "La cama está entre la ventana y el escritorio."
     },
     {
+     "text": "The clock is [above] the door.",
+     "tr": "El reloj está arriba de la puerta."
+    },
+    {
      "text": "The garden is [behind] the house.",
      "tr": "El jardín está detrás de la casa."
     }
@@ -530,7 +534,8 @@
     "on",
     "under",
     "between",
-    "behind"
+    "behind",
+    "above"
    ]
   },
   {
@@ -555,8 +560,8 @@
      "question": "¿Dónde está el celular?",
      "options": [
       "Sobre la mesa, junto a la lámpara",
-      "En la cocina",
-      "Debajo de la silla"
+      "Sobre la silla, junto a la lámpara",
+      "Sobre la mesa, junto a la ventana"
      ],
      "answer": 0,
      "tr": "Dos personas buscan un celular."
@@ -566,7 +571,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "Is there a garden in your house?"
+       "text": "Does your house have a garden?"
       },
       {
        "s": "F",
@@ -591,14 +596,14 @@
       },
       {
        "s": "M",
-       "text": "There are three rooms: a bedroom, a bathroom and a living room. And the kitchen is big."
+       "text": "There are four rooms: a bedroom, a bathroom, a living room and a kitchen. The kitchen is big."
       }
      ],
      "question": "¿Cuántos cuartos tiene el apartamento?",
      "options": [
-      "Tres",
       "Cuatro",
-      "Dos"
+      "Tres",
+      "Cinco"
      ],
      "answer": 0,
      "tr": "Una mujer pregunta por un apartamento."
@@ -625,20 +630,20 @@
   {
    "id": "en-a1-r-lectura-mi-apartamento",
    "unit": "en-a1-casa",
-   "title": "Lectura: Lectura: mi apartamento",
+   "title": "Lectura: mi apartamento",
    "level": "A1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: mi apartamento",
-     "text": "My name is Pedro. I live in a small apartment in Medellin. There are three rooms: a bedroom, a bathroom and a living room. The kitchen is big. In the living room, there is a table, two chairs and a television. There is a picture above the television. There is a mirror in the bathroom. I do not have a garden, but I am happy.",
-     "tr": "Me llamo Pedro. Vivo en un apartamento pequeño en Medellín. Hay tres cuartos: un dormitorio, un baño y una sala. La cocina es grande. En la sala hay una mesa, dos sillas y un televisor. Hay un cuadro sobre el televisor. Hay un espejo en el baño. No tengo jardín, pero soy feliz.",
+     "text": "My name is Pedro. I live in a small apartment in Medellin. There are four rooms: a bedroom, a bathroom, a living room and a kitchen. The kitchen is big. In the living room, there is a table, two chairs and a television. There is a picture above the television. There is a mirror in the bathroom. I do not have a garden, but I am happy.",
+     "tr": "Me llamo Pedro. Vivo en un apartamento pequeño en Medellín. Hay cuatro cuartos: una habitación, un baño, una sala y una cocina. La cocina es grande. En la sala hay una mesa, dos sillas y un televisor. Hay un cuadro arriba del televisor. Hay un espejo en el baño. No tengo jardín, pero soy feliz.",
      "question": "¿Cuántos cuartos hay en el apartamento?",
      "options": [
+      "Cuatro",
       "Tres",
-      "Dos",
-      "Cuatro"
+      "Cinco"
      ],
      "answer": 0,
      "part": [
@@ -649,9 +654,9 @@
     {
      "type": "reading",
      "title": "Lectura: mi apartamento",
-     "text": "My name is Pedro. I live in a small apartment in Medellin. There are three rooms: a bedroom, a bathroom and a living room. The kitchen is big. In the living room, there is a table, two chairs and a television. There is a picture above the television. There is a mirror in the bathroom. I do not have a garden, but I am happy.",
-     "tr": "Me llamo Pedro. Vivo en un apartamento pequeño en Medellín. Hay tres cuartos: un dormitorio, un baño y una sala. La cocina es grande. En la sala hay una mesa, dos sillas y un televisor. Hay un cuadro sobre el televisor. Hay un espejo en el baño. No tengo jardín, pero soy feliz.",
-     "question": "¿Qué hay sobre el televisor?",
+     "text": "My name is Pedro. I live in a small apartment in Medellin. There are four rooms: a bedroom, a bathroom, a living room and a kitchen. The kitchen is big. In the living room, there is a table, two chairs and a television. There is a picture above the television. There is a mirror in the bathroom. I do not have a garden, but I am happy.",
+     "tr": "Me llamo Pedro. Vivo en un apartamento pequeño en Medellín. Hay cuatro cuartos: una habitación, un baño, una sala y una cocina. La cocina es grande. En la sala hay una mesa, dos sillas y un televisor. Hay un cuadro arriba del televisor. Hay un espejo en el baño. No tengo jardín, pero soy feliz.",
+     "question": "¿Qué hay arriba del televisor?",
      "options": [
       "Un cuadro",
       "Una lámpara",
@@ -666,8 +671,8 @@
     {
      "type": "reading",
      "title": "Lectura: mi apartamento",
-     "text": "My name is Pedro. I live in a small apartment in Medellin. There are three rooms: a bedroom, a bathroom and a living room. The kitchen is big. In the living room, there is a table, two chairs and a television. There is a picture above the television. There is a mirror in the bathroom. I do not have a garden, but I am happy.",
-     "tr": "Me llamo Pedro. Vivo en un apartamento pequeño en Medellín. Hay tres cuartos: un dormitorio, un baño y una sala. La cocina es grande. En la sala hay una mesa, dos sillas y un televisor. Hay un cuadro sobre el televisor. Hay un espejo en el baño. No tengo jardín, pero soy feliz.",
+     "text": "My name is Pedro. I live in a small apartment in Medellin. There are four rooms: a bedroom, a bathroom, a living room and a kitchen. The kitchen is big. In the living room, there is a table, two chairs and a television. There is a picture above the television. There is a mirror in the bathroom. I do not have a garden, but I am happy.",
+     "tr": "Me llamo Pedro. Vivo en un apartamento pequeño en Medellín. Hay cuatro cuartos: una habitación, un baño, una sala y una cocina. La cocina es grande. En la sala hay una mesa, dos sillas y un televisor. Hay un cuadro arriba del televisor. Hay un espejo en el baño. No tengo jardín, pero soy feliz.",
      "question": "¿Tiene jardín Pedro?",
      "options": [
       "No",

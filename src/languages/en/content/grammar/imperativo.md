@@ -17,5 +17,5 @@ Go straight for two blocks. | Sigue derecho dos cuadras.
 Cross the street here. | Cruza la calle aquí.
 Don't stop here. | No pares aquí.
 Follow this road. | Sigue esta carretera.
-Please stop at the light. | Por favor, párate en el semáforo.
+Please stop at the light. | Por favor, para en el semáforo.
 ```

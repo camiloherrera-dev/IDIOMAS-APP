@@ -13,6 +13,7 @@ Los modales + **have + participio** hablan del pasado con matices:
 - **should have** = lo correcto era hacerlo, pero no se hizo: *I should have gone to the doctor earlier*.
 - **needn't have** = lo hiciste, pero no hacía falta: *You needn't have bought flowers*.
 No uses *mustn't have* para negar una deducción: se dice **can't have**.
+En Estados Unidos *needn't have* suena formal o británico; lo habitual es *You didn't have to buy flowers*.
 
 ## Ejemplos
 
@@ -22,5 +23,5 @@ You needn't have bought flowers. | No hacía falta que compraras flores.
 She might have taken the wrong bus. | Puede que haya tomado el bus equivocado.
 They must have left early; the room is empty. | Deben de haberse ido temprano; el cuarto está vacío.
 I should have gone to the doctor earlier. | Debería haber ido al médico antes.
-It could have been worse. | Pudo haber sido peor.
+They must have been very tired after the trip. | Debían de estar muy cansados después del viaje.
 ```

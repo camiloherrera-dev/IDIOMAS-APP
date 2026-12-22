@@ -17,4 +17,5 @@ This is Carlos's dog. | Este es el perro de Carlos.
 My mother's name is Maria. | El nombre de mi mamá es María.
 Sofia's hair is long. | El pelo de Sofía es largo.
 The boy's cat is small. | El gato del niño es pequeño.
+The girl's hair is long. | El pelo de la niña es largo.
 ```

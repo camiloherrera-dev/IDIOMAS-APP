@@ -2,114 +2,14 @@
  "level": "C1",
  "items": [
   {
-   "id": "en-x-c1-gram-93954f83",
+   "id": "en-x-c1-gram-01ae981a",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "It _____ the noise that made me lose track of time.",
+    "prompt": "It was the lack of water _____ forced many farmers to leave.",
     "targetPrompt": true,
-    "reveal": "It was the noise that made me lose track of time.",
-    "options": [
-     "was",
-     "what",
-     "is it",
-     "did"
-    ],
-    "answer": 0
-   },
-   "guide": "enfasis-c1",
-   "tr": "Fue el ruido lo que me hizo perder la noción del tiempo."
-  },
-  {
-   "id": "en-x-c1-gram-1b5d50c7",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "_____ I need is a little more motivation.",
-    "targetPrompt": true,
-    "reveal": "What I need is a little more motivation.",
-    "options": [
-     "What",
-     "That",
-     "Which",
-     "It"
-    ],
-    "answer": 0
-   },
-   "guide": "enfasis-c1",
-   "tr": "Lo que necesito es un poco más de motivación."
-  },
-  {
-   "id": "en-x-c1-gram-0dd6c915",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "Never _____ I seen such a calm child.",
-    "targetPrompt": true,
-    "reveal": "Never have I seen such a calm child.",
-    "options": [
-     "have",
-     "I have",
-     "had been",
-     "did"
-    ],
-    "answer": 0
-   },
-   "guide": "enfasis-c1",
-   "tr": "Nunca he visto un niño tan tranquilo."
-  },
-  {
-   "id": "en-x-c1-gram-4ccdce68",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "Rarely _____ a person change at once.",
-    "targetPrompt": true,
-    "reveal": "Rarely does a person change at once.",
-    "options": [
-     "does",
-     "do",
-     "is",
-     "has"
-    ],
-    "answer": 0
-   },
-   "guide": "enfasis-c1",
-   "tr": "Rara vez una persona cambia de golpe."
-  },
-  {
-   "id": "en-x-c1-gram-489d5ac5",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "Not only _____ he refuse, but he also left the room.",
-    "targetPrompt": true,
-    "reveal": "Not only did he refuse, but he also left the room.",
-    "options": [
-     "did",
-     "has",
-     "was",
-     "does"
-    ],
-    "answer": 0
-   },
-   "guide": "enfasis-c1",
-   "tr": "No solo se negó, sino que además salió de la sala."
-  },
-  {
-   "id": "en-x-c1-gram-f4b81967",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "It was her upbringing _____ made her strong.",
-    "targetPrompt": true,
-    "reveal": "It was her upbringing that made her strong.",
+    "reveal": "It was the lack of water that forced many farmers to leave.",
     "options": [
      "that",
      "what",
@@ -119,77 +19,177 @@
     "answer": 0
    },
    "guide": "enfasis-c1",
-   "tr": "Fue su crianza lo que la hizo fuerte."
+   "tr": "Fue la falta de agua lo que obligó a muchos agricultores a irse."
   },
   {
-   "id": "en-x-c1-gram-704c649d",
+   "id": "en-x-c1-gram-41d3493c",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "If I _____ studied more, I would be a teacher now.",
+    "prompt": "_____ surprised the researchers was the speed of the change.",
     "targetPrompt": true,
-    "reveal": "If I had studied more, I would be a teacher now.",
+    "reveal": "What surprised the researchers was the speed of the change.",
+    "options": [
+     "What",
+     "That",
+     "Which",
+     "It"
+    ],
+    "answer": 0
+   },
+   "guide": "enfasis-c1",
+   "tr": "Lo que sorprendió a los investigadores fue la rapidez del cambio."
+  },
+  {
+   "id": "en-x-c1-gram-d55c080d",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Rarely _____ a government admit that it was wrong.",
+    "targetPrompt": true,
+    "reveal": "Rarely does a government admit that it was wrong.",
+    "options": [
+     "does",
+     "do",
+     "is",
+     "has"
+    ],
+    "answer": 0
+   },
+   "guide": "enfasis-c1",
+   "tr": "Rara vez un gobierno admite que se equivocó."
+  },
+  {
+   "id": "en-x-c1-gram-6e7d6a66",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Not until the results were published _____ the public learn the truth.",
+    "targetPrompt": true,
+    "reveal": "Not until the results were published did the public learn the truth.",
+    "options": [
+     "did",
+     "has",
+     "was",
+     "does"
+    ],
+    "answer": 0
+   },
+   "guide": "enfasis-c1",
+   "tr": "Solo cuando se publicaron los resultados supo el público la verdad."
+  },
+  {
+   "id": "en-x-c1-gram-3ca9de7a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Hardly _____ the speech begun when the crowd started to leave.",
+    "targetPrompt": true,
+    "reveal": "Hardly had the speech begun when the crowd started to leave.",
     "options": [
      "had",
-     "have",
-     "would have",
+     "has",
+     "did",
      "was"
     ],
     "answer": 0
    },
-   "guide": "condicionales-mixtos-c1",
-   "tr": "Si hubiera estudiado más, ahora sería maestro."
+   "guide": "enfasis-c1",
+   "tr": "Apenas había empezado el discurso cuando la multitud empezó a irse."
   },
   {
-   "id": "en-x-c1-gram-f8b4bf22",
+   "id": "en-x-c1-gram-24f804d5",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "If she were more careful, she _____ that mistake.",
+    "prompt": "What I find hard to believe _____ that nobody checked the data.",
     "targetPrompt": true,
-    "reveal": "If she were more careful, she would not have made that mistake.",
+    "reveal": "What I find hard to believe is that nobody checked the data.",
     "options": [
-     "would not have made",
-     "will not make",
-     "did not make",
-     "would not make"
+     "is",
+     "are",
+     "be",
+     "being"
+    ],
+    "answer": 0
+   },
+   "guide": "enfasis-c1",
+   "tr": "Lo que me cuesta creer es que nadie revisó los datos."
+  },
+  {
+   "id": "en-x-c1-gram-a44a5285",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "If we _____ listened to the warning, we would be safe now.",
+    "targetPrompt": true,
+    "reveal": "If we had listened to the warning, we would be safe now.",
+    "options": [
+     "had",
+     "have",
+     "would have",
+     "were"
     ],
     "answer": 0
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Si fuera más cuidadosa, no habría cometido ese error."
+   "tr": "Si hubiéramos escuchado la advertencia, ahora estaríamos a salvo."
   },
   {
-   "id": "en-x-c1-gram-832c76d1",
+   "id": "en-x-c1-gram-24a337f2",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "By next June, I _____ my thesis.",
+    "prompt": "If she were more patient, she _____ the job last year.",
     "targetPrompt": true,
-    "reveal": "By next June, I will have finished my thesis.",
+    "reveal": "If she were more patient, she would have kept the job last year.",
     "options": [
-     "will have finished",
-     "will finish",
-     "am finishing",
-     "have finished"
+     "would have kept",
+     "will keep",
+     "did keep",
+     "would keep"
     ],
     "answer": 0
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Para junio habré terminado mi tesis."
+   "tr": "Si fuera más paciente, habría conservado el trabajo el año pasado."
   },
   {
-   "id": "en-x-c1-gram-2b47e940",
+   "id": "en-x-c1-gram-8f6347c9",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "_____ I known, I would have come.",
+    "prompt": "By the end of the year, the company _____ more than a thousand workers.",
     "targetPrompt": true,
-    "reveal": "Had I known, I would have come.",
+    "reveal": "By the end of the year, the company will have hired more than a thousand workers.",
+    "options": [
+     "will have hired",
+     "will hired",
+     "is hiring",
+     "has hired"
+    ],
+    "answer": 0
+   },
+   "guide": "condicionales-mixtos-c1",
+   "tr": "Para fin de año, la empresa habrá contratado a más de mil trabajadores."
+  },
+  {
+   "id": "en-x-c1-gram-f6e84365",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ the weather been better, the match would have gone ahead.",
+    "targetPrompt": true,
+    "reveal": "Had the weather been better, the match would have gone ahead.",
     "options": [
      "Had",
      "If",
@@ -199,57 +199,57 @@
     "answer": 0
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Si lo hubiera sabido, habría venido."
+   "tr": "Si el clima hubiera sido mejor, el partido se habría jugado."
   },
   {
-   "id": "en-x-c1-gram-ebef13c4",
+   "id": "en-x-c1-gram-f922dcad",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "_____ you need help, please ask.",
+    "prompt": "_____ you have any questions, please contact me.",
     "targetPrompt": true,
-    "reveal": "Should you need help, please ask.",
+    "reveal": "Should you have any questions, please contact me.",
     "options": [
      "Should",
-     "If",
+     "Were",
      "Would",
      "Had"
     ],
     "answer": 0
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Si necesita ayuda, por favor pregunte."
+   "tr": "Si tiene alguna pregunta, por favor contácteme."
   },
   {
-   "id": "en-x-c1-gram-a0e7b94c",
+   "id": "en-x-c1-gram-eb1192e2",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "He said he _____ finish the draft by Friday.",
+    "prompt": "She told us that she _____ call us the next day.",
     "targetPrompt": true,
-    "reveal": "He said he would finish the draft by Friday.",
+    "reveal": "She told us that she would call us the next day.",
     "options": [
      "would",
-     "will",
+     "would have",
      "is",
      "has"
     ],
     "answer": 0
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Dijo que terminaría el borrador para el viernes."
+   "tr": "Nos dijo que nos llamaría al día siguiente."
   },
   {
-   "id": "en-x-c1-gram-f02db978",
+   "id": "en-x-c1-gram-5b55f27b",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The drought _____ to a water shortage.",
+    "prompt": "Heavy rain _____ to serious problems in several towns.",
     "targetPrompt": true,
-    "reveal": "The drought led to a water shortage.",
+    "reveal": "Heavy rain led to serious problems in several towns.",
     "options": [
      "led",
      "caused",
@@ -259,17 +259,17 @@
     "answer": 0
    },
    "guide": "causa-efecto-c1",
-   "tr": "La sequía llevó a una escasez de agua."
+   "tr": "Las fuertes lluvias llevaron a problemas graves en varias ciudades."
   },
   {
-   "id": "en-x-c1-gram-66c0e630",
+   "id": "en-x-c1-gram-79485c11",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The shortage was _____ by the drought.",
+    "prompt": "The delay was _____ by a technical problem.",
     "targetPrompt": true,
-    "reveal": "The shortage was caused by the drought.",
+    "reveal": "The delay was caused by a technical problem.",
     "options": [
      "caused",
      "led",
@@ -279,19 +279,19 @@
     "answer": 0
    },
    "guide": "causa-efecto-c1",
-   "tr": "La escasez fue causada por la sequía."
+   "tr": "El retraso fue causado por un problema técnico."
   },
   {
-   "id": "en-x-c1-gram-ae0002a5",
+   "id": "en-x-c1-gram-b3fd2adf",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "_____ to the drought, prices rose.",
+    "prompt": "_____ to the lack of funding, the project stopped.",
     "targetPrompt": true,
-    "reveal": "Due to the drought, prices rose.",
+    "reveal": "Owing to the lack of funding, the project stopped.",
     "options": [
-     "Due",
+     "Owing",
      "Because",
      "Since of",
      "Even"
@@ -299,17 +299,17 @@
     "answer": 0
    },
    "guide": "causa-efecto-c1",
-   "tr": "Debido a la sequía, los precios subieron."
+   "tr": "Debido a la falta de fondos, el proyecto se detuvo."
   },
   {
-   "id": "en-x-c1-gram-93bf0ca3",
+   "id": "en-x-c1-gram-f232cea8",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The blackout was the _____ of a storm.",
+    "prompt": "The fall in sales was the _____ of poor decisions.",
     "targetPrompt": true,
-    "reveal": "The blackout was the result of a storm.",
+    "reveal": "The fall in sales was the result of poor decisions.",
     "options": [
      "result",
      "cause",
@@ -319,17 +319,17 @@
     "answer": 0
    },
    "guide": "causa-efecto-c1",
-   "tr": "El apagón fue el resultado de una tormenta."
+   "tr": "La caída de las ventas fue el resultado de malas decisiones."
   },
   {
-   "id": "en-x-c1-gram-22514cd3",
+   "id": "en-x-c1-gram-7d6c5df6",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Animals _____ in the wild must find food every day.",
+    "prompt": "Students _____ in large cities often find housing expensive.",
     "targetPrompt": true,
-    "reveal": "Animals living in the wild must find food every day.",
+    "reveal": "Students living in large cities often find housing expensive.",
     "options": [
      "living",
      "lived",
@@ -339,197 +339,177 @@
     "answer": 0
    },
    "guide": "participio-c1",
-   "tr": "Los animales que viven en estado salvaje deben buscar comida cada día."
+   "tr": "Los estudiantes que viven en ciudades grandes a menudo encuentran cara la vivienda."
   },
   {
-   "id": "en-x-c1-gram-4a9770fc",
+   "id": "en-x-c1-gram-3f9496ae",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Seeds _____ by the wind can travel far.",
+    "prompt": "Water _____ from the river is used to grow rice.",
     "targetPrompt": true,
-    "reveal": "Seeds carried by the wind can travel far.",
+    "reveal": "Water taken from the river is used to grow rice.",
     "options": [
-     "carried",
-     "carrying",
-     "carry",
-     "are carry"
+     "taken",
+     "taking",
+     "take",
+     "are taken"
     ],
     "answer": 0
    },
    "guide": "participio-c1",
-   "tr": "Las semillas llevadas por el viento pueden viajar lejos."
+   "tr": "El agua tomada del río se usa para cultivar arroz."
   },
   {
-   "id": "en-x-c1-gram-926b858e",
+   "id": "en-x-c1-gram-96f8e8fb",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "_____ to danger, the animal ran away.",
+    "prompt": "_____ by the news, the crowd went home quietly.",
     "targetPrompt": true,
-    "reveal": "Exposed to danger, the animal ran away.",
+    "reveal": "Worried by the news, the crowd went home quietly.",
     "options": [
-     "Exposed",
-     "Exposing",
-     "Expose",
-     "Having expose"
+     "Worried",
+     "Worrying",
+     "Worry",
+     "Having worry"
     ],
     "answer": 0
    },
    "guide": "participio-c1",
-   "tr": "Expuesto al peligro, el animal se fue corriendo."
+   "tr": "Preocupada por la noticia, la multitud se fue a casa en silencio."
   },
   {
-   "id": "en-x-c1-gram-e0cfeb46",
+   "id": "en-x-c1-gram-061d02d4",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "By the time the army arrived, the rebels _____ left.",
+    "prompt": "When the police arrived, the thieves _____ already escaped.",
     "targetPrompt": true,
-    "reveal": "By the time the army arrived, the rebels had left.",
+    "reveal": "When the police arrived, the thieves had already escaped.",
     "options": [
      "had",
      "have",
-     "were",
-     "would"
-    ],
-    "answer": 0
-   },
-   "guide": "narrativos-c1",
-   "tr": "Cuando llegó el ejército, los rebeldes ya se habían ido."
-  },
-  {
-   "id": "en-x-c1-gram-ec71d902",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "The city _____ burning when the king came back.",
-    "targetPrompt": true,
-    "reveal": "The city was burning when the king came back.",
-    "options": [
      "was",
-     "had",
-     "is",
-     "has"
-    ],
-    "answer": 0
-   },
-   "guide": "narrativos-c1",
-   "tr": "La ciudad estaba ardiendo cuando el rey volvió."
-  },
-  {
-   "id": "en-x-c1-gram-f38bb604",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "They _____ been fighting for years before the war was over.",
-    "targetPrompt": true,
-    "reveal": "They had been fighting for years before the war was over.",
-    "options": [
-     "had",
-     "have",
-     "were",
      "would"
     ],
     "answer": 0
    },
    "guide": "narrativos-c1",
-   "tr": "Llevaban años luchando antes de que terminara la guerra."
+   "tr": "Cuando llegó la policía, los ladrones ya habían escapado."
   },
   {
-   "id": "en-x-c1-gram-ccbca681",
+   "id": "en-x-c1-gram-f1b82af0",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "It is widely _____ that sleep helps memory.",
+    "prompt": "While the guests _____ dinner, the lights went out.",
     "targetPrompt": true,
-    "reveal": "It is widely believed that sleep helps memory.",
+    "reveal": "While the guests were having dinner, the lights went out.",
     "options": [
-     "believed",
-     "believes",
-     "believing",
-     "belief"
+     "were having",
+     "are having",
+     "have had",
+     "would have"
+    ],
+    "answer": 0
+   },
+   "guide": "narrativos-c1",
+   "tr": "Mientras los invitados cenaban, se fue la luz."
+  },
+  {
+   "id": "en-x-c1-gram-555bd36b",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "He _____ been working there for ten years when the company closed.",
+    "targetPrompt": true,
+    "reveal": "He had been working there for ten years when the company closed.",
+    "options": [
+     "had",
+     "has",
+     "was",
+     "would"
+    ],
+    "answer": 0
+   },
+   "guide": "narrativos-c1",
+   "tr": "Llevaba diez años trabajando allí cuando la empresa cerró."
+  },
+  {
+   "id": "en-x-c1-gram-ba1cbd08",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "It is generally _____ that exercise improves mood.",
+    "targetPrompt": true,
+    "reveal": "It is generally agreed that exercise improves mood.",
+    "options": [
+     "agreed",
+     "agrees",
+     "agreeing",
+     "agreement"
     ],
     "answer": 0
    },
    "guide": "lenguaje-matizado",
-   "tr": "Se cree ampliamente que dormir ayuda a la memoria."
+   "tr": "En general se acepta que el ejercicio mejora el ánimo."
   },
   {
-   "id": "en-x-c1-gram-2b13a616",
+   "id": "en-x-c1-gram-d719845c",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Children _____ to learn faster when they play.",
+    "prompt": "There _____ to be a link between income and health.",
     "targetPrompt": true,
-    "reveal": "Children tend to learn faster when they play.",
+    "reveal": "There appears to be a link between income and health.",
     "options": [
-     "tend",
-     "tends",
-     "tending",
-     "are tend"
+     "appears",
+     "appear",
+     "appearing",
+     "is appear"
     ],
     "answer": 0
    },
    "guide": "lenguaje-matizado",
-   "tr": "Los niños suelen aprender más rápido cuando juegan."
+   "tr": "Parece haber una relación entre los ingresos y la salud."
   },
   {
-   "id": "en-x-c1-gram-96ec6386",
+   "id": "en-x-c1-gram-6eb6fd39",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "This is _____ the best method we have.",
+    "prompt": "It has been _____ that the plan may fail.",
     "targetPrompt": true,
-    "reveal": "This is arguably the best method we have.",
+    "reveal": "It has been suggested that the plan may fail.",
     "options": [
-     "arguably",
-     "argue",
-     "argument",
-     "argues"
+     "suggested",
+     "suggests",
+     "suggesting",
+     "to suggest"
     ],
     "answer": 0
    },
    "guide": "lenguaje-matizado",
-   "tr": "Este es posiblemente el mejor método que tenemos."
+   "tr": "Se ha sugerido que el plan podría fracasar."
   },
   {
-   "id": "en-x-c1-gram-167b5072",
+   "id": "en-x-c1-gram-044b2b0c",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The _____ in prices led to a fall in demand.",
+    "prompt": "The _____ to raise taxes surprised many people.",
     "targetPrompt": true,
-    "reveal": "The increase in prices led to a fall in demand.",
-    "options": [
-     "increase",
-     "increasing",
-     "to increase",
-     "increases"
-    ],
-    "answer": 0
-   },
-   "guide": "sustantivacion",
-   "tr": "El aumento de los precios llevó a una caída de la demanda."
-  },
-  {
-   "id": "en-x-c1-gram-c9017e32",
-   "task": "gramatica",
-   "ex": {
-    "type": "multiple-choice",
-    "question": "Elige la opción correcta",
-    "prompt": "The _____ to close the factory surprised the workers.",
-    "targetPrompt": true,
-    "reveal": "The decision to close the factory surprised the workers.",
+    "reveal": "The decision to raise taxes surprised many people.",
     "options": [
      "decision",
      "decide",
@@ -539,57 +519,77 @@
     "answer": 0
    },
    "guide": "sustantivacion",
-   "tr": "La decisión de cerrar la fábrica sorprendió a los trabajadores."
+   "tr": "La decisión de subir los impuestos sorprendió a mucha gente."
   },
   {
-   "id": "en-x-c1-gram-f294bd56",
+   "id": "en-x-c1-gram-2a39094b",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "_____ the reform was popular, the bill failed.",
+    "prompt": "A sudden _____ in unemployment surprised the experts.",
     "targetPrompt": true,
-    "reveal": "Although the reform was popular, the bill failed.",
+    "reveal": "A sudden rise in unemployment surprised the experts.",
     "options": [
-     "Although",
-     "Despite",
-     "However",
-     "In spite"
+     "rise",
+     "rising",
+     "rose",
+     "to rise"
     ],
     "answer": 0
    },
-   "guide": "concesion-c1",
-   "tr": "Aunque la reforma era popular, la ley fracasó."
+   "guide": "sustantivacion",
+   "tr": "Un aumento repentino del desempleo sorprendió a los expertos."
   },
   {
-   "id": "en-x-c1-gram-f3a6cf78",
+   "id": "en-x-c1-gram-d3f85b4d",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Popular _____ it was, the reform failed.",
+    "prompt": "The repairs were finished on time, _____ at a high cost.",
     "targetPrompt": true,
-    "reveal": "Popular though it was, the reform failed.",
+    "reveal": "The repairs were finished on time, albeit at a high cost.",
     "options": [
-     "though",
+     "albeit",
      "despite",
-     "even",
-     "however"
+     "whereas",
+     "nonetheless"
     ],
     "answer": 0
    },
    "guide": "concesion-c1",
-   "tr": "Por popular que fuera, la reforma fracasó."
+   "tr": "Las reparaciones se terminaron a tiempo, aunque a un costo alto."
   },
   {
-   "id": "en-x-c1-gram-bd5fe8da",
+   "id": "en-x-c1-gram-99a3c3f7",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The results, _____ were partial, are still ongoing.",
+    "prompt": "_____ the bad weather, the match went ahead.",
     "targetPrompt": true,
-    "reveal": "The results, which were partial, are still ongoing.",
+    "reveal": "Notwithstanding the bad weather, the match went ahead.",
+    "options": [
+     "Notwithstanding",
+     "Albeit",
+     "Whereas",
+     "Nonetheless"
+    ],
+    "answer": 0
+   },
+   "guide": "concesion-c1",
+   "tr": "A pesar del mal clima, el partido siguió adelante."
+  },
+  {
+   "id": "en-x-c1-gram-57357711",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "The report, _____ was published in May, has been widely read.",
+    "targetPrompt": true,
+    "reveal": "The report, which was published in May, has been widely read.",
     "options": [
      "which",
      "that",
@@ -599,17 +599,17 @@
     "answer": 0
    },
    "guide": "puntuacion-c1",
-   "tr": "Los resultados, que eran parciales, siguen en curso."
+   "tr": "El informe, que se publicó en mayo, ha sido muy leído."
   },
   {
-   "id": "en-x-c1-gram-7af7d273",
+   "id": "en-x-c1-gram-5308beab",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The model is fast; _____, its accuracy is low.",
+    "prompt": "The plan is cheap; _____, it is unlikely to work.",
     "targetPrompt": true,
-    "reveal": "The model is fast; however, its accuracy is low.",
+    "reveal": "The plan is cheap; however, it is unlikely to work.",
     "options": [
      "however",
      "although",
@@ -619,17 +619,17 @@
     "answer": 0
    },
    "guide": "puntuacion-c1",
-   "tr": "El modelo es rápido; sin embargo, su precisión es baja."
+   "tr": "El plan es barato; sin embargo, es poco probable que funcione."
   },
   {
-   "id": "en-x-c1-gram-e18b670d",
+   "id": "en-x-c1-gram-aa631ddf",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "She _____ out that the data were partial.",
+    "prompt": "The minister _____ out that taxes had not risen.",
     "targetPrompt": true,
-    "reveal": "She pointed out that the data were partial.",
+    "reveal": "The minister pointed out that taxes had not risen.",
     "options": [
      "pointed",
      "said",
@@ -639,526 +639,551 @@
     "answer": 0
    },
    "guide": "verbos-relato-c1",
-   "tr": "Ella señaló que los datos eran parciales."
+   "tr": "El ministro señaló que los impuestos no habían subido."
   },
   {
-   "id": "en-x-c1-gram-e003a55a",
+   "id": "en-x-c1-gram-df4c9383",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "He refused _____ the numbers.",
+    "prompt": "The company refused _____ anything about the rumors.",
     "targetPrompt": true,
-    "reveal": "He refused to disclose the numbers.",
+    "reveal": "The company refused to say anything about the rumors.",
     "options": [
-     "to disclose",
-     "disclosing",
-     "disclose",
-     "to disclosing"
+     "to say",
+     "saying",
+     "say",
+     "to saying"
     ],
     "answer": 0
    },
    "guide": "verbos-relato-c1",
-   "tr": "Él se negó a revelar las cifras."
+   "tr": "La empresa se negó a decir nada sobre los rumores."
   },
   {
-   "id": "en-x-c1-gram-2c85024a",
+   "id": "en-x-c1-gram-61dec271",
    "task": "gramatica",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "She admitted _____ a mistake.",
+    "prompt": "He denied _____ the money.",
     "targetPrompt": true,
-    "reveal": "She admitted making a mistake.",
+    "reveal": "He denied taking the money.",
     "options": [
-     "making",
-     "to make",
-     "make",
-     "to making"
+     "taking",
+     "to take",
+     "take",
+     "to taking"
     ],
     "answer": 0
    },
    "guide": "verbos-relato-c1",
-   "tr": "Ella admitió haber cometido un error."
+   "tr": "Negó haber tomado el dinero."
   },
   {
-   "id": "en-x-c1-huec-93954f83",
+   "id": "en-x-c1-huec-3415e65c",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "It ___ the noise that made me lose track of time.",
+    "text": "It was the price ___ made the customers leave.",
     "answers": [
-     "was"
+     "that",
+     "which"
     ],
-    "solution": "It was the noise that made me lose track of time."
+    "solution": "It was the price that made the customers leave."
    },
    "guide": "enfasis-c1",
-   "tr": "Fue el ruido lo que me hizo perder la noción del tiempo."
+   "tr": "Fue el precio lo que hizo que los clientes se fueran."
   },
   {
-   "id": "en-x-c1-huec-44cfce3e",
+   "id": "en-x-c1-huec-69d8e1e5",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "___ worries me is the lack of motivation.",
+    "text": "___ matters most is the quality of the evidence.",
     "answers": [
      "What"
     ],
-    "solution": "What worries me is the lack of motivation."
+    "solution": "What matters most is the quality of the evidence."
    },
    "guide": "enfasis-c1",
-   "tr": "Lo que me preocupa es la falta de motivación."
+   "tr": "Lo que más importa es la calidad de las pruebas."
   },
   {
-   "id": "en-x-c1-huec-0dd6c915",
+   "id": "en-x-c1-huec-6e666d38",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "Never ___ I seen such a calm child.",
+    "text": "Little ___ we know about the deep ocean.",
     "answers": [
-     "have"
+     "do"
     ],
-    "solution": "Never have I seen such a calm child."
+    "solution": "Little do we know about the deep ocean."
    },
    "guide": "enfasis-c1",
-   "tr": "Nunca he visto un niño tan tranquilo."
+   "tr": "Sabemos muy poco del océano profundo."
   },
   {
-   "id": "en-x-c1-huec-2b47e940",
+   "id": "en-x-c1-huec-0439ff93",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "___ I known, I would have come.",
+    "text": "___ you need anything else, call me.",
     "answers": [
-     "Had"
+     "Should"
     ],
-    "solution": "Had I known, I would have come."
+    "solution": "Should you need anything else, call me."
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Si lo hubiera sabido, habría venido."
+   "tr": "Si necesita algo más, llámeme."
   },
   {
-   "id": "en-x-c1-huec-92b1e753",
+   "id": "en-x-c1-huec-eff16e5e",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "By next June, I will ___ finished my thesis.",
-    "answers": [
-     "have"
-    ],
-    "solution": "By next June, I will have finished my thesis."
-   },
-   "guide": "condicionales-mixtos-c1",
-   "tr": "Para junio habré terminado mi tesis."
-  },
-  {
-   "id": "en-x-c1-huec-704c649d",
-   "task": "hueco",
-   "ex": {
-    "type": "gap-write",
-    "instruction": "Escribe la palabra que falta",
-    "text": "If I ___ studied more, I would be a teacher now.",
+    "text": "If they ___ left earlier, they would not have missed the train.",
     "answers": [
      "had"
     ],
-    "solution": "If I had studied more, I would be a teacher now."
+    "solution": "If they had left earlier, they would not have missed the train."
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Si hubiera estudiado más, ahora sería maestro."
+   "tr": "Si hubieran salido antes, no habrían perdido el tren."
   },
   {
-   "id": "en-x-c1-huec-f02db978",
+   "id": "en-x-c1-huec-d3b0857c",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "The drought ___ to a water shortage.",
+    "text": "The new tax ___ to a rise in prices.",
     "answers": [
-     "led"
+     "led",
+     "leads",
+     "contributed"
     ],
-    "solution": "The drought led to a water shortage."
+    "solution": "The new tax led to a rise in prices."
    },
    "guide": "causa-efecto-c1",
-   "tr": "La sequía llevó a una escasez de agua."
+   "tr": "El nuevo impuesto llevó a un aumento de precios."
   },
   {
-   "id": "en-x-c1-huec-b61c6ff8",
+   "id": "en-x-c1-huec-e9952454",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "___ to the storm, the school was closed.",
+    "text": "___ to the strike, many flights were canceled.",
     "answers": [
      "Due",
      "Owing"
     ],
-    "solution": "Due to the storm, the school was closed."
+    "solution": "Due to the strike, many flights were canceled."
    },
    "guide": "causa-efecto-c1",
-   "tr": "Debido a la tormenta, la escuela estuvo cerrada."
+   "tr": "Debido a la huelga, muchos vuelos fueron cancelados."
   },
   {
-   "id": "en-x-c1-huec-aba1d4c8",
+   "id": "en-x-c1-huec-94c9ee2c",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "The blackout was ___ by a storm.",
+    "text": "The decision was ___ by the committee last week.",
     "answers": [
-     "caused"
+     "made",
+     "reached",
+     "approved",
+     "announced",
+     "agreed",
+     "confirmed"
     ],
-    "solution": "The blackout was caused by a storm."
+    "solution": "The decision was made by the committee last week."
    },
    "guide": "causa-efecto-c1",
-   "tr": "El apagón fue causado por una tormenta."
+   "tr": "La comisión tomó la decisión la semana pasada."
   },
   {
-   "id": "en-x-c1-huec-4a9770fc",
+   "id": "en-x-c1-huec-b3f90680",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "Seeds ___ by the wind can travel far.",
+    "text": "Food ___ in small stores is often more expensive.",
     "answers": [
-     "carried"
+     "sold",
+     "bought",
+     "found",
+     "kept"
     ],
-    "solution": "Seeds carried by the wind can travel far."
+    "solution": "Food sold in small stores is often more expensive."
    },
    "guide": "participio-c1",
-   "tr": "Las semillas llevadas por el viento pueden viajar lejos."
+   "tr": "Los alimentos vendidos en tiendas pequeñas suelen ser más caros."
   },
   {
-   "id": "en-x-c1-huec-ab415385",
+   "id": "en-x-c1-huec-7f617833",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "By the time the army arrived, the rebels had ___.",
+    "text": "By the time we arrived, the show had already ___.",
     "answers": [
-     "left"
+     "started",
+     "begun",
+     "ended",
+     "finished"
     ],
-    "solution": "By the time the army arrived, the rebels had left."
+    "solution": "By the time we arrived, the show had already started."
    },
    "guide": "narrativos-c1",
-   "tr": "Cuando llegó el ejército, los rebeldes ya se habían ido."
+   "tr": "Cuando llegamos, el espectáculo ya había empezado."
   },
   {
-   "id": "en-x-c1-huec-ec71d902",
+   "id": "en-x-c1-huec-6fa94268",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "The city ___ burning when the king came back.",
+    "text": "The children ___ playing when the rain began.",
     "answers": [
-     "was"
+     "were",
+     "had been"
     ],
-    "solution": "The city was burning when the king came back."
+    "solution": "The children were playing when the rain began."
    },
    "guide": "narrativos-c1",
-   "tr": "La ciudad estaba ardiendo cuando el rey volvió."
+   "tr": "Los niños estaban jugando cuando empezó la lluvia."
   },
   {
-   "id": "en-x-c1-huec-ccbca681",
+   "id": "en-x-c1-huec-ceba6c42",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "It is widely ___ that sleep helps memory.",
+    "text": "It is often ___ that money brings happiness.",
     "answers": [
-     "believed"
+     "said",
+     "believed",
+     "thought",
+     "assumed",
+     "argued",
+     "claimed",
+     "suggested"
     ],
-    "solution": "It is widely believed that sleep helps memory."
+    "solution": "It is often said that money brings happiness."
    },
    "guide": "lenguaje-matizado",
-   "tr": "Se cree ampliamente que dormir ayuda a la memoria."
+   "tr": "Se dice a menudo que el dinero trae la felicidad."
   },
   {
-   "id": "en-x-c1-huec-2b13a616",
+   "id": "en-x-c1-huec-a69d2a29",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "Children ___ to learn faster when they play.",
+    "text": "Dogs ___ to understand human voices better than cats.",
     "answers": [
-     "tend"
+     "seem",
+     "tend",
+     "appear"
     ],
-    "solution": "Children tend to learn faster when they play."
+    "solution": "Dogs seem to understand human voices better than cats."
    },
    "guide": "lenguaje-matizado",
-   "tr": "Los niños suelen aprender más rápido cuando juegan."
+   "tr": "Los perros parecen entender las voces humanas mejor que los gatos."
   },
   {
-   "id": "en-x-c1-huec-bd5fe8da",
+   "id": "en-x-c1-huec-3b18481d",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "The results, ___ were partial, are still ongoing.",
+    "text": "The test was hard; ___, most students passed.",
     "answers": [
-     "which"
+     "however",
+     "nevertheless",
+     "nonetheless"
     ],
-    "solution": "The results, which were partial, are still ongoing."
+    "solution": "The test was hard; however, most students passed."
    },
    "guide": "puntuacion-c1",
-   "tr": "Los resultados, que eran parciales, siguen en curso."
+   "tr": "La prueba fue difícil; sin embargo, la mayoría de los estudiantes aprobó."
   },
   {
-   "id": "en-x-c1-huec-d0f5c263",
+   "id": "en-x-c1-huec-1d6294b1",
    "task": "hueco",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la palabra que falta",
-    "text": "She pointed ___ that the data were partial.",
+    "text": "They refused ___ answer any questions.",
     "answers": [
-     "out"
+     "to"
     ],
-    "solution": "She pointed out that the data were partial."
+    "solution": "They refused to answer any questions."
    },
    "guide": "verbos-relato-c1",
-   "tr": "Ella señaló que los datos eran parciales."
+   "tr": "Se negaron a responder cualquier pregunta."
   },
   {
-   "id": "en-x-c1-voca-8c5e9d91",
+   "id": "en-x-c1-huec-8b5b1e24",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "A rise ___ prices worries many families.",
+    "answers": [
+     "in"
+    ],
+    "solution": "A rise in prices worries many families."
+   },
+   "guide": "sustantivacion",
+   "tr": "Un aumento de los precios preocupa a muchas familias."
+  },
+  {
+   "id": "en-x-c1-voca-9d2d7c01",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The government must _____ the problem of dirty air.",
+    "prompt": "The government must _____ the problem of poor housing.",
     "targetPrompt": true,
-    "reveal": "The government must tackle the problem of dirty air.",
+    "reveal": "The government must tackle the problem of poor housing.",
     "options": [
      "tackle",
-     "solve up",
-     "fight with",
-     "catch"
+     "digress",
+     "hibernate",
+     "wane"
     ],
     "answer": 0
    },
-   "tr": "El gobierno debe abordar el problema del aire sucio."
+   "tr": "El gobierno debe abordar el problema de la mala vivienda."
   },
   {
-   "id": "en-x-c1-voca-147edffd",
+   "id": "en-x-c1-voca-cbfbfe68",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Prices began to _____ after the news.",
+    "prompt": "Share prices began to _____ after the bad news.",
     "targetPrompt": true,
-    "reveal": "Prices began to plummet after the news.",
+    "reveal": "Share prices began to plummet after the bad news.",
     "options": [
      "plummet",
-     "plunge up",
-     "fall up",
-     "drop of"
+     "soar",
+     "surge",
+     "stagnate"
     ],
     "answer": 0
    },
-   "tr": "Los precios empezaron a desplomarse después de la noticia."
+   "tr": "Las acciones empezaron a desplomarse tras la mala noticia."
   },
   {
-   "id": "en-x-c1-voca-4445e18d",
+   "id": "en-x-c1-voca-0b909e7e",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The company has a _____ reliance on oil.",
+    "prompt": "The island has a _____ reliance on tourism.",
     "targetPrompt": true,
-    "reveal": "The company has a heavy reliance on oil.",
+    "reveal": "The island has a heavy reliance on tourism.",
     "options": [
      "heavy",
-     "strong of",
-     "big",
-     "hard"
+     "ample",
+     "affluent",
+     "stringent"
     ],
     "answer": 0
    },
-   "tr": "La empresa tiene una fuerte dependencia del petróleo."
+   "tr": "La isla tiene una fuerte dependencia del turismo."
   },
   {
-   "id": "en-x-c1-voca-1d39a60a",
+   "id": "en-x-c1-voca-b86efa1f",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "We need a _____ alternative to coal.",
+    "prompt": "Solar power is a _____ alternative to oil in sunny countries.",
     "targetPrompt": true,
-    "reveal": "We need a viable alternative to coal.",
+    "reveal": "Solar power is a viable alternative to oil in sunny countries.",
     "options": [
      "viable",
-     "possible of",
-     "able",
-     "probable"
+     "lenient",
+     "affluent",
+     "eligible"
     ],
     "answer": 0
    },
-   "tr": "Necesitamos una alternativa viable al carbón."
+   "tr": "La energía solar es una alternativa viable al petróleo en países soleados."
   },
   {
-   "id": "en-x-c1-voca-017d4168",
+   "id": "en-x-c1-voca-5230c207",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Many animals _____ in winter.",
+    "prompt": "Many animals _____ in caves during the winter.",
     "targetPrompt": true,
-    "reveal": "Many animals hibernate in winter.",
+    "reveal": "Many animals hibernate in caves during the winter.",
     "options": [
      "hibernate",
-     "sleep up",
-     "rest out",
-     "lie down"
+     "germinate",
+     "pollinate",
+     "dwindle"
     ],
     "answer": 0
    },
-   "tr": "Muchos animales hibernan en invierno."
+   "tr": "Muchos animales hibernan en cuevas durante el invierno."
   },
   {
-   "id": "en-x-c1-voca-fe8fafd8",
+   "id": "en-x-c1-voca-c5c84528",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Some species may _____ in the next fifty years.",
+    "prompt": "Without protection, these birds may _____ within a decade.",
     "targetPrompt": true,
-    "reveal": "Some species may die out in the next fifty years.",
+    "reveal": "Without protection, these birds may die out within a decade.",
     "options": [
      "die out",
-     "die off of",
-     "end out",
-     "pass out"
+     "phase out",
+     "rule out",
+     "run out of"
     ],
     "answer": 0
    },
-   "tr": "Algunas especies podrían extinguirse en los próximos cincuenta años."
+   "tr": "Sin protección, estas aves podrían extinguirse en una década."
   },
   {
-   "id": "en-x-c1-voca-2cc07db3",
+   "id": "en-x-c1-voca-95fa483f",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The army tried to _____ the country from the north.",
+    "prompt": "The king wanted to _____ the kingdom of his enemy.",
     "targetPrompt": true,
-    "reveal": "The army tried to invade the country from the north.",
+    "reveal": "The king wanted to conquer the kingdom of his enemy.",
     "options": [
-     "invade",
-     "enter",
-     "attack to",
-     "take of"
+     "conquer",
+     "ratify",
+     "convene",
+     "excavate"
     ],
     "answer": 0
    },
-   "tr": "El ejército intentó invadir el país desde el norte."
+   "tr": "El rey quería conquistar el reino de su enemigo."
   },
   {
-   "id": "en-x-c1-voca-b5ecead7",
+   "id": "en-x-c1-voca-2fab4cb4",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The house _____ back to the year 1700.",
+    "prompt": "The old church _____ back to the year 1200.",
     "targetPrompt": true,
-    "reveal": "The house dates back to the year 1700.",
+    "reveal": "The old church dates back to the year 1200.",
     "options": [
      "dates",
-     "goes",
+     "turns",
      "comes",
      "stays"
     ],
     "answer": 0
    },
-   "tr": "La casa data del año 1700."
+   "tr": "La antigua iglesia data del año 1200."
   },
   {
-   "id": "en-x-c1-voca-7d98ee6e",
+   "id": "en-x-c1-voca-cb0177e9",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The company will _____ one million dollars to the school.",
+    "prompt": "Rich countries often _____ money to help poor ones.",
     "targetPrompt": true,
-    "reveal": "The company will pledge one million dollars to the school.",
+    "reveal": "Rich countries often pledge money to help poor ones.",
     "options": [
      "pledge",
-     "promise up",
-     "offer up",
-     "vow"
+     "vow",
+     "ratify",
+     "convene"
     ],
     "answer": 0
    },
-   "tr": "La empresa prometerá un millón de dólares a la escuela."
+   "tr": "Los países ricos a menudo prometen dinero para ayudar a los pobres."
   },
   {
-   "id": "en-x-c1-voca-d001971d",
+   "id": "en-x-c1-voca-a39e3735",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "A quiet room is _____ to learning.",
+    "prompt": "A calm place is _____ to good work.",
     "targetPrompt": true,
-    "reveal": "A quiet room is conducive to learning.",
+    "reveal": "A calm place is conducive to good work.",
     "options": [
      "conducive",
-     "useful for",
-     "good of",
-     "fit"
+     "contingent",
+     "adjacent",
+     "susceptible"
     ],
     "answer": 0
    },
-   "tr": "Una habitación tranquila es propicia para aprender."
+   "tr": "Un lugar tranquilo favorece el buen trabajo."
   },
   {
-   "id": "en-x-c1-voca-d76bb792",
+   "id": "en-x-c1-voca-746ac1ae",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Too little sleep is _____ to your health.",
+    "prompt": "Too much sugar is _____ to children's teeth.",
     "targetPrompt": true,
-    "reveal": "Too little sleep is detrimental to your health.",
+    "reveal": "Too much sugar is detrimental to children's teeth.",
     "options": [
      "detrimental",
-     "harmful for",
-     "badly",
-     "wrong"
+     "conducive",
+     "lenient",
+     "candid"
     ],
     "answer": 0
    },
-   "tr": "Dormir muy poco es perjudicial para tu salud."
+   "tr": "Demasiada azúcar es perjudicial para los dientes de los niños."
   },
   {
-   "id": "en-x-c1-voca-f9e01735",
+   "id": "en-x-c1-voca-6b9c391b",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The two sides could not break the _____.",
+    "prompt": "After hours of talks, the two sides were still in a _____.",
     "targetPrompt": true,
-    "reveal": "The two sides could not break the deadlock.",
+    "reveal": "After hours of talks, the two sides were still in a deadlock.",
     "options": [
      "deadlock",
-     "stalemate up",
-     "closed",
-     "block of"
+     "mandate",
+     "upheaval",
+     "threshold"
     ],
     "answer": 0
    },
-   "tr": "Las dos partes no pudieron romper el bloqueo."
+   "tr": "Tras horas de conversaciones, las dos partes seguían en un punto muerto."
   },
   {
-   "id": "en-x-c1-voca-26e39d78",
+   "id": "en-x-c1-voca-fec2c254",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Teenagers often want _____ approval.",
+    "prompt": "Teenagers care a lot about _____ approval.",
     "targetPrompt": true,
-    "reveal": "Teenagers often want peer approval.",
+    "reveal": "Teenagers care a lot about peer approval.",
     "options": [
      "peer",
      "pair",
@@ -1167,178 +1192,178 @@
     ],
     "answer": 0
    },
-   "tr": "Los adolescentes a menudo quieren la aprobación de sus compañeros."
+   "tr": "A los adolescentes les importa mucho la aprobación de sus compañeros."
   },
   {
-   "id": "en-x-c1-voca-adc3c76b",
+   "id": "en-x-c1-voca-9c275cad",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "We must _____ to the rules.",
+    "prompt": "All employees must _____ to the safety rules.",
     "targetPrompt": true,
-    "reveal": "We must adhere to the rules.",
+    "reveal": "All employees must adhere to the safety rules.",
     "options": [
      "adhere",
-     "stick",
-     "keep",
-     "hold"
+     "obey",
+     "follow",
+     "respect"
     ],
     "answer": 0
    },
-   "tr": "Debemos cumplir las reglas."
+   "tr": "Todos los empleados deben cumplir las normas de seguridad."
   },
   {
-   "id": "en-x-c1-voca-e8d94171",
+   "id": "en-x-c1-voca-90693456",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The plan is _____ on funding.",
+    "prompt": "The trip is _____ on the weather.",
     "targetPrompt": true,
-    "reveal": "The plan is contingent on funding.",
+    "reveal": "The trip is contingent on the weather.",
     "options": [
      "contingent",
-     "depend of",
-     "based of",
-     "relying"
+     "conducive",
+     "subject",
+     "eligible"
     ],
     "answer": 0
    },
-   "tr": "El plan depende de la financiación."
+   "tr": "El viaje depende del clima."
   },
   {
-   "id": "en-x-c1-voca-8db3c8e7",
+   "id": "en-x-c1-voca-883f86b2",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Big companies can _____ pressure on the government.",
+    "prompt": "Strong countries often _____ pressure on smaller ones.",
     "targetPrompt": true,
-    "reveal": "Big companies can exert pressure on the government.",
+    "reveal": "Strong countries often exert pressure on smaller ones.",
     "options": [
      "exert",
-     "make up",
-     "put up",
-     "use out"
+     "incur",
+     "impart",
+     "invoke"
     ],
     "answer": 0
    },
-   "tr": "Las grandes empresas pueden ejercer presión sobre el gobierno."
+   "tr": "Los países fuertes a menudo ejercen presión sobre los más pequeños."
   },
   {
-   "id": "en-x-c1-voca-ec8017d2",
+   "id": "en-x-c1-voca-45867439",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The company did not want to _____ the numbers.",
+    "prompt": "The firm refused to _____ how much money it had lost.",
     "targetPrompt": true,
-    "reveal": "The company did not want to disclose the numbers.",
+    "reveal": "The firm refused to disclose how much money it had lost.",
     "options": [
      "disclose",
-     "discover",
-     "reveal up",
-     "open"
+     "discern",
+     "disperse",
+     "digress"
     ],
     "answer": 0
    },
-   "tr": "La empresa no quiso revelar las cifras."
+   "tr": "La empresa se negó a revelar cuánto dinero había perdido."
   },
   {
-   "id": "en-x-c1-voca-111a088c",
+   "id": "en-x-c1-voca-e45f1068",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Please _____ the article in three lines.",
+    "prompt": "Please _____ the chapter in three lines.",
     "targetPrompt": true,
-    "reveal": "Please summarize the article in three lines.",
+    "reveal": "Please summarize the chapter in three lines.",
     "options": [
      "summarize",
      "resume",
-     "sum",
-     "cut of"
+     "skim",
+     "flag"
     ],
     "answer": 0
    },
-   "tr": "Por favor, resume el artículo en tres líneas."
+   "tr": "Por favor, resume el capítulo en tres líneas."
   },
   {
-   "id": "en-x-c1-voca-d6582469",
+   "id": "en-x-c1-voca-a6da6ff5",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "You must _____ every source that you use.",
+    "prompt": "You should _____ your sources at the end of the essay.",
     "targetPrompt": true,
-    "reveal": "You must cite every source that you use.",
+    "reveal": "You should cite your sources at the end of the essay.",
     "options": [
      "cite",
-     "say of",
-     "mention up",
-     "name out"
+     "skim",
+     "hedge",
+     "flag"
     ],
     "answer": 0
    },
-   "tr": "Debes citar cada fuente que uses."
+   "tr": "Debes citar tus fuentes al final del ensayo."
   },
   {
-   "id": "en-x-c1-voca-92c4a7f8",
+   "id": "en-x-c1-voca-763d9f84",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "It was a _____ decision, and we went to the sea.",
+    "prompt": "It was a _____ decision, and we left that night.",
     "targetPrompt": true,
-    "reveal": "It was a spontaneous decision, and we went to the sea.",
+    "reveal": "It was a spontaneous decision, and we left that night.",
     "options": [
      "spontaneous",
      "spontaneity",
      "spontan",
-     "sudden of"
+     "spontaneal"
     ],
     "answer": 0
    },
-   "tr": "Fue una decisión espontánea y fuimos al mar."
+   "tr": "Fue una decisión espontánea y salimos esa noche."
   },
   {
-   "id": "en-x-c1-voca-83d0ef22",
+   "id": "en-x-c1-voca-d1f05020",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "Her _____ upbringing taught her to work hard.",
+    "prompt": "Her _____ parents never let her stay out late.",
     "targetPrompt": true,
-    "reveal": "Her strict upbringing taught her to work hard.",
+    "reveal": "Her strict parents never let her stay out late.",
     "options": [
      "strict",
-     "rigorous",
-     "hard of",
-     "tight"
+     "exhaustive",
+     "haphazard",
+     "lenient"
     ],
     "answer": 0
    },
-   "tr": "Su crianza estricta le enseñó a trabajar duro."
+   "tr": "Sus padres estrictos nunca la dejaban salir hasta tarde."
   },
   {
-   "id": "en-x-c1-voca-835415df",
+   "id": "en-x-c1-voca-5afaec28",
    "task": "vocabulario",
    "ex": {
     "type": "multiple-choice",
     "question": "Elige la opción correcta",
-    "prompt": "The team will _____ the site next summer.",
+    "prompt": "Archaeologists plan to _____ the old city next year.",
     "targetPrompt": true,
-    "reveal": "The team will excavate the site next summer.",
+    "reveal": "Archaeologists plan to excavate the old city next year.",
     "options": [
      "excavate",
-     "open up of",
-     "cave",
-     "cut"
+     "ratify",
+     "convene",
+     "disperse"
     ],
     "answer": 0
    },
-   "tr": "El equipo excavará el sitio el próximo verano."
+   "tr": "Los arqueólogos planean excavar la ciudad antigua el próximo año."
   },
   {
    "id": "en-x-c1-trad-2de5496f",
@@ -1375,15 +1400,15 @@
    "tr": "The study is still ongoing."
   },
   {
-   "id": "en-x-c1-trad-402b71d5",
+   "id": "en-x-c1-trad-1ed79a3d",
    "task": "traduccion",
    "ex": {
     "type": "multiple-choice",
     "question": "¿Cuál es la traducción correcta?",
-    "prompt": "Esto es solo una mejora marginal.",
+    "prompt": "Esto es solo un cambio marginal.",
     "options": [
      "This is only a marginal change.",
-     "This is only a marginal improve.",
+     "This is only a marginal changing.",
      "This is just a margin change.",
      "This only is a marginal change."
     ],
@@ -1409,52 +1434,54 @@
    "tr": "You must cite all the sources."
   },
   {
-   "id": "en-x-c1-erro-0f638b1a",
+   "id": "en-x-c1-erro-cbe753f1",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "It was the noise what made me lose track of time.",
+    "text": "It was the delay what caused the whole problem.",
     "answers": [
-     "It was the noise that made me lose track of time.",
-     "that"
+     "It was the delay that caused the whole problem.",
+     "It was the delay which caused the whole problem.",
+     "that",
+     "which"
     ],
-    "solution": "It was the noise that made me lose track of time."
+    "solution": "It was the delay that caused the whole problem."
    },
    "guide": "enfasis-c1",
-   "tr": "Fue el ruido lo que me hizo perder la noción del tiempo."
+   "tr": "Fue el retraso lo que causó todo el problema."
   },
   {
-   "id": "en-x-c1-erro-90a060b2",
+   "id": "en-x-c1-erro-c74d540d",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "Never I have seen such a calm child.",
+    "text": "Rarely the minister explains his decisions.",
     "answers": [
-     "Never have I seen such a calm child.",
-     "have I"
+     "Rarely does the minister explain his decisions.",
+     "does the minister explain"
     ],
-    "solution": "Never have I seen such a calm child."
+    "solution": "Rarely does the minister explain his decisions."
    },
    "guide": "enfasis-c1",
-   "tr": "Nunca he visto un niño tan tranquilo."
+   "tr": "Rara vez el ministro explica sus decisiones."
   },
   {
-   "id": "en-x-c1-erro-031cbccf",
+   "id": "en-x-c1-erro-2d6d520d",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "If I would have known, I would have come.",
+    "text": "If she would have asked, I would have helped her.",
     "answers": [
-     "If I had known, I would have come.",
+     "If she had asked, I would have helped her.",
      "had"
     ],
-    "solution": "If I had known, I would have come."
+    "solution": "If she had asked, I would have helped her."
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Si lo hubiera sabido, habría venido."
+   "tr": "Si ella hubiera preguntado, yo la habría ayudado."
   },
   {
    "id": "en-x-c1-erro-9dc868a9",
@@ -1464,10 +1491,14 @@
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
     "text": "Due of the storm, the school was closed.",
     "answers": [
-     "Owing of the storm, the school was closed.",
-     "Owing"
+     "Due to the storm, the school was closed.",
+     "Owing to the storm, the school was closed.",
+     "Because of the storm, the school was closed.",
+     "Due to",
+     "Owing to",
+     "Because of"
     ],
-    "solution": "Owing of the storm, the school was closed."
+    "solution": "Due to the storm, the school was closed."
    },
    "guide": "causa-efecto-c1",
    "tr": "Debido a la tormenta, la escuela estuvo cerrada."
@@ -1480,76 +1511,76 @@
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
     "text": "The shortage was leaded to a rise in prices.",
     "answers": [
-     "The shortage was led to a rise in prices.",
+     "The shortage led to a rise in prices.",
      "led"
     ],
-    "solution": "The shortage was led to a rise in prices."
+    "solution": "The shortage led to a rise in prices."
    },
    "guide": "causa-efecto-c1",
    "tr": "La escasez llevó a un aumento de precios."
   },
   {
-   "id": "en-x-c1-erro-c639a5ab",
+   "id": "en-x-c1-erro-1ce0d116",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "She pointed on that the data were partial.",
+    "text": "The manager pointed at that sales were falling.",
     "answers": [
-     "She pointed out that the data were partial.",
+     "The manager pointed out that sales were falling.",
      "out"
     ],
-    "solution": "She pointed out that the data were partial."
+    "solution": "The manager pointed out that sales were falling."
    },
    "guide": "verbos-relato-c1",
-   "tr": "Ella señaló que los datos eran parciales."
+   "tr": "El gerente señaló que las ventas estaban cayendo."
   },
   {
-   "id": "en-x-c1-erro-9156d442",
+   "id": "en-x-c1-erro-357b146e",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "He refused disclosing the numbers.",
+    "text": "The company refused paying the fine.",
     "answers": [
-     "He refused to disclose the numbers.",
-     "to disclose"
+     "The company refused to pay the fine.",
+     "to pay"
     ],
-    "solution": "He refused to disclose the numbers."
+    "solution": "The company refused to pay the fine."
    },
    "guide": "verbos-relato-c1",
-   "tr": "Él se negó a revelar las cifras."
+   "tr": "La empresa se negó a pagar la multa."
   },
   {
-   "id": "en-x-c1-erro-eec2dc3c",
+   "id": "en-x-c1-erro-6174e8f3",
    "task": "error",
    "ex": {
     "type": "gap-write",
     "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
-    "text": "The results, that were partial, are ongoing.",
+    "text": "My sister, that lives in Cali, is a doctor.",
     "answers": [
-     "The results, which were partial, are ongoing.",
-     "which"
+     "My sister, who lives in Cali, is a doctor.",
+     "who"
     ],
-    "solution": "The results, which were partial, are ongoing."
+    "solution": "My sister, who lives in Cali, is a doctor."
    },
    "guide": "puntuacion-c1",
-   "tr": "Los resultados, que eran parciales, siguen en curso."
+   "tr": "Mi hermana, que vive en Cali, es doctora."
   },
   {
-   "id": "en-x-c1-form-7fc3ed6a",
+   "id": "en-x-c1-form-fab6ae5d",
    "task": "forma",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
-    "text": "The ___ of the old system took many years.",
-    "keyword": "REFORM",
+    "text": "The ___ of the reservoir worried the whole city.",
+    "keyword": "DEPLETE",
     "answers": [
-     "reform"
+     "depletion"
     ],
-    "solution": "The reform of the old system took many years."
+    "solution": "The depletion of the reservoir worried the whole city."
    },
-   "tr": "La reforma del viejo sistema tomó muchos años."
+   "tr": "El agotamiento del embalse preocupó a toda la ciudad."
   },
   {
    "id": "en-x-c1-form-40b80251",
@@ -1588,7 +1619,7 @@
     "type": "gap-write",
     "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
     "text": "This is a ___ result, so we need more data.",
-    "keyword": "PARTIAL",
+    "keyword": "PART",
     "answers": [
      "partial"
     ],
@@ -1627,19 +1658,19 @@
    "tr": "La apertura de la nueva planta ayudó a toda la ciudad."
   },
   {
-   "id": "en-x-c1-form-d3aefd6b",
+   "id": "en-x-c1-form-6475521c",
    "task": "forma",
    "ex": {
     "type": "gap-write",
     "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
-    "text": "It is ___ to find a house in this area.",
+    "text": "Prices are so high that it is ___ to find a cheap house in this area.",
     "keyword": "POSSIBLE",
     "answers": [
      "impossible"
     ],
-    "solution": "It is impossible to find a house in this area."
+    "solution": "Prices are so high that it is impossible to find a cheap house in this area."
    },
-   "tr": "Es imposible encontrar una casa en esta zona."
+   "tr": "Los precios son tan altos que es imposible encontrar una casa barata en esta zona."
   },
   {
    "id": "en-x-c1-form-8d5a53d9",
@@ -1666,7 +1697,8 @@
     "text": "She ___ this project for two years.",
     "keyword": "BEEN",
     "answers": [
-     "has been working on"
+     "has been working on",
+     "has been doing"
     ],
     "solution": "She has been working on this project for two years."
    },
@@ -1688,24 +1720,25 @@
     "solution": "The president is said to be old."
    },
    "guide": "lenguaje-matizado",
-   "tr": "Se dice que el presidente está enfermo."
+   "tr": "Se dice que el presidente es viejo."
   },
   {
-   "id": "en-x-c1-tran-cd28edfe",
+   "id": "en-x-c1-tran-ad50d891",
    "task": "transformacion",
    "ex": {
     "type": "gap-write",
     "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "\"I will finish the draft by Friday,\" he said.",
-    "text": "He said he ___ the draft by Friday.",
+    "lead": "\"I will call you after the meeting,\" she said.",
+    "text": "She said she ___ me after the meeting.",
     "keyword": "WOULD",
     "answers": [
-     "would finish"
+     "would call",
+     "would phone"
     ],
-    "solution": "He said he would finish the draft by Friday."
+    "solution": "She said she would call me after the meeting."
    },
    "guide": "verbos-relato-c1",
-   "tr": "Dijo que terminaría el borrador para el viernes."
+   "tr": "Dijo que me llamaría después de la reunión."
   },
   {
    "id": "en-x-c1-tran-5719871f",
@@ -1717,29 +1750,32 @@
     "text": "I ___ more.",
     "keyword": "WISH",
     "answers": [
-     "wish I had studied"
+     "wish I had studied",
+     "wish I'd studied"
     ],
     "solution": "I wish I had studied more."
    },
    "guide": "condicionales-mixtos-c1",
-   "tr": "Lástima que no estudié más."
+   "tr": "Ojalá hubiera estudiado más."
   },
   {
-   "id": "en-x-c1-tran-0ba0393c",
+   "id": "en-x-c1-tran-665fe2de",
    "task": "transformacion",
    "ex": {
     "type": "gap-write",
     "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "The storm caused the blackout.",
-    "text": "The blackout ___ the storm.",
+    "lead": "The strike caused the delay.",
+    "text": "The delay ___ the strike.",
     "keyword": "DUE",
     "answers": [
-     "was due to"
+     "was due to",
+     "happened due to",
+     "occurred due to"
     ],
-    "solution": "The blackout was due to the storm."
+    "solution": "The delay was due to the strike."
    },
    "guide": "causa-efecto-c1",
-   "tr": "El apagón se debió a la tormenta."
+   "tr": "El retraso se debió a la huelga."
   },
   {
    "id": "en-x-c1-tran-c78627aa",
@@ -1751,7 +1787,9 @@
     "text": "The ___ made families angry.",
     "keyword": "INCREASE",
     "answers": [
-     "increase in prices"
+     "increase in prices",
+     "price increase",
+     "increase in price"
     ],
     "solution": "The increase in prices made families angry."
    },
@@ -1776,68 +1814,71 @@
    "tr": "Si hubiera sabido la verdad, te habría llamado."
   },
   {
-   "id": "en-x-c1-tran-6a8ffff6",
+   "id": "en-x-c1-tran-38a154c3",
    "task": "transformacion",
    "ex": {
     "type": "gap-write",
     "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
-    "lead": "The rebels left before the army came.",
-    "text": "By the time the army came, the rebels ___.",
+    "lead": "The guests left before the rain began.",
+    "text": "By the time the rain began, the guests ___.",
     "keyword": "HAD",
     "answers": [
-     "had left"
+     "had left",
+     "had already left",
+     "had gone",
+     "had already gone"
     ],
-    "solution": "By the time the army came, the rebels had left."
+    "solution": "By the time the rain began, the guests had left."
    },
    "guide": "narrativos-c1",
-   "tr": "Cuando llegó el ejército, los rebeldes ya se habían ido."
+   "tr": "Cuando empezó la lluvia, los invitados ya se habían ido."
   }
  ],
  "texts": [
   {
    "id": "en-x-c1-lect-4b55f9e2",
    "title": "Un pueblo con luz propia",
-   "text": "A small village in the mountains used to have many blackouts, because it was far from the power grid. Three years ago, the people decided to act. With a government subsidy, they put a solar panel on every house and bought a large battery for storage. Now the village makes enough electricity to meet demand, even in winter. Other villages have started to visit it. However, the project was not easy: the first year was arduous, and some families were wary of the change. Today, most of them say that they would never go back to the old system.",
-   "tr": "Un pequeño pueblo de las montañas solía tener apagones frecuentes, porque estaba lejos de la red eléctrica. Hace tres años, la gente decidió actuar. Con un subsidio del gobierno, pusieron un panel solar en cada techo y compraron una gran batería para almacenar la energía. Ahora el pueblo produce suficiente electricidad para satisfacer la demanda, incluso en invierno. Otros pueblos han empezado a visitarlo. Sin embargo, el proyecto no fue fácil: el primer año fue arduo y algunas familias desconfiaban del cambio. Hoy, la mayoría dice que nunca volvería al sistema antiguo.",
-   "words": 99,
+   "text": "A small village in the mountains used to have many blackouts, because it was far from the power grid. Three years ago, the people decided to act. With a government subsidy, they put a solar panel on every house and bought a large battery for storage. Now the village makes enough electricity to meet demand, even in winter. Other villages have started to visit it, and a few have already copied the idea. However, the project was not easy. The first year was arduous: the panels needed many repairs, and some families were wary of the change because they did not trust a technology that they did not understand. The mayor, who had lived in the village all his life, spent many evenings in the kitchens of his neighbors, explaining the plan and giving answers. Little by little, the doubts disappeared. The most important lesson, according to the mayor, was not technical. Engineers can build a system, but only the community can make it work, because every family has to change some habits, for example by using more electricity during the day, when the sun is strongest. Today, most families say that they would never go back to the old system, and some young people who left for the city are now returning.",
+   "tr": "Un pequeño pueblo de las montañas solía tener muchos apagones, porque estaba lejos de la red eléctrica. Hace tres años, la gente decidió actuar. Con un subsidio del gobierno, pusieron un panel solar en cada casa y compraron una gran batería para almacenar la energía. Ahora el pueblo produce suficiente electricidad para satisfacer la demanda, incluso en invierno. Otros pueblos han empezado a visitarlo y algunos ya han copiado la idea. Sin embargo, el proyecto no fue fácil. El primer año fue arduo: los paneles necesitaban reparaciones constantes y algunas familias desconfiaban del cambio porque no confiaban en una tecnología que no entendían. El alcalde, que había vivido en el pueblo toda su vida, pasó muchas tardes en las cocinas de sus vecinos, explicando el plan y respondiendo preguntas. Poco a poco, las dudas desaparecieron. La lección más importante, según el alcalde, no fue técnica. Los ingenieros pueden construir un sistema, pero solo la comunidad puede hacerlo funcionar, porque cada familia tiene que cambiar algunos hábitos, por ejemplo usando más electricidad durante el día, cuando el sol es más fuerte. Hoy, la mayoría de las familias dice que nunca volvería al sistema antiguo, y algunos jóvenes que se fueron a la ciudad ahora están regresando.",
+   "words": 213,
    "questions": [
     {
      "question": "Why did the village have blackouts?",
      "options": [
       "It was far from the power grid",
-      "It had no sun",
-      "The people did not pay",
-      "The battery was old"
+      "It had no sun during the winter months",
+      "The people did not pay their bills on time",
+      "The battery that they bought was too old"
      ],
      "answer": 0
     },
     {
-     "question": "How did the people pay for the solar panels?",
+     "question": "What can we infer about some families at the beginning of the project?",
      "options": [
-      "With help from the government",
-      "With a loan from a bank",
-      "By selling their houses",
-      "With money from visitors"
+      "They did not trust a technology that they did not understand",
+      "They were sure that the plan would work well",
+      "They wanted the mayor to leave the village",
+      "They were not interested in having electricity"
      ],
      "answer": 0
     },
     {
-     "question": "What does the writer say about the first year?",
+     "question": "What was the most important lesson, according to the mayor?",
      "options": [
-      "It was very hard",
-      "It was a complete success",
-      "It was cheap",
-      "It was short"
+      "The community has to change some habits to make the system work",
+      "Engineers are not needed for a project like this",
+      "Batteries are always better than solar panels",
+      "The best time to start is in the middle of winter"
      ],
      "answer": 0
     },
     {
-     "question": "What do most families say today?",
+     "question": "In the text, what does \"wary\" mean?",
      "options": [
-      "They would not return to the old system",
-      "They want more blackouts",
-      "They are afraid of the sun",
-      "They will leave the village"
+      "careful and not sure about something",
+      "angry and very loud",
+      "happy and proud",
+      "poor and tired"
      ],
      "answer": 0
     }
@@ -1846,47 +1887,47 @@
   {
    "id": "en-x-c1-lect-9ee0b5ba",
    "title": "Cuando falta el agua",
-   "text": "A long drought has depleted the reservoir that gives water to the city. The level is so low that the government has decided to ration water: every family can use it for only a few hours a day. Experts say that this is a warning. If the city does not conserve water, there will be a serious shortage in a few years. Some people want to build a new dam, but others think it is a poor idea, because it would hurt the river. A more modest plan is to purify and use the water again, as other cities do. In the end, the key point is that nobody can squander water any more.",
-   "tr": "Una larga sequía ha agotado el embalse que da agua a la ciudad. El nivel es tan bajo que el gobierno ha decidido racionar el agua: cada familia puede usarla solo unas horas al día. Los expertos dicen que esto es una advertencia. Si la ciudad no ahorra agua, habrá una grave escasez en unos años. Algunas personas quieren construir una nueva presa, pero otras piensan que es una mala idea, porque dañaría el río. Un plan más modesto es purificar y volver a usar el agua, como hacen otras ciudades. Al final, el punto clave es que nadie puede derrochar el agua nunca más.",
-   "words": 114,
+   "text": "A long drought has depleted the reservoir that gives water to the city. The level is so low that the government has decided to ration water: every family can use it for only a few hours a day. Experts say that this is a warning. If the city does not conserve water, there will be a serious shortage in a few years. Some people want to build a new dam, but others think it is a poor idea, because it would hurt the river and the farmers who live along the river. A more modest plan is to purify and use the water again, as other cities do. This is cheaper than a dam, and it can start much sooner, but it has a problem: many people do not like the idea of drinking water that has been used before, even when scientists prove that it is safe. The mayor therefore decided to begin with a campaign to explain the process. Visitors can now tour the plant and taste the water themselves. Opinion is slowly changing, although it is too early to know whether the plan will succeed. In the end, the key point is that nobody can squander water anymore, and that every family, rich or poor, will have to change the way it uses it.",
+   "tr": "Una larga sequía ha agotado el embalse que da agua a la ciudad. El nivel es tan bajo que el gobierno ha decidido racionar el agua: cada familia puede usarla solo unas horas al día. Los expertos dicen que esto es una advertencia. Si la ciudad no ahorra agua, habrá una grave escasez en unos años. Algunas personas quieren construir una nueva presa, pero otras piensan que es una mala idea, porque dañaría el río y a los agricultores que viven a lo largo del río. Un plan más modesto es purificar y volver a usar el agua, como hacen otras ciudades. Esto es más barato que una presa y puede empezar mucho antes, pero tiene un problema: a mucha gente no le gusta la idea de beber agua que ya se ha usado, incluso cuando los científicos demuestran que es segura. Por eso el alcalde decidió empezar con una campaña para explicar el proceso. Ahora los visitantes pueden recorrer la planta y probar el agua ellos mismos. La opinión está cambiando poco a poco, aunque es demasiado pronto para saber si el plan tendrá éxito. Al final, el punto clave es que nadie puede derrochar agua nunca más y que cada familia, rica o pobre, tendrá que cambiar la forma en que la usa.",
+   "words": 217,
    "questions": [
     {
      "question": "What has the drought done?",
      "options": [
       "It has depleted the reservoir",
-      "It has filled the dam",
-      "It has closed the river",
-      "It has made the water dirty"
-     ],
-     "answer": 0
-    },
-    {
-     "question": "What has the government decided to do?",
-     "options": [
-      "Ration the water",
-      "Build a dam at once",
-      "Buy water from abroad",
-      "Close the city"
+      "It has filled the dam with dirty water",
+      "It has closed the river to all farmers",
+      "It has made the water too hot to drink"
      ],
      "answer": 0
     },
     {
      "question": "Why do some people not want a new dam?",
      "options": [
-      "It would hurt the river",
-      "It would cost too little",
-      "The city does not need water",
-      "Experts do not like dams"
+      "It would hurt the river and the farmers along it",
+      "It would cost less than any other plan",
+      "The city does not need more water at all",
+      "Experts say that dams never work in cities"
      ],
      "answer": 0
     },
     {
-     "question": "What is a more modest plan?",
+     "question": "What is the main problem with the plan to use water again?",
      "options": [
-      "To purify and use the water again",
-      "To stop the drought",
-      "To move the city",
-      "To bring water by train"
+      "Many people do not like to drink water that was used before",
+      "It is more expensive than building a dam",
+      "Scientists say that the water is not safe",
+      "It cannot start for at least ten years"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Why does the writer say that it is too early to know if the plan will succeed?",
+     "options": [
+      "Opinion is changing, but slowly",
+      "The plant has not been built yet",
+      "The mayor has not decided to begin",
+      "The water has not been checked by scientists"
      ],
      "answer": 0
     }
@@ -1895,47 +1936,47 @@
   {
    "id": "en-x-c1-lect-eabcc124",
    "title": "Naturaleza en la ciudad",
-   "text": "We usually think that nature lives far from cities, but many animals have learned to adapt to the environment of the big city. Birds build their homes on tall buildings, and some lizards live in old walls. A few species even thrive there, because food is easy to find and there are few enemies. Scientists try to gauge how this changes their behavior. They found, for example, that some birds sing louder, so that they can hear each other over the noise. However, a city is also a precarious home: cars, light and pollution can hurt many species.",
-   "tr": "Solemos pensar que la naturaleza vive lejos de las ciudades, pero muchos animales han aprendido a adaptarse al entorno de la gran ciudad. Las aves hacen nidos en edificios altos y algunas lagartijas viven en muros viejos. Unas pocas especies incluso prosperan allí, porque es fácil encontrar comida y hay pocos enemigos. Los científicos intentan medir cómo esto cambia su comportamiento. Descubrieron, por ejemplo, que algunas aves cantan más fuerte para oírse unas a otras por encima del ruido. Sin embargo, una ciudad es también un hogar precario: los carros, la luz y la contaminación pueden dañar a muchas especies.",
-   "words": 98,
+   "text": "We usually think that nature lives far from cities, but many animals have learned to adapt to the environment of the big city. Birds build their homes on tall buildings, and some lizards live in old walls. A few species even thrive there, because food is easy to find and there are few enemies. Scientists try to gauge how this changes their behavior. They found, for example, that some birds sing louder, so that they can hear each other over the noise. Others have changed the time of their songs: in some cities, birds now sing at night, when the streets are quiet. These changes may seem small, but they show how fast a species can respond when its situation changes. However, a city is also a precarious home. Cars, light and pollution can hurt many species, and young animals are the most exposed. A bird that sings louder uses more energy, and a bird that sleeps badly may find it harder to live through the winter. Some scientists therefore warn that we should not feel too happy about the success of a few species. The animals that thrive in cities are often the ones that adapt easily, while the others slowly disappear.",
+   "tr": "Solemos pensar que la naturaleza vive lejos de las ciudades, pero muchos animales han aprendido a adaptarse al entorno de la gran ciudad. Las aves hacen nidos en edificios altos y algunas lagartijas viven en muros viejos. Unas pocas especies incluso prosperan allí, porque es fácil encontrar comida y hay pocos enemigos. Los científicos intentan medir cómo esto cambia su comportamiento. Descubrieron, por ejemplo, que algunas aves cantan más fuerte para oírse unas a otras por encima del ruido. Otras han cambiado la hora de sus cantos: en algunas ciudades, las aves ahora cantan de noche, cuando las calles están tranquilas. Estos cambios pueden parecer pequeños, pero muestran qué rápido puede responder una especie cuando cambia su situación. Sin embargo, una ciudad es también un hogar precario. Los carros, la luz y la contaminación pueden dañar a muchas especies, y los animales jóvenes son los más expuestos. Un ave que canta más fuerte gasta más energía, y un ave que duerme mal puede tener más dificultad para sobrevivir el invierno. Por eso algunos científicos advierten que no debemos alegrarnos demasiado por el éxito de unas pocas especies. Los animales que prosperan en las ciudades suelen ser los que se adaptan con facilidad, mientras que los demás desaparecen poco a poco.",
+   "words": 203,
    "questions": [
     {
      "question": "Why do some species thrive in the city?",
      "options": [
-      "Food is easy to find",
-      "There is no noise",
-      "There are no buildings",
-      "The weather is warm"
+      "Food is easy to find and there are few enemies",
+      "There is no noise in the streets at night",
+      "There are no tall buildings or old walls",
+      "The weather is always warm in the city"
      ],
      "answer": 0
     },
     {
-     "question": "What did scientists find about some birds?",
+     "question": "Why do some birds sing at night in some cities?",
      "options": [
-      "They sing louder",
-      "They sing less",
-      "They do not sing",
-      "They sing at night only"
+      "Because the streets are quiet at that time",
+      "Because they cannot sleep during the day",
+      "Because the lizards come out at night",
+      "Because there is more food at night"
      ],
      "answer": 0
     },
     {
-     "question": "What do scientists try to do?",
+     "question": "What does the writer think about the success of a few species?",
      "options": [
-      "Gauge how the city changes behavior",
-      "Move the birds away",
-      "Count the cars",
-      "Build new walls"
+      "Careful: it hides the problems of the others",
+      "Very happy: nature is safe in the city",
+      "Angry: scientists do not study cities",
+      "Worried: the birds will leave the cities"
      ],
      "answer": 0
     },
     {
      "question": "Why is the city a precarious home?",
      "options": [
-      "Cars, light and pollution can hurt species",
-      "There is too much food",
-      "There are too many lizards",
-      "Nobody lives there"
+      "Cars, light and pollution can hurt many species",
+      "There is too much food for the animals",
+      "There are too many lizards in the walls",
+      "Nobody who lives there likes animals"
      ],
      "answer": 0
     }
@@ -1944,17 +1985,17 @@
   {
    "id": "en-x-c1-lect-c49d67aa",
    "title": "La caída de una dinastía",
-   "text": "The dynasty was in power in the kingdom for almost three hundred years. At first, its emperors were strong: they won every battle and built great roads and temples. But in the last century, the rulers lost interest in the people. Taxes rose, the peasants grew poor, and the nobles fought for power. A series of bad harvests led to an uprising, and the rebels took the capital. Experts say that the dynasty did not fall because of one event. It was a gradual process, and the last emperor could not stop it, even though he tried to overhaul the whole system.",
-   "tr": "La dinastía gobernó el reino durante casi trescientos años. Al principio, sus emperadores eran fuertes: ganaban todas las batallas y construían grandes caminos y templos. Pero en el último siglo, los gobernantes perdieron el interés por el pueblo. Los impuestos subieron, los campesinos se empobrecieron y los nobles lucharon por el poder. Una serie de malas cosechas llevó a un levantamiento y los rebeldes tomaron la capital. Los historiadores dicen que la dinastía no cayó por un solo hecho. Fue un proceso gradual y el último emperador no pudo detenerlo, aunque intentó reformar a fondo todo el sistema.",
-   "words": 102,
+   "text": "The dynasty was in power in the kingdom for almost three hundred years. At first, its emperors were strong: they won every battle and built great roads and temples. But in the last century, the rulers lost interest in the people. Taxes rose, the peasants grew poor, and the nobles fought for power. A series of bad harvests led to an uprising, and the rebels took the capital. Experts say that the dynasty did not fall because of one event. It was a gradual process, and the last emperor could not stop it, even though he tried to overhaul the whole system. He cut taxes and gave food to the poor, but his reforms came too late. The nobles, who had lost money and power, refused to support him, and many soldiers had not been paid for months. Some experts argue that a strong leader could have saved the empire in the early years of the crisis. Others reply that the problems were too deep: the kingdom had grown too large to rule, and its wealth had come from war, not from trade. Whatever the truth, the story of the dynasty remains a warning that even great empires can decline from within, long before an enemy arrives at the gate.",
+   "tr": "La dinastía gobernó el reino durante casi trescientos años. Al principio, sus emperadores eran fuertes: ganaban todas las batallas y construían grandes caminos y templos. Pero en el último siglo, los gobernantes perdieron el interés por el pueblo. Los impuestos subieron, los campesinos se empobrecieron y los nobles lucharon por el poder. Una serie de malas cosechas llevó a un levantamiento y los rebeldes tomaron la capital. Los expertos dicen que la dinastía no cayó por un solo hecho. Fue un proceso gradual y el último emperador no pudo detenerlo, aunque intentó reformar a fondo todo el sistema. Bajó los impuestos y dio comida a los pobres, pero sus reformas llegaron demasiado tarde. Los nobles, que habían perdido dinero y poder, se negaron a apoyarlo, y muchos soldados llevaban meses sin cobrar. Algunos expertos sostienen que un líder fuerte habría podido salvar el imperio en los primeros años de la crisis. Otros responden que los problemas eran demasiado profundos: el reino se había vuelto demasiado grande para gobernarlo y su riqueza venía de la guerra, no del comercio. Sea cual sea la verdad, la historia de la dinastía sigue siendo una advertencia de que incluso los grandes imperios pueden decaer desde dentro, mucho antes de que un enemigo llegue a la puerta.",
+   "words": 210,
    "questions": [
     {
      "question": "What did the first emperors do?",
      "options": [
-      "They won battles and built roads",
-      "They lost all the wars",
-      "They closed the temples",
-      "They left the kingdom"
+      "They won battles and built roads and temples",
+      "They lost all the wars against their neighbors",
+      "They closed the temples and the roads",
+      "They gave the power to the nobles"
      ],
      "answer": 0
     },
@@ -1963,28 +2004,28 @@
      "options": [
       "A series of bad harvests",
       "A war with another country",
-      "A new religion",
-      "A big fire"
+      "The start of a new religion",
+      "The death of the last emperor"
      ],
      "answer": 0
     },
     {
-     "question": "How did the dynasty fall, according to experts?",
+     "question": "Why did the last emperor's reforms fail?",
      "options": [
-      "In a gradual process",
-      "In a single battle",
-      "In a year",
-      "Because of one man"
+      "They came too late, and the nobles did not support him",
+      "They were too hard on the peasants",
+      "The soldiers refused to take any money",
+      "The rebels had already taken the capital"
      ],
      "answer": 0
     },
     {
-     "question": "What did the last emperor try to do?",
+     "question": "What does the final sentence of the text suggest?",
      "options": [
-      "Overhaul the system",
-      "Give the throne away",
-      "Fight the rebels in the capital",
-      "Move to another kingdom"
+      "A great power can decline because of its own problems",
+      "An enemy at the gate is always the main danger",
+      "Great empires never decline in a gradual way",
+      "The last emperor was the only one to blame"
      ],
      "answer": 0
     }
@@ -1993,27 +2034,17 @@
   {
    "id": "en-x-c1-lect-5e2e11cd",
    "title": "Memoria y estudio",
-   "text": "Many students believe that reading a text several times is the best way to learn it. Psychologists, however, say that this is not very effective. A better method is to test yourself. When you try to recall a fact without looking at your notes, you make it stronger in long-term memory. Another useful idea is to study a little every day instead of a lot the night before the exam. This way, interference is smaller and you have time to rehearse. Of course, nobody is perfect: even a very good student can have a lapse of memory on the day of the exam.",
-   "tr": "Muchos estudiantes creen que leer un texto varias veces es la mejor forma de aprenderlo. Los psicólogos, sin embargo, dicen que esto no es muy eficaz. Un método mejor es ponerse a prueba. Cuando intentas recordar un dato sin mirar tus apuntes, lo fortaleces en la memoria a largo plazo. Otra idea útil es estudiar un poco cada día en lugar de mucho la noche antes del examen. Así la interferencia es menor y tienes tiempo de ensayar. Por supuesto, nadie es perfecto: incluso un muy buen estudiante puede tener un lapso de memoria el día del examen.",
-   "words": 103,
+   "text": "Many students believe that reading a text several times is the best way to learn it. Psychologists, however, say that this is not very effective. A better method is to test yourself. When you try to recall a fact without looking at your notes, you make it stronger in long-term memory. Another useful idea is to study a little every day instead of a lot the night before the exam. This way, there is less interference and you have time to rehearse. Of course, nobody is perfect: even a very good student can have a lapse of memory on the day of the exam. Researchers have also found that the place and the mood can affect what we recall. A student who studies in a noisy cafe may find it easier to remember the facts in a similar place, while the silence of the exam room can make it harder. For this reason, some experts advise students to practice in conditions that are as close as possible to the real exam. They also recommend a good night's sleep, since the brain seems to organize new information while we rest. None of these techniques is magic, and each one takes effort. But students who use all of them together usually remember more, and they feel less worried when the day finally arrives.",
+   "tr": "Muchos estudiantes creen que leer un texto varias veces es la mejor forma de aprenderlo. Los psicólogos, sin embargo, dicen que esto no es muy eficaz. Un método mejor es ponerse a prueba. Cuando intentas recordar un dato sin mirar tus apuntes, lo fortaleces en la memoria a largo plazo. Otra idea útil es estudiar un poco cada día en lugar de mucho la noche antes del examen. Así hay menos interferencia y tienes tiempo de ensayar. Por supuesto, nadie es perfecto: incluso un muy buen estudiante puede tener una laguna mental el día del examen. Los investigadores también han descubierto que el lugar y el estado de ánimo pueden afectar lo que recordamos. Un estudiante que estudia en un café ruidoso puede recordar los datos con más facilidad en un lugar parecido, mientras que el silencio de la sala del examen puede hacerlo más difícil. Por eso, algunos expertos aconsejan practicar en condiciones lo más parecidas posible a las del examen real. También recomiendan dormir bien, ya que el cerebro parece organizar la información nueva mientras descansamos. Ninguna de estas técnicas es mágica y cada una requiere esfuerzo. Pero los estudiantes que las usan todas juntas suelen recordar más y se sienten menos preocupados cuando por fin llega el día.",
+   "words": 221,
    "questions": [
     {
      "question": "What do psychologists say about reading a text many times?",
      "options": [
       "It is not very effective",
-      "It is the best method",
-      "It is bad for the memory",
-      "It is only for children"
-     ],
-     "answer": 0
-    },
-    {
-     "question": "How can you make a fact stronger in memory?",
-     "options": [
-      "By trying to recall it without notes",
-      "By reading it faster",
-      "By writing it once",
-      "By sleeping less"
+      "It is the best method for most students",
+      "It is bad for the long-term memory",
+      "It is only useful for young children"
      ],
      "answer": 0
     },
@@ -2021,19 +2052,29 @@
      "question": "Why is it good to study a little every day?",
      "options": [
       "There is less interference and more time to rehearse",
-      "The exam is easier",
-      "You do not need notes",
-      "You can skip the class"
+      "The exam is always easier on that day",
+      "You do not need to take any notes",
+      "You can skip the classes on some days"
      ],
      "answer": 0
     },
     {
-     "question": "What does the writer say at the end?",
+     "question": "According to the text, why might a noisy cafe help some students?",
      "options": [
-      "Even a good student can forget on the day",
-      "Nobody forgets anything",
-      "Exams are never hard",
-      "Notes are not useful"
+      "They may recall facts more easily in a similar place",
+      "It is the best place to learn new facts",
+      "Noise makes the brain organize information",
+      "The silence of a library is always bad"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What is the writer's main point at the end of the text?",
+     "options": [
+      "Using several techniques helps, but it takes effort",
+      "One simple idea is enough for every student",
+      "Techniques do not work if the student is worried",
+      "Sleep is the only thing that really matters"
      ],
      "answer": 0
     }
@@ -2042,47 +2083,47 @@
   {
    "id": "en-x-c1-lect-8955e169",
    "title": "Una IA en el hospital",
-   "text": "A hospital has started to use a neural network to help doctors read images of the body. The system learned from a large dataset of images and its accuracy is already high. It can pinpoint a small problem that a tired doctor might miss. However, the doctors insist that the machine must not take the decision alone. They say that the final word belongs to a person who is answerable to the patient. There are also questions about consent, because the images belong to real people. The hospital has promised to adhere to strict rules and to disclose how the system works.",
-   "tr": "Un hospital ha empezado a usar una red neuronal para ayudar a los médicos a leer radiografías. El sistema fue entrenado con un gran conjunto de imágenes y su precisión ya es alta. Puede identificar con precisión un problema pequeño que un médico cansado podría pasar por alto. Sin embargo, los médicos insisten en que la máquina no debe tomar la decisión sola. Dicen que la última palabra corresponde a una persona que responde ante el paciente. También hay preguntas sobre el consentimiento, porque las imágenes pertenecen a personas reales. El hospital ha prometido cumplir reglas estrictas y revelar cómo funciona el sistema.",
-   "words": 102,
+   "text": "A hospital has started to use a neural network to help doctors read images of the body. The system learned from a large dataset of images and its accuracy is already high. It can pinpoint a small problem that a tired doctor might miss. However, the doctors insist that the machine must not make the decision alone. They say that the final word belongs to a person who is answerable to the patient. There are also questions about consent, because the images belong to real people. The hospital has promised to adhere to strict rules and to disclose how the system works. Not everybody is convinced. A group of patients has asked what happens when the machine and the doctor disagree: who is right, and who is responsible if the result is wrong? The hospital answers that the doctor will always check the machine, and that the machine will only give a second opinion. Critics reply that busy doctors may start to trust the machine too much, especially at the end of a long day, and that a mistake could be missed. The debate is likely to continue, because both sides have a point. The machine is fast and does not get tired, but only a person can explain a decision, listen to the patient's fears and accept responsibility for the outcome.",
+   "tr": "Un hospital ha empezado a usar una red neuronal para ayudar a los médicos a leer imágenes del cuerpo. El sistema aprendió de un gran conjunto de imágenes y su precisión ya es alta. Puede identificar con precisión un problema pequeño que un médico cansado podría pasar por alto. Sin embargo, los médicos insisten en que la máquina no debe tomar la decisión sola. Dicen que la última palabra corresponde a una persona que responde ante el paciente. También hay preguntas sobre el consentimiento, porque las imágenes pertenecen a personas reales. El hospital ha prometido cumplir reglas estrictas y revelar cómo funciona el sistema. No todos están convencidos. Un grupo de pacientes ha preguntado qué pasa cuando la máquina y el médico no están de acuerdo: ¿quién tiene la razón y quién es responsable si el resultado es incorrecto? El hospital responde que el médico siempre revisará a la máquina y que la máquina solo dará una segunda opinión. Los críticos replican que los médicos ocupados pueden empezar a confiar demasiado en la máquina, sobre todo al final de un día largo, y que un error podría pasarse por alto. Es probable que el debate continúe, porque ambos lados tienen algo de razón. La máquina es rápida y no se cansa, pero solo una persona puede explicar una decisión, escuchar los temores del paciente y aceptar la responsabilidad por el resultado.",
+   "words": 222,
    "questions": [
     {
      "question": "What does the neural network help doctors do?",
      "options": [
       "Read images of the body",
-      "Pay the bills",
-      "Talk to patients",
-      "Build machines"
+      "Pay the bills of the patients",
+      "Talk to the patients about their fears",
+      "Build new machines for the hospital"
      ],
      "answer": 0
     },
     {
-     "question": "Why do doctors say a person must decide?",
+     "question": "Why do doctors say that a person must decide?",
      "options": [
       "A person is answerable to the patient",
-      "The machine is too slow",
-      "The machine is too expensive",
-      "Patients do not like machines"
+      "The machine is too slow for a hospital",
+      "The machine is too expensive for doctors",
+      "Patients do not like to see machines"
      ],
      "answer": 0
     },
     {
-     "question": "What is the concern about consent?",
+     "question": "What is the critics' worry?",
      "options": [
-      "The images belong to real people",
-      "The system is secret",
-      "The doctors are tired",
-      "The data are old"
+      "Busy doctors may trust the machine too much",
+      "The machine will never learn anything new",
+      "The hospital will sell the images of patients",
+      "Doctors will refuse to use the system"
      ],
      "answer": 0
     },
     {
-     "question": "What has the hospital promised?",
+     "question": "What does the writer suggest in the last sentence?",
      "options": [
-      "To follow strict rules and explain the system",
-      "To stop using the system",
-      "To sell the images",
-      "To close the hospital"
+      "Only a person can accept responsibility for a decision",
+      "A machine can explain every decision it makes",
+      "Patients do not need to listen to doctors",
+      "A person is faster than a machine at all tasks"
      ],
      "answer": 0
     }
@@ -2091,17 +2132,17 @@
   {
    "id": "en-x-c1-lect-06fe8ab6",
    "title": "Bajo la ciudad",
-   "text": "When workers began to work under the ground for a new metro line, they found something strange: the ruins of a Roman house. The archaeologists soon arrived and began to excavate the site. They found a mosaic floor, some pottery and a small inscription that dates back to the second century. The discovery is of great historical significance, because it shows how people lived in the city two thousand years ago. The city has a difficult choice. On the one hand, it needs the new metro line. On the other hand, it wants to preserve the ruins for posterity. In the end, the plan will probably have to change.",
-   "tr": "Cuando los obreros empezaron a cavar para una nueva línea de metro, encontraron algo inesperado: las ruinas de una casa romana. Los arqueólogos llegaron pronto y empezaron a excavar el sitio. Encontraron un suelo de mosaico, algo de cerámica y una pequeña inscripción que data del siglo II. El descubrimiento es de gran importancia histórica porque muestra cómo vivía la gente en la ciudad hace dos mil años. La ciudad tiene una decisión difícil. Por un lado, necesita la nueva línea de metro. Por otro, quiere conservar las ruinas para la posteridad. Al final, el plan probablemente tendrá que cambiar.",
-   "words": 109,
+   "text": "When workers began to work under the ground for a new metro line, they found something strange: the ruins of a Roman house. The archaeologists soon arrived and began to excavate the site. They found a mosaic floor, some pottery and a small inscription that dates back to the second century. The discovery is of great historical significance, because it shows how people lived in the city two thousand years ago. The city has a difficult choice. On the one hand, it needs the new metro line, which would take thousands of people to work every day and reduce traffic in the center. On the other hand, it wants to preserve the ruins for posterity. Some citizens say that the past should not stop progress, and that a small part of the ruins can be moved to a museum. Others argue that a city without its history loses its identity, and that the metro can be built along a different route. The mayor has promised to listen to both sides before making a decision. Meanwhile, the archaeologists are working against the clock, because every week of delay costs the city a great deal of money. In the end, the plan will probably have to change, and the most likely result is a compromise: a new station with a small museum, built around the ruins.",
+   "tr": "Cuando los obreros empezaron a trabajar bajo tierra para una nueva línea de metro, encontraron algo extraño: las ruinas de una casa romana. Los arqueólogos llegaron pronto y empezaron a excavar el sitio. Encontraron un suelo de mosaico, algo de cerámica y una pequeña inscripción que data del siglo II. El descubrimiento es de gran importancia histórica porque muestra cómo vivía la gente en la ciudad hace dos mil años. La ciudad tiene una decisión difícil. Por un lado, necesita la nueva línea de metro, que llevaría a miles de personas al trabajo cada día y reduciría el tráfico en el centro. Por otro, quiere conservar las ruinas para la posteridad. Algunos ciudadanos dicen que el pasado no debe detener el progreso y que una pequeña parte de las ruinas puede llevarse a un museo. Otros sostienen que una ciudad sin su historia pierde su identidad y que el metro puede construirse por otra ruta. El alcalde ha prometido escuchar a ambas partes antes de tomar una decisión. Mientras tanto, los arqueólogos trabajan contra el reloj, porque cada semana de retraso le cuesta a la ciudad mucho dinero. Al final, el plan probablemente tendrá que cambiar, y el resultado más probable es un compromiso: una nueva estación con un pequeño museo, construida alrededor de las ruinas.",
+   "words": 224,
    "questions": [
     {
      "question": "What did the workers find?",
      "options": [
       "The ruins of a Roman house",
-      "A new metro line",
-      "A lot of gold",
-      "An old school"
+      "A new metro line under the center",
+      "A large amount of gold",
+      "The old school of the city"
      ],
      "answer": 0
     },
@@ -2109,29 +2150,29 @@
      "question": "What does the inscription date back to?",
      "options": [
       "The second century",
-      "The last year",
+      "The year before last",
       "The year 1990",
       "The Middle Ages"
      ],
      "answer": 0
     },
     {
-     "question": "Why is the discovery important?",
+     "question": "Why do some citizens want to build the metro line anyway?",
      "options": [
-      "It shows how people lived long ago",
-      "It is very large",
-      "It is easy to move",
-      "It will stop the metro for a year"
+      "They think that the past should not stop progress",
+      "They believe that the ruins are not real",
+      "They do not want any visitors in the center",
+      "They say that the metro is not needed"
      ],
      "answer": 0
     },
     {
-     "question": "What will probably happen to the metro plan?",
+     "question": "What will probably happen to the metro plan, according to the writer?",
      "options": [
-      "It will have to change",
-      "It will be cancelled today",
-      "It will stay the same",
-      "It will be built faster"
+      "It will change, with a compromise between both sides",
+      "It will be stopped for many years",
+      "It will stay exactly the same as before",
+      "It will be built faster than before"
      ],
      "answer": 0
     }
@@ -2140,27 +2181,17 @@
   {
    "id": "en-x-c1-lect-01236680",
    "title": "Cómo escribir un buen ensayo",
-   "text": "Many students begin to write an essay without a plan, and the result is often a confused text. A better way is to make an outline first: an introduction, a few paragraphs and a conclusion. Each paragraph should have one key point, and each claim needs evidence. When you cite a source, you must name it, and you can paraphrase it in your own words. After the first draft, leave the text for a day. Then revise it and proofread it for small mistakes. The register should be formal, but it does not have to be difficult: a clear idea in simple words is always better than a bleak, tedious paragraph.",
-   "tr": "Muchos estudiantes empiezan a escribir un ensayo sin un plan y el resultado suele ser un texto confuso. Una mejor forma es hacer primero un esquema: una introducción, algunos párrafos y una conclusión. Cada párrafo debe tener un punto clave y cada afirmación necesita evidencia. Cuando citas una fuente, debes nombrarla y puedes parafrasearla con tus propias palabras. Después del primer borrador, deja el texto a un lado un día. Luego revísalo y corrígelo en busca de errores pequeños. El registro debe ser formal, pero no tiene por qué ser difícil: una idea clara con palabras sencillas siempre es mejor que un párrafo sombrío y tedioso.",
-   "words": 111,
+   "text": "Many students begin to write an essay without a plan, and the result is often a confused text. A better way is to make an outline first: an introduction, a few paragraphs and a conclusion. Each paragraph should have one key point, and each claim needs evidence. When you cite a source, you must name it, and you can paraphrase it in your own words. After the first draft, leave the text for a day. Then revise it and proofread it for small mistakes. The register should be formal, but it does not have to be difficult: a clear idea in simple words is always better than a long, tedious paragraph. Teachers often say that the best essays are not the ones with the most difficult words, but the ones in which people never get lost. To achieve this, each paragraph should connect with the one before it, using signals such as \"however\" or \"as a result\". It also helps to read the essay out loud: your ear can detect a sentence that is too long or a word that is repeated. Finally, remember that nobody writes a perfect text at the first try. Students who accept this, and who are ready to revise their work two or three times, usually improve much faster than those who hope to write it well in one go.",
+   "tr": "Muchos estudiantes empiezan a escribir un ensayo sin un plan y el resultado suele ser un texto confuso. Una mejor forma es hacer primero un esquema: una introducción, algunos párrafos y una conclusión. Cada párrafo debe tener un punto clave y cada afirmación necesita evidencia. Cuando citas una fuente, debes nombrarla y puedes parafrasearla con tus propias palabras. Después del primer borrador, deja el texto a un lado un día. Luego revísalo y corrígelo en busca de errores pequeños. El registro debe ser formal, pero no tiene por qué ser difícil: una idea clara con palabras sencillas siempre es mejor que un párrafo largo y tedioso. Los profesores suelen decir que los mejores ensayos no son los que tienen las palabras más difíciles, sino aquellos en los que la gente nunca se pierde. Para lograrlo, cada párrafo debe conectarse con el anterior, usando señales como «sin embargo» o «como resultado». También ayuda leer el ensayo en voz alta: tu oído puede detectar una oración demasiado larga o una palabra repetida. Por último, recuerda que nadie escribe un texto perfecto en el primer intento. Los estudiantes que aceptan esto y que están dispuestos a revisar su trabajo dos o tres veces suelen mejorar mucho más rápido que quienes esperan escribirlo bien de una sola vez.",
+   "words": 225,
    "questions": [
     {
      "question": "What is a better way to begin an essay?",
      "options": [
       "By making an outline",
       "By writing the conclusion first",
-      "By copying a source",
-      "By reading the whole book"
-     ],
-     "answer": 0
-    },
-    {
-     "question": "What does each claim need?",
-     "options": [
-      "Evidence",
-      "A footnote",
-      "A long word",
-      "A question"
+      "By copying a source word for word",
+      "By reading a whole book on the topic"
      ],
      "answer": 0
     },
@@ -2168,19 +2199,29 @@
      "question": "What should you do after the first draft?",
      "options": [
       "Leave it for a day, then revise it",
-      "Send it at once",
-      "Throw it away",
-      "Read it twice"
+      "Send it to the teacher at once",
+      "Throw it away and write a new one",
+      "Read it twice and change nothing"
      ],
      "answer": 0
     },
     {
-     "question": "What does the writer say about the register?",
+     "question": "According to teachers, what makes an essay good?",
      "options": [
-      "It should be formal but not difficult",
-      "It should be as hard as possible",
-      "It does not matter",
-      "It should be very funny"
+      "People can follow it from start to end",
+      "It uses the most difficult words",
+      "It is longer than the other essays",
+      "It has no claims, only questions"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What does the writer suggest about students who revise their work several times?",
+     "options": [
+      "They usually improve faster",
+      "They never make any mistakes",
+      "They waste a lot of time",
+      "They write shorter essays"
      ],
      "answer": 0
     }

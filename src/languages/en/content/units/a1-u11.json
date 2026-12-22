@@ -43,8 +43,8 @@
      "tr": "El viento está fuerte hoy."
     },
     {
-     "text": "There is a [storm] in the [sky].",
-     "tr": "Hay una tormenta en el cielo."
+     "text": "The [sky] is dark. There is a [storm] today.",
+     "tr": "El cielo está oscuro. Hoy hay tormenta."
     }
    ],
    "choices": [
@@ -54,8 +54,8 @@
     "sun",
     "clouds",
     "wind",
-    "storm",
     "sky",
+    "storm",
     "sunny",
     "rainy",
     "cloudy",
@@ -140,8 +140,8 @@
     "sun",
     "clouds",
     "wind",
-    "storm",
     "sky",
+    "storm",
     "sunny",
     "rainy",
     "cloudy",
@@ -207,8 +207,8 @@
      "tr": "Hay cuatro estaciones en el año."
     },
     {
-     "text": "It is twenty [degrees] today.",
-     "tr": "Hoy hay veinte grados."
+     "text": "It is seventy [degrees] today.",
+     "tr": "Hoy estamos a setenta grados Fahrenheit (unos 21 °C)."
     },
     {
      "text": "I need an [umbrella].",
@@ -230,8 +230,8 @@
     "sun",
     "clouds",
     "wind",
-    "storm",
     "sky",
+    "storm",
     "sunny",
     "rainy",
     "cloudy",
@@ -297,7 +297,7 @@
     },
     {
      "text": "This [sweater] is warm.",
-     "tr": "Este suéter es cálido."
+     "tr": "Este suéter es abrigado."
     },
     {
      "text": "Her [scarf] is red.",
@@ -315,8 +315,8 @@
     "sun",
     "clouds",
     "wind",
-    "storm",
     "sky",
+    "storm",
     "sunny",
     "rainy",
     "cloudy",
@@ -401,8 +401,8 @@
     "sun",
     "clouds",
     "wind",
-    "storm",
     "sky",
+    "storm",
     "sunny",
     "rainy",
     "cloudy",
@@ -548,8 +548,8 @@
      "question": "¿Cómo está el clima?",
      "options": [
       "Frío, nublado y con lluvia",
-      "Soleado",
-      "Caluroso y con viento"
+      "Frío, soleado y con viento",
+      "Caluroso, nublado y con lluvia"
      ],
      "answer": 0,
      "tr": "Dos personas hablan del clima."
@@ -563,7 +563,7 @@
       },
       {
        "s": "F",
-       "text": "I am wearing my coat. It is snowing in the mountains."
+       "text": "I am putting on my coat. It is snowing in the mountains."
       }
      ],
      "question": "¿Qué hace la mujer?",
@@ -601,7 +601,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Good morning. Today the weather is sunny and warm. It is twenty degrees. Tomorrow it is cloudy and cool."
+       "text": "Good morning. Today the weather is sunny and warm. It is seventy degrees. Tomorrow it is cloudy and cool."
       }
      ],
      "question": "¿Cómo será el clima mañana?",
@@ -618,7 +618,7 @@
   {
    "id": "en-a1-r-lectura-un-dia-de-lluvia",
    "unit": "en-a1-clima",
-   "title": "Lectura: Lectura: un día de lluvia",
+   "title": "Lectura: un día de lluvia",
    "level": "A1",
    "kind": "reading",
    "exercises": [
@@ -626,12 +626,12 @@
      "type": "reading",
      "title": "Lectura: un día de lluvia",
      "text": "It is winter in my city. It is cold and cloudy today. Right now, it is raining. My mother is wearing a coat and boots, and she is holding an umbrella. My brother is staying at home, and he is watching television. I am drinking hot tea and reading a book near the window. I like rainy days.",
-     "tr": "Es invierno en mi ciudad. Hoy está frío y nublado. Ahora mismo está lloviendo. Mi mamá lleva un abrigo y botas, y sostiene un paraguas. Mi hermano se queda en casa y ve televisión. Yo tomo té caliente y leo un libro junto a la ventana. Me gustan los días lluviosos.",
+     "tr": "Es invierno en mi ciudad. Hoy está frío y nublado. Ahora mismo está lloviendo. Mi mamá lleva un abrigo y botas, y sostiene un paraguas. Mi hermano se está quedando en casa y está viendo televisión. Yo estoy tomando té caliente y leyendo un libro junto a la ventana. Me gustan los días lluviosos.",
      "question": "¿Qué hace la mamá?",
      "options": [
       "Lleva abrigo y botas y sostiene un paraguas",
-      "Cocina",
-      "Duerme"
+      "Lleva un vestido y sostiene un bolso",
+      "Lleva abrigo y botas y lee un libro"
      ],
      "answer": 0,
      "part": [
@@ -643,7 +643,7 @@
      "type": "reading",
      "title": "Lectura: un día de lluvia",
      "text": "It is winter in my city. It is cold and cloudy today. Right now, it is raining. My mother is wearing a coat and boots, and she is holding an umbrella. My brother is staying at home, and he is watching television. I am drinking hot tea and reading a book near the window. I like rainy days.",
-     "tr": "Es invierno en mi ciudad. Hoy está frío y nublado. Ahora mismo está lloviendo. Mi mamá lleva un abrigo y botas, y sostiene un paraguas. Mi hermano se queda en casa y ve televisión. Yo tomo té caliente y leo un libro junto a la ventana. Me gustan los días lluviosos.",
+     "tr": "Es invierno en mi ciudad. Hoy está frío y nublado. Ahora mismo está lloviendo. Mi mamá lleva un abrigo y botas, y sostiene un paraguas. Mi hermano se está quedando en casa y está viendo televisión. Yo estoy tomando té caliente y leyendo un libro junto a la ventana. Me gustan los días lluviosos.",
      "question": "¿Dónde está el hermano?",
      "options": [
       "En casa",
@@ -660,7 +660,7 @@
      "type": "reading",
      "title": "Lectura: un día de lluvia",
      "text": "It is winter in my city. It is cold and cloudy today. Right now, it is raining. My mother is wearing a coat and boots, and she is holding an umbrella. My brother is staying at home, and he is watching television. I am drinking hot tea and reading a book near the window. I like rainy days.",
-     "tr": "Es invierno en mi ciudad. Hoy está frío y nublado. Ahora mismo está lloviendo. Mi mamá lleva un abrigo y botas, y sostiene un paraguas. Mi hermano se queda en casa y ve televisión. Yo tomo té caliente y leo un libro junto a la ventana. Me gustan los días lluviosos.",
+     "tr": "Es invierno en mi ciudad. Hoy está frío y nublado. Ahora mismo está lloviendo. Mi mamá lleva un abrigo y botas, y sostiene un paraguas. Mi hermano se está quedando en casa y está viendo televisión. Yo estoy tomando té caliente y leyendo un libro junto a la ventana. Me gustan los días lluviosos.",
      "question": "¿Qué hace el narrador?",
      "options": [
       "Toma té y lee",

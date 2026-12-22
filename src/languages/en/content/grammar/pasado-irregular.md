@@ -6,7 +6,7 @@ order: 140
 ---
 
 ## La regla
-Los verbos **irregulares** no llevan **-ed**: cambian de forma y hay que aprenderlos. Los 16 más comunes:
+Los verbos **irregulares** no llevan **-ed**: cambian de forma y hay que aprenderlos. Estos 20 son de los más comunes:
 
 | Presente | Pasado | Presente | Pasado |
 |---|---|---|---|
@@ -18,6 +18,8 @@ Los verbos **irregulares** no llevan **-ed**: cambian de forma y hay que aprende
 | come | came | tell | told |
 | give | gave | bring | brought |
 | write | wrote | say | said |
+| have | had | make | made |
+| do | did | leave | left |
 
 Ojo: *saw* también es «serrucho» y *left* también es «izquierda»; el contexto aclara.
 

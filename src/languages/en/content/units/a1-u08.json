@@ -192,7 +192,7 @@
      "tr": "Hay una tienda grande en mi ciudad."
     },
     {
-     "text": "I [buy] shoes in the store.",
+     "text": "I [buy] shoes at the store.",
      "tr": "Compro zapatos en la tienda."
     },
     {
@@ -201,7 +201,7 @@
     },
     {
      "text": "The [price] is five [dollars].",
-     "tr": "El precio es cinco dólares."
+     "tr": "El precio es de cinco dólares."
     },
     {
      "text": "This shirt is [cheap], but that jacket is [expensive].",
@@ -294,8 +294,8 @@
      "tr": "¿Puedo probarme esta chaqueta?"
     },
     {
-     "text": "I [wear] a green dress today.",
-     "tr": "Hoy llevo un vestido verde."
+     "text": "I always [wear] black shoes.",
+     "tr": "Siempre uso zapatos negros."
     },
     {
      "text": "Please [give] me the bag.",
@@ -371,7 +371,7 @@
     },
     {
      "text": "This jacket is [loose].",
-     "tr": "Esta chaqueta está suelta."
+     "tr": "Esta chaqueta me queda ancha."
     },
     {
      "text": "A [medium] shirt, please.",
@@ -498,6 +498,10 @@
     {
      "text": "How [many] books are there?",
      "tr": "¿Cuántos libros hay?"
+    },
+    {
+     "text": "How [many] children do you have?",
+     "tr": "¿Cuántos hijos tienes?"
     }
    ],
    "choices": [
@@ -595,7 +599,7 @@
       },
       {
        "s": "F",
-       "text": "I will pay with my card."
+       "text": "I'd like to pay with my card."
       }
      ],
      "question": "¿Cómo paga la mujer?",
@@ -629,15 +633,15 @@
   {
    "id": "en-a1-r-lectura-un-vestido-nuevo",
    "unit": "en-a1-compras",
-   "title": "Lectura: Lectura: un vestido nuevo",
+   "title": "Lectura: un vestido nuevo",
    "level": "A1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: un vestido nuevo",
-     "text": "Maria goes to a store on Saturday. She needs a new dress for her birthday. The store has a big sale. There is a beautiful red dress, but it is large. She tries on a blue dress. It is the right size, and it is only thirty dollars. She pays with a card. She is very happy.",
-     "tr": "María va a una tienda el sábado. Necesita un vestido nuevo para su cumpleaños. La tienda tiene una gran oferta. Hay un vestido rojo hermoso, pero es grande. Se prueba un vestido azul. Es la talla correcta y cuesta solo treinta dólares. Paga con tarjeta. Está muy feliz.",
+     "text": "Maria goes to a store on Saturday. She needs a new dress for her birthday. The store has a big sale. There is a beautiful red dress, but it is too large. She tries on a blue dress. It is the right size, and it is only thirty dollars. She pays with a card. She is very happy.",
+     "tr": "María va a una tienda el sábado. Necesita un vestido nuevo para su cumpleaños. La tienda tiene una gran oferta. Hay un vestido rojo hermoso, pero le queda muy grande. Se prueba un vestido azul. Es la talla correcta y cuesta solo treinta dólares. Paga con tarjeta. Está muy feliz.",
      "question": "¿Qué necesita María?",
      "options": [
       "Un vestido",
@@ -653,11 +657,11 @@
     {
      "type": "reading",
      "title": "Lectura: un vestido nuevo",
-     "text": "Maria goes to a store on Saturday. She needs a new dress for her birthday. The store has a big sale. There is a beautiful red dress, but it is large. She tries on a blue dress. It is the right size, and it is only thirty dollars. She pays with a card. She is very happy.",
-     "tr": "María va a una tienda el sábado. Necesita un vestido nuevo para su cumpleaños. La tienda tiene una gran oferta. Hay un vestido rojo hermoso, pero es grande. Se prueba un vestido azul. Es la talla correcta y cuesta solo treinta dólares. Paga con tarjeta. Está muy feliz.",
+     "text": "Maria goes to a store on Saturday. She needs a new dress for her birthday. The store has a big sale. There is a beautiful red dress, but it is too large. She tries on a blue dress. It is the right size, and it is only thirty dollars. She pays with a card. She is very happy.",
+     "tr": "María va a una tienda el sábado. Necesita un vestido nuevo para su cumpleaños. La tienda tiene una gran oferta. Hay un vestido rojo hermoso, pero le queda muy grande. Se prueba un vestido azul. Es la talla correcta y cuesta solo treinta dólares. Paga con tarjeta. Está muy feliz.",
      "question": "¿Por qué no compra el vestido rojo?",
      "options": [
-      "Es grande",
+      "Le queda grande",
       "Es caro",
       "Es viejo"
      ],
@@ -670,8 +674,8 @@
     {
      "type": "reading",
      "title": "Lectura: un vestido nuevo",
-     "text": "Maria goes to a store on Saturday. She needs a new dress for her birthday. The store has a big sale. There is a beautiful red dress, but it is large. She tries on a blue dress. It is the right size, and it is only thirty dollars. She pays with a card. She is very happy.",
-     "tr": "María va a una tienda el sábado. Necesita un vestido nuevo para su cumpleaños. La tienda tiene una gran oferta. Hay un vestido rojo hermoso, pero es grande. Se prueba un vestido azul. Es la talla correcta y cuesta solo treinta dólares. Paga con tarjeta. Está muy feliz.",
+     "text": "Maria goes to a store on Saturday. She needs a new dress for her birthday. The store has a big sale. There is a beautiful red dress, but it is too large. She tries on a blue dress. It is the right size, and it is only thirty dollars. She pays with a card. She is very happy.",
+     "tr": "María va a una tienda el sábado. Necesita un vestido nuevo para su cumpleaños. La tienda tiene una gran oferta. Hay un vestido rojo hermoso, pero le queda muy grande. Se prueba un vestido azul. Es la talla correcta y cuesta solo treinta dólares. Paga con tarjeta. Está muy feliz.",
      "question": "¿Cuánto cuesta el vestido azul?",
      "options": [
       "Treinta dólares",

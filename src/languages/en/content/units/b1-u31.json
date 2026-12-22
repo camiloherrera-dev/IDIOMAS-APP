@@ -46,7 +46,7 @@
      "tr": "Quieren reclutar a un profesor nuevo."
     },
     {
-     "text": "There is a job [opening] at the bank.",
+     "text": "There's a job [opening] at the bank.",
      "tr": "Hay una vacante en el banco."
     }
    ],
@@ -142,7 +142,7 @@
      "tr": "Hice una práctica profesional el verano pasado."
     },
     {
-     "text": "My greatest [strength] is that I am honest.",
+     "text": "My greatest [strength] is that I'm honest.",
      "tr": "Mi mayor punto fuerte es que soy honesto."
     },
     {
@@ -150,7 +150,7 @@
      "tr": "Mi punto débil es el inglés."
     },
     {
-     "text": "There is a [gap] in my resume.",
+     "text": "There's a [gap] in my resume.",
      "tr": "Hay un vacío en mi hoja de vida."
     },
     {
@@ -265,7 +265,7 @@
      "tr": "Tengo formación en ventas."
     },
     {
-     "text": "I am [willing] to learn.",
+     "text": "I'm [willing] to learn.",
      "tr": "Estoy dispuesto a aprender."
     }
    ],
@@ -349,11 +349,11 @@
    "drill": true,
    "sentences": [
     {
-     "text": "The [wage] is not good.",
+     "text": "The [wage] isn't good.",
      "tr": "El sueldo no es bueno."
     },
     {
-     "text": "She is a [freelance] teacher.",
+     "text": "She's a [freelance] teacher.",
      "tr": "Ella es profesora independiente."
     },
     {
@@ -370,10 +370,10 @@
     },
     {
      "text": "He wants to [resign]. He gave [notice] on Monday.",
-     "tr": "Él quiere renunciar. Dio aviso el lunes."
+     "tr": "Él quiere renunciar. Avisó de su renuncia el lunes."
     },
     {
-     "text": "It is a safe [workplace].",
+     "text": "It's a safe [workplace].",
      "tr": "Es un lugar de trabajo seguro."
     }
    ],
@@ -460,8 +460,8 @@
      "tr": "He vivido aquí desde que era niño."
     },
     {
-     "text": "[Up] [to] [now], I have no job.",
-     "tr": "Hasta ahora, no tengo trabajo."
+     "text": "[Up] [to] [now], I haven't found a job.",
+     "tr": "Hasta ahora, no he encontrado trabajo."
     },
     {
      "text": "I haven't seen him [for] [ages].",
@@ -648,7 +648,7 @@
     },
     {
      "text": "Please pay the [cashier].",
-     "tr": "Por favor, paga al cajero."
+     "tr": "Por favor, págale al cajero."
     },
     {
      "text": "The [security] [guard] works at night.",
@@ -777,11 +777,11 @@
      "turns": [
       {
        "s": "F",
-       "text": "What is your greatest strength?"
+       "text": "What's your greatest strength?"
       },
       {
        "s": "M",
-       "text": "I am reliable. I am never late."
+       "text": "I'm reliable. I'm never late."
       },
       {
        "s": "F",
@@ -789,7 +789,7 @@
       },
       {
        "s": "M",
-       "text": "I am a little stubborn, but I am willing to learn."
+       "text": "I'm a little stubborn, but I'm willing to learn."
       }
      ],
      "question": "What is the man's weakness?",
@@ -818,13 +818,13 @@
       },
       {
        "s": "F",
-       "text": "I commute two hours every day, and I want a job near my home."
+       "text": "I work every weekend, and I want more time for my family."
       }
      ],
      "question": "Why does she want a new job?",
      "options": [
+      "She works every weekend",
       "She commutes two hours every day",
-      "She wants more money",
       "She does not like her colleagues"
      ],
      "answer": 0,
@@ -864,7 +864,7 @@
   {
    "id": "en-b1-r-lectura-una-hoja-de-vida-nueva",
    "unit": "en-b1-empleo",
-   "title": "Lectura: Lectura: una hoja de vida nueva",
+   "title": "Lectura: una hoja de vida nueva",
    "level": "B1",
    "kind": "reading",
    "exercises": [
@@ -946,8 +946,8 @@
       ]
      ],
      "minWords": 40,
-     "model": "I want to work in a small company with a good employer. I want kind colleagues and good benefits. I do not want a long commute, because I want time for my family. I am willing to learn, and I work hard. I hope I find this job soon.",
-     "modelTr": "Mi trabajo ideal es en una empresa pequeña con un buen empleador. Quiero colegas amables y buenos beneficios. No quiero un trayecto largo, porque quiero tiempo para mi familia. Estoy dispuesto a aprender y trabajo duro. Espero encontrar este trabajo pronto."
+     "model": "I want to work at a small company with a good employer. I want kind colleagues and good benefits. I don't want a long commute, because I want time for my family. I'm willing to learn, and I work hard. I hope I find this job soon.",
+     "modelTr": "Quiero trabajar en una empresa pequeña con un buen empleador. Quiero colegas amables y buenos beneficios. No quiero un trayecto largo, porque quiero tiempo para mi familia. Estoy dispuesto a aprender y trabajo duro. Espero encontrar este trabajo pronto."
     }
    ]
   },

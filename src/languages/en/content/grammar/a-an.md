@@ -7,9 +7,9 @@ order: 111
 
 ## La regla
 *A* y *an* significan «un» o «una» y solo van con sustantivos **singulares**: *a girl*, *a name*.
-Se usa **an** cuando la palabra empieza con **sonido** de vocal: *an answer*, *an English man*.
-Ojo: cuenta el sonido, no la letra. Si no hay artículo en español, a veces tampoco en inglés con
-plurales: *Maria and Ana are friends* (sin *a*).
+Se usa **an** cuando la palabra empieza con **sonido** de vocal: *an answer*, *an English teacher*.
+Ojo: cuenta el sonido, no la letra: *an hour* (la h no suena), *a university* (suena «yu»).
+Con las profesiones el inglés **sí** lleva artículo: *She is a teacher* («Es profesora»), no *She is teacher*.
 
 ## Ejemplos
 

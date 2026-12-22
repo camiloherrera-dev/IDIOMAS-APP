@@ -322,7 +322,7 @@
     },
     {
      "text": "The evidence is [inconclusive], so we need more tests.",
-     "tr": "Las pruebas no son concluyentes, así que necesitamos más estudios."
+     "tr": "La evidencia no es concluyente, así que necesitamos más pruebas."
     },
     {
      "text": "Some people question the [validity] of the results.",
@@ -1272,7 +1272,7 @@
     },
     {
      "text": "This is [arguably] the best method we have.",
-     "tr": "Este es posiblemente el mejor método que tenemos."
+     "tr": "Podría decirse que este es el mejor método que tenemos."
     },
     {
      "text": "There [appears] to be a link between sleep and memory.",
@@ -1310,11 +1310,11 @@
       },
       {
        "s": "M",
-       "text": "Is the result robust? I would like to know the margin of error."
+       "text": "Is the result robust? I'd like to know the margin of error."
       },
       {
        "s": "F",
-       "text": "It is three percent, but we must be careful. It is arguably a preliminary result."
+       "text": "It's three percent, but we must be careful. It's arguably a preliminary result."
       },
       {
        "s": "M",
@@ -1372,8 +1372,8 @@
      "question": "What will they do with the outlier?",
      "options": [
       "Check the facts before removing it",
-      "Remove it at once",
-      "Keep it without checking",
+      "Remove it from the study at once",
+      "Keep it in the study without any checks",
       "Publish it as a discovery"
      ],
      "answer": 0,
@@ -1396,14 +1396,14 @@
       },
       {
        "s": "M",
-       "text": "They asked me to refine the method and to compile more data. I will try again next year."
+       "text": "They asked me to refine the method and to compile more data. I'll try again next year."
       }
      ],
      "question": "What did the editors ask him to do?",
      "options": [
       "Refine the method and collect more data",
-      "Write a shorter article",
-      "Change the title of the study",
+      "Write a much shorter article for the editors",
+      "Change the title and the name of the study",
       "Find a new journal"
      ],
      "answer": 0,
@@ -1414,7 +1414,7 @@
   {
    "id": "en-c1-r-lectura-cuanto-se-puede-afirmar",
    "unit": "en-c1-ciencia",
-   "title": "Lectura: Lectura: ¿Cuánto se puede afirmar?",
+   "title": "Lectura: ¿Cuánto se puede afirmar?",
    "level": "C1",
    "kind": "reading",
    "exercises": [
@@ -1422,13 +1422,13 @@
      "type": "reading",
      "title": "Lectura: ¿Cuánto se puede afirmar?",
      "text": "Every few weeks, a new study appears in the news with a big claim: a food that prevents disease, a habit that gives you more money, a method that guarantees success. Such headlines are exciting, but researchers know that a single result rarely settles a question. A rigorous study must pass peer review, and even then other scientists will try to replicate the findings. If they cannot, the original result may have been a statistical anomaly, or it may depend on a hidden variable. Good scientists are therefore careful with their language. They write that the data suggest a link, not that they prove it. They also describe the limitations of their work: a small sample, a short period, or a margin of error that is too wide. This honesty is not a weakness. A growing body of evidence from many independent studies is far more robust than one dramatic discovery. For us, the lesson is simple. When a headline sounds too good, ask who carried out the research, how many people took part, and whether the results are consistent with earlier work. Science moves forward slowly, through small steps, and its conclusions are always open to review.",
-     "tr": "Cada pocas semanas aparece en las noticias un nuevo estudio con una gran afirmación: un alimento que previene enfermedades, un hábito que te da más dinero, un método que garantiza el éxito. Esos titulares emocionan, pero los investigadores saben que un solo resultado rara vez cierra una cuestión. Un estudio riguroso debe pasar la revisión por pares y, aun así, otros científicos intentarán replicar los hallazgos. Si no pueden, el resultado original pudo ser una anomalía estadística o depender de una variable oculta. Por eso los buenos científicos son cuidadosos con el lenguaje. Escriben que los datos sugieren una relación, no que la prueban. También describen las limitaciones de su trabajo: una muestra pequeña, un periodo corto o un margen de error demasiado amplio. Esta honestidad no es una debilidad. Un conjunto creciente de pruebas de muchos estudios independientes es mucho más sólido que un solo descubrimiento espectacular. Para los lectores, la lección es simple. Cuando un titular suena demasiado bien, pregunta quién hizo la investigación, cuántas personas participaron y si los resultados son coherentes con trabajos anteriores. La ciencia avanza despacio, con pasos pequeños, y sus conclusiones siempre están abiertas a revisión.",
+     "tr": "Cada pocas semanas aparece en las noticias un nuevo estudio con una gran afirmación: un alimento que previene enfermedades, un hábito que te da más dinero, un método que garantiza el éxito. Esos titulares emocionan, pero los investigadores saben que un solo resultado rara vez cierra una cuestión. Un estudio riguroso debe pasar la revisión por pares y, aun así, otros científicos intentarán replicar los hallazgos. Si no pueden, el resultado original pudo ser una anomalía estadística o depender de una variable oculta. Por eso los buenos científicos son cuidadosos con el lenguaje. Escriben que los datos sugieren una relación, no que la prueban. También describen las limitaciones de su trabajo: una muestra pequeña, un periodo corto o un margen de error demasiado amplio. Esta honestidad no es una debilidad. Un conjunto creciente de pruebas de muchos estudios independientes es mucho más sólido que un solo descubrimiento espectacular. Para nosotros, la lección es simple. Cuando un titular suena demasiado bien, pregunta quién hizo la investigación, cuántas personas participaron y si los resultados son coherentes con trabajos anteriores. La ciencia avanza despacio, con pasos pequeños, y sus conclusiones siempre están abiertas a revisión.",
      "question": "Why do researchers try to replicate a study?",
      "options": [
       "To check that the finding is not a chance result",
-      "To make the study longer",
-      "To get more funding",
-      "To change the headline"
+      "To make the study longer and more expensive",
+      "To get more funding for the next study",
+      "To change the headline of the news story"
      ],
      "answer": 0,
      "part": [
@@ -1441,13 +1441,13 @@
      "type": "reading",
      "title": "Lectura: ¿Cuánto se puede afirmar?",
      "text": "Every few weeks, a new study appears in the news with a big claim: a food that prevents disease, a habit that gives you more money, a method that guarantees success. Such headlines are exciting, but researchers know that a single result rarely settles a question. A rigorous study must pass peer review, and even then other scientists will try to replicate the findings. If they cannot, the original result may have been a statistical anomaly, or it may depend on a hidden variable. Good scientists are therefore careful with their language. They write that the data suggest a link, not that they prove it. They also describe the limitations of their work: a small sample, a short period, or a margin of error that is too wide. This honesty is not a weakness. A growing body of evidence from many independent studies is far more robust than one dramatic discovery. For us, the lesson is simple. When a headline sounds too good, ask who carried out the research, how many people took part, and whether the results are consistent with earlier work. Science moves forward slowly, through small steps, and its conclusions are always open to review.",
-     "tr": "Cada pocas semanas aparece en las noticias un nuevo estudio con una gran afirmación: un alimento que previene enfermedades, un hábito que te da más dinero, un método que garantiza el éxito. Esos titulares emocionan, pero los investigadores saben que un solo resultado rara vez cierra una cuestión. Un estudio riguroso debe pasar la revisión por pares y, aun así, otros científicos intentarán replicar los hallazgos. Si no pueden, el resultado original pudo ser una anomalía estadística o depender de una variable oculta. Por eso los buenos científicos son cuidadosos con el lenguaje. Escriben que los datos sugieren una relación, no que la prueban. También describen las limitaciones de su trabajo: una muestra pequeña, un periodo corto o un margen de error demasiado amplio. Esta honestidad no es una debilidad. Un conjunto creciente de pruebas de muchos estudios independientes es mucho más sólido que un solo descubrimiento espectacular. Para los lectores, la lección es simple. Cuando un titular suena demasiado bien, pregunta quién hizo la investigación, cuántas personas participaron y si los resultados son coherentes con trabajos anteriores. La ciencia avanza despacio, con pasos pequeños, y sus conclusiones siempre están abiertas a revisión.",
+     "tr": "Cada pocas semanas aparece en las noticias un nuevo estudio con una gran afirmación: un alimento que previene enfermedades, un hábito que te da más dinero, un método que garantiza el éxito. Esos titulares emocionan, pero los investigadores saben que un solo resultado rara vez cierra una cuestión. Un estudio riguroso debe pasar la revisión por pares y, aun así, otros científicos intentarán replicar los hallazgos. Si no pueden, el resultado original pudo ser una anomalía estadística o depender de una variable oculta. Por eso los buenos científicos son cuidadosos con el lenguaje. Escriben que los datos sugieren una relación, no que la prueban. También describen las limitaciones de su trabajo: una muestra pequeña, un periodo corto o un margen de error demasiado amplio. Esta honestidad no es una debilidad. Un conjunto creciente de pruebas de muchos estudios independientes es mucho más sólido que un solo descubrimiento espectacular. Para nosotros, la lección es simple. Cuando un titular suena demasiado bien, pregunta quién hizo la investigación, cuántas personas participaron y si los resultados son coherentes con trabajos anteriores. La ciencia avanza despacio, con pasos pequeños, y sus conclusiones siempre están abiertas a revisión.",
      "question": "How do careful scientists usually write about their data?",
      "options": [
       "They say that the data suggest a link",
-      "They say that the data prove the claim",
-      "They avoid describing the sample",
-      "They hide the limitations"
+      "They say that the data prove the claim completely",
+      "They avoid describing the sample and the period",
+      "They hide the limitations of their work"
      ],
      "answer": 0,
      "part": [
@@ -1460,13 +1460,13 @@
      "type": "reading",
      "title": "Lectura: ¿Cuánto se puede afirmar?",
      "text": "Every few weeks, a new study appears in the news with a big claim: a food that prevents disease, a habit that gives you more money, a method that guarantees success. Such headlines are exciting, but researchers know that a single result rarely settles a question. A rigorous study must pass peer review, and even then other scientists will try to replicate the findings. If they cannot, the original result may have been a statistical anomaly, or it may depend on a hidden variable. Good scientists are therefore careful with their language. They write that the data suggest a link, not that they prove it. They also describe the limitations of their work: a small sample, a short period, or a margin of error that is too wide. This honesty is not a weakness. A growing body of evidence from many independent studies is far more robust than one dramatic discovery. For us, the lesson is simple. When a headline sounds too good, ask who carried out the research, how many people took part, and whether the results are consistent with earlier work. Science moves forward slowly, through small steps, and its conclusions are always open to review.",
-     "tr": "Cada pocas semanas aparece en las noticias un nuevo estudio con una gran afirmación: un alimento que previene enfermedades, un hábito que te da más dinero, un método que garantiza el éxito. Esos titulares emocionan, pero los investigadores saben que un solo resultado rara vez cierra una cuestión. Un estudio riguroso debe pasar la revisión por pares y, aun así, otros científicos intentarán replicar los hallazgos. Si no pueden, el resultado original pudo ser una anomalía estadística o depender de una variable oculta. Por eso los buenos científicos son cuidadosos con el lenguaje. Escriben que los datos sugieren una relación, no que la prueban. También describen las limitaciones de su trabajo: una muestra pequeña, un periodo corto o un margen de error demasiado amplio. Esta honestidad no es una debilidad. Un conjunto creciente de pruebas de muchos estudios independientes es mucho más sólido que un solo descubrimiento espectacular. Para los lectores, la lección es simple. Cuando un titular suena demasiado bien, pregunta quién hizo la investigación, cuántas personas participaron y si los resultados son coherentes con trabajos anteriores. La ciencia avanza despacio, con pasos pequeños, y sus conclusiones siempre están abiertas a revisión.",
+     "tr": "Cada pocas semanas aparece en las noticias un nuevo estudio con una gran afirmación: un alimento que previene enfermedades, un hábito que te da más dinero, un método que garantiza el éxito. Esos titulares emocionan, pero los investigadores saben que un solo resultado rara vez cierra una cuestión. Un estudio riguroso debe pasar la revisión por pares y, aun así, otros científicos intentarán replicar los hallazgos. Si no pueden, el resultado original pudo ser una anomalía estadística o depender de una variable oculta. Por eso los buenos científicos son cuidadosos con el lenguaje. Escriben que los datos sugieren una relación, no que la prueban. También describen las limitaciones de su trabajo: una muestra pequeña, un periodo corto o un margen de error demasiado amplio. Esta honestidad no es una debilidad. Un conjunto creciente de pruebas de muchos estudios independientes es mucho más sólido que un solo descubrimiento espectacular. Para nosotros, la lección es simple. Cuando un titular suena demasiado bien, pregunta quién hizo la investigación, cuántas personas participaron y si los resultados son coherentes con trabajos anteriores. La ciencia avanza despacio, con pasos pequeños, y sus conclusiones siempre están abiertas a revisión.",
      "question": "What does the writer advise people to do?",
      "options": [
       "Ask how the research was done when a headline sounds too good",
-      "Trust every new study",
-      "Stop reading about science",
-      "Believe only dramatic discoveries"
+      "Trust every new study that appears in the news",
+      "Stop reading about science because it changes",
+      "Believe only the most dramatic discoveries"
      ],
      "answer": 0,
      "part": [

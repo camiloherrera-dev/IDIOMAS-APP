@@ -7,7 +7,7 @@ order: 243
 
 ## La regla
 - **Pedir:** *Can you help me?* (normal), *Could you help me?* (más cortés), *Would you mind helping me?* (muy cortés; después de **mind** va **-ing**).
-- **Ofrecer:** *Can I help you?*, *Shall I carry your bag?* (más formal).
+- **Ofrecer:** *Can I help you?*, *Do you want me to carry your bag?*, y *Shall I carry your bag?* (formal; poco común en Estados Unidos).
 - **Responder:** *Sure!*, *No problem.*, *My pleasure.*, y para agradecer: *Thanks a lot.*
 
 ## Ejemplos

@@ -16,7 +16,7 @@ En español usamos «más… que»; en inglés **no** se dice *more cheaper* (do
 ## Ejemplos
 
 ```ejemplos
-This bag is cheaper than that bag. | Esta bolsa es más barata que esa.
+This bag is cheaper than that bag. | Este bolso es más barato que ese.
 My phone is bigger than yours. | Mi celular es más grande que el tuyo.
 This sweater is softer than that one. | Este suéter es más suave que ese.
 The blue jacket is more expensive than the red one. | La chaqueta azul es más cara que la roja.

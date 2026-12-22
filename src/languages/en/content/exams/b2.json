@@ -454,7 +454,7 @@
      "had been driving",
      "has been driving",
      "was driven",
-     "drove for"
+     "is driving"
     ],
     "answer": 0
    },
@@ -473,7 +473,7 @@
     "options": [
      "had been crying",
      "has been crying",
-     "had cried since",
+     "had been cried",
      "was cried"
     ],
     "answer": 0
@@ -1010,7 +1010,9 @@
     "instruction": "Escribe la palabra que falta",
     "text": "It's high time we ___ home.",
     "answers": [
-     "went"
+     "went",
+     "got",
+     "headed"
     ],
     "solution": "It's high time we went home."
    },
@@ -1029,7 +1031,6 @@
     ],
     "solution": "Not only did he lose his job, but he also lost his house."
    },
-   "guide": "conectores-contraste",
    "tr": "No solo perdió el trabajo, sino también la casa."
   },
   {
@@ -1071,7 +1072,8 @@
     "text": "___ it was late, we decided to finish the work.",
     "answers": [
      "Although",
-     "Though"
+     "Though",
+     "While"
     ],
     "solution": "Although it was late, we decided to finish the work."
    },
@@ -1172,9 +1174,9 @@
     "reveal": "Smoking has a detrimental effect on your health.",
     "options": [
      "detrimental",
-     "dangerous to",
-     "safe",
-     "positive"
+     "perjudicial",
+     "negatively",
+     "badly"
     ],
     "answer": 0
    },
@@ -1570,7 +1572,7 @@
     "prompt": "Me di cuenta de que había perdido la billetera.",
     "options": [
      "I realized I had lost my wallet.",
-     "I realized that I lost my wallet before.",
+     "I realized that I have lost my wallet.",
      "I realized me that I had lost my wallet.",
      "I gave myself account that I lost my wallet."
     ],
@@ -2213,10 +2215,12 @@
     "text": "We went swimming ___ cold.",
     "keyword": "DESPITE",
     "answers": [
+     "despite the",
      "despite it being",
-     "despite the fact it was"
+     "despite the fact it was",
+     "despite its being"
     ],
-    "solution": "We went swimming despite it being cold."
+    "solution": "We went swimming despite the cold."
    },
    "guide": "conectores-contraste",
    "tr": "Aunque hacía frío, fuimos a nadar."
@@ -2282,7 +2286,8 @@
     "text": "It was ___ that we left.",
     "keyword": "SUCH",
     "answers": [
-     "such a boring film"
+     "such a boring film",
+     "such a boring movie"
     ],
     "solution": "It was such a boring film that we left."
    },
@@ -2336,7 +2341,8 @@
     "keyword": "SINCE",
     "answers": [
      "since she saw",
-     "since she last saw"
+     "since she last saw",
+     "since she has seen"
     ],
     "solution": "It's two years since she saw her parents."
    },
@@ -2387,7 +2393,9 @@
     "text": "Take a jacket ___ cold.",
     "keyword": "CASE",
     "answers": [
-     "in case it gets"
+     "in case it gets",
+     "in case it is",
+     "in case it becomes"
     ],
     "solution": "Take a jacket in case it gets cold."
    },
@@ -2405,7 +2413,8 @@
     "keyword": "HAVE",
     "answers": [
      "will have finished",
-     "will have completed"
+     "will have completed",
+     "will have done"
     ],
     "solution": "By Friday, we will have finished the work."
    },
@@ -2473,10 +2482,10 @@
     {
      "question": "What did cities traditionally do with the water from rain?",
      "options": [
-      "Removing the water as fast as possible",
-      "Keeping the water under parks",
-      "Using it to cool buildings",
-      "Letting it run through the streets"
+      "They removed it as fast as possible",
+      "They kept it under parks",
+      "They used it to cool buildings",
+      "They let it run through the streets"
      ],
      "answer": 0
     },
@@ -2515,7 +2524,7 @@
   {
    "id": "en-x-b2-lect-8bb438af",
    "title": "El valor de aburrirse",
-   "text": "Children today are rarely bored. Between screens, sports and classes after school, almost every minute of their day is filled. Many parents see this as a good thing: a busy child, they think, is a child who is learning. But some psychologists are not so sure.\nThey argue that being bored plays an important role in development. When children have nothing to do, they are forced to invent their own games, use their imagination and learn to deal with a difficult feeling. These are skills that are hard to teach directly. A child who always has something fun to do may never discover what he or she actually enjoys.\nThis doesn't mean that parents should ban activities or screens completely. The experts' advice is more modest: leave some free time in the week, don't rush to solve every moment when they are bored, and see what happens. In many cases, they say, the complaint \"I'm bored\" is followed, a few minutes later, by something creative.",
+   "text": "Children today are rarely bored. Between screens, sports and classes after school, almost every minute of their day is filled. Many parents see this as a good thing: a busy child, they think, is a child who is learning. But some psychologists are not so sure.\nThey argue that being bored plays an important role in development. When children have nothing to do, they are forced to invent their own games, use their imagination and learn to deal with a difficult feeling. These are skills that are hard to teach directly. A child who always has something fun to do may never discover what he or she actually enjoys.\nThis doesn't mean that parents should ban activities or screens completely. The experts' advice is more modest: leave some free time in the week, don't rush to fix things every time they are bored, and see what happens. In many cases, they say, the complaint \"I'm bored\" is followed, a few minutes later, by something creative.",
    "tr": "Los niños de hoy rara vez se aburren. Entre pantallas, deportes y clases después del colegio, casi cada minuto de su día está ocupado. Muchos padres lo ven como algo bueno: un niño ocupado, piensan, es un niño que aprende. Pero algunos psicólogos no están tan seguros. Sostienen que aburrirse cumple un papel importante en el desarrollo. Cuando los niños no tienen nada que hacer, se ven obligados a inventar sus propios juegos, usar la imaginación y aprender a manejar una sensación difícil. Son habilidades difíciles de enseñar directamente. Un niño que siempre tiene algo divertido que hacer quizá nunca descubra qué es lo que de verdad le gusta. Esto no significa que los padres deban prohibir del todo las actividades o las pantallas. El consejo de los expertos es más modesto: dejar algo de tiempo libre en la semana, no apurarse a resolver cada momento de aburrimiento y ver qué pasa. En muchos casos, dicen, la queja «estoy aburrido» va seguida, unos minutos después, de algo creativo.",
    "words": 165,
    "questions": [
@@ -2533,7 +2542,7 @@
      "question": "According to some psychologists, what can being bored help children do?",
      "options": [
       "Develop their imagination",
-      "Get better marks at school",
+      "Get better grades at school",
       "Make more friends",
       "Use screens more carefully"
      ],
@@ -2564,9 +2573,9 @@
   {
    "id": "en-x-b2-lect-922a9ed2",
    "title": "Turismo de masas",
-   "text": "Every summer, the people who live in some of Europe's most beautiful cities face the same problem: there are simply too many visitors. In the historic center of one Italian city, there are more than ten tourists for every person who lives there on busy days. Streets are crowded, rents have risen a lot, and many traditional shops have been replaced by souvenir shops.\nLocal governments have tried several solutions. Some have introduced a tax for day visitors, others have limited the number of big ships that can arrive, and a few have banned new holiday apartments in the center. The results have been mixed. While the measures have reduced crowds in some areas, critics argue that they mainly affect people who travel cheaply and do little to address the deeper problem.\nThat deeper problem, according to many experts, is that tourism happens in a few famous places and during a few weeks of the year. Encouraging visitors to travel outside the peak season or to explore less famous regions could, they say, spread the benefits more widely while protecting the places that are most at risk.",
+   "text": "Every summer, the people who live in some of Europe's most beautiful cities face the same problem: there are simply too many visitors. On busy days, the historic center of one Italian city has more than ten tourists for every person who lives there. Streets are crowded, rents have risen a lot, and many traditional shops have been replaced by souvenir shops.\nLocal governments have tried several solutions. Some have introduced a tax for day visitors, others have limited the number of big ships that can arrive, and a few have banned new vacation apartments in the center. The results have been mixed. While the measures have reduced crowds in some areas, critics argue that they mainly affect people who travel cheaply and do little to address the deeper problem.\nThat deeper problem, according to many experts, is that tourism happens in a few famous places and during a few weeks of the year. Encouraging visitors to travel outside the peak season or to explore less famous regions could, they say, spread the benefits more widely while protecting the places that are most at risk.",
    "tr": "Cada verano, quienes viven en algunas de las ciudades más bellas de Europa enfrentan el mismo problema: hay sencillamente demasiados visitantes. En el centro histórico de una ciudad italiana, los días de más movimiento hay más de diez turistas por cada habitante. Las calles están llenas, los arriendos han subido mucho y muchas tiendas tradicionales han sido reemplazadas por tiendas de recuerdos. Los gobiernos locales han probado varias soluciones. Algunos han creado un impuesto para los visitantes de un día, otros han limitado el número de barcos grandes que pueden llegar y unos pocos han prohibido nuevos apartamentos turísticos en el centro. Los resultados han sido mixtos. Aunque las medidas han reducido las multitudes en algunas zonas, los críticos sostienen que afectan sobre todo a quienes viajan barato y hacen poco por el problema de fondo. Ese problema de fondo, según muchos expertos, es que el turismo se concentra en unos pocos lugares famosos y en unas pocas semanas del año. Animar a los visitantes a viajar fuera de la temporada alta o a explorar regiones menos famosas podría, dicen, repartir los beneficios más ampliamente y proteger los lugares que están más en riesgo.",
-   "words": 187,
+   "words": 185,
    "questions": [
     {
      "question": "What has happened to traditional shops in the Italian city?",
@@ -2603,7 +2612,7 @@
      "options": [
       "Encouraging travel outside the peak season",
       "Closing historic centers to tourists",
-      "Building more holiday apartments",
+      "Building more vacation apartments",
       "Raising taxes for the people who live there"
      ],
      "answer": 0
@@ -2640,7 +2649,7 @@
     {
      "question": "What do adults often lack?",
      "options": [
-      "Time, and they are afraid of mistakes in public",
+      "Enough time",
       "A clear reason to learn",
       "The ability to understand rules",
       "Good teachers"
@@ -2662,16 +2671,16 @@
   {
    "id": "en-x-b2-lect-203223a0",
    "title": "La economía colaborativa",
-   "text": "Apps that let people rent out their cars, homes or free time have grown rapidly over the past fifteen years. The people who support them describe them as a revolution: they make better use of resources that would otherwise go to waste, and they allow ordinary people to earn extra money.\nThe picture is more complicated, though. In many cities, apartments that used to be rented to local families are now rented to tourists for short stays, which has pushed up rents. Drivers and delivery workers who depend on these apps often have no pay when they are sick, no holidays and no guaranteed income, and they may be disconnected from the app without any explanation.\nGovernments have responded in different ways. Some have introduced strict rules, such as limiting the number of nights a home can be rented to visitors, while others have recognized app workers as employees with full rights. The debate is far from over, but one thing seems clear: the question is no longer whether to regulate these companies, but how.",
+   "text": "Apps that let people rent out their cars, homes or free time have grown rapidly over the past fifteen years. The people who support them describe them as a revolution: they make better use of resources that would otherwise go to waste, and they allow ordinary people to earn extra money.\nThe picture is more complicated, though. In many cities, apartments that used to be rented to local families are now rented to tourists for short stays, which has pushed up rents. Drivers and delivery workers who depend on these apps often have no pay when they are sick, no paid vacation and no guaranteed income, and they may be disconnected from the app without any explanation.\nGovernments have responded in different ways. Some have introduced strict rules, such as limiting the number of nights a home can be rented to visitors, while others have recognized app workers as employees with full rights. The debate is far from over, but one thing seems clear: the question is no longer whether to regulate these companies, but how.",
    "tr": "Las apps que permiten alquilar el carro, la casa o el tiempo libre han crecido rápidamente en los últimos quince años. Quienes las apoyan las describen como una revolución: aprovechan mejor recursos que de otro modo se desperdiciarían y permiten que la gente común gane dinero extra. Sin embargo, el panorama es más complicado. En muchas ciudades, apartamentos que antes se arrendaban a familias locales ahora se alquilan a turistas por estancias cortas, lo que ha subido los arriendos. Los conductores y repartidores que dependen de estas apps a menudo no reciben pago cuando están enfermos, no tienen vacaciones ni ingreso garantizado, y pueden ser desconectados de la app sin ninguna explicación. Los gobiernos han respondido de distintas maneras. Algunos han impuesto reglas estrictas, como limitar el número de noches que una vivienda se puede alquilar a visitantes, mientras que otros han reconocido a los trabajadores de estas apps como empleados con todos sus derechos. El debate está lejos de terminar, pero algo parece claro: la pregunta ya no es si regular a estas empresas, sino cómo.",
-   "words": 175,
+   "words": 176,
    "questions": [
     {
      "question": "What advantage do the people who support these apps mention?",
      "options": [
       "Resources are used instead of going to waste",
       "Rents become cheaper",
-      "Workers get more holidays",
+      "Workers get more vacation",
       "Tourists spend less money"
      ],
      "answer": 0
@@ -2712,7 +2721,7 @@
    "id": "en-x-b2-lect-e607557d",
    "title": "¿Por qué olvidamos?",
    "text": "Most people think of forgetting as a failure of memory. We forget a name, a password or where we left our keys, and we feel that something in our brain is not working properly. Some scientists, however, argue that forgetting is not a weakness at all, but an essential part of how memory works.\nEvery day, the brain receives a huge amount of information, and most of it is not useful: the color of a stranger's shirt, the number of the bus we didn't take. If we remembered everything, it would be much harder to find what really matters. By letting go of details we don't need, the brain makes space for general ideas and makes it easier to make decisions.\nThis doesn't mean that all forgetting is good. Some types of forgetting can be a sign that a person is sick, and stress and lack of sleep make memory worse. But experts suggest that we should worry less about losing small details. What matters, they say, is that we remember the things we use, which is why going back to information often is the best way to keep it.",
-   "tr": "La mayoría de la gente piensa que olvidar es una falla de la memoria. Olvidamos un nombre, una contraseña o dónde dejamos las llaves, y sentimos que algo en el cerebro no funciona bien. Sin embargo, algunos científicos sostienen que olvidar no es una debilidad, sino una parte esencial de cómo funciona la memoria. Cada día el cerebro recibe una cantidad enorme de información, y la mayoría es inútil: el color de la camisa de un desconocido, el número del bus que no tomamos. Si lo recordáramos todo, sería mucho más difícil encontrar lo que de verdad importa. Al soltar los detalles que no necesitamos, el cerebro hace espacio para los patrones generales y facilita tomar decisiones. Esto no significa que todo olvido sea bueno. Algunos tipos de olvido pueden ser señal de enfermedad, y el estrés y la falta de sueño empeoran la memoria. Pero los expertos sugieren que nos preocupemos menos por perder detalles pequeños. Lo que importa, dicen, es recordar lo que usamos, y por eso repasar la información con regularidad es la mejor forma de conservarla.",
+   "tr": "La mayoría de la gente piensa que olvidar es una falla de la memoria. Olvidamos un nombre, una contraseña o dónde dejamos las llaves, y sentimos que algo en el cerebro no funciona bien. Sin embargo, algunos científicos sostienen que olvidar no es una debilidad, sino una parte esencial de cómo funciona la memoria. Cada día el cerebro recibe una cantidad enorme de información, y la mayoría es inútil: el color de la camisa de un desconocido, el número del bus que no tomamos. Si lo recordáramos todo, sería mucho más difícil encontrar lo que de verdad importa. Al soltar los detalles que no necesitamos, el cerebro hace espacio para las ideas generales y facilita tomar decisiones. Esto no significa que todo olvido sea bueno. Algunos tipos de olvido pueden ser señal de enfermedad, y el estrés y la falta de sueño empeoran la memoria. Pero los expertos sugieren que nos preocupemos menos por perder detalles pequeños. Lo que importa, dicen, es recordar lo que usamos, y por eso repasar la información con regularidad es la mejor forma de conservarla.",
    "words": 190,
    "questions": [
     {
@@ -2760,7 +2769,7 @@
   {
    "id": "en-x-b2-lect-d00ba5df",
    "title": "Comida que se desperdicia",
-   "text": "Around a third of all the food produced in the world is never eaten. Some of it is lost on farms or during transport, but in richer countries a large part is thrown away by shops and homes. Fruit and vegetables are rejected because they have a strange shape, and perfectly good products end up in the garbage because of confusing dates on the labels.\nThe consequences go beyond the waste itself. Producing food requires land, water and energy, and food that goes bad in garbage dumps produces methane, a strong greenhouse gas. If food waste were a country, some scientists say, it would be one of the countries with the most emissions in the world.\nSolutions are appearing at every level. Some supermarkets now sell vegetables with strange shapes at a discount, apps connect restaurants with customers who want to buy the food they didn't sell for less money, and a few countries have made it illegal for large stores to throw away food that is still safe to eat. Experts agree, however, that the biggest changes must happen at home: making a plan for what we eat, buying less and understanding labels.",
+   "text": "Around a third of all the food produced in the world is never eaten. Some of it is lost on farms or during transport, but in richer countries a large part is thrown away by shops and homes. Fruit and vegetables are rejected because they have a strange shape, and perfectly good products end up in the garbage because of confusing dates on the labels.\nThe consequences go beyond the waste itself. Producing food requires land, water and energy, and food that goes bad in garbage dumps produces methane, a strong greenhouse gas. If food waste were a country, some scientists say, it would be one of the countries with the most emissions in the world.\nSolutions are appearing at every level. Some supermarkets now sell vegetables with strange shapes at a discount, apps connect restaurants with customers who want to pay less for the food the restaurants didn't sell, and a few countries have made it illegal for large stores to throw away food that is still safe to eat. Experts agree, however, that the biggest changes must happen at home: making a plan for what we eat, buying less and understanding labels.",
    "tr": "Cerca de un tercio de toda la comida que se produce en el mundo nunca se come. Una parte se pierde en las fincas o en el transporte, pero en los países más ricos gran parte la botan las tiendas y los hogares. Frutas y verduras se rechazan por tener una forma rara, y productos en perfecto estado terminan en la basura por fechas confusas en las etiquetas. Las consecuencias van más allá del desperdicio en sí. Producir comida exige tierra, agua y energía, y la comida que se daña en los botaderos produce metano, un potente gas de efecto invernadero. Si el desperdicio de comida fuera un país, dicen algunos científicos, sería uno de los países con más emisiones del mundo. Están apareciendo soluciones en todos los niveles. Algunos supermercados venden ahora verduras de formas raras con descuento, hay apps que conectan restaurantes con clientes que quieren comprar más barata la comida que no se vendió, y algunos países han prohibido que las tiendas grandes boten comida que todavía se puede comer sin riesgo. Sin embargo, los expertos coinciden en que los cambios más grandes deben ocurrir en casa: planear lo que comemos, comprar menos y entender las etiquetas.",
    "words": 194,
    "questions": [
@@ -2777,7 +2786,7 @@
     {
      "question": "Why is food waste bad for the climate?",
      "options": [
-      "Food that goes bad produces a dangerous gas",
+      "Food that goes bad produces a greenhouse gas",
       "Farms use too many machines",
       "Shops use too much electricity",
       "Food is transported by plane"

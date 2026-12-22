@@ -19,7 +19,7 @@ En español: «se cree que», «suele», «parece que», «posiblemente».
 ```ejemplos
 It is widely believed that sleep helps memory. | Se cree ampliamente que dormir ayuda a la memoria.
 Children tend to learn faster when they play. | Los niños suelen aprender más rápido cuando juegan.
-This is arguably the best method we have. | Este es posiblemente el mejor método que tenemos.
+This is arguably the best method we have. | Podría decirse que este es el mejor método que tenemos.
 There appears to be a link between sleep and memory. | Parece haber una relación entre el sueño y la memoria.
 The results may be explained by chance. | Los resultados podrían explicarse por el azar.
 The data suggest that the drug is safe. | Los datos sugieren que el medicamento es seguro.

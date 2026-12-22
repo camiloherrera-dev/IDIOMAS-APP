@@ -9,7 +9,7 @@ order: 219
 **Have to** + verbo dice que algo es **obligatorio**: *I have to work on Saturday* («tengo que trabajar»). Con *he, she, it* es **has to**.
 - Negativa: **don't / doesn't have to** = «no hace falta», no está prohibido: *We don't have to pay* («no tenemos que pagar», pero podemos).
 - Pregunta con *do / does*: *Do you have to wear a jacket?*
-- No se dice *I must to* ni *I have to to*: después de *have to* va el verbo base.
+- Después de *have to* va el verbo base, y con *he / she / it* no olvides **has**: *She has to work* (no *She have to work*).
 
 ## Ejemplos
 

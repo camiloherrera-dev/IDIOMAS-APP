@@ -19,5 +19,5 @@ We use a knife to cut bread. | Usamos un cuchillo para cortar pan.
 I go to the gym to stay fit. | Voy al gimnasio para estar en forma.
 She called me to say hello. | Ella me llamó para saludar.
 This button is for turning up the music. | Este botón es para subir la música.
-I use a tool for fixing things. | Uso una herramienta para arreglar cosas.
+This tool is for fixing bikes. | Esta herramienta es para arreglar bicicletas.
 ```

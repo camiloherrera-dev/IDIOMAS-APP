@@ -101,7 +101,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -147,8 +147,8 @@
      "tr": "Por favor, abre el archivo en tu pantalla."
     },
     {
-     "text": "Can you [copy] this paper?",
-     "tr": "¿Puedes copiar este papel?"
+     "text": "Can you [copy] this page?",
+     "tr": "¿Puedes copiar esta página?"
     },
     {
      "text": "Please [sign] here.",
@@ -210,7 +210,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -309,7 +309,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -368,7 +368,7 @@
    "sentences": [
     {
      "text": "You [must] stop at the red light.",
-     "tr": "Debes detenerte en la luz roja."
+     "tr": "Debes parar en el semáforo en rojo."
     },
     {
      "text": "You [mustn't] sit here.",
@@ -393,7 +393,10 @@
    ],
    "choices": [
     "must",
-    "mustn't"
+    "mustn't",
+    "musts",
+    "to",
+    "are"
    ]
   },
   {
@@ -498,7 +501,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -601,7 +604,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -633,8 +636,8 @@
      "tr": "El personal del hotel es muy amable."
     },
     {
-     "text": "I got a good [mark] in the test.",
-     "tr": "Saqué una buena nota en la prueba."
+     "text": "There is a black [mark] on the wall.",
+     "tr": "Hay una marca negra en la pared."
     },
     {
      "text": "The party was a big [success].",
@@ -704,7 +707,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -745,8 +748,8 @@
      "tr": "Pasamos el día entero en la playa."
     },
     {
-     "text": "[Various] people came to the party.",
-     "tr": "Varias personas vinieron a la fiesta."
+     "text": "The store sells [various] types of bread.",
+     "tr": "La tienda vende varios tipos de pan."
     },
     {
      "text": "You need the [proper] shoes for the mountain.",
@@ -812,7 +815,7 @@
     "own",
     "due",
     "entire",
-    "Various",
+    "various",
     "proper",
     "true",
     "clear"
@@ -934,7 +937,7 @@
   {
    "id": "en-a2-r-lectura-mi-trabajo-y-mis-estudios",
    "unit": "en-a2-trabajo",
-   "title": "Lectura: Lectura: mi trabajo y mis estudios",
+   "title": "Lectura: mi trabajo y mis estudios",
    "level": "A2",
    "kind": "reading",
    "exercises": [

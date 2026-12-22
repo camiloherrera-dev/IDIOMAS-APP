@@ -602,11 +602,11 @@
      "tr": "La nueva ley causó mucha polémica."
     },
     {
-     "text": "It is a [legitimate] question.",
+     "text": "It's a [legitimate] question.",
      "tr": "Es una pregunta legítima."
     },
     {
-     "text": "In some countries, there is a [convention] to eat late in the evening.",
+     "text": "In some countries, it's the [convention] to eat late in the evening.",
      "tr": "En algunos países hay la costumbre de comer tarde en la noche."
     },
     {
@@ -747,7 +747,7 @@
     },
     {
      "text": "One mile is [equivalent] to about one point six kilometers.",
-     "tr": "Una milla equivale a casi uno coma seis kilómetros."
+     "tr": "Una milla equivale a aproximadamente uno coma seis kilómetros."
     }
    ],
    "choices": [
@@ -858,7 +858,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "He will [assert] that he is right.",
+     "text": "He will [assert] that he's right.",
      "tr": "Él sostendrá que tiene razón."
     },
     {
@@ -1018,7 +1018,7 @@
      "tr": "Los conductores que violan las reglas pagan una multa."
     },
     {
-     "text": "We cannot [anticipate] every problem.",
+     "text": "We can't [anticipate] every problem.",
      "tr": "No podemos anticipar todos los problemas."
     }
    ],
@@ -1155,7 +1155,7 @@
      "tr": "Muchos animales están amenazados por la pérdida de los bosques."
     },
     {
-     "text": "An [environmentally] [friendly] car does not pollute the air.",
+     "text": "An [environmentally] [friendly] car doesn't pollute the air.",
      "tr": "Un carro respetuoso con el ambiente no contamina el aire."
     },
     {
@@ -1283,8 +1283,8 @@
      "tr": "Si yo fuera tú, pararía."
     },
     {
-     "text": "If we plant trees, the city [would] be cooler.",
-     "tr": "Si plantáramos árboles, la ciudad sería más fresca."
+     "text": "If we had more trees, the city [would] be cooler.",
+     "tr": "Si tuviéramos más árboles, la ciudad sería más fresca."
     }
    ],
    "choices": [
@@ -1359,7 +1359,7 @@
       },
       {
        "s": "M",
-       "text": "They must, because the sea level is going up."
+       "text": "They have to, because the sea level is going up."
       }
      ],
      "question": "What does the man want governments to do?",
@@ -1377,11 +1377,11 @@
      "turns": [
       {
        "s": "M",
-       "text": "I try to reduce my carbon footprint. I buy eco-friendly soap and I do not use single-use bags."
+       "text": "I try to reduce my carbon footprint. I buy eco-friendly soap and I don't use single-use bags."
       },
       {
        "s": "F",
-       "text": "That is good, but big companies pollute more than people."
+       "text": "That's good, but big companies pollute more than people."
       },
       {
        "s": "M",
@@ -1389,15 +1389,15 @@
       },
       {
        "s": "F",
-       "text": "Yes, and the company must offset what it cannot reduce."
+       "text": "Yes, and companies should offset what they can't reduce."
       }
      ],
      "question": "What does the man do to reduce his carbon footprint?",
      "options": [
       "He avoids single-use bags",
       "He drives an electric car",
-      "He lives in a forest",
-      "He stopped buying food"
+      "He buys biofuel for his car",
+      "He pays a carbon tax"
      ],
      "answer": 0,
      "tr": "Un hombre habla de su huella de carbono."
@@ -1441,7 +1441,7 @@
       },
       {
        "s": "F",
-       "text": "It is a legitimate question, and it is a matter of controversy."
+       "text": "It's a legitimate question, but it has caused a lot of controversy."
       },
       {
        "s": "M",
@@ -1467,15 +1467,15 @@
   {
    "id": "en-b2-r-lectura-un-planeta-en-peligro",
    "unit": "en-b2-ambiente",
-   "title": "Lectura: Lectura: un planeta en peligro",
+   "title": "Lectura: un planeta en peligro",
    "level": "B2",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: un planeta en peligro",
-     "text": "Scientists say that greenhouse gases are the main cause of climate change. Cars and factories produce emissions, and the planet is getting warmer. The glaciers are smaller every year, and the sea level is going up. Many animals are under threat, because their ecosystem is changing. Some governments have taken measures: they introduced a carbon tax and they want to reduce emissions by half. Companies can also help. Some of them use biofuel, and others offset their emissions by giving money to forest projects. People can do their part too. They can buy eco-friendly products and avoid single-use plastic. If we had started earlier, the situation would be better now. Nevertheless, experts believe that it is not too late, and that we must tackle the problem for future generations.",
-     "tr": "Los científicos dicen que los gases de efecto invernadero son la causa principal del cambio climático. Los carros y las fábricas producen emisiones y el planeta se está calentando. Los glaciares son más pequeños cada año y el nivel del mar sube. Muchos animales están amenazados, porque su ecosistema está cambiando. Algunos gobiernos han tomado medidas: introdujeron un impuesto al carbono y quieren reducir las emisiones a la mitad. Las empresas también pueden ayudar. Algunas usan biocombustible y otras compensan sus emisiones dando dinero a proyectos forestales. Las personas también pueden hacer su parte. Pueden comprar productos ecológicos y evitar el plástico de un solo uso. Si hubiéramos empezado antes, la situación sería mejor ahora. Sin embargo, los expertos creen que no es demasiado tarde y que debemos hacer frente al problema por las generaciones futuras.",
+     "text": "Scientists say that greenhouse gases are the main cause of climate change. Cars and factories produce emissions, and the planet is getting warmer. The glaciers are smaller every year, and the sea level is going up. Many animals are under threat, because their ecosystem is changing. Some governments have taken measures: they have introduced a carbon tax, and they want to reduce emissions by half. Companies can also help. Some of them use biofuel, and others offset their emissions by giving money to forest projects. People can do their part too. They can buy eco-friendly products and avoid single-use plastic. Some people, however, say that individual actions are not enough, because a small number of large companies produce a big part of the pollution. If we had started earlier, the situation would be better now. Nevertheless, experts believe that it is not too late, and that we must tackle the problem for future generations.",
+     "tr": "Los científicos dicen que los gases de efecto invernadero son la causa principal del cambio climático. Los carros y las fábricas producen emisiones y el planeta se está calentando. Los glaciares son más pequeños cada año y el nivel del mar sube. Muchos animales están amenazados, porque su ecosistema está cambiando. Algunos gobiernos han tomado medidas: han introducido un impuesto al carbono y quieren reducir las emisiones a la mitad. Las empresas también pueden ayudar. Algunas usan biocombustible y otras compensan sus emisiones dando dinero a proyectos forestales. Las personas también pueden hacer su parte. Pueden comprar productos ecológicos y evitar el plástico de un solo uso. Sin embargo, algunas personas dicen que las acciones individuales no bastan, porque unas pocas empresas grandes producen una gran parte de la contaminación. Si hubiéramos empezado antes, la situación sería mejor ahora. Sin embargo, los expertos creen que no es demasiado tarde y que debemos hacer frente al problema por las generaciones futuras.",
      "question": "What is the main cause of climate change?",
      "options": [
       "Greenhouse gases",
@@ -1488,13 +1488,13 @@
       1,
       3
      ],
-     "seconds": 120
+     "seconds": 140
     },
     {
      "type": "reading",
      "title": "Lectura: un planeta en peligro",
-     "text": "Scientists say that greenhouse gases are the main cause of climate change. Cars and factories produce emissions, and the planet is getting warmer. The glaciers are smaller every year, and the sea level is going up. Many animals are under threat, because their ecosystem is changing. Some governments have taken measures: they introduced a carbon tax and they want to reduce emissions by half. Companies can also help. Some of them use biofuel, and others offset their emissions by giving money to forest projects. People can do their part too. They can buy eco-friendly products and avoid single-use plastic. If we had started earlier, the situation would be better now. Nevertheless, experts believe that it is not too late, and that we must tackle the problem for future generations.",
-     "tr": "Los científicos dicen que los gases de efecto invernadero son la causa principal del cambio climático. Los carros y las fábricas producen emisiones y el planeta se está calentando. Los glaciares son más pequeños cada año y el nivel del mar sube. Muchos animales están amenazados, porque su ecosistema está cambiando. Algunos gobiernos han tomado medidas: introdujeron un impuesto al carbono y quieren reducir las emisiones a la mitad. Las empresas también pueden ayudar. Algunas usan biocombustible y otras compensan sus emisiones dando dinero a proyectos forestales. Las personas también pueden hacer su parte. Pueden comprar productos ecológicos y evitar el plástico de un solo uso. Si hubiéramos empezado antes, la situación sería mejor ahora. Sin embargo, los expertos creen que no es demasiado tarde y que debemos hacer frente al problema por las generaciones futuras.",
+     "text": "Scientists say that greenhouse gases are the main cause of climate change. Cars and factories produce emissions, and the planet is getting warmer. The glaciers are smaller every year, and the sea level is going up. Many animals are under threat, because their ecosystem is changing. Some governments have taken measures: they have introduced a carbon tax, and they want to reduce emissions by half. Companies can also help. Some of them use biofuel, and others offset their emissions by giving money to forest projects. People can do their part too. They can buy eco-friendly products and avoid single-use plastic. Some people, however, say that individual actions are not enough, because a small number of large companies produce a big part of the pollution. If we had started earlier, the situation would be better now. Nevertheless, experts believe that it is not too late, and that we must tackle the problem for future generations.",
+     "tr": "Los científicos dicen que los gases de efecto invernadero son la causa principal del cambio climático. Los carros y las fábricas producen emisiones y el planeta se está calentando. Los glaciares son más pequeños cada año y el nivel del mar sube. Muchos animales están amenazados, porque su ecosistema está cambiando. Algunos gobiernos han tomado medidas: han introducido un impuesto al carbono y quieren reducir las emisiones a la mitad. Las empresas también pueden ayudar. Algunas usan biocombustible y otras compensan sus emisiones dando dinero a proyectos forestales. Las personas también pueden hacer su parte. Pueden comprar productos ecológicos y evitar el plástico de un solo uso. Sin embargo, algunas personas dicen que las acciones individuales no bastan, porque unas pocas empresas grandes producen una gran parte de la contaminación. Si hubiéramos empezado antes, la situación sería mejor ahora. Sin embargo, los expertos creen que no es demasiado tarde y que debemos hacer frente al problema por las generaciones futuras.",
      "question": "How do some companies offset their emissions?",
      "options": [
       "By giving money to forest projects",
@@ -1512,8 +1512,8 @@
     {
      "type": "reading",
      "title": "Lectura: un planeta en peligro",
-     "text": "Scientists say that greenhouse gases are the main cause of climate change. Cars and factories produce emissions, and the planet is getting warmer. The glaciers are smaller every year, and the sea level is going up. Many animals are under threat, because their ecosystem is changing. Some governments have taken measures: they introduced a carbon tax and they want to reduce emissions by half. Companies can also help. Some of them use biofuel, and others offset their emissions by giving money to forest projects. People can do their part too. They can buy eco-friendly products and avoid single-use plastic. If we had started earlier, the situation would be better now. Nevertheless, experts believe that it is not too late, and that we must tackle the problem for future generations.",
-     "tr": "Los científicos dicen que los gases de efecto invernadero son la causa principal del cambio climático. Los carros y las fábricas producen emisiones y el planeta se está calentando. Los glaciares son más pequeños cada año y el nivel del mar sube. Muchos animales están amenazados, porque su ecosistema está cambiando. Algunos gobiernos han tomado medidas: introdujeron un impuesto al carbono y quieren reducir las emisiones a la mitad. Las empresas también pueden ayudar. Algunas usan biocombustible y otras compensan sus emisiones dando dinero a proyectos forestales. Las personas también pueden hacer su parte. Pueden comprar productos ecológicos y evitar el plástico de un solo uso. Si hubiéramos empezado antes, la situación sería mejor ahora. Sin embargo, los expertos creen que no es demasiado tarde y que debemos hacer frente al problema por las generaciones futuras.",
+     "text": "Scientists say that greenhouse gases are the main cause of climate change. Cars and factories produce emissions, and the planet is getting warmer. The glaciers are smaller every year, and the sea level is going up. Many animals are under threat, because their ecosystem is changing. Some governments have taken measures: they have introduced a carbon tax, and they want to reduce emissions by half. Companies can also help. Some of them use biofuel, and others offset their emissions by giving money to forest projects. People can do their part too. They can buy eco-friendly products and avoid single-use plastic. Some people, however, say that individual actions are not enough, because a small number of large companies produce a big part of the pollution. If we had started earlier, the situation would be better now. Nevertheless, experts believe that it is not too late, and that we must tackle the problem for future generations.",
+     "tr": "Los científicos dicen que los gases de efecto invernadero son la causa principal del cambio climático. Los carros y las fábricas producen emisiones y el planeta se está calentando. Los glaciares son más pequeños cada año y el nivel del mar sube. Muchos animales están amenazados, porque su ecosistema está cambiando. Algunos gobiernos han tomado medidas: han introducido un impuesto al carbono y quieren reducir las emisiones a la mitad. Las empresas también pueden ayudar. Algunas usan biocombustible y otras compensan sus emisiones dando dinero a proyectos forestales. Las personas también pueden hacer su parte. Pueden comprar productos ecológicos y evitar el plástico de un solo uso. Sin embargo, algunas personas dicen que las acciones individuales no bastan, porque unas pocas empresas grandes producen una gran parte de la contaminación. Si hubiéramos empezado antes, la situación sería mejor ahora. Sin embargo, los expertos creen que no es demasiado tarde y que debemos hacer frente al problema por las generaciones futuras.",
      "question": "What do experts believe?",
      "options": [
       "It is not too late",
@@ -1551,7 +1551,7 @@
       ]
      ],
      "minWords": 80,
-     "model": "I try to take care of the environment in my daily life. I recycle paper and plastic, and I do not use single-use bags. I also try to save energy at home, so I turn off the lights when I leave a room. I think that every person can make a difference, even if the change is small. However, the government and the big companies must do more. If they took stronger measures, we would reduce emissions faster. I believe that we must protect the planet for future generations, and that it is a matter of responsibility for everybody.",
+     "model": "I try to take care of the environment in my daily life. I recycle paper and plastic, and I don't use single-use bags. I also try to save energy at home, so I turn off the lights when I leave a room. I think that every person can make a difference, even if the change is small. However, the government and the big companies must do more. If they took stronger measures, we would reduce emissions faster. I believe that we must protect the planet for future generations, and that it's a matter of responsibility for everybody.",
      "modelTr": "Trato de cuidar el ambiente en mi vida diaria. Reciclo papel y plástico y no uso bolsas de un solo uso. También trato de ahorrar energía en casa, así que apago las luces cuando salgo de un cuarto. Creo que cada persona puede marcar una diferencia, aunque el cambio sea pequeño. Sin embargo, el gobierno y las grandes empresas deben hacer más. Si tomaran medidas más fuertes, reduciríamos las emisiones más rápido. Creo que debemos proteger el planeta para las generaciones futuras y que es cuestión de responsabilidad para todos."
     }
    ]

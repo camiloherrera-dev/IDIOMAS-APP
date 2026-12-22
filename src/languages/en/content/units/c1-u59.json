@@ -24,7 +24,7 @@
    "sentences": [
     {
      "text": "The country put a [tariff] on oil from abroad.",
-     "tr": "El país puso un arancel al acero del extranjero."
+     "tr": "El país puso un arancel al petróleo del extranjero."
     },
     {
      "text": "The [supply] [chain] of a phone passes through many countries.",
@@ -36,7 +36,7 @@
     },
     {
      "text": "The [merchant] sold fruit from many countries.",
-     "tr": "El comerciante vendía especias de muchos países."
+     "tr": "El comerciante vendía fruta de muchos países."
     },
     {
      "text": "The country changed its [currency] last year.",
@@ -583,7 +583,7 @@
   {
    "id": "en-c1-globalizacion-l5",
    "unit": "en-c1-globalizacion",
-   "title": "Verbos de respaldo y trámite",
+   "title": "Respaldo y trámite",
    "level": "C1",
    "kind": "vocab",
    "vocab": [
@@ -622,8 +622,8 @@
      "tr": "Las noticias falsas pueden proliferar en las redes sociales."
     },
     {
-     "text": "Many workers became [redundant] when the factory closed.",
-     "tr": "Muchos trabajadores quedaron sin empleo cuando cerró la fábrica."
+     "text": "This step is [redundant], so we can remove it.",
+     "tr": "Este paso es redundante, así que podemos quitarlo."
     }
    ],
    "choices": [
@@ -757,8 +757,8 @@
      "tr": "Una vez que llegas a este umbral, el sistema empieza a funcionar."
     },
     {
-     "text": "The company has a good [trajectory] this year.",
-     "tr": "La empresa tiene una buena trayectoria este año."
+     "text": "The company is on a good [trajectory] this year.",
+     "tr": "La empresa lleva una buena trayectoria este año."
     },
     {
      "text": "The sale of the land was a [windfall] for the family.",
@@ -1306,8 +1306,8 @@
      "tr": "Algunos países crecieron rápido, mientras que otros siguieron siendo pobres."
     },
     {
-     "text": "The trade deal was dangerous; [nevertheless], both sides signed it.",
-     "tr": "El acuerdo comercial era peligroso; sin embargo, ambas partes lo firmaron."
+     "text": "The economy grew, [albeit] slowly.",
+     "tr": "La economía creció, aunque lentamente."
     },
     {
      "text": "[Even] so, the project continued.",
@@ -1341,7 +1341,7 @@
       "That a ceasefire seemed imminent",
       "That the summit had finished",
       "That trade barriers were gone",
-      "That the debt was cancelled"
+      "That the debt was canceled"
      ],
      "answer": 0,
      "tr": "Una noticia sobre una cumbre de líderes."
@@ -1359,7 +1359,7 @@
       },
       {
        "s": "M",
-       "text": "It is a double-edged sword. Prices will rise, and the exchange rate is volatile."
+       "text": "It's a double-edged sword. Prices will rise, and the exchange rate is volatile."
       },
       {
        "s": "F",
@@ -1389,7 +1389,7 @@
       },
       {
        "s": "F",
-       "text": "That is a paradox. Living standards rise, but the gap between rich and poor also grows."
+       "text": "That's a paradox. Living standards rise, but the gap between rich and poor also grows."
       },
       {
        "s": "M",
@@ -1399,8 +1399,8 @@
      "question": "What is the paradox?",
      "options": [
       "Living standards rise, but inequality also grows",
-      "The economy is stagnant",
-      "Poverty has grown",
+      "The economy is stagnant, so wages do not rise",
+      "Poverty has grown even though growth is high",
       "The wealth has disappeared"
      ],
      "answer": 0,
@@ -1441,21 +1441,21 @@
   {
    "id": "en-c1-r-lectura-comercio-y-desigualdad",
    "unit": "en-c1-globalizacion",
-   "title": "Lectura: Lectura: Comercio y desigualdad",
+   "title": "Lectura: Comercio y desigualdad",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: Comercio y desigualdad",
-     "text": "Over the last fifty years, global trade has changed the way people live. A phone may be designed in one country, built from parts made in five others, and sold in a hundred more. This long supply chain has made prices lower and created millions of jobs. Economic growth in developing countries has lifted many families above the poverty line, and living standards have risen in places that were once very poor. Nonetheless, the benefits have not been shared equally. In rich countries, workers in some industries became redundant when factories moved abroad. In poor countries, low wages and weak rules sometimes allowed companies to grow at the expense of workers and nature. The paradox is clear: the same system that reduces poverty in one place can increase inequality in another. Economists disagree about the solution. Some argue for fewer trade barriers, since open markets create wealth for everyone. Others prefer stricter rules, stronger groups for workers and fairer tariffs. Most agree on one point: when a crisis arrives, such as a war or a pandemic, long supply chains can be fragile. Leaders now ask whether efficiency should always come first, or whether resilience, a lower risk of shortages, is worth a higher price. There is no simple answer, and the debate will probably last for many years.",
+     "text": "Over the last fifty years, global trade has changed the way people live. A phone may be designed in one country, built from parts made in five others, and sold in a hundred more. This long supply chain has made prices lower and created millions of jobs. Economic growth in developing countries has lifted many families above the poverty line, and living standards have risen in places that were once very poor. Nonetheless, the benefits have not been shared equally. In rich countries, workers in some industries lost their jobs when factories moved abroad. In poor countries, low wages and weak rules sometimes allowed companies to grow at the expense of workers and nature. The paradox is clear: the same system that reduces poverty in one place can increase inequality in another. Economists disagree about the solution. Some argue for fewer trade barriers, since open markets create wealth for everyone. Others prefer stricter rules, stronger groups for workers and fairer tariffs. Most agree on one point: when a crisis arrives, such as a war or a pandemic, long supply chains can be fragile. Leaders now ask whether efficiency should always come first, or whether resilience, a lower risk of shortages, is worth a higher price. There is no simple answer, and the debate will probably last for many years.",
      "tr": "En los últimos cincuenta años, el comercio mundial ha cambiado la forma en que vive la gente. Un teléfono puede diseñarse en un país, armarse con piezas hechas en otros cinco y venderse en cien más. Esta larga cadena de suministro ha bajado los precios y creado millones de empleos. El crecimiento económico de los países en desarrollo ha sacado a muchas familias por encima de la línea de pobreza y el nivel de vida ha subido en lugares que antes eran muy pobres. Sin embargo, los beneficios no se han repartido por igual. En los países ricos, los trabajadores de algunas industrias quedaron sin empleo cuando las fábricas se fueron al extranjero. En los países pobres, los salarios bajos y las reglas débiles a veces permitieron que las empresas crecieran a costa de los trabajadores y de la naturaleza. La paradoja es clara: el mismo sistema que reduce la pobreza en un lugar puede aumentar la desigualdad en otro. Los economistas no están de acuerdo sobre la solución. Algunos defienden menos barreras comerciales, porque los mercados abiertos crean riqueza para todos. Otros prefieren reglas más estrictas, sindicatos más fuertes y aranceles más justos. La mayoría coincide en un punto: cuando llega una crisis, como una guerra o una pandemia, las cadenas de suministro largas pueden ser frágiles. Ahora los líderes se preguntan si la eficiencia debe ir siempre primero o si la resiliencia, un menor riesgo de escasez, vale un precio más alto. No hay una respuesta simple y el debate probablemente durará muchos años.",
      "question": "What is the paradox mentioned in the text?",
      "options": [
       "The system that reduces poverty in one place can increase inequality in another",
-      "Trade makes every country rich",
-      "Prices always go up with trade",
-      "Workers always gain from open markets"
+      "Trade makes every country rich and equal",
+      "Prices always go up when countries trade",
+      "Workers in rich countries always gain from open markets"
      ],
      "answer": 0,
      "part": [
@@ -1467,14 +1467,14 @@
     {
      "type": "reading",
      "title": "Lectura: Comercio y desigualdad",
-     "text": "Over the last fifty years, global trade has changed the way people live. A phone may be designed in one country, built from parts made in five others, and sold in a hundred more. This long supply chain has made prices lower and created millions of jobs. Economic growth in developing countries has lifted many families above the poverty line, and living standards have risen in places that were once very poor. Nonetheless, the benefits have not been shared equally. In rich countries, workers in some industries became redundant when factories moved abroad. In poor countries, low wages and weak rules sometimes allowed companies to grow at the expense of workers and nature. The paradox is clear: the same system that reduces poverty in one place can increase inequality in another. Economists disagree about the solution. Some argue for fewer trade barriers, since open markets create wealth for everyone. Others prefer stricter rules, stronger groups for workers and fairer tariffs. Most agree on one point: when a crisis arrives, such as a war or a pandemic, long supply chains can be fragile. Leaders now ask whether efficiency should always come first, or whether resilience, a lower risk of shortages, is worth a higher price. There is no simple answer, and the debate will probably last for many years.",
+     "text": "Over the last fifty years, global trade has changed the way people live. A phone may be designed in one country, built from parts made in five others, and sold in a hundred more. This long supply chain has made prices lower and created millions of jobs. Economic growth in developing countries has lifted many families above the poverty line, and living standards have risen in places that were once very poor. Nonetheless, the benefits have not been shared equally. In rich countries, workers in some industries lost their jobs when factories moved abroad. In poor countries, low wages and weak rules sometimes allowed companies to grow at the expense of workers and nature. The paradox is clear: the same system that reduces poverty in one place can increase inequality in another. Economists disagree about the solution. Some argue for fewer trade barriers, since open markets create wealth for everyone. Others prefer stricter rules, stronger groups for workers and fairer tariffs. Most agree on one point: when a crisis arrives, such as a war or a pandemic, long supply chains can be fragile. Leaders now ask whether efficiency should always come first, or whether resilience, a lower risk of shortages, is worth a higher price. There is no simple answer, and the debate will probably last for many years.",
      "tr": "En los últimos cincuenta años, el comercio mundial ha cambiado la forma en que vive la gente. Un teléfono puede diseñarse en un país, armarse con piezas hechas en otros cinco y venderse en cien más. Esta larga cadena de suministro ha bajado los precios y creado millones de empleos. El crecimiento económico de los países en desarrollo ha sacado a muchas familias por encima de la línea de pobreza y el nivel de vida ha subido en lugares que antes eran muy pobres. Sin embargo, los beneficios no se han repartido por igual. En los países ricos, los trabajadores de algunas industrias quedaron sin empleo cuando las fábricas se fueron al extranjero. En los países pobres, los salarios bajos y las reglas débiles a veces permitieron que las empresas crecieran a costa de los trabajadores y de la naturaleza. La paradoja es clara: el mismo sistema que reduce la pobreza en un lugar puede aumentar la desigualdad en otro. Los economistas no están de acuerdo sobre la solución. Algunos defienden menos barreras comerciales, porque los mercados abiertos crean riqueza para todos. Otros prefieren reglas más estrictas, sindicatos más fuertes y aranceles más justos. La mayoría coincide en un punto: cuando llega una crisis, como una guerra o una pandemia, las cadenas de suministro largas pueden ser frágiles. Ahora los líderes se preguntan si la eficiencia debe ir siempre primero o si la resiliencia, un menor riesgo de escasez, vale un precio más alto. No hay una respuesta simple y el debate probablemente durará muchos años.",
      "question": "What happened to workers in some industries in rich countries?",
      "options": [
-      "They became redundant when factories moved abroad",
-      "They received higher wages",
-      "They moved to poor countries",
-      "They started new companies"
+      "They lost their jobs when factories moved abroad",
+      "They received higher wages from new factories",
+      "They moved to poor countries to find work",
+      "They started new companies in their cities"
      ],
      "answer": 0,
      "part": [
@@ -1486,14 +1486,14 @@
     {
      "type": "reading",
      "title": "Lectura: Comercio y desigualdad",
-     "text": "Over the last fifty years, global trade has changed the way people live. A phone may be designed in one country, built from parts made in five others, and sold in a hundred more. This long supply chain has made prices lower and created millions of jobs. Economic growth in developing countries has lifted many families above the poverty line, and living standards have risen in places that were once very poor. Nonetheless, the benefits have not been shared equally. In rich countries, workers in some industries became redundant when factories moved abroad. In poor countries, low wages and weak rules sometimes allowed companies to grow at the expense of workers and nature. The paradox is clear: the same system that reduces poverty in one place can increase inequality in another. Economists disagree about the solution. Some argue for fewer trade barriers, since open markets create wealth for everyone. Others prefer stricter rules, stronger groups for workers and fairer tariffs. Most agree on one point: when a crisis arrives, such as a war or a pandemic, long supply chains can be fragile. Leaders now ask whether efficiency should always come first, or whether resilience, a lower risk of shortages, is worth a higher price. There is no simple answer, and the debate will probably last for many years.",
+     "text": "Over the last fifty years, global trade has changed the way people live. A phone may be designed in one country, built from parts made in five others, and sold in a hundred more. This long supply chain has made prices lower and created millions of jobs. Economic growth in developing countries has lifted many families above the poverty line, and living standards have risen in places that were once very poor. Nonetheless, the benefits have not been shared equally. In rich countries, workers in some industries lost their jobs when factories moved abroad. In poor countries, low wages and weak rules sometimes allowed companies to grow at the expense of workers and nature. The paradox is clear: the same system that reduces poverty in one place can increase inequality in another. Economists disagree about the solution. Some argue for fewer trade barriers, since open markets create wealth for everyone. Others prefer stricter rules, stronger groups for workers and fairer tariffs. Most agree on one point: when a crisis arrives, such as a war or a pandemic, long supply chains can be fragile. Leaders now ask whether efficiency should always come first, or whether resilience, a lower risk of shortages, is worth a higher price. There is no simple answer, and the debate will probably last for many years.",
      "tr": "En los últimos cincuenta años, el comercio mundial ha cambiado la forma en que vive la gente. Un teléfono puede diseñarse en un país, armarse con piezas hechas en otros cinco y venderse en cien más. Esta larga cadena de suministro ha bajado los precios y creado millones de empleos. El crecimiento económico de los países en desarrollo ha sacado a muchas familias por encima de la línea de pobreza y el nivel de vida ha subido en lugares que antes eran muy pobres. Sin embargo, los beneficios no se han repartido por igual. En los países ricos, los trabajadores de algunas industrias quedaron sin empleo cuando las fábricas se fueron al extranjero. En los países pobres, los salarios bajos y las reglas débiles a veces permitieron que las empresas crecieran a costa de los trabajadores y de la naturaleza. La paradoja es clara: el mismo sistema que reduce la pobreza en un lugar puede aumentar la desigualdad en otro. Los economistas no están de acuerdo sobre la solución. Algunos defienden menos barreras comerciales, porque los mercados abiertos crean riqueza para todos. Otros prefieren reglas más estrictas, sindicatos más fuertes y aranceles más justos. La mayoría coincide en un punto: cuando llega una crisis, como una guerra o una pandemia, las cadenas de suministro largas pueden ser frágiles. Ahora los líderes se preguntan si la eficiencia debe ir siempre primero o si la resiliencia, un menor riesgo de escasez, vale un precio más alto. No hay una respuesta simple y el debate probablemente durará muchos años.",
      "question": "What do leaders now ask about long supply chains?",
      "options": [
       "Whether resilience is worth a higher price",
-      "Whether trade should end",
-      "Whether phones should be cheaper",
-      "Whether wages should be lower"
+      "Whether trade should end for a few years",
+      "Whether phones should be cheaper for everyone",
+      "Whether wages should be lower in rich countries"
      ],
      "answer": 0,
      "part": [

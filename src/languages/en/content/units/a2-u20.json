@@ -44,7 +44,7 @@
     },
     {
      "text": "Can I have the [bill], please?",
-     "tr": "¿Me trae la cuenta, por favor?"
+     "tr": "¿Me da la cuenta del hotel, por favor?"
     },
     {
      "text": "The room is [noisy].",
@@ -150,8 +150,8 @@
      "tr": "¿Me prestas tu lapicero? Claro."
     },
     {
-     "text": "[Unfortunately], the room is full.",
-     "tr": "Desafortunadamente, el cuarto está lleno."
+     "text": "[Unfortunately], the hotel is full.",
+     "tr": "Desafortunadamente, el hotel está lleno."
     },
     {
      "text": "[Pardon]? Could you say that again?",
@@ -242,16 +242,16 @@
      "tr": "¿Podría ayudarme, por favor?"
     },
     {
-     "text": "[Can] I have a towel, please?",
-     "tr": "¿Me da una toalla, por favor?"
+     "text": "[Could] I have a towel, please?",
+     "tr": "¿Me podría dar una toalla, por favor?"
     },
     {
      "text": "[Could] I borrow your pen?",
      "tr": "¿Podría prestarme su lapicero?"
     },
     {
-     "text": "[Would] you like some water?",
-     "tr": "¿Le gustaría un poco de agua?"
+     "text": "[Could] I have some water, please?",
+     "tr": "¿Me podría dar un poco de agua, por favor?"
     },
     {
      "text": "[Do] you mind if I sit here?",
@@ -264,9 +264,10 @@
    ],
    "choices": [
     "Could",
-    "Can",
-    "Would",
-    "Do"
+    "Do",
+    "Does",
+    "Are",
+    "Is"
    ]
   },
   {
@@ -301,7 +302,7 @@
     },
     {
      "text": "There is too much [noise].",
-     "tr": "Hay mucho ruido."
+     "tr": "Hay demasiado ruido."
     },
     {
      "text": "The room is [dirty].",
@@ -397,7 +398,7 @@
    "sentences": [
     {
      "text": "This bag is [mine].",
-     "tr": "Esta bolsa es mía."
+     "tr": "Este bolso es mío."
     },
     {
      "text": "Is this pen [yours]?",
@@ -784,8 +785,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "The car has a good [speed].",
-     "tr": "El carro tiene buena velocidad."
+     "text": "The car is going at a high [speed].",
+     "tr": "El carro va a alta velocidad."
     },
     {
      "text": "What is the [distance] to the airport?",
@@ -885,7 +886,7 @@
   {
    "id": "en-a2-viajes-l10",
    "unit": "en-a2-viajes",
-   "title": "Vacaciones y pasos",
+   "title": "Festivos y pasos",
    "level": "A2",
    "kind": "vocab",
    "vocab": [
@@ -922,7 +923,7 @@
     },
     {
      "text": "Stand in the [middle] of the room.",
-     "tr": "Párate en el medio del cuarto."
+     "tr": "Párate en la mitad del cuarto."
     },
     {
      "text": "Two [plus] two is four.",
@@ -1079,7 +1080,7 @@
       "To the exit"
      ],
      "answer": 0,
-     "tr": "Un hombre pierde su bolso."
+     "tr": "A un hombre le roban el bolso."
     },
     {
      "type": "dialogue",
@@ -1103,7 +1104,7 @@
   {
    "id": "en-a2-r-lectura-un-viaje-con-problemas",
    "unit": "en-a2-viajes",
-   "title": "Lectura: Lectura: un viaje con problemas",
+   "title": "Lectura: un viaje con problemas",
    "level": "A2",
    "kind": "reading",
    "exercises": [
@@ -1112,7 +1113,7 @@
      "title": "Lectura: un viaje con problemas",
      "text": "Last summer, my sister and I went to Miami. Our flight was late, and we had a long layover. At the hotel, the room was dirty and noisy, so I went to the front desk to complain. The man was kind and gave us another room. Then I found out that my luggage was missing. The next day, they found it. In the end, we had a great time. We sat in the square, visited a castle, and sent postcards to our mother.",
      "tr": "El verano pasado, mi hermana y yo fuimos a Miami. Nuestro vuelo se retrasó y tuvimos una escala larga. En el hotel, el cuarto estaba sucio y ruidoso, así que fui a la recepción a quejarme. El hombre fue amable y nos dio otro cuarto. Después me enteré de que mi equipaje se había perdido. Al día siguiente lo encontraron. Al final, la pasamos muy bien. Nos sentamos en la plaza, visitamos un castillo y enviamos postales a nuestra mamá.",
-     "question": "Why did I go to the front desk?",
+     "question": "Why did the writer go to the front desk?",
      "options": [
       "The room was dirty and noisy",
       "The bill was wrong",
@@ -1146,11 +1147,11 @@
      "title": "Lectura: un viaje con problemas",
      "text": "Last summer, my sister and I went to Miami. Our flight was late, and we had a long layover. At the hotel, the room was dirty and noisy, so I went to the front desk to complain. The man was kind and gave us another room. Then I found out that my luggage was missing. The next day, they found it. In the end, we had a great time. We sat in the square, visited a castle, and sent postcards to our mother.",
      "tr": "El verano pasado, mi hermana y yo fuimos a Miami. Nuestro vuelo se retrasó y tuvimos una escala larga. En el hotel, el cuarto estaba sucio y ruidoso, así que fui a la recepción a quejarme. El hombre fue amable y nos dio otro cuarto. Después me enteré de que mi equipaje se había perdido. Al día siguiente lo encontraron. Al final, la pasamos muy bien. Nos sentamos en la plaza, visitamos un castillo y enviamos postales a nuestra mamá.",
-     "question": "What did we do in the end?",
+     "question": "What happened in the end?",
      "options": [
-      "We had a great time",
-      "We went home",
-      "We complained again"
+      "They had a great time",
+      "They went home",
+      "They complained again"
      ],
      "answer": 0,
      "part": [
@@ -1185,7 +1186,7 @@
       ]
      ],
      "minWords": 35,
-     "model": "Last year, my hotel room was dirty and noisy. I also had a mistake on my bill, and my luggage was missing. I went to the front desk and asked for help. They fixed everything, and the next day I was happy.",
+     "model": "Last year, my hotel room was dirty and noisy. There was also a mistake on my bill, and my luggage was missing. I went to the front desk and asked for help. They fixed everything, and the next day I was happy.",
      "modelTr": "El año pasado mi cuarto de hotel estaba sucio y ruidoso. También hubo un error en mi cuenta y mi equipaje se perdió. Fui a la recepción y pedí ayuda. Lo arreglaron todo y al día siguiente estaba feliz."
     }
    ]

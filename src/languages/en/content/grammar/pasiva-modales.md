@@ -19,6 +19,6 @@ Water can be seen on the surface. | El agua se puede ver en la superficie.
 The door must be closed. | La puerta debe cerrarse.
 The rules should be followed. | Las reglas deberían seguirse.
 This machine can be used by anyone. | Cualquiera puede usar esta máquina.
-The work will be finished by Friday. | El trabajo se terminará el viernes.
-The answer may be wrong. | La respuesta puede estar mal.
+The work will be finished by Friday. | El trabajo se terminará para el viernes.
+The meeting may be canceled. | Puede que cancelen la reunión.
 ```

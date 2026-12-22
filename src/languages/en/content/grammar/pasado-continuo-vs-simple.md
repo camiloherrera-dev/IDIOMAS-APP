@@ -8,7 +8,7 @@ order: 236
 ## La regla
 Se usan juntos para contar historias:
 - El **pasado continuo** es el fondo, lo que estaba pasando: *I was walking in the park*.
-- El **pasado simple** es lo que interrumpe o ocurre en ese momento: *…when it started to rain*.
+- El **pasado simple** es lo que interrumpe u ocurre en ese momento: *…when it started to rain*.
 - **when** + simple (algo corto): *I was sleeping when the phone rang*. **while** + continuo (algo largo): *While I was sleeping, the phone rang*.
 Así se ordena una película: *The boy was hiding when the villain came in.*
 

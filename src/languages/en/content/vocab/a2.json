@@ -72,6 +72,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "uk": "neighbour",
    "ipa": "ˈneɪbər"
   }
  },
@@ -214,7 +215,7 @@
   "id": "en-a2-0012",
   "term": "fail",
   "meaning": {
-   "es": "reprobar, fallar"
+   "es": "perder (un examen), reprobar; fallar"
   },
   "pos": "verbo",
   "examples": [
@@ -316,8 +317,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "They married last year.",
-    "translation": "Se casaron el año pasado."
+    "text": "She married her best friend last year.",
+    "translation": "Se casó con su mejor amigo el año pasado."
    }
   ],
   "tags": [],
@@ -364,10 +365,12 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "past": "quit",
    "pp": "quit",
    "ipa": "kwɪt"
-  }
+  },
+  "notes": "Cuidado: quit no es «quitar». Quitar es remove o take off; quit es dejar un trabajo o un hábito."
  },
  {
   "id": "en-a2-0020",
@@ -447,7 +450,7 @@
    "falseFriend": true,
    "ipa": "kərˈɪr"
   },
-  "notes": "Career no es la carrera universitaria (eso es degree o major): es la vida profesional."
+  "notes": "Cuidado: career no es «carrera» universitaria (eso es degree o major). Es la vida profesional."
  },
  {
   "id": "en-a2-0024",
@@ -496,8 +499,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "The company hired three new coworkers.",
-    "translation": "La empresa contrató a tres compañeros nuevos."
+    "text": "The company hired three people last month.",
+    "translation": "La empresa contrató a tres personas el mes pasado."
    }
   ],
   "tags": [],
@@ -523,7 +526,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ɜrn"
-  }
+  },
+  "notes": "Ganar plata trabajando es earn; ganar un partido o un premio es win."
  },
  {
   "id": "en-a2-0028",
@@ -544,7 +548,7 @@
    "pattern": "+ for",
    "ipa": "əˈplaɪ"
   },
-  "notes": "Apply for a job es «postularse a un trabajo»; no significa «aplicar» un método."
+  "notes": "Apply for a job es «postularse a un trabajo» (en buen español no se «aplica a» un trabajo). Apply también es «aplicar»: apply a rule."
  },
  {
   "id": "en-a2-0029",
@@ -645,7 +649,7 @@
   "id": "en-a2-0034",
   "term": "anymore",
   "meaning": {
-   "es": "ya no, más"
+   "es": "ya no (con el verbo en negativo)"
   },
   "pos": "adverbio",
   "examples": [
@@ -658,7 +662,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˌɛniˈmɔr"
-  }
+  },
+  "notes": "Va al final y con negación: I don't live there anymore."
  },
  {
   "id": "en-a2-0035",
@@ -708,8 +713,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "His death was a sad day for all of us.",
-    "translation": "Su muerte fue un día triste para todos nosotros."
+    "text": "His death was very sad for all of us.",
+    "translation": "Su muerte fue muy triste para todos nosotros."
    }
   ],
   "tags": [],
@@ -931,7 +936,7 @@
  },
  {
   "id": "en-a2-0619",
-  "term": "christmas",
+  "term": "Christmas",
   "meaning": {
    "es": "Navidad"
   },
@@ -947,7 +952,7 @@
   "extra": {
    "ipa": "ˈkrɪsməs"
   },
-  "notes": "Se escribe con mayúscula: «Christmas»."
+  "notes": "Siempre con mayúscula. La t no se pronuncia: suena «krísmas»."
  },
  {
   "id": "en-a2-0037",
@@ -991,13 +996,13 @@
   "id": "en-a2-0039",
   "term": "yet",
   "meaning": {
-   "es": "todavía, aún"
+   "es": "todavía (no); ya (en preguntas)"
   },
   "pos": "adverbio",
   "examples": [
    {
     "text": "I haven't finished my homework yet.",
-    "translation": "Todavía no termino mi tarea."
+    "translation": "Todavía no he terminado mi tarea."
    }
   ],
   "tags": [],
@@ -1246,7 +1251,7 @@
   "examples": [
    {
     "text": "This soup is too spicy.",
-    "translation": "Esta sopa es muy picante."
+    "translation": "Esta sopa está demasiado picante."
    }
   ],
   "tags": [],
@@ -1284,7 +1289,7 @@
   "examples": [
    {
     "text": "The fish is too salty.",
-    "translation": "El pescado está muy salado."
+    "translation": "El pescado está demasiado salado."
    }
   ],
   "tags": [],
@@ -1341,7 +1346,7 @@
   "examples": [
    {
     "text": "This coffee is bitter.",
-    "translation": "Este café es amargo."
+    "translation": "Este café está amargo."
    }
   ],
   "tags": [],
@@ -1603,7 +1608,7 @@
    "falseFriend": true,
    "ipa": "ɪmˈbɛrəst"
   },
-  "notes": "Embarrassed no es «embarazada». Embarazada es pregnant."
+  "notes": "Cuidado: embarrassed no es «embarazada». Embarazada es pregnant."
  },
  {
   "id": "en-a2-0071",
@@ -1671,8 +1676,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Where did you spend your last weekend?",
-    "translation": "¿Dónde pasaste tu último fin de semana?"
+    "text": "Where did you spend last weekend?",
+    "translation": "¿Dónde pasaste el fin de semana pasado?"
    }
   ],
   "tags": [],
@@ -1792,7 +1797,7 @@
   "examples": [
    {
     "text": "You will gain a lot from this class.",
-    "translation": "Vas a ganar mucho con esta clase."
+    "translation": "Vas a sacarle mucho provecho a esta clase."
    }
   ],
   "tags": [],
@@ -1824,7 +1829,7 @@
   "id": "en-a2-0074",
   "term": "hope",
   "meaning": {
-   "es": "esperar, tener esperanza"
+   "es": "esperar (desear que pase)"
   },
   "pos": "verbo",
   "examples": [
@@ -1837,7 +1842,8 @@
   "level": "A2",
   "extra": {
    "ipa": "hoʊp"
-  }
+  },
+  "notes": "Tres verbos para «esperar»: wait (esperar un bus), hope (desear) y expect (creer que algo va a pasar)."
  },
  {
   "id": "en-a2-0075",
@@ -1855,7 +1861,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈprɑbəˌbli"
+   "ipa": "ˈprɑbəbli"
   }
  },
  {
@@ -1881,7 +1887,7 @@
   "id": "en-a2-0077",
   "term": "definitely",
   "meaning": {
-   "es": "definitivamente, sin duda"
+   "es": "sin duda, claro que sí"
   },
   "pos": "adverbio",
   "examples": [
@@ -2006,8 +2012,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "My friends and I hang out on Saturday.",
-    "translation": "Mis amigos y yo pasamos el rato el sábado."
+    "text": "My friends and I hang out on Saturdays.",
+    "translation": "Mis amigos y yo pasamos el rato los sábados."
    }
   ],
   "tags": [],
@@ -2047,7 +2053,7 @@
   "examples": [
    {
     "text": "My grandfather takes a nap after lunch.",
-    "translation": "Mi abuelo toma una siesta después del almuerzo."
+    "translation": "Mi abuelo hace una siesta después del almuerzo."
    }
   ],
   "tags": [],
@@ -2084,8 +2090,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I have an errand to do in the afternoon.",
-    "translation": "Tengo una diligencia que hacer en la tarde."
+    "text": "I have to run an errand this afternoon.",
+    "translation": "Tengo que hacer una diligencia esta tarde."
    }
   ],
   "tags": [],
@@ -2131,7 +2137,8 @@
   "level": "A2",
   "extra": {
    "ipa": "mætʃ"
-  }
+  },
+  "notes": "En EE. UU. casi todo partido es a game (a soccer game); match se usa sobre todo en tenis y boxeo."
  },
  {
   "id": "en-a2-0090",
@@ -2162,7 +2169,7 @@
   "examples": [
    {
     "text": "Are you ready to go?",
-    "translation": "¿Estás listo para irse?"
+    "translation": "¿Estás listo para irte?"
    }
   ],
   "tags": [],
@@ -2207,7 +2214,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈbɑˌroʊ"
-  }
+  },
+  "notes": "El que recibe usa borrow (Can I borrow your pen?); el que da usa lend (Can you lend me your pen?)."
  },
  {
   "id": "en-a2-0094",
@@ -2399,8 +2407,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "ˈdʒɜrni"
-  }
+  },
+  "notes": "Cuidado: journey no es «jornada». La jornada de trabajo es workday."
  },
  {
   "id": "en-a2-0104",
@@ -2687,7 +2697,8 @@
   "level": "A2",
   "extra": {
    "ipa": "riˈpɔrt"
-  }
+  },
+  "notes": "Como verbo, report es «informar, reportar»."
  },
  {
   "id": "en-a2-0119",
@@ -2750,13 +2761,13 @@
   "id": "en-a2-0122",
   "term": "copy",
   "meaning": {
-   "es": "copiar, copia"
+   "es": "copiar; copia"
   },
   "pos": "verbo",
   "examples": [
    {
-    "text": "Can you copy this paper?",
-    "translation": "¿Puedes copiar este papel?"
+    "text": "Can you copy this page?",
+    "translation": "¿Puedes copiar esta página?"
    }
   ],
   "tags": [],
@@ -2876,7 +2887,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "pattern": "+ to",
+   "pattern": "+ to + inf.",
    "ipa": "əˈlaʊd"
   }
  },
@@ -3029,7 +3040,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ɛˈseɪ"
+   "ipa": "ˈɛseɪ"
   }
  },
  {
@@ -3163,8 +3174,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "ˈrɛzəˌmeɪ"
-  }
+   "ipa": "ˈrɛzəˌmeɪ",
+   "falseFriend": true
+  },
+  "notes": "Cuidado: resume no es «resumen». Resumen se dice summary. Como sustantivo suena «résumei» y también se escribe résumé."
  },
  {
   "id": "en-a2-0144",
@@ -3222,7 +3235,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈfaɪər"
-  }
+  },
+  "notes": "Como sustantivo, fire es «fuego» o «incendio»."
  },
  {
   "id": "en-a2-0147",
@@ -3286,20 +3300,22 @@
   "id": "en-a2-0532",
   "term": "mark",
   "meaning": {
-   "es": "nota, marca"
+   "es": "marca, señal"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I got a good mark in the test.",
-    "translation": "Saqué una buena nota en la prueba."
+    "text": "There is a black mark on the wall.",
+    "translation": "Hay una marca negra en la pared."
    }
   ],
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "mɑrk"
-  }
+  },
+  "notes": "Cuidado: mark no es la «marca» de un producto: esa es brand. En inglés británico mark también es la nota de un examen; en EE. UU. se dice grade."
  },
  {
   "id": "en-a2-0533",
@@ -3317,8 +3333,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "səkˈsɛs"
-  }
+  },
+  "notes": "Cuidado: success no es «suceso». Un suceso es an event. El verbo es succeed."
  },
  {
   "id": "en-a2-0534",
@@ -3393,8 +3411,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "pattern": "+ to + inf.",
    "ipa": "ˈeɪbəl"
-  }
+  },
+  "notes": "Be able to es «poder»: I was able to finish."
  },
  {
   "id": "en-a2-0538",
@@ -3419,7 +3439,7 @@
   "id": "en-a2-0539",
   "term": "due",
   "meaning": {
-   "es": "debido, pendiente"
+   "es": "que vence, para (una fecha)"
   },
   "pos": "adjetivo",
   "examples": [
@@ -3432,7 +3452,8 @@
   "level": "A2",
   "extra": {
    "ipa": "du"
-  }
+  },
+  "notes": "The homework is due on Monday: la tarea es para el lunes. Due to es «debido a»."
  },
  {
   "id": "en-a2-0540",
@@ -3462,8 +3483,8 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "Various people came to the party.",
-    "translation": "Varias personas vinieron a la fiesta."
+    "text": "The store sells various types of bread.",
+    "translation": "La tienda vende varios tipos de pan."
    }
   ],
   "tags": [],
@@ -3488,8 +3509,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "ˈprɑpər"
-  }
+  },
+  "notes": "Cuidado: proper no es «propio». Propio se dice own."
  },
  {
   "id": "en-a2-0543",
@@ -3671,8 +3694,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "I search for a cheap hotel online.",
-    "translation": "Busco un hotel barato en internet."
+    "text": "I always search for cheap hotels online.",
+    "translation": "Siempre busco hoteles baratos en internet."
    }
   ],
   "tags": [],
@@ -3691,7 +3714,7 @@
   "examples": [
    {
     "text": "This bag is good quality.",
-    "translation": "Esta bolsa es de buena calidad."
+    "translation": "Este bolso es de buena calidad."
    }
   ],
   "tags": [],
@@ -3735,14 +3758,14 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "dɪˈskaʊnt"
+   "ipa": "ˈdɪskaʊnt"
   }
  },
  {
   "id": "en-a2-0159",
   "term": "offer",
   "meaning": {
-   "es": "oferta, ofrecer"
+   "es": "oferta; ofrecer"
   },
   "pos": "sustantivo",
   "examples": [
@@ -3773,15 +3796,16 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "rɪˈsit"
   },
-  "notes": "La p no se pronuncia: suena «risít»."
+  "notes": "Cuidado: receipt no es «receta». La receta de cocina es recipe y la médica, prescription. La p no se pronuncia: suena «risít»."
  },
  {
   "id": "en-a2-0161",
   "term": "worth",
   "meaning": {
-   "es": "que vale la pena"
+   "es": "que vale (dinero o la pena)"
   },
   "pos": "adjetivo",
   "examples": [
@@ -3794,7 +3818,8 @@
   "level": "A2",
   "extra": {
    "ipa": "wɜrθ"
-  }
+  },
+  "notes": "It's worth $20 («vale 20 dólares»); it's worth it («vale la pena»)."
  },
  {
   "id": "en-a2-0162",
@@ -3825,7 +3850,7 @@
   "examples": [
    {
     "text": "This bag is fake. It is very cheap.",
-    "translation": "Esta bolsa es falsa. Es muy barata."
+    "translation": "Este bolso es de imitación. Es muy barato."
    }
   ],
   "tags": [],
@@ -3844,7 +3869,7 @@
   "examples": [
    {
     "text": "This suitcase is too heavy.",
-    "translation": "Esta maleta es muy pesada."
+    "translation": "Esta maleta es demasiado pesada."
    }
   ],
   "tags": [],
@@ -4034,8 +4059,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The battery is empty.",
-    "translation": "La batería está vacía."
+    "text": "The battery is low.",
+    "translation": "La batería está baja."
    }
   ],
   "tags": [],
@@ -4124,7 +4149,7 @@
   "id": "en-a2-0179",
   "term": "turn on",
   "meaning": {
-   "es": "encender"
+   "es": "prender, encender"
   },
   "pos": "verbo",
   "examples": [
@@ -4259,7 +4284,7 @@
   "id": "en-a2-0545",
   "term": "demand",
   "meaning": {
-   "es": "demanda, exigencia"
+   "es": "exigencia; demanda (de un producto)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4278,7 +4303,7 @@
   "id": "en-a2-0546",
   "term": "supply",
   "meaning": {
-   "es": "suministro, oferta"
+   "es": "suministro; provisiones"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4297,7 +4322,7 @@
   "id": "en-a2-0547",
   "term": "fund",
   "meaning": {
-   "es": "fondo"
+   "es": "fondo (de dinero)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4354,7 +4379,7 @@
   "id": "en-a2-0550",
   "term": "scale",
   "meaning": {
-   "es": "escala"
+   "es": "escala; báscula"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4373,7 +4398,7 @@
   "id": "en-a2-0551",
   "term": "aid",
   "meaning": {
-   "es": "ayuda"
+   "es": "ayuda (humanitaria, económica)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4398,8 +4423,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "We are a nice couple.",
-    "translation": "Somos una linda pareja."
+    "text": "They are a nice couple.",
+    "translation": "Son una linda pareja."
    }
   ],
   "tags": [],
@@ -4424,10 +4449,9 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "ipa": "kloʊz",
-   "uncountable": true
+   "ipa": "kloʊz"
   },
-  "notes": "Siempre va en plural: «clothes». Una prenda es «a piece of clothing»."
+  "notes": "Siempre va en plural y con verbo en plural: these clothes are new. Una prenda es «a piece of clothing». La th casi no suena: «clóuz»."
  },
  {
   "id": "en-a2-0600",
@@ -4477,8 +4501,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "It is not a big matter.",
-    "translation": "No es un asunto grande."
+    "text": "This is an important matter.",
+    "translation": "Este es un asunto importante."
    }
   ],
   "tags": [],
@@ -4655,27 +4679,31 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
+   "uncountable": true,
    "ipa": "soʊp"
-  }
+  },
+  "notes": "Cuidado: soap no es «sopa». La sopa es soup."
  },
  {
   "id": "en-a2-0191",
   "term": "bill",
   "meaning": {
-   "es": "cuenta, factura"
+   "es": "factura, cuenta (del hotel, de la luz)"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "Can I have the bill, please?",
-    "translation": "¿Me trae la cuenta, por favor?"
+    "translation": "¿Me da la cuenta del hotel, por favor?"
    }
   ],
   "tags": [],
   "level": "A2",
   "extra": {
    "ipa": "bɪl"
-  }
+  },
+  "notes": "En un restaurante de EE. UU. la cuenta es the check. Bill también es «billete»: a ten-dollar bill."
  },
  {
   "id": "en-a2-0192",
@@ -4700,7 +4728,7 @@
   "id": "en-a2-0193",
   "term": "heater",
   "meaning": {
-   "es": "calefacción, calentador"
+   "es": "calentador, calefactor"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4782,8 +4810,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "Unfortunately, the room is full.",
-    "translation": "Desafortunadamente, el cuarto está lleno."
+    "text": "Unfortunately, the hotel is full.",
+    "translation": "Desafortunadamente, el hotel está lleno."
    }
   ],
   "tags": [],
@@ -4809,7 +4837,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈpɑrdən"
-  }
+  },
+  "notes": "Pardon? o Pardon me? es cortés; también se dice Sorry? o Excuse me?"
  },
  {
   "id": "en-a2-0199",
@@ -4901,7 +4930,7 @@
   "examples": [
    {
     "text": "There is too much noise.",
-    "translation": "Hay mucho ruido."
+    "translation": "Hay demasiado ruido."
    }
   ],
   "tags": [],
@@ -5234,7 +5263,7 @@
    "falseFriend": true,
    "ipa": "ˈɛɡzɪt"
   },
-  "notes": "Exit no es «éxito» (eso es success). Es la salida de un lugar."
+  "notes": "Cuidado: exit no es «éxito». El éxito es success. Exit es la salida de un lugar."
  },
  {
   "id": "en-a2-0553",
@@ -5397,8 +5426,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The car has a good speed.",
-    "translation": "El carro tiene buena velocidad."
+    "text": "The car is going at a high speed.",
+    "translation": "El carro va a alta velocidad."
    }
   ],
   "tags": [],
@@ -5487,7 +5516,7 @@
   "id": "en-a2-0566",
   "term": "safety",
   "meaning": {
-   "es": "seguridad"
+   "es": "seguridad (estar a salvo de accidentes)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5501,7 +5530,8 @@
   "extra": {
    "uncountable": true,
    "ipa": "ˈseɪfti"
-  }
+  },
+  "notes": "Safety es no correr peligro (safety first); security es protección contra robos o ataques."
  },
  {
   "id": "en-a2-0567",
@@ -5547,7 +5577,7 @@
   "id": "en-a2-0607",
   "term": "holiday",
   "meaning": {
-   "es": "día festivo, vacaciones"
+   "es": "día festivo"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5560,7 +5590,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈhɑləˌdeɪ"
-  }
+  },
+  "notes": "En EE. UU. holiday es un festivo (Christmas, Thanksgiving); las vacaciones son vacation. En inglés británico holiday también es «vacaciones»."
  },
  {
   "id": "en-a2-0608",
@@ -5648,7 +5679,7 @@
   "examples": [
    {
     "text": "Stand in the middle of the room.",
-    "translation": "Párate en el medio del cuarto."
+    "translation": "Párate en la mitad del cuarto."
    }
   ],
   "tags": [],
@@ -5732,7 +5763,7 @@
   "extra": {
    "ipa": "θroʊt"
   },
-  "notes": "Se escribe con ou pero suena «zróut». Sore throat es «dolor de garganta»."
+  "notes": "Se escribe con oa y suena «zróut», con la th de think (la lengua entre los dientes). Sore throat es «dolor de garganta»."
  },
  {
   "id": "en-a2-0223",
@@ -5776,7 +5807,7 @@
   "id": "en-a2-0225",
   "term": "burn",
   "meaning": {
-   "es": "quemadura, quemar"
+   "es": "quemar; quemadura"
   },
   "pos": "verbo",
   "examples": [
@@ -5797,7 +5828,7 @@
   "id": "en-a2-0226",
   "term": "cut",
   "meaning": {
-   "es": "cortada, cortar"
+   "es": "cortar; cortada"
   },
   "pos": "verbo",
   "examples": [
@@ -5899,15 +5930,17 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "He has a bad injury in his leg.",
-    "translation": "Tiene una lesión fuerte en la pierna."
+    "text": "He has a bad leg injury.",
+    "translation": "Tiene una lesión grave en la pierna."
    }
   ],
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "ˈɪndʒəri"
-  }
+  },
+  "notes": "Cuidado: injury no es «injuria». Una injuria es an insult. Injury es un daño en el cuerpo."
  },
  {
   "id": "en-a2-0232",
@@ -5925,6 +5958,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "uncountable": true,
    "ipa": "blʌd"
   },
   "notes": "Se escribe con oo pero suena «blad»."
@@ -5938,8 +5972,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "I think my arm has a broken bone.",
-    "translation": "Creo que mi brazo tiene un hueso roto."
+    "text": "I think I have a broken bone in my arm.",
+    "translation": "Creo que tengo un hueso roto en el brazo."
    }
   ],
   "tags": [],
@@ -6034,7 +6068,7 @@
   "examples": [
    {
     "text": "We warm up before the game.",
-    "translation": "Calentamos antes del juego."
+    "translation": "Calentamos antes del partido."
    }
   ],
   "tags": [],
@@ -6104,7 +6138,7 @@
   "id": "en-a2-0242",
   "term": "snack",
   "meaning": {
-   "es": "merienda, algo para picar"
+   "es": "algo de picar, pasabocas, merienda"
   },
   "pos": "sustantivo",
   "examples": [
@@ -6439,8 +6473,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Click the link here.",
-    "translation": "Haz clic en el enlace de aquí."
+    "text": "Click this link.",
+    "translation": "Haz clic en este enlace."
    }
   ],
   "tags": [],
@@ -6591,8 +6625,8 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "My phone is stuck.",
-    "translation": "Mi celular está trabado."
+    "text": "My phone is stuck on this screen.",
+    "translation": "Mi celular se quedó pegado en esta pantalla."
    }
   ],
   "tags": [],
@@ -6636,6 +6670,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "formas": "reset reset",
    "ipa": "riˈsɛt"
   }
  },
@@ -6649,7 +6684,7 @@
   "examples": [
    {
     "text": "Don't give up learning English.",
-    "translation": "No te rindas en aprender inglés."
+    "translation": "No dejes de aprender inglés."
    }
   ],
   "tags": [],
@@ -6757,8 +6792,11 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "pattern": "+ to + inf.",
+   "falseFriend": true,
    "ipa": "priˈtɛnd"
-  }
+  },
+  "notes": "Cuidado: pretend no es «pretender». Pretender (querer, intentar) es intend to o try to."
  },
  {
   "id": "en-a2-0276",
@@ -6860,7 +6898,7 @@
   "id": "en-a2-0281",
   "term": "switch",
   "meaning": {
-   "es": "interruptor, cambiar"
+   "es": "interruptor; cambiar"
   },
   "pos": "sustantivo",
   "examples": [
@@ -6968,7 +7006,8 @@
   "level": "A2",
   "extra": {
    "ipa": "taɪp"
-  }
+  },
+  "notes": "Como sustantivo, type es «tipo, clase»."
  },
  {
   "id": "en-a2-0287",
@@ -7036,8 +7075,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Print this paper, please.",
-    "translation": "Imprime este papel, por favor."
+    "text": "Print this page, please.",
+    "translation": "Imprime esta página, por favor."
    }
   ],
   "tags": [],
@@ -7170,7 +7209,7 @@
   "examples": [
    {
     "text": "The landlord is a kind old man.",
-    "translation": "El dueño del apartamento es un señor amable."
+    "translation": "El dueño del apartamento es un señor mayor muy amable."
    }
   ],
   "tags": [],
@@ -7214,6 +7253,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "uk": "neighbourhood",
    "ipa": "ˈneɪbərˌhʊd"
   }
  },
@@ -7265,7 +7305,7 @@
   "examples": [
    {
     "text": "She will move out on Friday.",
-    "translation": "Ella se mudará el viernes."
+    "translation": "Ella se va del apartamento el viernes."
    }
   ],
   "tags": [],
@@ -7297,7 +7337,7 @@
   "id": "en-a2-0298",
   "term": "downtown",
   "meaning": {
-   "es": "centro de la ciudad"
+   "es": "el centro (de la ciudad); en el centro"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7310,7 +7350,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˌdaʊnˈtaʊn"
-  }
+  },
+  "notes": "Se usa sin to ni the: I work downtown, let's go downtown."
  },
  {
   "id": "en-a2-0299",
@@ -7389,7 +7430,7 @@
    "falseFriend": true,
    "ipa": "ˈkɑrpət"
   },
-  "notes": "Carpet no es «carpeta». La carpeta es folder."
+  "notes": "Cuidado: carpet no es «carpeta». La carpeta es folder."
  },
  {
   "id": "en-a2-0303",
@@ -7568,7 +7609,7 @@
   "id": "en-a2-0312",
   "term": "bus stop",
   "meaning": {
-   "es": "parada de bus"
+   "es": "paradero, parada de bus"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7669,7 +7710,7 @@
   "examples": [
    {
     "text": "I ate the whole cake!",
-    "translation": "¡Me comí todo el pastel!"
+    "translation": "¡Me comí toda la torta!"
    }
   ],
   "tags": [],
@@ -7745,7 +7786,7 @@
   "examples": [
    {
     "text": "Give me a piece of cake.",
-    "translation": "Dame un pedazo de pastel."
+    "translation": "Dame un pedazo de torta."
    }
   ],
   "tags": [],
@@ -7796,7 +7837,7 @@
   "id": "en-a2-0324",
   "term": "shop",
   "meaning": {
-   "es": "tienda, comprar (ir de compras)"
+   "es": "tienda; ir de compras"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7889,7 +7930,7 @@
    "falseFriend": true,
    "ipa": "ˌɪntrəˈdus"
   },
-  "notes": "Introduce no es «introducir». Para meter algo se dice put in o insert."
+  "notes": "Cuidado: introduce a una persona no es «introducir», es «presentar». Para meter algo se dice put in o insert."
  },
  {
   "id": "en-a2-0329",
@@ -7909,7 +7950,7 @@
   "extra": {
    "ipa": "nɑk"
   },
-  "notes": "La k no se pronuncia: suena «nok»."
+  "notes": "La k no se pronuncia: suena «nak»."
  },
  {
   "id": "en-a2-0330",
@@ -8131,8 +8172,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The book is on the top of the shelf.",
-    "translation": "El libro está en la parte de arriba del estante."
+    "text": "Write your name at the top of the page.",
+    "translation": "Escribe tu nombre en la parte de arriba de la página."
    }
   ],
   "tags": [],
@@ -8151,7 +8192,7 @@
   "examples": [
    {
     "text": "The key is at the bottom of the bag.",
-    "translation": "La llave está en el fondo de la bolsa."
+    "translation": "La llave está en el fondo del bolso."
    }
   ],
   "tags": [],
@@ -8202,7 +8243,7 @@
   "id": "en-a2-0625",
   "term": "earth",
   "meaning": {
-   "es": "tierra, el planeta"
+   "es": "la Tierra (el planeta); tierra"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8253,7 +8294,6 @@
   "tags": [],
   "level": "A2",
   "extra": {
-   "plural": "ladies",
    "ipa": "ˈleɪdi"
   }
  },
@@ -8313,8 +8353,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "bəˈlun"
-  }
+  },
+  "notes": "Cuidado: balloon no es «balón». El balón es ball."
  },
  {
   "id": "en-a2-0335",
@@ -8326,7 +8368,7 @@
   "examples": [
    {
     "text": "There is one candle on the cake.",
-    "translation": "Hay una vela en el pastel."
+    "translation": "Hay una vela en la torta."
    }
   ],
   "tags": [],
@@ -8457,7 +8499,7 @@
   "id": "en-a2-0342",
   "term": "another time",
   "meaning": {
-   "es": "otra vez, en otra ocasión"
+   "es": "en otra ocasión, otro día"
   },
   "pos": "expresión",
   "examples": [
@@ -8527,26 +8569,28 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈpɪti"
-  }
+  },
+  "notes": "What a pity! En EE. UU. es más común That's too bad."
  },
  {
   "id": "en-a2-0346",
   "term": "chips",
   "meaning": {
-   "es": "papas fritas (de bolsa)"
+   "es": "papas fritas (de paquete)"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "I want some chips.",
-    "translation": "Quiero unas papas fritas."
+    "translation": "Quiero unas papas de paquete."
    }
   ],
   "tags": [],
   "level": "A2",
   "extra": {
    "ipa": "tʃɪps"
-  }
+  },
+  "notes": "Las papas a la francesa son fries (French fries)."
  },
  {
   "id": "en-a2-0347",
@@ -8586,7 +8630,7 @@
   "extra": {
    "ipa": "dɪˈzɜrt"
   },
-  "notes": "Dessert (postre, dos s) no es desert (desierto): suenan casi igual."
+  "notes": "Dessert (postre, dos s) se acentúa al final: «disért». Desert (desierto, una s) se acentúa al principio: «désert»."
  },
  {
   "id": "en-a2-0349",
@@ -8693,7 +8737,7 @@
   "examples": [
    {
     "text": "The music is too loud.",
-    "translation": "La música está muy fuerte."
+    "translation": "La música está demasiado fuerte."
    }
   ],
   "tags": [],
@@ -8750,7 +8794,7 @@
   "examples": [
    {
     "text": "Everyone began to cheer.",
-    "translation": "Todos empezaron a vitorear."
+    "translation": "Todos empezaron a gritar de alegría."
    }
   ],
   "tags": [],
@@ -8801,7 +8845,7 @@
   "id": "en-a2-0360",
   "term": "hug",
   "meaning": {
-   "es": "abrazar, abrazo"
+   "es": "abrazar; abrazo"
   },
   "pos": "verbo",
   "examples": [
@@ -8826,7 +8870,7 @@
   "examples": [
    {
     "text": "The kitchen is a mess.",
-    "translation": "La cocina es un desorden."
+    "translation": "La cocina está hecha un desorden."
    }
   ],
   "tags": [],
@@ -8883,7 +8927,7 @@
   "examples": [
    {
     "text": "I want to thank my friends.",
-    "translation": "Quiero agradecer a mis amigos."
+    "translation": "Quiero agradecerles a mis amigos."
    }
   ],
   "tags": [],
@@ -8970,7 +9014,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈtaɪdi"
-  }
+  },
+  "notes": "En EE. UU. también se dice neat."
  },
  {
   "id": "en-a2-0369",
@@ -9020,8 +9065,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The plot is very easy.",
-    "translation": "La trama es muy fácil."
+    "text": "The plot is easy to follow.",
+    "translation": "La trama es fácil de seguir."
    }
   ],
   "tags": [],
@@ -9135,14 +9180,16 @@
   "examples": [
    {
     "text": "The game was very exciting.",
-    "translation": "El juego fue muy emocionante."
+    "translation": "El partido fue muy emocionante."
    }
   ],
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "ɪkˈsaɪtɪŋ"
-  }
+  },
+  "notes": "Cuidado: exciting no es «excitante». Es «emocionante». Excited es «emocionado»."
  },
  {
   "id": "en-a2-0378",
@@ -9513,7 +9560,7 @@
   "id": "en-a2-0397",
   "term": "trap",
   "meaning": {
-   "es": "atrapar, trampa"
+   "es": "atrapar; trampa"
   },
   "pos": "verbo",
   "examples": [
@@ -9532,7 +9579,7 @@
   "id": "en-a2-0398",
   "term": "waste",
   "meaning": {
-   "es": "desperdicio, perder (tiempo)"
+   "es": "desperdicio, pérdida (de tiempo); desperdiciar"
   },
   "pos": "sustantivo",
   "examples": [
@@ -9570,7 +9617,7 @@
   "id": "en-a2-0400",
   "term": "brilliant",
   "meaning": {
-   "es": "genial, brillante"
+   "es": "brillante, muy inteligente"
   },
   "pos": "adjetivo",
   "examples": [
@@ -9583,7 +9630,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ˈbrɪljənt"
-  }
+  },
+  "notes": "En EE. UU. se dice de alguien o algo muy inteligente; «¡genial!» es great o awesome."
  },
  {
   "id": "en-a2-0401",
@@ -9779,7 +9827,7 @@
   "id": "en-a2-0590",
   "term": "rare",
   "meaning": {
-   "es": "poco común, raro"
+   "es": "poco común, escaso"
   },
   "pos": "adjetivo",
   "examples": [
@@ -9791,8 +9839,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "rɛr"
-  }
+  },
+  "notes": "Cuidado: rare no es «raro» (extraño). Raro se dice weird o strange. También es «poco cocida» (la carne)."
  },
  {
   "id": "en-a2-0404",
@@ -9953,7 +10003,7 @@
   "id": "en-a2-0412",
   "term": "monkey",
   "meaning": {
-   "es": "mono"
+   "es": "mico, mono"
   },
   "pos": "sustantivo",
   "examples": [
@@ -10189,8 +10239,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Put the seed in a small bowl.",
-    "translation": "Pon la semilla en un plato hondo pequeño."
+    "text": "Put the seed in the ground.",
+    "translation": "Pon la semilla en la tierra."
    }
   ],
   "tags": [],
@@ -10208,8 +10258,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "We play soccer in the field.",
-    "translation": "Jugamos fútbol en el campo."
+    "text": "We play soccer on the field.",
+    "translation": "Jugamos fútbol en la cancha."
    }
   ],
   "tags": [],
@@ -10260,7 +10310,7 @@
   "id": "en-a2-0428",
   "term": "earthquake",
   "meaning": {
-   "es": "terremoto"
+   "es": "terremoto, temblor"
   },
   "pos": "sustantivo",
   "examples": [
@@ -10343,8 +10393,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "The wave is big today.",
-    "translation": "La ola está grande hoy."
+    "text": "The waves are big today.",
+    "translation": "Las olas están grandes hoy."
    }
   ],
   "tags": [],
@@ -10454,7 +10504,7 @@
   "id": "en-a2-0438",
   "term": "heat",
   "meaning": {
-   "es": "calentar, calor"
+   "es": "calentar; calor"
   },
   "pos": "verbo",
   "examples": [
@@ -10580,8 +10630,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "pæn"
-  }
+  },
+  "notes": "Cuidado: pan no es «pan». El pan es bread. Pan es una sartén."
  },
  {
   "id": "en-a2-0445",
@@ -10625,7 +10677,7 @@
   "id": "en-a2-0447",
   "term": "recipe",
   "meaning": {
-   "es": "receta"
+   "es": "receta (de cocina)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -10637,8 +10689,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "falseFriend": true,
    "ipa": "ˈrɛsəpi"
-  }
+  },
+  "notes": "Cuidado: recipe no es «recibo». El recibo es receipt; la receta médica es prescription. Suena «résipi», tres sílabas."
  },
  {
   "id": "en-a2-0448",
@@ -10880,7 +10934,7 @@
   "id": "en-a2-0460",
   "term": "pepper",
   "meaning": {
-   "es": "pimienta, pimiento"
+   "es": "pimienta; pimentón"
   },
   "pos": "sustantivo",
   "examples": [
@@ -11045,6 +11099,7 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "uk": "litre",
    "ipa": "ˈlitər"
   }
  },
@@ -11455,7 +11510,7 @@
   "meaning": {
    "es": "número equivocado"
   },
-  "pos": "expresión",
+  "pos": "sustantivo",
   "examples": [
    {
     "text": "Sorry, wrong number.",
@@ -11478,7 +11533,7 @@
   "examples": [
    {
     "text": "My phone is bad, and the call is breaking up.",
-    "translation": "Mi celular es malo y la llamada se corta."
+    "translation": "Mi celular es malo y la llamada se está cortando."
    }
   ],
   "tags": [],
@@ -11487,7 +11542,8 @@
    "past": "broke up",
    "pp": "broken up",
    "ipa": "breɪk ʌp"
-  }
+  },
+  "notes": "You're breaking up: «se te corta la voz». Break up también es terminar una relación: They broke up."
  },
  {
   "id": "en-a2-0492",
@@ -11505,8 +11561,10 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "pattern": "+ -ing",
    "ipa": "wʊd ju maɪnd"
-  }
+  },
+  "notes": "Would you mind opening the window? Para decir que sí se puede: Not at all."
  },
  {
   "id": "en-a2-0493",
@@ -11525,7 +11583,8 @@
   "level": "A2",
   "extra": {
    "ipa": "ʃæl aɪ"
-  }
+  },
+  "notes": "Shall I…? suena formal; en EE. UU. es más común Should I…? o Do you want me to…?"
  },
  {
   "id": "en-a2-0494",
@@ -11562,9 +11621,9 @@
   "tags": [],
   "level": "A2",
   "extra": {
+   "uk": "favour",
    "ipa": "ˈfeɪvər"
-  },
-  "notes": "En EE. UU. se escribe favor (en el Reino Unido, favour)."
+  }
  },
  {
   "id": "en-a2-0496",
@@ -11743,7 +11802,7 @@
   "meaning": {
    "es": "letra mayúscula"
   },
-  "pos": "expresión",
+  "pos": "sustantivo",
   "examples": [
    {
     "text": "Start the name with a capital letter.",
@@ -11760,13 +11819,13 @@
   "id": "en-a2-0506",
   "term": "hi there",
   "meaning": {
-   "es": "hola a todos"
+   "es": "hola (saludo informal)"
   },
   "pos": "expresión",
   "examples": [
    {
     "text": "Hi there!",
-    "translation": "¡Hola a todos!"
+    "translation": "¡Hola! ¿Qué tal?"
    }
   ],
   "tags": [],
@@ -11823,7 +11882,7 @@
   "examples": [
    {
     "text": "I am on my way.",
-    "translation": "Estoy en camino."
+    "translation": "Voy en camino."
    }
   ],
   "tags": [],
@@ -11836,7 +11895,7 @@
   "id": "en-a2-0510",
   "term": "running late",
   "meaning": {
-   "es": "llegando tarde"
+   "es": "ir tarde, estar retrasado"
   },
   "pos": "expresión",
   "examples": [
@@ -11855,7 +11914,7 @@
   "id": "en-a2-0511",
   "term": "just now",
   "meaning": {
-   "es": "ahora mismo, hace un momento"
+   "es": "hace un momento; ahora mismo"
   },
   "pos": "expresión",
   "examples": [
@@ -11931,7 +11990,7 @@
   "id": "en-a2-0592",
   "term": "still",
   "meaning": {
-   "es": "todavía, aún"
+   "es": "todavía, aún (sigue pasando)"
   },
   "pos": "adverbio",
   "examples": [
@@ -11944,7 +12003,8 @@
   "level": "A2",
   "extra": {
    "ipa": "stɪl"
-  }
+  },
+  "notes": "Still va antes del verbo y en afirmativas: I still live here. «Todavía no» es not… yet."
  },
  {
   "id": "en-a2-0593",
@@ -12013,7 +12073,7 @@
   "examples": [
    {
     "text": "I do not like coffee. I drink tea instead.",
-    "translation": "No me gusta el café. Tomo té en lugar de eso."
+    "translation": "No me gusta el café. Mejor tomo té."
    }
   ],
   "tags": [],
@@ -12050,8 +12110,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "Just simply call me at six.",
-    "translation": "Solo llámame a las seis, sin más."
+    "text": "Simply call me at six.",
+    "translation": "Simplemente llámame a las seis."
    }
   ],
   "tags": [],

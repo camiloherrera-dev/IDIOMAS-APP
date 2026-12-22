@@ -176,7 +176,7 @@
     },
     {
      "text": "The factory buys [raw] [materials] from Africa.",
-     "tr": "La fábrica importa materias primas de África."
+     "tr": "La fábrica compra materias primas de África."
     },
     {
      "text": "[Mining] is a hard job, and it can hurt nature.",
@@ -480,7 +480,7 @@
     },
     {
      "text": "The city wants [emission-free] buses.",
-     "tr": "La ciudad quiere autobuses sin emisiones."
+     "tr": "La ciudad quiere buses sin emisiones."
     },
     {
      "text": "The [utility] sent me a bill for water and electricity.",
@@ -598,7 +598,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Small shops can [thrive] in a busy neighborhood.",
+     "text": "Small stores can [thrive] in a busy neighborhood.",
      "tr": "Los negocios pequeños pueden prosperar en un barrio concurrido."
     },
     {
@@ -897,7 +897,7 @@
     },
     {
      "text": "[Rampant] inflation made life hard for families.",
-     "tr": "La inflación descontrolada le hizo la vida difícil a las familias."
+     "tr": "La inflación descontrolada les hizo la vida difícil a las familias."
     },
     {
      "text": "Plastic is a [pervasive] problem in the ocean.",
@@ -1341,7 +1341,7 @@
       },
       {
        "s": "F",
-       "text": "Arguably, yes, but it is not a viable alternative in the long term. We must tackle the real problem: a heavy reliance on one source."
+       "text": "Arguably, yes, but it's not a viable alternative in the long term. We must tackle the real problem: a heavy reliance on one source."
       },
       {
        "s": "M",
@@ -1351,9 +1351,9 @@
      "question": "What does the woman say about the coal?",
      "options": [
       "It can help for a few days, but it is not a long-term solution",
-      "It is the best way to meet demand for years",
-      "It is too expensive to buy at all",
-      "It has already run out"
+      "It is the best way to meet demand for many years",
+      "It is too expensive, so they can't buy it at all",
+      "It has already run out, so they need a new source"
      ],
      "answer": 0,
      "tr": "Dos técnicos hablan de la presión sobre la red eléctrica."
@@ -1369,9 +1369,9 @@
      "question": "What does the speaker say about groundwater?",
      "options": [
       "It can take a very long time to come back once it is depleted",
-      "It comes back in a few weeks",
-      "It is the cheapest kind of water",
-      "It is not used by cities"
+      "It comes back in a few weeks, after the rain",
+      "It is the cheapest kind of water for cities",
+      "It is not used by cities, only by farmers"
      ],
      "answer": 0,
      "tr": "Un experto habla del agua subterránea."
@@ -1381,11 +1381,11 @@
      "turns": [
       {
        "s": "F",
-       "text": "Prices of electricity soared last month. Why?"
+       "text": "Electricity prices soared last month. Why?"
       },
       {
        "s": "M",
-       "text": "The onset of winter and rampant demand. Also, wages stagnate, so families feel the rise more."
+       "text": "The onset of winter and surging demand. Also, wages have stagnated, so families feel the rise more."
       },
       {
        "s": "F",
@@ -1415,7 +1415,7 @@
       },
       {
        "s": "F",
-       "text": "It is a big undertaking, but we can harness more water if we do."
+       "text": "It's a big undertaking, but we can store more water if we do."
       },
       {
        "s": "M",
@@ -1441,40 +1441,40 @@
   {
    "id": "en-c1-r-lectura-de-donde-viene-la-luz",
    "unit": "en-c1-energia",
-   "title": "Lectura: Lectura: ¿De dónde viene la luz?",
+   "title": "Lectura: ¿De dónde viene la luz?",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: ¿De dónde viene la luz?",
-     "text": "Every year, the world uses more electricity, and the demand is surging. For a long time, most of it came from coal. Today, many countries want to phase out coal and switch to wind and solar energy. This is not easy. A solar panel makes no electricity at night, and the wind is erratic, so the power grid needs battery storage to meet demand. Governments pay a subsidy to help families buy an electric vehicle or retrofit an old house, and some shops now offer a viable alternative to fuel. Experts agree that there is no single answer. A country with a heavy reliance on one source is fragile, because a blackout or a sudden rise in prices can hurt the whole economy. The best plan is probably a mix of sources, with a gradual change and sustained effort over many years.",
-     "tr": "Cada año el mundo usa más electricidad y la demanda aumenta de golpe. Durante mucho tiempo, la mayor parte venía del carbón. Hoy muchos países quieren eliminar gradualmente el carbón y cambiarse a la energía eólica y solar. No es fácil. Un panel solar no produce electricidad de noche y el viento es irregular, así que la red eléctrica necesita almacenamiento en baterías para satisfacer la demanda. Los gobiernos pagan un subsidio para ayudar a las familias a comprar un vehículo eléctrico o a modernizar una casa vieja, y algunas empresas ofrecen ya una alternativa viable al combustible. Los expertos coinciden en que no hay una sola respuesta. Un país con una fuerte dependencia de una sola fuente es frágil, porque un apagón o una subida repentina de los precios puede dañar toda la economía. El mejor plan es probablemente una mezcla de fuentes, con un cambio gradual y un esfuerzo sostenido durante muchos años.",
+     "text": "Every year, the world uses more electricity, and the demand is surging. For a long time, most of it came from coal, which is cheap but dirty. Today, many countries want to phase out coal and switch to wind and solar energy, although this is not easy. A solar panel makes no electricity at night, and the wind is erratic, so the power grid needs battery storage in order to meet demand. Governments pay a subsidy to help families buy an electric vehicle or retrofit an old house, and some companies now offer a viable alternative to fuel. Experts agree that there is no single answer. A country with a heavy reliance on one source is fragile, because a blackout or a sudden rise in prices can hurt the whole economy. Some nations, having depended on oil from abroad for decades, have learned this lesson the hard way. Others are investing in nuclear power, which makes no carbon but raises questions about waste and safety. Whatever the choice, the change will be expensive, and someone has to pay for it. If the costs fall mainly on poor families, public support may disappear. The best plan is probably a mix of sources, with a gradual change and sustained effort over many years, so that no group is left behind.",
+     "tr": "Cada año el mundo usa más electricidad y la demanda se está disparando. Durante mucho tiempo, la mayor parte venía del carbón, que es barato pero sucio. Hoy muchos países quieren eliminar gradualmente el carbón y cambiarse a la energía eólica y solar, aunque no es fácil. Un panel solar no produce electricidad de noche y el viento es irregular, así que la red eléctrica necesita almacenamiento en baterías para satisfacer la demanda. Los gobiernos pagan un subsidio para ayudar a las familias a comprar un vehículo eléctrico o a modernizar una casa vieja, y algunas empresas ofrecen ya una alternativa viable al combustible. Los expertos coinciden en que no hay una sola respuesta. Un país con una fuerte dependencia de una sola fuente es frágil, porque un apagón o una subida repentina de los precios puede dañar toda la economía. Algunas naciones, que dependieron del petróleo del extranjero durante décadas, aprendieron esta lección por las malas. Otras están invirtiendo en energía nuclear, que no produce carbono pero plantea dudas sobre los desechos y la seguridad. Sea cual sea la elección, el cambio será costoso y alguien tiene que pagarlo. Si los costos recaen sobre todo en las familias pobres, el apoyo público puede desaparecer. El mejor plan es probablemente una mezcla de fuentes, con un cambio gradual y un esfuerzo sostenido durante muchos años, para que ningún grupo se quede atrás.",
      "question": "Why does the power grid need battery storage?",
      "options": [
       "Because solar and wind do not give power all the time",
-      "Because coal is too cheap",
+      "Because coal is now too cheap to be used",
       "Because families do not use electricity at night",
-      "Because batteries make electricity"
+      "Because batteries make electricity from the wind"
      ],
      "answer": 0,
      "part": [
       1,
       3
      ],
-     "seconds": 130
+     "seconds": 190
     },
     {
      "type": "reading",
      "title": "Lectura: ¿De dónde viene la luz?",
-     "text": "Every year, the world uses more electricity, and the demand is surging. For a long time, most of it came from coal. Today, many countries want to phase out coal and switch to wind and solar energy. This is not easy. A solar panel makes no electricity at night, and the wind is erratic, so the power grid needs battery storage to meet demand. Governments pay a subsidy to help families buy an electric vehicle or retrofit an old house, and some shops now offer a viable alternative to fuel. Experts agree that there is no single answer. A country with a heavy reliance on one source is fragile, because a blackout or a sudden rise in prices can hurt the whole economy. The best plan is probably a mix of sources, with a gradual change and sustained effort over many years.",
-     "tr": "Cada año el mundo usa más electricidad y la demanda aumenta de golpe. Durante mucho tiempo, la mayor parte venía del carbón. Hoy muchos países quieren eliminar gradualmente el carbón y cambiarse a la energía eólica y solar. No es fácil. Un panel solar no produce electricidad de noche y el viento es irregular, así que la red eléctrica necesita almacenamiento en baterías para satisfacer la demanda. Los gobiernos pagan un subsidio para ayudar a las familias a comprar un vehículo eléctrico o a modernizar una casa vieja, y algunas empresas ofrecen ya una alternativa viable al combustible. Los expertos coinciden en que no hay una sola respuesta. Un país con una fuerte dependencia de una sola fuente es frágil, porque un apagón o una subida repentina de los precios puede dañar toda la economía. El mejor plan es probablemente una mezcla de fuentes, con un cambio gradual y un esfuerzo sostenido durante muchos años.",
+     "text": "Every year, the world uses more electricity, and the demand is surging. For a long time, most of it came from coal, which is cheap but dirty. Today, many countries want to phase out coal and switch to wind and solar energy, although this is not easy. A solar panel makes no electricity at night, and the wind is erratic, so the power grid needs battery storage in order to meet demand. Governments pay a subsidy to help families buy an electric vehicle or retrofit an old house, and some companies now offer a viable alternative to fuel. Experts agree that there is no single answer. A country with a heavy reliance on one source is fragile, because a blackout or a sudden rise in prices can hurt the whole economy. Some nations, having depended on oil from abroad for decades, have learned this lesson the hard way. Others are investing in nuclear power, which makes no carbon but raises questions about waste and safety. Whatever the choice, the change will be expensive, and someone has to pay for it. If the costs fall mainly on poor families, public support may disappear. The best plan is probably a mix of sources, with a gradual change and sustained effort over many years, so that no group is left behind.",
+     "tr": "Cada año el mundo usa más electricidad y la demanda se está disparando. Durante mucho tiempo, la mayor parte venía del carbón, que es barato pero sucio. Hoy muchos países quieren eliminar gradualmente el carbón y cambiarse a la energía eólica y solar, aunque no es fácil. Un panel solar no produce electricidad de noche y el viento es irregular, así que la red eléctrica necesita almacenamiento en baterías para satisfacer la demanda. Los gobiernos pagan un subsidio para ayudar a las familias a comprar un vehículo eléctrico o a modernizar una casa vieja, y algunas empresas ofrecen ya una alternativa viable al combustible. Los expertos coinciden en que no hay una sola respuesta. Un país con una fuerte dependencia de una sola fuente es frágil, porque un apagón o una subida repentina de los precios puede dañar toda la economía. Algunas naciones, que dependieron del petróleo del extranjero durante décadas, aprendieron esta lección por las malas. Otras están invirtiendo en energía nuclear, que no produce carbono pero plantea dudas sobre los desechos y la seguridad. Sea cual sea la elección, el cambio será costoso y alguien tiene que pagarlo. Si los costos recaen sobre todo en las familias pobres, el apoyo público puede desaparecer. El mejor plan es probablemente una mezcla de fuentes, con un cambio gradual y un esfuerzo sostenido durante muchos años, para que ningún grupo se quede atrás.",
      "question": "What does the writer say about a country that relies on one source?",
      "options": [
-      "It is fragile",
-      "It is rich",
-      "It is carbon neutral",
-      "It is a leader"
+      "It is fragile, because one problem can hurt the economy",
+      "It is rich, because it controls its own prices",
+      "It is carbon neutral, so it is very safe",
+      "It is a leader in the use of solar power"
      ],
      "answer": 0,
      "part": [
@@ -1486,14 +1486,14 @@
     {
      "type": "reading",
      "title": "Lectura: ¿De dónde viene la luz?",
-     "text": "Every year, the world uses more electricity, and the demand is surging. For a long time, most of it came from coal. Today, many countries want to phase out coal and switch to wind and solar energy. This is not easy. A solar panel makes no electricity at night, and the wind is erratic, so the power grid needs battery storage to meet demand. Governments pay a subsidy to help families buy an electric vehicle or retrofit an old house, and some shops now offer a viable alternative to fuel. Experts agree that there is no single answer. A country with a heavy reliance on one source is fragile, because a blackout or a sudden rise in prices can hurt the whole economy. The best plan is probably a mix of sources, with a gradual change and sustained effort over many years.",
-     "tr": "Cada año el mundo usa más electricidad y la demanda aumenta de golpe. Durante mucho tiempo, la mayor parte venía del carbón. Hoy muchos países quieren eliminar gradualmente el carbón y cambiarse a la energía eólica y solar. No es fácil. Un panel solar no produce electricidad de noche y el viento es irregular, así que la red eléctrica necesita almacenamiento en baterías para satisfacer la demanda. Los gobiernos pagan un subsidio para ayudar a las familias a comprar un vehículo eléctrico o a modernizar una casa vieja, y algunas empresas ofrecen ya una alternativa viable al combustible. Los expertos coinciden en que no hay una sola respuesta. Un país con una fuerte dependencia de una sola fuente es frágil, porque un apagón o una subida repentina de los precios puede dañar toda la economía. El mejor plan es probablemente una mezcla de fuentes, con un cambio gradual y un esfuerzo sostenido durante muchos años.",
-     "question": "What is probably the best plan?",
+     "text": "Every year, the world uses more electricity, and the demand is surging. For a long time, most of it came from coal, which is cheap but dirty. Today, many countries want to phase out coal and switch to wind and solar energy, although this is not easy. A solar panel makes no electricity at night, and the wind is erratic, so the power grid needs battery storage in order to meet demand. Governments pay a subsidy to help families buy an electric vehicle or retrofit an old house, and some companies now offer a viable alternative to fuel. Experts agree that there is no single answer. A country with a heavy reliance on one source is fragile, because a blackout or a sudden rise in prices can hurt the whole economy. Some nations, having depended on oil from abroad for decades, have learned this lesson the hard way. Others are investing in nuclear power, which makes no carbon but raises questions about waste and safety. Whatever the choice, the change will be expensive, and someone has to pay for it. If the costs fall mainly on poor families, public support may disappear. The best plan is probably a mix of sources, with a gradual change and sustained effort over many years, so that no group is left behind.",
+     "tr": "Cada año el mundo usa más electricidad y la demanda se está disparando. Durante mucho tiempo, la mayor parte venía del carbón, que es barato pero sucio. Hoy muchos países quieren eliminar gradualmente el carbón y cambiarse a la energía eólica y solar, aunque no es fácil. Un panel solar no produce electricidad de noche y el viento es irregular, así que la red eléctrica necesita almacenamiento en baterías para satisfacer la demanda. Los gobiernos pagan un subsidio para ayudar a las familias a comprar un vehículo eléctrico o a modernizar una casa vieja, y algunas empresas ofrecen ya una alternativa viable al combustible. Los expertos coinciden en que no hay una sola respuesta. Un país con una fuerte dependencia de una sola fuente es frágil, porque un apagón o una subida repentina de los precios puede dañar toda la economía. Algunas naciones, que dependieron del petróleo del extranjero durante décadas, aprendieron esta lección por las malas. Otras están invirtiendo en energía nuclear, que no produce carbono pero plantea dudas sobre los desechos y la seguridad. Sea cual sea la elección, el cambio será costoso y alguien tiene que pagarlo. Si los costos recaen sobre todo en las familias pobres, el apoyo público puede desaparecer. El mejor plan es probablemente una mezcla de fuentes, con un cambio gradual y un esfuerzo sostenido durante muchos años, para que ningún grupo se quede atrás.",
+     "question": "What will happen if the costs fall mainly on poor families?",
      "options": [
-      "A mix of sources and a gradual change",
-      "Only solar panels",
-      "Only nuclear power",
-      "To stop using electricity"
+      "Public support for the change may disappear",
+      "The change will become much cheaper",
+      "Governments will build more power plants",
+      "Rich families will pay a subsidy to them"
      ],
      "answer": 0,
      "part": [
@@ -1524,9 +1524,9 @@
        "blackouts"
       ]
      ],
-     "minWords": 50,
-     "model": "A country needs many sources of energy because one source can fail. If a blackout happens, or if the price of one source rises, a heavy reliance on it can hurt families and shops. A mix of wind, solar and other sources can meet demand more safely, and the change can be gradual and sustained over many years.",
-     "modelTr": "Escribe sobre por qué un país necesita varias fuentes de energía."
+     "minWords": 100,
+     "model": "A country needs many sources of energy because one source can fail. If a blackout happens, or if the price of one source rises, a heavy reliance on it can hurt families and companies. A mix of wind, solar and other sources can meet demand more safely, and the change can be gradual and sustained over many years. In my opinion, governments should also help poor families, because they are the first to suffer when prices rise. Nobody knows exactly what will happen in the future, so a country that has several sources is better prepared. In the end, a safe supply of power is good for the economy and for everyone who lives in the country.",
+     "modelTr": "Un país necesita muchas fuentes de energía porque una sola fuente puede fallar. Si ocurre un apagón, o si sube el precio de una fuente, depender mucho de ella puede perjudicar a las familias y a las empresas. Una mezcla de energía eólica, solar y otras fuentes puede satisfacer la demanda con más seguridad, y el cambio puede ser gradual y sostenido durante muchos años. En mi opinión, los gobiernos también deberían ayudar a las familias pobres, porque son las primeras en sufrir cuando suben los precios. Nadie sabe exactamente qué pasará en el futuro, así que un país que tiene varias fuentes está mejor preparado. Al final, un suministro seguro de energía es bueno para la economía y para todos los que viven en el país."
     }
    ]
   },

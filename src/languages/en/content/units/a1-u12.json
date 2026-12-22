@@ -115,7 +115,7 @@
     },
     {
      "text": "The [platform] is near the stairs.",
-     "tr": "El andén queda cerca de las escaleras."
+     "tr": "La plataforma queda cerca de las escaleras."
     },
     {
      "text": "My [flight] is at ten o'clock.",
@@ -367,16 +367,16 @@
      "tr": "El ascensor está junto a las escaleras."
     },
     {
-     "text": "We have a [tour] of the city.",
-     "tr": "Tenemos un recorrido por la ciudad."
+     "text": "We take a [tour] of the city.",
+     "tr": "Hacemos un recorrido por la ciudad."
     },
     {
      "text": "The [guide] is friendly, and the [view] is beautiful.",
      "tr": "El guía es amable y la vista es hermosa."
     },
     {
-     "text": "In my [view], it is wrong.",
-     "tr": "En mi opinión, está mal."
+     "text": "What's your [view] on this?",
+     "tr": "¿Cuál es tu opinión sobre esto?"
     }
    ],
    "choices": [
@@ -487,9 +487,14 @@
     {
      "text": "How [many] suitcases do you have?",
      "tr": "¿Cuántas maletas tienes?"
+    },
+    {
+     "text": "How [old] is your brother?",
+     "tr": "¿Cuántos años tiene tu hermano?"
     }
    ],
    "choices": [
+    "old",
     "long",
     "far",
     "often",
@@ -546,11 +551,11 @@
       },
       {
        "s": "M",
-       "text": "And a return ticket?"
+       "text": "And two tickets?"
       },
       {
        "s": "F",
-       "text": "Fifteen dollars."
+       "text": "Twenty dollars."
       }
      ],
      "question": "¿Cuánto cuesta el tiquete de ida?",
@@ -579,7 +584,7 @@
       },
       {
        "s": "M",
-       "text": "No, it is not full."
+       "text": "No, it's not full."
       }
      ],
      "question": "¿Qué dice el hombre del bus?",
@@ -613,7 +618,7 @@
   {
    "id": "en-a1-r-lectura-un-viaje-a-medellin",
    "unit": "en-a1-viajes",
-   "title": "Lectura: Lectura: un viaje a Medellín",
+   "title": "Lectura: un viaje a Medellín",
    "level": "A1",
    "kind": "reading",
    "exercises": [
@@ -659,8 +664,8 @@
      "question": "¿Cómo es la habitación?",
      "options": [
       "Grande, con una vista hermosa",
-      "Pequeña",
-      "Oscura"
+      "Pequeña, con una vista hermosa",
+      "Grande, pero sin vista"
      ],
      "answer": 0,
      "part": [

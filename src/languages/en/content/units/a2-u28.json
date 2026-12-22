@@ -97,9 +97,6 @@
     "pleasure",
     "Anything",
     "else",
-    "am",
-    "in",
-    "of",
     "area",
     "code",
     "digits",
@@ -134,7 +131,7 @@
     "pretty",
     "instead",
     "Anyway",
-    "simply"
+    "Simply"
    ]
   },
   {
@@ -218,7 +215,7 @@
     },
     {
      "text": "My phone is bad, and the call is [breaking] [up].",
-     "tr": "Mi celular es malo y la llamada se corta."
+     "tr": "Mi celular es malo y la llamada se está cortando."
     },
     {
      "text": "Can you [call] [back] in ten minutes?",
@@ -262,9 +259,6 @@
     "pleasure",
     "Anything",
     "else",
-    "am",
-    "in",
-    "of",
     "area",
     "code",
     "digits",
@@ -299,7 +293,7 @@
     "pretty",
     "instead",
     "Anyway",
-    "simply"
+    "Simply"
    ]
   },
   {
@@ -389,10 +383,6 @@
     {
      "text": "[Anything] [else]?",
      "tr": "¿Algo más?"
-    },
-    {
-     "text": "I [am] [in] [favor] [of] the new plan.",
-     "tr": "Estoy a favor del nuevo plan."
     }
    ],
    "choices": [
@@ -432,9 +422,6 @@
     "pleasure",
     "Anything",
     "else",
-    "am",
-    "in",
-    "of",
     "area",
     "code",
     "digits",
@@ -469,7 +456,7 @@
     "pretty",
     "instead",
     "Anyway",
-    "simply"
+    "Simply"
    ]
   },
   {
@@ -490,7 +477,7 @@
      "tr": "¿Quiere que le ayude con el bolso?"
     },
     {
-     "text": "[Can] you lend a hand?",
+     "text": "Can you [lend] a hand?",
      "tr": "¿Me echas una mano?"
     },
     {
@@ -502,15 +489,17 @@
      "tr": "¿Llamo un taxi?"
     },
     {
-     "text": "[Can] I help you?",
+     "text": "Can I [help] you?",
      "tr": "¿Le puedo ayudar?"
     }
    ],
    "choices": [
     "Would",
     "Shall",
-    "Can",
-    "mind"
+    "mind",
+    "Are",
+    "Is",
+    "Does"
    ]
   },
   {
@@ -596,9 +585,6 @@
     "pleasure",
     "Anything",
     "else",
-    "am",
-    "in",
-    "of",
     "area",
     "code",
     "digits",
@@ -633,7 +619,7 @@
     "pretty",
     "instead",
     "Anyway",
-    "simply"
+    "Simply"
    ]
   },
   {
@@ -656,7 +642,7 @@
    "sentences": [
     {
      "text": "[Hi] [there]!",
-     "tr": "¡Hola a todos!"
+     "tr": "¡Hola! ¿Qué tal?"
     },
     {
      "text": "[Thanks] [a] [lot]!",
@@ -668,7 +654,7 @@
     },
     {
      "text": "I am [on] [my] [way].",
-     "tr": "Estoy en camino."
+     "tr": "Voy en camino."
     },
     {
      "text": "Sorry, I am [running] [late].",
@@ -724,9 +710,6 @@
     "pleasure",
     "Anything",
     "else",
-    "am",
-    "in",
-    "of",
     "area",
     "code",
     "digits",
@@ -761,7 +744,7 @@
     "pretty",
     "instead",
     "Anyway",
-    "simply"
+    "Simply"
    ]
   },
   {
@@ -804,15 +787,15 @@
     },
     {
      "text": "I do not like coffee. I drink tea [instead].",
-     "tr": "No me gusta el café. Tomo té en lugar de eso."
+     "tr": "No me gusta el café. Mejor tomo té."
     },
     {
      "text": "[Anyway], thanks for your help.",
      "tr": "De todas formas, gracias por tu ayuda."
     },
     {
-     "text": "Just [simply] call me at six.",
-     "tr": "Solo llámame a las seis, sin más."
+     "text": "[Simply] call me at six.",
+     "tr": "Simplemente llámame a las seis."
     }
    ],
    "choices": [
@@ -852,9 +835,6 @@
     "pleasure",
     "Anything",
     "else",
-    "am",
-    "in",
-    "of",
     "area",
     "code",
     "digits",
@@ -889,7 +869,7 @@
     "pretty",
     "instead",
     "Anyway",
-    "simply"
+    "Simply"
    ]
   },
   {
@@ -922,8 +902,8 @@
      "question": "What does Ana want?",
      "options": [
       "Carlos to call back",
-      "A new phone number",
-      "A wrong number"
+      "Carlos to buy a new phone",
+      "Carlos to write her an email"
      ],
      "answer": 0,
      "tr": "Una llamada telefónica."
@@ -948,7 +928,7 @@
        "text": "Sure."
       }
      ],
-     "question": "What does the woman ask?",
+     "question": "What does the woman ask the man to do?",
      "options": [
       "To repeat the number slowly",
       "To write the email",
@@ -991,7 +971,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Hello, this is Ana's voicemail. Please leave a message, and I will call back."
+       "text": "Hello, this is Ana's voicemail. Please leave a message, and I will call you back."
       }
      ],
      "question": "What should you do?",
@@ -1008,15 +988,15 @@
   {
    "id": "en-a2-r-lectura-un-correo-para-laura",
    "unit": "en-a2-comunicar",
-   "title": "Lectura: Lectura: un correo para Laura",
+   "title": "Lectura: un correo para Laura",
    "level": "A2",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: un correo para Laura",
-     "text": "Dear Laura, thanks for your message. I am writing to ask for a favor. Would you mind sending me the report? I can't open the attachment. By the way, I called you just now, but it was a wrong number! Please reply as soon as you can. I have a meeting at ten, so I am running late. I am on my way to the office now. See you soon! Best wishes, Carlos",
-     "tr": "Querida Laura, gracias por tu mensaje. Te escribo para pedirte un favor. ¿Te importaría enviarme el informe? No puedo abrir el archivo adjunto. Por cierto, te llamé hace un momento, ¡pero era un número equivocado! Por favor, responde en cuanto puedas. Tengo una reunión a las diez, así que voy llegando tarde. Ahora voy en camino a la oficina. ¡Nos vemos pronto! Mis mejores deseos, Carlos",
+     "text": "Dear Laura, thanks for your message. I am writing to ask for a favor. Would you mind sending me the report? I can't open the attachment. By the way, I called you just now, but it was a wrong number! Please reply as soon as you can. I have a meeting at ten, and I am running late. I am on my way to the office now. See you soon! Best wishes, Carlos",
+     "tr": "Querida Laura, gracias por tu mensaje. Te escribo para pedirte un favor. ¿Te importaría enviarme el informe? No puedo abrir el archivo adjunto. Por cierto, te llamé hace un momento, ¡pero era un número equivocado! Por favor, responde en cuanto puedas. Tengo una reunión a las diez y voy tarde. Ahora voy en camino a la oficina. ¡Nos vemos pronto! Mis mejores deseos, Carlos",
      "question": "Why is Carlos writing?",
      "options": [
       "To ask for a favor",
@@ -1032,8 +1012,8 @@
     {
      "type": "reading",
      "title": "Lectura: un correo para Laura",
-     "text": "Dear Laura, thanks for your message. I am writing to ask for a favor. Would you mind sending me the report? I can't open the attachment. By the way, I called you just now, but it was a wrong number! Please reply as soon as you can. I have a meeting at ten, so I am running late. I am on my way to the office now. See you soon! Best wishes, Carlos",
-     "tr": "Querida Laura, gracias por tu mensaje. Te escribo para pedirte un favor. ¿Te importaría enviarme el informe? No puedo abrir el archivo adjunto. Por cierto, te llamé hace un momento, ¡pero era un número equivocado! Por favor, responde en cuanto puedas. Tengo una reunión a las diez, así que voy llegando tarde. Ahora voy en camino a la oficina. ¡Nos vemos pronto! Mis mejores deseos, Carlos",
+     "text": "Dear Laura, thanks for your message. I am writing to ask for a favor. Would you mind sending me the report? I can't open the attachment. By the way, I called you just now, but it was a wrong number! Please reply as soon as you can. I have a meeting at ten, and I am running late. I am on my way to the office now. See you soon! Best wishes, Carlos",
+     "tr": "Querida Laura, gracias por tu mensaje. Te escribo para pedirte un favor. ¿Te importaría enviarme el informe? No puedo abrir el archivo adjunto. Por cierto, te llamé hace un momento, ¡pero era un número equivocado! Por favor, responde en cuanto puedas. Tengo una reunión a las diez y voy tarde. Ahora voy en camino a la oficina. ¡Nos vemos pronto! Mis mejores deseos, Carlos",
      "question": "What problem does he have?",
      "options": [
       "He can't open the attachment",
@@ -1049,8 +1029,8 @@
     {
      "type": "reading",
      "title": "Lectura: un correo para Laura",
-     "text": "Dear Laura, thanks for your message. I am writing to ask for a favor. Would you mind sending me the report? I can't open the attachment. By the way, I called you just now, but it was a wrong number! Please reply as soon as you can. I have a meeting at ten, so I am running late. I am on my way to the office now. See you soon! Best wishes, Carlos",
-     "tr": "Querida Laura, gracias por tu mensaje. Te escribo para pedirte un favor. ¿Te importaría enviarme el informe? No puedo abrir el archivo adjunto. Por cierto, te llamé hace un momento, ¡pero era un número equivocado! Por favor, responde en cuanto puedas. Tengo una reunión a las diez, así que voy llegando tarde. Ahora voy en camino a la oficina. ¡Nos vemos pronto! Mis mejores deseos, Carlos",
+     "text": "Dear Laura, thanks for your message. I am writing to ask for a favor. Would you mind sending me the report? I can't open the attachment. By the way, I called you just now, but it was a wrong number! Please reply as soon as you can. I have a meeting at ten, and I am running late. I am on my way to the office now. See you soon! Best wishes, Carlos",
+     "tr": "Querida Laura, gracias por tu mensaje. Te escribo para pedirte un favor. ¿Te importaría enviarme el informe? No puedo abrir el archivo adjunto. Por cierto, te llamé hace un momento, ¡pero era un número equivocado! Por favor, responde en cuanto puedas. Tengo una reunión a las diez y voy tarde. Ahora voy en camino a la oficina. ¡Nos vemos pronto! Mis mejores deseos, Carlos",
      "question": "Where is he going?",
      "options": [
       "To the office",
@@ -1092,7 +1072,7 @@
       ]
      ],
      "minWords": 35,
-     "model": "Dear Ana, thanks for your message. Could you do me a favor? I need the file for my meeting on Monday. Please reply as soon as you can and send it with an attachment. Best wishes, Carlos",
+     "model": "Dear Ana, thanks for your message. Could you do me a favor? I need the file for my meeting on Monday. Please reply as soon as you can and send it as an attachment. Best wishes, Carlos",
      "modelTr": "Querida Ana, gracias por tu mensaje. ¿Me podrías hacer un favor? Necesito el archivo para mi reunión del lunes. Por favor, responde en cuanto puedas y envíalo como archivo adjunto. Mis mejores deseos, Carlos"
     }
    ]

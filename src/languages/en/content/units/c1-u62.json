@@ -682,7 +682,7 @@
   {
    "id": "en-c1-historia-l6",
    "unit": "en-c1-historia",
-   "title": "Cómo se ve lo que se ve",
+   "title": "Claro, oscuro y visible",
    "level": "C1",
    "kind": "vocab",
    "vocab": [
@@ -1222,7 +1222,7 @@
    "skill": "narrativos-c1",
    "sentences": [
     {
-     "text": "By the time the army [arrived], the rebels had left.",
+     "text": "By the time the army arrived, the rebels [had] left.",
      "tr": "Cuando llegó el ejército, los rebeldes ya se habían ido."
     },
     {
@@ -1234,16 +1234,16 @@
      "tr": "La gente había estado luchando durante años antes de que la guerra terminara."
     },
     {
-     "text": "The king [had] left the throne before the battle began.",
-     "tr": "El rey había dejado el trono antes de que empezara la batalla."
+     "text": "The king [had] given up the throne before the battle began.",
+     "tr": "El rey había renunciado al trono antes de que empezara la batalla."
     },
     {
      "text": "The knight [was] sleeping when the siege began.",
      "tr": "El caballero estaba durmiendo cuando empezó el asedio."
     },
     {
-     "text": "After the rebels [left], the city became calm.",
-     "tr": "Después de que los rebeldes se fueron, la ciudad se calmó."
+     "text": "After the rebels had [left] the city, it became calm.",
+     "tr": "Después de que los rebeldes se fueron de la ciudad, esta se calmó."
     }
    ],
    "choices": [
@@ -1277,15 +1277,15 @@
       },
       {
        "s": "M",
-       "text": "It is a find of real historical significance, then."
+       "text": "It's a find of real historical significance, then."
       }
      ],
      "question": "What do the speakers say about the tomb?",
      "options": [
-      "It is very old and almost intact",
-      "It was found last week",
-      "It was built by rebels",
-      "It is a modern copy"
+      "It is very old, and its inscription is almost intact",
+      "It was found last week by some tourists",
+      "It was built by rebels in a battle",
+      "It is a modern copy of an old tomb"
      ],
      "answer": 0,
      "tr": "Dos personas hablan de una tumba antigua en un museo."
@@ -1313,7 +1313,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "The poet was an enigma. Few people knew his life."
+       "text": "The poet was an enigma. Few people knew much about his life."
       },
       {
        "s": "F",
@@ -1325,15 +1325,15 @@
       },
       {
        "s": "F",
-       "text": "It happens often with obscure writers."
+       "text": "That often happens with obscure writers."
       }
      ],
      "question": "What does the man say about the poet?",
      "options": [
-      "History finally showed that he was right to be respected",
-      "He was famous in his life",
-      "His work was forgotten",
-      "He was a king"
+      "His name was tarnished, but history proved him right",
+      "He was famous during his life, but not after it",
+      "His work was forgotten and nobody found it",
+      "He was a king who lost his crown"
      ],
      "answer": 0,
      "tr": "Dos personas hablan de un poeta poco conocido."
@@ -1343,7 +1343,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "The emperor wore a gold crown. It is in the next room."
+       "text": "The emperor wore a gold crown. It's in the next room."
       },
       {
        "s": "M",
@@ -1355,7 +1355,7 @@
       },
       {
        "s": "M",
-       "text": "I would like to see it. Is it intact?"
+       "text": "I'd like to see it. Is it intact?"
       }
      ],
      "question": "What does the man want to see?",
@@ -1373,40 +1373,40 @@
   {
    "id": "en-c1-r-lectura-lo-que-nos-dejo-el-pasado",
    "unit": "en-c1-historia",
-   "title": "Lectura: Lectura: Lo que nos dejó el pasado",
+   "title": "Lectura: Lo que nos dejó el pasado",
    "level": "C1",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
      "title": "Lectura: Lo que nos dejó el pasado",
-     "text": "How do we know about the past? Archaeologists excavate a site, and they find pottery, tombs, weapons and ruins. A fossil or an inscription can tell us how people lived two thousand years ago. But the remains rarely give a full picture, and the experts must be careful. A dynasty may seem great because its monuments stand, while the lives of the peasants and the slaves leave little behind. The history of a country is also written by those who win. A rebel who failed is often described as a villain, and later history may vindicate him. Some rulers are remembered for their wars, others for their art. A turning point in one life may be a small event in the story of an empire. For this reason, good experts compare many sources, and they avoid a vague or simple answer.",
-     "tr": "¿Cómo sabemos del pasado? Los arqueólogos excavan un sitio y encuentran cerámica, tumbas, armas y ruinas. Un fósil o una inscripción puede decirnos cómo vivía la gente hace dos mil años. Pero los restos rara vez dan una imagen completa y los expertos deben ser cuidadosos. Una dinastía puede parecer grande porque sus monumentos siguen en pie, mientras que las vidas de los campesinos y los esclavos dejan pocas huellas. La historia de un país también la escriben quienes ganan. Un rebelde que fracasó suele ser descrito como un villano, y la historia posterior puede reivindicarlo. Algunos gobernantes son recordados por sus guerras, otros por su arte. Un punto de inflexión en una vida puede ser un hecho pequeño en la historia de un imperio. Por eso, los buenos historiadores comparan muchas fuentes y evitan una respuesta vaga o simple.",
+     "text": "How do we know about the past? Archaeologists excavate a site, and they find pottery, tombs, weapons and ruins. A fossil or an inscription can tell us how people lived two thousand years ago. But the remains rarely give a full picture, and the experts must be careful. A dynasty may seem great because its monuments stand, while the lives of the peasants and the slaves leave little behind. The history of a country is also written by those who win. A rebel who failed is often described as a villain, and later history may vindicate him. Some rulers are remembered for their wars, others for their art. A turning point in one life may be a small event in the story of an empire. Documents can be misleading too. A king may order a record that says only good things about his reign and hides his mistakes, and a writer who lived a century later may repeat it without checking. Even a picture of an old object can tell a false story if we do not know where it was found. For this reason, good experts compare many sources, and they avoid a vague or simple answer. Only when the evidence from different sources points in the same direction can they say, with some confidence, what really happened.",
+     "tr": "¿Cómo sabemos del pasado? Los arqueólogos excavan un sitio y encuentran cerámica, tumbas, armas y ruinas. Un fósil o una inscripción puede decirnos cómo vivía la gente hace dos mil años. Pero los restos rara vez dan una imagen completa y los expertos deben ser cuidadosos. Una dinastía puede parecer grande porque sus monumentos siguen en pie, mientras que las vidas de los campesinos y los esclavos dejan pocas huellas. La historia de un país también la escriben quienes ganan. Un rebelde que fracasó suele ser descrito como un villano, y la historia posterior puede reivindicarlo. Algunos gobernantes son recordados por sus guerras, otros por su arte. Un punto de inflexión en una vida puede ser un hecho pequeño en la historia de un imperio. Los documentos también pueden engañar. Un rey puede ordenar un registro que solo diga cosas buenas de su reinado y esconda sus errores, y un escritor que vivió un siglo después puede repetirlo sin comprobarlo. Incluso una imagen de un objeto antiguo puede contar una historia falsa si no sabemos dónde se encontró. Por eso, los buenos expertos comparan muchas fuentes y evitan una respuesta vaga o simple. Solo cuando las pruebas de distintas fuentes apuntan en la misma dirección pueden decir, con cierta confianza, qué pasó realmente.",
      "question": "Why is the picture of the past often not complete?",
      "options": [
       "Because the remains rarely show everything",
-      "Because archaeologists do not work hard",
-      "Because all tombs are empty",
-      "Because there were no rulers"
+      "Because archaeologists do not work hard enough",
+      "Because all the tombs that they find are empty",
+      "Because in the past there were no rulers at all"
      ],
      "answer": 0,
      "part": [
       1,
       3
      ],
-     "seconds": 130
+     "seconds": 190
     },
     {
      "type": "reading",
      "title": "Lectura: Lo que nos dejó el pasado",
-     "text": "How do we know about the past? Archaeologists excavate a site, and they find pottery, tombs, weapons and ruins. A fossil or an inscription can tell us how people lived two thousand years ago. But the remains rarely give a full picture, and the experts must be careful. A dynasty may seem great because its monuments stand, while the lives of the peasants and the slaves leave little behind. The history of a country is also written by those who win. A rebel who failed is often described as a villain, and later history may vindicate him. Some rulers are remembered for their wars, others for their art. A turning point in one life may be a small event in the story of an empire. For this reason, good experts compare many sources, and they avoid a vague or simple answer.",
-     "tr": "¿Cómo sabemos del pasado? Los arqueólogos excavan un sitio y encuentran cerámica, tumbas, armas y ruinas. Un fósil o una inscripción puede decirnos cómo vivía la gente hace dos mil años. Pero los restos rara vez dan una imagen completa y los expertos deben ser cuidadosos. Una dinastía puede parecer grande porque sus monumentos siguen en pie, mientras que las vidas de los campesinos y los esclavos dejan pocas huellas. La historia de un país también la escriben quienes ganan. Un rebelde que fracasó suele ser descrito como un villano, y la historia posterior puede reivindicarlo. Algunos gobernantes son recordados por sus guerras, otros por su arte. Un punto de inflexión en una vida puede ser un hecho pequeño en la historia de un imperio. Por eso, los buenos historiadores comparan muchas fuentes y evitan una respuesta vaga o simple.",
-     "question": "Which people leave little behind, according to the writer?",
+     "text": "How do we know about the past? Archaeologists excavate a site, and they find pottery, tombs, weapons and ruins. A fossil or an inscription can tell us how people lived two thousand years ago. But the remains rarely give a full picture, and the experts must be careful. A dynasty may seem great because its monuments stand, while the lives of the peasants and the slaves leave little behind. The history of a country is also written by those who win. A rebel who failed is often described as a villain, and later history may vindicate him. Some rulers are remembered for their wars, others for their art. A turning point in one life may be a small event in the story of an empire. Documents can be misleading too. A king may order a record that says only good things about his reign and hides his mistakes, and a writer who lived a century later may repeat it without checking. Even a picture of an old object can tell a false story if we do not know where it was found. For this reason, good experts compare many sources, and they avoid a vague or simple answer. Only when the evidence from different sources points in the same direction can they say, with some confidence, what really happened.",
+     "tr": "¿Cómo sabemos del pasado? Los arqueólogos excavan un sitio y encuentran cerámica, tumbas, armas y ruinas. Un fósil o una inscripción puede decirnos cómo vivía la gente hace dos mil años. Pero los restos rara vez dan una imagen completa y los expertos deben ser cuidadosos. Una dinastía puede parecer grande porque sus monumentos siguen en pie, mientras que las vidas de los campesinos y los esclavos dejan pocas huellas. La historia de un país también la escriben quienes ganan. Un rebelde que fracasó suele ser descrito como un villano, y la historia posterior puede reivindicarlo. Algunos gobernantes son recordados por sus guerras, otros por su arte. Un punto de inflexión en una vida puede ser un hecho pequeño en la historia de un imperio. Los documentos también pueden engañar. Un rey puede ordenar un registro que solo diga cosas buenas de su reinado y esconda sus errores, y un escritor que vivió un siglo después puede repetirlo sin comprobarlo. Incluso una imagen de un objeto antiguo puede contar una historia falsa si no sabemos dónde se encontró. Por eso, los buenos expertos comparan muchas fuentes y evitan una respuesta vaga o simple. Solo cuando las pruebas de distintas fuentes apuntan en la misma dirección pueden decir, con cierta confianza, qué pasó realmente.",
+     "question": "Why can a document about a king be misleading?",
      "options": [
-      "The peasants and the slaves",
-      "The emperors",
-      "The knights",
-      "The archaeologists"
+      "It may say only good things about his reign and hide his mistakes",
+      "It is always written by the peasants",
+      "It is usually too short to be useful",
+      "It is made after the fall of the empire"
      ],
      "answer": 0,
      "part": [
@@ -1418,14 +1418,14 @@
     {
      "type": "reading",
      "title": "Lectura: Lo que nos dejó el pasado",
-     "text": "How do we know about the past? Archaeologists excavate a site, and they find pottery, tombs, weapons and ruins. A fossil or an inscription can tell us how people lived two thousand years ago. But the remains rarely give a full picture, and the experts must be careful. A dynasty may seem great because its monuments stand, while the lives of the peasants and the slaves leave little behind. The history of a country is also written by those who win. A rebel who failed is often described as a villain, and later history may vindicate him. Some rulers are remembered for their wars, others for their art. A turning point in one life may be a small event in the story of an empire. For this reason, good experts compare many sources, and they avoid a vague or simple answer.",
-     "tr": "¿Cómo sabemos del pasado? Los arqueólogos excavan un sitio y encuentran cerámica, tumbas, armas y ruinas. Un fósil o una inscripción puede decirnos cómo vivía la gente hace dos mil años. Pero los restos rara vez dan una imagen completa y los expertos deben ser cuidadosos. Una dinastía puede parecer grande porque sus monumentos siguen en pie, mientras que las vidas de los campesinos y los esclavos dejan pocas huellas. La historia de un país también la escriben quienes ganan. Un rebelde que fracasó suele ser descrito como un villano, y la historia posterior puede reivindicarlo. Algunos gobernantes son recordados por sus guerras, otros por su arte. Un punto de inflexión en una vida puede ser un hecho pequeño en la historia de un imperio. Por eso, los buenos historiadores comparan muchas fuentes y evitan una respuesta vaga o simple.",
-     "question": "What do good experts do?",
+     "text": "How do we know about the past? Archaeologists excavate a site, and they find pottery, tombs, weapons and ruins. A fossil or an inscription can tell us how people lived two thousand years ago. But the remains rarely give a full picture, and the experts must be careful. A dynasty may seem great because its monuments stand, while the lives of the peasants and the slaves leave little behind. The history of a country is also written by those who win. A rebel who failed is often described as a villain, and later history may vindicate him. Some rulers are remembered for their wars, others for their art. A turning point in one life may be a small event in the story of an empire. Documents can be misleading too. A king may order a record that says only good things about his reign and hides his mistakes, and a writer who lived a century later may repeat it without checking. Even a picture of an old object can tell a false story if we do not know where it was found. For this reason, good experts compare many sources, and they avoid a vague or simple answer. Only when the evidence from different sources points in the same direction can they say, with some confidence, what really happened.",
+     "tr": "¿Cómo sabemos del pasado? Los arqueólogos excavan un sitio y encuentran cerámica, tumbas, armas y ruinas. Un fósil o una inscripción puede decirnos cómo vivía la gente hace dos mil años. Pero los restos rara vez dan una imagen completa y los expertos deben ser cuidadosos. Una dinastía puede parecer grande porque sus monumentos siguen en pie, mientras que las vidas de los campesinos y los esclavos dejan pocas huellas. La historia de un país también la escriben quienes ganan. Un rebelde que fracasó suele ser descrito como un villano, y la historia posterior puede reivindicarlo. Algunos gobernantes son recordados por sus guerras, otros por su arte. Un punto de inflexión en una vida puede ser un hecho pequeño en la historia de un imperio. Los documentos también pueden engañar. Un rey puede ordenar un registro que solo diga cosas buenas de su reinado y esconda sus errores, y un escritor que vivió un siglo después puede repetirlo sin comprobarlo. Incluso una imagen de un objeto antiguo puede contar una historia falsa si no sabemos dónde se encontró. Por eso, los buenos expertos comparan muchas fuentes y evitan una respuesta vaga o simple. Solo cuando las pruebas de distintas fuentes apuntan en la misma dirección pueden decir, con cierta confianza, qué pasó realmente.",
+     "question": "When can experts say what really happened?",
      "options": [
-      "Compare many sources and avoid simple answers",
-      "Trust only one source",
-      "Describe only the wars",
-      "Ignore the rebels"
+      "When the evidence from different sources points in the same direction",
+      "When one old document tells a clear story",
+      "When the winners of the war write about it",
+      "When a fossil is found in the same place"
      ],
      "answer": 0,
      "part": [
@@ -1457,9 +1457,9 @@
        "vaguly"
       ]
      ],
-     "minWords": 50,
-     "model": "We must compare many sources when we study history, because one source may be vague or may show only one side. The remains that we find are often not complete, and the winners of a war can tell the story in their own way. A careful expert looks at different evidence before saying what really happened.",
-     "modelTr": "Escribe sobre por qué hay que comparar fuentes al estudiar la historia."
+     "minWords": 100,
+     "model": "We must compare many sources when we study history, because one source may be vague or may show only one side. The remains that we find are often not complete, and the winners of a war can tell the story in their own way. A careful expert looks at different evidence before saying what really happened. For example, a king may write that he won a great battle, but the ruins and the weapons found in the place may show a different story. It is not easy to know the truth about the past, but if we compare the sources with care, we can learn more about it. This is why good experts are never in a hurry.",
+     "modelTr": "Debemos comparar muchas fuentes cuando estudiamos historia, porque una sola fuente puede ser vaga o mostrar solo un lado. Los restos que encontramos a menudo no están completos, y los vencedores de una guerra pueden contar la historia a su manera. Un experto cuidadoso examina distintas pruebas antes de decir qué pasó realmente. Por ejemplo, un rey puede escribir que ganó una gran batalla, pero las ruinas y las armas que se encuentran en el lugar pueden mostrar otra historia. No es fácil conocer la verdad sobre el pasado, pero si comparamos las fuentes con cuidado, podemos aprender más sobre ella. Por eso los buenos expertos nunca tienen prisa."
     }
    ]
   },
