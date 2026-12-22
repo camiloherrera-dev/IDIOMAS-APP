@@ -21,7 +21,7 @@ Una **expresión idiomática** tiene un sentido distinto de la suma de sus palab
 | --- | --- |
 | **quebrar o galho** | resolver un problema, ayudar |
 | **custar os olhos da cara** | ser muy caro |
-| **estar de cabeça quente** | estar enojado |
+| **estar de cabeça quente** | estar de mal genio, alterado |
 | **ficar de queixo caído** | quedar sorprendido |
 | **engolir sapo** | aguantar algo desagradable |
 | **ficar em cima do muro** | no tomar partido |
@@ -32,7 +32,7 @@ Los refranes son frases fijas con una enseñanza: ***A pressa é inimiga da perf
 
 ## Cómo aprenderlas
 1. Aprende la expresión **completa**, no las palabras sueltas.
-2. Imagina la **escena** (un pato, un galho) para recordar el sentido.
+2. Imagina la **escena** (un sapo, una rama) para recordar el sentido.
 3. Úsala en una frase real.
 
 ## Cuidado
@@ -44,8 +44,8 @@ Los refranes son frases fijas con una enseñanza: ***A pressa é inimiga da perf
 Você pode quebrar o galho para mim? | ¿Puedes echarme una mano?
 Eu vou pisar na bola. | Voy a meter la pata.
 Esse carro vai custar os olhos da cara. | Este carro va a costar un ojo de la cara.
-A ficha caiu só agora. | La ficha cayó solo ahora.
-Ele precisa engolir sapo. | Él necesita aguantar algo desagradable.
+A ficha caiu só agora. | Apenas ahora caí en cuenta.
+Ele precisa engolir sapo. | A él le toca tragar entero.
 Eu não quero ficar em cima do muro. | No quiero quedarme sin tomar partido.
 Você pode dar uma mão? | ¿Puedes echar una mano?
 ```

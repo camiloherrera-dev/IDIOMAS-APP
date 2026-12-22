@@ -112,6 +112,9 @@
     "mais",
     "vale",
     "pássaro",
+    "que",
+    "dois",
+    "voando",
     "A",
     "pressa",
     "é",
@@ -167,7 +170,7 @@
     },
     {
      "text": "Ele não pode [dar] [calote] no banco.",
-     "tr": "Él no puede no pagarle al banco."
+     "tr": "Él no puede dejar de pagarle al banco."
     },
     {
      "text": "Eu não quero [pagar] [mico] na festa.",
@@ -245,6 +248,9 @@
     "mais",
     "vale",
     "pássaro",
+    "que",
+    "dois",
+    "voando",
     "A",
     "pressa",
     "é",
@@ -289,23 +295,23 @@
    "sentences": [
     {
      "text": "Hoje eu [estou] [de] [cabeça] [quente].",
-     "tr": "Hoy estoy con la cabeza caliente."
+     "tr": "Hoy estoy de mal genio."
     },
     {
      "text": "Eu vou [ficar] [de] [queixo] [caído] com a notícia.",
-     "tr": "Me voy a quedar con la boca abierta con la noticia."
+     "tr": "Voy a quedar boquiabierto con la noticia."
     },
     {
      "text": "Às vezes é preciso [engolir] [sapo] no trabalho.",
-     "tr": "A veces hay que aguantar algo desagradable en el trabajo."
+     "tr": "A veces toca tragar entero en el trabajo."
     },
     {
-     "text": "Eu quero que [caia] [a] [ficha] dele.",
-     "tr": "Quiero que caiga en cuenta."
+     "text": "Espero que [caia] [a] [ficha] dele.",
+     "tr": "Espero que él caiga en cuenta."
     },
     {
      "text": "Eu vou [ficar] [com] [o] [pé] [atrás].",
-     "tr": "Me voy a quedar desconfiando."
+     "tr": "Voy a desconfiar."
     },
     {
      "text": "Ele não quer [dar] [o] [braço] [a] [torcer].",
@@ -383,6 +389,9 @@
     "mais",
     "vale",
     "pássaro",
+    "que",
+    "dois",
+    "voando",
     "A",
     "pressa",
     "é",
@@ -442,8 +451,8 @@
      "tr": "Voy a hablar claro contigo."
     },
     {
-     "text": "O médico mandou eu [ficar] [de] [molho].",
-     "tr": "El médico me mandó quedarme en reposo."
+     "text": "O médico me mandou [ficar] [de] [molho].",
+     "tr": "El médico me mandó a quedarme en reposo."
     },
     {
      "text": "Eu não vou [jogar] [a] [toalha].",
@@ -451,7 +460,7 @@
     },
     {
      "text": "O chefe vai [fazer] [vista] [grossa].",
-     "tr": "El jefe va a hacerse el ciego."
+     "tr": "El jefe se va a hacer el de la vista gorda."
     }
    ],
    "choices": [
@@ -521,6 +530,9 @@
     "mais",
     "vale",
     "pássaro",
+    "que",
+    "dois",
+    "voando",
     "A",
     "pressa",
     "é",
@@ -553,7 +565,7 @@
    "level": "B2",
    "kind": "vocab",
    "vocab": [
-    "pt-w-mais-vale-um-passaro-na-mao",
+    "pt-w-mais-vale-um-passaro-na-mao-do-que-dois-voando",
     "pt-w-a-pressa-e-inimiga-da-perfeicao",
     "pt-w-quem-nao-arrisca-nao-petisca",
     "pt-w-cada-macaco-no-seu-galho",
@@ -563,8 +575,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Eu sempre digo: [mais] [vale] [um] [pássaro] [na] [mão].",
-     "tr": "Siempre digo: más vale pájaro en mano."
+     "text": "Eu sempre digo: [mais] [vale] [um] [pássaro] [na] [mão] [do] [que] [dois] [voando].",
+     "tr": "Siempre digo: más vale pájaro en mano que ciento volando."
     },
     {
      "text": "[A] [pressa] [é] [inimiga] [da] [perfeição].",
@@ -576,7 +588,7 @@
     },
     {
      "text": "[Cada] [macaco] [no] [seu] [galho].",
-     "tr": "Cada uno en lo suyo."
+     "tr": "Cada quien en lo suyo."
     },
     {
      "text": "[Em] [boca] [fechada] [não] [entra] [mosca].",
@@ -584,7 +596,7 @@
     },
     {
      "text": "[De] [grão] [em] [grão,] [a] [galinha] [enche] [o] [papo].",
-     "tr": "Grano a grano se llena el granero."
+     "tr": "Grano a grano, llena la gallina el buche."
     }
    ],
    "choices": [
@@ -654,6 +666,9 @@
     "mais",
     "vale",
     "pássaro",
+    "que",
+    "dois",
+    "voando",
     "A",
     "pressa",
     "é",
@@ -702,11 +717,11 @@
     },
     {
      "text": "A ficha [caiu] só agora.",
-     "tr": "La ficha cayó solo ahora."
+     "tr": "Apenas ahora caí en cuenta."
     },
     {
      "text": "Ele precisa [engolir] sapo.",
-     "tr": "Él necesita aguantar algo desagradable."
+     "tr": "A él le toca tragar entero."
     },
     {
      "text": "Eu não quero ficar em cima do [muro].",
@@ -718,12 +733,14 @@
     }
    ],
    "choices": [
-    "galho",
-    "bola",
-    "caro",
-    "mão",
-    "sapo",
-    "muro"
+    "quebrar",
+    "pisar",
+    "custar",
+    "caiu",
+    "engolir",
+    "muro",
+    "dar",
+    "galho"
    ]
   },
   {
@@ -748,8 +765,8 @@
      "question": "Por que o homem está de cabeça quente?",
      "options": [
       "porque tem medo de pisar na bola com o chefe",
-      "porque perdeu o emprego",
-      "porque ficou de molho"
+      "porque perdeu o emprego na semana passada",
+      "porque ficou de molho o fim de semana todo"
      ],
      "answer": 0,
      "tr": "Una mujer le pide ayuda a un amigo en el trabajo."
@@ -830,7 +847,7 @@
      "type": "reading",
      "title": "Falando como brasileiro",
      "text": "Quando cheguei ao Brasil, fiquei de queixo caído com as expressões. Meu amigo me disse que o carro «custa os olhos da cara», e eu pensei em olhos de verdade! Depois, a ficha caiu: é uma forma de dizer que uma coisa é muito cara. Outro dia, eu não quis pisar na bola com o chefe, mas ele ficou de cabeça quente mesmo assim. Um colega quebrou o galho e me deu uma mão.\nAprendi que é preciso engolir sapo às vezes, mas que não vale a pena chutar o balde. Quando estou duro, eu dou um jeito. A pressa é inimiga da perfeição, e cada macaco no seu galho, mas quem não arrisca não petisca. No fim, descascar um abacaxi ensina muito, e eu não vou jogar a toalha.",
-     "tr": "Cuando llegué a Brasil, quedé con la boca abierta con las expresiones. Mi amigo me dijo que el carro «cuesta un ojo de la cara», ¡y yo pensé en ojos de verdad! Después, cayó la ficha: es una forma de decir que algo es muy caro. Otro día, no quise meter la pata con el jefe, pero él quedó con la cabeza caliente igual. Un colega me echó una mano. Aprendí que hay que aguantar algo desagradable a veces, pero que no vale la pena mandar todo al diablo. Cuando estoy sin plata, me las arreglo. La prisa es enemiga de la perfección, y cada uno en lo suyo, pero quien no arriesga no gana. Al final, resolver un problema difícil enseña mucho, y no voy a tirar la toalla.",
+     "tr": "Cuando llegué a Brasil, quedé boquiabierto con las expresiones. Mi amigo me dijo que el carro «cuesta un ojo de la cara», ¡y yo pensé en ojos de verdad! Después caí en cuenta: es una forma de decir que algo es muy caro. Otro día, no quise meter la pata con el jefe, pero él quedó de mal genio de todos modos. Un colega me echó una mano. Aprendí que a veces toca tragar entero, pero que no vale la pena mandar todo al diablo. Cuando estoy sin plata, me las arreglo. La prisa es enemiga de la perfección, y cada quien en lo suyo, pero quien no arriesga no gana. Al final, resolver un problema difícil enseña mucho, y no voy a tirar la toalla.",
      "question": "O que o autor pensou quando ouviu «custa os olhos da cara»?",
      "options": [
       "em olhos de verdade",
@@ -848,7 +865,7 @@
      "type": "reading",
      "title": "Falando como brasileiro",
      "text": "Quando cheguei ao Brasil, fiquei de queixo caído com as expressões. Meu amigo me disse que o carro «custa os olhos da cara», e eu pensei em olhos de verdade! Depois, a ficha caiu: é uma forma de dizer que uma coisa é muito cara. Outro dia, eu não quis pisar na bola com o chefe, mas ele ficou de cabeça quente mesmo assim. Um colega quebrou o galho e me deu uma mão.\nAprendi que é preciso engolir sapo às vezes, mas que não vale a pena chutar o balde. Quando estou duro, eu dou um jeito. A pressa é inimiga da perfeição, e cada macaco no seu galho, mas quem não arrisca não petisca. No fim, descascar um abacaxi ensina muito, e eu não vou jogar a toalha.",
-     "tr": "Cuando llegué a Brasil, quedé con la boca abierta con las expresiones. Mi amigo me dijo que el carro «cuesta un ojo de la cara», ¡y yo pensé en ojos de verdad! Después, cayó la ficha: es una forma de decir que algo es muy caro. Otro día, no quise meter la pata con el jefe, pero él quedó con la cabeza caliente igual. Un colega me echó una mano. Aprendí que hay que aguantar algo desagradable a veces, pero que no vale la pena mandar todo al diablo. Cuando estoy sin plata, me las arreglo. La prisa es enemiga de la perfección, y cada uno en lo suyo, pero quien no arriesga no gana. Al final, resolver un problema difícil enseña mucho, y no voy a tirar la toalla.",
+     "tr": "Cuando llegué a Brasil, quedé boquiabierto con las expresiones. Mi amigo me dijo que el carro «cuesta un ojo de la cara», ¡y yo pensé en ojos de verdad! Después caí en cuenta: es una forma de decir que algo es muy caro. Otro día, no quise meter la pata con el jefe, pero él quedó de mal genio de todos modos. Un colega me echó una mano. Aprendí que a veces toca tragar entero, pero que no vale la pena mandar todo al diablo. Cuando estoy sin plata, me las arreglo. La prisa es enemiga de la perfección, y cada quien en lo suyo, pero quien no arriesga no gana. Al final, resolver un problema difícil enseña mucho, y no voy a tirar la toalla.",
      "question": "O que aconteceu com o chefe?",
      "options": [
       "ficou de cabeça quente",
@@ -866,7 +883,7 @@
      "type": "reading",
      "title": "Falando como brasileiro",
      "text": "Quando cheguei ao Brasil, fiquei de queixo caído com as expressões. Meu amigo me disse que o carro «custa os olhos da cara», e eu pensei em olhos de verdade! Depois, a ficha caiu: é uma forma de dizer que uma coisa é muito cara. Outro dia, eu não quis pisar na bola com o chefe, mas ele ficou de cabeça quente mesmo assim. Um colega quebrou o galho e me deu uma mão.\nAprendi que é preciso engolir sapo às vezes, mas que não vale a pena chutar o balde. Quando estou duro, eu dou um jeito. A pressa é inimiga da perfeição, e cada macaco no seu galho, mas quem não arrisca não petisca. No fim, descascar um abacaxi ensina muito, e eu não vou jogar a toalha.",
-     "tr": "Cuando llegué a Brasil, quedé con la boca abierta con las expresiones. Mi amigo me dijo que el carro «cuesta un ojo de la cara», ¡y yo pensé en ojos de verdad! Después, cayó la ficha: es una forma de decir que algo es muy caro. Otro día, no quise meter la pata con el jefe, pero él quedó con la cabeza caliente igual. Un colega me echó una mano. Aprendí que hay que aguantar algo desagradable a veces, pero que no vale la pena mandar todo al diablo. Cuando estoy sin plata, me las arreglo. La prisa es enemiga de la perfección, y cada uno en lo suyo, pero quien no arriesga no gana. Al final, resolver un problema difícil enseña mucho, y no voy a tirar la toalla.",
+     "tr": "Cuando llegué a Brasil, quedé boquiabierto con las expresiones. Mi amigo me dijo que el carro «cuesta un ojo de la cara», ¡y yo pensé en ojos de verdad! Después caí en cuenta: es una forma de decir que algo es muy caro. Otro día, no quise meter la pata con el jefe, pero él quedó de mal genio de todos modos. Un colega me echó una mano. Aprendí que a veces toca tragar entero, pero que no vale la pena mandar todo al diablo. Cuando estoy sin plata, me las arreglo. La prisa es enemiga de la perfección, y cada quien en lo suyo, pero quien no arriesga no gana. Al final, resolver un problema difícil enseña mucho, y no voy a tirar la toalla.",
      "question": "O que o autor não vai fazer?",
      "options": [
       "jogar a toalha",
@@ -903,8 +920,8 @@
       ]
      ],
      "minWords": 80,
-     "model": "Semana passada, tive um erro no trabalho e fiquei de cabeça quente. Um colega quebrou o galho e me ajudou a dar um jeito. Eu não queria pagar o pato pelo erro de outra pessoa, mas tive que engolir sapo e abrir o jogo com o chefe. No começo, fiquei de queixo caído com a reação dele: ele fez vista grossa e disse que a pressa é inimiga da perfeição. Depois que a ficha caiu, entendi que o erro faz parte. Agora estou nas nuvens e não vou jogar a toalha.",
-     "modelTr": "La semana pasada tuve un error en el trabajo y quedé con la cabeza caliente. Un colega me echó una mano y me ayudó a arreglármelas. No quería pagar los platos rotos por el error de otra persona, pero tuve que aguantar algo desagradable y hablar claro con el jefe. Al principio, quedé con la boca abierta con su reacción: se hizo el ciego y dijo que la prisa es enemiga de la perfección. Después de que cayó la ficha, entendí que el error hace parte. Ahora estoy en las nubes y no voy a tirar la toalla."
+     "model": "Na semana passada, cometi um erro no trabalho e fiquei de cabeça quente. Um colega quebrou o galho e me ajudou a dar um jeito. Eu não queria pagar o pato pelo erro de outra pessoa, mas tive que engolir sapo e abrir o jogo com o chefe. No começo, fiquei de queixo caído com a reação dele: ele fez vista grossa e disse que a pressa é inimiga da perfeição. Depois que a ficha caiu, entendi que o erro faz parte. Agora estou nas nuvens e não vou jogar a toalha.",
+     "modelTr": "La semana pasada cometí un error en el trabajo y quedé de mal genio. Un colega me echó una mano y me ayudó a arreglármelas. No quería pagar los platos rotos por el error de otra persona, pero me tocó tragar entero y hablar claro con el jefe. Al principio, quedé boquiabierto con su reacción: se hizo el de la vista gorda y dijo que la prisa es enemiga de la perfección. Después de que caí en cuenta, entendí que el error hace parte. Ahora estoy en las nubes y no voy a tirar la toalla."
     }
    ]
   },

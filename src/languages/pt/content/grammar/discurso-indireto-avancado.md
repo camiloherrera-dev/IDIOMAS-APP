@@ -15,7 +15,7 @@ Cuando cuentas lo que alguien dijo **en el pasado**, los tiempos verbales **retr
 | pretérito perfecto: *«Cheguei ontem.»* | mais-que-perfeito: *Ele disse que **tinha chegado** no dia anterior.* |
 | futuro: *«Vou viajar.»* | condicional o ir: *Ele disse que **viajaria** / **ia viajar**.* |
 | presente de subj.: *«Talvez chova.»* | imperfecto de subj.: *Ele disse que talvez **chovesse**.* |
-| imperativo: *«Saia!»* | imperfecto de subj. o infinitivo: *Ele ordenou que eu **saísse** / que eu **saia**.* |
+| imperativo: *«Saia!»* | imperfecto de subj. o *para* + infinitivo: *Ele ordenou que eu **saísse** / Ele pediu **para eu sair**.* |
 
 ## Los marcadores
 | Directo | Indirecto |
