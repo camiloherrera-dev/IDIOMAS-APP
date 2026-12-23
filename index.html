@@ -17,7 +17,7 @@
     <script>
       // Aplicar tema y paleta antes del primer pintado para evitar destello
       try {
-        var t = localStorage.getItem('lingo-theme') || 'system';
+        var t = localStorage.getItem('lingo-theme') || 'light';
         var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
         if (dark) document.documentElement.classList.add('dark');
         var pal = JSON.parse(localStorage.getItem('lingo-palette') || 'null');

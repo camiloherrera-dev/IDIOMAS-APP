@@ -114,6 +114,39 @@ function palette(
 }
 
 export const PALETTES: Palette[] = [
+  // ---------- identidad ----------
+  // la de la marca y la que viene por defecto: papel, tinta, verde y bermellón (los --hk-* del perfil)
+  {
+    id: 'seki',
+    name: 'Tinta y sello',
+    native: 'Seki',
+    group: null,
+    description: 'La identidad de Seki: papel, tinta, verde y el bermellón del sello.',
+    light: {
+      bg: 'oklch(0.962 0.014 85)',
+      surface: 'oklch(0.994 0.007 89)',
+      sunken: 'oklch(0.927 0.023 85)',
+      line: 'oklch(0.888 0.026 85)',
+      ink: 'oklch(0.232 0.006 78)',
+      ink2: 'oklch(0.392 0.016 82)',
+      ink3: 'oklch(0.489 0.019 79)',
+      accent: 'oklch(0.478 0.083 157)',
+      accentInk: 'oklch(0.994 0.007 89)',
+      secondary: 'oklch(0.587 0.191 31)',
+    },
+    dark: {
+      bg: 'oklch(0.202 0.006 122)',
+      surface: 'oklch(0.241 0.008 118)',
+      sunken: 'oklch(0.220 0.008 118)',
+      line: 'oklch(0.329 0.012 120)',
+      ink: 'oklch(0.941 0.013 87)',
+      ink2: 'oklch(0.812 0.016 86)',
+      ink3: 'oklch(0.710 0.017 86)',
+      accent: 'oklch(0.713 0.098 157)',
+      accentInk: 'oklch(0.204 0.022 158)',
+      secondary: 'oklch(0.646 0.184 31)',
+    },
+  },
   // ---------- chino ----------
   palette(
     {
@@ -538,6 +571,8 @@ export const PALETTE_GROUPS: { id: Palette['group']; title: string }[] = [
 ];
 
 export const AUTO_PALETTE = 'auto';
+/** la paleta con la que empieza un perfil nuevo (en modo claro) */
+export const DEFAULT_PALETTE = 'seki';
 
 export function getPalette(id: string | undefined): Palette | undefined {
   return id && id !== AUTO_PALETTE ? PALETTES.find((p) => p.id === id) : undefined;

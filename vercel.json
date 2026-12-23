@@ -32,7 +32,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-QBNZwg89gRTZA1XbGaIUPyf6gGVPsPOtkkcYmVh+d4U='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob: https://pub-7d4fe642ef444042be2a69c79f9b7e25.r2.dev; connect-src 'self' https://cdn.jsdelivr.net https://pub-7d4fe642ef444042be2a69c79f9b7e25.r2.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-AYEJo+Le8lc2Fd2P2mJcskZHRegkOKWr4Svy5QHXur4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob: https://pub-7d4fe642ef444042be2a69c79f9b7e25.r2.dev; connect-src 'self' https://cdn.jsdelivr.net https://pub-7d4fe642ef444042be2a69c79f9b7e25.r2.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "X-Content-Type-Options",

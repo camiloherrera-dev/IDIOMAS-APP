@@ -228,7 +228,7 @@ export function TodayPage() {
                   <p className="mt-1 text-xs text-ink-3 tabular-nums">
                     {rank ? (
                       <Link to="/perfil" className="font-semibold text-accent">
-                        {rank.title.es}
+                        {(profile.immersion && rank.title.target) || rank.title.es}
                       </Link>
                     ) : (
                       <>
