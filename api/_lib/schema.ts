@@ -10,6 +10,7 @@
 import { getMigrations } from 'better-auth/db/migration';
 import { authOptions } from './auth.js';
 import { getPool } from './db.js';
+import { LIMITS_DDL } from './limits.js';
 import { ROWS_DDL } from './rowstore.js';
 
 let ready: Promise<void> | null = null;
@@ -17,7 +18,7 @@ let ready: Promise<void> | null = null;
 async function migrate() {
   const { runMigrations } = await getMigrations(authOptions());
   await runMigrations();
-  for (const sql of ROWS_DDL) await getPool().query(sql);
+  for (const sql of [...ROWS_DDL, ...LIMITS_DDL]) await getPool().query(sql);
 }
 
 export function ensureSchema(): Promise<void> {

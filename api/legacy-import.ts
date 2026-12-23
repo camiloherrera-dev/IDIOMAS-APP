@@ -6,6 +6,7 @@ import { SYNC_CODE_RE } from '../src/db/sync/merge.js';
 import { accountsEnabled, sessionUser } from './_lib/auth.js';
 import { asDb, getPool } from './_lib/db.js';
 import { fail, HttpError, json, readJson, sameOrigin } from './_lib/http.js';
+import { enforce, RULES } from './_lib/limits.js';
 import { importLegacyCode, QuotaExceededError } from './_lib/rowstore.js';
 import { ensureSchema } from './_lib/schema.js';
 
@@ -16,6 +17,7 @@ export async function POST(request: Request) {
     await ensureSchema();
     const user = await sessionUser(request);
     if (!user) throw new HttpError(401, 'Inicia sesión primero.');
+    await enforce(asDb(getPool()), `legacy:${user.id}`, RULES.legacyImport);
     const body = await readJson(request, 1000);
     const code = typeof body.code === 'string' ? body.code : '';
     if (!SYNC_CODE_RE.test(code)) throw new HttpError(400, 'Código inválido.');

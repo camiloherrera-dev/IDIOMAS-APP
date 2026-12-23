@@ -7,6 +7,7 @@
  */
 import { createHash } from 'node:crypto';
 import {
+  cleanRow,
   isSnapshot,
   mergeRow,
   ROW_LIMITS,
@@ -49,20 +50,33 @@ const key = (tbl: string, id: string) => `${tbl}\u0000${id}`;
 export interface Quota {
   rows: number;
   bytes: number;
+  /** cupo de las cuentas de menos de una semana */
+  newBytes: number;
+  /** tamaño de toda la base a partir del cual no se guardan datos nuevos (el plan gratis de Neon da 512 MB) */
+  dbBytes: number;
 }
-export const DEFAULT_QUOTA: Quota = { rows: 200_000, bytes: 40 * 1024 * 1024 };
+const MB = 1024 * 1024;
+export const DEFAULT_QUOTA: Quota = { rows: 200_000, bytes: 60 * MB, newBytes: 15 * MB, dbBytes: 430 * MB };
+
+/** lo que ocupa cada fila además de sus datos: la clave (en la tabla y en el índice) y las cabeceras */
+const ROW_COST = `coalesce(pg_column_size(data), 0) + 2 * octet_length(row_id) + 100`;
 
 export function quotaFromEnv(env: Record<string, string | undefined> = process.env): Quota {
   const n = (v: string | undefined, d: number) => {
     const x = Number(v);
     return Number.isSafeInteger(x) && x > 0 ? x : d;
   };
-  return { rows: n(env.ROWS_MAX_PER_USER, DEFAULT_QUOTA.rows), bytes: n(env.ROWS_MAX_BYTES_PER_USER, DEFAULT_QUOTA.bytes) };
+  return {
+    rows: n(env.ROWS_MAX_PER_USER, DEFAULT_QUOTA.rows),
+    bytes: n(env.ROWS_MAX_BYTES_PER_USER, DEFAULT_QUOTA.bytes),
+    newBytes: n(env.ROWS_MAX_BYTES_NEW_USER, DEFAULT_QUOTA.newBytes),
+    dbBytes: n(env.DB_MAX_BYTES, DEFAULT_QUOTA.dbBytes),
+  };
 }
 
 export class QuotaExceededError extends Error {
-  constructor() {
-    super('Tu cuenta llegó al límite de datos guardados en la nube.');
+  constructor(message = 'Tu cuenta llegó al límite de datos guardados en la nube.') {
+    super(message);
   }
 }
 
@@ -87,7 +101,9 @@ export async function pushRows(
 ): Promise<PushResult> {
   // si la misma fila viene dos veces en el lote, se fusionan
   const incoming = new Map<string, SyncRow>();
-  for (const r of input) {
+  for (const raw of input) {
+    // lo que no se sincroniza (como el plan) no entra aunque venga en la fila
+    const r = raw.data ? { ...raw, data: cleanRow(raw.tbl, raw.data) } : raw;
     const k = key(r.tbl, r.id);
     const prev = incoming.get(k);
     if (!prev || r.deleted || prev.deleted) incoming.set(k, r.deleted || prev?.deleted ? { ...r, data: null, deleted: true } : r);
@@ -144,11 +160,20 @@ export async function pushRows(
         ],
       );
       // dentro de la transacción: si el lote pasa el cupo, se deshace completo
-      const used = await q.query<{ n: string | number; bytes: string | number }>(
-        `SELECT count(*) AS n, coalesce(sum(pg_column_size(data)), 0) AS bytes FROM lingo_rows WHERE user_id = $1`,
+      const used = await q.query<{ n: string | number; bytes: string | number; is_new: boolean; db: string | number }>(
+        `SELECT count(*) AS n, coalesce(sum(${ROW_COST}), 0) AS bytes,
+                (SELECT "createdAt" > now() - interval '7 days' FROM "user" WHERE id = $1) AS is_new,
+                pg_database_size(current_database()) AS db
+         FROM lingo_rows WHERE user_id = $1`,
         [userId],
       );
-      if (Number(used.rows[0].n) > quota.rows || Number(used.rows[0].bytes) > quota.bytes) throw new QuotaExceededError();
+      const u = used.rows[0];
+      if (Number(u.n) > quota.rows || Number(u.bytes) > (u.is_new ? Math.min(quota.newBytes, quota.bytes) : quota.bytes))
+        throw new QuotaExceededError();
+      if (Number(u.db) > quota.dbBytes) {
+        console.error(`base casi llena: ${u.db} bytes`);
+        throw new QuotaExceededError('La nube está llena por ahora. Tu progreso sigue guardado en este dispositivo.');
+      }
     }
     return { applied: writes.length, changed };
   });
@@ -189,7 +214,13 @@ export async function pullRows(
   const rows = page
     .filter((r) => !(deviceId && r.device_id === deviceId))
     .map((r) =>
-      r.deleted ? { tbl: r.tbl, id: r.row_id, data: null, deleted: true } : { tbl: r.tbl, id: r.row_id, data: r.data },
+      r.deleted
+        ? { tbl: r.tbl, id: r.row_id, data: null, deleted: true }
+        : {
+            tbl: r.tbl,
+            id: r.row_id,
+            data: r.data && cleanRow(r.tbl, r.data),
+          },
     );
   return { rows, next, more };
 }

@@ -1,0 +1,131 @@
+// @vitest-environment node
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { PGlite } from '@electric-sql/pglite';
+import { PGLiteSocketServer } from '@electric-sql/pglite-socket';
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
+
+/** las funciones de verdad (Better Auth incluido) contra una base PGlite */
+const ORIGIN = 'http://localhost:4999';
+const dir = mkdtempSync(join(tmpdir(), 'cuentas-'));
+const OUTBOX = join(dir, 'correos.jsonl');
+let pg: PGlite;
+let socket: PGLiteSocketServer;
+let auth: typeof import('./auth');
+let rows: typeof import('./rows');
+
+beforeAll(async () => {
+  pg = await PGlite.create();
+  socket = new PGLiteSocketServer({ db: pg, port: 54_899, host: '127.0.0.1' });
+  await socket.start();
+  vi.stubEnv('DATABASE_URL', 'postgresql://postgres:postgres@127.0.0.1:54899/postgres?sslmode=disable');
+  vi.stubEnv('PG_POOL_MAX', '1');
+  vi.stubEnv('BETTER_AUTH_SECRET', 'solo-para-pruebas-0123456789abcdefghij');
+  vi.stubEnv('BETTER_AUTH_URL', ORIGIN);
+  vi.stubEnv('MAIL_OUTBOX', OUTBOX);
+  auth = await import('./auth');
+  rows = await import('./rows');
+}, 60_000);
+
+afterAll(async () => {
+  await (await import('./_lib/db')).getPool().end();
+  await socket.stop();
+  await pg.close();
+  rmSync(dir, { recursive: true, force: true });
+  vi.unstubAllEnvs();
+});
+
+const post = (path: string, body: unknown, cookie = '') =>
+  new Request(`${ORIGIN}${path}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Origin: ORIGIN, 'x-real-ip': '203.0.113.7', cookie },
+    body: JSON.stringify(body),
+  });
+async function signUp(email: string, name = 'Ana') {
+  const res = await auth.POST(post('/api/auth/sign-up/email', { name, email, password: 'clave-segura-123' }));
+  expect(res.status).toBe(200);
+  const cookie = res.headers
+    .getSetCookie()
+    .map((c) => c.split(';')[0])
+    .join('; ');
+  return { cookie, user: ((await res.json()) as { user: { id: string; name: string } }).user };
+}
+const askReset = (email: string) =>
+  auth.POST(post('/api/auth/request-password-reset', { email, redirectTo: `${ORIGIN}/restablecer` }));
+const reset = (token: string, newPassword: string) => auth.POST(post('/api/auth/reset-password', { token, newPassword }));
+const mails = (to: string) => {
+  try {
+    return readFileSync(OUTBOX, 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l) as { to: string; text: string; url: string })
+      .filter((m) => m.to === to);
+  } catch {
+    return [];
+  }
+};
+const tokenOf = (url: string) => new URL(url).pathname.split('/').pop()!;
+
+describe('cuentas', () => {
+  it('cada cuenta ve solo sus filas y sin sesión no se ve nada', async () => {
+    const a = await signUp('ana@example.com');
+    const b = await signUp('beto@example.com');
+    const card = { tbl: 'cards', id: 'zh:a', data: { id: 'zh:a', note: 'de Ana', due: 1, reps: 0 }, user_id: b.user.id };
+    expect((await rows.POST(post('/api/rows', { rows: [card] }, a.cookie))).status).toBe(200);
+    const read = async (cookie: string) => rows.GET(new Request(`${ORIGIN}/api/rows?since=0`, { headers: { cookie } }));
+    expect(await (await read(a.cookie)).text()).toContain('de Ana');
+    expect(await (await read(b.cookie)).json()).toMatchObject({ rows: [] });
+    expect((await read('')).status).toBe(401);
+  });
+
+  it('al cambiar la contraseña con un enlace, los enlaces anteriores y las sesiones dejan de valer', async () => {
+    const { cookie } = await signUp('carla@example.com');
+    await askReset('carla@example.com');
+    await askReset('carla@example.com');
+    await vi.waitFor(() => expect(mails('carla@example.com')).toHaveLength(2));
+    const [first, second] = mails('carla@example.com').map((m) => tokenOf(m.url));
+    expect((await reset(second, 'clave-nueva-456')).status).toBe(200);
+    expect((await reset(first, 'clave-ajena-789')).status).toBe(400);
+    expect((await reset(second, 'clave-ajena-789')).status).toBe(400);
+    expect((await rows.GET(new Request(`${ORIGIN}/api/rows`, { headers: { cookie } }))).status).toBe(401);
+    // abrir el enlace demuestra que el correo es suyo
+    const u = await pg.query<{ v: boolean }>(`SELECT "emailVerified" AS v FROM "user" WHERE email = 'carla@example.com'`);
+    expect(u.rows[0].v).toBe(true);
+  });
+
+  it('el correo no lleva texto de quien creó la cuenta y hay un tope por destinatario', async () => {
+    await signUp('diana@example.com', 'Entra a http://otro-sitio.example');
+    const answers = [];
+    for (let i = 0; i < 6; i++) answers.push(await (await askReset('diana@example.com')).text());
+    await vi.waitFor(() => expect(mails('diana@example.com')).toHaveLength(3));
+    await new Promise((r) => setTimeout(r, 200));
+    expect(mails('diana@example.com')).toHaveLength(3);
+    expect(mails('diana@example.com')[0].text).not.toContain('otro-sitio');
+    // la respuesta es idéntica exista o no la cuenta, y también al pasar el tope
+    answers.push(await (await askReset('nadie@example.com')).text());
+    expect(new Set(answers).size).toBe(1);
+  });
+
+  it('acota el nombre y la foto', async () => {
+    const { cookie, user } = await signUp('eva@example.com', `Eva\n${'x'.repeat(5000)}`);
+    expect(user.name.length).toBeLessThanOrEqual(80);
+    await auth.POST(post('/api/auth/update-user', { name: 'y'.repeat(5000), image: `data:${'z'.repeat(3000)}` }, cookie));
+    const { rows: r } = await pg.query<{ name: string; image: string | null }>(
+      `SELECT name, image FROM "user" WHERE email = 'eva@example.com'`,
+    );
+    expect(r[0].name.length).toBe(80);
+    expect(r[0].image).toBeNull();
+  });
+
+  it('corta los cuerpos enormes y las ráfagas de peticiones', async () => {
+    const { cookie } = await signUp('fabio@example.com');
+    const big = await auth.POST(
+      post('/api/auth/sign-up/email', { name: 'x'.repeat(50_000), email: 'g@example.com', password: 'x' }),
+    );
+    expect(big.status).toBe(413);
+    const { user } = { user: await pg.query<{ id: string }>(`SELECT id FROM "user" WHERE email = 'fabio@example.com'`) };
+    await pg.query(`INSERT INTO lingo_limits VALUES ($1, 300, now() + interval '1 minute')`, [`rows:${user.rows[0].id}`]);
+    expect((await rows.GET(new Request(`${ORIGIN}/api/rows`, { headers: { cookie } }))).status).toBe(429);
+  });
+});

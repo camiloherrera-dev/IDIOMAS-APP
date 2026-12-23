@@ -11,13 +11,13 @@
  * - Solo acepta peticiones de la propia app (o de ALLOWED_ORIGINS); sin CORS abierto.
  * - Límite de tamaño por petición y por código guardado.
  *
- * Variables de entorno: DATABASE_URL. Opcional: ALLOWED_ORIGINS, LEGACY_SYNC_CREATE.
+ * Variables de entorno: DATABASE_URL. Opcional: ALLOWED_ORIGINS, LEGACY_SYNC_CREATE, LEGACY_SYNC_OFF.
  * El código nunca se guarda: la fila se identifica con su SHA-256.
  */
 import { createHash } from 'node:crypto';
 import { neon } from '@neondatabase/serverless';
 import { emptySnapshot, isSnapshot, mergeSnapshots, SYNC_CODE_RE, type SyncSnapshot } from '../src/db/sync/merge.js';
-import { allowedOrigins, sameOrigin } from './_lib/http.js';
+import { allowedOrigins, HttpError, readJson, sameOrigin } from './_lib/http.js';
 
 /** tamaño máximo de una petición y de lo guardado por código */
 const MAX_BYTES = 1_500_000;
@@ -69,15 +69,17 @@ function ensureTable(sql: ReturnType<typeof db>) {
 const hashCode = (code: string) => createHash('sha256').update(`lingo-lab:${code}`).digest('hex');
 
 async function readBody(request: Request): Promise<Record<string, unknown> | null> {
-  const text = await request.text();
-  if (text.length > MAX_BYTES) throw Object.assign(new Error('too large'), { status: 413 });
   try {
-    const body = JSON.parse(text);
-    return body && typeof body === 'object' ? body : null;
-  } catch {
-    return null;
+    return await readJson(request, MAX_BYTES);
+  } catch (err) {
+    if (err instanceof HttpError && err.status === 400) return null;
+    throw err;
   }
 }
+
+/** se apaga con LEGACY_SYNC_OFF=1 (los datos quedan en la base y se pueden pasar a una cuenta) */
+const retired = () => process.env.LEGACY_SYNC_OFF === '1';
+const GONE = { error: 'La sincronización por código ya no está disponible. Crea una cuenta e importa tu código.' };
 
 export function OPTIONS(request: Request) {
   return new Response(null, { status: 204, headers: cors(request) });
@@ -86,6 +88,7 @@ export function OPTIONS(request: Request) {
 export async function POST(request: Request) {
   try {
     if (!sameOrigin(request)) return json(request, 403, { error: 'Origen no permitido.' });
+    if (retired()) return json(request, 410, GONE);
     const body = await readBody(request);
     const code = typeof body?.code === 'string' ? body.code : '';
     const mode = body?.mode === 'create' || body?.mode === 'link' ? body.mode : 'sync';
@@ -134,6 +137,7 @@ export async function POST(request: Request) {
 export async function DELETE(request: Request) {
   try {
     if (!sameOrigin(request)) return json(request, 403, { error: 'Origen no permitido.' });
+    if (retired()) return json(request, 410, GONE);
     const body = await readBody(request);
     const code = typeof body?.code === 'string' ? body.code : '';
     if (!SYNC_CODE_RE.test(code)) return json(request, 400, { error: 'Código de sincronización inválido.' });
