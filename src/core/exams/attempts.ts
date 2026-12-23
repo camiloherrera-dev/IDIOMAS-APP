@@ -44,8 +44,8 @@ export interface PlacementRecord {
   level: string;
   top: boolean;
   at: number;
-  /** bySkill: aciertos de cada habilidad en el bloque (desde dic. 2026; las ubicaciones viejas no lo tienen) */
-  path: { level: string; score: number; bySkill?: SkillScore[] }[];
+  /** bySkill: aciertos de cada habilidad en el bloque (desde dic. 2026; las ubicaciones viejas no lo tienen); n: preguntas del bloque */
+  path: { level: string; score: number; n?: number; bySkill?: SkillScore[] }[];
 }
 
 export async function getPlacement(langId: string, database: LingoDB = db) {

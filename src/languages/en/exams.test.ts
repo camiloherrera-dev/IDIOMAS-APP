@@ -4,6 +4,9 @@ import {
   buildExam,
   buildPlacementBlock,
   nextPlacementLevel,
+  PLACEMENT_BLOCKS,
+  PLACEMENT_ITEMS,
+  PLACEMENT_START,
   placementEstimate,
   placementLevels,
   placementSkillLevels,
@@ -200,45 +203,74 @@ describe('pruebas de nivel de inglés', () => {
     }
   });
 
-  it('la ubicación sube, baja y estima el nivel', () => {
+  it('la ubicación sube, baja y estima el nivel con todos los bloques', () => {
     const lv = placementLevels(content);
     expect(lv).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
     expect(nextPlacementLevel(lv, 'B1', 0.75)).toBe('B2');
     expect(nextPlacementLevel(lv, 'B1', 0.49)).toBe('A2');
     expect(nextPlacementLevel(lv, 'B1', 0.6)).toBe('B1');
     expect(nextPlacementLevel(lv, 'A1', 0.1)).toBe('A1');
-    expect(
-      placementEstimate(lv, [
-        { level: 'B1', score: 0.8 },
-        { level: 'B2', score: 0.6 },
-        { level: 'B2', score: 0.7 },
-      ]),
-    ).toEqual({ level: 'B2', top: false });
-    expect(
-      placementEstimate(lv, [
-        { level: 'B2', score: 0.9 },
-        { level: 'C1', score: 0.9 },
-        { level: 'C1', score: 0.8 },
-      ]),
-    ).toEqual({ level: 'C1', top: true });
-    expect(
-      placementEstimate(lv, [
-        { level: 'B1', score: 0.3 },
-        { level: 'A2', score: 0.3 },
-        { level: 'A1', score: 0.4 },
-      ]),
-    ).toEqual({ level: 'A1', top: false });
-    expect(
-      placementEstimate(lv, [
-        { level: 'B1', score: 0.3 },
-        { level: 'A2', score: 0.8 },
-        { level: 'B1', score: 0.4 },
-      ]),
-    ).toEqual({ level: 'A2', top: false });
+    const est = (...p: [string, number][]) =>
+      placementEstimate(
+        lv,
+        p.map(([level, score]) => ({ level, score })),
+      );
+    // dominar B1 y rozar B2: se empieza en B2
+    expect(est(['B1', 0.85], ['B2', 0.6], ['B2', 0.65], ['B2', 0.6])).toEqual({ level: 'B2', top: false });
+    // un buen bloque de B1 y uno justo de B2 no bastan para C1
+    expect(est(['B1', 0.8], ['B2', 0.8]).level).toBe('B2');
+    expect(est(['B1', 0.8], ['B2', 0.9], ['C1', 0.5]).level).toBe('C1');
+    expect(est(['B1', 0.95]).level).toBe('B2');
+    // dominar B2 y quedarse en el 40 % de C1: se empieza en C1, pero no es «C1 o más»
+    expect(est(['B1', 0.9], ['B2', 0.85], ['C1', 0.4], ['C1', 0.45])).toEqual({ level: 'C1', top: false });
+    // B2 a medias: se queda en B2 aunque haya visto C1
+    expect(est(['B1', 0.9], ['B2', 0.55], ['B2', 0.6], ['B2', 0.55])).toEqual({ level: 'B2', top: false });
+    expect(est(['B1', 0.9], ['B2', 0.85], ['C1', 0.6], ['C1', 0.6])).toEqual({ level: 'C1', top: false });
+    // «C1 o más» pide dos bloques de C1 con 75 % o más de media
+    expect(est(['B1', 0.9], ['B2', 0.9], ['C1', 0.85], ['C1', 0.8])).toEqual({ level: 'C1', top: true });
+    expect(est(['B2', 0.9], ['C1', 0.9], ['B2', 0.9])).toEqual({ level: 'C1', top: false });
+    // abajo
+    expect(est(['B1', 0.3], ['A2', 0.3], ['A1', 0.4], ['A1', 0.35])).toEqual({ level: 'A1', top: false });
+    expect(est(['B1', 0.3], ['A2', 0.8], ['B1', 0.4], ['A2', 0.7]).level).toBe('A2');
+    // el último bloque no manda solo: uno malo después de tres buenos no hunde el resultado
+    expect(est(['B1', 0.9], ['B2', 0.85], ['C1', 0.7], ['C1', 0.5]).level).toBe('C1');
     for (const level of lv) {
       const block = buildPlacementBlock(content, level, en, 1, seeded(9))!;
-      expect(exercises(block).length, level).toBe(12);
-      for (const item of exercises(block)) checkItem(item);
+      const ex = exercises(block);
+      expect(ex.length, level).toBe(PLACEMENT_ITEMS);
+      // casi un tercio es audio y cada ítem lleva su habilidad
+      const skills = Object.values(block.questions).map((q) => q.skill);
+      expect(skills.every(Boolean), level).toBe(true);
+      expect(skills.filter((x) => x === 'listening').length, level).toBe(4);
+      expect(skills.filter((x) => x === 'vocab').length).toBe(3);
+      expect(skills.filter((x) => x === 'reading').length).toBe(3);
+      for (const item of ex) checkItem(item);
     }
+  });
+
+  it('la ubicación distingue un B2 de un C1 (simulación con un alumno que domina su nivel al 80 %)', () => {
+    const lv = placementLevels(content);
+    const p = (a: number, k: number) => 0.25 + 0.7 / (1 + Math.exp(-2.5 * (a - k + 0.5)));
+    const rand = seeded(11);
+    const run = (mastered: number) => {
+      let i = lv.indexOf(PLACEMENT_START);
+      const path: { level: string; score: number }[] = [];
+      for (let b = 0; b < PLACEMENT_BLOCKS; b++) {
+        let c = 0;
+        for (let q = 0; q < PLACEMENT_ITEMS; q++) if (rand() < p(mastered, i)) c++;
+        const score = c / PLACEMENT_ITEMS;
+        path.push({ level: lv[i], score });
+        i = lv.indexOf(nextPlacementLevel(lv, lv[i], score));
+      }
+      return placementEstimate(lv, path);
+    };
+    const hits = (mastered: number, want: (e: { level: string; top: boolean }) => boolean) =>
+      Array.from({ length: 400 }, () => run(mastered)).filter(want).length / 400;
+    // domina B2 (empezaría en C1) y domina C1 («C1 o más»): hay que separarlos
+    expect(hits(3, (e) => e.level === 'C1' && !e.top)).toBeGreaterThan(0.65);
+    expect(hits(4, (e) => e.level === 'C1' && e.top)).toBeGreaterThan(0.5);
+    expect(hits(4, (e) => e.level === 'C1')).toBeGreaterThan(0.95);
+    expect(hits(2, (e) => e.level === 'B2')).toBeGreaterThan(0.7);
+    expect(hits(0, (e) => e.level === 'A2')).toBeGreaterThan(0.6);
   });
 });

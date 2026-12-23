@@ -10,6 +10,7 @@ import {
   nextPlacementLevel,
   PLACEMENT_BLOCKS,
   PLACEMENT_DOWN,
+  PLACEMENT_ITEMS,
   PLACEMENT_START,
   PLACEMENT_UP,
   placementEstimate,
@@ -24,8 +25,9 @@ import { SessionPlayer } from '../session/SessionPlayer';
 import { SkillLevels } from './SkillLevels';
 
 /**
- * Prueba de ubicación adaptativa (PLAN_CURSO_INGLES.md, 6.2): tres bloques de 12 ítems. Empieza en B1; con
- * 75 % o más sube un nivel, con menos de 50 % baja. Recomienda un nivel; no desbloquea nada por sí sola.
+ * Prueba de ubicación adaptativa (PLAN_CURSO_INGLES.md, 6.2): cuatro bloques de 14 ítems. Empieza en B1; con
+ * 75 % o más sube un nivel, con menos de 50 % baja. El nivel se estima con todos los bloques y se da un perfil por
+ * habilidad. Recomienda un nivel; no desbloquea nada por sí sola.
  */
 export function PlacementPage() {
   const { lang, content } = useActiveLanguage();
@@ -96,8 +98,9 @@ export function PlacementPage() {
             ))}
           </ol>
           <p className="text-sm text-ink-3">
-            Es una estimación con 36 preguntas: no marca lecciones ni cambia tu mazo. Con {Math.round(PLACEMENT_UP * 100)} % o más
-            en un bloque se subía de nivel y con menos de {Math.round(PLACEMENT_DOWN * 100)} % se bajaba.
+            Es una estimación con {done.path.reduce((a, b) => a + (b.n ?? PLACEMENT_ITEMS), 0)} preguntas: no marca lecciones ni
+            cambia tu mazo. Con {Math.round(PLACEMENT_UP * 100)} % o más en un bloque se subía de nivel y con menos de{' '}
+            {Math.round(PLACEMENT_DOWN * 100)} % se bajaba. El nivel sale de todos los bloques juntos.
           </p>
         </div>
         <div className="grid gap-2.5 pb-2">
@@ -130,7 +133,7 @@ export function PlacementPage() {
         onFinish={(summary) => {
           const scored = scoreExam(plan, summary.answers ?? []);
           const score = scored.total;
-          const nextPath = [...path, { level: plan.level, score, bySkill: scored.bySkill }];
+          const nextPath = [...path, { level: plan.level, score, n: scored.count, bySkill: scored.bySkill }];
           setPath(nextPath);
           if (nextPath.length < PLACEMENT_BLOCKS) {
             start(nextPlacementLevel(levels, plan.level, score), nextPath.length + 1);
@@ -154,8 +157,9 @@ export function PlacementPage() {
         body={
           <>
             <span className="block">
-              Tres bloques de 12 preguntas (vocabulario, gramática, lectura y escucha), unos 30 minutos. Empieza en {first}: si te
-              va bien, el siguiente bloque es más difícil; si te cuesta, más fácil.
+              Cuatro bloques de 14 preguntas (vocabulario, gramática, lectura y escucha; casi un tercio es audio), unos 45
+              minutos. Empieza en {first}: si te va bien, el siguiente bloque es más difícil; si te cuesta, más fácil. Usa
+              auriculares.
             </span>
             <span className="mt-2 block">
               Te recomienda un nivel. No marca lecciones: para eso están las pruebas de nivel.
