@@ -7,7 +7,7 @@ test('práctica rápida con un mazo grande (varias tarjetas por palabra)', async
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
   await onboard(page, 'Chino');
-  // la primera unidad es de pronunciación y no trae palabras: se juega la primera lección con vocabulario
+  // la unidad 0 es de pronunciación y no deja tarjetas: se hace la primera lección de vocabulario
   await page.goto('/leccion/zh-h1-u01-l1');
   await playLesson(page);
   await page.goto('/');

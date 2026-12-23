@@ -15,7 +15,7 @@ test('escritura a mano: se abre con la lección y queda fuera del repaso normal'
   await expect(page.getByText('Nada que escribir por ahora')).toBeVisible();
 
   // primera lección: abre los caracteres de la lista oficial que trae
-  // la primera unidad es de pronunciación y no trae palabras: se juega la primera lección con vocabulario
+  // (la unidad 0 es de pronunciación y no trae palabras: se va a la primera de vocabulario)
   await page.goto('/leccion/zh-h1-u01-l1');
   await playLesson(page);
   await page.goto('/repasar');
