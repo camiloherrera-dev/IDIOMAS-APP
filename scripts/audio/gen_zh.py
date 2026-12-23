@@ -30,7 +30,7 @@ CONTENT = os.path.join(ROOT, 'src/languages/zh/content')
 OUT = os.path.join(ROOT, 'public/audio/zh')
 HAN, LAT = re.compile(r'[一-鿿]'), re.compile(r'[A-Za-zÀ-ÿ]')
 PITCH = {'F': 1.15, 'M': 0.85}
-FEM, MAS = [15, 25, 40], [60, 75, 90]  # ids de voz de Kokoro elegidas a oído
+FEM, MAS = [20, 50], [60, 75, 90]  # ids de voz de Kokoro elegidas a oído (mujer: la 20 y, de respaldo, la 50)
 LEAD, TAIL = 0.4, 0.5  # segundos de silencio antes y después: que no se corte el inicio
 LONG = 60  # caracteres a partir de los cuales un texto se genera frase por frase
 BASE_SPEED = 0.9  # el reproductor usa rate/0.9 como velocidad de reproducción
@@ -82,8 +82,9 @@ def kid(key):
     # el prefijo cambia los nombres respecto a la versión anterior: así los celulares no reusan audios viejos
     # de la caché (un año). k3: fonemas con misaki y cambios de tono
     # k4 (dic. 2026): Camilo descartó las voces de mujer 15, 25 y 40; todo lo que no es un turno de diálogo se
-    # regrabó solo con las de hombre (60, 75, 90). Los turnos de diálogo (|p…) conservan su nombre k3.
-    return hashlib.sha1((('k3:' if '|p' in key else 'k4:') + key).encode('utf-8')).hexdigest()[:10]
+    # regrabó solo con las de hombre (60, 75, 90) y los turnos de mujer con la 20 (respaldo: la 50). Los turnos de
+    # hombre (|p0.85) conservan su nombre k3.
+    return hashlib.sha1((('k3:' if key.endswith(f"|p{PITCH['M']}") else 'k4:') + key).encode('utf-8')).hexdigest()[:10]
 
 
 def voice_order(key):
@@ -91,7 +92,7 @@ def voice_order(key):
     text, _, p = key.partition('|p')
     h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
     pool = FEM if p == str(PITCH['F']) else MAS
-    first = h % len(pool)
+    first = 0 if pool is FEM else h % len(pool)  # mujer: siempre la 20 primero
     order = [pool[(first + i) % len(pool)] for i in range(len(pool))][:3]
     return [(v, BASE_SPEED, '') for v in order] + [(order[0], 1.0, '')]
 
@@ -99,7 +100,7 @@ def voice_order(key):
 def rescue_order(key):
     """intentos extra para los que fallaron: más voces, 'texto。' y otras velocidades"""
     text, _, p = key.partition('|p')
-    pool = (FEM + [4, 9]) if p == str(PITCH['F']) else MAS
+    pool = FEM if p == str(PITCH['F']) else MAS
     out = [(v, BASE_SPEED, suf) for suf in ('', '。') for v in pool] + [(v, 1.0, '') for v in pool[:3]]
     return out[: (6 if len(text) == 1 else 12)]
 
@@ -108,7 +109,7 @@ def voice_for(key):
     text, _, p = key.partition('|p')
     h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
     pool = FEM if p == str(PITCH['F']) else MAS
-    return pool[h % len(pool)]
+    return pool[0] if pool is FEM else pool[h % len(pool)]
 
 
 def tone_of(reading):
