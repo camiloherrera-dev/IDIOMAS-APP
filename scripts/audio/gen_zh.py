@@ -100,9 +100,10 @@ def voice_order(key):
 def rescue_order(key):
     """intentos extra para los que fallaron: más voces, 'texto。' y otras velocidades"""
     text, _, p = key.partition('|p')
-    pool = FEM if p == str(PITCH['F']) else MAS
-    out = [(v, BASE_SPEED, suf) for suf in ('', '。') for v in pool] + [(v, 1.0, '') for v in pool[:3]]
-    return out[: (6 if len(text) == 1 else 12)]
+    # lo que ninguna voz de hombre dice limpio se intenta con la 20 y la 50 antes de dejarlo sin audio
+    pool = FEM if p == str(PITCH['F']) else MAS if p == str(PITCH['M']) else MAS + FEM
+    out = [(v, BASE_SPEED, suf) for suf in ('', '。') for v in pool] + [(v, 1.0, '') for v in pool]
+    return out[: (10 if len(text) == 1 else 15)]
 
 
 def voice_for(key):
@@ -256,7 +257,7 @@ def main():
             pad = lambda x: np.concatenate([np.zeros(int(0.4 * sr), np.float32), x, np.zeros(int(0.5 * sr), np.float32)])
             for speed in (0.9, 0.8, 1.0):
                 for suf in ('', '.', '!'):
-                    for sid in MAS:
+                    for sid in MAS + FEM:
                         a = pad(tts.generate_ph(base + suf, sid, speed).samples)
                         st = rec.create_stream(); st.accept_waveform(sr, a); rec.decode_stream(st)
                         toks = [(t, ts) for t, ts in zip(st.result.tokens, st.result.timestamps) if re.fullmatch(r'[\u4e00-\u9fff]', t)]
