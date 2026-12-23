@@ -124,6 +124,8 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
   }, [onFinish, exam, items]);
 
   const advance = useCallback(() => {
+    // lo que siga sonando de esta tarjeta se corta: la siguiente arranca en silencio (o con su propio audio)
+    stopSpeaking();
     setAnswer(null);
     setResult(null);
     if (pos + 1 >= queue.length) finish();
@@ -147,6 +149,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
         }
         setDone((d) => new Set(d).add(entry.item.key));
         setAnswer(null);
+        stopSpeaking();
         if (pos + 1 >= queue.length) finish();
         else setPos((p) => p + 1);
         return;
@@ -205,6 +208,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
       next++;
     }
     setAnswer(null);
+    stopSpeaking();
     if (next >= queue.length) finish();
     else setPos(next);
   }, [exam, part, left, pos, queue, finish]);

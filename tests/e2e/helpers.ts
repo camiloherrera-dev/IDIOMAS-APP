@@ -67,11 +67,8 @@ export async function answerCurrent(page: Page) {
   }
 
   if (await main.locator('[data-record], [data-rate]').count()) {
-    if (await main.locator('[data-record]').count()) {
-      await main.locator('[data-record]').click();
-      await page.waitForTimeout(500);
-    }
-    if (await main.locator('[data-rate="ok"]').count()) await main.locator('[data-rate="ok"]').click();
+    // valorarse ya no exige grabar: se responde sin tocar el micrófono
+    await main.locator('[data-rate="ok"]').click();
     return;
   }
 
