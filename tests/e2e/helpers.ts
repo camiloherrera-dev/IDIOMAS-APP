@@ -83,7 +83,14 @@ export async function answerCurrent(page: Page) {
   }
 
   const options = main.getByRole('group', { name: 'Opciones' }).getByRole('button');
-  if (await options.count()) return options.first().click();
+  if (await options.count()) {
+    // ya respondida: el pie todavía no ha pintado «Continuar» (pasa en Safari lento). Se vuelve a mirar en el
+    // siguiente paso; si se insistiera en tocarla, la prueba esperaría hasta agotar el tiempo
+    const first = options.first();
+    if (await first.isDisabled({ timeout: 2000 }).catch(() => true)) return;
+    await first.click({ timeout: 5000 }).catch(() => undefined);
+    return;
+  }
 
   const bank = main.getByRole('group', { name: 'Palabras disponibles' }).getByRole('button');
   if (await bank.count()) {
