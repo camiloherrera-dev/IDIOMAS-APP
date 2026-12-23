@@ -1,4 +1,5 @@
-import { effectiveCardKinds, isTrial } from '@/core/plan';
+import { effectiveCardKinds } from '@/core/plan';
+import { useTrial } from '@/hooks/useTrial';
 import { TrialCard } from '@/features/trial/TrialCard';
 import { ArrowLeft, DownloadSimple, ShieldCheck, Trash, UploadSimple, Warning } from '@phosphor-icons/react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -55,6 +56,7 @@ export function SettingsPage() {
   const [confirmWipe, setConfirmWipe] = useState(false);
   const [name, setName] = useState<string | null>(null);
   const accountStatus = useAccount((s) => s.status);
+  const trial = useTrial() ?? false;
   const legacyCode = useSyncStore((s) => s.code);
 
   useEffect(() => {
@@ -66,7 +68,6 @@ export function SettingsPage() {
 
   if (!profile) return <ScreenSkeleton />;
   const lang = getLanguage(profile.activeLang) ?? languages[0];
-  const trial = isTrial(profile);
   const kinds: CardKind[] = effectiveCardKinds(profile.cardKinds, trial);
   const goal = profile.goals?.[lang.id];
 

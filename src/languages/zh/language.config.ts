@@ -43,17 +43,20 @@ const zh: LanguagePack = {
   normalizeAnswer: normalizeZhAnswer,
   renderTerm: Hanzi,
   termDetail: lazy(() => import('./components/TermStrokes')),
-  loadContent: async () => {
+  loadContent: async (parts) => {
     // la fuente CJK (cientos de subconjuntos) solo se carga si se estudia chino
     // si la fuente falla, se usa la del sistema: no es un error de la app
     import('./fonts').catch(() => {});
-    return buildContent({
-      units: import.meta.glob('./content/units/*.json', { import: 'default' }),
-      vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
-      grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
-      legacy: () => import('./content/legacy.json').then((m) => m.default),
-      legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
-    });
+    return buildContent(
+      {
+        units: import.meta.glob('./content/units/*.json', { import: 'default' }),
+        vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
+        grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+        legacy: () => import('./content/legacy.json').then((m) => m.default),
+        legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
+      },
+      parts,
+    );
   },
   exercises: [zhTonePlugin],
   drills: toneDrills,

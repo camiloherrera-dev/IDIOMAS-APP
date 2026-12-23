@@ -6,21 +6,16 @@
  * la escritura a mano, el álbum de caracteres y las tarjetas de escuchar y escribir (dictado).
  *
  * Quién está en prueba:
- * - Con VITE_TRIAL=demo, todos: es la compilación del enlace de demo (un segundo proyecto de Vercel
- *   con el mismo repo). Ver «Enlace de demo» en .env.example.
- * - Con VITE_TRIAL=1 (en Vercel), todos los perfiles creados desde TRIAL_SINCE.
- *   Los perfiles anteriores quedan con la versión completa.
- * - En cualquier caso, quien abra la app con `?demo=1` (queda guardado en ese dispositivo):
- *   sirve para mostrar la demo sin cambiar nada para los demás. `?demo=0` lo quita.
- * Se sale de la prueba con un código (`unlock`): el perfil queda con plan "full" y se sincroniza.
- *
- * Los códigos no están en el repo: solo su SHA-256. Para crear uno: npm run unlock-code
+ * - Con VITE_LOCKED=1 (la app con cuentas), quien no tiene permiso en el servidor (src/core/access). Los demás
+ *   niveles no van en la compilación: los entrega /api/content a quien lo tiene.
+ * - Con VITE_TRIAL=demo, todos: es la compilación del enlace de demo (un segundo proyecto de Vercel con el
+ *   mismo repo). Esa compilación no trae los demás niveles ni tiene cuentas.
+ * - En cualquier caso, quien abra la app con `?demo=1` (queda guardado en ese dispositivo): sirve para mostrar
+ *   cómo se ve la prueba. `?demo=0` lo quita. Solo esconde cosas; no abre nada.
  */
-import type { CardKind, Profile } from '@/db';
+import type { CardKind } from '@/db';
+import { LOCKED_EDITION, useAccess } from '@/core/access';
 import type { LanguagePack } from '@/core/types';
-
-/** SHA-256 de 'hanko:' + código (sin guiones, en mayúsculas) */
-export const UNLOCK_HASHES: string[] = ['69022dd8aa9e832bde94cdbb3616f55c0fc23b6a60bd9bd64f3eafd181c15e07'];
 
 /** tope alto, solo contra abusos: el límite real de la prueba es el nivel */
 export const TRIAL_LESSONS_PER_DAY = 8;
@@ -29,10 +24,10 @@ export const TRIAL_CAP_NOTICE = 2;
 
 const DEMO_KEY = 'hanko-demo';
 const env = import.meta.env as Record<string, string | undefined>;
-const TRIAL_GLOBAL = env.VITE_TRIAL === '1';
 /** esta compilación es el enlace de demo: todo perfil empieza en la versión de prueba */
 export const DEMO_EDITION = env.VITE_TRIAL === 'demo';
-const TRIAL_SINCE = Date.parse(env.VITE_TRIAL_SINCE ?? '2026-12-18T00:00:00Z');
+/** la app con cuentas, para el enlace de la demo (opcional) */
+export const APP_URL = env.VITE_APP_URL || undefined;
 /** enlace o correo para pedir la versión completa (opcional) */
 export const CONTACT_URL = env.VITE_CONTACT_URL || undefined;
 
@@ -59,18 +54,15 @@ export function initDemoFlag(search = typeof location === 'undefined' ? '' : loc
 export interface TrialOptions {
   demo?: boolean;
   edition?: boolean;
-  global?: boolean;
-  since?: number;
+  locked?: boolean;
+  full?: boolean;
 }
 
-/** ¿este perfil está en la versión de prueba? */
-export function isTrial(profile: Pick<Profile, 'plan' | 'createdAt'> | undefined, o: TrialOptions = {}): boolean {
-  const demo = o.demo ?? readDemoFlag();
-  if (demo) return true;
-  if (!profile || profile.plan === 'full') return false;
+/** ¿está en la versión de prueba? (en componentes, useTrial) */
+export function isTrial(o: TrialOptions = {}): boolean {
+  if (o.demo ?? readDemoFlag()) return true;
   if (o.edition ?? DEMO_EDITION) return true;
-  if (!(o.global ?? TRIAL_GLOBAL)) return false;
-  return profile.createdAt >= (o.since ?? TRIAL_SINCE);
+  return (o.locked ?? LOCKED_EDITION) && !(o.full ?? useAccess.getState().full);
 }
 
 /** niveles abiertos en la prueba: solo el primero del idioma */
@@ -80,27 +72,3 @@ export const levelLocked = (lang: Pick<LanguagePack, 'levels'>, level: string | 
 
 /** en la prueba el repaso solo tiene tarjetas de reconocer */
 export const effectiveCardKinds = (kinds: CardKind[] | undefined, trial: boolean): CardKind[] => (trial ? [] : (kinds ?? []));
-
-export function normalizeUnlockCode(input: string): string {
-  return input.toUpperCase().replace(/[^A-Z0-9]/g, '');
-}
-
-export async function hashUnlockCode(code: string): Promise<string> {
-  const data = new TextEncoder().encode(`hanko:${normalizeUnlockCode(code)}`);
-  const buf = await crypto.subtle.digest('SHA-256', data);
-  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
-}
-
-/** comprueba el código; si vale, quita la marca de demo del dispositivo. Guardar plan "full" lo hace quien llama. */
-export async function checkUnlockCode(code: string, hashes: string[] = UNLOCK_HASHES): Promise<boolean> {
-  if (normalizeUnlockCode(code).length < 12) return false;
-  const ok = hashes.includes(await hashUnlockCode(code));
-  if (ok) {
-    try {
-      localStorage.removeItem(DEMO_KEY);
-    } catch {
-      /* modo privado */
-    }
-  }
-  return ok;
-}

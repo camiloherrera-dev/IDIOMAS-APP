@@ -14,6 +14,8 @@ let pg: PGlite;
 let socket: PGLiteSocketServer;
 let auth: typeof import('./auth');
 let rows: typeof import('./rows');
+let content: typeof import('./content');
+let entitlement: typeof import('./entitlement');
 
 beforeAll(async () => {
   pg = await PGlite.create();
@@ -26,6 +28,8 @@ beforeAll(async () => {
   vi.stubEnv('MAIL_OUTBOX', OUTBOX);
   auth = await import('./auth');
   rows = await import('./rows');
+  content = await import('./content');
+  entitlement = await import('./entitlement');
 }, 60_000);
 
 afterAll(async () => {
@@ -127,5 +131,50 @@ describe('cuentas', () => {
     const { user } = { user: await pg.query<{ id: string }>(`SELECT id FROM "user" WHERE email = 'fabio@example.com'`) };
     await pg.query(`INSERT INTO lingo_limits VALUES ($1, 300, now() + interval '1 minute')`, [`rows:${user.rows[0].id}`]);
     expect((await rows.GET(new Request(`${ORIGIN}/api/rows`, { headers: { cookie } }))).status).toBe(429);
+  });
+
+  it('los niveles cerrados solo salen con permiso, y el permiso solo sale de un código', async () => {
+    const { cookie } = await signUp('gina@example.com');
+    const get = (query: string, c = cookie, headers = {}) =>
+      content.GET(new Request(`${ORIGIN}/api/content?${query}`, { headers: { cookie: c, ...headers } }));
+    expect((await get('lang=de&part=B1', '')).status).toBe(401);
+    expect((await get('lang=de&part=B1')).status).toBe(403);
+    // decir que se tiene el plan no sirve
+    const me = { id: 'me', plan: 'full', langs: ['de'], activeLang: 'de', createdAt: 1 };
+    await rows.POST(post('/api/rows', { rows: [{ tbl: 'profile', id: 'me', data: me }] }, cookie));
+    await entitlement.POST(post('/api/entitlement', { full: true, plan: 'full' }, cookie));
+    expect((await get('lang=de&part=B1')).status).toBe(403);
+    expect((await get('lang=de&part=extra')).status).toBe(403);
+
+    const { hashCode } = await import('./_lib/entitlements');
+    await pg.query(`INSERT INTO unlock_codes (hash) VALUES ($1)`, [hashCode('ABCD-EFGH-JKLM-NPQR')]);
+    expect((await entitlement.POST(post('/api/entitlement', { code: 'ABCD-EFGH-JKLM-NPQX' }, cookie))).status).toBe(404);
+    const ok = await entitlement.POST(post('/api/entitlement', { code: 'abcd-efgh-jklm-npqr' }, cookie));
+    expect(await ok.json()).toEqual({ full: true, expiresAt: null });
+
+    const res = await get('lang=de&part=B1');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('cache-control')).toContain('private');
+    expect(Object.keys(((await res.json()) as { units: object }).units).length).toBeGreaterThan(5);
+    expect((await get('lang=de&part=B1', cookie, { 'if-none-match': res.headers.get('etag')! })).status).toBe(304);
+    // no se puede salir de la carpeta de los cursos ni pedir partes raras
+    for (const q of [
+      'lang=..&part=B1',
+      'lang=de&part=../../package',
+      'lang=xx&part=A1',
+      'lang=de&part=Z9',
+      'lang=de&part=constructor',
+      '',
+    ])
+      expect([400, 404], q).toContain((await get(q)).status);
+  });
+
+  it('frena a quien prueba códigos', async () => {
+    const { cookie } = await signUp('hugo@example.com');
+    const status = [];
+    for (let i = 0; i < 11; i++)
+      status.push((await entitlement.POST(post('/api/entitlement', { code: `MALO-MALO-MALO-${1000 + i}` }, cookie))).status);
+    expect(status.slice(0, 10).every((s) => s === 404)).toBe(true);
+    expect(status[10]).toBe(429);
   });
 });

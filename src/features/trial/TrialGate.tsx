@@ -94,14 +94,29 @@ function Gate({ rule, feature, children }: { rule: TrialRule; feature?: string; 
   }
 
   if (!content) return <ScreenSkeleton />;
-  if (rule === 'unit') return lockedLevel(content.units.find((u) => u.id === params.unitId)?.level) ?? <>{children}</>;
+  // en esta compilación faltan los demás niveles: lo que no aparece es de alguno de ellos
+  const notHere = () =>
+    content.missing ? (
+      <TrialLock
+        page
+        title="Disponible en la versión completa"
+        body={`La versión de prueba incluye ${levelName(lang.levels[0].id)} completo: lecciones, guías, lecturas y repaso.`}
+      />
+    ) : (
+      <>{children}</>
+    );
+  if (rule === 'unit') {
+    const unit = content.units.find((u) => u.id === params.unitId);
+    return unit ? (lockedLevel(unit.level) ?? <>{children}</>) : notHere();
+  }
   if (rule === 'reading') {
-    return lockedLevel(readingsOf(content).find((r) => r.id === params.id)?.level) ?? <>{children}</>;
+    const reading = readingsOf(content).find((r) => r.id === params.id);
+    return reading ? (lockedLevel(reading.level) ?? <>{children}</>) : notHere();
   }
 
   // lección: nivel y tope diario (repetir una lección ya hecha siempre se puede)
   const ref = flattenLessons(content).find((r) => r.lesson.id === params.lessonId);
-  if (!ref) return <>{children}</>;
+  if (!ref) return notHere();
   const locked = lockedLevel(ref.lesson.level);
   if (locked) return locked;
   if (!progress) return <ScreenSkeleton />;

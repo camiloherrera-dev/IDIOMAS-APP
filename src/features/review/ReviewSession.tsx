@@ -278,7 +278,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       if (!card || busy || gradedAt.current === index) return;
       gradedAt.current = index;
       // palabras chinas de un carácter sin frase de ejemplo: sin tarjeta de escuchar (sonaría ambigua)
-      const kinds = effectiveCardKinds(profile?.cardKinds, isTrial(profile)).filter(
+      const kinds = effectiveCardKinds(profile?.cardKinds, isTrial()).filter(
         (k) => k !== 'listen' || !term || !lang || listenMode(term, lang) !== 'none',
       );
       const opts = { retention: profile?.retention, siblingKinds: kinds, nextDayNew: nextDay };

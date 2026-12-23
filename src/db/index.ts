@@ -13,8 +13,6 @@ export interface Profile {
   dailyLessons?: number;
   /** modo inmersión: la interfaz en el idioma que estudias */
   immersion?: boolean;
-  /** 'full' = versión completa desbloqueada con un código (src/core/plan) */
-  plan?: 'full';
   /** tarjetas de escucha y escritura nuevas por día (por defecto 15) */
   extraPerDay?: number;
   /** caracteres nuevos para escribir a mano por día; 0 = apagado (por defecto 10) */

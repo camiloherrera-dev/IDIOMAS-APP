@@ -1,6 +1,8 @@
 import { levelLocked, TRIAL_CAP_NOTICE, TRIAL_LESSONS_PER_DAY } from '@/core/plan';
 import { TrialLock } from '@/features/trial/TrialLock';
+import { Button } from '@/components/ui/Button';
 import { useTrial } from '@/hooks/useTrial';
+import { useContentStore } from '@/stores/content';
 import {
   Crown,
   BookOpenText,
@@ -55,6 +57,7 @@ export function PathPage() {
   const currentRef = useRef<HTMLDivElement & HTMLLIElement>(null);
   const desk = useDesktop();
   const trial = useTrial() ?? false;
+  const reload = useContentStore((s) => s.reload);
   const ready = Boolean(content && state);
   const [picked, setPicked] = useState<string | null>(null);
   const bosses = useLiveQuery(
@@ -75,10 +78,15 @@ export function PathPage() {
   const current = nextLesson(content, state.completed, state.lastCompletedId);
   const currentId = current?.lesson.id;
   const guideIds = new Set(content.guides.map((g) => g.id));
-  const levels = levelsOf(content);
+  // también los niveles que no están cargados: se ven con candado, o con «reintentar» si faltó bajarlos
+  const loadedLevels = levelsOf(content);
+  const levels = content.missing
+    ? lang.levels.map((l) => l.id).filter((l) => loadedLevels.includes(l) || l in content.missing!)
+    : loadedLevels;
   const level = picked ?? current?.lesson.level ?? levels[0];
   const levelName = (id: string) => lang.levels.find((l) => l.id === id)?.name ?? id;
   const levelRefs = all.filter((r) => r.lesson.level === level);
+  const levelTotal = levelRefs.length || (content.missing?.[level] ?? 0);
   const levelDone = levelRefs.filter((r) => state.completed.has(r.lesson.id)).length;
   const locked = levelLocked(lang, level, trial);
   const capLeft = trial ? Math.max(0, TRIAL_LESSONS_PER_DAY - state.lessonsToday) : undefined;
@@ -107,7 +115,7 @@ export function PathPage() {
           />
           <div className="mt-3 flex items-center justify-between gap-3 px-1">
             <p className="text-sm text-ink-2 tabular-nums">
-              {levelDone} de {levelRefs.length} lecciones
+              {levelDone} de {levelTotal} lecciones
             </p>
             {levelDone < levelRefs.length && !locked && (
               <Link to={`/prueba/${level}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
@@ -155,8 +163,18 @@ export function PathPage() {
       {locked && (
         <TrialLock
           title={`${levelName(level)} está en la versión completa`}
-          body={`La versión de prueba incluye ${levelName(levels[0])} completo. Aquí seguirían ${levelRefs.length} lecciones más.`}
+          body={`La versión de prueba incluye ${levelName(levels[0])} completo. Aquí seguirían ${levelTotal} lecciones más.`}
         />
+      )}
+
+      {!locked && content.missing?.[level] !== undefined && (
+        <div className="mx-5 mt-4 rounded-[0.9rem] bg-sunken px-4 py-3.5 lg:max-w-xl" role="status">
+          <p className="font-semibold">No se pudo bajar {levelName(level)}</p>
+          <p className="mt-0.5 text-sm text-ink-2">Revisa tu conexión. Una vez descargado, queda en este dispositivo.</p>
+          <Button className="mt-3" onClick={() => void reload()}>
+            Reintentar
+          </Button>
+        </div>
       )}
 
       <div className="mt-4 flex flex-col gap-10 px-5 pb-6">

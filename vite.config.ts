@@ -6,6 +6,7 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { lockedCourse } from './scripts/vite-course.ts';
 
 /**
  * Con VITE_AUDIO_BASE los MP3 se sirven desde otro sitio (Cloudflare R2): se quitan de la compilación para que
@@ -40,18 +41,15 @@ function audioOutside(): Plugin {
 const base = process.env.BASE_PATH ?? '/';
 
 /**
- * Enlace de demo (VITE_TRIAL=demo): solo se puede estudiar el primer nivel de cada idioma (A1, HSK 1). El contenido
- * de los demás niveles no se precarga en el teléfono; sigue en el despliegue y se baja solo si alguien lo abre.
- * Los fragmentos de contenido se llaman como su archivo de origen: a2.json, a2-u03.json, h4-u01.json, hsk4.json…
+ * Con VITE_LOCKED=1 (app con cuentas) y en el enlace de demo (VITE_TRIAL=demo), los niveles después del primero no
+ * van en la compilación. En la app con cuentas los sirve /api/content a quien tiene permiso; en la demo no están.
  */
-const DEMO = process.env.VITE_TRIAL === 'demo';
-const LOCKED_LEVEL_CHUNKS = ['a2', 'b1', 'b2', 'c1', 'h2', 'h3', 'h4', 'h5', 'hsk2', 'hsk3', 'hsk4', 'hsk5'].map(
-  (l) => `assets/${l}-*.js`,
-);
+const LOCKED = !process.env.VITEST && (process.env.VITE_LOCKED === '1' || process.env.VITE_TRIAL === 'demo');
 
 export default defineConfig({
   base,
   plugins: [
+    lockedCourse(LOCKED),
     react(),
     audioOutside(),
     tailwindcss(),
@@ -78,7 +76,7 @@ export default defineConfig({
       workbox: {
         // Las fuentes CJK pesan decenas de MB divididas en subconjuntos: se cachean bajo demanda.
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'assets/plus-jakarta-sans*.woff2'],
-        globIgnores: ['**/noto-sans-sc*', ...(DEMO ? LOCKED_LEVEL_CHUNKS : [])],
+        globIgnores: ['**/noto-sans-sc*'],
         navigateFallback: `${base}index.html`,
         navigateFallbackDenylist: [/\/api\//],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,

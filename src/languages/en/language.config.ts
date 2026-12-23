@@ -42,15 +42,18 @@ const en: LanguagePack = {
   ],
   answerCheck: { diacritics: 'lenient', typoTolerance: true },
   normalizeAnswer: normalizeEnglish,
-  loadContent: () =>
-    buildContent({
-      units: import.meta.glob('./content/units/*.json', { import: 'default' }),
-      vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
-      grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
-      legacy: () => import('./content/legacy.json').then((m) => m.default),
-      legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
-      exams: import.meta.glob('./content/exams/*.json', { import: 'default' }),
-    }),
+  loadContent: (parts) =>
+    buildContent(
+      {
+        units: import.meta.glob('./content/units/*.json', { import: 'default' }),
+        vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
+        grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+        legacy: () => import('./content/legacy.json').then((m) => m.default),
+        legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
+        exams: import.meta.glob('./content/exams/*.json', { import: 'default' }),
+      },
+      parts,
+    ),
   wordGrammar: englishWordGrammar,
   introFacts: (t) => englishWordGrammar(t)?.facts ?? [],
 };

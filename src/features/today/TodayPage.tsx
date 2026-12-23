@@ -1,4 +1,4 @@
-import { isTrial } from '@/core/plan';
+import { useTrial } from '@/hooks/useTrial';
 import { TrialCard } from '@/features/trial/TrialCard';
 import {
   Barbell,
@@ -59,6 +59,7 @@ export function TodayPage() {
   const reduce = useReducedMotion();
   const weak = useLiveQuery(() => (lang ? weakSkills(lang.id) : []), [lang?.id]);
   const coverage = useCoverage(lang, content);
+  const trial = useTrial() ?? false;
   const hasWeak = Boolean(weak && weak.length > 0);
   const game = useGame(lang?.id, content, profile, hasWeak);
   const rank = useRank(lang, content);
@@ -176,7 +177,7 @@ export function TodayPage() {
         <motion.h1 {...enter(0)} className="title-rule pt-5 text-[2rem] leading-[1.1] font-bold tracking-tight text-balance">
           <Greeting name={profile.name} />
         </motion.h1>
-        {isTrial(profile) && <TrialCard firstLevel={lang.levels[0]?.name} className="card mt-4 lg:max-w-xl" />}
+        {trial && <TrialCard firstLevel={lang.levels[0]?.name} className="card mt-4 lg:max-w-xl" />}
 
         <div className="lg:mt-2 lg:grid lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:items-start lg:gap-6">
           <div>

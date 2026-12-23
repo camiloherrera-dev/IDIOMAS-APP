@@ -376,6 +376,18 @@ export function formatNextAt(at: number, now = new Date()): string {
  * como mucho una tarjeta al día (las hermanas se "entierran" hasta mañana), salvo las
  * que están en pasos de aprendizaje, que hay que terminar hoy.
  */
+const onlyThese = new Map<string, ReadonlySet<string>>();
+/**
+ * Si faltan niveles del curso, las tarjetas de sus palabras esperan (no se borran): sin la palabra no hay qué
+ * mostrar. `terms`: ids de las palabras cargadas; null = están todas.
+ */
+export function limitCards(langId: string, terms: ReadonlySet<string> | null) {
+  if (terms) onlyThese.set(langId, terms);
+  else onlyThese.delete(langId);
+}
+const waiting = (c: CardRow) =>
+  c.termId.startsWith(`${c.langId}-`) && onlyThese.has(c.langId) && !onlyThese.get(c.langId)!.has(c.termId);
+
 export async function buildReviewQueue(
   langId: string,
   opts: QueueOptions,
@@ -390,7 +402,7 @@ export async function buildReviewQueue(
       .where('[langId+due]')
       .between([langId, 0], [langId, startOfTomorrow(now)], true, false)
       .toArray()
-  ).filter((c) => !c.suspended && !isHand(c) && availableAt(c, nextDay) <= t);
+  ).filter((c) => !c.suspended && !isHand(c) && !waiting(c) && availableAt(c, nextDay) <= t);
   const taken = new Set<string>();
   const out: CardRow[] = [];
   const take = (c: CardRow, bury: boolean) => {
@@ -510,7 +522,7 @@ export async function buildFreeQueue(
 ): Promise<CardRow[]> {
   const cards = await database.cards.where('langId').equals(langId).toArray();
   return shuffled(
-    cards.filter((c) => !c.suspended && !isHand(c) && termIds.has(c.termId)),
+    cards.filter((c) => !c.suspended && !isHand(c) && !waiting(c) && termIds.has(c.termId)),
     random,
   );
 }

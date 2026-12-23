@@ -11,6 +11,11 @@
       "audio-out/*": false
     }
   },
+  "functions": {
+    "api/content.ts": {
+      "includeFiles": "{src/languages/*/content/**,public/audio/*/manifest.json}"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/auth/:path*",
