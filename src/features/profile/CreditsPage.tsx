@@ -5,7 +5,7 @@ import { IconButton } from '@/components/ui/IconButton';
 
 interface Credit {
   name: string;
-  /** para qué se usa en Hanko */
+  /** para qué se usa en Seki */
   use: string;
   author: string;
   license: string;
@@ -133,7 +133,7 @@ export function CreditsPage() {
       <div className="mx-auto max-w-2xl px-5">
         <h1 className="font-hk-serif text-[2rem] leading-tight font-bold tracking-tight">Créditos y licencias</h1>
         <p className="mt-2 text-ink-2">
-          Hanko se apoya en trabajo de otras personas. Aquí está lo que usa, quién lo hizo y con qué licencia.
+          Seki se apoya en trabajo de otras personas. Aquí está lo que usa, quién lo hizo y con qué licencia.
         </p>
 
         <Section title="Voces grabadas">
@@ -179,7 +179,7 @@ export function CreditsPage() {
 
         <Section title="Sobre los exámenes">
           <div className="card px-4 py-4 text-sm leading-relaxed text-ink-2">
-            Hanko no está afiliada, patrocinada ni respaldada por los organizadores de ningún examen. HSK, Goethe-Zertifikat,
+            Seki no está afiliada, patrocinada ni respaldada por los organizadores de ningún examen. HSK, Goethe-Zertifikat,
             Cambridge English, TOEFL, IELTS y DELE son marcas de sus respectivos dueños. Los nombres se usan solo para indicar el
             nivel al que apunta cada parte del curso, que sigue el Marco Común Europeo de Referencia (MCER) y las listas públicas
             de cada examen. Los simulacros son preparación propia, no exámenes oficiales.
@@ -187,7 +187,7 @@ export function CreditsPage() {
         </Section>
 
         <p className="mt-7 px-1 text-sm text-ink-3">
-          El curso, los ejercicios, las ilustraciones y la mascota son de Hanko. Las traducciones y los textos todavía no los ha
+          El curso, los ejercicios, las ilustraciones y la mascota son de Seki. Las traducciones y los textos todavía no los ha
           revisado un hablante nativo de cada idioma.
         </p>
       </div>

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router';
 import { LangBadge } from '@/components/LangBadge';
 import { PreparingTag } from '@/components/PreparingTag';
+import { SekiLogo } from '@/components/brand/SekiLogo';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { IconButton } from '@/components/ui/IconButton';
@@ -98,6 +99,7 @@ export function OnboardingPage() {
         >
           {step === 0 && (
             <>
+              <SekiLogo size={64} className="mb-8" />
               <h1 className="text-[2.5rem] leading-[1.05] font-bold tracking-tight text-balance">Aprende un poco cada día.</h1>
               <p className="mt-4 max-w-[34ch] text-lg text-ink-2">
                 Lecciones cortas, repaso espaciado y práctica para escuchar, escribir y hablar. Funciona sin internet.
@@ -246,7 +248,14 @@ export function OnboardingPage() {
       </AnimatePresence>
 
       {step !== pactStep && (
-        <div className="pt-6 pb-2">
+        // en el paso del tema la lista de paletas es larga: el botón queda fijo abajo para no tener que bajar
+        <div
+          className={cn(
+            'pt-6 pb-2',
+            step === 2 &&
+              'sticky bottom-0 z-10 -mx-5 bg-gradient-to-t from-bg from-80% to-transparent px-5 pt-8 pb-[max(0.75rem,env(safe-area-inset-bottom))]',
+          )}
+        >
           <Button size="lg" onClick={next} disabled={!canNext}>
             Continuar
           </Button>

@@ -36,7 +36,7 @@ export function authOptions(): BetterAuthOptions {
   const dev = process.env.NODE_ENV !== 'production' && !env('VERCEL_ENV');
 
   return {
-    appName: 'Hanko',
+    appName: 'Seki',
     database: getPool(),
     secret: env('BETTER_AUTH_SECRET'),
     basePath: '/api/auth',
