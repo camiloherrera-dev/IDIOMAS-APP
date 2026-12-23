@@ -51,6 +51,8 @@ const AscensionPage = lazy(() => import('@/features/test/AscensionPage').then((m
 const BossPage = lazy(() => import('@/features/test/BossPage').then((m) => ({ default: m.BossPage })));
 const LevelTestPage = lazy(() => import('@/features/test/LevelTestPage').then((m) => ({ default: m.LevelTestPage })));
 const SweepPage = lazy(() => import('@/features/test/SweepPage').then((m) => ({ default: m.SweepPage })));
+const IeltsHome = lazy(() => import('@/features/ielts/IeltsHome').then((m) => ({ default: m.IeltsHome })));
+const IeltsExamPage = lazy(() => import('@/features/ielts/IeltsExamPage').then((m) => ({ default: m.IeltsExamPage })));
 const PlacementPage = lazy(() => import('@/features/test/PlacementPage').then((m) => ({ default: m.PlacementPage })));
 const SkillPage = lazy(() => import('@/features/practice/SkillPage').then((m) => ({ default: m.SkillPage })));
 const ProfilePage = lazy(() =>
@@ -150,6 +152,8 @@ export function App() {
               <Route path="repasar/sesion" element={<ReviewSession />} />
               <Route path="repasar/libre" element={<ReviewSession free />} />
               <Route path="practica" element={<PracticePage />} />
+              <Route path="ielts" element={<IeltsHome />} />
+              <Route path="ielts/:exam/:skill" element={<IeltsExamPage />} />
               <Route
                 path="lecturas/:id"
                 element={

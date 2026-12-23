@@ -620,3 +620,6 @@ export function playStamp() {
 export function playComplete() {
   [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.09, 0.22, 0.07));
 }
+
+/** URL de un MP3 suelto de public/audio (p. ej. los audios largos del simulacro del IELTS), con el mismo origen que el resto */
+export const audioFileUrl = (path: string) => `${clipBase()}/${path.replace(/^\/+/, '')}`;

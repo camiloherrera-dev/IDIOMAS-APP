@@ -131,6 +131,12 @@ export function PathPage() {
               ¿No sabes por dónde empezar? Prueba de ubicación
             </Link>
           )}
+          {lang?.id === 'en' && !trial && (
+            <Link to="/ielts" className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-medium text-ink-2">
+              <Exam size={16} weight="bold" />
+              Simulacro con el formato del IELTS Academic
+            </Link>
+          )}
         </div>
       )}
 
