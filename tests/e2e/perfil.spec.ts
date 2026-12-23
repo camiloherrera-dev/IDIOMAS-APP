@@ -18,7 +18,7 @@ const seed = () =>
     r.onerror = () => ko(r.error);
   });
 
-test('perfil de Hanko: rango, título y sellos por idioma', async ({ page }) => {
+test('perfil de Seki: rango, título y sellos por idioma', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await onboard(page, 'Chino');
@@ -28,7 +28,7 @@ test('perfil de Hanko: rango, título y sellos por idioma', async ({ page }) => 
   const card = page.getByRole('region', { name: 'Tu rango' });
   await expect(card.getByText('Sello de Bambú · 竹印')).toBeVisible();
   await expect(card.getByText(/de Bambú$/).first()).toBeVisible();
-  await expect(card.getByRole('img', { name: 'Sello de Hanko' })).toBeVisible();
+  await expect(card.getByRole('img', { name: 'Sello de Seki' })).toBeVisible();
 
   await page.getByRole('button', { name: 'Deutsch', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Deutsch', exact: true })).toHaveAttribute('aria-pressed', 'true');

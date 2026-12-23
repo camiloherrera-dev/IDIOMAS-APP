@@ -15,7 +15,7 @@ const TABLES = [
 const OPTIONAL: readonly string[] = ['skills'];
 
 const backupSchema = z.object({
-  // «lingo-lab» es el nombre de los respaldos hechos antes de llamarse Hanko
+  // «lingo-lab» es el nombre de los respaldos hechos antes de llamarse Hanko (hoy Seki)
   app: z.enum(['hanko', 'lingo-lab']),
   version: z.number().int().positive(),
   exportedAt: z.string(),
@@ -58,7 +58,7 @@ export async function downloadBackup(): Promise<void> {
 /** reemplaza todos los datos locales por los del respaldo */
 export async function importData(raw: unknown, database: LingoDB = db): Promise<{ cards: number }> {
   const parsed = backupSchema.safeParse(raw);
-  if (!parsed.success) throw new Error('El archivo no es un respaldo válido de Hanko.');
+  if (!parsed.success) throw new Error('El archivo no es un respaldo válido de Seki.');
   const { tables } = parsed.data;
   await database.transaction(
     'rw',

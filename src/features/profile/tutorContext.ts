@@ -64,9 +64,7 @@ export async function buildTutorContext(lang: LanguagePack, content: LanguageCon
   lines.push('');
   lines.push(`- Estudiante: ${profile.name || 'sin nombre'}`);
   if (next)
-    lines.push(
-      `- Lección actual en Hanko: «${next.lesson.title}» (${next.lesson.level}, ${content.units[next.unitIndex].title})`,
-    );
+    lines.push(`- Lección actual en Seki: «${next.lesson.title}» (${next.lesson.level}, ${content.units[next.unitIndex].title})`);
   lines.push(`- Lecciones completadas: ${all.filter((r) => completed.has(r.lesson.id)).length} de ${all.length}`);
   const goal = profile.goals?.[lang.id];
   if (goal) lines.push(`- Meta: terminar ${goal.level} antes del ${goal.date}`);

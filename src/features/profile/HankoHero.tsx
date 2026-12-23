@@ -2,7 +2,7 @@ import { ArrowRight, Check, LockSimple } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router';
-import { HankoSeal } from '@/components/hanko/HankoSeal';
+import { SekiEmblem } from '@/components/brand/SekiLogo';
 import { Mascot } from '@/components/hanko/Mascot';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
@@ -153,9 +153,9 @@ function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: stri
       <div className="relative mx-auto w-fit">
         <Mascot rank={rank.rank} cls={rank.index} size={104} mood="happy" />
         {/* si la clase lleva algo en la mano derecha (pincel, cincel), el sello se corre para no taparlo */}
-        <HankoSeal
-          size={70}
-          className={cn('absolute bottom-1', [1, 3, 4].includes(rank.index) ? '-right-[4.75rem]' : '-right-14')}
+        <SekiEmblem
+          size={74}
+          className={cn('absolute bottom-1 -rotate-[10deg]', [1, 3, 4].includes(rank.index) ? '-right-[4.75rem]' : '-right-14')}
         />
       </div>
       <p

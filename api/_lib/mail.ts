@@ -10,7 +10,7 @@
  *   SMTP_PASS   la contraseña de aplicación (16 letras, sin espacios)
  *   SMTP_HOST   opcional, por defecto smtp.gmail.com
  *   SMTP_PORT   opcional, por defecto 465 (TLS)
- *   MAIL_FROM   opcional, p. ej. "Hanko <hanko.soporte@gmail.com>" (por defecto, Hanko <SMTP_USER>)
+ *   MAIL_FROM   opcional, p. ej. "Seki <soporte@ejemplo.com>" (por defecto, Seki <SMTP_USER>)
  * Sin SMTP_USER y SMTP_PASS la app no ofrece «¿Olvidaste tu contraseña?».
  *
  * Solo en local y en las pruebas (nunca en Vercel): MAIL_OUTBOX=<archivo> guarda cada correo como una línea JSON
@@ -47,21 +47,21 @@ export async function sendPasswordReset(to: string, name: string | undefined, ur
   const text = [
     hello,
     '',
-    'Alguien pidió cambiar la contraseña de tu cuenta de Hanko. Para elegir una nueva, abre este enlace:',
+    'Alguien pidió cambiar la contraseña de tu cuenta de Seki. Para elegir una nueva, abre este enlace:',
     url,
     '',
     'El enlace vale una hora y solo se puede usar una vez. Si no fuiste tú, ignora este correo: tu contraseña sigue igual.',
   ].join('\n');
   const html = `<div style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:16px;line-height:1.5;color:#1c1c22;max-width:480px">
 <p>${escapeHtml(hello)}</p>
-<p>Alguien pidió cambiar la contraseña de tu cuenta de Hanko. Para elegir una nueva, toca el botón:</p>
+<p>Alguien pidió cambiar la contraseña de tu cuenta de Seki. Para elegir una nueva, toca el botón:</p>
 <p><a href="${escapeHtml(url)}" style="display:inline-block;background:#c8382a;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px">Elegir contraseña nueva</a></p>
 <p style="color:#5c5c66;font-size:14px">El enlace vale una hora y solo se puede usar una vez. Si no fuiste tú, ignora este correo: tu contraseña sigue igual.</p>
 </div>`;
   const mail = {
-    from: env('MAIL_FROM') ?? `Hanko <${env('SMTP_USER') ?? 'local'}>`,
+    from: env('MAIL_FROM') ?? `Seki <${env('SMTP_USER') ?? 'local'}>`,
     to,
-    subject: 'Cambia tu contraseña de Hanko',
+    subject: 'Cambia tu contraseña de Seki',
     text,
     html,
   };

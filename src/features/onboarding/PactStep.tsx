@@ -9,7 +9,7 @@ export { STAMP_IMPACT_MS, STAMP_LIFT_MS, STAMP_TOTAL_MS } from '@/components/han
 const CLAUSES: { title: string; text: string }[] = [
   {
     title: 'Tú pones el esfuerzo',
-    text: 'Hanko guía; el idioma lo aprendes tú. Toma notas en cada lección.',
+    text: 'Seki guía; el idioma lo aprendes tú. Toma notas en cada lección.',
   },
   { title: 'Ganas sellos y subes de rango', text: 'Un sello nuevo por cada nivel que apruebas.' },
   {
@@ -21,7 +21,7 @@ const CLAUSES: { title: string; text: string }[] = [
 /**
  * Último paso de la bienvenida: el pacto. La persona lo sella tocando la pantalla:
  * la mascota (que es un sello, con la base entintada) esconde los pies, salta a la zona, estampa la marca
- * roja de Hanko, vuelve a su sitio, le salen los pies y celebra. Solo entonces aparece el botón para entrar.
+ * roja de Seki, vuelve a su sitio, le salen los pies y celebra. Solo entonces aparece el botón para entrar.
  */
 export function PactStep({ onDone }: { onDone: () => void }) {
   const [phase, setPhase] = useState<StampPhase>('idle');
@@ -73,7 +73,7 @@ export function PactStep({ onDone }: { onDone: () => void }) {
           ref={stamp}
           className="mt-3 border-t border-dashed border-line pt-3"
           imprintSrc={hankoAsset('imprint.webp')}
-          imprintAlt="Sello de Hanko"
+          imprintAlt="Sello de Seki"
           zoneLabel="Sellar el pacto"
           prompt={
             <>
