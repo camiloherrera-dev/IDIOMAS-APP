@@ -5,7 +5,8 @@ import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { IconButton } from '@/components/ui/IconButton';
 import { Sheet } from '@/components/ui/Sheet';
-import { playCorrect, playWrong, prefetchAudio, stopSpeaking } from '@/core/audio';
+import { playCorrect, playWrong, prefetchAudio, stopSpeaking, warmAudio } from '@/core/audio';
+import { spokenRefs } from '@/core/audio/warm';
 import { getPlugin } from '@/core/exercises';
 import { XP } from '@/core/gamification';
 import { recordSkill } from '@/core/skills';
@@ -77,19 +78,16 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
 
   const entry = queue[pos];
 
-  // baja ya los audios del ejercicio actual y los 2 siguientes. En chino basta con los textos con caracteres
-  // chinos; en los demás idiomas se pasan todos y prefetchAudio solo baja los que tienen audio.
+  // al empezar, deja descargando los audios de toda la sesión; y siempre en memoria los del ejercicio actual y los 2 siguientes
   useEffect(() => {
-    const zh = lang.locale.startsWith('zh');
-    const texts: string[] = [];
-    const walk = (o: unknown) => {
-      if (typeof o === 'string') {
-        if (zh ? /[\u4e00-\u9fff]/.test(o) : o.length > 1 && o.length < 400) texts.push(o);
-      } else if (Array.isArray(o)) o.forEach(walk);
-      else if (o && typeof o === 'object') Object.values(o).forEach(walk);
-    };
-    queue.slice(pos, pos + 3).forEach((e) => walk(e.item));
-    void prefetchAudio(texts.slice(0, zh ? 60 : 120), lang.locale);
+    void warmAudio(spokenRefs(items, lang.locale), lang.locale);
+  }, [items, lang.locale]);
+  useEffect(() => {
+    const refs = spokenRefs(
+      queue.slice(pos, pos + 3).map((e) => e.item),
+      lang.locale,
+    );
+    void prefetchAudio(refs.slice(0, 120), lang.locale);
   }, [queue, pos, lang.locale]);
   const prefs = useMemo(
     () => ({ voiceRate: profile?.voiceRate ?? 0.9, sounds: profile?.sounds ?? true, showPinyin: profile?.showPinyin ?? true }),
