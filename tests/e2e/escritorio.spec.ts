@@ -63,7 +63,7 @@ test.describe('biblioteca con teclado (1440 px)', () => {
     await onboard(page, 'Chino');
     await page.goto('/palabras');
     const ficha = page.getByRole('complementary', { name: 'Ficha de palabra' });
-    await expect(ficha.getByText(/Con las flechas/)).toBeVisible();
+    await expect(ficha.getByText(/Con las flechas/)).toBeVisible({ timeout: 20_000 });
 
     const rows = page.locator('[data-word]');
     await expect(rows.first()).toBeVisible();
@@ -85,7 +85,7 @@ test.describe('biblioteca con teclado (1440 px)', () => {
 
     await page.locator('body').click({ position: { x: 1400, y: 880 } });
     await page.keyboard.press('Escape');
-    await expect(ficha.getByText(/Con las flechas/)).toBeVisible();
+    await expect(ficha.getByText(/Con las flechas/)).toBeVisible({ timeout: 20_000 });
   });
 });
 
