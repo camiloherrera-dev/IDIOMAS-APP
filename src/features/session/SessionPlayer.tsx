@@ -27,6 +27,8 @@ export interface SessionSummary {
   bestCombo: number;
   /** modo examen: cada ejercicio con su resultado (los que se quedaron sin responder por tiempo, como fallados) */
   answers?: { key: string; correct: boolean }[];
+  /** fuera del modo examen: cada ejercicio con si se acertó al primer intento (las repeticiones no cuentan) */
+  firstTry?: { key: string; correct: boolean }[];
 }
 
 /**
@@ -68,6 +70,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
   const stats = useRef({ xp: 0, answered: 0, correctFirstTry: 0, combo: 0, bestCombo: 0, start: Date.now() });
   const finished = useRef(false);
   const examAnswers = useRef(new Map<string, boolean>());
+  const firstTry = useRef(new Map<string, boolean>());
   // modo examen: fin de la parte en curso (ms) y reloj para la cuenta atrás
   const deadlines = useRef(new Map<string, number>());
   const [now, setNow] = useState(() => Date.now());
@@ -119,7 +122,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
       correctFirstTry: exam ? (answers?.filter((a) => a.correct).length ?? 0) : s.correctFirstTry,
       ms: Date.now() - s.start,
       bestCombo: s.bestCombo,
-      ...(answers ? { answers } : {}),
+      ...(answers ? { answers } : { firstTry: [...firstTry.current].map(([key, correct]) => ({ key, correct })) }),
     });
   }, [onFinish, exam, items]);
 
@@ -161,7 +164,10 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
 
       const s = stats.current;
       const key = entry.item.key;
-      if (!entry.retry) s.answered++;
+      if (!entry.retry) {
+        s.answered++;
+        firstTry.current.set(key, r.correct);
+      }
       if (r.correct) {
         if (!entry.retry) s.correctFirstTry++;
         s.combo++;

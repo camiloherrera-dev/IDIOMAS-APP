@@ -72,10 +72,73 @@ export interface ExamPart {
   seconds: number;
 }
 
+/** habilidades con las que se da el nivel por separado al final de una prueba */
+export type ExamSkill = 'listening' | 'reading' | 'writing' | 'grammar' | 'vocab';
+export const SKILL_ORDER: ExamSkill[] = ['listening', 'reading', 'writing', 'grammar', 'vocab'];
+export const SKILL_LABEL: Record<ExamSkill, string> = {
+  listening: 'Comprensión auditiva',
+  reading: 'Comprensión de lectura',
+  writing: 'Expresión escrita',
+  grammar: 'Gramática',
+  vocab: 'Vocabulario',
+};
+
+/** partes de las pruebas y simulacros y la habilidad que miden */
+const PART_SKILL: Record<string, ExamSkill> = {
+  vocab: 'vocab',
+  grammar: 'grammar',
+  reading: 'reading',
+  listening: 'listening',
+  writing: 'writing',
+  listen: 'listening',
+  escucha: 'listening',
+  read: 'reading',
+  lectura1: 'reading',
+  lectura2: 'reading',
+  notice: 'reading',
+  orden: 'reading',
+  write: 'writing',
+  mc: 'grammar',
+  open: 'grammar',
+  form: 'grammar',
+  trans: 'grammar',
+};
+/** tareas del banco (en la ubicación, donde las partes son bloques mezclados) */
+const TASK_SKILL: Record<string, ExamSkill> = {
+  vocabulario: 'vocab',
+  traduccion: 'vocab',
+  gramatica: 'grammar',
+  hueco: 'grammar',
+  error: 'writing',
+  forma: 'grammar',
+  transformacion: 'grammar',
+};
+
+/** habilidad de una pregunta: por la parte; si la parte mezcla, por la tarea del banco o el tipo de ejercicio */
+export function skillOf(part: string, data: { type: string }, task?: string): ExamSkill {
+  const byPart = PART_SKILL[part];
+  if (byPart) return byPart;
+  if (task && TASK_SKILL[task]) return TASK_SKILL[task];
+  switch (data.type) {
+    case 'dialogue':
+    case 'listen-choose':
+      return 'listening';
+    case 'reading':
+    case 'cloze-box':
+      return 'reading';
+    case 'gap-write':
+    case 'word-order':
+      return 'writing';
+    default:
+      return 'vocab';
+  }
+}
+
 /** lo que hace falta para mostrar un ítem en el resultado */
 export interface ExamQuestion {
   key: string;
   part: string;
+  skill: ExamSkill;
   prompt: string;
   solution: string;
   guide?: string;
@@ -224,7 +287,7 @@ function describe(data: ExerciseData): { prompt: string; solution: string } {
 function assemble(
   level: string,
   mode: ExamMode,
-  sections: { part: ExamPart; exercises: { data: ExerciseData; guide?: string; tr?: string }[] }[],
+  sections: { part: ExamPart; exercises: { data: ExerciseData; guide?: string; tr?: string; task?: string }[] }[],
   rand: Rand,
   stepLabel: (i: number, n: number) => string = (i, n) => `Parte ${i} de ${n}`,
 ): ExamPlan {
@@ -246,13 +309,13 @@ function assemble(
       const key = `exam-${level}-${part.id}-${i}`;
       const data = shuffleChoices(x.data, rand);
       items.push({ kind: 'exercise', key, data });
-      questions[key] = { key, part: part.id, ...describe(data), guide: x.guide, tr: x.tr };
+      questions[key] = { key, part: part.id, skill: skillOf(part.id, data, x.task), ...describe(data), guide: x.guide, tr: x.tr };
     });
   });
   return { level, mode, parts, items, questions };
 }
 
-const fromItem = (it: ExamItem) => ({ data: it.ex as ExerciseData, guide: it.guide, tr: it.tr });
+const fromItem = (it: ExamItem) => ({ data: it.ex as ExerciseData, guide: it.guide, tr: it.tr, task: it.task });
 
 function textExercises(t: ExamText, n?: number) {
   const qs = n ? t.questions.slice(0, n) : t.questions;
@@ -689,10 +752,60 @@ export interface ExamScore {
   correct: number;
   count: number;
   byPart: { id: string; title: string; correct: number; total: number; pct: number }[];
+  /** la misma nota por habilidad (solo las que salieron en la prueba) */
+  bySkill: SkillScore[];
   passed: boolean;
   /** partes por debajo del 65 % */
   weak: string[];
   missed: ExamQuestion[];
+}
+
+export interface SkillScore {
+  skill: ExamSkill;
+  label: string;
+  correct: number;
+  total: number;
+  pct: number;
+}
+
+/** aciertos por habilidad a partir de cada pregunta y si se acertó */
+export function scoreBySkill(items: { skill: ExamSkill; correct: boolean }[]): SkillScore[] {
+  return SKILL_ORDER.flatMap((skill) => {
+    const of = items.filter((i) => i.skill === skill);
+    if (!of.length) return [];
+    const correct = of.filter((i) => i.correct).length;
+    return [{ skill, label: SKILL_LABEL[skill], correct, total: of.length, pct: correct / of.length }];
+  });
+}
+
+/**
+ * nivel por habilidad en la ubicación: el más alto de los bloques en que esa habilidad llegó al 65 %.
+ * Si en ninguno llegó, queda por debajo del nivel más bajo que se presentó.
+ */
+export function placementSkillLevels(
+  levels: string[],
+  blocks: { level: string; bySkill?: SkillScore[] }[],
+): { skill: ExamSkill; label: string; level: string | null; below?: string; correct: number; total: number }[] {
+  return SKILL_ORDER.flatMap((skill) => {
+    const rows = blocks.flatMap((b) => {
+      const s = b.bySkill?.find((x) => x.skill === skill);
+      return s ? [{ level: b.level, ...s }] : [];
+    });
+    if (!rows.length) return [];
+    const rank = (lv: string) => levels.indexOf(lv);
+    const passed = rows.filter((r) => r.pct >= PASS_PART).sort((a, b) => rank(b.level) - rank(a.level));
+    const lowest = [...rows].sort((a, b) => rank(a.level) - rank(b.level))[0].level;
+    return [
+      {
+        skill,
+        label: SKILL_LABEL[skill],
+        level: passed[0]?.level ?? null,
+        ...(passed.length ? {} : { below: lowest }),
+        correct: rows.reduce((n, r) => n + r.correct, 0),
+        total: rows.reduce((n, r) => n + r.total, 0),
+      },
+    ];
+  });
 }
 
 export function scoreExam(plan: ExamPlan, answers: ExamAnswer[]): ExamScore {
@@ -713,6 +826,7 @@ export function scoreExam(plan: ExamPlan, answers: ExamAnswer[]): ExamScore {
     correct,
     count: keys.length,
     byPart,
+    bySkill: scoreBySkill(keys.map((k) => ({ skill: plan.questions[k].skill, correct: Boolean(got.get(k)) }))),
     passed,
     weak,
     missed: keys.filter((k) => !got.get(k)).map((k) => plan.questions[k]),

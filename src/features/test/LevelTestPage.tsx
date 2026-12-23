@@ -8,15 +8,35 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
-import { hasExam, hasFormatSim } from '@/core/exams';
+import { hasExam, hasFormatSim, scoreBySkill, type ExamSkill } from '@/core/exams';
 import { completeLevelTest, completePractice } from '../session/complete';
 import { ExamFlow } from './ExamFlow';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
 import { SessionSummaryView } from '../session/SessionSummaryView';
+import { levelVerdict, SkillLevels } from './SkillLevels';
 
 /** fracción de aciertos al primer intento con la que se da el nivel por sabido */
 /** el HSK real se aprueba con 60 %; aquí se pide más porque aprobar da el nivel por sabido */
 export const PASS_SCORE = 0.8;
+
+const skillNote = (level: string) =>
+  `Al primer intento. Con ${Math.round(PASS_SCORE * 100)} % o más en una habilidad, esa habilidad está en ${level}.`;
+
+/** las tres partes de la prueba sin banco (buildLevelTest), en orden */
+const SECTION_SKILLS: ExamSkill[] = ['listening', 'reading', 'writing'];
+
+/** nivel por habilidad de la prueba sin banco: cada ejercicio cuenta para la habilidad de su parte */
+function skillRows(items: SessionItem[], summary: SessionSummary, levelShort: string) {
+  const got = new Map((summary.firstTry ?? []).map((a) => [a.key, a.correct]));
+  let section = -1;
+  const graded: { skill: ExamSkill; correct: boolean }[] = [];
+  for (const it of items) {
+    if (it.kind === 'section') section++;
+    else if (it.kind === 'exercise' && got.has(it.key))
+      graded.push({ skill: SECTION_SKILLS[Math.max(0, section)] ?? 'vocab', correct: got.get(it.key)! });
+  }
+  return scoreBySkill(graded).map((r) => ({ ...r, ...levelVerdict(r.pct, PASS_SCORE, levelShort) }));
+}
 
 /** prueba para saltar un nivel: si se aprueba, el nivel queda completo y sus palabras entran al mazo como sabidas */
 export function LevelTestPage() {
@@ -35,6 +55,7 @@ export function LevelTestPage() {
   }, [lang, content, level, items, banked]);
 
   const name = lang?.levels.find((l) => l.id === level)?.name ?? level;
+  const short = name.split(' · ')[0];
   // idioma con banco de ítems (inglés): prueba exigente por partes (PLAN_CURSO_INGLES.md, 6.3 y 6.5)
   if (lang && content && banked) {
     return (
@@ -109,6 +130,7 @@ export function LevelTestPage() {
             : `Acertaste el ${Math.round(score * 100)} %. Tu ruta y tu mazo no cambiaron.`
         }
         summary={result.summary}
+        notice={<SkillLevels rows={skillRows(items, result.summary, short)} note={skillNote(short)} />}
         primary={{ label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) }}
         secondary={{ label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) }}
       />
@@ -126,6 +148,7 @@ export function LevelTestPage() {
             : `Acertaste el ${pct} % y hacen falta ${Math.round(PASS_SCORE * 100)} %. Puedes estudiar el nivel o repetir la prueba cuando quieras.`
         }
         summary={result.summary}
+        notice={<SkillLevels rows={skillRows(items, result.summary, short)} note={skillNote(short)} />}
         primary={{ label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) }}
         secondary={{ label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) }}
       />
