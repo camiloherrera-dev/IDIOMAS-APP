@@ -38,18 +38,88 @@ ART = Path(__file__).parent / 'arte'
 OUT = Path(__file__).parents[2] / 'public/hanko'
 
 
-def clean_legs(im, top):
-    """quita el retazo claro entre las piernas y la sombra recortada del dibujo original"""
+def grow(mask, n):
+    im = Image.fromarray((mask * 255).astype('uint8'))
+    return np.array(im.filter(ImageFilter.MaxFilter(2 * n + 1))) > 127
+
+
+def clean(im):
+    """Quita lo que quedó del fondo al recortar el dibujo: el retazo claro entre las piernas, los puntitos
+    claros por fuera del contorno y la sombra. Sigue el contorno oscuro, así no toca las piernas."""
     a = np.array(im.convert('RGBA'))
     lab = oklab(a[..., :3].astype(float))
-    region = np.zeros(a.shape[:2], bool)
-    region[int(a.shape[0] * top) :] = True
-    x = np.arange(a.shape[1]) / a.shape[1]
-    middle = (x > 0.41) & (x < 0.59)
-    pale = region & middle[None, :] & (lab[..., 0] > 0.6)
-    shadow = region & (a[..., 3] < 200)
-    a[..., 3] = np.where(pale | shadow, 0, a[..., 3])
+    L, C = lab[..., 0], np.hypot(lab[..., 1], lab[..., 2])
+    solid = a[..., 3] >= 200
+    pale = solid & (L > 0.72) & (C < 0.1)
+    # 1) relleno desde fuera por lo claro, con el contorno engrosado para cerrar sus huecos
+    wall = grow(solid & (L < 0.62), 3)
+    out = ~solid
+    while True:
+        more = grow(out, 1) & pale & ~wall & ~out
+        if not more.any():
+            break
+        out |= more
+    # 2) lo claro que quedó pegado al contorno por fuera
+    for _ in range(5):
+        out |= grow(out, 1) & pale
+    lost = (out & solid).sum() / solid.sum()
+    assert lost < 0.04, f'la limpieza se metió al cuerpo ({lost:.1%})'
+    # 3) restos sueltos: solo queda la figura (la pieza o piezas grandes)
+    keep = ~out
+    seen = np.zeros_like(keep)
+    final = np.zeros_like(keep)
+    for y, x in zip(*np.nonzero(keep)):
+        if seen[y, x]:
+            continue
+        stack, piece = [(y, x)], []
+        seen[y, x] = True
+        while stack:
+            j, i = stack.pop()
+            piece.append((j, i))
+            for v, u in ((j + 1, i), (j - 1, i), (j, i + 1), (j, i - 1)):
+                if 0 <= v < keep.shape[0] and 0 <= u < keep.shape[1] and keep[v, u] and not seen[v, u]:
+                    seen[v, u] = True
+                    stack.append((v, u))
+        if len(piece) > 400:
+            ys, xs = zip(*piece)
+            final[ys, xs] = True
+    # borde suavizado
+    alpha = Image.fromarray((final * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(0.7))
+    a[..., 3] = np.where(grow(~final, 2), np.minimum(np.array(alpha), final * 255), 255 * final)
     return Image.fromarray(a, 'RGBA')
+
+
+def close_hem(im):
+    """repasa el contorno de la base donde el dibujo lo dejó cortado, encima de las piernas"""
+    a = np.array(im)
+    H, W = a.shape[:2]
+    r, g, b = (a[..., k].astype(int) for k in range(3))
+    red = (a[..., 3] > 200) & (r > 150) & (r - g > 60) & (g < 130)
+    red[: int(H * 0.72)] = False
+    xs = [x for x in range(W) if red[:, x].any()]
+    ys = [int(np.nonzero(red[:, x])[0].max()) for x in xs]
+    cut = (xs[-1] - xs[0]) * 0.17
+    pts = [(x, y) for x, y in zip(xs, ys) if xs[0] + cut < x < xs[-1] - cut]
+    for _ in range(3):  # ajuste sin los puntos que se salen
+        fit = np.polyfit(*zip(*pts), 2)
+        pts = [(x, y) for x, y in pts if abs(np.polyval(fit, x) - y) < 3]
+    lum = 0.3 * r + 0.59 * g + 0.11 * b
+    ink = Image.new('L', (W * 4, H * 4), 0)
+    line = [(x * 4, (np.polyval(fit, x) + 3) * 4) for x in range(int(xs[0] + cut), int(xs[-1] - cut))]
+    ImageDraw.Draw(ink).line(line, fill=255, width=18, joint='curve')
+    ink = np.array(ink.resize((W, H), Image.LANCZOS)).astype(float) / 255
+    ink = np.where((lum > 90) & (a[..., 3] > 0), ink, 0)[..., None]
+    a[..., :3] = (a[..., :3] * (1 - ink) + np.array([72, 47, 30]) * ink).astype('uint8')
+    return Image.fromarray(a, 'RGBA')
+
+
+def with_shadow(im, x0=0.24, x1=0.76):
+    W, H = im.size
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).ellipse((W * x0, H * 0.925, W * x1, H * 0.985), fill=(73, 58, 42, 75))
+    sh = sh.filter(ImageFilter.GaussianBlur(3))
+    sh.alpha_composite(im)
+    return sh
 
 
 def save(im, name, height, quality=86):
@@ -58,20 +128,21 @@ def save(im, name, height, quality=86):
 
 
 if __name__ == '__main__':
-    body = Image.open(ART / 'mascot-body.webp').convert('RGBA')
-    feet = clean_legs(Image.open(ART / 'mascot-feet.webp'), 0.86)
-    raw = clean_legs(Image.open(ART / 'mascot-happy.webp'), 0.865)
+    art = {n: clean(Image.open(ART / f'mascot-{n}.webp')) for n in ('body', 'happy', 'think', 'front', 'calm', 'side')}
+    # los pies sueltos salen de la figura entera ya limpia
+    front, feet = np.array(art['front']), np.array(Image.open(ART / 'mascot-feet.webp').convert('RGBA'))
+    front[..., 3] = np.minimum(front[..., 3], feet[..., 3])
+    art['feet'] = Image.fromarray(front, 'RGBA')
+    for n in ('happy', 'think', 'front', 'calm'):
+        art[n] = close_hem(art[n])
     for n in range(len(RANKS)):
-        b, f, h = tint(body, n), tint(feet, n), tint(raw, n)
+        b, f = tint(art['body'], n), tint(art['feet'], n)
         save(b, f'mascot-body-{n}', 500)
         save(f, f'mascot-feet-{n}', 500)
-        # la pose de celebración lleva su sombra dibujada
-        sh = Image.new('RGBA', h.size, (0, 0, 0, 0))
-        W, H = h.size
-        ImageDraw.Draw(sh).ellipse((W * 0.24, H * 0.925, W * 0.76, H * 0.985), fill=(73, 58, 42, 75))
-        sh = sh.filter(ImageFilter.GaussianBlur(3))
-        sh.alpha_composite(h)
-        save(sh, f'mascot-happy-{n}', 480)
+        save(with_shadow(tint(art['happy'], n)), f'mascot-happy-{n}', 480)
         mini = f.copy()
         mini.alpha_composite(b)
         save(mini, f'mascot-{n}-s', 130)
+    # poses sueltas, en su crema original
+    for n in ('think', 'front', 'calm', 'side'):
+        save(with_shadow(art[n]), f'mascot-{n}', art[n].height)
