@@ -29,4 +29,10 @@ describe('Content-Security-Policy', () => {
     expect(policy).toContain("frame-ancestors 'none'");
     expect(policy).toContain("object-src 'none'");
   });
+
+  it('deja usar el micrófono a la propia app («Lee en voz alta») y a nadie más', () => {
+    const cfg = readFileSync('vercel.json', 'utf8');
+    expect(cfg).toContain('microphone=(self)');
+    expect(cfg).toContain('camera=()');
+  });
 });
