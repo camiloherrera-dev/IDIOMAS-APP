@@ -1,3 +1,5 @@
+import { hankoAsset, stampImages } from '@/components/hanko/SealStamp';
+import { preloadImages } from '@/core/preload';
 import { Crown, LockSimple, Sparkle } from '@phosphor-icons/react';
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router';
@@ -5,7 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { ascend, recordSimulacro } from '@/core/gamification/actions';
-import { ASCENT_SCORE } from '@/core/gamification/ranks';
+import { ASCENT_SCORE, RANKS } from '@/core/gamification/ranks';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
@@ -34,6 +36,12 @@ export function AscensionPage() {
     /** nombre del nivel aprobado (se guarda: tras ascender, el «nivel siguiente» ya es otro) */
     level?: string;
   } | null>(null);
+
+  // la animación del ascenso, lista desde que se abre la prueba
+  const nextSeal = rank ? Math.min(rank.rank + 1, RANKS.length - 1) : undefined;
+  useEffect(() => {
+    if (nextSeal !== undefined) void preloadImages(stampImages(hankoAsset(`imprint-rank-${nextSeal}.webp`)));
+  }, [nextSeal]);
 
   const level = rank?.nextLevel?.id;
   useEffect(() => {

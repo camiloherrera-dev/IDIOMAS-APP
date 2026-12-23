@@ -311,15 +311,63 @@ function playable(url: string): string {
   return obj;
 }
 
-/** prepara los audios de lo que viene (p. ej. las próximas tarjetas) para que suenen al instante */
-export async function prefetchAudio(texts: (string | undefined)[], locale: string): Promise<void> {
-  await preloadAudio(locale);
-  await Promise.all(
-    texts.map((t) => {
-      const url = t ? clipUrl(t, locale) : undefined;
-      return url ? fetchClip(url) : undefined;
-    }),
+/** un texto que se leerá en voz alta; con `reading`, el audio de esa lectura (caracteres con varias) */
+export type ClipRef = string | { text: string; reading?: string };
+
+/** los audios que puede necesitar un texto: el normal y los de los hablantes de los diálogos */
+function clipUrlsFor(ref: ClipRef, locale: string): string[] {
+  const { text, reading } = typeof ref === 'string' ? { text: ref, reading: undefined } : ref;
+  return [clipUrl(text, locale, 1, reading), clipUrl(text, locale, 1.15), clipUrl(text, locale, 0.85)].filter(
+    (u): u is string => u !== undefined,
   );
+}
+const uniqueUrls = (refs: (ClipRef | undefined)[], locale: string) => [
+  ...new Set(refs.flatMap((r) => (r ? clipUrlsFor(r, locale) : []))),
+];
+
+/** prepara en memoria los audios de lo que viene ya (p. ej. las próximas tarjetas) para que suenen al instante */
+export async function prefetchAudio(refs: (ClipRef | undefined)[], locale: string): Promise<void> {
+  await preloadAudio(locale);
+  await Promise.all(uniqueUrls(refs, locale).map(fetchClip));
+}
+
+// Descarga adelantada de lo que se usará más tarde (la lección siguiente, el repaso del día): solo la deja en la
+// caché del teléfono, de a pocos y con prioridad baja, para no competir con lo que suena ahora.
+const WARM_PARALLEL = 6;
+/** tope por pedido: una lección larga ronda los 100 audios (alrededor de 1 MB) */
+const WARM_MAX = 160;
+const warmed = new Set<string>();
+let warmQueue: string[] = [];
+let warming = 0;
+
+function pumpWarm() {
+  while (warming < WARM_PARALLEL && warmQueue.length > 0) {
+    const url = warmQueue.shift()!;
+    if (warmed.has(url) || blobs.has(url)) continue;
+    warmed.add(url);
+    warming++;
+    void fetch(url, { priority: 'low' })
+      .then(async (r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        await r.arrayBuffer();
+      })
+      .catch(() => warmed.delete(url))
+      .finally(() => {
+        warming--;
+        pumpWarm();
+      });
+  }
+}
+
+/** deja descargados estos audios sin cargarlos en memoria. No hace nada sin red o con el ahorro de datos activado. */
+export async function warmAudio(refs: (ClipRef | undefined)[], locale: string): Promise<void> {
+  if (typeof fetch === 'undefined' || typeof navigator === 'undefined' || navigator.onLine === false) return;
+  if ((navigator as { connection?: { saveData?: boolean } }).connection?.saveData) return;
+  await preloadAudio(locale);
+  const urls = uniqueUrls(refs, locale).slice(0, WARM_MAX);
+  // lo último que se pide va primero
+  warmQueue = [...urls, ...warmQueue.filter((u) => !urls.includes(u))].slice(0, WARM_MAX * 2);
+  pumpWarm();
 }
 
 /** ¿hay audio pregrabado para este texto? (sirve aunque el navegador no tenga voz para el idioma) */

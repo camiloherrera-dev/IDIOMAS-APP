@@ -1,3 +1,4 @@
+import { warmCards, warmLesson } from '@/core/audio/warm';
 import { useTrial } from '@/hooks/useTrial';
 import { TrialCard } from '@/features/trial/TrialCard';
 import {
@@ -65,6 +66,21 @@ export function TodayPage() {
   const rank = useRank(lang, content);
   const desk = useDesktop();
   const load = useStudyLoad(lang?.id);
+
+  // mientras miras Hoy, deja descargados los audios de lo que viene: el repaso pendiente y la lección siguiente
+  const upNext = content && state ? nextLesson(content, state.completed, state.lastCompletedId)?.lesson : undefined;
+  const dueIds = state?.dueCards
+    .slice(0, 30)
+    .map((c) => c.termId)
+    .join(' ');
+  useEffect(() => {
+    if (!lang || !content || dueIds === undefined) return;
+    const id = window.setTimeout(() => {
+      warmLesson(upNext, content, lang);
+      if (dueIds) warmCards(dueIds.split(' '), content, lang);
+    }, 1200);
+    return () => window.clearTimeout(id);
+  }, [lang, content, upNext, dueIds]);
 
   if (error) return <ContentError message={error} />;
   if (!profile || !lang || !content || !state) return <ScreenSkeleton />;

@@ -75,7 +75,12 @@ export default defineConfig({
       },
       workbox: {
         // Las fuentes CJK pesan decenas de MB divididas en subconjuntos: se cachean bajo demanda.
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'assets/plus-jakarta-sans*.woff2'],
+        globPatterns: [
+          '**/*.{js,css,html,svg,png,webmanifest}',
+          'hanko/imprint*.webp',
+          'hanko/mascot-{body,feet,happy,think}.webp',
+          'assets/plus-jakarta-sans*.woff2',
+        ],
         globIgnores: ['**/noto-sans-sc*'],
         navigateFallback: `${base}index.html`,
         navigateFallbackDenylist: [/\/api\//],
