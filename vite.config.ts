@@ -78,7 +78,8 @@ export default defineConfig({
         globPatterns: [
           '**/*.{js,css,html,svg,png,webmanifest}',
           'hanko/imprint*.webp',
-          'hanko/mascot-{body,feet,happy,think}.webp',
+          'hanko/mascot-*-*.webp',
+          'hanko/mascot-think.webp',
           'assets/plus-jakarta-sans*.woff2',
         ],
         globIgnores: ['**/noto-sans-sc*'],

@@ -73,6 +73,8 @@ export function RankUp({
         </ul>
         <SealStamp
           className="mt-4 border-t border-dashed border-line pt-3"
+          rank={to - 1}
+          happyRank={to}
           imprintSrc={hankoAsset(`imprint-rank-${Math.min(to, RANKS.length - 1)}.webp`)}
           imprintAlt={`Sello de ${r.es}`}
           zoneLabel={`Sellar el ascenso al Sello de ${r.es}`}
