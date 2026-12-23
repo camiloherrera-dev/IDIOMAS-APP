@@ -10,6 +10,7 @@ import {
   nextPlacementLevel,
   PLACEMENT_BLOCKS,
   PLACEMENT_DOWN,
+  PLACEMENT_ITEMS,
   PLACEMENT_START,
   PLACEMENT_UP,
   placementEstimate,
@@ -21,16 +22,25 @@ import { getPlacement, savePlacement, type PlacementRecord } from '@/core/exams/
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { SessionPlayer } from '../session/SessionPlayer';
 
+const SKILLS: [string, string][] = [
+  ['vocab', 'Vocabulario'],
+  ['grammar', 'Gramática'],
+  ['reading', 'Lectura'],
+  ['listening', 'Escucha'],
+];
+
 /**
- * Prueba de ubicación adaptativa (PLAN_CURSO_INGLES.md, 6.2): tres bloques de 12 ítems. Empieza en B1; con
- * 75 % o más sube un nivel, con menos de 50 % baja. Recomienda un nivel; no desbloquea nada por sí sola.
+ * Prueba de ubicación adaptativa (PLAN_CURSO_INGLES.md, 6.2): cuatro bloques de 14 ítems. Empieza en B1; con
+ * 75 % o más sube un nivel, con menos de 50 % baja. El nivel se estima con todos los bloques y se da un perfil por
+ * habilidad. Recomienda un nivel; no desbloquea nada por sí sola.
  */
 export function PlacementPage() {
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
   const levels = useMemo(() => (content ? placementLevels(content) : []), [content]);
   const [prev, setPrev] = useState<PlacementRecord | undefined | null>(null);
-  const [path, setPath] = useState<{ level: string; score: number }[]>([]);
+  const [path, setPath] = useState<{ level: string; score: number; n: number }[]>([]);
+  const [skills, setSkills] = useState<Record<string, { correct: number; total: number }>>({});
   const [plan, setPlan] = useState<ExamPlan | null>(null);
   const [done, setDone] = useState<PlacementRecord | null>(null);
 
@@ -59,6 +69,13 @@ export function PlacementPage() {
 
   if (done) {
     const below = levels.slice(0, levels.indexOf(done.level));
+    const ranked = SKILLS.flatMap(([id, label]) => {
+      const t = done.skills?.[id];
+      return t?.total ? [{ label, pct: t.correct / t.total }] : [];
+    });
+    const low = [...ranked].sort((a, b) => a.pct - b.pct)[0];
+    const high = [...ranked].sort((a, b) => b.pct - a.pct)[0];
+    const weakest = low && high && high.pct - low.pct >= 0.15 ? low.label.toLowerCase() : '';
     return (
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col px-5 pb-safe">
         <div className="flex flex-1 flex-col justify-center gap-6 py-10">
@@ -85,9 +102,31 @@ export function PlacementPage() {
               </li>
             ))}
           </ol>
+          {done.skills && Object.keys(done.skills).length > 0 && (
+            <div className="card grid gap-2.5 p-5 text-sm">
+              <p className="font-semibold">Tu perfil</p>
+              {SKILLS.filter(([id]) => done.skills?.[id]).map(([id, label]) => {
+                const t = done.skills![id];
+                const pct = Math.round((t.correct / Math.max(1, t.total)) * 100);
+                return (
+                  <div key={id}>
+                    <div className="flex justify-between">
+                      <span>{label}</span>
+                      <span className="text-ink-2 tabular-nums">{pct} %</span>
+                    </div>
+                    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-surface-2">
+                      <div className="h-full rounded-full bg-accent" style={{ width: `${pct}%` }} />
+                    </div>
+                  </div>
+                );
+              })}
+              {weakest && <p className="text-ink-2">Lo más flojo: {weakest}. Refuérzalo con las lecciones de ese tipo.</p>}
+            </div>
+          )}
           <p className="text-sm text-ink-3">
-            Es una estimación con 36 preguntas: no marca lecciones ni cambia tu mazo. Con {Math.round(PLACEMENT_UP * 100)} % o más
-            en un bloque se subía de nivel y con menos de {Math.round(PLACEMENT_DOWN * 100)} % se bajaba.
+            Es una estimación con {done.path.reduce((a, b) => a + (b.n ?? PLACEMENT_ITEMS), 0)} preguntas: no marca lecciones ni
+            cambia tu mazo. Con {Math.round(PLACEMENT_UP * 100)} % o más en un bloque se subía de nivel y con menos de{' '}
+            {Math.round(PLACEMENT_DOWN * 100)} % se bajaba. El nivel sale de todos los bloques juntos.
           </p>
         </div>
         <div className="grid gap-2.5 pb-2">
@@ -118,15 +157,24 @@ export function PlacementPage() {
         exam={timing}
         onExit={() => navigate(-1)}
         onFinish={(summary) => {
-          const score = scoreExam(plan, summary.answers ?? []).total;
-          const nextPath = [...path, { level: plan.level, score }];
+          const answers = summary.answers ?? [];
+          const score = scoreExam(plan, answers).total;
+          const got = new Map(answers.map((a) => [a.key, a.correct]));
+          const nextSkills = { ...skills };
+          for (const q of Object.values(plan.questions)) {
+            if (!q.skill) continue;
+            const t = nextSkills[q.skill] ?? { correct: 0, total: 0 };
+            nextSkills[q.skill] = { correct: t.correct + (got.get(q.key) ? 1 : 0), total: t.total + 1 };
+          }
+          const nextPath = [...path, { level: plan.level, score, n: Object.keys(plan.questions).length }];
           setPath(nextPath);
+          setSkills(nextSkills);
           if (nextPath.length < PLACEMENT_BLOCKS) {
             start(nextPlacementLevel(levels, plan.level, score), nextPath.length + 1);
             return;
           }
           const est = placementEstimate(levels, nextPath);
-          const rec: PlacementRecord = { ...est, at: Date.now(), path: nextPath };
+          const rec: PlacementRecord = { ...est, at: Date.now(), path: nextPath, skills: nextSkills };
           setPlan(null);
           void savePlacement(lang.id, rec).then(() => setDone(rec));
         }}
@@ -143,8 +191,9 @@ export function PlacementPage() {
         body={
           <>
             <span className="block">
-              Tres bloques de 12 preguntas (vocabulario, gramática, lectura y escucha), unos 30 minutos. Empieza en {first}: si te
-              va bien, el siguiente bloque es más difícil; si te cuesta, más fácil.
+              Cuatro bloques de 14 preguntas (vocabulario, gramática, lectura y escucha; casi un tercio es audio), unos 45
+              minutos. Empieza en {first}: si te va bien, el siguiente bloque es más difícil; si te cuesta, más fácil. Usa
+              auriculares.
             </span>
             <span className="mt-2 block">
               Te recomienda un nivel. No marca lecciones: para eso están las pruebas de nivel.

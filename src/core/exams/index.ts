@@ -5,7 +5,8 @@
  * - Prueba de nivel (salto y ascenso son la misma): cinco partes con tiempo, 80 % en total y 65 % en cada parte.
  *   Cada intento toma otro tramo del banco (el banco tiene al menos 4 veces lo que usa una prueba).
  * - Simulacro: tareas con la forma del examen de Cambridge del nivel (A2 Key, B1 Preliminary, B2 First).
- * - Ubicación: tres bloques de 12 ítems; empieza en B1, sube con 75 % y baja con menos de 50 %.
+ * - Ubicación: cuatro bloques de 14 ítems; empieza en B1, sube con 75 % y baja con menos de 50 %. El nivel se estima
+ *   con todos los bloques juntos y C1 pide haberlo pisado.
  */
 import { z } from 'zod';
 import {
@@ -58,7 +59,9 @@ export const SIM_REFERENCE = 0.6;
 export const RETRY_HOURS = 24;
 /** ubicación */
 export const PLACEMENT_START = 'B1';
-export const PLACEMENT_BLOCKS = 3;
+export const PLACEMENT_BLOCKS = 4;
+/** preguntas por bloque: 3 de vocabulario, 4 de gramática, 3 de lectura y 4 de escucha (3 diálogos y un dictado) */
+export const PLACEMENT_ITEMS = 14;
 export const PLACEMENT_UP = 0.75;
 export const PLACEMENT_DOWN = 0.5;
 
@@ -80,6 +83,8 @@ export interface ExamQuestion {
   solution: string;
   guide?: string;
   tr?: string;
+  /** habilidad que mide (solo la ubicación): vocab, grammar, reading o listening */
+  skill?: string;
 }
 
 export interface ExamPlan {
@@ -224,7 +229,7 @@ function describe(data: ExerciseData): { prompt: string; solution: string } {
 function assemble(
   level: string,
   mode: ExamMode,
-  sections: { part: ExamPart; exercises: { data: ExerciseData; guide?: string; tr?: string }[] }[],
+  sections: { part: ExamPart; exercises: { data: ExerciseData; guide?: string; tr?: string; skill?: string }[] }[],
   rand: Rand,
   stepLabel: (i: number, n: number) => string = (i, n) => `Parte ${i} de ${n}`,
 ): ExamPlan {
@@ -246,7 +251,14 @@ function assemble(
       const key = `exam-${level}-${part.id}-${i}`;
       const data = shuffleChoices(x.data, rand);
       items.push({ kind: 'exercise', key, data });
-      questions[key] = { key, part: part.id, ...describe(data), guide: x.guide, tr: x.tr };
+      questions[key] = {
+        key,
+        part: part.id,
+        ...describe(data),
+        guide: x.guide,
+        tr: x.tr,
+        ...(x.skill ? { skill: x.skill } : {}),
+      };
     });
   });
   return { level, mode, parts, items, questions };
@@ -404,26 +416,26 @@ export function buildExam(
       const t = nextWord();
       const data = basic
         ? drillFor(i < 3 ? 'meaning' : 'listen', t, course.known, course.ctx.lang, rand, true)
-        : ((i < 3 ? definitionItem(t, course.known, rand) : undefined) ??
-          drillFor('meaning', t, course.known, course.ctx.lang, rand, true));
+        : (definitionItem(t, course.known, rand) ?? drillFor('meaning', t, course.known, course.ctx.lang, rand, true));
       return data ? { data } : null;
     }).filter((x): x is { data: ExerciseData } => Boolean(x)),
   ];
   // 2) gramática: 8 de opción múltiple y 4 escritas
   const grammar = [...take(of('gramatica'), 'gram', 8).map(fromItem), ...take(of('hueco'), 'hueco', 4).map(fromItem)];
-  // 3) lectura: un texto de 5 preguntas (A1–A2) o dos de 4 (B1 en adelante)
+  // 3) lectura: un texto de 5 preguntas (A1–A2), dos de 4 (B1) o dos de 5 (B2 y C1)
   const texts = takeTexts(basic ? 1 : 2);
-  const reading = texts.flatMap((t) => textExercises(t, basic ? 5 : 4));
+  const upper = level === 'B2' || level === 'C1';
+  const reading = texts.flatMap((t) => textExercises(t, basic ? 5 : upper ? 5 : 4));
   const readWords = texts.reduce((a, t) => a + t.words, 0);
-  // 4) escucha: diálogos del nivel, con 2 escuchas (1 desde B2)
-  const listening = dialogues(basic ? 6 : 8);
+  // 4) escucha: diálogos del nivel, con 2 escuchas (1 desde B2): casi una cuarta parte de la prueba
+  const listening = dialogues(basic ? 8 : 10);
   // 5) escritura cerrada: dictado, corregir el error, formación de palabras, transformación, ordenar con palabras de sobra
   const writing = [
-    ...dictations(2),
+    ...dictations(3),
     ...take(of('error'), 'error', 2).map(fromItem),
     ...(level === 'B1' || level === 'B2' || level === 'C1' ? take(of('forma'), 'forma', 2).map(fromItem) : []),
     ...(level === 'B2' || level === 'C1'
-      ? take(of('transformacion'), 'trans', 2).map(fromItem)
+      ? take(of('transformacion'), 'trans', 4).map(fromItem)
       : sentenceEx('order', 2).map((data) => ({ data }))),
   ];
 
@@ -613,7 +625,10 @@ export function placementLevels(content: LanguageContent): string[] {
   return order.filter((lv) => content.exams?.[lv]);
 }
 
-/** un bloque de 12 ítems del nivel: vocabulario, gramática, lectura corta y escucha */
+/**
+ * un bloque de 14 ítems del nivel: 3 de vocabulario, 4 de gramática (en B2 y C1 una es transformación), 3 de lectura
+ * y 4 de escucha (3 diálogos y un dictado). Cada ítem lleva su habilidad para dar el perfil al final.
+ */
 export function buildPlacementBlock(
   content: LanguageContent,
   level: string,
@@ -628,13 +643,22 @@ export function buildPlacementBlock(
   // cada bloque toma otro tramo del banco: si el alumno se queda en el mismo nivel no ve dos veces lo mismo
   const turn = Math.max(0, block - 1);
   const take = <T>(list: readonly T[], task: string, n: number) => rotate(list, `placement-${level}-${task}`, turn, n);
+  const plays = level === 'B2' || level === 'C1' ? 1 : 2;
+  const upper = level === 'B2' || level === 'C1';
   const text = take(bank.texts, 'lectura', 1)[0];
+  const tag = (skill: string, list: { data: ExerciseData; guide?: string; tr?: string }[]) => list.map((x) => ({ ...x, skill }));
   const exercises = [
-    ...take(of('vocabulario', 'traduccion'), 'vocab', 3).map(fromItem),
-    ...take(of('gramatica'), 'gram', 4).map(fromItem),
-    ...take(of('hueco'), 'hueco', 2).map(fromItem),
-    ...(text ? textExercises(text, 2) : []),
-    ...take(course.dialogues, 'dialogo', 1).map((d) => ({ data: withPlays(d, 2) })),
+    ...tag('vocab', take(of('vocabulario', 'traduccion'), 'vocab', 3).map(fromItem)),
+    ...tag('grammar', [
+      ...take(of('gramatica'), 'gram', upper ? 2 : 3).map(fromItem),
+      ...(upper ? take(of('transformacion'), 'trans', 1).map(fromItem) : []),
+      ...take(of('hueco'), 'hueco', 1).map(fromItem),
+    ]),
+    ...tag('reading', text ? textExercises(text, 3) : []),
+    ...tag('listening', [
+      ...take(course.dialogues, 'dialogo', 3).map((d) => ({ data: withPlays(d, plays) })),
+      ...take(course.dictations, 'dictado', 1).map((t) => ({ data: dictation(t, 2) })),
+    ]),
   ];
   return assemble(
     level,
@@ -645,7 +669,7 @@ export function buildPlacementBlock(
           id: `block${block}`,
           title: `Bloque ${block} de ${PLACEMENT_BLOCKS}`,
           body: 'Responde lo que sepas; si no sabes, elige o escribe tu mejor intento y sigue.',
-          seconds: 12 * 60,
+          seconds: 15 * 60,
         },
         exercises,
       },
@@ -663,18 +687,48 @@ export function nextPlacementLevel(levels: string[], level: string, score: numbe
   return level;
 }
 
+/** probabilidad de acertar un ítem de nivel `k` (índice) para quien domina hasta el nivel `a` (índice, fraccionario) */
+const pCorrect = (a: number, k: number) => 0.25 + 0.7 / (1 + Math.exp(-2.5 * (a - k + 0.5)));
+
+export interface PlacementBlockResult {
+  level: string;
+  score: number;
+  /** preguntas del bloque (por defecto PLACEMENT_ITEMS) */
+  n?: number;
+}
+
 /**
- * nivel estimado tras los bloques: el del último bloque, uno más si lo dominó (≥ 75 %) o uno menos si no
- * llegó al 50 %. `top` dice si dominó el nivel más alto que tiene banco.
+ * Nivel recomendado con todos los bloques juntos, no solo el último. Se busca el nivel dominado `a` (fraccionario) que
+ * mejor explica los aciertos de cada bloque (probabilidad de acierto de 4 opciones: 25 % de azar y 80 % si se domina el
+ * nivel) y se recomienda empezar en el siguiente al dominado. Dos reglas protegen los extremos:
+ * - no se recomienda un nivel sin haber visto un bloque con 60 % o más del nivel anterior, así que C1 no sale de un
+ *   solo buen bloque de B1;
+ * - «C1 o más» (`top`) pide al menos dos bloques de C1 con 75 % o más de media.
  */
-export function placementEstimate(levels: string[], path: { level: string; score: number }[]): { level: string; top: boolean } {
-  const last = path[path.length - 1];
-  if (!last) return { level: levels[0], top: false };
-  const i = levels.indexOf(last.level);
-  if (last.score >= PLACEMENT_UP)
-    return i < levels.length - 1 ? { level: levels[i + 1], top: false } : { level: last.level, top: true };
-  if (last.score < PLACEMENT_DOWN && i > 0) return { level: levels[i - 1], top: false };
-  return { level: last.level, top: false };
+export function placementEstimate(levels: string[], path: PlacementBlockResult[]): { level: string; top: boolean } {
+  const blocks = path.filter((b) => levels.includes(b.level));
+  if (!blocks.length) return { level: levels[0], top: false };
+  const topIdx = levels.length - 1;
+  let best = { a: 0, ll: -Infinity };
+  for (let a = -1.5; a <= topIdx + 1; a += 0.05) {
+    let ll = 0;
+    for (const b of blocks) {
+      const n = b.n ?? PLACEMENT_ITEMS;
+      const k = levels.indexOf(b.level);
+      const p = Math.min(0.995, Math.max(0.005, pCorrect(a, k)));
+      const c = Math.round(b.score * n);
+      ll += c * Math.log(p) + (n - c) * Math.log(1 - p);
+    }
+    if (ll > best.ll + 1e-9) best = { a, ll };
+  }
+  // dominar el nivel i ⇒ empezar en i + 1 (con 75 % en un bloque de i ya se empieza en i + 1)
+  let start = Math.floor(best.a + 0.13) + 1;
+  const proven = Math.max(-1, ...blocks.filter((b) => b.score >= 0.6).map((b) => levels.indexOf(b.level)));
+  start = Math.min(start, proven + 1);
+  const top = blocks.filter((b) => levels.indexOf(b.level) === topIdx);
+  const mastered = top.length >= 2 && top.reduce((acc, b) => acc + b.score, 0) / top.length >= PLACEMENT_UP;
+  if (start > topIdx) return { level: levels[topIdx], top: mastered };
+  return { level: levels[Math.max(0, start)], top: false };
 }
 
 // ---------------------------------------------------------------- nota

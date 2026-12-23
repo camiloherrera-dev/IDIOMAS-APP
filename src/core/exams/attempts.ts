@@ -44,7 +44,9 @@ export interface PlacementRecord {
   level: string;
   top: boolean;
   at: number;
-  path: { level: string; score: number }[];
+  path: { level: string; score: number; n?: number }[];
+  /** aciertos por habilidad en todos los bloques (vocab, grammar, reading, listening) */
+  skills?: Record<string, { correct: number; total: number }>;
 }
 
 export async function getPlacement(langId: string, database: LingoDB = db) {
