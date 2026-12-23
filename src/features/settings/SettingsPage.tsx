@@ -14,7 +14,7 @@ import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { Switch } from '@/components/ui/Switch';
 import { hasVoiceFor, speak, ttsSupported } from '@/core/audio';
 import { requestPersistence, updateProfile, type CardKind, type ThemePref } from '@/db';
-import { downloadBackup, importData, wipeData } from '@/db/backup';
+import { downloadBackup, importData, MAX_BACKUP_BYTES, wipeData } from '@/db/backup';
 import { disableSync, useSyncStore } from '@/db/sync';
 import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
@@ -432,6 +432,7 @@ export function SettingsPage() {
               e.target.value = '';
               if (!file) return;
               try {
+                if (file.size > MAX_BACKUP_BYTES) throw new Error('El archivo es demasiado grande para ser un respaldo de Seki.');
                 const { cards } = await importData(JSON.parse(await file.text()));
                 toast.success(`Progreso importado: ${cards} tarjetas`);
               } catch (err) {
