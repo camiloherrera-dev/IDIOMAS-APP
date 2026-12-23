@@ -15,6 +15,7 @@ export function RankUpDemo() {
       to={n}
       from={4}
       reason={`Aprobaste la prueba de ${lang.levels[n - 1]?.name ?? 'nivel'} con 86 %`}
+      level={lang.levels[n - 1]?.name.split(' · ')[0]}
       onProfile={() => {}}
       onToday={() => {}}
     />

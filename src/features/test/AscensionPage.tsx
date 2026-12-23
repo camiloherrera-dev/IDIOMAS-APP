@@ -62,6 +62,7 @@ export function AscensionPage() {
             ? 'Dominaste lo que enseña el curso'
             : `Aprobaste la prueba de ${result.level ?? rank.nextLevel?.name ?? 'nivel'} con ${Math.round(result.score * 100)} %`
         }
+        level={result.score === undefined ? undefined : (result.level ?? rank.nextLevel?.name)?.split(' · ')[0]}
         onProfile={() => navigate('/perfil', { replace: true })}
         onToday={() => navigate('/', { replace: true })}
       />

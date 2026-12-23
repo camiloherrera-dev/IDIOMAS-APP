@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { SekiEmblem, SekiWordmark } from '@/components/brand/SekiLogo';
 import { hankoAsset } from '@/components/hanko/SealStamp';
-import { Mascot } from '@/components/hanko/Mascot';
+import { MascotAccessory, mascotBody, mascotFeet } from '@/components/hanko/Mascot';
 import { oklchToHex } from '@/core/color';
 import { RANKS } from '@/core/gamification/ranks';
 import { getPalette } from '@/core/palettes';
@@ -35,9 +35,10 @@ function loadImage(src: string): Promise<HTMLImageElement> {
 }
 
 /** un componente SVG de la app convertido en imagen para el lienzo (mismos trazos que en pantalla) */
-function svgImage(node: React.ReactElement, px: number, color?: string): Promise<HTMLImageElement> {
+function svgImage(node: React.ReactElement, px: number, color?: string, viewBox?: string): Promise<HTMLImageElement> {
   let svg = renderToStaticMarkup(node).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ');
   if (color) svg = svg.replaceAll('currentColor', color);
+  if (viewBox) svg = svg.replace(/viewBox="[^"]*"/, `viewBox="${viewBox}"`);
   // tamaño grande para que no se vea borroso al ampliarlo
   svg = svg.replace(/ width="[^"]*"/, ` width="${px}"`).replace(/ height="[^"]*"/, '');
   return loadImage(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`);
@@ -47,10 +48,11 @@ function svgImage(node: React.ReactElement, px: number, color?: string): Promise
 async function loadFonts(card: ShareCard) {
   if (typeof document === 'undefined' || !document.fonts) return;
   const t = cardTexts(card);
-  const all = [t.eyebrow, t.title, t.subtitle, t.line, t.footer, t.host].filter(Boolean).join(' ');
+  const all = [t.eyebrow, t.title, t.subtitle, t.line, t.footer, t.host, t.slogan].filter(Boolean).join(' ');
   await Promise.allSettled([
     document.fonts.load(`700 96px ${SERIF}`, all),
     document.fonts.load(`500 44px ${SERIF}`, all),
+    document.fonts.load(`italic 500 32px ${SERIF}`, t.slogan),
     document.fonts.load(`700 30px ${SANS}`, all),
     document.fonts.load(`600 48px ${SANS}`, all),
     document.fonts.load(`500 32px ${SANS}`, all),
@@ -60,14 +62,25 @@ async function loadFonts(card: ShareCard) {
 
 export async function loadCardAssets(card: ShareCard, colors: CardColors): Promise<CardAssets> {
   const rank = Math.max(0, Math.min(card.rank, RANKS.length - 1));
-  const [imprint, mascot, emblem, wordmark] = await Promise.all([
+  const cls = card.kind === 'week' ? 0 : card.cls;
+  const [imprint, feet, body, accessory, emblem, wordmark] = await Promise.all([
     loadImage(hankoAsset(card.kind === 'week' ? 'imprint.webp' : `imprint-rank-${rank}.webp`)),
-    svgImage(<Mascot rank={rank} cls={card.kind === 'week' ? undefined : card.cls} mood="happy" size={500} />, 500),
+    loadImage(mascotFeet(rank)),
+    loadImage(mascotBody(rank)),
+    // el accesorio es un SVG de trazos; se amplía el lienzo para que el gorro o el pincel no se corten
+    cls > 0 ? svgImage(<MascotAccessory cls={cls} size={500} />, 700, undefined, '-20 -20 140 160') : undefined,
     svgImage(<SekiEmblem size={400} title="" />, 400),
     svgImage(<SekiWordmark height={300} title="" />, 600, colors.ink),
     loadFonts(card),
   ]);
-  return { imprint, mascot, emblem, wordmark, wordmarkRatio: wordmark.naturalWidth / wordmark.naturalHeight };
+  return {
+    imprint,
+    mascot: [feet, body],
+    accessory,
+    emblem,
+    wordmark,
+    wordmarkRatio: wordmark.naturalWidth / wordmark.naturalHeight,
+  };
 }
 
 /** Dibuja la tarjeta en un lienzo nuevo de 1080 × 1920. */

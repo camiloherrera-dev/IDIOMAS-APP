@@ -1,4 +1,4 @@
-import { APP_HOST } from '@/core/brand';
+import { APP_HOST, APP_SLOGAN } from '@/core/brand';
 import { CLASSES, RANKS, titleEs, titleTarget } from '@/core/gamification/ranks';
 
 /** Tarjeta para compartir en historias: 1080 × 1920, con ~250 px libres arriba y abajo para la interfaz de Instagram. */
@@ -91,6 +91,7 @@ export interface CardTexts {
   /** «Camilo · 23 de diciembre de 2026» */
   footer: string;
   host: string;
+  slogan: string;
   /** «SELLO DE BAMBÚ» */
   tag?: string;
   stats?: { value: string; label: string }[];
@@ -112,13 +113,16 @@ export function cardTexts(c: ShareCard): CardTexts {
       .filter((s) => s.n > 0)
       .map((s) => ({ value: s.n.toLocaleString('es-CO'), label: plural(s.n, s.one, s.many) }));
     const langs = c.langs.map(langWord);
-    const list = langs.length > 1 ? `${langs.slice(0, -1).join(', ')} y ${langs[langs.length - 1]}` : (langs[0] ?? '');
+    // con tres idiomas o más la lista no cabe en un renglón: se dice cuántos
+    const list =
+      langs.length > 2 ? `${langs.length} idiomas` : langs.length === 2 ? `${langs[0]} y ${langs[1]}` : (langs[0] ?? '');
     return {
       eyebrow: 'MI SEMANA',
       title: `${n} de 7 días`,
       line: list ? `Estudié ${list} ${n === 7 ? 'todos los días' : plural(n, 'un día', `${n} días`)}` : 'Mi semana de estudio',
       footer,
       host: APP_HOST,
+      slogan: APP_SLOGAN,
       stats,
     };
   }
@@ -142,6 +146,7 @@ export function cardTexts(c: ShareCard): CardTexts {
     line,
     footer,
     host: APP_HOST,
+    slogan: APP_SLOGAN,
     tag: `SELLO DE ${r.es.toUpperCase()}`,
   };
 }

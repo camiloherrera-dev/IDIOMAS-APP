@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { CLASSES, RANKS } from '@/core/gamification/ranks';
 import { CARD_W, SAFE_BOTTOM, SAFE_TOP, TEXT_MAX, cardTexts, longDate, weekRange, type ShareCard, type WeekCard } from './card';
-import { drawCard, type CardAssets, type CardColors, type Ctx } from './draw';
+import { BRAND_TOP, drawCard, type CardAssets, type CardColors, type Ctx } from './draw';
 
 const LANGS = [
   { id: 'zh', name: 'Chino mandarín', native: '中文', level: 'HSK 2' },
@@ -13,7 +13,14 @@ const LANGS = [
 const COLORS = Object.fromEntries(
   ['bg', 'surface', 'line', 'ink', 'ink2', 'ink3', 'green', 'seal'].map((k) => [k, '#000']),
 ) as unknown as CardColors;
-const ASSETS = { imprint: {}, mascot: {}, emblem: {}, wordmark: {}, wordmarkRatio: 2 } as unknown as CardAssets;
+const ASSETS = {
+  imprint: {},
+  mascot: [{}, {}],
+  accessory: {},
+  emblem: {},
+  wordmark: {},
+  wordmarkRatio: 2,
+} as unknown as CardAssets;
 
 /** contexto de mentira: mide el texto de forma pesimista (más ancho que las fuentes reales) y anota lo que se escribe */
 function fakeCtx() {
@@ -72,6 +79,14 @@ function check(card: ShareCard, label: string) {
     expect(t.y, `${label}: «${t.text}» abajo`).toBeLessThanOrEqual(SAFE_BOTTOM);
     expect(t.size, `${label}: «${t.text}» letra`).toBeGreaterThanOrEqual(20);
   }
+  // los renglones no se pisan, y el texto del logro termina antes del logo
+  const rows = [...new Map(texts.map((t) => [t.y, t])).values()].sort((a, b) => a.y - b.y);
+  for (let i = 1; i < rows.length; i++)
+    expect(rows[i].y - rows[i].size * 0.78, `${label}: «${rows[i].text}» pisa a «${rows[i - 1].text}»`).toBeGreaterThanOrEqual(
+      rows[i - 1].y,
+    );
+  const body = rows.filter((t) => t.y < 1560);
+  expect(body[body.length - 1].y, `${label}: el pie pisa el logo`).toBeLessThanOrEqual(BRAND_TOP - 20);
   for (const i of images) {
     expect(i.x + Math.min(0, i.w), label).toBeGreaterThanOrEqual(-i.w); // las giradas se dibujan centradas
     expect(Math.abs(i.x) + i.w / 2, label).toBeLessThanOrEqual(CARD_W);

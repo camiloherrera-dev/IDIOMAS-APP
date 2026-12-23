@@ -352,6 +352,57 @@ export const STRINGS: Record<string, Translation> = {
     en: 'Next seal: {n}',
     fr: 'Prochain sceau : {n}',
   },
+  // compartir el sello
+  Compartir: { zh: ['分享', 'fēnxiǎng'], de: 'Teilen', pt: 'Compartilhar', en: 'Share', fr: 'Partager' },
+  'Compartir sello': {
+    zh: ['分享印章', 'fēnxiǎng yìnzhāng'],
+    de: 'Siegel teilen',
+    pt: 'Compartilhar selo',
+    en: 'Share seal',
+    fr: 'Partager le sceau',
+  },
+  'Agregar mi nombre': {
+    zh: ['加上我的名字', 'jiā shàng wǒ de míngzi'],
+    de: 'Meinen Namen hinzufügen',
+    pt: 'Adicionar meu nome',
+    en: 'Add my name',
+    fr: 'Ajouter mon nom',
+  },
+  'Guardar imagen': {
+    zh: ['保存图片', 'bǎocún túpiàn'],
+    de: 'Bild speichern',
+    pt: 'Salvar imagem',
+    en: 'Save image',
+    fr: 'Enregistrer l’image',
+  },
+  'Preparando la imagen…': {
+    zh: ['正在准备图片…', 'zhèngzài zhǔnbèi túpiàn…'],
+    de: 'Bild wird vorbereitet…',
+    pt: 'Preparando a imagem…',
+    en: 'Preparing the image…',
+    fr: 'Préparation de l’image…',
+  },
+  'Elige Instagram y luego «Historia».': {
+    zh: ['选择 Instagram，然后选“快拍”。', 'xuǎnzé Instagram, ránhòu xuǎn “kuàipāi”.'],
+    de: 'Wähle Instagram und dann „Story“.',
+    pt: 'Escolha o Instagram e depois “Story”.',
+    en: 'Choose Instagram, then “Story”.',
+    fr: 'Choisis Instagram, puis « Story ».',
+  },
+  'La imagen se guardó. Súbela a tu historia desde la galería.': {
+    zh: ['图片已保存。请从相册发到你的快拍。', 'túpiàn yǐ bǎocún. qǐng cóng xiàngcè fā dào nǐ de kuàipāi.'],
+    de: 'Das Bild wurde gespeichert. Lade es aus der Galerie in deine Story hoch.',
+    pt: 'A imagem foi salva. Publique no seu story pela galeria.',
+    en: 'The image was saved. Add it to your story from your gallery.',
+    fr: 'L’image est enregistrée. Ajoute-la à ta story depuis la galerie.',
+  },
+  'No se pudo crear la imagen. Inténtalo de nuevo.': {
+    zh: ['图片没做好，请再试一次。', 'túpiàn méi zuò hǎo, qǐng zài shì yí cì.'],
+    de: 'Das Bild konnte nicht erstellt werden. Versuch es noch einmal.',
+    pt: 'Não foi possível criar a imagem. Tente de novo.',
+    en: 'The image couldn’t be created. Try again.',
+    fr: 'Impossible de créer l’image. Réessaie.',
+  },
   'Tus sellos': { zh: ['我的印章', 'wǒ de yìnzhāng'], de: 'Deine Siegel', pt: 'Seus selos', en: 'Your seals', fr: 'Tes sceaux' },
 };
 
