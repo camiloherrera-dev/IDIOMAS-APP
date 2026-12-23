@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SpeakerHigh, SpeakerSimpleSlash, Timer } from '@phosphor-icons/react';
 import { cn } from '@/components/ui/cn';
-import { speak, ttsSupported } from '../audio';
+import { hasClip, speak, ttsSupported } from '../audio';
 
 /** escuchas a partir de las cuales se muestra el texto de lo que se oye */
 export const SUBTITLE_AFTER = 3;
@@ -28,7 +28,7 @@ export function ListenControls({ text, locale, rate, subtitleClassName, reveal }
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
   const count = useRef(0);
-  const supported = ttsSupported();
+  const supported = ttsSupported() || hasClip(text, locale);
 
   const play = useCallback(
     (slow = false) => {

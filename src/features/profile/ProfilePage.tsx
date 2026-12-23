@@ -5,6 +5,7 @@ import { Link, useNavigate } from 'react-router';
 import { CoverageCard } from '@/components/CoverageCard';
 import { useCoverage } from '@/hooks/useCoverage';
 import { TutorCard } from './TutorCard';
+import { CourseProgressCard } from './CourseProgressCard';
 import { useTrial } from '@/hooks/useTrial';
 import { IconButton } from '@/components/ui/IconButton';
 import { cn } from '@/components/ui/cn';
@@ -98,6 +99,7 @@ export function ProfilePage() {
   const cover = coverage && coverage.length > 0 && <CoverageCard rows={coverage} />;
   const heatmap = <Heatmap byDate={data.byDate} goal={Math.max(profile.dailyGoalXp, data.typical)} />;
   const forecastCard = <Forecast buckets={data.fc} />;
+  const course = content && <CourseProgressCard lang={lang} content={content} />;
   const tutor = <TutorCard lang={lang} content={content} profile={profile} locked={trial !== false} />;
   const links = (
     <ul className="card mb-2 divide-y divide-line overflow-hidden">
@@ -124,6 +126,7 @@ export function ProfilePage() {
           </div>
           <div className="flex flex-col gap-5">
             {account}
+            {course}
             {stats}
             {tutor}
             {forecastCard}
@@ -135,6 +138,7 @@ export function ProfilePage() {
         <div className="flex flex-col gap-4 px-4">
           {hero}
           <div className="mt-3">{account}</div>
+          {course}
           {stats}
           {showcase}
           {tutor}

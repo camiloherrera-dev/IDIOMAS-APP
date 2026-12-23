@@ -95,9 +95,14 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
         {url && <audio controls src={url} className="w-full" aria-label="Tu grabación" />}
       </div>
 
-      {(state === 'done' || state === 'denied' || !canRecord) && (
+      {/* valorarse no exige grabar: se puede decir en voz alta (o saltarlo) y seguir */}
+      {state !== 'recording' && (
         <div className="flex flex-col gap-2" role="group" aria-label="Cómo te salió">
-          <p className="text-sm text-ink-2">Compárate con el modelo y valórate con sinceridad.</p>
+          <p className="text-sm text-ink-2">
+            {state === 'done'
+              ? 'Compárate con el modelo y valórate con sinceridad.'
+              : 'Grábate o dilo en voz alta, y valórate para seguir.'}
+          </p>
           {(
             [
               ['ok', 'Se entendía bien'],

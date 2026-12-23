@@ -14,12 +14,14 @@ import {
   PLACEMENT_UP,
   placementEstimate,
   placementLevels,
+  placementSkillLevels,
   scoreExam,
   type ExamPlan,
 } from '@/core/exams';
 import { getPlacement, savePlacement, type PlacementRecord } from '@/core/exams/attempts';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { SessionPlayer } from '../session/SessionPlayer';
+import { SkillLevels } from './SkillLevels';
 
 /**
  * Prueba de ubicación adaptativa (PLAN_CURSO_INGLES.md, 6.2): tres bloques de 12 ítems. Empieza en B1; con
@@ -30,7 +32,7 @@ export function PlacementPage() {
   const navigate = useNavigate();
   const levels = useMemo(() => (content ? placementLevels(content) : []), [content]);
   const [prev, setPrev] = useState<PlacementRecord | undefined | null>(null);
-  const [path, setPath] = useState<{ level: string; score: number }[]>([]);
+  const [path, setPath] = useState<PlacementRecord['path']>([]);
   const [plan, setPlan] = useState<ExamPlan | null>(null);
   const [done, setDone] = useState<PlacementRecord | null>(null);
 
@@ -75,6 +77,14 @@ export function PlacementPage() {
                 `Si quieres que ${below.join(', ')} queden completos en tu ruta (y sus palabras como sabidas), presenta sus pruebas de nivel: piden 80 % en total y 65 % en cada parte.`}
             </p>
           </div>
+          <SkillLevels
+            rows={placementSkillLevels(levels, done.path).map((r) => ({
+              ...r,
+              ok: r.level !== null,
+              verdict: r.level ?? `Por debajo de ${r.below}`,
+            }))}
+            note="Por habilidad: el nivel más alto en que acertaste el 65 % o más. Con pocas preguntas de cada una, tómalo como orientación."
+          />
           <ol className="card grid gap-2 p-5 text-sm">
             {done.path.map((b, i) => (
               <li key={i} className="flex justify-between gap-3">
@@ -118,8 +128,9 @@ export function PlacementPage() {
         exam={timing}
         onExit={() => navigate(-1)}
         onFinish={(summary) => {
-          const score = scoreExam(plan, summary.answers ?? []).total;
-          const nextPath = [...path, { level: plan.level, score }];
+          const scored = scoreExam(plan, summary.answers ?? []);
+          const score = scored.total;
+          const nextPath = [...path, { level: plan.level, score, bySkill: scored.bySkill }];
           setPath(nextPath);
           if (nextPath.length < PLACEMENT_BLOCKS) {
             start(nextPlacementLevel(levels, plan.level, score), nextPath.length + 1);

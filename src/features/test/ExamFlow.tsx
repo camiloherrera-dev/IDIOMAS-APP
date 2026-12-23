@@ -74,6 +74,7 @@ export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }
         mode={mode}
         guides={content.guides}
         locale={lang.locale}
+        levelShort={(lang.levels.find((l) => l.id === level)?.name ?? level).split(' · ')[0]}
         primary={result.outcome.primary}
         secondary={result.outcome.secondary}
       >
