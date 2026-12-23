@@ -35,12 +35,25 @@ jobs:
       - name: Sin secretos de R2, no hay nada que hacer
         if: env.HAS_KEYS != 'true'
         run: echo "::notice::Faltan R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY o R2_ENDPOINT; no se sube audio."
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: env.HAS_KEYS == 'true'
+        with:
+          persist-credentials: false
       - name: Instalar rclone
         if: env.HAS_KEYS == 'true'
         # la de apt (1.60) recibe «501 Not Implemented» de R2 en cada archivo: va la versión oficial
-        run: curl -fsSL https://rclone.org/install.sh | sudo bash && rclone version
+        # versión fija; la suma se compara con la que publica GitHub, que es otro servidor que el de la descarga
+        env:
+          V: v1.76.1
+        run: |
+          cd "$RUNNER_TEMP"
+          F="rclone-$V-linux-amd64"
+          curl -fsSLO "https://downloads.rclone.org/$V/$F.zip"
+          curl -fsSL "https://github.com/rclone/rclone/releases/download/$V/SHA256SUMS" | grep "  $F.zip$" > suma.txt
+          sha256sum -c suma.txt
+          unzip -q "$F.zip"
+          sudo install "$F/rclone" /usr/local/bin/rclone
+          rclone version
       - name: Subir audios nuevos o cambiados
         if: env.HAS_KEYS == 'true'
         env:
