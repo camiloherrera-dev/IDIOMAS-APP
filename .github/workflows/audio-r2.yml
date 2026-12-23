@@ -50,6 +50,8 @@ jobs:
           RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           RCLONE_CONFIG_R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           LANGS: ${{ github.event.inputs.langs || '' }}
+          # el chino se sincroniza: lo regrabado con otra voz desaparece del bucket
+          R2_SYNC_LANGS: zh
         run: |
           node scripts/audio/subir-r2.mjs $LANGS
           for l in ${LANGS:-de en pt zh}; do

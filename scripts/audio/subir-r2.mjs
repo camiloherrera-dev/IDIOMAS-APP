@@ -45,8 +45,13 @@ for (const lang of langs) {
   if (!existsSync(src)) continue;
   const dest = `${remote}:${bucket}/audio/${lang}`;
   console.log(`\n▸ ${lang}: ${src} → ${dest}${dryRun ? ' (prueba, no sube nada)' : ''}`);
+  // R2_SYNC_LANGS="zh": en esos idiomas además se borran del bucket los MP3 que ya no están en la app
+  // (audios regrabados con otra voz). Con menos de 1000 MP3 locales no se borra nada, por si la carpeta vino incompleta.
+  const local = readdirSync(src).filter((f) => f.endsWith('.mp3')).length;
+  const sync = (process.env.R2_SYNC_LANGS || '').split(/\s+/).includes(lang) && local >= 1000;
+  if (sync) console.log(`  (sincroniza: borra del bucket lo que ya no está; ${local} MP3 locales)`);
   const flags = [
-    'copy',
+    sync ? 'sync' : 'copy',
     src,
     dest,
     '--include',

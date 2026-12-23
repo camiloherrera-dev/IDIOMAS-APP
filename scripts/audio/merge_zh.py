@@ -30,6 +30,21 @@ failed -= set(manifest)  # lo que ya tiene audio deja de ser fallo
 missing = [k for k, v in manifest.items() if not os.path.exists(f'{OUT}/{v}.mp3')]
 if missing:
     sys.exit(f'faltan {len(missing)} MP3 del manifest, p. ej. {missing[:3]}')
+# lo que no es turno de diálogo debe ser de la tanda k4 (solo voces de hombre): si una clave quedó con un audio
+# anterior (no se pudo regrabar), se quita de la lista y suena con la voz del dispositivo
+import hashlib
+old = [k for k, v in manifest.items() if '|p' not in k and v != hashlib.sha1(('k4:' + k).encode('utf-8')).hexdigest()[:10]]
+for k in old:
+    del manifest[k]
+print(f'{len(old)} claves sin audio nuevo retiradas de la lista')
+# los MP3 que ya no están en la lista (p. ej. los de una voz descartada que se regrabó) se borran
+keep = {f'{v}.mp3' for v in manifest.values()}
+removed = 0
+for f in os.listdir(OUT):
+    if f.endswith('.mp3') and f not in keep:
+        os.remove(f'{OUT}/{f}')
+        removed += 1
+print(f'{removed} MP3 viejos borrados')
 json.dump(dict(sorted(manifest.items())), open(mpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(FAILED, 'w', encoding='utf-8').write(json.dumps(sorted(failed), ensure_ascii=False, indent=2) + '\n')  # formato que acepta prettier
 print(f'{len(parts)} partes, {copied} MP3 copiados, {len(manifest)} en el manifest, {len(failed)} fallos')

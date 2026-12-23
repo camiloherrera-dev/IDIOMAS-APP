@@ -81,14 +81,16 @@ def keys_for(level):
 def kid(key):
     # el prefijo cambia los nombres respecto a la versión anterior: así los celulares no reusan audios viejos
     # de la caché (un año). k3: fonemas con misaki y cambios de tono
-    return hashlib.sha1(('k3:' + key).encode('utf-8')).hexdigest()[:10]
+    # k4 (dic. 2026): Camilo descartó las voces de mujer 15, 25 y 40; todo lo que no es un turno de diálogo se
+    # regrabó solo con las de hombre (60, 75, 90). Los turnos de diálogo (|p…) conservan su nombre k3.
+    return hashlib.sha1((('k3:' if '|p' in key else 'k4:') + key).encode('utf-8')).hexdigest()[:10]
 
 
 def voice_order(key):
     """voces a probar, en orden: la fija del texto, las demás de su grupo y, al final, la primera a velocidad normal"""
     text, _, p = key.partition('|p')
     h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
-    pool = FEM if p == str(PITCH['F']) else MAS if p == str(PITCH['M']) else FEM + MAS
+    pool = FEM if p == str(PITCH['F']) else MAS
     first = h % len(pool)
     order = [pool[(first + i) % len(pool)] for i in range(len(pool))][:3]
     return [(v, BASE_SPEED, '') for v in order] + [(order[0], 1.0, '')]
@@ -97,7 +99,7 @@ def voice_order(key):
 def rescue_order(key):
     """intentos extra para los que fallaron: más voces, 'texto。' y otras velocidades"""
     text, _, p = key.partition('|p')
-    pool = (FEM + [4, 9]) if p == str(PITCH['F']) else MAS if p == str(PITCH['M']) else FEM + MAS + [4, 9]
+    pool = (FEM + [4, 9]) if p == str(PITCH['F']) else MAS
     out = [(v, BASE_SPEED, suf) for suf in ('', '。') for v in pool] + [(v, 1.0, '') for v in pool[:3]]
     return out[: (6 if len(text) == 1 else 12)]
 
@@ -105,7 +107,7 @@ def rescue_order(key):
 def voice_for(key):
     text, _, p = key.partition('|p')
     h = int(hashlib.sha1(text.encode('utf-8')).hexdigest()[:8], 16)
-    pool = FEM if p == str(PITCH['F']) else MAS if p == str(PITCH['M']) else FEM + MAS
+    pool = FEM if p == str(PITCH['F']) else MAS
     return pool[h % len(pool)]
 
 
@@ -253,7 +255,7 @@ def main():
             pad = lambda x: np.concatenate([np.zeros(int(0.4 * sr), np.float32), x, np.zeros(int(0.5 * sr), np.float32)])
             for speed in (0.9, 0.8, 1.0):
                 for suf in ('', '.', '!'):
-                    for sid in FEM + MAS:
+                    for sid in MAS:
                         a = pad(tts.generate_ph(base + suf, sid, speed).samples)
                         st = rec.create_stream(); st.accept_waveform(sr, a); rec.decode_stream(st)
                         toks = [(t, ts) for t, ts in zip(st.result.tokens, st.result.timestamps) if re.fullmatch(r'[\u4e00-\u9fff]', t)]
