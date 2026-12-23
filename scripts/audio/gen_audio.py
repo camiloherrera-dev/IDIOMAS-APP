@@ -476,4 +476,5 @@ def main():
     print('listo', len(manifest), 'entradas;', len(failed), 'omitidas (fallan la verificación)', flush=True)
 
 
-main()
+if __name__ == '__main__':
+    main()
