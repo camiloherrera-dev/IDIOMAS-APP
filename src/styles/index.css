@@ -259,6 +259,12 @@
     color: var(--c-ink);
     line-height: 1.65;
   }
+  .prose-guide a {
+    color: var(--c-accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
   .prose-guide h2 {
     margin-top: 2rem;
     margin-bottom: 0.5rem;

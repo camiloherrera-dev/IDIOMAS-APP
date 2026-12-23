@@ -316,7 +316,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
                 <p className="text-sm font-semibold text-accent">Antes de practicar</p>
                 <h1 className="mt-1 text-2xl leading-tight font-bold tracking-tight text-balance">{entry.item.guide.title}</h1>
                 <p className="mt-2 text-ink-2">{entry.item.guide.summary}</p>
-                <GuideBody body={entry.item.guide.body.split(/\n## Ejemplos\n/)[0]} lang={lang} className="mt-5" />
+                <GuideBody body={entry.item.guide.body.split(/\n## Ejemplos\n/)[0]} lang={lang} className="mt-5" keepPage />
               </div>
             ) : invalid ? (
               <div className="card flex gap-3 p-5 text-ink-2">

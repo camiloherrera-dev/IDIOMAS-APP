@@ -108,7 +108,9 @@ async function validateLanguage(id: string) {
       if (lesson.kind === 'grammar') {
         // los repasos de gramática (varios puntos, sampleBySkill) no tienen una sola guía
         if (!lesson.intro && !lesson.sampleBySkill) err(where, 'una lección de gramática necesita "intro" (su guía)');
-        if (lesson.sentences.length < 4) err(where, 'una lección de gramática necesita al menos 4 frases');
+        // las de pronunciación traen sus ejercicios escritos a mano (oír y elegir), no frases
+        if (lesson.sentences.length < 4 && lesson.exercises.length < 8)
+          err(where, 'una lección de gramática necesita al menos 4 frases (o 8 ejercicios propios)');
       }
       if (lesson.kind === 'vocab' && lesson.drill && lesson.vocab.length < 4)
         warn(where, 'menos de 4 palabras: los ejercicios generados tendrán pocas opciones');

@@ -629,6 +629,22 @@ for lv in LEVELS:
     dump(os.path.join(OUT, 'units', f'h{lv}-u00.json'), {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': f'HSK{lv}', 'lessons': lessons,
          'description': 'Una pregunta por cada punto de gramática de los niveles anteriores. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
 
+# Unidad 0 de HSK 1: pronunciación (tonos y sílabas), escrita a mano en pronunciacion.json. Va antes de las
+# palabras, no tiene jefe y sus lecciones son opcionales para no bloquear a quien ya iba por el nivel.
+pron = json.load(open(os.path.join(HERE, 'pronunciacion.json'), encoding='utf-8'))
+p_lessons = []
+for l in pron['lessons']:
+    kind = l.get('kind', 'grammar')
+    if kind == 'grammar' and l['intro'] not in guide_ids: errors.append(f"pronunciación: la guía {l['intro']} no existe")
+    for e in l['exercises']:
+        if e['type'] == 'zh-tone' and not (len(e['hanzi']) == len(e['syllables']) == len(e['tones'])):
+            errors.append(f"pronunciación {l['key']}: {e['hanzi']} no cuadra con sus sílabas y tonos")
+    lesson = {'id': f"zh-h1-{l['key']}", 'unit': pron['id'], 'title': l['title'], 'level': 'HSK1', 'kind': kind, 'exercises': l['exercises'], 'optional': True}
+    if kind == 'grammar': lesson.update(intro=l['intro'], skill=l['intro'])
+    p_lessons.append(lesson)
+    n_lessons['h1 pronunciacion'] += 1
+dump(os.path.join(OUT, 'units', 'h1-u00.json'), {'id': pron['id'], 'title': pron['title'], 'boss': False, 'level': 'HSK1', 'lessons': p_lessons, 'description': pron['description']})
+
 # ids del curso anterior → ids actuales
 legacy_src = os.path.join(HERE, 'legacy-terms.json')
 legacy = {}

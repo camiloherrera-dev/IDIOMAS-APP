@@ -1,0 +1,1296 @@
+{
+ "id": "zh-h1-u00",
+ "title": "Pronunciación: tonos y sílabas",
+ "boss": false,
+ "level": "HSK1",
+ "lessons": [
+  {
+   "id": "zh-h1-p1",
+   "unit": "zh-h1-u00",
+   "title": "Los tonos",
+   "level": "HSK1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué cambia entre estas cuatro sílabas?",
+     "prompt": "mā · má · mǎ · mà",
+     "options": [
+      "El tono con que se dice",
+      "La consonante inicial",
+      "La velocidad"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "八",
+     "syllables": [
+      "bā"
+     ],
+     "tones": [
+      1
+     ],
+     "meaning": "ocho"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "四",
+     "syllables": [
+      "sì"
+     ],
+     "tones": [
+      4
+     ],
+     "meaning": "cuatro"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "十",
+     "syllables": [
+      "shí"
+     ],
+     "tones": [
+      2
+     ],
+     "meaning": "diez"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "五",
+     "syllables": [
+      "wǔ"
+     ],
+     "tones": [
+      3
+     ],
+     "meaning": "cinco"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "买",
+     "options": [
+      "mǎi (comprar)",
+      "mài (vender)"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "书",
+     "syllables": [
+      "shū"
+     ],
+     "tones": [
+      1
+     ],
+     "meaning": "libro"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "大",
+     "syllables": [
+      "dà"
+     ],
+     "tones": [
+      4
+     ],
+     "meaning": "grande"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "人",
+     "syllables": [
+      "rén"
+     ],
+     "tones": [
+      2
+     ],
+     "meaning": "persona"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "好",
+     "syllables": [
+      "hǎo"
+     ],
+     "tones": [
+      3
+     ],
+     "meaning": "bueno"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "十",
+     "options": [
+      "shí (diez)",
+      "shì (ser)"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "茶",
+     "syllables": [
+      "chá"
+     ],
+     "tones": [
+      2
+     ],
+     "meaning": "té"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "水",
+     "syllables": [
+      "shuǐ"
+     ],
+     "tones": [
+      3
+     ],
+     "meaning": "agua"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "卖",
+     "options": [
+      "mài (vender)",
+      "mǎi (comprar)"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "谢谢",
+     "syllables": [
+      "xiè",
+      "xie"
+     ],
+     "tones": [
+      4,
+      5
+     ],
+     "meaning": "gracias"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "爸爸",
+     "syllables": [
+      "bà",
+      "ba"
+     ],
+     "tones": [
+      4,
+      5
+     ],
+     "meaning": "papá"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena casi siempre?",
+     "prompt": "El tercer tono, al hablar seguido",
+     "options": [
+      "Es sobre todo bajo",
+      "Sube mucho al final",
+      "Es alto y plano"
+     ],
+     "answer": 0
+    }
+   ],
+   "optional": true,
+   "intro": "pron-tonos",
+   "skill": "pron-tonos"
+  },
+  {
+   "id": "zh-h1-p2",
+   "unit": "zh-h1-u00",
+   "title": "zh, ch, sh, r · j, q, x · z, c, s",
+   "level": "HSK1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se dicen?",
+     "prompt": "j · q · x",
+     "options": [
+      "Con la lengua plana y los labios en sonrisa",
+      "Con la lengua doblada hacia atrás",
+      "Con la punta contra los dientes de arriba"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "七",
+     "options": [
+      "qī",
+      "chī",
+      "cī"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "吃",
+     "options": [
+      "chī",
+      "qī",
+      "cī"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "洗",
+     "options": [
+      "xǐ",
+      "shǐ",
+      "sǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "是",
+     "options": [
+      "shì",
+      "xì",
+      "sì"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "四",
+     "options": [
+      "sì",
+      "shì",
+      "xì"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "只",
+     "options": [
+      "zhǐ",
+      "jǐ",
+      "zǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "几",
+     "options": [
+      "jǐ",
+      "zhǐ",
+      "zǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "字",
+     "options": [
+      "zì",
+      "zhì",
+      "jì"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena esta letra en pinyin?",
+     "prompt": "c (como en 次 cì)",
+     "options": [
+      "«ts» con aire",
+      "«k»",
+      "«s» suave"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "次",
+     "options": [
+      "cì",
+      "chì",
+      "qì"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "日",
+     "options": [
+      "rì",
+      "lì",
+      "yì"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "热",
+     "options": [
+      "rè",
+      "lè",
+      "yè"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "去",
+     "options": [
+      "qù",
+      "chù",
+      "cù"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "出",
+     "options": [
+      "chū",
+      "qū",
+      "cū"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "书",
+     "options": [
+      "shū",
+      "xū",
+      "sū"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "早",
+     "options": [
+      "zǎo",
+      "zhǎo",
+      "jiǎo"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "找",
+     "options": [
+      "zhǎo",
+      "zǎo",
+      "jiǎo"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "三",
+     "options": [
+      "sān",
+      "shān",
+      "xiān"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "山",
+     "options": [
+      "shān",
+      "sān",
+      "xiān"
+     ],
+     "answer": 0
+    }
+   ],
+   "optional": true,
+   "intro": "pron-iniciales",
+   "skill": "pron-iniciales"
+  },
+  {
+   "id": "zh-h1-p3",
+   "unit": "zh-h1-u00",
+   "title": "Con aire y sin aire",
+   "level": "HSK1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿En qué se distinguen?",
+     "prompt": "b y p en chino",
+     "options": [
+      "Por el soplo de aire: la p lo lleva",
+      "Por la voz: la b vibra",
+      "Por el tono"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "八",
+     "options": [
+      "bā",
+      "pā"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "怕",
+     "options": [
+      "pà",
+      "bà"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "大",
+     "options": [
+      "dà",
+      "tà"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "他",
+     "options": [
+      "tā",
+      "dā"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "狗",
+     "options": [
+      "gǒu",
+      "kǒu"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "口",
+     "options": [
+      "kǒu",
+      "gǒu"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "课",
+     "options": [
+      "kè",
+      "gè"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "个",
+     "options": [
+      "gè",
+      "kè"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "几",
+     "options": [
+      "jǐ",
+      "qǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "起",
+     "options": [
+      "qǐ",
+      "jǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "只",
+     "options": [
+      "zhǐ",
+      "chǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "吃",
+     "options": [
+      "chī",
+      "zhī"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "做",
+     "options": [
+      "zuò",
+      "cuò"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "错",
+     "options": [
+      "cuò",
+      "zuò"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "在",
+     "options": [
+      "zài",
+      "cài"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "菜",
+     "options": [
+      "cài",
+      "zài"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿A qué se parece más?",
+     "prompt": "La «b» china de 八 bā",
+     "options": [
+      "A la «p» española de «papá»",
+      "A la «b» española de «bebé»",
+      "A la «v» inglesa"
+     ],
+     "answer": 0
+    }
+   ],
+   "optional": true,
+   "intro": "pron-aspiradas",
+   "skill": "pron-aspiradas"
+  },
+  {
+   "id": "zh-h1-p4",
+   "unit": "zh-h1-u00",
+   "title": "Vocales y finales que engañan",
+   "level": "HSK1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se lee?",
+     "prompt": "去 qù",
+     "options": [
+      "«qü», con la u francesa",
+      "«qu», con u española",
+      "«ku»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "女",
+     "options": [
+      "nǚ",
+      "nǔ",
+      "nǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "路",
+     "options": [
+      "lù",
+      "lǜ",
+      "lì"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "鱼",
+     "options": [
+      "yú",
+      "yóu",
+      "wú"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "月",
+     "options": [
+      "yuè",
+      "yè",
+      "yòu"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "学",
+     "options": [
+      "xué",
+      "xié",
+      "shuó"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «i»?",
+     "prompt": "是 shì",
+     "options": [
+      "No suena: se alarga la «sh»",
+      "Como la «i» de «sí»",
+      "Como una «e»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "喝",
+     "options": [
+      "hē",
+      "hā",
+      "hēi"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "饿",
+     "options": [
+      "è",
+      "à",
+      "èr"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "二",
+     "options": [
+      "èr",
+      "è",
+      "àr"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "天",
+     "options": [
+      "tiān",
+      "tiāng",
+      "tān"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "钱",
+     "options": [
+      "qián",
+      "qiáng",
+      "chán"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "对",
+     "options": [
+      "duì",
+      "dòu",
+      "dùn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "贵",
+     "options": [
+      "guì",
+      "gèi",
+      "gùn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "六",
+     "options": [
+      "liù",
+      "lòu",
+      "lǜ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "九",
+     "options": [
+      "jiǔ",
+      "jiǎo",
+      "zhǒu"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "三",
+     "options": [
+      "sān",
+      "sāng"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "上",
+     "options": [
+      "shàng",
+      "shàn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "请",
+     "options": [
+      "qǐng",
+      "qǐn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué sílaba oyes?",
+     "audioText": "进",
+     "options": [
+      "jìn",
+      "jìng"
+     ],
+     "answer": 0
+    }
+   ],
+   "optional": true,
+   "intro": "pron-finales",
+   "skill": "pron-finales"
+  },
+  {
+   "id": "zh-h1-p5",
+   "unit": "zh-h1-u00",
+   "title": "Tonos que cambian",
+   "level": "HSK1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "你好",
+     "options": [
+      "ní hǎo",
+      "nǐ hǎo",
+      "nǐ háo"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "hola"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "不是",
+     "options": [
+      "bú shì",
+      "bù shì",
+      "bū shì"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "no ser"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "一个",
+     "options": [
+      "yí gè",
+      "yī gè",
+      "yì gè"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "uno (de algo)"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "很好",
+     "options": [
+      "hén hǎo",
+      "hěn hǎo",
+      "hèn hǎo"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "muy bien"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "不吃",
+     "options": [
+      "bù chī",
+      "bú chī",
+      "bǔ chī"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "no comer"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "一天",
+     "options": [
+      "yì tiān",
+      "yí tiān",
+      "yī tiān"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "un día"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "可以",
+     "options": [
+      "ké yǐ",
+      "kě yǐ",
+      "kè yǐ"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "poder"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "不要",
+     "options": [
+      "bú yào",
+      "bù yào",
+      "bǔ yào"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "no querer"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "一年",
+     "options": [
+      "yì nián",
+      "yí nián",
+      "yī nián"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "un año"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "水果",
+     "options": [
+      "shuí guǒ",
+      "shuǐ guǒ",
+      "shuì guǒ"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "fruta"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "不来",
+     "options": [
+      "bù lái",
+      "bú lái",
+      "bū lái"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "no venir"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "一样",
+     "options": [
+      "yí yàng",
+      "yì yàng",
+      "yī yàng"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "igual"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "一起",
+     "options": [
+      "yì qǐ",
+      "yí qǐ",
+      "yī qǐ"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "juntos"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena al hablar?",
+     "prompt": "十一",
+     "options": [
+      "shí yī",
+      "shí yì",
+      "shí yí"
+     ],
+     "answer": 0,
+     "speakPrompt": true,
+     "context": "once"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué tono se escribe?",
+     "prompt": "Al escribir pinyin en la app (bu4 shi4)",
+     "options": [
+      "El tono de diccionario, sin cambios",
+      "El tono como suena",
+      "Sin tonos"
+     ],
+     "answer": 0
+    }
+   ],
+   "optional": true,
+   "intro": "pron-cambios",
+   "skill": "pron-cambios"
+  },
+  {
+   "id": "zh-h1-p6",
+   "unit": "zh-h1-u00",
+   "title": "Repaso de oído",
+   "level": "HSK1",
+   "kind": "listening",
+   "exercises": [
+    {
+     "type": "zh-tone",
+     "hanzi": "老师",
+     "syllables": [
+      "lǎo",
+      "shī"
+     ],
+     "tones": [
+      3,
+      1
+     ],
+     "meaning": "profesor"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "吃饭",
+     "options": [
+      "chī fàn",
+      "qī fàn",
+      "cī fàn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "中国",
+     "syllables": [
+      "zhōng",
+      "guó"
+     ],
+     "tones": [
+      1,
+      2
+     ],
+     "meaning": "China"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "知道",
+     "options": [
+      "zhī dào",
+      "jī dào",
+      "zī dào"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "再见",
+     "syllables": [
+      "zài",
+      "jiàn"
+     ],
+     "tones": [
+      4,
+      4
+     ],
+     "meaning": "adiós"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "学习",
+     "options": [
+      "xué xí",
+      "shué xí",
+      "xié xí"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "朋友",
+     "syllables": [
+      "péng",
+      "you"
+     ],
+     "tones": [
+      2,
+      5
+     ],
+     "meaning": "amigo"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "女儿",
+     "options": [
+      "nǚ ér",
+      "nǔ ér",
+      "nǐ ér"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "今天",
+     "syllables": [
+      "jīn",
+      "tiān"
+     ],
+     "tones": [
+      1,
+      1
+     ],
+     "meaning": "hoy"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "认识",
+     "options": [
+      "rèn shi",
+      "lèn shi",
+      "yèn shi"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "汉语",
+     "syllables": [
+      "hàn",
+      "yǔ"
+     ],
+     "tones": [
+      4,
+      3
+     ],
+     "meaning": "chino (idioma)"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "出去",
+     "options": [
+      "chū qù",
+      "qū chù",
+      "cū qù"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "明天",
+     "syllables": [
+      "míng",
+      "tiān"
+     ],
+     "tones": [
+      2,
+      1
+     ],
+     "meaning": "mañana"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "七十",
+     "options": [
+      "qī shí",
+      "chī shí",
+      "qī xí"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "米饭",
+     "syllables": [
+      "mǐ",
+      "fàn"
+     ],
+     "tones": [
+      3,
+      4
+     ],
+     "meaning": "arroz cocido"
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Qué oyes?",
+     "audioText": "自己",
+     "options": [
+      "zì jǐ",
+      "zhì jǐ",
+      "jì jǐ"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "电话",
+     "syllables": [
+      "diàn",
+      "huà"
+     ],
+     "tones": [
+      4,
+      4
+     ],
+     "meaning": "teléfono"
+    },
+    {
+     "type": "zh-tone",
+     "hanzi": "喜欢",
+     "syllables": [
+      "xǐ",
+      "huan"
+     ],
+     "tones": [
+      3,
+      5
+     ],
+     "meaning": "gustar"
+    }
+   ],
+   "optional": true
+  }
+ ],
+ "description": "Antes de las palabras: los tonos, las consonantes que el español no tiene (zh, ch, sh, r, j, q, x, z, c, s), el aire, las vocales que engañan y los tonos que cambian. Acompáñala con el video de Manushi sobre pronunciación y con el Entrenador de tonos de la app."
+}

@@ -1,6 +1,7 @@
 import DOMPurify from 'dompurify';
 import { marked } from 'marked';
-import { useMemo } from 'react';
+import { useMemo, type MouseEvent } from 'react';
+import { useNavigate } from 'react-router';
 import { SpeakButton } from '@/components/SpeakButton';
 import type { LanguagePack } from '@/core/types';
 
@@ -60,10 +61,33 @@ function Examples({ rows, lang }: { rows: Extract<Block, { kind: 'examples' }>['
 }
 
 /** cuerpo de una guía: Markdown + bloques de ejemplos con audio */
-export function GuideBody({ body, lang, className }: { body: string; lang: LanguagePack; className?: string }) {
+export function GuideBody({
+  body,
+  lang,
+  className,
+  keepPage,
+}: {
+  body: string;
+  lang: LanguagePack;
+  className?: string;
+  /** dentro de una lección: los enlaces internos se abren aparte para no perder la sesión */
+  keepPage?: boolean;
+}) {
   const blocks = useMemo(() => parseGuide(body), [body]);
+  const navigate = useNavigate();
+  // enlaces de las guías: los internos (/herramientas/…) navegan dentro de la app; los de fuera abren otra pestaña
+  const onLink = (e: MouseEvent<HTMLDivElement>) => {
+    const a = (e.target as HTMLElement).closest('a');
+    const href = a?.getAttribute('href');
+    if (!href) return;
+    e.preventDefault();
+    if (href.startsWith('/')) {
+      if (keepPage) window.open(import.meta.env.BASE_URL.replace(/\/$/, '') + href, '_blank', 'noopener');
+      else navigate(href);
+    } else if (/^https?:\/\//.test(href)) window.open(href, '_blank', 'noopener,noreferrer');
+  };
   return (
-    <div className={className ? `prose-guide ${className}` : 'prose-guide'}>
+    <div className={className ? `prose-guide ${className}` : 'prose-guide'} onClick={onLink}>
       {blocks.map((b, i) =>
         b.kind === 'md' ? (
           <div key={i} dangerouslySetInnerHTML={{ __html: b.html }} />
