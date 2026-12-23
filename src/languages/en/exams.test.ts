@@ -9,6 +9,7 @@ import {
   PLACEMENT_START,
   placementEstimate,
   placementLevels,
+  placementSkillLevels,
   scoreExam,
   type ExamPlan,
 } from '@/core/exams';
@@ -123,6 +124,44 @@ describe('pruebas de nivel de inglés', () => {
     ).toBe(true);
     // sin responder (se acabó el tiempo): cuenta como fallado
     expect(scoreExam(plan, []).total).toBe(0);
+  });
+
+  it('da la nota por habilidad: escucha, lectura, escritura, gramática y vocabulario', () => {
+    const plan = buildExam(content, 'B1', en, { rand: seeded(1) })!;
+    const keys = Object.keys(plan.questions);
+    const s = scoreExam(
+      plan,
+      keys.map((key) => ({ key, correct: plan.questions[key].part !== 'listening' })),
+    );
+    expect(s.bySkill.map((r) => r.skill)).toEqual(['listening', 'reading', 'writing', 'grammar', 'vocab']);
+    expect(s.bySkill.find((r) => r.skill === 'listening')!.pct).toBe(0);
+    expect(s.bySkill.find((r) => r.skill === 'reading')!.pct).toBe(1);
+    // cada pregunta cuenta una sola vez
+    expect(s.bySkill.reduce((n, r) => n + r.total, 0)).toBe(keys.length);
+    // en los simulacros también: las partes del examen se reparten entre las habilidades
+    for (const level of levels()) {
+      const sim = buildExam(content, level, en, { mode: 'sim', rand: seeded(3) })!;
+      const skills = new Set(Object.values(sim.questions).map((q) => q.skill));
+      expect(skills.has('listening'), level).toBe(true);
+      expect(skills.has('reading'), level).toBe(true);
+    }
+  });
+
+  it('la ubicación da un nivel por habilidad', () => {
+    const lv = placementLevels(content);
+    const block = buildPlacementBlock(content, 'B1', en, 1, seeded(9))!;
+    const skills = new Set(Object.values(block.questions).map((q) => q.skill));
+    for (const sk of ['listening', 'reading', 'grammar', 'vocab'] as const) expect(skills.has(sk), sk).toBe(true);
+    const row = (skill: 'listening' | 'reading', pct: number) => ({ skill, label: skill, correct: pct * 4, total: 4, pct });
+    const out = placementSkillLevels(lv, [
+      { level: 'B1', bySkill: [row('listening', 0.75), row('reading', 0.25)] },
+      { level: 'B2', bySkill: [row('listening', 0.5), row('reading', 0.5)] },
+      { level: 'B1', bySkill: [row('listening', 1), row('reading', 0.5)] },
+    ]);
+    expect(out.find((r) => r.skill === 'listening')).toMatchObject({ level: 'B1', correct: 9, total: 12 });
+    expect(out.find((r) => r.skill === 'reading')).toMatchObject({ level: null, below: 'B1' });
+    // ubicaciones guardadas antes (sin habilidades): nada que mostrar
+    expect(placementSkillLevels(lv, [{ level: 'B1' }])).toEqual([]);
   });
 
   it('los simulacros tienen la forma del examen de Cambridge del nivel', () => {

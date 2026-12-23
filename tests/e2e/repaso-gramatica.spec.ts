@@ -28,3 +28,20 @@ test('chino: la unidad 0 repasa la gramática de los niveles anteriores sin jefe
   await expect(page.getByRole('heading', { name: /Lección (perfecta|completada)/ })).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test('alemán: el repaso de A1 se juega desde A2 y pide escribir formas', async ({ page }) => {
+  test.setTimeout(240_000);
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => m.type() === 'error' && !IGNORED_ERRORS.test(m.text()) && errors.push(m.text()));
+
+  await onboard(page, 'Alemán');
+  await page.goto('/ruta');
+  await page.getByRole('radio', { name: 'A2' }).click();
+  await expect(page.getByText('Repaso de gramática: A1')).toBeVisible();
+
+  await page.goto('/leccion/de-a2-u00-a1');
+  await playLesson(page);
+  await expect(page.getByRole('heading', { name: /Lección (perfecta|completada)/ })).toBeVisible();
+  expect(errors).toEqual([]);
+});

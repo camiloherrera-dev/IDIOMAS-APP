@@ -1,6 +1,6 @@
 import { SpeakerHigh, SpeakerSimpleSlash } from '@phosphor-icons/react';
 import { useState } from 'react';
-import { speak, ttsSupported } from '@/core/audio';
+import { hasClip, speak, ttsSupported } from '@/core/audio';
 import { useProfile } from '@/hooks/useProfile';
 import { cn } from './ui/cn';
 
@@ -23,7 +23,8 @@ const ICON = { sm: 18, md: 22, lg: 30 } as const;
 export function SpeakButton({ text, locale, size = 'md', className, label = 'Escuchar', slow, reading }: Props) {
   const profile = useProfile();
   const [playing, setPlaying] = useState(false);
-  const supported = ttsSupported();
+  // con audio pregrabado suena aunque el navegador no tenga voz
+  const supported = ttsSupported() || hasClip(text, locale);
 
   return (
     <button

@@ -16,7 +16,7 @@ test('inglés: la prueba de ubicación tiene cuatro bloques y termina con nivel 
   await shot(page, 'ubicacion-en-bloque1');
 
   // en los exámenes el pie solo tiene «Siguiente» (sin retroalimentación) y las partes abren con «Continuar»
-  for (let step = 0; step < 500 && !(await page.getByText('Tu perfil').isVisible()); step++) {
+  for (let step = 0; step < 500 && !(await page.getByTestId('nivel-por-habilidad').isVisible()); step++) {
     const footer = page.locator('footer');
     const next = footer.getByRole('button', { name: /Entendido|Siguiente|Continuar|Empezar|Terminar|Entregar/ });
     if (await next.first().isVisible()) {
@@ -25,9 +25,9 @@ test('inglés: la prueba de ubicación tiene cuatro bloques y termina con nivel 
     } else await answerCurrent(page);
     await page.waitForTimeout(200);
   }
-  await expect(page.getByText('Tu perfil')).toBeVisible();
-  for (const skill of ['Vocabulario', 'Gramática', 'Lectura', 'Escucha'])
-    await expect(page.getByText(skill, { exact: true })).toBeVisible();
+  await expect(page.getByTestId('nivel-por-habilidad')).toBeVisible();
+  for (const skill of ['Vocabulario', 'Gramática', 'Comprensión de lectura', 'Comprensión auditiva'])
+    await expect(page.getByTestId('nivel-por-habilidad').getByText(skill, { exact: true })).toBeVisible();
   await expect(page.getByText(/Bloque 4 · /)).toBeVisible();
   await shot(page, 'ubicacion-en-resultado');
   expect(errors).toEqual([]);

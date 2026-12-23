@@ -39,6 +39,16 @@ export const sentenceSchema = z.object({
   reading: z.string().optional(),
   /** punto de gramática que practica esta frase (en un repaso que mezcla varios puntos) */
   skill: z.string().optional(),
+  /** opciones incorrectas escritas a mano para el tramo entre corchetes (banco del repaso de gramática) */
+  wrong: z.array(z.string().min(1)).min(2).optional(),
+  /** pista para escribir el tramo entre corchetes, p. ej. el infinitivo; sin ella no se pide escribirlo */
+  hint: z.string().optional(),
+  /** la frase admite más de un orden («hoje», «aqui»…): no se pide ordenarla */
+  freeOrder: z.boolean().optional(),
+  /** opciones propias del punto para el hueco (banco con el formato fijado en cada frase) */
+  choices: z.array(z.string()).optional(),
+  /** la frase se pregunta ordenándola */
+  order: z.boolean().optional(),
 });
 
 export const lessonSchema = z
@@ -66,6 +76,8 @@ export const lessonSchema = z
     optional: z.boolean().default(false),
     /** repaso de gramática: en cada sesión se elige una frase por punto (el `skill` de cada frase) */
     sampleBySkill: z.boolean().default(false),
+    /** cuántas frases de cada punto entran en la sesión; con 2 o más, al menos una es de escribir */
+    perSkill: z.number().int().positive().default(1),
     /** cuántas preguntas tiene la sesión de gramática (por defecto 14) */
     questions: z.number().int().positive().optional(),
   })
@@ -126,6 +138,14 @@ export const translateWriteSchema = z.object({
   /** to-target: escribir en el idioma que se estudia; to-native: escribir en español */
   direction: z.enum(['to-target', 'to-native']).default('to-target'),
   hint: z.string().optional(),
+  /** título propio del ejercicio (p. ej. «Escribe la forma que falta») */
+  question: z.string().optional(),
+  /** el enunciado está en el idioma meta (una frase con hueco) y esta es su traducción */
+  context: z.string().optional(),
+  /** frase completa que se muestra, con audio, al comprobar */
+  reveal: z.string().optional(),
+  /** una letra de más o de menos cuenta como error: se evalúa la forma («fiz», no «fez») */
+  exact: z.boolean().optional(),
 });
 
 export const wordOrderSchema = z.object({
@@ -195,6 +215,10 @@ export const gapWriteSchema = z
     lead: z.string().optional(),
     text: z.string().optional(),
     keyword: z.string().optional(),
+    /** traducción de la frase con el hueco */
+    tr: z.string().optional(),
+    /** las tildes y diéresis cuentan («konnte» no vale por «könnte»); ae, oe y ue sí valen */
+    strict: z.boolean().optional(),
     audioText: z.string().optional(),
     /** cuántas veces se puede escuchar el dictado (sin límite si falta) */
     maxPlays: z.number().int().positive().optional(),

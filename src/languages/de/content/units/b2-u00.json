@@ -1,0 +1,2112 @@
+{
+ "id": "de-b2-u00",
+ "title": "Repaso de gramática",
+ "boss": false,
+ "level": "B2",
+ "lessons": [
+  {
+   "id": "de-b2-u00-a1",
+   "unit": "de-b2-u00",
+   "title": "Repaso de gramática: A1",
+   "level": "B2",
+   "kind": "grammar",
+   "sentences": [
+    {
+     "text": "Entschuldigung, wie heißen [Sie], Herr Weber?",
+     "tr": "Perdón, ¿cómo se llama usted, señor Weber?",
+     "skill": "saludos-sie-du",
+     "hint": "usted"
+    },
+    {
+     "text": "Anna, woher kommst [du]?",
+     "tr": "Anna, ¿de dónde eres?",
+     "skill": "saludos-sie-du",
+     "hint": "tú"
+    },
+    {
+     "text": "Paul und Max, wo wohnt [ihr]?",
+     "tr": "Paul y Max, ¿dónde viven ustedes (dos amigos)?",
+     "skill": "saludos-sie-du",
+     "hint": "ustedes, informal"
+    },
+    {
+     "text": "Frau Schmidt, sind [Sie] aus Deutschland?",
+     "tr": "Señora Schmidt, ¿usted es de Alemania?",
+     "skill": "saludos-sie-du",
+     "hint": "usted"
+    },
+    {
+     "text": "Hallo Max, hast [du] heute Zeit?",
+     "tr": "Hola Max, ¿tienes tiempo hoy?",
+     "skill": "saludos-sie-du",
+     "choices": [
+      "du",
+      "Sie",
+      "ihr",
+      "er"
+     ]
+    },
+    {
+     "text": "Guten Tag, wie geht es [Ihnen]?",
+     "tr": "Buenos días, ¿cómo está usted?",
+     "skill": "saludos-sie-du",
+     "choices": [
+      "du",
+      "Sie",
+      "ihr",
+      "er"
+     ]
+    },
+    {
+     "text": "Woher kommen Sie, Frau [Weber]?",
+     "tr": "¿De dónde viene usted, señora Weber?",
+     "skill": "saludos-sie-du",
+     "order": true
+    },
+    {
+     "text": "Hast du morgen [Zeit]?",
+     "tr": "¿Tienes tiempo mañana?",
+     "skill": "saludos-sie-du",
+     "order": true
+    },
+    {
+     "text": "Meine Eltern [wohnen] in Berlin.",
+     "tr": "Mis papás viven en Berlín.",
+     "skill": "verbos-presente",
+     "hint": "wohnen"
+    },
+    {
+     "text": "Du [lernst] am Abend Deutsch.",
+     "tr": "Estudias alemán por la noche.",
+     "skill": "verbos-presente",
+     "hint": "lernen"
+    },
+    {
+     "text": "Anna [arbeitet] heute in Bogotá.",
+     "tr": "Anna trabaja hoy en Bogotá.",
+     "skill": "verbos-presente",
+     "hint": "arbeiten"
+    },
+    {
+     "text": "Ihr [kommt] aus Kolumbien.",
+     "tr": "Ustedes vienen de Colombia.",
+     "skill": "verbos-presente",
+     "hint": "kommen"
+    },
+    {
+     "text": "Wir [trinken] am Morgen Kaffee.",
+     "tr": "Tomamos café por la mañana.",
+     "skill": "verbos-presente",
+     "choices": [
+      "wohne",
+      "wohnst",
+      "wohnt",
+      "wohnen",
+      "komme",
+      "kommst",
+      "kommt",
+      "kommen",
+      "mache",
+      "machst",
+      "macht"
+     ]
+    },
+    {
+     "text": "Mein Bruder [spielt] gern Fußball.",
+     "tr": "A mi hermano le gusta jugar fútbol.",
+     "skill": "verbos-presente",
+     "choices": [
+      "wohne",
+      "wohnst",
+      "wohnt",
+      "wohnen",
+      "komme",
+      "kommst",
+      "kommt",
+      "kommen",
+      "mache",
+      "machst",
+      "macht"
+     ]
+    },
+    {
+     "text": "Meine Schwester wohnt auch in [Wien].",
+     "tr": "Mi hermana también vive en Viena.",
+     "skill": "verbos-presente",
+     "order": true
+    },
+    {
+     "text": "Wir lernen heute zu Hause [Deutsch].",
+     "tr": "Aprendemos hoy alemán en la casa.",
+     "skill": "verbos-presente",
+     "order": true
+    },
+    {
+     "text": "[Wann] kommst du nach Hause?",
+     "tr": "¿Cuándo llegas a la casa?",
+     "skill": "orden-oracion",
+     "hint": "pregunta por el momento"
+    },
+    {
+     "text": "[Wer] wohnt in Berlin?",
+     "tr": "¿Quién vive en Berlín?",
+     "skill": "orden-oracion",
+     "hint": "pregunta por la persona"
+    },
+    {
+     "text": "[Woher] kommt dein Vater?",
+     "tr": "¿De dónde es tu papá?",
+     "skill": "orden-oracion",
+     "hint": "pregunta por el origen"
+    },
+    {
+     "text": "Heute [lerne] ich Deutsch.",
+     "tr": "Hoy estudio alemán.",
+     "skill": "orden-oracion",
+     "hint": "lernen"
+    },
+    {
+     "text": "[Was] machst du am Abend?",
+     "tr": "¿Qué haces por la noche?",
+     "skill": "orden-oracion",
+     "choices": [
+      "Wo",
+      "Woher",
+      "Wie",
+      "Was",
+      "Wer",
+      "Wann"
+     ]
+    },
+    {
+     "text": "[Wie] alt ist deine Mutter?",
+     "tr": "¿Cuántos años tiene tu mamá?",
+     "skill": "orden-oracion",
+     "choices": [
+      "Wo",
+      "Woher",
+      "Wie",
+      "Was",
+      "Wer",
+      "Wann"
+     ]
+    },
+    {
+     "text": "Am Samstag spiele ich [Fußball].",
+     "tr": "El sábado juego fútbol.",
+     "skill": "orden-oracion",
+     "order": true
+    },
+    {
+     "text": "Wann kommt dein Bruder [heute]?",
+     "tr": "¿A qué hora llega hoy tu hermano?",
+     "skill": "orden-oracion",
+     "order": true
+    },
+    {
+     "text": "Max ist hier, und das ist [seine] Mutter.",
+     "tr": "Max está aquí, y ella es la mamá de él.",
+     "skill": "posesivos",
+     "hint": "de él"
+    },
+    {
+     "text": "Anna wohnt in Wien, [ihr] Bruder in Berlin.",
+     "tr": "Anna vive en Viena; su hermano (de ella), en Berlín.",
+     "skill": "posesivos",
+     "hint": "de ella"
+    },
+    {
+     "text": "Wir wohnen hier, und das ist [unser] Haus.",
+     "tr": "Vivimos aquí y esta es nuestra casa.",
+     "skill": "posesivos",
+     "hint": "nuestro"
+    },
+    {
+     "text": "Ist das [deine] Familie, Paul?",
+     "tr": "¿Esta es tu familia, Paul?",
+     "skill": "posesivos",
+     "hint": "tu"
+    },
+    {
+     "text": "Das sind [meine] Eltern.",
+     "tr": "Ellos son mis papás.",
+     "skill": "posesivos",
+     "choices": [
+      "mein",
+      "meine",
+      "dein",
+      "deine",
+      "sein",
+      "seine",
+      "ihr",
+      "ihre",
+      "unser",
+      "unsere"
+     ]
+    },
+    {
+     "text": "Wie alt ist [dein] Sohn?",
+     "tr": "¿Cuántos años tiene tu hijo?",
+     "skill": "posesivos",
+     "choices": [
+      "mein",
+      "meine",
+      "dein",
+      "deine",
+      "sein",
+      "seine",
+      "ihr",
+      "ihre",
+      "unser",
+      "unsere"
+     ]
+    },
+    {
+     "text": "Meine Tochter wohnt auch in [Berlin].",
+     "tr": "Mi hija también vive en Berlín.",
+     "skill": "posesivos",
+     "order": true
+    },
+    {
+     "text": "Wo arbeitet dein [Vater]?",
+     "tr": "¿Dónde trabaja tu papá?",
+     "skill": "posesivos",
+     "order": true
+    },
+    {
+     "text": "Das ist [ein] Tisch, und der Tisch ist neu.",
+     "tr": "Esa es una mesa, y la mesa es nueva.",
+     "skill": "articulos-genero",
+     "hint": "un"
+    },
+    {
+     "text": "Hier ist [eine] Schule.",
+     "tr": "Aquí hay una escuela.",
+     "skill": "articulos-genero",
+     "hint": "una"
+    },
+    {
+     "text": "[Das] Kind ist klein.",
+     "tr": "El niño es pequeño.",
+     "skill": "articulos-genero",
+     "hint": "artículo definido"
+    },
+    {
+     "text": "[Die] Frau kommt aus Deutschland.",
+     "tr": "La mujer es de Alemania.",
+     "skill": "articulos-genero",
+     "hint": "artículo definido"
+    },
+    {
+     "text": "[Der] Mann ist sehr nett.",
+     "tr": "El hombre es muy amable.",
+     "skill": "articulos-genero",
+     "choices": [
+      "der",
+      "die",
+      "das",
+      "ein",
+      "eine"
+     ]
+    },
+    {
+     "text": "[Das] Haus ist sehr groß.",
+     "tr": "La casa es muy grande.",
+     "skill": "articulos-genero",
+     "choices": [
+      "der",
+      "die",
+      "das",
+      "ein",
+      "eine"
+     ]
+    },
+    {
+     "text": "Die Wohnung ist klein und [teuer].",
+     "tr": "El apartamento es pequeño y caro.",
+     "skill": "articulos-genero",
+     "order": true
+    },
+    {
+     "text": "Der Kaffee ist hier sehr [gut].",
+     "tr": "El café aquí es muy bueno.",
+     "skill": "articulos-genero",
+     "order": true
+    },
+    {
+     "text": "Ich habe [einen] Bruder und zwei Schwestern.",
+     "tr": "Tengo un hermano y dos hermanas.",
+     "skill": "acusativo",
+     "hint": "un"
+    },
+    {
+     "text": "Wir brauchen [einen] Tisch für die Küche.",
+     "tr": "Necesitamos una mesa para la cocina.",
+     "skill": "acusativo",
+     "hint": "un (Tisch es der)"
+    },
+    {
+     "text": "Trinkst du [den] Kaffee ohne Milch?",
+     "tr": "¿Te tomas el café sin leche?",
+     "skill": "acusativo",
+     "hint": "el"
+    },
+    {
+     "text": "Ich habe heute [keinen] Hunger.",
+     "tr": "Hoy no tengo hambre.",
+     "skill": "acusativo",
+     "hint": "ningún (Hunger es der)"
+    },
+    {
+     "text": "Er kauft [eine] Fahrkarte.",
+     "tr": "Él compra un tiquete.",
+     "skill": "acusativo",
+     "choices": [
+      "der",
+      "den",
+      "die",
+      "das",
+      "einen",
+      "eine",
+      "ein",
+      "keinen",
+      "keine"
+     ]
+    },
+    {
+     "text": "Ich suche [den] Bahnhof.",
+     "tr": "Busco la estación.",
+     "skill": "acusativo",
+     "choices": [
+      "der",
+      "den",
+      "die",
+      "das",
+      "einen",
+      "eine",
+      "ein",
+      "keinen",
+      "keine"
+     ]
+    },
+    {
+     "text": "Wir haben keine Zeit für das [Frühstück].",
+     "tr": "No tenemos tiempo para el desayuno.",
+     "skill": "acusativo",
+     "order": true
+    },
+    {
+     "text": "Ich nehme einen Kaffee mit [Milch].",
+     "tr": "Tomo un café con leche.",
+     "skill": "acusativo",
+     "order": true
+    },
+    {
+     "text": "Mein Vater [fährt] mit dem Bus zur Arbeit.",
+     "tr": "Mi papá va en bus al trabajo.",
+     "skill": "verbos-irregulares-presente",
+     "hint": "fahren"
+    },
+    {
+     "text": "Du [isst] kein Fleisch.",
+     "tr": "No comes carne.",
+     "skill": "verbos-irregulares-presente",
+     "hint": "essen"
+    },
+    {
+     "text": "Anna [spricht] sehr gut Deutsch.",
+     "tr": "Anna habla muy bien alemán.",
+     "skill": "verbos-irregulares-presente",
+     "hint": "sprechen"
+    },
+    {
+     "text": "[Liest] du gern Bücher?",
+     "tr": "¿Te gusta leer libros?",
+     "skill": "verbos-irregulares-presente",
+     "hint": "lesen"
+    },
+    {
+     "text": "Das Kind [schläft] noch.",
+     "tr": "El niño todavía está durmiendo.",
+     "skill": "verbos-irregulares-presente",
+     "choices": [
+      "fährt",
+      "fahre",
+      "isst",
+      "esse",
+      "liest",
+      "lese",
+      "spricht",
+      "spreche",
+      "schläft",
+      "sieht"
+     ]
+    },
+    {
+     "text": "Er [sieht] am Abend gern Filme.",
+     "tr": "Por la noche le gusta ver películas.",
+     "skill": "verbos-irregulares-presente",
+     "choices": [
+      "fährt",
+      "fahre",
+      "isst",
+      "esse",
+      "liest",
+      "lese",
+      "spricht",
+      "spreche",
+      "schläft",
+      "sieht"
+     ]
+    },
+    {
+     "text": "Fährst du heute mit dem [Zug]?",
+     "tr": "¿Vas hoy en tren?",
+     "skill": "verbos-irregulares-presente",
+     "order": true
+    },
+    {
+     "text": "Meine Mutter liest am Abend ein [Buch].",
+     "tr": "Mi mamá lee un libro por la noche.",
+     "skill": "verbos-irregulares-presente",
+     "order": true
+    },
+    {
+     "text": "Es ist [halb] acht.",
+     "tr": "Son las siete y media.",
+     "skill": "numeros-hora",
+     "hint": "media hora antes de las ocho"
+    },
+    {
+     "text": "Der Kurs beginnt [um] neun Uhr.",
+     "tr": "El curso empieza a las nueve.",
+     "skill": "numeros-hora",
+     "hint": "preposición de la hora"
+    },
+    {
+     "text": "[Am] Montag arbeite ich nicht.",
+     "tr": "El lunes no trabajo.",
+     "skill": "numeros-hora",
+     "hint": "preposición del día"
+    },
+    {
+     "text": "Es ist zehn [nach] acht.",
+     "tr": "Son las ocho y diez.",
+     "skill": "numeros-hora",
+     "hint": "«y» (después de la hora)"
+    },
+    {
+     "text": "Der Zug kommt um sechs [Uhr].",
+     "tr": "El tren llega a las seis.",
+     "skill": "numeros-hora",
+     "choices": [
+      "um",
+      "am",
+      "im",
+      "ein",
+      "zwei",
+      "halb",
+      "Viertel",
+      "Uhr"
+     ]
+    },
+    {
+     "text": "[Im] Sommer spiele ich viel Fußball.",
+     "tr": "En verano juego mucho fútbol.",
+     "skill": "numeros-hora",
+     "choices": [
+      "um",
+      "am",
+      "im",
+      "ein",
+      "zwei",
+      "halb",
+      "Viertel",
+      "Uhr"
+     ]
+    },
+    {
+     "text": "Ich komme um halb drei nach [Hause].",
+     "tr": "Llego a la casa a las dos y media.",
+     "skill": "numeros-hora",
+     "order": true
+    },
+    {
+     "text": "Am Sonntag stehe ich um zehn [auf].",
+     "tr": "El domingo me levanto a las diez.",
+     "skill": "numeros-hora",
+     "order": true
+    },
+    {
+     "text": "Ich stehe jeden Tag um sieben Uhr [auf].",
+     "tr": "Me levanto todos los días a las siete.",
+     "skill": "verbos-separables",
+     "hint": "aufstehen"
+    },
+    {
+     "text": "Wann rufst du deine Mutter [an]?",
+     "tr": "¿Cuándo llamas a tu mamá?",
+     "skill": "verbos-separables",
+     "hint": "anrufen"
+    },
+    {
+     "text": "Am Samstag kaufen wir im Supermarkt [ein].",
+     "tr": "El sábado hacemos mercado en el supermercado.",
+     "skill": "verbos-separables",
+     "hint": "einkaufen"
+    },
+    {
+     "text": "Der Zug kommt um acht Uhr [an].",
+     "tr": "El tren llega a las ocho.",
+     "skill": "verbos-separables",
+     "hint": "ankommen"
+    },
+    {
+     "text": "Kommst du heute Abend [mit]?",
+     "tr": "¿Vienes con nosotros esta noche?",
+     "skill": "verbos-separables",
+     "choices": [
+      "auf",
+      "an",
+      "ein",
+      "aus",
+      "mit",
+      "ab"
+     ]
+    },
+    {
+     "text": "Er sieht am Abend lange [fern].",
+     "tr": "Por la noche ve televisión mucho rato.",
+     "skill": "verbos-separables",
+     "choices": [
+      "auf",
+      "an",
+      "ein",
+      "aus",
+      "mit",
+      "ab"
+     ]
+    },
+    {
+     "text": "Wann stehst du am Sonntag [auf]?",
+     "tr": "¿A qué hora te levantas el domingo?",
+     "skill": "verbos-separables",
+     "order": true
+    },
+    {
+     "text": "Ich rufe dich morgen [an].",
+     "tr": "Te llamo mañana.",
+     "skill": "verbos-separables",
+     "order": true
+    },
+    {
+     "text": "Ich [muss] heute lange arbeiten.",
+     "tr": "Hoy tengo que trabajar hasta tarde.",
+     "skill": "modales",
+     "hint": "müssen"
+    },
+    {
+     "text": "[Kannst] du gut schwimmen?",
+     "tr": "¿Sabes nadar bien?",
+     "skill": "modales",
+     "hint": "können"
+    },
+    {
+     "text": "Er [will] in Deutschland studieren.",
+     "tr": "Él quiere estudiar en Alemania.",
+     "skill": "modales",
+     "hint": "wollen"
+    },
+    {
+     "text": "Hier [darf] man nicht rauchen.",
+     "tr": "Aquí no se puede fumar.",
+     "skill": "modales",
+     "hint": "dürfen"
+    },
+    {
+     "text": "Ich [möchte] einen Tee, bitte.",
+     "tr": "Quisiera un té, por favor.",
+     "skill": "modales",
+     "choices": [
+      "kann",
+      "kannst",
+      "muss",
+      "musst",
+      "will",
+      "willst",
+      "möchte",
+      "darf"
+     ]
+    },
+    {
+     "text": "Wir [können] am Samstag kommen.",
+     "tr": "Podemos venir el sábado.",
+     "skill": "modales",
+     "choices": [
+      "kann",
+      "kannst",
+      "muss",
+      "musst",
+      "will",
+      "willst",
+      "möchte",
+      "darf"
+     ]
+    },
+    {
+     "text": "Ich muss morgen um sechs [aufstehen].",
+     "tr": "Mañana tengo que levantarme a las seis.",
+     "skill": "modales",
+     "order": true
+    },
+    {
+     "text": "Kannst du mir bitte [helfen]?",
+     "tr": "¿Me puedes ayudar, por favor?",
+     "skill": "modales",
+     "order": true
+    },
+    {
+     "text": "Ich [habe] gestern Fußball gespielt.",
+     "tr": "Ayer jugué fútbol.",
+     "skill": "perfekt",
+     "hint": "haben o sein"
+    },
+    {
+     "text": "Wir [sind] mit dem Zug nach Berlin gefahren.",
+     "tr": "Viajamos en tren a Berlín.",
+     "skill": "perfekt",
+     "hint": "haben o sein"
+    },
+    {
+     "text": "Hast du schon [gegessen]?",
+     "tr": "¿Ya comiste?",
+     "skill": "perfekt",
+     "hint": "essen"
+    },
+    {
+     "text": "Er hat einen Kaffee [getrunken].",
+     "tr": "Él se tomó un café.",
+     "skill": "perfekt",
+     "hint": "trinken"
+    },
+    {
+     "text": "Meine Schwester [ist] spät nach Hause gekommen.",
+     "tr": "Mi hermana llegó tarde a la casa.",
+     "skill": "perfekt",
+     "choices": [
+      "habe",
+      "hast",
+      "hat",
+      "bin",
+      "bist",
+      "ist",
+      "haben",
+      "sind"
+     ]
+    },
+    {
+     "text": "Was [hast] du am Wochenende gemacht?",
+     "tr": "¿Qué hiciste el fin de semana?",
+     "skill": "perfekt",
+     "choices": [
+      "habe",
+      "hast",
+      "hat",
+      "bin",
+      "bist",
+      "ist",
+      "haben",
+      "sind"
+     ]
+    },
+    {
+     "text": "Ich habe das Buch gestern [gelesen].",
+     "tr": "Leí el libro ayer.",
+     "skill": "perfekt",
+     "order": true
+    },
+    {
+     "text": "Wir sind um acht Uhr [angekommen].",
+     "tr": "Llegamos a las ocho.",
+     "skill": "perfekt",
+     "order": true
+    },
+    {
+     "text": "[Komm] bitte mit, Max!",
+     "tr": "¡Ven con nosotros, por favor, Max!",
+     "skill": "imperativo",
+     "hint": "kommen (du)"
+    },
+    {
+     "text": "[Nehmen] Sie bitte Platz!",
+     "tr": "¡Siéntese, por favor!",
+     "skill": "imperativo",
+     "hint": "nehmen (Sie)"
+    },
+    {
+     "text": "[Lies] den Text bitte laut!",
+     "tr": "¡Lee el texto en voz alta, por favor!",
+     "skill": "imperativo",
+     "hint": "lesen (du)"
+    },
+    {
+     "text": "[Seid] bitte leise, Kinder!",
+     "tr": "¡Niños, hagan silencio, por favor!",
+     "skill": "imperativo",
+     "hint": "sein (ihr)"
+    },
+    {
+     "text": "[Sprechen] Sie bitte langsam!",
+     "tr": "¡Hable despacio, por favor!",
+     "skill": "imperativo",
+     "choices": [
+      "Komm",
+      "Kommen",
+      "Sei",
+      "Seien",
+      "Gib",
+      "Nimm",
+      "Lies",
+      "Lesen"
+     ]
+    },
+    {
+     "text": "[Trink] viel Wasser!",
+     "tr": "¡Toma mucha agua!",
+     "skill": "imperativo",
+     "choices": [
+      "Komm",
+      "Kommen",
+      "Sei",
+      "Seien",
+      "Gib",
+      "Nimm",
+      "Lies",
+      "Lesen"
+     ]
+    },
+    {
+     "text": "Öffnen Sie bitte das [Fenster]!",
+     "tr": "¡Abra la ventana, por favor!",
+     "skill": "imperativo",
+     "order": true
+    },
+    {
+     "text": "Ruf mich bitte am Abend [an]!",
+     "tr": "¡Llámame por la noche, por favor!",
+     "skill": "imperativo",
+     "order": true
+    }
+   ],
+   "sampleBySkill": true,
+   "perSkill": 2,
+   "optional": true,
+   "questions": 24
+  },
+  {
+   "id": "de-b2-u00-a2",
+   "unit": "de-b2-u00",
+   "title": "Repaso de gramática: A2",
+   "level": "B2",
+   "kind": "grammar",
+   "sentences": [
+    {
+     "text": "Gestern [waren] wir bei meinen Eltern.",
+     "tr": "Ayer estuvimos donde mis papás.",
+     "skill": "praeteritum-basico",
+     "hint": "sein"
+    },
+    {
+     "text": "[Hattest] du gestern keine Zeit?",
+     "tr": "¿Ayer no tuviste tiempo?",
+     "skill": "praeteritum-basico",
+     "hint": "haben"
+    },
+    {
+     "text": "Ich [wollte] anrufen, aber mein Handy war kaputt.",
+     "tr": "Quería llamar, pero mi celular estaba dañado.",
+     "skill": "praeteritum-basico",
+     "hint": "wollen"
+    },
+    {
+     "text": "Er [musste] am Sonntag arbeiten.",
+     "tr": "Tuvo que trabajar el domingo.",
+     "skill": "praeteritum-basico",
+     "hint": "müssen"
+    },
+    {
+     "text": "Als Kind [hatte] ich einen Hund.",
+     "tr": "De niño tenía un perro.",
+     "skill": "praeteritum-basico",
+     "choices": [
+      "war",
+      "warst",
+      "waren",
+      "hatte",
+      "hattest",
+      "hatten",
+      "konnte",
+      "musste",
+      "wollte"
+     ]
+    },
+    {
+     "text": "Wir [konnten] leider nicht kommen.",
+     "tr": "Lamentablemente no pudimos ir.",
+     "skill": "praeteritum-basico",
+     "choices": [
+      "war",
+      "warst",
+      "waren",
+      "hatte",
+      "hattest",
+      "hatten",
+      "konnte",
+      "musste",
+      "wollte"
+     ]
+    },
+    {
+     "text": "Wo warst du am [Wochenende]?",
+     "tr": "¿Dónde estuviste el fin de semana?",
+     "skill": "praeteritum-basico",
+     "order": true
+    },
+    {
+     "text": "Ich hatte gestern starke [Kopfschmerzen].",
+     "tr": "Ayer tuve un dolor de cabeza fuerte.",
+     "skill": "praeteritum-basico",
+     "order": true
+    },
+    {
+     "text": "Ich helfe [meinem] Vater in der Küche.",
+     "tr": "Le ayudo a mi papá en la cocina.",
+     "skill": "dativo",
+     "hint": "mi (Vater)"
+    },
+    {
+     "text": "Er schenkt [seiner] Freundin Blumen.",
+     "tr": "Él le regala flores a su novia.",
+     "skill": "dativo",
+     "hint": "su, de él"
+    },
+    {
+     "text": "Ich fahre mit [der] Straßenbahn zur Arbeit.",
+     "tr": "Voy al trabajo en tranvía.",
+     "skill": "dativo",
+     "hint": "la"
+    },
+    {
+     "text": "Nach [dem] Essen gehen wir nach Hause.",
+     "tr": "Después de la comida nos vamos a la casa.",
+     "skill": "dativo",
+     "hint": "la (Essen es das)"
+    },
+    {
+     "text": "Das Kleid gefällt [mir] sehr.",
+     "tr": "El vestido me gusta mucho.",
+     "skill": "dativo",
+     "choices": [
+      "dem",
+      "der",
+      "den",
+      "einem",
+      "einer",
+      "meinem",
+      "meiner",
+      "mir",
+      "dir"
+     ]
+    },
+    {
+     "text": "Kannst du [mir] das Salz geben?",
+     "tr": "¿Me puedes pasar la sal?",
+     "skill": "dativo",
+     "choices": [
+      "dem",
+      "der",
+      "den",
+      "einem",
+      "einer",
+      "meinem",
+      "meiner",
+      "mir",
+      "dir"
+     ]
+    },
+    {
+     "text": "Der Arzt gibt dem Kind eine [Tablette].",
+     "tr": "El médico le da una pastilla al niño.",
+     "skill": "dativo",
+     "order": true
+    },
+    {
+     "text": "Wie geht es deiner [Mutter]?",
+     "tr": "¿Cómo está tu mamá?",
+     "skill": "dativo",
+     "order": true
+    },
+    {
+     "text": "Das Bild hängt an [der] Wand.",
+     "tr": "El cuadro está colgado en la pared.",
+     "skill": "preposiciones-cambio",
+     "hint": "la (¿dónde?)"
+    },
+    {
+     "text": "Ich hänge das Bild an [die] Wand.",
+     "tr": "Cuelgo el cuadro en la pared.",
+     "skill": "preposiciones-cambio",
+     "hint": "la (¿hacia dónde?)"
+    },
+    {
+     "text": "Die Schlüssel liegen auf [dem] Tisch.",
+     "tr": "Las llaves están sobre la mesa.",
+     "skill": "preposiciones-cambio",
+     "hint": "la (Tisch es der)"
+    },
+    {
+     "text": "Stell die Flasche in [den] Kühlschrank!",
+     "tr": "¡Mete la botella en la nevera!",
+     "skill": "preposiciones-cambio",
+     "hint": "la (Kühlschrank es der)"
+    },
+    {
+     "text": "Am Abend gehen wir [ins] Kino.",
+     "tr": "Por la noche vamos a cine.",
+     "skill": "preposiciones-cambio",
+     "choices": [
+      "dem",
+      "den",
+      "der",
+      "die",
+      "das",
+      "ins",
+      "im"
+     ]
+    },
+    {
+     "text": "Die Kinder spielen [im] Garten.",
+     "tr": "Los niños juegan en el jardín.",
+     "skill": "preposiciones-cambio",
+     "choices": [
+      "dem",
+      "den",
+      "der",
+      "die",
+      "das",
+      "ins",
+      "im"
+     ]
+    },
+    {
+     "text": "Ich lege das Buch auf den [Tisch].",
+     "tr": "Pongo el libro sobre la mesa.",
+     "skill": "preposiciones-cambio",
+     "order": true
+    },
+    {
+     "text": "Unser Auto steht vor dem [Haus].",
+     "tr": "Nuestro carro está frente a la casa.",
+     "skill": "preposiciones-cambio",
+     "order": true
+    },
+    {
+     "text": "Ich freue [mich] auf den Urlaub.",
+     "tr": "Espero con ganas las vacaciones.",
+     "skill": "verbos-reflexivos",
+     "hint": "pronombre reflexivo"
+    },
+    {
+     "text": "Setz [dich] bitte hierher!",
+     "tr": "¡Siéntate aquí, por favor!",
+     "skill": "verbos-reflexivos",
+     "hint": "pronombre reflexivo"
+    },
+    {
+     "text": "Wir treffen [uns] um sieben vor dem Kino.",
+     "tr": "Nos vemos a las siete frente al cine.",
+     "skill": "verbos-reflexivos",
+     "hint": "pronombre reflexivo"
+    },
+    {
+     "text": "Ich wasche [mir] die Hände.",
+     "tr": "Me lavo las manos.",
+     "skill": "verbos-reflexivos",
+     "hint": "reflexivo con otro objeto"
+    },
+    {
+     "text": "Er interessiert [sich] für Sport.",
+     "tr": "Le interesa el deporte.",
+     "skill": "verbos-reflexivos",
+     "choices": [
+      "mich",
+      "dich",
+      "sich",
+      "uns",
+      "euch",
+      "mir",
+      "dir"
+     ]
+    },
+    {
+     "text": "Fühlst du [dich] heute besser?",
+     "tr": "¿Te sientes mejor hoy?",
+     "skill": "verbos-reflexivos",
+     "choices": [
+      "mich",
+      "dich",
+      "sich",
+      "uns",
+      "euch",
+      "mir",
+      "dir"
+     ]
+    },
+    {
+     "text": "Die Kinder ziehen sich schnell [an].",
+     "tr": "Los niños se visten rápido.",
+     "skill": "verbos-reflexivos",
+     "order": true
+    },
+    {
+     "text": "Ich habe mich gestern [erkältet].",
+     "tr": "Ayer me resfrié.",
+     "skill": "verbos-reflexivos",
+     "order": true
+    },
+    {
+     "text": "Ich bleibe zu Hause, [weil] ich krank bin.",
+     "tr": "Me quedo en la casa porque estoy enfermo.",
+     "skill": "oraciones-subordinadas",
+     "hint": "porque (verbo al final)"
+    },
+    {
+     "text": "Er sagt, [dass] er morgen kommt.",
+     "tr": "Él dice que viene mañana.",
+     "skill": "oraciones-subordinadas",
+     "hint": "que"
+    },
+    {
+     "text": "[Wenn] es regnet, nehme ich den Bus.",
+     "tr": "Si llueve, tomo el bus.",
+     "skill": "oraciones-subordinadas",
+     "hint": "si, cuando"
+    },
+    {
+     "text": "Ich komme nicht, weil ich arbeiten [muss].",
+     "tr": "No voy porque tengo que trabajar.",
+     "skill": "oraciones-subordinadas",
+     "hint": "müssen"
+    },
+    {
+     "text": "Ich weiß nicht, [ob] sie heute Zeit hat.",
+     "tr": "No sé si ella tiene tiempo hoy.",
+     "skill": "oraciones-subordinadas",
+     "choices": [
+      "weil",
+      "dass",
+      "wenn",
+      "ob",
+      "aber",
+      "denn"
+     ]
+    },
+    {
+     "text": "Ich glaube, [dass] das richtig ist.",
+     "tr": "Creo que eso está bien.",
+     "skill": "oraciones-subordinadas",
+     "choices": [
+      "weil",
+      "dass",
+      "wenn",
+      "ob",
+      "aber",
+      "denn"
+     ]
+    },
+    {
+     "text": "Er lernt Deutsch, weil er in Deutschland arbeiten [will].",
+     "tr": "Aprende alemán porque quiere trabajar en Alemania.",
+     "skill": "oraciones-subordinadas",
+     "order": true
+    },
+    {
+     "text": "Ich rufe dich an, wenn ich zu Hause [bin].",
+     "tr": "Te llamo cuando esté en la casa.",
+     "skill": "oraciones-subordinadas",
+     "order": true
+    },
+    {
+     "text": "[Könnten] Sie mir bitte helfen?",
+     "tr": "¿Me podría ayudar, por favor?",
+     "skill": "konjunktiv-cortesia",
+     "hint": "können, cortés"
+    },
+    {
+     "text": "Ich [hätte] gern ein Kilo Äpfel.",
+     "tr": "Quisiera un kilo de manzanas.",
+     "skill": "konjunktiv-cortesia",
+     "hint": "haben, cortés"
+    },
+    {
+     "text": "Du [solltest] mehr Wasser trinken.",
+     "tr": "Deberías tomar más agua.",
+     "skill": "konjunktiv-cortesia",
+     "hint": "sollen, consejo"
+    },
+    {
+     "text": "[Würdest] du bitte das Fenster schließen?",
+     "tr": "¿Cerrarías la ventana, por favor?",
+     "skill": "konjunktiv-cortesia",
+     "hint": "werden, cortés"
+    },
+    {
+     "text": "Am Wochenende [würde] ich gern wandern.",
+     "tr": "El fin de semana me gustaría ir a caminar.",
+     "skill": "konjunktiv-cortesia",
+     "choices": [
+      "würde",
+      "würdest",
+      "könnte",
+      "könntest",
+      "hätte",
+      "wäre",
+      "sollte",
+      "solltest"
+     ]
+    },
+    {
+     "text": "Das [wäre] sehr nett von Ihnen.",
+     "tr": "Sería muy amable de su parte.",
+     "skill": "konjunktiv-cortesia",
+     "choices": [
+      "würde",
+      "würdest",
+      "könnte",
+      "könntest",
+      "hätte",
+      "wäre",
+      "sollte",
+      "solltest"
+     ]
+    },
+    {
+     "text": "Könntest du mir das Salz [geben]?",
+     "tr": "¿Me podrías pasar la sal?",
+     "skill": "konjunktiv-cortesia",
+     "order": true
+    },
+    {
+     "text": "Sie sollten zum Arzt [gehen].",
+     "tr": "Usted debería ir al médico.",
+     "skill": "konjunktiv-cortesia",
+     "order": true
+    },
+    {
+     "text": "Das ist ein [neuer] Computer.",
+     "tr": "Ese es un computador nuevo.",
+     "skill": "adjetivos-declinacion",
+     "hint": "neu"
+    },
+    {
+     "text": "Ich kaufe mir einen [warmen] Mantel.",
+     "tr": "Me compro un abrigo grueso y caliente.",
+     "skill": "adjetivos-declinacion",
+     "hint": "warm"
+    },
+    {
+     "text": "Die [kleine] Wohnung ist nicht teuer.",
+     "tr": "El apartamento pequeño no es caro.",
+     "skill": "adjetivos-declinacion",
+     "hint": "klein"
+    },
+    {
+     "text": "Wir wohnen in einem [alten] Haus.",
+     "tr": "Vivimos en una casa vieja.",
+     "skill": "adjetivos-declinacion",
+     "hint": "alt"
+    },
+    {
+     "text": "Er hat ein [rotes] Fahrrad.",
+     "tr": "Él tiene una bicicleta roja.",
+     "skill": "adjetivos-declinacion",
+     "choices": [
+      "neue",
+      "neuen",
+      "neuer",
+      "neues",
+      "alte",
+      "alten",
+      "alter",
+      "altes"
+     ]
+    },
+    {
+     "text": "Ich suche eine [ruhige] Wohnung.",
+     "tr": "Busco un apartamento tranquilo.",
+     "skill": "adjetivos-declinacion",
+     "choices": [
+      "neue",
+      "neuen",
+      "neuer",
+      "neues",
+      "alte",
+      "alten",
+      "alter",
+      "altes"
+     ]
+    },
+    {
+     "text": "Der blaue Pullover gefällt mir [sehr].",
+     "tr": "El suéter azul me gusta mucho.",
+     "skill": "adjetivos-declinacion",
+     "order": true
+    },
+    {
+     "text": "Sie trägt heute ein schönes [Kleid].",
+     "tr": "Hoy lleva un vestido bonito.",
+     "skill": "adjetivos-declinacion",
+     "order": true
+    },
+    {
+     "text": "Mein Bruder ist [größer] als ich.",
+     "tr": "Mi hermano es más alto que yo.",
+     "skill": "comparativo-superlativo",
+     "hint": "groß"
+    },
+    {
+     "text": "Der Zug ist [schneller] als der Bus.",
+     "tr": "El tren es más rápido que el bus.",
+     "skill": "comparativo-superlativo",
+     "hint": "schnell"
+    },
+    {
+     "text": "Ich trinke [lieber] Tee als Kaffee.",
+     "tr": "Prefiero el té al café.",
+     "skill": "comparativo-superlativo",
+     "hint": "gern"
+    },
+    {
+     "text": "Dieses Restaurant ist [am] besten.",
+     "tr": "Este restaurante es el mejor.",
+     "skill": "comparativo-superlativo",
+     "hint": "superlativo después del verbo"
+    },
+    {
+     "text": "Heute ist es so kalt [wie] gestern.",
+     "tr": "Hoy hace tanto frío como ayer.",
+     "skill": "comparativo-superlativo",
+     "choices": [
+      "als",
+      "wie",
+      "größer",
+      "am",
+      "besser",
+      "lieber",
+      "mehr"
+     ]
+    },
+    {
+     "text": "Das Hemd ist teurer [als] die Hose.",
+     "tr": "La camisa es más cara que el pantalón.",
+     "skill": "comparativo-superlativo",
+     "choices": [
+      "als",
+      "wie",
+      "größer",
+      "am",
+      "besser",
+      "lieber",
+      "mehr"
+     ]
+    },
+    {
+     "text": "Im Sommer sind die Tage [länger].",
+     "tr": "En verano los días son más largos.",
+     "skill": "comparativo-superlativo",
+     "order": true
+    },
+    {
+     "text": "Das ist das beste Restaurant [hier].",
+     "tr": "Este es el mejor restaurante de aquí.",
+     "skill": "comparativo-superlativo",
+     "order": true
+    },
+    {
+     "text": "Wir warten schon lange [auf] den Bus.",
+     "tr": "Llevamos rato esperando el bus.",
+     "skill": "preposiciones-fijas",
+     "hint": "preposición de warten"
+    },
+    {
+     "text": "Ich danke dir [für] deine Hilfe.",
+     "tr": "Te agradezco tu ayuda.",
+     "skill": "preposiciones-fijas",
+     "hint": "preposición de danken"
+    },
+    {
+     "text": "Denkst du oft [an] deine Familie?",
+     "tr": "¿Piensas mucho en tu familia?",
+     "skill": "preposiciones-fijas",
+     "hint": "preposición de denken"
+    },
+    {
+     "text": "Sie spricht gern [über] ihre Arbeit.",
+     "tr": "Le gusta hablar de su trabajo.",
+     "skill": "preposiciones-fijas",
+     "hint": "preposición de «hablar sobre»"
+    },
+    {
+     "text": "Ich freue mich [auf] das Wochenende.",
+     "tr": "Espero con ganas el fin de semana.",
+     "skill": "preposiciones-fijas",
+     "choices": [
+      "auf",
+      "für",
+      "an",
+      "mit",
+      "über",
+      "von",
+      "nach",
+      "zu"
+     ]
+    },
+    {
+     "text": "Er träumt [von] einer großen Reise.",
+     "tr": "Sueña con un gran viaje.",
+     "skill": "preposiciones-fijas",
+     "choices": [
+      "auf",
+      "für",
+      "an",
+      "mit",
+      "über",
+      "von",
+      "nach",
+      "zu"
+     ]
+    },
+    {
+     "text": "Ich warte auf eine [Antwort].",
+     "tr": "Estoy esperando una respuesta.",
+     "skill": "preposiciones-fijas",
+     "order": true
+    },
+    {
+     "text": "Er hat mich nach dem Weg [gefragt].",
+     "tr": "Me preguntó el camino.",
+     "skill": "preposiciones-fijas",
+     "order": true
+    },
+    {
+     "text": "Morgen [wird] es wahrscheinlich regnen.",
+     "tr": "Mañana probablemente va a llover.",
+     "skill": "futuro",
+     "hint": "werden"
+    },
+    {
+     "text": "Ich [werde] dich nicht vergessen.",
+     "tr": "No te voy a olvidar.",
+     "skill": "futuro",
+     "hint": "werden"
+    },
+    {
+     "text": "Nächstes Jahr [werden] wir nach Spanien fliegen.",
+     "tr": "El año que viene vamos a volar a España.",
+     "skill": "futuro",
+     "hint": "werden"
+    },
+    {
+     "text": "[Wirst] du am Samstag zu Hause sein?",
+     "tr": "¿Vas a estar en la casa el sábado?",
+     "skill": "futuro",
+     "hint": "werden"
+    },
+    {
+     "text": "Ihr [werdet] die Prüfung bestimmt schaffen.",
+     "tr": "Seguro que van a pasar el examen.",
+     "skill": "futuro",
+     "choices": [
+      "werde",
+      "wirst",
+      "wird",
+      "werden",
+      "werdet",
+      "bin",
+      "habe"
+     ]
+    },
+    {
+     "text": "Sie [wird] bald Ärztin.",
+     "tr": "Pronto va a ser médica.",
+     "skill": "futuro",
+     "choices": [
+      "werde",
+      "wirst",
+      "wird",
+      "werden",
+      "werdet",
+      "bin",
+      "habe"
+     ]
+    },
+    {
+     "text": "Wir werden im Sommer viel [schwimmen].",
+     "tr": "En verano vamos a nadar mucho.",
+     "skill": "futuro",
+     "order": true
+    },
+    {
+     "text": "Er wird später [anrufen].",
+     "tr": "Él va a llamar más tarde.",
+     "skill": "futuro",
+     "order": true
+    }
+   ],
+   "sampleBySkill": true,
+   "perSkill": 2,
+   "optional": true,
+   "questions": 20
+  },
+  {
+   "id": "de-b2-u00-b1",
+   "unit": "de-b2-u00",
+   "title": "Repaso de gramática: B1",
+   "level": "B2",
+   "kind": "grammar",
+   "sentences": [
+    {
+     "text": "Als er nach Hause [kam], war niemand da.",
+     "tr": "Cuando llegó a la casa, no había nadie.",
+     "skill": "praeteritum",
+     "hint": "kommen"
+    },
+    {
+     "text": "Damals [gab] es noch kein Internet.",
+     "tr": "En esa época todavía no había internet.",
+     "skill": "praeteritum",
+     "hint": "geben"
+    },
+    {
+     "text": "Sie [ging] jeden Morgen zu Fuß zur Schule.",
+     "tr": "Iba a pie al colegio todas las mañanas.",
+     "skill": "praeteritum",
+     "hint": "gehen"
+    },
+    {
+     "text": "Er [fand] die Stadt zuerst sehr laut.",
+     "tr": "Al principio la ciudad le pareció muy ruidosa.",
+     "skill": "praeteritum",
+     "hint": "finden"
+    },
+    {
+     "text": "Wir [blieben] eine Woche am Meer.",
+     "tr": "Nos quedamos una semana en el mar.",
+     "skill": "praeteritum",
+     "choices": [
+      "ging",
+      "kam",
+      "sah",
+      "gab",
+      "fand",
+      "blieb",
+      "nahm",
+      "stand"
+     ]
+    },
+    {
+     "text": "Plötzlich [stand] ein Hund vor der Tür.",
+     "tr": "De repente había un perro frente a la puerta.",
+     "skill": "praeteritum",
+     "choices": [
+      "ging",
+      "kam",
+      "sah",
+      "gab",
+      "fand",
+      "blieb",
+      "nahm",
+      "stand"
+     ]
+    },
+    {
+     "text": "Er sah sie zum ersten Mal im [Zug].",
+     "tr": "La vio por primera vez en el tren.",
+     "skill": "praeteritum",
+     "order": true
+    },
+    {
+     "text": "Meine Großmutter erzählte oft von [früher].",
+     "tr": "Mi abuela hablaba a menudo de antes.",
+     "skill": "praeteritum",
+     "order": true
+    },
+    {
+     "text": "Nachdem ich gegessen [hatte], ging ich spazieren.",
+     "tr": "Después de haber comido, salí a caminar.",
+     "skill": "plusquamperfekt",
+     "hint": "haben o sein"
+    },
+    {
+     "text": "Als wir ankamen, [war] der Zug schon abgefahren.",
+     "tr": "Cuando llegamos, el tren ya había salido.",
+     "skill": "plusquamperfekt",
+     "hint": "haben o sein"
+    },
+    {
+     "text": "Er war müde, weil er nicht [geschlafen] hatte.",
+     "tr": "Estaba cansado porque no había dormido.",
+     "skill": "plusquamperfekt",
+     "hint": "schlafen"
+    },
+    {
+     "text": "Sie hatte den Schlüssel im Büro [vergessen].",
+     "tr": "Se le había olvidado la llave en la oficina.",
+     "skill": "plusquamperfekt",
+     "hint": "vergessen"
+    },
+    {
+     "text": "Nachdem sie angekommen [waren], riefen sie uns an.",
+     "tr": "Después de haber llegado, nos llamaron.",
+     "skill": "plusquamperfekt",
+     "choices": [
+      "hatte",
+      "hattest",
+      "hatten",
+      "war",
+      "warst",
+      "waren",
+      "habe",
+      "bin"
+     ]
+    },
+    {
+     "text": "Ich [hatte] den Film schon gesehen.",
+     "tr": "Yo ya había visto la película.",
+     "skill": "plusquamperfekt",
+     "choices": [
+      "hatte",
+      "hattest",
+      "hatten",
+      "war",
+      "warst",
+      "waren",
+      "habe",
+      "bin"
+     ]
+    },
+    {
+     "text": "Er hatte noch nie Schnee [gesehen].",
+     "tr": "Nunca había visto nieve.",
+     "skill": "plusquamperfekt",
+     "order": true
+    },
+    {
+     "text": "Bevor er kam, hatten wir schon [gegessen].",
+     "tr": "Antes de que llegara, ya habíamos comido.",
+     "skill": "plusquamperfekt",
+     "order": true
+    },
+    {
+     "text": "Der Mann, [der] dort steht, ist mein Chef.",
+     "tr": "El hombre que está allá es mi jefe.",
+     "skill": "oraciones-relativas",
+     "hint": "relativo (nominativo)"
+    },
+    {
+     "text": "Die Wohnung, [die] wir besichtigt haben, war zu teuer.",
+     "tr": "El apartamento que visitamos era muy caro.",
+     "skill": "oraciones-relativas",
+     "hint": "relativo (acusativo)"
+    },
+    {
+     "text": "Der Kollege, [dem] ich geholfen habe, hat sich bedankt.",
+     "tr": "El colega al que ayudé me dio las gracias.",
+     "skill": "oraciones-relativas",
+     "hint": "relativo (dativo, helfen)"
+    },
+    {
+     "text": "Das ist der Film, [den] ich meine.",
+     "tr": "Esa es la película que digo.",
+     "skill": "oraciones-relativas",
+     "hint": "relativo (acusativo, masculino)"
+    },
+    {
+     "text": "Das Kind, [das] dort spielt, ist sehr laut.",
+     "tr": "El niño que juega allá es muy ruidoso.",
+     "skill": "oraciones-relativas",
+     "choices": [
+      "der",
+      "die",
+      "das",
+      "den",
+      "dem",
+      "deren",
+      "dessen"
+     ]
+    },
+    {
+     "text": "Die Frau, mit [der] ich arbeite, kommt aus Österreich.",
+     "tr": "La mujer con la que trabajo es de Austria.",
+     "skill": "oraciones-relativas",
+     "choices": [
+      "der",
+      "die",
+      "das",
+      "den",
+      "dem",
+      "deren",
+      "dessen"
+     ]
+    },
+    {
+     "text": "Ich suche ein Zimmer, das nicht teuer [ist].",
+     "tr": "Busco una habitación que no sea cara.",
+     "skill": "oraciones-relativas",
+     "order": true
+    },
+    {
+     "text": "Das ist die Freundin, von der ich erzählt [habe].",
+     "tr": "Esa es la amiga de la que hablé.",
+     "skill": "oraciones-relativas",
+     "order": true
+    },
+    {
+     "text": "[Obwohl] es regnet, gehen wir spazieren.",
+     "tr": "Aunque llueve, salimos a caminar.",
+     "skill": "conectores",
+     "hint": "aunque"
+    },
+    {
+     "text": "Es regnet, [trotzdem] gehen wir spazieren.",
+     "tr": "Llueve; aun así salimos a caminar.",
+     "skill": "conectores",
+     "hint": "aun así"
+    },
+    {
+     "text": "Mein Auto ist kaputt, [deshalb] komme ich mit dem Bus.",
+     "tr": "Mi carro está dañado; por eso llego en bus.",
+     "skill": "conectores",
+     "hint": "por eso"
+    },
+    {
+     "text": "Ich spare Geld, [damit] ich reisen kann.",
+     "tr": "Ahorro plata para poder viajar.",
+     "skill": "conectores",
+     "hint": "para que"
+    },
+    {
+     "text": "[Während] ich koche, liest er die Zeitung.",
+     "tr": "Mientras yo cocino, él lee el periódico.",
+     "skill": "conectores",
+     "choices": [
+      "obwohl",
+      "trotzdem",
+      "deshalb",
+      "weil",
+      "damit",
+      "während",
+      "bevor"
+     ]
+    },
+    {
+     "text": "Wasch dir die Hände, [bevor] du isst.",
+     "tr": "Lávate las manos antes de comer.",
+     "skill": "conectores",
+     "choices": [
+      "obwohl",
+      "trotzdem",
+      "deshalb",
+      "weil",
+      "damit",
+      "während",
+      "bevor"
+     ]
+    },
+    {
+     "text": "Er ist zur Arbeit gegangen, obwohl er krank [war].",
+     "tr": "Fue a trabajar aunque estaba enfermo.",
+     "skill": "conectores",
+     "order": true
+    },
+    {
+     "text": "Ich habe wenig Zeit, deshalb rufe ich später [an].",
+     "tr": "Tengo poco tiempo, por eso llamo más tarde.",
+     "skill": "conectores",
+     "order": true
+    },
+    {
+     "text": "Hier [wird] ein neues Krankenhaus gebaut.",
+     "tr": "Aquí están construyendo un hospital nuevo.",
+     "skill": "pasiva",
+     "hint": "werden, presente"
+    },
+    {
+     "text": "Die Zimmer [werden] morgen geputzt.",
+     "tr": "Las habitaciones se limpian mañana.",
+     "skill": "pasiva",
+     "hint": "werden, presente"
+    },
+    {
+     "text": "Das Auto [wurde] gestern repariert.",
+     "tr": "El carro fue reparado ayer.",
+     "skill": "pasiva",
+     "hint": "werden, pasado"
+    },
+    {
+     "text": "Die Gäste werden um acht Uhr [begrüßt].",
+     "tr": "Los invitados son saludados a las ocho.",
+     "skill": "pasiva",
+     "hint": "begrüßen"
+    },
+    {
+     "text": "Die Fenster [wurden] letzte Woche geputzt.",
+     "tr": "Las ventanas se limpiaron la semana pasada.",
+     "skill": "pasiva",
+     "choices": [
+      "wird",
+      "werden",
+      "wurde",
+      "wurden",
+      "worden",
+      "ist"
+     ]
+    },
+    {
+     "text": "Der Patient wird gerade [untersucht].",
+     "tr": "En este momento están examinando al paciente.",
+     "skill": "pasiva",
+     "choices": [
+      "wird",
+      "werden",
+      "wurde",
+      "wurden",
+      "worden",
+      "ist"
+     ]
+    },
+    {
+     "text": "Das Museum wird am Montag [geschlossen].",
+     "tr": "El museo se cierra el lunes.",
+     "skill": "pasiva",
+     "order": true
+    },
+    {
+     "text": "Der Dieb wurde von der Polizei [gefunden].",
+     "tr": "El ladrón fue encontrado por la policía.",
+     "skill": "pasiva",
+     "order": true
+    },
+    {
+     "text": "Das ist das Büro [des] Chefs.",
+     "tr": "Esa es la oficina del jefe.",
+     "skill": "genitivo",
+     "hint": "del (Chef es der)"
+    },
+    {
+     "text": "Die Farbe [der] Wand gefällt mir nicht.",
+     "tr": "No me gusta el color de la pared.",
+     "skill": "genitivo",
+     "hint": "de la"
+    },
+    {
+     "text": "Trotz [des] Regens sind wir gewandert.",
+     "tr": "A pesar de la lluvia fuimos a caminar.",
+     "skill": "genitivo",
+     "hint": "artículo en genitivo (Regen es der)"
+    },
+    {
+     "text": "Der Name [meines] Nachbarn ist schwer.",
+     "tr": "El nombre de mi vecino es difícil.",
+     "skill": "genitivo",
+     "hint": "de mi"
+    },
+    {
+     "text": "[Wegen] eines Unfalls gab es einen Stau.",
+     "tr": "Por un accidente hubo un trancón.",
+     "skill": "genitivo",
+     "choices": [
+      "des",
+      "der",
+      "eines",
+      "einer",
+      "wegen",
+      "trotz",
+      "während"
+     ]
+    },
+    {
+     "text": "[Während] der Arbeit höre ich keine Musik.",
+     "tr": "Durante el trabajo no oigo música.",
+     "skill": "genitivo",
+     "choices": [
+      "des",
+      "der",
+      "eines",
+      "einer",
+      "wegen",
+      "trotz",
+      "während"
+     ]
+    },
+    {
+     "text": "Die Wohnung meiner Schwester ist sehr [hell].",
+     "tr": "El apartamento de mi hermana es muy iluminado.",
+     "skill": "genitivo",
+     "order": true
+    },
+    {
+     "text": "Wegen des Wetters bleiben wir zu [Hause].",
+     "tr": "Por el clima nos quedamos en la casa.",
+     "skill": "genitivo",
+     "order": true
+    },
+    {
+     "text": "Wenn ich Zeit [hätte], würde ich mehr lesen.",
+     "tr": "Si tuviera tiempo, leería más.",
+     "skill": "konjunktiv-ii",
+     "hint": "haben"
+    },
+    {
+     "text": "Wenn ich du [wäre], würde ich das nicht machen.",
+     "tr": "Yo que tú no haría eso.",
+     "skill": "konjunktiv-ii",
+     "hint": "sein"
+    },
+    {
+     "text": "Wenn er mehr verdienen würde, [könnte] er umziehen.",
+     "tr": "Si ganara más, podría mudarse.",
+     "skill": "konjunktiv-ii",
+     "hint": "können"
+    },
+    {
+     "text": "Ich wünschte, ich [müsste] nicht so früh aufstehen.",
+     "tr": "Ojalá no tuviera que levantarme tan temprano.",
+     "skill": "konjunktiv-ii",
+     "hint": "müssen"
+    },
+    {
+     "text": "An deiner Stelle [würde] ich den Arzt anrufen.",
+     "tr": "En tu lugar llamaría al médico.",
+     "skill": "konjunktiv-ii",
+     "choices": [
+      "hätte",
+      "wäre",
+      "würde",
+      "könnte",
+      "müsste",
+      "hatte",
+      "war"
+     ]
+    },
+    {
+     "text": "Wenn das Wetter besser [wäre], könnten wir draußen essen.",
+     "tr": "Si el clima estuviera mejor, podríamos comer afuera.",
+     "skill": "konjunktiv-ii",
+     "choices": [
+      "hätte",
+      "wäre",
+      "würde",
+      "könnte",
+      "müsste",
+      "hatte",
+      "war"
+     ]
+    },
+    {
+     "text": "Wenn ich reich wäre, würde ich viel [reisen].",
+     "tr": "Si fuera rico, viajaría mucho.",
+     "skill": "konjunktiv-ii",
+     "order": true
+    },
+    {
+     "text": "Es wäre schön, wenn du kommen [könntest].",
+     "tr": "Sería bueno que pudieras venir.",
+     "skill": "konjunktiv-ii",
+     "order": true
+    },
+    {
+     "text": "Ich habe keine Lust, heute [zu] kochen.",
+     "tr": "No tengo ganas de cocinar hoy.",
+     "skill": "infinitivo-zu",
+     "hint": "partícula del infinitivo"
+    },
+    {
+     "text": "Er lernt viel, [um] die Prüfung zu bestehen.",
+     "tr": "Estudia mucho para pasar el examen.",
+     "skill": "infinitivo-zu",
+     "hint": "para"
+    },
+    {
+     "text": "Sie ging, [ohne] sich zu verabschieden.",
+     "tr": "Se fue sin despedirse.",
+     "skill": "infinitivo-zu",
+     "hint": "sin"
+    },
+    {
+     "text": "Er sieht fern, [statt] zu lernen.",
+     "tr": "Ve televisión en vez de estudiar.",
+     "skill": "infinitivo-zu",
+     "hint": "en vez de"
+    },
+    {
+     "text": "Vergiss nicht, die Tür [zu] schließen.",
+     "tr": "No olvides cerrar la puerta.",
+     "skill": "infinitivo-zu",
+     "choices": [
+      "zu",
+      "um",
+      "ohne",
+      "statt",
+      "damit"
+     ]
+    },
+    {
+     "text": "Ich versuche, früher [aufzustehen].",
+     "tr": "Intento levantarme más temprano.",
+     "skill": "infinitivo-zu",
+     "hint": "aufstehen + zu"
+    },
+    {
+     "text": "Es ist wichtig, genug zu [schlafen].",
+     "tr": "Es importante dormir lo suficiente.",
+     "skill": "infinitivo-zu",
+     "order": true
+    },
+    {
+     "text": "Wir haben vor, im Mai zu [heiraten].",
+     "tr": "Pensamos casarnos en mayo.",
+     "skill": "infinitivo-zu",
+     "order": true
+    },
+    {
+     "text": "Kümmerst du dich [um] die Katze?",
+     "tr": "¿Te encargas del gato?",
+     "skill": "verbos-preposicion",
+     "hint": "preposición de sich kümmern"
+    },
+    {
+     "text": "Er hat sich [über] den Lärm beschwert.",
+     "tr": "Se quejó del ruido.",
+     "skill": "verbos-preposicion",
+     "hint": "preposición de sich beschweren"
+    },
+    {
+     "text": "Ich erinnere mich gern [an] meine erste Schule.",
+     "tr": "Recuerdo con cariño mi primer colegio.",
+     "skill": "verbos-preposicion",
+     "hint": "preposición de sich erinnern"
+    },
+    {
+     "text": "Sie hat sich [bei] der Firma beworben.",
+     "tr": "Se presentó a la empresa.",
+     "skill": "verbos-preposicion",
+     "hint": "preposición del lugar en sich bewerben"
+    },
+    {
+     "text": "Es hängt [vom] Wetter ab.",
+     "tr": "Depende del clima.",
+     "skill": "verbos-preposicion",
+     "choices": [
+      "auf",
+      "um",
+      "an",
+      "über",
+      "mit",
+      "von",
+      "bei"
+     ]
+    },
+    {
+     "text": "[Worauf] freust du dich?",
+     "tr": "¿Qué es lo que esperas con ganas?",
+     "skill": "verbos-preposicion",
+     "hint": "wo + preposición"
+    },
+    {
+     "text": "Wir haben lange über das Problem [gesprochen].",
+     "tr": "Hablamos largo rato sobre el problema.",
+     "skill": "verbos-preposicion",
+     "order": true
+    },
+    {
+     "text": "Du kannst dich auf mich [verlassen].",
+     "tr": "Puedes contar conmigo.",
+     "skill": "verbos-preposicion",
+     "order": true
+    },
+    {
+     "text": "Ich gebe [dem] Nachbarn den Schlüssel.",
+     "tr": "Le doy la llave al vecino.",
+     "skill": "repaso-casos",
+     "hint": "al"
+    },
+    {
+     "text": "Er zeigt mir [den] Garten.",
+     "tr": "Él me muestra el jardín.",
+     "skill": "repaso-casos",
+     "hint": "el (Garten es der)"
+    },
+    {
+     "text": "Ohne [einen] Termin können Sie nicht kommen.",
+     "tr": "Sin una cita usted no puede venir.",
+     "skill": "repaso-casos",
+     "hint": "una (Termin es der)"
+    },
+    {
+     "text": "Seit [einem] Jahr lebe ich in dieser Stadt.",
+     "tr": "Hace un año vivo en esta ciudad.",
+     "skill": "repaso-casos",
+     "hint": "un (Jahr es das)"
+    },
+    {
+     "text": "Die Antwort [des] Chefs war sehr kurz.",
+     "tr": "La respuesta del jefe fue muy corta.",
+     "skill": "repaso-casos",
+     "choices": [
+      "der",
+      "den",
+      "dem",
+      "des",
+      "die",
+      "ein",
+      "einen",
+      "einem"
+     ]
+    },
+    {
+     "text": "[Der] neue Kollege sitzt neben mir.",
+     "tr": "El nuevo colega se sienta a mi lado.",
+     "skill": "repaso-casos",
+     "choices": [
+      "der",
+      "den",
+      "dem",
+      "des",
+      "die",
+      "ein",
+      "einen",
+      "einem"
+     ]
+    },
+    {
+     "text": "Der Kellner bringt dem Gast die [Rechnung].",
+     "tr": "El mesero le trae la cuenta al cliente.",
+     "skill": "repaso-casos",
+     "order": true
+    },
+    {
+     "text": "Ich danke dir für deine [Hilfe].",
+     "tr": "Te agradezco tu ayuda.",
+     "skill": "repaso-casos",
+     "order": true
+    }
+   ],
+   "sampleBySkill": true,
+   "perSkill": 2,
+   "optional": true,
+   "questions": 20
+  }
+ ],
+ "description": "Dos preguntas por cada punto de gramática de los niveles anteriores, distintas cada vez. No bloquea nada: sirve para ver qué está firme y qué conviene reforzar."
+}

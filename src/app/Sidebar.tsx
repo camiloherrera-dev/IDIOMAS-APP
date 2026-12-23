@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { NavLink, useLocation } from 'react-router';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
-import { HankoLogo } from '@/components/hanko/HankoSeal';
+import { SekiLogo } from '@/components/brand/SekiLogo';
 import { cn } from '@/components/ui/cn';
 import { getStreak } from '@/core/gamification';
 import { ShortcutsSheet } from '@/core/keys';
@@ -86,7 +86,7 @@ export function Sidebar({ lang, profile, due }: { lang?: LanguagePack; profile?:
       className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-line bg-bg px-3 pt-5 pb-4 lg:flex"
     >
       <div className="flex items-center gap-2.5 px-2.5 pb-5">
-        <HankoLogo size={26} />
+        <SekiLogo size={44} />
       </div>
 
       {lang && profile && (

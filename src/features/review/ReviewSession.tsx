@@ -13,7 +13,16 @@ import { IconButton } from '@/components/ui/IconButton';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { checkText } from '@/core/answer-check';
 import { replayRate, SUBTITLE_AFTER } from '@/core/exercises/ListenControls';
-import { hasClip, hasVoiceFor, prefetchAudio, preloadAudio, speak, ttsSupported, whenVoicesReady } from '@/core/audio';
+import {
+  hasClip,
+  hasVoiceFor,
+  prefetchAudio,
+  preloadAudio,
+  speak,
+  stopSpeaking,
+  ttsSupported,
+  whenVoicesReady,
+} from '@/core/audio';
 import { termMap } from '@/core/lessons';
 import {
   availableAt,
@@ -252,7 +261,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     speak(term.term, lang.locale, { rate, reading: term.reading });
   }, [term, lang, flipped, typed, rate, kind, content]);
 
+  // se llama antes de cada cambio de tarjeta: corta lo que siga sonando de la anterior
   const reset = () => {
+    stopSpeaking();
     listens.current = 0;
     setSubtitle(false);
     setFlipped(false);
@@ -346,6 +357,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     reset();
     setIndex((i) => i + 1);
   };
+
+  // al salir del repaso no sigue sonando la última tarjeta
+  useEffect(() => () => stopSpeaking(), []);
 
   const help = useShortcutHelp('review');
   // atajos de teclado en escritorio: espacio voltea, 1-4 califica, z deshace, r escucha, esc termina, ? ayuda

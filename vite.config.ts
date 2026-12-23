@@ -59,8 +59,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/apple-touch-icon-180.png', 'icons/favicon.svg', 'icons/favicon.ico'],
       manifest: {
-        name: 'Hanko',
-        short_name: 'Hanko',
+        name: 'Seki',
+        short_name: 'Seki',
         description: 'Estudia chino, inglés, alemán, portugués y francés a diario, con repaso espaciado y práctica activa.',
         lang: 'es',
         start_url: base,

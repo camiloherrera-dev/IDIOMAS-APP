@@ -13,6 +13,7 @@ import { buildContent } from '@/core/content/build';
 import { readingTokens } from '@/core/exercises/Reading';
 import { buildLessonSession, flattenLessons } from '@/core/lessons';
 import { seeded } from '@/core/lessons/random';
+import { plainSentence } from '@/core/lessons/sentences';
 import { listenText } from '@/core/listen';
 import type { LanguageContent } from '@/core/types';
 import { parseGuide } from '@/features/guides/GuideBody';
@@ -78,6 +79,9 @@ describe('audio pregrabado del inglés', () => {
     const add = (t: string | undefined) => t && /\p{L}/u.test(t) && !/[¿¡áéíóúñ]/.test(t) && texts.add(clipKey(t, en.locale));
 
     // lecciones como las arma la app (varias semillas: los ejercicios se eligen al azar)
+    // los bancos de repaso se sortean: aquí van todas sus frases, no solo las que salgan con estas semillas
+    for (const { lesson } of flattenLessons(content))
+      if (lesson.sampleBySkill) lesson.sentences.forEach((s) => add(plainSentence(s, en)));
     for (const ref of flattenLessons(content))
       for (const seed of [1, 2, 3, 4, 5])
         for (const item of buildLessonSession(ref.lesson, content, { introduce: true, lang: en, rand: seeded(seed) }))

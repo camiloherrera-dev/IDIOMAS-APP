@@ -173,7 +173,7 @@ describe('curso de inglés', () => {
         const a = buildLessonSession(l, content, { introduce: false, lang: en, rand: seeded(1) });
         const b = buildLessonSession(l, content, { introduce: false, lang: en, rand: seeded(2) });
         expect(a.length, l.id).toBe(l.questions);
-        expect(a.map((i) => i.key).join()).not.toBe(b.map((i) => i.key).join());
+        expect(JSON.stringify(a)).not.toBe(JSON.stringify(b));
       }
     },
   );

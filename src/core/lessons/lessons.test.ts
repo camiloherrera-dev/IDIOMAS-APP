@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CORE_PLUGINS } from '@/core/exercises';
 import type { Lesson } from '@/core/schema';
 import type { LanguagePack, Term } from '@/core/types';
-import { buildPracticeSession, sentenceExercise, isUnlocked, onePerSkill, shuffleChoices, type LessonRef } from './index';
+import { buildPracticeSession, sentenceExercise, isUnlocked, sampleSkills, shuffleChoices, type LessonRef } from './index';
 import { seeded } from './random';
 
 const lang = {
@@ -56,7 +56,7 @@ describe('repaso de gramática', () => {
     const s = (text: string, skill?: string) => ({ text, tr: text, skill });
     const sentences = [s('a1', 'a'), s('a2', 'a'), s('a3', 'a'), s('b1', 'b'), s('b2', 'b'), s('suelta')];
     for (let seed = 0; seed < 20; seed++) {
-      const out = onePerSkill(sentences, seeded(seed));
+      const out = sampleSkills(sentences, 1, seeded(seed));
       expect(out).toHaveLength(3);
       expect(out.filter((x) => x.skill === 'a')).toHaveLength(1);
       expect(out.filter((x) => x.skill === 'b')).toHaveLength(1);
@@ -64,9 +64,18 @@ describe('repaso de gramática', () => {
     }
   });
 
+  it('al ordenar no sobra la misma palabra con otra mayúscula', () => {
+    const data = sentenceExercise(
+      'order',
+      { text: 'These shoes are cheap', tr: 'x' },
+      { lang, others: [], fillers: ['these', 'Are', 'this', 'shoe'], showReading: false, rand: seeded(1), hard: true },
+    );
+    expect([...(data?.distractors as string[])].sort()).toEqual(['shoe', 'this']);
+  });
+
   it('con otra semilla puede salir otra frase del mismo punto', () => {
     const sentences = Array.from({ length: 8 }, (_, i) => ({ text: `a${i}`, tr: 'x', skill: 'a' }));
-    const seen = new Set(Array.from({ length: 30 }, (_, seed) => onePerSkill(sentences, seeded(seed))[0].text));
+    const seen = new Set(Array.from({ length: 30 }, (_, seed) => sampleSkills(sentences, 1, seeded(seed))[0].text));
     expect(seen.size).toBeGreaterThan(1);
   });
 });

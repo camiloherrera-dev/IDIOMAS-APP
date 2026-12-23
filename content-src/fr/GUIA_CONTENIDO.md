@@ -142,3 +142,16 @@ décider*) no lleva tarjeta: va en `cognados.txt` y se puede usar en frases y le
 - **Passé composé con être** y concordancia del participio (*elle est partie*).
 - Es mejor una frase sencilla y segura que una vistosa y dudosa. Los textos son casos claramente ficticios.
 - Di en tu informe final qué probaste, qué no y de qué frases o palabras no estás seguro.
+
+## Repaso de gramática (`repaso/<nivel>.txt`)
+
+Banco propio de la unidad 0 (igual en inglés, `content-src/en/repaso/`). Al menos 5 preguntas por guía:
+
+```
+== id-de-la-guía
+frase con [el tramo que se evalúa] | traducción | mal / mal / mal | pista opcional
+```
+
+- Las opciones malas son errores típicos del hispanohablante, nunca otra respuesta válida para esa traducción.
+- La pista (el infinitivo) solo se pone si la respuesta es única: con ella la app puede pedir que se escriba.
+- El lector y sus comprobaciones están en `content-src/en/banco.py`.

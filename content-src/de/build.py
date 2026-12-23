@@ -472,6 +472,57 @@ for lv in LEVELS:
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
 
+# Unidad 0 de A2, B1 y B2: repaso de la gramática de los niveles anteriores. El banco (repaso/*.txt)
+# tiene frases propias, más difíciles que las de las lecciones; en cada sesión salen dos por punto.
+def read_bank(lv):
+    points, cur, choices = [], None, []
+    for where, line in read_lines('repaso', lv):
+        if line.startswith('=='):
+            cur = {'id': line[2:].strip(), 'choices': [], 'sentences': []}
+            if cur['id'] not in {g['id'] for g in grammar[lv]}: errors.append(f"{where}: {cur['id']} no es un punto de {lv}")
+            points.append(cur)
+        elif line.startswith('c:'): cur['choices'] += line[2:].split()
+        else:
+            order = line.startswith('o ')
+            parts = [x.strip() for x in (line[2:] if order else line).split('|')]
+            if order:
+                words = [w for w in (t.strip('.,;:!?¿¡„“"') for t in parts[0].split()) if w]
+                if not 3 <= len(words) <= 9: errors.append(f'{where}: para ordenar, de 3 a 9 palabras')
+                plain, es = parts[0], parts[1]
+                # toda frase lleva un foco; al ordenar no se usa, así que se marca la última palabra
+                text = re.sub(r'([^\s.,;:!?]+)([.,;:!?]*)$', r'[\1]\2', plain)
+            else:
+                parsed = parse_sentence('|'.join(parts[:2]), where, resolve=False)
+                if not parsed: continue
+                text, plain, es, _ = parsed
+            lx.check(plain, lv, where, warnings, compounds)
+            sent = {'text': text, 'tr': es, 'skill': cur['id']}
+            if order: sent['order'] = True
+            elif len(parts) > 2:
+                sent['hint'] = parts[2]
+                if len(re.findall(r'\[', text)) != 1: errors.append(f'{where}: para escribir, un solo hueco')
+            else: sent['choices'] = cur['choices']
+            cur['sentences'].append(sent)
+    missing = {g['id'] for g in grammar[lv]} - {p['id'] for p in points}
+    if points and missing: errors.append(f"repaso/{lv.lower()}.txt: faltan puntos: {', '.join(sorted(missing))}")
+    return points
+
+banks = {lv: read_bank(lv) for lv in LEVELS}
+for li, lv in enumerate(LEVELS):
+    lessons = []
+    uid = f'de-{lv.lower()}-u00'
+    for prev in LEVELS[:li]:
+        if not banks[prev]: continue
+        lid = f'{uid}-{prev.lower()}'
+        all_ids.add(lid)
+        lessons.append({'id': lid, 'unit': uid, 'title': f'Repaso de gramática: {prev}', 'level': lv, 'kind': 'grammar',
+                        'sentences': [s for p in banks[prev] for s in p['sentences']], 'sampleBySkill': True, 'perSkill': 2,
+                        'optional': True, 'questions': 2 * len(banks[prev])})
+        n_lessons[f'{lv} repaso-gramatica'] += 1
+    if lessons:
+        dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'), {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': lv, 'lessons': lessons,
+             'description': 'Dos preguntas por cada punto de gramática de los niveles anteriores, distintas cada vez. No bloquea nada: sirve para ver qué está firme y qué conviene reforzar.'})
+
 # ids del curso anterior → ids actuales (las tarjetas y el progreso guardados siguen valiendo)
 def load_map(name, exists, what):
     path = src(name)

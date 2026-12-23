@@ -1,5 +1,5 @@
 import { db, type LingoDB } from '@/db';
-import { RETRY_HOURS } from '.';
+import { RETRY_HOURS, type SkillScore } from '.';
 
 /** intentos de la prueba de nivel (en `meta`, no se sincroniza): cuántos, el último y si se aprobó */
 export interface ExamAttempts {
@@ -44,9 +44,8 @@ export interface PlacementRecord {
   level: string;
   top: boolean;
   at: number;
-  path: { level: string; score: number; n?: number }[];
-  /** aciertos por habilidad en todos los bloques (vocab, grammar, reading, listening) */
-  skills?: Record<string, { correct: number; total: number }>;
+  /** bySkill: aciertos de cada habilidad en el bloque (desde dic. 2026; las ubicaciones viejas no lo tienen); n: preguntas del bloque */
+  path: { level: string; score: number; n?: number; bySkill?: SkillScore[] }[];
 }
 
 export async function getPlacement(langId: string, database: LingoDB = db) {
