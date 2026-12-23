@@ -13,6 +13,8 @@ export interface CoursePart {
   vocab: Record<string, unknown[]>;
   grammar: Record<string, string>;
   exams: Record<string, unknown>;
+  /** simulacros del IELTS (solo inglés): van con el último nivel */
+  ielts: Record<string, unknown>;
 }
 
 export interface Course {
@@ -43,7 +45,7 @@ export function readCourse(root: string, lang: string): Course {
   const parts: Course['parts'] = {};
   const part = (level: unknown, where: string): CoursePart => {
     if (typeof level !== 'string' || !level) throw new Error(`${lang}/${where}: falta el nivel`);
-    return (parts[level] ??= { units: {}, vocab: {}, grammar: {}, exams: {} });
+    return (parts[level] ??= { units: {}, vocab: {}, grammar: {}, exams: {}, ielts: {} });
   };
 
   for (const f of files(join(dir, 'units'), '.json')) {
@@ -71,6 +73,8 @@ export function readCourse(root: string, lang: string): Course {
     const bank = json(join(dir, 'exams', f)) as { level?: string };
     part(bank.level, f).exams[`./content/exams/${f}`] = bank;
   }
+  for (const f of files(join(dir, 'ielts'), '.json'))
+    part(levels.at(-1), f).ielts[`./content/ielts/${f}`] = json(join(dir, 'ielts', f));
   const unknown = Object.keys(parts).filter((l) => !levels.includes(l));
   if (unknown.length) throw new Error(`${lang}: contenido de un nivel sin unidades: ${unknown.join(', ')}`);
   return { levels, parts };

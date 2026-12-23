@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
+import { ArrowLeft } from '@phosphor-icons/react';
 import { useNavigate } from 'react-router';
 import { Button } from '@/components/ui/Button';
+import { IconButton } from '@/components/ui/IconButton';
 import { bandFromCorrect, bandLabel, c1Status, IELTS_C1_ADVICE, IELTS_NOT_OFFICIAL, type IeltsAttempt } from '@/core/exams/ielts';
 import { getIeltsAttempts } from '@/core/exams/ielts-attempts';
 import { listIeltsExams } from './exams';
@@ -21,6 +23,9 @@ export function IeltsHome() {
   return (
     <div className="pt-safe mx-auto grid max-w-xl gap-6 px-5 pb-safe py-8">
       <div>
+        <IconButton label="Volver a la ruta" className="-ml-3 mb-2" onClick={() => navigate('/ruta')}>
+          <ArrowLeft size={22} weight="bold" />
+        </IconButton>
         <p className="text-sm font-semibold text-accent">Examen de inglés</p>
         <h1 className="mt-1 text-3xl font-bold tracking-tight">Simulacro IELTS Academic</h1>
         <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-2">
@@ -35,11 +40,15 @@ export function IeltsHome() {
         <p className="font-semibold">Banda 7 (C1) en escucha y lectura</p>
         <p className="text-ink-2">
           Se pide banda 7 o más en Listening y en Reading por separado, en dos exámenes distintos.{' '}
-          {c1.reached
-            ? 'Ya lo lograste.'
-            : `Te falta${c1.missing === 1 ? '' : 'n'} ${c1.missing} examen${c1.missing === 1 ? '' : 'es'}.`}
+          {c1.reached ? 'Ya lo lograste.' : `Te falta${c1.missing === 1 ? ' 1 examen' : `n ${c1.missing} exámenes`}.`}
+          {!c1.reached && exams?.length === 1 && ' Por ahora la app trae un solo simulacro.'}
         </p>
       </div>
+      {exams?.length === 0 && (
+        <p className="card p-5 text-sm text-ink-2">
+          No se pudieron bajar los simulacros. Conéctate a internet y vuelve a entrar.
+        </p>
+      )}
       {exams?.map((e) => (
         <div key={e.id} className="card grid gap-3 p-5">
           <p className="text-lg font-bold">{e.title}</p>

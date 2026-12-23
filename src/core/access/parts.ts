@@ -10,6 +10,7 @@ export interface CoursePart {
   vocab?: Record<string, unknown>;
   grammar?: Record<string, string>;
   exams?: Record<string, unknown>;
+  ielts?: Record<string, unknown>;
   glossary?: Record<string, string>;
   audio?: Record<string, string>;
 }

@@ -53,7 +53,7 @@ export function splitFiles(root: string, lang: string) {
   const closed = new Set<string>();
   const trimmed = new Map<string, unknown>();
   for (const level of levels.slice(1)) {
-    for (const kind of ['units', 'vocab', 'grammar', 'exams'] as const) {
+    for (const kind of ['units', 'vocab', 'grammar', 'exams', 'ielts'] as const) {
       for (const k of Object.keys(parts[level][kind])) {
         const key = k.split('#')[0];
         if (key in open[kind]) trimmed.set(abs(key), open[kind][key]);
@@ -90,6 +90,12 @@ export function lockedCourse(on: boolean): Plugin {
       outDir = resolve(config.root, config.build.outDir);
     },
     transform(code, id) {
+      // los simulacros del IELTS se cargan aparte del curso: con los niveles cerrados no va ninguno
+      if (on && /\/src\/features\/ielts\/exams\.ts$/.test(id.replace(/\\/g, '/'))) {
+        const glob = /import\.meta\.glob\(\s*'@\/languages\/en\/content\/ielts\/\*\.json'[^)]*\)/;
+        if (!glob.test(code)) this.error('no encuentro la lista de simulacros del IELTS en exams.ts');
+        return { code: code.replace(glob, '{}'), map: null };
+      }
       const lang = /\/src\/languages\/([a-z]{2})\/language\.config\.ts$/.exec(id)?.[1];
       const s = lang && split.get(lang);
       if (!s) return;

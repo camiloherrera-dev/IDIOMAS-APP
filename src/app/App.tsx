@@ -156,8 +156,22 @@ export function App() {
               <Route path="repasar/sesion" element={<ReviewSession />} />
               <Route path="repasar/libre" element={<ReviewSession free />} />
               <Route path="practica" element={<PracticePage />} />
-              <Route path="ielts" element={<IeltsHome />} />
-              <Route path="ielts/:exam/:skill" element={<IeltsExamPage />} />
+              <Route
+                path="ielts"
+                element={
+                  <TrialGate rule="feature" feature="simulacro">
+                    <IeltsHome />
+                  </TrialGate>
+                }
+              />
+              <Route
+                path="ielts/:exam/:skill"
+                element={
+                  <TrialGate rule="feature" feature="simulacro">
+                    <IeltsExamPage />
+                  </TrialGate>
+                }
+              />
               <Route
                 path="lecturas/:id"
                 element={

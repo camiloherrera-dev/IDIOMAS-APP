@@ -53,6 +53,13 @@ describe.each(courseIds(root))('niveles con permiso: %s', (lang) => {
   });
 });
 
+it('los simulacros del IELTS van con el último nivel del inglés y quedan fuera del paquete', () => {
+  const { parts, levels } = readCourse(root, 'en');
+  const own = Object.keys(parts[levels.at(-1)!].ielts);
+  expect(own.length).toBeGreaterThan(0);
+  expect(splitFiles(root, 'en').closed).toEqual(expect.arrayContaining(own));
+});
+
 it('la función lleva los archivos de los cursos', () => {
   const cfg = JSON.parse(readFileSync('vercel.json', 'utf8')) as { functions: Record<string, { includeFiles: string }> };
   expect(cfg.functions['api/content.ts'].includeFiles).toContain('src/languages/*/content/**');

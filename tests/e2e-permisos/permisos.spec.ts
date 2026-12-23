@@ -31,7 +31,7 @@ test('niveles cerrados: sin permiso no llegan; con un código se abren, funciona
   await expect(page.getByText(/Aquí seguirían \d+ lecciones más/)).toBeVisible();
   await shot(page, 'permisos-01-cerrado');
   // enlaces directos a cosas de otros niveles
-  for (const path of ['/leccion/de-u08-l01', '/prueba/A2', '/jefe/de-u08', '/ascenso']) {
+  for (const path of ['/leccion/de-u08-l01', '/prueba/A2', '/jefe/de-u08', '/ascenso', '/ielts', '/ielts/e1/reading']) {
     await page.goto(path);
     await expect(page.getByTestId('trial-lock'), path).toBeVisible();
   }
@@ -85,6 +85,11 @@ test('niveles cerrados: sin permiso no llegan; con un código se abren, funciona
   await expect(page.getByRole('heading', { level: 2 }).first()).toBeVisible({ timeout: 20_000 });
   const title = await page.getByRole('heading', { level: 2 }).first().textContent();
   await shot(page, 'permisos-02-abierto');
+
+  // el simulacro del IELTS llega del servidor
+  await page.goto('/ielts');
+  await expect(page.getByRole('button', { name: /^Reading/ })).toBeVisible({ timeout: 20_000 });
+  await pickSecondLevel(page);
 
   // sin conexión con el servidor: el nivel sigue en el dispositivo
   await context.route('**/api/**', (r) => r.abort());
