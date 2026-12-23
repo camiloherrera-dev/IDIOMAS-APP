@@ -137,6 +137,8 @@ describe('voz', () => {
 class FakeAudio {
   static instances: FakeAudio[] = [];
   src = '';
+  muted = false;
+  paused = true;
   playbackRate = 1;
   played: string[] = [];
   onplaying: (() => void) | null = null;
@@ -199,9 +201,46 @@ describe('audio pregrabado', () => {
     );
     const audio = await load(synth);
     audio.speak('雪', 'zh-CN');
-    await vi.advanceTimersByTimeAsync(600);
+    // la lista tarda 400 ms y el MP3 otros 400: se espera a tenerlo en memoria antes de sonar
+    await vi.advanceTimersByTimeAsync(1000);
     expect(FakeAudio.instances[0]?.played).toEqual(['/audio/zh/abc0000003.mp3']);
     expect(synth.spoken).toHaveLength(0);
+  });
+
+  it('un diálogo baja todos sus audios de entrada y no usa la voz del navegador entre turnos', async () => {
+    const { audio, synth } = await loadClips({
+      '你好|p1.15': 'aaa0000001',
+      '你好吗|p0.85': 'aaa0000002',
+      他们说什么: 'aaa0000003',
+    });
+    const fetched = vi.mocked(fetch);
+    fetched.mockClear();
+    const onEnd = vi.fn();
+    audio.speakSequence([{ text: '你好', pitch: 1.15 }, { text: '你好吗', pitch: 0.85 }, { text: '他们说什么' }], 'zh-CN', {
+      onEnd,
+    });
+    // antes de que suene nada ya se pidieron los tres
+    expect(fetched.mock.calls.map((c) => String(c[0]))).toEqual([
+      '/audio/zh/aaa0000001.mp3',
+      '/audio/zh/aaa0000002.mp3',
+      '/audio/zh/aaa0000003.mp3',
+    ]);
+    await vi.advanceTimersByTimeAsync(300);
+    expect(FakeAudio.instances[0].played).toHaveLength(3);
+    expect(onEnd).toHaveBeenCalledOnce();
+    expect(synth.spoken).toHaveLength(0);
+  });
+
+  it('el primer toque estrena el reproductor con un silencio (Safari deja sonar solo después)', async () => {
+    const { audio } = await loadClips({ 谢谢: 'abc1234567' });
+    audio.unlockSpeechOnFirstGesture();
+    window.dispatchEvent(new Event('pointerdown'));
+    const el = FakeAudio.instances[0];
+    expect(el.played[0]).toMatch(/^data:audio\/wav/);
+    audio.speak('谢谢', 'zh-CN');
+    await vi.advanceTimersByTimeAsync(100);
+    expect(el.played[1]).toBe('/audio/zh/abc1234567.mp3');
+    expect((el as unknown as { muted: boolean }).muted).toBe(false);
   });
 
   it('un carácter con varias lecturas suena con la que se enseña; si no hay audio de esa lectura, el general', async () => {

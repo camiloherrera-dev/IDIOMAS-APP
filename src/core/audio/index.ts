@@ -56,6 +56,7 @@ export function unlockSpeechOnFirstGesture() {
     unlocked = true;
     const lang = document.documentElement.dataset.lang;
     if (lang) void preloadAudio(lang);
+    unlockClips();
     if (ttsSupported()) {
       try {
         const u = new SpeechSynthesisUtterance(' ');
@@ -105,6 +106,14 @@ export interface SpeakOptions {
 /** enunciados vivos: evita que Chrome los recolecte antes de terminar (y no avise el final) */
 const live = new Set<SpeechSynthesisUtterance>();
 let generation = 0;
+/** cuándo se canceló la voz por última vez: Chrome y Safari se tragan un speak() pegado a un cancel() */
+let lastCancel = -Infinity;
+const now = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
+function cancelSpeech() {
+  if (!ttsSupported()) return;
+  if (speechSynthesis.speaking || speechSynthesis.pending) lastCancel = now();
+  speechSynthesis.cancel();
+}
 
 function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
   stopClips();
@@ -149,7 +158,7 @@ function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
   };
 
   const busy = speechSynthesis.speaking || speechSynthesis.pending;
-  if (busy) speechSynthesis.cancel();
+  if (busy) cancelSpeech();
   void whenVoicesReady().then(() => {
     const voice = pickVoice(utterances[0].lang);
     try {
@@ -157,7 +166,8 @@ function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
     } catch {
       /* voz no asignable: el navegador elige una por el idioma */
     }
-    if (busy) setTimeout(go, 80);
+    const since = now() - lastCancel;
+    if (busy || since < 120) setTimeout(go, busy ? 80 : 120 - since);
     else go();
   });
 }
@@ -171,6 +181,35 @@ const loading = new Map<string, Promise<void>>();
 let clipEl: HTMLAudioElement | null = null;
 /** termina (avisando con onEnd) lo que esté sonando con audio pregrabado */
 let cancelClips: (() => void) | null = null;
+
+/** un WAV mudo de 0,05 s: sirve para «estrenar» el reproductor dentro de un toque */
+const SILENCE = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YSADAAA' + 'A'.repeat(1067) + '==';
+
+/**
+ * Safari (Mac e iPhone) solo deja sonar sin toque a un <audio> que ya sonó una vez dentro de un toque. Con el
+ * primer toque se reproduce un silencio en el reproductor de los audios pregrabados: desde ahí las tarjetas
+ * de escucha suenan solas al aparecer.
+ */
+function unlockClips() {
+  if (typeof Audio === 'undefined') return;
+  const el = (clipEl ??= new Audio());
+  if (el.src && !el.paused) return; // ya está sonando algo de verdad
+  try {
+    el.muted = true;
+    el.src = SILENCE;
+    void el
+      .play()
+      .then(() => {
+        if (el.src === SILENCE) el.pause();
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (el.src === SILENCE) el.muted = false;
+      });
+  } catch {
+    /* sin audio: nada que estrenar */
+  }
+}
 
 function stopClips() {
   const c = cancelClips;
@@ -223,6 +262,8 @@ export function preloadAudio(locale: string): Promise<void> {
 const blobs = new Map<string, string>(); // URL del MP3 → URL del blob, en orden de uso (el más viejo primero)
 const pending = new Map<string, Promise<void>>();
 const MAX_BLOBS = 150;
+/** lo máximo que se espera a que un audio termine de bajar antes de dárselo al navegador por su URL */
+const CLIP_WAIT = 4000;
 const canBlob = () => typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function';
 
 /** baja un MP3 a memoria (y de paso a la caché sin conexión) para que suene sin esperar */
@@ -291,7 +332,7 @@ export function clipUrl(text: string, locale: string, pitch = 1, reading?: strin
 function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: () => void) {
   stopClips();
   const my = ++generation;
-  if (ttsSupported()) speechSynthesis.cancel();
+  cancelSpeech();
   const el = (clipEl ??= new Audio());
   let i = 0;
   let started = false;
@@ -313,8 +354,28 @@ function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: (
     if (ttsSupported()) fallback();
     else opts.onEnd?.();
   };
+  // todo el diálogo se baja ya, a la vez: así entre un turno y el siguiente no se espera a la red
+  urls.forEach((u) => void fetchClip(u));
   const next = () => {
     if (my !== generation) return;
+    if (!blobs.has(urls[i]) && canBlob()) {
+      // todavía bajando: se espera (poco) a tenerlo en memoria en vez de pedirlo otra vez por streaming
+      const at = i;
+      let waited = false;
+      const go = () => {
+        if (waited || done || my !== generation || at !== i) return;
+        waited = true;
+        start();
+      };
+      void fetchClip(urls[i]).then(go);
+      setTimeout(go, CLIP_WAIT);
+      return;
+    }
+    start();
+  };
+  const start = () => {
+    if (my !== generation) return;
+    el.muted = false;
     el.src = playable(urls[i]);
     el.playbackRate = Math.min(2, Math.max(0.5, rate / CLIP_BASE_RATE));
     el.play().catch((e: unknown) => {
@@ -414,7 +475,7 @@ function speakSequenceNow(parts: SpeechPart[], locale: string, { rate = 0.9, ...
 export function stopSpeaking(): void {
   generation++;
   stopClips();
-  if (ttsSupported()) speechSynthesis.cancel();
+  cancelSpeech();
 }
 
 // ---------- sonidos de feedback (sintetizados, sin archivos) ----------

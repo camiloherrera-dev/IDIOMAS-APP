@@ -32,6 +32,7 @@ HAN, LAT = re.compile(r'[一-鿿]'), re.compile(r'[A-Za-zÀ-ÿ]')
 PITCH = {'F': 1.15, 'M': 0.85}
 FEM, MAS = [15, 25, 40], [60, 75, 90]  # ids de voz de Kokoro elegidas a oído
 LEAD, TAIL = 0.4, 0.5  # segundos de silencio antes y después: que no se corte el inicio
+LONG = 60  # caracteres a partir de los cuales un texto se genera frase por frase
 BASE_SPEED = 0.9  # el reproductor usa rate/0.9 como velocidad de reproducción
 
 
@@ -272,6 +273,50 @@ def main():
             # todas las sílabas, sin margen: antes las frases largas podían pasar con una sílaba de más o de menos
             return edits(syl(text), syl(heard)) == 0
 
+    def pieces(text):
+        """frases de un texto largo (corta en 。！？；… y, si aún queda larga, en las comas)"""
+        out = []
+        for s in re.findall(r'[^。！？；…]+[。！？；…”’」』）]*', text):
+            if len(s) <= LONG: out.append(s); continue
+            cur = ''
+            for c in re.findall(r'[^，、：]+[，、：]?', s):
+                if cur and len(cur) + len(c) > LONG: out.append(cur); cur = ''
+                cur += c
+            if cur: out.append(cur)
+        return [x for x in out if HAN.search(x)]
+
+    def long_gen(key, text):
+        """
+        Textos largos (pasajes y turnos largos de la escucha): el modelo corta lo que pasa de 508 fonemas y el
+        reconocedor casi nunca acierta todas las sílabas de un párrafo. Se genera frase por frase con una misma
+        voz, cada una verificada, y se unen con una pausa corta. Una frase vale si se oye entera; si ningún
+        intento sale exacto, vale el mejor cuando falla en una sola sílaba (suele ser el reconocedor).
+        """
+        ps = pieces(text)
+        if len(ps) < 2: return None
+        sids = []
+        for sid, _, _ in voice_order(key):
+            if sid not in sids: sids.append(sid)
+        for sid in sids:
+            parts, ok = [], True
+            for s in ps:
+                best, bd = None, 99
+                for speed, suf in ((BASE_SPEED, ''), (1.0, ''), (BASE_SPEED, '。'), (0.8, '')):
+                    a = tts.generate(s + suf, sid=sid, speed=speed)
+                    d = edits(syl(s), syl(hear(a.samples, a.sample_rate))) if rec else 0
+                    if d < bd: best, bd = a, d
+                    if d == 0: break
+                if rec and bd > (1 if len(syl(s)) >= 8 else 0): ok = False; break
+                parts.append(np.array(best.samples, np.float32))
+            if ok:
+                gap = np.zeros(int(0.28 * 24000), np.float32)
+                joined = []
+                for j, x in enumerate(parts):
+                    if j: joined.append(gap)
+                    joined.append(x)
+                return Audio(np.concatenate(joined), 24000)
+        return None
+
     keys = set()
     for lv in levels:
         t, v = keys_for(lv); keys |= t | v
@@ -297,9 +342,11 @@ def main():
         if done(key):
             manifest[key] = kid(key)
             continue
-        if key in failed and not rescue: continue
-        chosen = None
+        is_long = not reading and len(text) > LONG
+        if key in failed and not rescue and not is_long: continue
+        chosen = long_gen(key, text) if is_long else None
         for sid, speed, suf in (rescue_order(key) if (rec and rescue) else voice_order(key) if rec else [(voice_for(key), BASE_SPEED, '')]):
+            if is_long: break  # los largos solo por frases (enteros, el modelo los corta)
             a = tts.generate(text + suf, sid=sid, speed=speed, reading=reading or None)
             if chosen is None: chosen = a  # por si ninguna sale limpia, no se usa (se omite), pero se conserva el 1.º
             if rec is None or clean(text, a.samples, a.sample_rate, reading or None):
@@ -312,6 +359,10 @@ def main():
                 failed[key] = True
                 json.dump(failed, open(fpath, 'w', encoding='utf-8'), ensure_ascii=False)
                 continue
+        if chosen is None:  # texto largo sin ninguna voz que lo diga entero
+            failed[key] = True
+            json.dump(failed, open(fpath, 'w', encoding='utf-8'), ensure_ascii=False)
+            continue
         a = chosen
         manifest[key] = kid(key)
         failed.pop(key, None)
