@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { IconButton } from '@/components/ui/IconButton';
 import { Segmented } from '@/components/ui/Segmented';
-import { AUTO_PALETTE } from '@/core/palettes';
+import { DEFAULT_PALETTE } from '@/core/palettes';
 import { db, DEFAULT_PROFILE, requestPersistence, type ThemePref } from '@/db';
 import { useApplyTheme } from '@/hooks/useTheme';
 import { PaletteGrid } from '@/features/settings/PalettePicker';
@@ -36,14 +36,14 @@ export function OnboardingPage() {
   const [name, setName] = useState('');
   const [langs, setLangs] = useState<string[]>([]);
   const [goal, setGoal] = useState(3);
-  const [palette, setPalette] = useState(AUTO_PALETTE);
-  const [theme, setTheme] = useState<ThemePref>('system');
+  const [palette, setPalette] = useState(DEFAULT_PALETTE);
+  const [theme, setTheme] = useState<ThemePref>('light');
   // pasos: 0 nombre · 1 idiomas · 2 tema · 3 meta · (4 instalar en iPhone) · último, el pacto (se sella para entrar)
   const steps = showInstall ? 6 : 5;
   const pactStep = steps - 1;
   const firstLang = getLanguage(langs[0]) ?? languages[0];
-  // la bienvenida se ve con el tema que se va eligiendo (desde el paso del tema; antes, el de siempre)
-  useApplyTheme(theme, firstLang, step >= 2 ? palette : undefined);
+  // la bienvenida se ve desde el principio con el tema que quedará (la identidad de Seki en claro, si no se cambia)
+  useApplyTheme(theme, firstLang, palette);
 
   const finish = async () => {
     await db.profile.put({

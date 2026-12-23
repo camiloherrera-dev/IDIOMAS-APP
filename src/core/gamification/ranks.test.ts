@@ -1,5 +1,16 @@
 import { describe, expect, it } from 'vitest';
-import { CLASSES, RANKS, classOf, classThresholds, levelBase, masteryGoal, materialLabel, title } from './ranks';
+import {
+  CLASSES,
+  RANKS,
+  classOf,
+  classThresholds,
+  levelBase,
+  masteryGoal,
+  materialLabel,
+  materialTarget,
+  rankName,
+  title,
+} from './ranks';
 
 describe('rangos y clases', () => {
   it('los umbrales escalan con la base del nivel', () => {
@@ -31,13 +42,28 @@ describe('rangos y clases', () => {
     expect(title(4, 5, 'fr').target).toBe('Gardien du Sceau d’Argent');
     expect(title(1, 2, 'pt').target).toBe('Escriba de Bambu');
     expect(title(0, 0, 'it')).toEqual({ es: 'Aprendiz de Madera', target: undefined });
-    expect(title(6, 6, 'pt').target).toBe('Mestre Selador de Jade');
+    expect(title(6, 6, 'pt').target).toBe('Mestre do Selo de Jade');
     expect(title(1, 2, 'en').target).toBe('Bamboo Scribe');
     expect(title(0, 0, 'en').target).toBe('Wood Apprentice');
     expect(title(6, 6, 'en').target).toBe('Jade Seal Master');
     expect(materialLabel(1, 'en')).toBe('Sello de Bambú');
     expect(materialLabel(1, 'zh')).toBe('Sello de Bambú · 竹印');
     expect(materialLabel(1, 'de')).toBe('Sello de Bambú');
+    expect(title(2, 3, 'zh').target).toBe('石印篆刻师');
+    expect(['zh', 'de', 'pt', 'en', 'fr', 'it'].map((l) => materialTarget(1, l))).toEqual([
+      '竹印',
+      'Bambussiegel',
+      'Selo de Bambu',
+      'Bamboo Seal',
+      'Sceau de Bambou',
+      undefined,
+    ]);
+    expect(materialTarget(5, 'fr')).toBe('Sceau d’Or');
+    expect([rankName(RANKS[4], 'fr', true), rankName(RANKS[4], 'fr'), rankName(RANKS[4], 'it', true)]).toEqual([
+      'Argent',
+      'Plata',
+      'Plata',
+    ]);
     expect(RANKS).toHaveLength(7);
     expect(CLASSES).toHaveLength(7);
   });

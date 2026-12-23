@@ -1,5 +1,6 @@
 import { flattenLessons, nextLesson, termMap } from '@/core/lessons';
 import { weakSkills } from '@/core/skills';
+import { isCognate } from '@/core/cognates';
 import { coverageOf, isKnown, kindOf, State, termsInDeck } from '@/core/srs';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import { db, type Profile } from '@/db';
@@ -70,7 +71,7 @@ export async function buildTutorContext(lang: LanguagePack, content: LanguageCon
   if (goal) lines.push(`- Meta: terminar ${goal.level} antes del ${goal.date}`);
   for (const c of lang.coverage ?? []) {
     const cov = coverageOf(
-      content.vocab.filter((t) => t.level === c.level).map((t) => t.id),
+      content.vocab.filter((t) => t.level === c.level && !isCognate(t)).map((t) => t.id),
       deck,
     );
     if (cov.inDeck) lines.push(`- Vocabulario ${c.label}: ${cov.known} sabidas, ${cov.inDeck} en el mazo, de ${cov.total}`);

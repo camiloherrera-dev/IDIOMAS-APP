@@ -10,6 +10,7 @@ Construye el curso de portugués de Brasil a partir de las fuentes de esta carpe
   lecturas/{nivel}.txt      lecturas con preguntas
   base.txt                  palabras gramaticales y sus formas (no son tarjetas, pero se pueden usar)
   cognados.txt              cognados transparentes: se aceptan en las frases sin tarjeta (decisión 3 del plan)
+  sin-tarjeta.txt           palabras del curso que son cognados obvios: se enseñan, pero no crean tarjeta de repaso
   nombres.txt               nombres propios
   repaso/<nivel>.txt        banco de preguntas del repaso de gramática (unidad 0 de los niveles siguientes)
   glosas.txt                significado de las palabras sin tarjeta, para el glosario de las lecturas
@@ -149,6 +150,15 @@ for t in terms:
     if t['id'] in by_id: errors.append(f"{t['_where']}: id repetido {t['id']} (ponle un id: propio)")
     by_id[t['id']] = t
     by_bare[bare(t['term'])].append(t)
+
+no_card = src('sin-tarjeta.txt')
+if os.path.exists(no_card):
+    for ln, raw in enumerate(open(no_card, encoding='utf-8'), 1):
+        tid = raw.split('#')[0].strip()
+        if not tid: continue
+        if tid not in by_id: errors.append(f'sin-tarjeta.txt:{ln}: no existe {tid}')
+        elif by_id[tid]['extra'].get('falseFriend'): errors.append(f'sin-tarjeta.txt:{ln}: {tid} es un falso amigo, necesita tarjeta')
+        else: by_id[tid]['extra']['cognate'] = True
 
 for key, same in by_bare.items():
     if len(same) > 1 and len({t['pos'] for t in same}) < len(same) and any(t['id'].startswith('pt-w-') for t in same):

@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { cn } from '@/components/ui/cn';
 import { Tx } from '@/i18n/Tx';
+import { retireCognateCards } from '@/core/cognates';
 import { retireListenCards } from '@/core/listen';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { LIBRARY, Sidebar, TABS } from './Sidebar';
@@ -13,9 +14,9 @@ const WIDE = /^\/(ruta|repasar|palabras|perfil|guias|lecturas|caracteres|ajustes
 export function AppShell() {
   const { lang, profile, content } = useActiveLanguage();
   const { pathname } = useLocation();
-  // una vez por idioma cargado: retira las tarjetas de escuchar que sonarían ambiguas
+  // una vez por idioma cargado: retira las tarjetas de escuchar que sonarían ambiguas y las de cognados obvios
   useEffect(() => {
-    if (lang && content) void retireListenCards(lang, content);
+    if (lang && content) void retireListenCards(lang, content).then(() => retireCognateCards(lang, content));
   }, [lang, content]);
   const due = useDueCount(lang?.id, profile);
 

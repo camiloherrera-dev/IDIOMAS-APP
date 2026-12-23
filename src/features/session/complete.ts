@@ -3,6 +3,7 @@ import { toast } from 'sonner';
 import { evaluateAchievements, recordActivity, XP } from '@/core/gamification';
 import { checkClassUp } from '@/core/gamification/classUp';
 import { useClassUp } from '@/stores/classUp';
+import { withCard } from '@/core/cognates';
 import { addKnownTerms, addTermsToDeck } from '@/core/srs';
 import { startSweep } from '@/core/sweep';
 import type { LanguageContent, Lesson } from '@/core/types';
@@ -64,7 +65,7 @@ export async function completeLesson(
   langId: string,
   lesson: Lesson,
   summary: SessionSummary,
-  legacy?: Record<string, string>,
+  content: LanguageContent,
 ): Promise<CompletionResult> {
   const score = summary.answered ? summary.correctFirstTry / summary.answered : 1;
   const perfect = summary.answered > 0 && summary.correctFirstTry === summary.answered;
@@ -78,7 +79,7 @@ export async function completeLesson(
     bestScore: Math.max(prev?.bestScore ?? 0, score),
     completedAt: Date.now(),
   });
-  const newWords = await addTermsToDeck(langId, lesson.vocab, new Date(), db, legacy);
+  const newWords = await addTermsToDeck(langId, withCard(content, lesson.vocab), new Date(), db, content.legacy);
   await recordActivity(langId, {
     xp,
     ms: summary.ms,
@@ -137,7 +138,13 @@ export async function completeLevelTest(
       .map((l, i) => ({ lessonId: l.id, langId, status: 'completed' as const, bestScore: 0, completedAt: now + i })),
   );
   const words = addWords
-    ? await addKnownTerms(langId, [...new Set(lessons.flatMap((l) => l.vocab))], new Date(), db, content.legacy)
+    ? await addKnownTerms(
+        langId,
+        withCard(content, [...new Set(lessons.flatMap((l) => l.vocab))]),
+        new Date(),
+        db,
+        content.legacy,
+      )
     : 0;
   if (!addWords) await startSweep(langId, level);
   await recordActivity(langId, { xp: summary.xp, ms: summary.ms, answered: summary.answered, correct: summary.correctFirstTry });

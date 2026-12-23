@@ -1,4 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
+import { isCognate } from '@/core/cognates';
 import { coverageOf, termsInDeck, type Coverage } from '@/core/srs';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 
@@ -16,7 +17,7 @@ export function useCoverage(lang: LanguagePack | undefined, content: LanguageCon
       level,
       label,
       ...coverageOf(
-        content.vocab.filter((t) => t.level === level).map((t) => t.id),
+        content.vocab.filter((t) => t.level === level && !isCognate(t)).map((t) => t.id),
         deck,
       ),
     }));

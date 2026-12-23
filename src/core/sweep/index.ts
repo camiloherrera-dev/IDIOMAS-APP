@@ -1,3 +1,4 @@
+import { isCognate } from '@/core/cognates';
 import { addKnownTerms, addTermsToDeck, termsInDeck } from '@/core/srs';
 import { pickDistractors, termMap } from '@/core/lessons';
 import { shuffleArray } from '@/core/lessons/random';
@@ -30,7 +31,7 @@ export function levelTerms(content: LanguageContent, level: string): Term[] {
     for (const l of u.lessons) {
       for (const id of l.vocab) {
         const t = map.get(id);
-        if (!t || seen.has(t.id)) continue;
+        if (!t || seen.has(t.id) || isCognate(t)) continue;
         seen.add(t.id);
         out.push(t);
       }
