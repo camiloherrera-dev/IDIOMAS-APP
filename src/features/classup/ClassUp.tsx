@@ -5,6 +5,8 @@ import { imagesReady, preloadImages } from '@/core/preload';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { CLASSES, RANKS, title } from '@/core/gamification/ranks';
+import { ShareButton } from '@/features/share/ShareButton';
+import { getLanguage } from '@/languages';
 
 const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR', en: 'en-US' };
 const EASE_OUT = [0.23, 1, 0.32, 1] as const;
@@ -66,6 +68,8 @@ function ClassUpCard({
   onClose: () => void;
 }) {
   const [done, setDone] = useState(false);
+  const lang = getLanguage(langId);
+  const [today] = useState(() => new Date());
   const btn = useRef<HTMLButtonElement>(null);
   const titleId = useId();
   const r = Math.min(rank, RANKS.length - 1);
@@ -198,6 +202,15 @@ function ClassUpCard({
           <Button ref={btn} size="lg" className="w-full" onClick={onClose} disabled={!done}>
             Seguir
           </Button>
+          {lang && (
+            <ShareButton
+              size="sm"
+              className="mx-auto mt-1 flex"
+              eager={done}
+              disabled={!done}
+              card={{ kind: 'class', langId, langName: lang.name, langNative: lang.nativeName, rank, cls, date: today }}
+            />
+          )}
         </div>
       </motion.div>
     </div>

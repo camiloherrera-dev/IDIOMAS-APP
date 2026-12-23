@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { CLASSES, RANKS, materialTarget, title } from '@/core/gamification/ranks';
 import type { LanguagePack } from '@/core/types';
+import { ShareButton } from '@/features/share/ShareButton';
 
 /**
  * Pantalla de ascenso: la misma escena del pacto de la bienvenida, pero la mascota estampa el sello del rango nuevo
@@ -15,6 +16,7 @@ export function RankUp({
   to,
   from,
   reason,
+  level,
   onProfile,
   onToday,
 }: {
@@ -25,12 +27,16 @@ export function RankUp({
   from: number;
   /** «Aprobaste la prueba de HSK 2 con 86 %» o similar */
   reason: string;
+  /** nivel aprobado («A2»), para la tarjeta de compartir; sin valor en los sellos de maestría */
+  level?: string;
   onProfile: () => void;
   onToday: () => void;
 }) {
   // como el sello: siempre animado, también con «reducir movimiento» (ver SealStamp)
   const reduce = false;
   const [phase, setPhase] = useState<StampPhase>('idle');
+  // la fecha del ascenso, fija mientras dure la pantalla (si cambiara, la tarjeta se dibujaría otra vez)
+  const [today] = useState(() => new Date());
   const done = phase === 'done';
   const r = RANKS[Math.min(to, RANKS.length - 1)];
   const t = title(to, 0, lang.id);
@@ -103,6 +109,21 @@ export function RankUp({
         <Button size="lg" variant="ghost" className="mt-2 w-full" onClick={onToday} disabled={!done && !reduce}>
           Ir a Hoy
         </Button>
+        <ShareButton
+          className="mt-2 w-full"
+          eager={done}
+          disabled={!done && !reduce}
+          card={{
+            kind: 'rank',
+            langId: lang.id,
+            langName: lang.name,
+            langNative: lang.nativeName,
+            rank: to,
+            cls: 0,
+            level,
+            date: today,
+          }}
+        />
       </div>
     </div>
   );

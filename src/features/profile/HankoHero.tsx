@@ -13,6 +13,7 @@ import { useImmersionLang } from '@/i18n/Tx';
 import { render } from '@/i18n/strings';
 import type { LanguagePack } from '@/core/types';
 import { db } from '@/db';
+import { ShareButton } from '@/features/share/ShareButton';
 import { useRank } from '@/hooks/useRank';
 import { getLanguage } from '@/languages';
 import { useContentStore } from '@/stores/content';
@@ -264,6 +265,8 @@ function RanksSheet({
 }) {
   const navigate = useNavigate();
   const reached = new Map(rank.history.map((h) => [h.n, h]));
+  // Madera no tiene fecha de ascenso: la tarjeta lleva la de hoy (fija, para no redibujarla en cada render)
+  const [opened] = useState(() => Date.now());
   return (
     <Sheet open={open} onClose={onClose} title={`Rangos · ${lang.name}`}>
       <div className="hanko px-2 pb-4">
@@ -357,7 +360,23 @@ function RanksSheet({
                   </span>
                 </span>
                 {got ? (
-                  <Check size={18} weight="bold" className="text-[var(--hk-accent)]" aria-label="Obtenido" />
+                  <>
+                    <ShareButton
+                      icon
+                      className="-my-1.5 -mr-1"
+                      card={{
+                        kind: 'rank',
+                        langId: lang.id,
+                        langName: lang.name,
+                        langNative: lang.nativeName,
+                        rank: i,
+                        cls: 0,
+                        level: lv ? shortLevel(lv.name) : undefined,
+                        date: new Date(h?.at ?? opened),
+                      }}
+                    />
+                    <Check size={18} weight="bold" className="text-[var(--hk-accent)]" aria-label="Obtenido" />
+                  </>
                 ) : (
                   <LockSimple size={16} className="text-[var(--hk-muted)]" aria-label="Bloqueado" />
                 )}

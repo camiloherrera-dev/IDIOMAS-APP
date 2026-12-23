@@ -81,6 +81,10 @@ const RankUpDemo = import.meta.env.DEV
 const ClassUpDemo = import.meta.env.DEV
   ? lazy(() => import('@/features/classup/ClassUpDemo').then((m) => ({ default: m.ClassUpDemo })))
   : null;
+// solo en desarrollo: la tarjeta para compartir con datos de ejemplo (/_demo/tarjeta?caso=de)
+const ShareCardDemo = import.meta.env.DEV
+  ? lazy(() => import('@/features/share/ShareCardDemo').then((m) => ({ default: m.ShareCardDemo })))
+  : null;
 const CreditsPage = lazy(() => import('@/features/profile/CreditsPage').then((m) => ({ default: m.CreditsPage })));
 const SettingsPage = lazy(() =>
   import('@/features/settings/SettingsPage').then((m) => ({
@@ -209,6 +213,7 @@ export function App() {
               <Route path="refuerzo/:skill" element={<SkillPage />} />
               {RankUpDemo && <Route path="_demo/ascenso/:to" element={<RankUpDemo />} />}
               {ClassUpDemo && <Route path="_demo/clase/:cls" element={<ClassUpDemo />} />}
+              {ShareCardDemo && <Route path="_demo/tarjeta" element={<ShareCardDemo />} />}
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
