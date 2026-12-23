@@ -1,3 +1,4 @@
+import { warmLesson } from '@/core/audio/warm';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
@@ -60,6 +61,12 @@ export function LessonPage() {
       }),
     );
   }, [ref, content, known, items, lang]);
+
+  // al terminar, deja descargando los audios de la lección siguiente
+  const finishedOrder = result ? ref?.order : undefined;
+  useEffect(() => {
+    if (finishedOrder !== undefined && content) warmLesson(flattenLessons(content)[finishedOrder + 1]?.lesson, content, lang);
+  }, [finishedOrder, content, lang]);
 
   if (entry?.status === 'error' || (content && !ref)) {
     return (

@@ -1,6 +1,12 @@
+import { hankoAsset, stampImages } from '@/components/hanko/SealStamp';
+import { preloadAudio } from '@/core/audio';
+import { warmLesson } from '@/core/audio/warm';
+import { flattenLessons } from '@/core/lessons';
+import { preloadImages } from '@/core/preload';
+import { useContentStore } from '@/stores/content';
 import { ArrowLeft, Check, Export, PlusSquare } from '@phosphor-icons/react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router';
 import { LangBadge } from '@/components/LangBadge';
 import { PreparingTag } from '@/components/PreparingTag';
@@ -44,6 +50,25 @@ export function OnboardingPage() {
   const firstLang = getLanguage(langs[0]) ?? languages[0];
   // la bienvenida se ve desde el principio con el tema que quedará (la identidad de Seki en claro, si no se cambia)
   useApplyTheme(theme, firstLang, palette);
+
+  // mientras se responde la bienvenida se adelanta lo que viene: la animación del pacto, el curso elegido y,
+  // desde el paso de la meta, los audios de la primera lección
+  useEffect(() => {
+    void preloadImages(stampImages(hankoAsset('imprint.webp')));
+  }, []);
+  const loadContent = useContentStore((s) => s.load);
+  const picked = getLanguage(langs[0]);
+  const entry = useContentStore((s) => (picked ? s.byLang[picked.id] : undefined));
+  const content = entry?.status === 'ready' ? entry.content : undefined;
+  useEffect(() => {
+    if (step < 2 || !picked) return;
+    void loadContent(picked.id);
+    void preloadAudio(picked.locale);
+  }, [step, picked, loadContent]);
+  const almostThere = step >= 3;
+  useEffect(() => {
+    if (almostThere && picked && content) warmLesson(flattenLessons(content)[0]?.lesson, content, picked);
+  }, [almostThere, picked, content]);
 
   const finish = async () => {
     await db.profile.put({

@@ -1,8 +1,19 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { cn } from '@/components/ui/cn';
 import { playStamp } from '@/core/audio';
+import { imagesReady, preloadImages } from '@/core/preload';
 
 const ASSET = (name: string) => `${import.meta.env.BASE_URL}hanko/${name}`;
+
+/** lo máximo que se espera a las imágenes antes de sellar */
+const IMAGES_WAIT_MS = 2500;
+/** todas las imágenes de la escena: conviene pedirlas (preloadImages) unas pantallas antes de mostrarla */
+export const stampImages = (imprintSrc: string) => [
+  ASSET('mascot-body.webp'),
+  ASSET('mascot-feet.webp'),
+  imprintSrc,
+  ASSET('mascot-happy.webp'),
+];
 
 /** momentos de la animación (ms): el sello cae, golpea, se queda un instante y se va */
 export const STAMP_IMPACT_MS = 600;
@@ -44,6 +55,8 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
   const [phase, setPhaseState] = useState<StampPhase>('idle');
   const [inked, setInked] = useState(false);
   const timers = useRef<number[]>([]);
+  /** se tocó, pero aún faltan imágenes */
+  const waiting = useRef(false);
   const mascotRef = useRef<HTMLDivElement>(null);
   const zoneRef = useRef<HTMLButtonElement>(null);
   /** salto de la mascota hasta la zona (px), medido al sellar */
@@ -59,15 +72,29 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
   };
 
   useEffect(() => {
-    // las imágenes de la animación se piden antes para que no haya saltos
-    for (const f of ['mascot-happy.webp', 'mascot-body.webp', 'mascot-feet.webp']) new Image().src = ASSET(f);
-    new Image().src = imprintSrc;
+    void preloadImages(stampImages(imprintSrc));
     const t = timers.current;
-    return () => t.forEach((id) => window.clearTimeout(id));
+    return () => {
+      waiting.current = false;
+      t.forEach((id) => window.clearTimeout(id));
+    };
   }, [imprintSrc]);
 
   const seal = () => {
-    if (phaseRef.current !== 'idle') return;
+    if (phaseRef.current !== 'idle' || waiting.current) return;
+    const srcs = stampImages(imprintSrc);
+    if (imagesReady(srcs)) return start();
+    // con mala red las imágenes pueden no haber llegado: se espera un poco antes de saltar (y si no llegan, se sella igual)
+    waiting.current = true;
+    const go = () => {
+      if (!waiting.current) return;
+      waiting.current = false;
+      start();
+    };
+    timers.current.push(window.setTimeout(go, IMAGES_WAIT_MS));
+    void preloadImages(srcs).then(go);
+  };
+  const start = () => {
     const m = mascotRef.current?.getBoundingClientRect();
     const z = zoneRef.current?.getBoundingClientRect();
     if (m && z) {
@@ -108,6 +135,7 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
         {done ? (
           <img
             src={ASSET('mascot-happy.webp')}
+            decoding="sync"
             alt=""
             width={104}
             height={106}

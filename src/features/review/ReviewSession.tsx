@@ -21,8 +21,10 @@ import {
   speak,
   stopSpeaking,
   ttsSupported,
+  warmAudio,
   whenVoicesReady,
 } from '@/core/audio';
+import { cardRefs } from '@/core/audio/warm';
 import { termMap } from '@/core/lessons';
 import {
   availableAt,
@@ -222,11 +224,15 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   // baja ya los audios de esta tarjeta y las 3 siguientes: así suenan sin esperar a la red
   useEffect(() => {
     if (!queue || !terms || !lang) return;
-    const texts = queue.slice(index, index + 4).flatMap((c) => {
-      const t = terms.get(c.termId);
-      return t ? [t.term, listenText(t, lang), t.examples?.[0]?.text] : [];
-    });
-    void prefetchAudio(texts, lang.locale);
+    const refs = queue.slice(index, index + 4).flatMap((c) => cardRefs(terms.get(c.termId), lang));
+    void prefetchAudio(refs, lang.locale);
+    // y cada 10 tarjetas deja descargando las 30 que vienen
+    if (index % 10 === 0) {
+      void warmAudio(
+        queue.slice(index + 4, index + 34).flatMap((c) => cardRefs(terms.get(c.termId), lang)),
+        lang.locale,
+      );
+    }
   }, [queue, terms, index, lang]);
 
   const flip = useCallback(() => {
