@@ -9,12 +9,15 @@ test('paletas: elegir, sobrevivir a la recarga, modo oscuro y volver a automáti
   page.on('console', (m) => m.type() === 'error' && !IGNORED_ERRORS.test(m.text()) && errors.push(m.text()));
 
   await onboard(page, 'Chino');
-  const autoBg = await bg(page);
 
   await page.goto('/ajustes');
   await page.getByRole('button', { name: /Paleta de colores/ }).click();
   const sheet = page.getByRole('radiogroup', { name: 'Paleta de colores' });
-  await expect(sheet.getByRole('radio', { name: /Automática/ })).toHaveAttribute('aria-checked', 'true');
+  // un perfil nuevo empieza con la identidad de Seki
+  await expect(sheet.getByRole('radio', { name: /Tinta y sello/ })).toHaveAttribute('aria-checked', 'true');
+  await sheet.getByRole('radio', { name: /Automática/ }).click();
+  await expect(page.locator('html')).not.toHaveAttribute('data-palette', /./);
+  const autoBg = await bg(page);
   // el grupo del idioma activo va primero
   await expect(sheet.getByRole('region').first()).toHaveAccessibleName('Chino');
   await shot(page, 'paleta-01-selector');

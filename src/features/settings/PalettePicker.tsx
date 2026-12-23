@@ -116,6 +116,9 @@ export function PaletteGrid({
   return (
     <div role="radiogroup" aria-label="Paleta de colores" className="flex flex-col gap-5">
       <div className="grid grid-cols-2 gap-2.5">
+        {PALETTES.filter((p) => p.group === null).map((p) => (
+          <Option key={p.id} id={p.id} p={p} title={p.name} subtitle="La de Seki" glyph={GLYPH[lang.id] ?? 'Aa'} />
+        ))}
         <Option
           id={AUTO_PALETTE}
           p={undefined}

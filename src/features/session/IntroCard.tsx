@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
 import { TermText } from '@/components/TermText';
 import { speak } from '@/core/audio';
+import { isCognate } from '@/core/cognates';
 import type { LanguagePack, Term } from '@/core/types';
 import { ExerciseHeading } from '@/core/exercises/shared';
 import { useProfile } from '@/hooks/useProfile';
@@ -50,6 +51,10 @@ export function IntroCard({ term, lang }: { term: Term; lang: LanguagePack }) {
             <p className="mt-0.5 text-ink-2">{example.translation}</p>
           </div>
         </div>
+      )}
+
+      {isCognate(term) && (
+        <p className="text-sm text-ink-3">Casi igual que en español: la oyes aquí, pero no crea tarjeta de repaso.</p>
       )}
 
       {term.notes && <p className="text-[0.95rem] leading-relaxed text-ink-2">{term.notes}</p>}

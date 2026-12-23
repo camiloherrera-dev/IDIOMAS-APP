@@ -3,7 +3,9 @@
  * - Rango = material del sello: uno por nivel del curso, se sube aprobando la prueba de ascenso.
  * - Clase = oficio con el sello: según el XP ganado desde el último ascenso; vuelve a Aprendiz al ascender.
  * Todo es por idioma: se puede ser Grabador de Bronce en chino y Aprendiz de Madera en alemán.
- * Las traducciones al chino, alemán, portugués, inglés y francés no las ha revisado un nativo todavía.
+ * Las traducciones al chino, alemán, portugués, inglés y francés no las ha revisado un nativo todavía. Revisión con
+ * IA del 22 dic. 2026: 篆刻师 (el oficio de tallar sellos) en vez de 刻印师; 掌印官 (el cargo) en vez de 掌印; «Mestre do
+ * Selo» y «Maître du Sceau», porque «selador» en Brasil es un barniz y «scelleur» casi no se usa.
  */
 
 export interface Named {
@@ -121,11 +123,11 @@ export const CLASSES: (Named & { factor: number })[] = [
   { es: 'Aprendiz', zh: '学徒', de: 'Lehrling', pt: 'Aprendiz', en: 'Apprentice', fr: 'Apprenti', factor: 0 },
   { es: 'Copista', zh: '抄写员', de: 'Kopist', pt: 'Copista', en: 'Copyist', fr: 'Copiste', factor: 0.08 },
   { es: 'Escriba', zh: '书吏', de: 'Schreiber', pt: 'Escriba', en: 'Scribe', fr: 'Scribe', factor: 0.22 },
-  { es: 'Grabador', zh: '刻印师', de: 'Graveur', pt: 'Gravador', en: 'Engraver', fr: 'Graveur', factor: 0.42 },
+  { es: 'Grabador', zh: '篆刻师', de: 'Graveur', pt: 'Gravador', en: 'Engraver', fr: 'Graveur', factor: 0.42 },
   { es: 'Calígrafo', zh: '书法家', de: 'Kalligraf', pt: 'Calígrafo', en: 'Calligrapher', fr: 'Calligraphe', factor: 0.65 },
   {
     es: 'Guardasellos',
-    zh: '掌印',
+    zh: '掌印官',
     de: 'Siegelbewahrer',
     pt: 'Guardião do Selo',
     en: 'Sealkeeper',
@@ -136,9 +138,9 @@ export const CLASSES: (Named & { factor: number })[] = [
     es: 'Maestro Sellador',
     zh: '宗师',
     de: 'Siegelmeister',
-    pt: 'Mestre Selador',
+    pt: 'Mestre do Selo',
     en: 'Seal Master',
-    fr: 'Maître Scelleur',
+    fr: 'Maître du Sceau',
     factor: 1.25,
   },
 ];
@@ -210,6 +212,9 @@ export function classOf(xp: number, thresholds: number[]) {
   };
 }
 
+/** «de Bois», «d’Or» */
+const deFr = (w: string) => `${/^[AEIOUÉ]/.test(w) ? 'd’' : 'de '}${w}`;
+
 /** «Escriba de Bambú» */
 export function titleEs(rank: number, classIndex: number) {
   return `${CLASSES[classIndex].es} de ${RANKS[Math.min(rank, RANKS.length - 1)].es}`;
@@ -232,10 +237,34 @@ export function titleTarget(rank: number, classIndex: number, langId: string): s
     case 'en':
       return `${r.en} ${c.en}`;
     case 'fr':
-      return `${c.fr} ${/^[AEIOUÉ]/.test(r.fr) ? 'd’' : 'de '}${r.fr}`;
+      return `${c.fr} ${deFr(r.fr)}`;
     default:
       return undefined;
   }
+}
+
+/** el sello en el idioma que se estudia: 竹印 · Bambussiegel · Selo de Bambu · Bamboo Seal · Sceau de Bambou */
+export function materialTarget(rank: number, langId: string): string | undefined {
+  const r = RANKS[Math.min(rank, RANKS.length - 1)];
+  switch (langId) {
+    case 'zh':
+      return `${r.zh}印`;
+    case 'de':
+      return `${r.de}siegel`;
+    case 'pt':
+      return `Selo de ${r.pt}`;
+    case 'en':
+      return `${r.en} Seal`;
+    case 'fr':
+      return `Sceau ${deFr(r.fr)}`;
+    default:
+      return undefined;
+  }
+}
+
+/** nombre del material («Bambú»), en el idioma que se estudia si la inmersión está encendida */
+export function rankName(rank: Named, langId: string, immersion = false): string {
+  return (immersion && rank[langId as keyof Named]) || rank.es;
 }
 
 /** «Sello de Bambú» (+ «· 竹印» en chino) */

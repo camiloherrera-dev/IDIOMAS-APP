@@ -8,7 +8,9 @@ import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { Sheet } from '@/components/ui/Sheet';
 import { computeStreak, streakDay } from '@/core/gamification';
-import { CLASSES, RANKS, materialLabel, titleTarget } from '@/core/gamification/ranks';
+import { CLASSES, RANKS, materialLabel, materialTarget, rankName } from '@/core/gamification/ranks';
+import { useImmersionLang } from '@/i18n/Tx';
+import { render } from '@/i18n/strings';
 import type { LanguagePack } from '@/core/types';
 import { db } from '@/db';
 import { useRank } from '@/hooks/useRank';
@@ -46,8 +48,11 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
   const rank = useRank(lang, content);
   const stats = useLangStats(lang?.id);
   const [routeOpen, setRouteOpen] = useState(false);
+  // con la inmersión, los títulos y sellos van en el idioma del perfil que se mira
+  const immersion = Boolean(useImmersionLang());
 
   if (!lang) return null;
+  const ui = (k: string) => render(k, immersion ? lang.id : undefined).text;
 
   return (
     <div className="hanko">
@@ -77,20 +82,20 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
         aria-label="Tu rango"
         className="rounded-[20px] border border-[var(--hk-line)] bg-[var(--hk-surface)] px-5 pt-6 pb-5 text-center"
       >
-        {rank ? <Hero rank={rank} lang={lang} name={name} /> : <div className="h-[22rem]" aria-hidden />}
+        {rank ? <Hero rank={rank} lang={lang} name={name} immersion={immersion} /> : <div className="h-[22rem]" aria-hidden />}
       </section>
 
       <section aria-labelledby="hk-sellos" className="mt-6">
         <div className="flex items-baseline justify-between">
           <h2 id="hk-sellos" className="font-hk-serif text-lg font-bold text-[var(--hk-ink)]">
-            Tus sellos
+            {ui('Tus sellos')}
           </h2>
           <button
             type="button"
             onClick={() => setRouteOpen(true)}
             className="-mr-2 min-h-11 px-2 text-sm font-semibold text-[var(--hk-link)] hover:underline"
           >
-            Ver rangos
+            {ui('Ver rangos')}
           </button>
         </div>
         <ol className="mt-1 grid grid-cols-7 gap-1">
@@ -113,7 +118,7 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
                     cur ? 'font-bold text-[var(--hk-ink)]' : got ? 'text-[var(--hk-ink)]' : 'text-[var(--hk-muted)]',
                   )}
                 >
-                  {m.es}
+                  {rankName(m, lang.id, immersion)}
                 </span>
               </li>
             );
@@ -122,9 +127,9 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
       </section>
 
       <dl className="mt-5 grid grid-cols-3 gap-2.5">
-        <HkStat value={stats?.streak ?? 0} label={stats?.streak === 1 ? 'día de racha' : 'días de racha'} />
-        <HkStat value={stats?.lessons ?? 0} label="lecciones" />
-        <HkStat value={stats?.words ?? 0} label="palabras" />
+        <HkStat value={stats?.streak ?? 0} label={ui(stats?.streak === 1 ? 'día de racha' : 'días de racha')} />
+        <HkStat value={stats?.lessons ?? 0} label={ui(stats?.lessons === 1 ? 'lección' : 'lecciones')} />
+        <HkStat value={stats?.words ?? 0} label={ui('palabras')} />
       </dl>
 
       {rank && (
@@ -134,15 +139,20 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
           onClose={() => setRouteOpen(false)}
           rank={rank}
           lang={lang}
+          immersion={immersion}
         />
       )}
     </div>
   );
 }
 
-function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: string }) {
+function Hero({ rank, lang, name, immersion }: { rank: Rank; lang: LanguagePack; name: string; immersion: boolean }) {
   const m = RANKS[rank.rank];
-  const target = rank.title.target;
+  // con la inmersión manda el título en el idioma y el español queda debajo, como ayuda
+  const swap = immersion && Boolean(rank.title.target);
+  const main = swap ? rank.title.target! : rank.title.es;
+  const target = swap ? rank.title.es : rank.title.target;
+  const [mainLang, subLang] = swap ? [LOCALE[lang.id], 'es'] : ['es', LOCALE[lang.id]];
   const level = rank.nextLevel
     ? `${shortLevel(rank.nextLevel.name)} en curso`
     : rank.nextRank
@@ -162,11 +172,19 @@ function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: stri
         className="mx-auto mt-4 w-fit rounded-full border px-3 py-1 text-xs font-semibold"
         style={{ background: m.bg, borderColor: m.bd, color: m.fg }}
       >
-        {materialLabel(rank.rank, lang.id)}
+        {(immersion && materialTarget(rank.rank, lang.id)) || materialLabel(rank.rank, lang.id)}
       </p>
-      <h2 className="font-hk-serif mt-3 text-[27px] leading-tight font-bold text-[var(--hk-ink)]">{rank.title.es}</h2>
+      <h2
+        lang={mainLang}
+        className={cn(
+          'mt-3 text-[27px] leading-tight font-bold text-[var(--hk-ink)]',
+          swap && lang.id === 'zh' ? 'font-hk-cjk' : 'font-hk-serif',
+        )}
+      >
+        {main}
+      </h2>
       {target && (
-        <p lang={LOCALE[lang.id]} className={cn('mt-1 text-sm text-[var(--hk-muted)]', lang.id === 'zh' && 'font-hk-cjk')}>
+        <p lang={subLang} className={cn('mt-1 text-sm text-[var(--hk-muted)]', !swap && lang.id === 'zh' && 'font-hk-cjk')}>
           {target}
         </p>
       )}
@@ -176,7 +194,11 @@ function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: stri
 
       <div className="mt-5 text-left">
         <div className="flex items-baseline justify-between gap-3 text-[13px]">
-          <span className="text-[var(--hk-muted)]">{rank.next ? `Hacia ${rank.next.es}` : 'Hacia la prueba de ascenso'}</span>
+          <span className="text-[var(--hk-muted)]">
+            {rank.next
+              ? render('Hacia {n}', immersion ? lang.id : undefined, { n: rankName(rank.next, lang.id, immersion) }).text
+              : 'Hacia la prueba de ascenso'}
+          </span>
           <span className="font-semibold text-[var(--hk-ink)] tabular-nums">
             {rank.next ? `${fmt(rank.xp - rank.cls.min)} / ${fmt(rank.next.min - rank.cls.min)} XP` : `${fmt(rank.xp)} XP`}
           </span>
@@ -230,6 +252,7 @@ function RanksSheet({
   rank,
   lang,
   strict,
+  immersion,
 }: {
   open: boolean;
   onClose: () => void;
@@ -237,6 +260,7 @@ function RanksSheet({
   lang: LanguagePack;
   /** la prueba de ascenso es la exigente con banco (80 % y 65 % por parte) */
   strict?: boolean;
+  immersion: boolean;
 }) {
   const navigate = useNavigate();
   const reached = new Map(rank.history.map((h) => [h.n, h]));
@@ -274,7 +298,13 @@ function RanksSheet({
         )}
         {rank.nextRank && rank.nextLevel && (
           <div className="mb-4 rounded-[14px] bg-[var(--hk-soft)] px-4 py-3.5">
-            <p className="text-sm font-semibold text-[var(--hk-ink)]">Siguiente sello: {rank.nextRank.es}</p>
+            <p className="text-sm font-semibold text-[var(--hk-ink)]">
+              {
+                render('Siguiente sello: {n}', immersion ? lang.id : undefined, {
+                  n: rankName(rank.nextRank, lang.id, immersion),
+                }).text
+              }
+            </p>
             <p className="mt-0.5 text-sm text-[var(--hk-muted)]">
               {rank.canAscend
                 ? `Terminaste ${shortLevel(rank.nextLevel.name)}. Aprueba la prueba de ascenso con ${strict ? '80 % en total y 65 % en cada parte' : '70 % o más'}.`
@@ -294,7 +324,7 @@ function RanksSheet({
             const cur = i === rank.rank;
             const lv = i > 0 ? lang.levels[i - 1] : undefined;
             const h = reached.get(i);
-            const t = titleTarget(i, 0, lang.id) ? m[lang.id as 'zh' | 'de' | 'pt' | 'en' | 'fr'] : undefined;
+            const t = materialTarget(i, lang.id);
             return (
               <li
                 key={m.es}
@@ -310,7 +340,7 @@ function RanksSheet({
                     Sello de {m.es}
                     {t && (
                       <span lang={LOCALE[lang.id]} className="ml-1.5 text-sm font-normal text-[var(--hk-muted)]">
-                        {lang.id === 'zh' ? `${t}印` : t}
+                        {t}
                       </span>
                     )}
                   </span>

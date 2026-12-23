@@ -16,6 +16,7 @@ import { Sheet } from '@/components/ui/Sheet';
 import { useDesktop } from '@/hooks/useMediaQuery';
 import { isTyping } from '@/core/keys';
 import { ScreenSkeleton, Skeleton } from '@/components/ui/Skeleton';
+import { isCognate } from '@/core/cognates';
 import { addTermsToDeck, cardId, termsInDeck } from '@/core/srs';
 import { isHard, wordMatches, wordPlaces, wordStatus, type WordPlace, type WordStatus } from '@/core/vocab';
 import type { LanguagePack, Term } from '@/core/types';
@@ -223,14 +224,14 @@ export function DictionaryPage() {
                   <Shuffle size={16} weight="bold" />
                   Practicar {levelName ?? 'todo'}
                 </Button>
-                {level && unseen.length > 0 && (
+                {level && unseen.some((e) => !isCognate(e)) && (
                   <Button
                     size="sm"
                     variant="secondary"
                     onClick={async () => {
                       const n = await addTermsToDeck(
                         lang.id,
-                        unseen.map((e) => e.id),
+                        unseen.filter((e) => !isCognate(e)).map((e) => e.id),
                         new Date(),
                         db,
                         content.legacy,
@@ -244,7 +245,7 @@ export function DictionaryPage() {
                     }}
                   >
                     <Plus size={16} weight="bold" />
-                    Agregar las {unseen.length} sin ver
+                    Agregar las {unseen.filter((e) => !isCognate(e)).length} sin ver
                   </Button>
                 )}
               </div>

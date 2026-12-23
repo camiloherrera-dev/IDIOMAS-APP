@@ -111,7 +111,9 @@ export function ProfilePage() {
   return (
     <div>
       <header className="pt-safe flex items-center justify-between gap-3 px-4 pt-2 pb-3 lg:px-5">
-        <h1 className="font-hk-serif text-2xl font-bold tracking-tight">Perfil</h1>
+        <h1 className="font-hk-serif text-2xl font-bold tracking-tight">
+          <Tx k="Perfil" />
+        </h1>
         <IconButton label="Ajustes" onClick={() => navigate('/ajustes')}>
           <GearSix size={22} />
         </IconButton>

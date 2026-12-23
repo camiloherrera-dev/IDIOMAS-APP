@@ -7,6 +7,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLessonSession, flattenLessons, type SessionItem } from '@/core/lessons';
 import { markSeen, seenCounts } from '@/core/lessons/seen';
+import { withCard } from '@/core/cognates';
 import { termsInDeck } from '@/core/srs';
 import { db, updateProfile } from '@/db';
 import { getLanguage, languages } from '@/languages';
@@ -44,16 +45,16 @@ export function LessonPage() {
 
   // presentar solo las palabras que aún no están en el mazo
   const known = useLiveQuery(async () => {
-    if (!ref) return undefined;
-    const deck = await termsInDeck(lang.id, content?.legacy);
-    return ref.lesson.vocab.filter((t) => deck.has(t)).length;
+    if (!ref || !content) return undefined;
+    const deck = await termsInDeck(lang.id, content.legacy);
+    return withCard(content, ref.lesson.vocab).every((t) => deck.has(t));
   }, [ref?.lesson.id]);
 
   useEffect(() => {
     if (!ref || !content || known === undefined || items) return;
     setItems(
       buildLessonSession(ref.lesson, content, {
-        introduce: known < ref.lesson.vocab.length,
+        introduce: !known,
         lang,
         seen: ref.lesson.sampleBySkill ? seenCounts(ref.lesson.id) : undefined,
         onChosen: (texts) => markSeen(ref.lesson.id, texts),
@@ -110,9 +111,7 @@ export function LessonPage() {
       items={items}
       onExit={() => navigate(-1)}
       onFinish={(summary) => {
-        void completeLesson(lang.id, ref.lesson, summary, content.legacy).then((completion) =>
-          setResult({ summary, completion }),
-        );
+        void completeLesson(lang.id, ref.lesson, summary, content).then((completion) => setResult({ summary, completion }));
       }}
     />
   );

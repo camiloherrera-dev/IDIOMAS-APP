@@ -3,6 +3,7 @@ import { dayKey } from '@/core/gamification';
 import { rankAndClass } from '@/core/gamification/classUp';
 import { CLASSES, RANKS, classOf, classThresholds, levelBase, masteryGoal, title } from '@/core/gamification/ranks';
 import { flattenLessons, levelSize, termsOfLevel } from '@/core/lessons';
+import { withCard } from '@/core/cognates';
 import { coverageOf, termsInDeck } from '@/core/srs';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import { db } from '@/db';
@@ -72,7 +73,7 @@ async function masteryState(
   maxClass: boolean,
 ) {
   const course = lang.levels.slice(0, levels);
-  const ids = [...new Set(course.flatMap((lv) => termsOfLevel(content, lv.id).map((t) => t.id)))];
+  const ids = withCard(content, [...new Set(course.flatMap((lv) => termsOfLevel(content, lv.id).map((t) => t.id)))]);
   const deck = await termsInDeck(lang.id, content.legacy);
   const cov = coverageOf(ids, deck);
   const need = Math.ceil(cov.total * goal.vocab);
