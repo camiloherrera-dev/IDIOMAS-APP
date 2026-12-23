@@ -4,16 +4,16 @@
  *
  *   npm run build && npm run serve:full          → http://localhost:4174
  *
- * Variables opcionales: PORT, PGLITE_DIR (carpeta para que los datos persistan),
+ * Variables opcionales: PORT, DIST (carpeta compilada, por defecto dist), PGLITE_DIR (carpeta para que los datos persistan),
  * DATABASE_URL (para usar una base real en vez de PGlite), MAIL_OUTBOX (archivo donde se guardan los correos
  * en vez de enviarlos; por defecto uno en la carpeta temporal).
  */
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
-import { extname, join, normalize, resolve } from 'node:path';
+import { extname, join, normalize, resolve, sep } from 'node:path';
 
 const PORT = Number(process.env.PORT ?? 4174);
-const DIST = resolve(import.meta.dirname, '../dist');
+const DIST = resolve(import.meta.dirname, '..', process.env.DIST ?? 'dist');
 
 if (!process.env.DATABASE_URL) {
   const { PGlite } = await import('@electric-sql/pglite');
@@ -25,6 +25,8 @@ if (!process.env.DATABASE_URL) {
   process.env.DATABASE_URL = `postgresql://postgres:postgres@127.0.0.1:${port}/postgres?sslmode=disable`;
   process.env.PG_POOL_MAX = '1';
 }
+// códigos de prueba para las pruebas de extremo a extremo (solo con la base local)
+const testCodes = (process.env.CODIGOS_PRUEBA ?? '').split(',').filter(Boolean);
 process.env.BETTER_AUTH_SECRET ??= 'solo-para-desarrollo-local-0123456789abcdef';
 process.env.BETTER_AUTH_URL ??= `http://localhost:${PORT}`;
 // los correos (recuperar contraseña) no se envían: quedan en este archivo, una línea JSON por correo
@@ -39,7 +41,17 @@ const routes: Record<string, Mod> = {
   '/api/config': await import('../api/config.ts'),
   '/api/legacy-import': await import('../api/legacy-import.ts'),
   '/api/sync': await import('../api/sync.ts'),
+  '/api/entitlement': await import('../api/entitlement.ts'),
+  '/api/content': await import('../api/content.ts'),
 };
+
+if (testCodes.length && /@127\.0\.0\.1:/.test(process.env.DATABASE_URL!)) {
+  const { getPool } = await import('../api/_lib/db.ts');
+  const { hashCode } = await import('../api/_lib/entitlements.ts');
+  await (await import('../api/_lib/schema.ts')).ensureSchema();
+  for (const c of testCodes)
+    await getPool().query('INSERT INTO unlock_codes (hash) VALUES ($1) ON CONFLICT DO NOTHING', [hashCode(c)]);
+}
 
 const MIME: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -81,7 +93,11 @@ async function sendResponse(res: ServerResponse, response: Response) {
 function serveStatic(res: ServerResponse, pathname: string) {
   const safe = normalize(decodeURIComponent(pathname)).replace(/^(\.\.[/\\])+/, '');
   let file = join(DIST, safe);
-  if (!file.startsWith(DIST) || !existsSync(file) || statSync(file).isDirectory()) file = join(DIST, 'index.html');
+  if (!file.startsWith(DIST + sep) || !existsSync(file) || statSync(file).isDirectory()) {
+    // como en Vercel: un archivo compilado que no existe es 404, no la app
+    if (pathname.startsWith('/assets/')) return void res.writeHead(404).end();
+    file = join(DIST, 'index.html');
+  }
   res.writeHead(200, { 'Content-Type': MIME[extname(file)] ?? 'application/octet-stream' });
   createReadStream(file).pipe(res);
 }

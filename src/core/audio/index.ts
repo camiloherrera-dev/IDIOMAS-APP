@@ -179,6 +179,8 @@ function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
 const CLIP_BASE_RATE = 0.9;
 const manifests = new Map<string, Record<string, string> | null>();
 const loading = new Map<string, Promise<void>>();
+/** audios de los niveles que llegaron con permiso (la lista de la app solo trae los del nivel abierto) */
+const extra = new Map<string, Record<string, string>>();
 let clipEl: HTMLAudioElement | null = null;
 /** termina (avisando con onEnd) lo que esté sonando con audio pregrabado */
 let cancelClips: (() => void) | null = null;
@@ -240,6 +242,11 @@ const audioBase = () => `${(import.meta.env?.BASE_URL as string | undefined) ?? 
  */
 const clipBase = () => (import.meta.env?.VITE_AUDIO_BASE as string | undefined)?.replace(/\/+$/, '') || audioBase();
 
+export function addAudio(lang: string, list: Record<string, string>) {
+  extra.set(lang, list);
+  if (manifests.has(lang)) manifests.set(lang, { ...manifests.get(lang), ...list });
+}
+
 /** baja (una vez) la lista de audios pregrabados del idioma; sin ella se usa la voz del navegador */
 export function preloadAudio(locale: string): Promise<void> {
   const lang = langOf(locale);
@@ -250,7 +257,9 @@ export function preloadAudio(locale: string): Promise<void> {
       .then((r) => (r.ok ? (r.json() as Promise<Record<string, string>>) : null))
       .catch(() => null)
       .then((m) => {
-        manifests.set(lang, m && typeof m === 'object' ? m : null);
+        const own = m && typeof m === 'object' ? m : null;
+        const more = extra.get(lang);
+        manifests.set(lang, more ? { ...own, ...more } : own);
       });
     loading.set(lang, p);
   }

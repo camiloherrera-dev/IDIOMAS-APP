@@ -4,6 +4,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { emptySnapshot, type SyncRow } from '../../src/db/sync/merge';
 import { pgliteDb } from './pglite';
 import {
+  DEFAULT_QUOTA,
   hashSyncCode,
   importLegacyCode,
   pullRows,
@@ -19,7 +20,7 @@ let db: Db;
 
 beforeEach(async () => {
   pg = new PGlite();
-  await pg.exec(`CREATE TABLE "user" (id text PRIMARY KEY)`);
+  await pg.exec(`CREATE TABLE "user" (id text PRIMARY KEY, "createdAt" timestamptz NOT NULL DEFAULT now() - interval '30 days')`);
   for (const sql of ROWS_DDL) await pg.exec(sql);
   await pg.exec(`INSERT INTO "user" (id) VALUES ('ana'), ('beto')`);
   db = pgliteDb(pg);
@@ -140,7 +141,7 @@ describe('almacén de filas', () => {
     expect(pulled.rows.map((r) => `${r.tbl}:${r.id}`).sort()).toEqual(['cards:zh:a', 'customTerms:viejo', 'reviewLogs:zh:a|5']);
   });
   it('respeta el cupo por usuario y deshace el lote que lo pasa', async () => {
-    const quota = { rows: 2, bytes: 1_000_000 };
+    const quota = { ...DEFAULT_QUOTA, rows: 2, bytes: 1_000_000 };
     await pushRows(db, 'ana', 'movil', [card('zh:a'), card('zh:b')], quota);
     await expect(pushRows(db, 'ana', 'movil', [card('zh:c')], quota)).rejects.toBeInstanceOf(QuotaExceededError);
     const { rows } = await pg.query<{ n: number }>(`SELECT count(*)::int AS n FROM lingo_rows WHERE user_id = 'ana'`);
@@ -148,14 +149,51 @@ describe('almacén de filas', () => {
     // actualizar filas que ya existen sigue funcionando, y el cupo de otro usuario es aparte
     await pushRows(db, 'ana', 'movil', [card('zh:a', { reps: 4, last_review: 90 })], quota);
     await pushRows(db, 'beto', 'pc', [card('zh:c')], quota);
-    await expect(pushRows(db, 'ana', 'movil', [card('zh:d')], { rows: 100, bytes: 10 })).rejects.toBeInstanceOf(
+    await expect(pushRows(db, 'ana', 'movil', [card('zh:d')], { ...DEFAULT_QUOTA, rows: 100, bytes: 10 })).rejects.toBeInstanceOf(
       QuotaExceededError,
     );
   });
 
+  it('el cupo cuenta también las claves y los borrados, y es menor en las cuentas nuevas', async () => {
+    // borrados: sin datos, pero cada uno ocupa su clave
+    const gone = (from: number) =>
+      Array.from({ length: 300 }, (_, i) => ({
+        tbl: 'cards' as const,
+        id: `${'x'.repeat(280)}${from + i}`,
+        data: null,
+        deleted: true,
+      }));
+    const quota = { ...DEFAULT_QUOTA, bytes: 300_000, newBytes: 100_000 };
+    await pushRows(db, 'ana', 'movil', gone(1000), quota);
+    await expect(pushRows(db, 'ana', 'movil', gone(2000), quota)).rejects.toBeInstanceOf(QuotaExceededError);
+    await pg.exec(`INSERT INTO "user" (id, "createdAt") VALUES ('nueva', now())`);
+    await expect(pushRows(db, 'nueva', 'movil', gone(1000), quota)).rejects.toBeInstanceOf(QuotaExceededError);
+  });
+
+  it('con la base casi llena no guarda filas nuevas, pero se puede leer', async () => {
+    await pushRows(db, 'ana', 'movil', [card('zh:a')]);
+    await expect(pushRows(db, 'ana', 'movil', [card('zh:b')], { ...DEFAULT_QUOTA, dbBytes: 1 })).rejects.toThrow(/llena/);
+    expect((await pullRows(db, 'ana', 'pc', 0)).rows).toHaveLength(1);
+  });
+
+  it('el plan que mande un dispositivo no se guarda ni se devuelve', async () => {
+    const me = { id: 'me', plan: 'full', langs: ['zh'], createdAt: 1 };
+    await pushRows(db, 'ana', 'movil', [{ tbl: 'profile', id: 'me', data: me }]);
+    // uno guardado antes de este cambio tampoco sale
+    await pg.query(
+      `INSERT INTO lingo_rows (user_id, tbl, row_id, data, seq) VALUES ('beto', 'profile', 'me', $1, nextval('lingo_sync_seq'))`,
+      [JSON.stringify(me)],
+    );
+    for (const u of ['ana', 'beto']) {
+      const [row] = (await pullRows(db, u, 'pc', 0)).rows;
+      expect(row.data).toMatchObject({ id: 'me', langs: ['zh'] });
+      expect(row.data).not.toHaveProperty('plan');
+    }
+  });
+
   it('lee el cupo de las variables de entorno con valores por defecto', () => {
-    expect(quotaFromEnv({})).toEqual({ rows: 200_000, bytes: 40 * 1024 * 1024 });
+    expect(quotaFromEnv({})).toEqual(DEFAULT_QUOTA);
     expect(quotaFromEnv({ ROWS_MAX_PER_USER: '10', ROWS_MAX_BYTES_PER_USER: 'x' }).rows).toBe(10);
-    expect(quotaFromEnv({ ROWS_MAX_BYTES_PER_USER: '-1' }).bytes).toBe(40 * 1024 * 1024);
+    expect(quotaFromEnv({ ROWS_MAX_BYTES_PER_USER: '-1' }).bytes).toBe(DEFAULT_QUOTA.bytes);
   });
 });

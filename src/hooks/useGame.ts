@@ -28,7 +28,7 @@ export function useGame(
       db.achievements.toArray(),
     ]);
     const today = rows.find((r) => r.key === `${dayKey(now)}:${langId}`);
-    const kinds = effectiveCardKinds(profile.cardKinds, isTrial(profile));
+    const kinds = effectiveCardKinds(profile.cardKinds, isTrial());
     const missions = dailyMissions(
       {
         langId,

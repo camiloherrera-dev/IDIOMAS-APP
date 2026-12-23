@@ -1,3 +1,4 @@
+import type { CoursePart } from './access/parts';
 import type { ComponentType, LazyExoticComponent } from 'react';
 import type { ZodType } from 'zod';
 import type { ExerciseData, Term, Unit } from './schema';
@@ -27,6 +28,8 @@ export interface LanguageContent {
   legacyLessons?: Record<string, string>;
   /** banco de las pruebas de nivel por nivel (core/exams); sin banco se usa la prueba generada */
   exams?: Record<string, ExamBank>;
+  /** niveles del curso que no están cargados (piden la versión completa, o no se pudieron bajar) → cuántas lecciones tienen */
+  missing?: Record<string, number>;
 }
 
 export interface CheckResult {
@@ -146,7 +149,8 @@ export interface LanguagePack {
   };
   levels: { id: string; name: string }[];
   answerCheck: AnswerCheckOptions;
-  loadContent: () => Promise<LanguageContent>;
+  /** `parts`: los niveles que no van en la compilación y llegaron con permiso (core/access) */
+  loadContent: (parts?: CoursePart[]) => Promise<LanguageContent>;
   exercises?: ExercisePlugin<any>[];
   tools?: LanguageTool[];
   normalizeAnswer?: (s: string) => string;

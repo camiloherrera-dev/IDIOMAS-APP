@@ -14,10 +14,36 @@ export class HttpError extends Error {
   }
 }
 
-/** lee un cuerpo JSON con límite de tamaño */
+/** lee el cuerpo contando bytes: al pasar el límite deja de leer, sin guardar el resto en memoria */
+export async function readBytes(request: Request, maxBytes: number): Promise<Uint8Array<ArrayBuffer>> {
+  const tooBig = () => new HttpError(413, 'Datos demasiado grandes.');
+  if (Number(request.headers.get('content-length') ?? 0) > maxBytes) throw tooBig();
+  if (!request.body) return new Uint8Array();
+  const reader = request.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    total += value.byteLength;
+    if (total > maxBytes) {
+      await reader.cancel().catch(() => {});
+      throw tooBig();
+    }
+    chunks.push(value);
+  }
+  const out = new Uint8Array(total);
+  let at = 0;
+  for (const c of chunks) {
+    out.set(c, at);
+    at += c.byteLength;
+  }
+  return out;
+}
+
+/** lee un cuerpo JSON con límite de tamaño (en bytes) */
 export async function readJson(request: Request, maxBytes: number): Promise<Record<string, unknown>> {
-  const text = await request.text();
-  if (text.length > maxBytes) throw new HttpError(413, 'Datos demasiado grandes.');
+  const text = new TextDecoder().decode(await readBytes(request, maxBytes));
   try {
     const body = JSON.parse(text);
     if (body && typeof body === 'object' && !Array.isArray(body)) return body;

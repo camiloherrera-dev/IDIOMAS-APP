@@ -1,13 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import {
-  checkUnlockCode,
-  effectiveCardKinds,
-  hashUnlockCode,
-  initDemoFlag,
-  isTrial,
-  levelLocked,
-  normalizeUnlockCode,
-} from './index';
+import { effectiveCardKinds, initDemoFlag, isTrial, levelLocked } from './index';
 
 const lang = {
   levels: [
@@ -15,32 +7,27 @@ const lang = {
     { id: 'A2', name: 'A2' },
   ],
 };
-const since = Date.parse('2026-12-18T00:00:00Z');
 
 describe('versión de prueba', () => {
-  it('apagada por defecto; con la variable global aplica a los perfiles nuevos', () => {
-    const nuevo = { createdAt: since + 1000 };
-    const viejo = { createdAt: since - 1000 };
-    expect(isTrial(nuevo, { demo: false, edition: false, global: false, since })).toBe(false);
-    expect(isTrial(nuevo, { demo: false, edition: false, global: true, since })).toBe(true);
-    expect(isTrial(viejo, { demo: false, edition: false, global: true, since })).toBe(false);
-    expect(isTrial({ ...nuevo, plan: 'full' as const }, { demo: false, edition: false, global: true, since })).toBe(false);
+  it('en la app con niveles cerrados decide el permiso del servidor', () => {
+    expect(isTrial({ demo: false, edition: false, locked: false })).toBe(false);
+    expect(isTrial({ demo: false, edition: false, locked: true, full: false })).toBe(true);
+    expect(isTrial({ demo: false, edition: false, locked: true, full: true })).toBe(false);
   });
 
-  it('la compilación del enlace de demo pone a todos en prueba, salvo con un código', () => {
-    const viejo = { createdAt: 0 };
-    expect(isTrial(viejo, { demo: false, edition: true, global: false })).toBe(true);
-    expect(isTrial({ ...viejo, plan: 'full' as const }, { demo: false, edition: true })).toBe(false);
-    expect(isTrial(viejo, { demo: false, edition: false, global: false })).toBe(false);
+  it('en el enlace de demo todos están en prueba', () => {
+    expect(isTrial({ demo: false, edition: true, full: true })).toBe(true);
   });
 
-  it('el enlace de demo la activa en el dispositivo, y ?demo=0 la quita', () => {
+  it('?demo=1 esconde la versión completa en el dispositivo; ?demo=0 no la abre donde está cerrada', () => {
     initDemoFlag('?demo=1');
-    expect(isTrial({ createdAt: 0, plan: 'full' })).toBe(true);
+    expect(isTrial({ full: true })).toBe(true);
     initDemoFlag('?otra=1');
-    expect(isTrial({ createdAt: 0 })).toBe(true);
+    expect(isTrial({ full: true })).toBe(true);
     initDemoFlag('?demo=0');
-    expect(isTrial({ createdAt: 0 })).toBe(false);
+    expect(isTrial({ locked: false })).toBe(false);
+    expect(isTrial({ locked: true, full: false })).toBe(true);
+    expect(isTrial({ edition: true })).toBe(true);
   });
 
   it('solo abre el primer nivel y deja el repaso en tarjetas de reconocer', () => {
@@ -49,17 +36,5 @@ describe('versión de prueba', () => {
     expect(levelLocked(lang, 'A2', false)).toBe(false);
     expect(effectiveCardKinds(['listen', 'produce'], true)).toEqual([]);
     expect(effectiveCardKinds(['listen'], false)).toEqual(['listen']);
-  });
-
-  it('valida códigos por su hash, sin importar guiones ni minúsculas', async () => {
-    const code = 'ABCD-EFGH-JKLM-NPQR';
-    const hashes = [await hashUnlockCode(code)];
-    expect(normalizeUnlockCode(' abcd-efgh jklm-npqr ')).toBe('ABCDEFGHJKLMNPQR');
-    expect(await checkUnlockCode('abcd efgh jklm npqr', hashes)).toBe(true);
-    expect(await checkUnlockCode('ABCD-EFGH-JKLM-NPQX', hashes)).toBe(false);
-    expect(await checkUnlockCode('abc', hashes)).toBe(false);
-    initDemoFlag('?demo=1');
-    await checkUnlockCode(code, hashes);
-    expect(isTrial({ createdAt: 0 })).toBe(false); // el código saca al dispositivo del modo demo
   });
 });

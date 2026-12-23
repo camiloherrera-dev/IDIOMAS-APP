@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { db, type LingoDB } from './index';
+import { cleanRow, ROW_LIMITS, rowKey } from './sync/merge';
 
 const TABLES = [
   'profile',
@@ -55,11 +56,35 @@ export async function downloadBackup(): Promise<void> {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+/** tamaño máximo de un respaldo: años de estudio ocupan unos pocos MB */
+export const MAX_BACKUP_BYTES = 100 * 1024 * 1024;
+
+/**
+ * Un respaldo es un archivo que pudo cambiar cualquiera: solo pasan las filas con una clave válida y un tamaño
+ * normal (las mismas que aceptaría el servidor), y el perfil con los campos que la app necesita para abrir.
+ */
+function safeRows(name: (typeof TABLES)[number], rows: Record<string, unknown>[]): Record<string, unknown>[] {
+  const out: Record<string, unknown>[] = [];
+  for (const raw of rows) {
+    const row = cleanRow(name, raw);
+    const keyFields = name === 'reviewLogs' ? [row.cardId, row.reviewedAt] : [rowKey(name, row)];
+    if (keyFields.some((k) => k === undefined || k === null || k === '' || k === 'undefined')) continue;
+    if (JSON.stringify(row).length > ROW_LIMITS.rowBytes) continue;
+    if (name === 'profile') {
+      if (typeof row.activeLang !== 'string' || !Array.isArray(row.langs)) continue;
+      out.push({ ...row, id: 'me', langs: row.langs.filter((l) => typeof l === 'string') });
+      break;
+    }
+    out.push(row);
+  }
+  return out;
+}
+
 /** reemplaza todos los datos locales por los del respaldo */
 export async function importData(raw: unknown, database: LingoDB = db): Promise<{ cards: number }> {
   const parsed = backupSchema.safeParse(raw);
   if (!parsed.success) throw new Error('El archivo no es un respaldo válido de Seki.');
-  const { tables } = parsed.data;
+  const tables = Object.fromEntries(TABLES.map((t) => [t, safeRows(t, parsed.data.tables[t])])) as Backup['tables'];
   await database.transaction(
     'rw',
     TABLES.map((t) => database.table(t)),

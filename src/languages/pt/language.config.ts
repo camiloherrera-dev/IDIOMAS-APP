@@ -26,15 +26,18 @@ const pt: LanguagePack = {
     { id: 'B2', name: 'B2 · Intermedio alto' },
   ],
   answerCheck: { diacritics: 'lenient', typoTolerance: true },
-  loadContent: () =>
-    buildContent({
-      units: import.meta.glob('./content/units/*.json', { import: 'default' }),
-      vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
-      grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
-      legacy: () => import('./content/legacy.json').then((m) => m.default),
-      glossary: () => import('./content/glossary.json').then((m) => m.default),
-      legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
-    }),
+  loadContent: (parts) =>
+    buildContent(
+      {
+        units: import.meta.glob('./content/units/*.json', { import: 'default' }),
+        vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
+        grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+        legacy: () => import('./content/legacy.json').then((m) => m.default),
+        glossary: () => import('./content/glossary.json').then((m) => m.default),
+        legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
+      },
+      parts,
+    ),
   exercises: [ptConjugatePlugin],
   tools: [
     {

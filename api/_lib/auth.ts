@@ -11,7 +11,9 @@
  *   SMTP_USER, SMTP_PASS  opcional: correo para recuperar la contraseña (ver mail.ts)
  */
 import { betterAuth, type BetterAuthOptions } from 'better-auth';
-import { getPool } from './db.js';
+import { asDb, getPool } from './db.js';
+import { waitUntil } from './background.js';
+import { hit, RULES } from './limits.js';
 import { mailEnabled, sendPasswordReset } from './mail.js';
 
 const env = (name: string) => process.env[name]?.trim() || undefined;
@@ -24,6 +26,33 @@ function vercelHosts(): string[] {
   return [env('VERCEL_PROJECT_PRODUCTION_URL'), env('VERCEL_BRANCH_URL'), env('VERCEL_URL')].filter((h): h is string =>
     Boolean(h),
   );
+}
+
+/** el nombre y la foto son texto libre: se acotan para que no sirvan para guardar otra cosa */
+export function cleanUser<T extends { name?: unknown; image?: unknown }>(user: T): T {
+  const out = { ...user };
+  if (typeof out.name === 'string')
+    out.name = out.name
+      .replace(/[\p{Cc}\p{Cf}]+/gu, ' ')
+      .trim()
+      .slice(0, 80);
+  if (typeof out.image === 'string' && (out.image.length > 500 || !out.image.startsWith('https://'))) out.image = null;
+  return out;
+}
+
+/** envía el enlace si ese correo no ha recibido ya varios. Quien lo pide recibe siempre la misma respuesta. */
+async function mailReset(email: string, url: string): Promise<void> {
+  const db = asDb(getPool());
+  if (!(await hit(db, `mail:${email.toLowerCase()}`, RULES.mailTo))) return;
+  if (!(await hit(db, 'mail:total', RULES.mailTotal))) return console.error('tope diario de correos alcanzado');
+  await sendPasswordReset(email, url);
+}
+
+/** al cambiar la contraseña con un enlace, los demás enlaces pendientes dejan de valer y el correo queda comprobado */
+async function afterReset(userId: string): Promise<void> {
+  const pool = getPool();
+  await pool.query(`DELETE FROM "verification" WHERE value = $1 AND identifier LIKE 'reset-password:%'`, [userId]);
+  await pool.query(`UPDATE "user" SET "emailVerified" = true WHERE id = $1`, [userId]);
 }
 
 export function authOptions(): BetterAuthOptions {
@@ -59,15 +88,25 @@ export function authOptions(): BetterAuthOptions {
       // recuperar la contraseña: enlace por correo que vale una hora y cierra las demás sesiones al usarse
       sendResetPassword: mailEnabled()
         ? async ({ user, url }) => {
-            await sendPasswordReset(user.email, user.name, url);
+            await mailReset(user.email, url);
           }
         : undefined,
       resetPasswordTokenExpiresIn: 60 * 60,
       revokeSessionsOnPasswordReset: true,
+      onPasswordReset: ({ user }) => afterReset(user.id),
     },
     socialProviders: googleEnabled()
       ? { google: { clientId: env('GOOGLE_CLIENT_ID')!, clientSecret: env('GOOGLE_CLIENT_SECRET')!, prompt: 'select_account' } }
       : {},
+    // corren dentro de la transacción del registro: aquí no se puede pedir otra conexión a la base
+    databaseHooks: {
+      user: {
+        create: {
+          before: async (user) => ({ data: cleanUser(user) }),
+        },
+        update: { before: async (user) => ({ data: cleanUser(user) }) },
+      },
+    },
     session: { expiresIn: 60 * 24 * 60 * 60, updateAge: 24 * 60 * 60 },
     user: { deleteUser: { enabled: true } },
     // Google solo se une a una cuenta existente si su correo ya está verificado: evita que alguien
@@ -89,7 +128,11 @@ export function authOptions(): BetterAuthOptions {
         '/reset-password': { window: 60, max: 10 },
       },
     },
-    advanced: { ipAddress: { ipAddressHeaders: ['x-real-ip', 'x-forwarded-for'] } },
+    advanced: {
+      ipAddress: { ipAddressHeaders: ['x-real-ip', 'x-forwarded-for'] },
+      // el correo se envía después de responder: lo que tarda no dice si la cuenta existe
+      backgroundTasks: { handler: waitUntil },
+    },
     telemetry: { enabled: false },
   };
 }

@@ -41,11 +41,13 @@ function getTransport() {
 const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
-/** correo con el enlace para elegir una contraseña nueva (vale una hora y se usa una vez) */
-export async function sendPasswordReset(to: string, name: string | undefined, url: string): Promise<void> {
-  const hello = name?.trim() ? `Hola, ${name.trim()}:` : 'Hola:';
+/**
+ * correo con el enlace para elegir una contraseña nueva (vale una hora y se usa una vez).
+ * Solo lleva texto fijo y el enlace: nada que haya escrito quien creó la cuenta.
+ */
+export async function sendPasswordReset(to: string, url: string): Promise<void> {
   const text = [
-    hello,
+    'Hola:',
     '',
     'Alguien pidió cambiar la contraseña de tu cuenta de Seki. Para elegir una nueva, abre este enlace:',
     url,
@@ -53,7 +55,7 @@ export async function sendPasswordReset(to: string, name: string | undefined, ur
     'El enlace vale una hora y solo se puede usar una vez. Si no fuiste tú, ignora este correo: tu contraseña sigue igual.',
   ].join('\n');
   const html = `<div style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:16px;line-height:1.5;color:#1c1c22;max-width:480px">
-<p>${escapeHtml(hello)}</p>
+<p>Hola:</p>
 <p>Alguien pidió cambiar la contraseña de tu cuenta de Seki. Para elegir una nueva, toca el botón:</p>
 <p><a href="${escapeHtml(url)}" style="display:inline-block;background:#c8382a;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px">Elegir contraseña nueva</a></p>
 <p style="color:#5c5c66;font-size:14px">El enlace vale una hora y solo se puede usar una vez. Si no fuiste tú, ignora este correo: tu contraseña sigue igual.</p>
@@ -67,7 +69,7 @@ export async function sendPasswordReset(to: string, name: string | undefined, ur
   };
   const file = outbox();
   if (file && !(env('SMTP_USER') && env('SMTP_PASS'))) {
-    await appendFile(file, `${JSON.stringify({ to, subject: mail.subject, url, at: Date.now() })}\n`);
+    await appendFile(file, `${JSON.stringify({ to, subject: mail.subject, text, url, at: Date.now() })}\n`);
     return;
   }
   await getTransport().sendMail(mail);

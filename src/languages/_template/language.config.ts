@@ -28,12 +28,15 @@ const pack: LanguagePack = {
     { id: 'A2', name: 'A2 · Básico' },
   ],
   answerCheck: { diacritics: 'lenient', typoTolerance: true },
-  loadContent: () =>
-    buildContent({
-      units: import.meta.glob('./content/units/*.json', { import: 'default' }),
-      vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
-      grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
-    }),
+  loadContent: (parts) =>
+    buildContent(
+      {
+        units: import.meta.glob('./content/units/*.json', { import: 'default' }),
+        vocab: import.meta.glob('./content/vocab/*.json', { import: 'default' }),
+        grammar: import.meta.glob<string>('./content/grammar/*.md', { query: '?raw', import: 'default' }),
+      },
+      parts,
+    ),
   // exercises: [miPluginDeEjercicio],
   // tools: [{ id, title, description, Component: lazy(() => import('./tools/MiHerramienta')) }],
 };

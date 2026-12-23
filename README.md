@@ -51,6 +51,7 @@ npm run preview           # sirve dist/ en local
 npm test                  # tests unitarios (Vitest)
 npm run test:e2e          # flujo completo en iPhone/WebKit y Chromium (requiere build)
 npm run test:e2e:cuentas  # cuentas y sincronización entre dos dispositivos (requiere build)
+npm run test:e2e:permisos # niveles con permiso y demo (compila las dos)
 npm run serve:full        # app + API + base en memoria, para probar cuentas en local
 npm run validate-content  # valida todos los paquetes de idioma (también corre en CI)
 npm run new-language fr "Francés" fr-FR Français   # crea un idioma desde la plantilla

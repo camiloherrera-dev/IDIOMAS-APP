@@ -11,6 +11,7 @@ import { ROW_LIMITS, rowProblem, type SyncRow } from '../src/db/sync/merge.js';
 import { accountsEnabled, sessionUser } from './_lib/auth.js';
 import { asDb, getPool } from './_lib/db.js';
 import { fail, HttpError, json, readJson, sameOrigin } from './_lib/http.js';
+import { enforce, RULES } from './_lib/limits.js';
 import { pullRows, pushRows, QuotaExceededError } from './_lib/rowstore.js';
 import { ensureSchema } from './_lib/schema.js';
 
@@ -24,6 +25,7 @@ async function userOf(request: Request) {
   await ensureSchema();
   const user = await sessionUser(request);
   if (!user) throw new HttpError(401, 'Inicia sesión para sincronizar.');
+  await enforce(asDb(getPool()), `rows:${user.id}`, RULES.rows);
   return user;
 }
 

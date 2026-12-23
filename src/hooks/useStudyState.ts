@@ -3,9 +3,12 @@ import { dayKey, getStreak } from '@/core/gamification';
 import { lessonPace, lessonsToday } from '@/core/lessons/pace';
 import { buildReviewQueue, newSeenToday, DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { db, type Profile } from '@/db';
+import { useContentStore } from '@/stores/content';
 
 /** estado reactivo de estudio para un idioma: progreso, repasos, racha y XP de hoy */
 export function useStudyState(langId: string | undefined, profile: Profile | undefined) {
+  // al cargar el curso se sabe qué tarjetas tienen su palabra
+  const course = useContentStore((s) => (langId ? s.byLang[langId] : undefined));
   return useLiveQuery(async () => {
     if (!langId || !profile) return undefined;
     const now = new Date();
@@ -64,5 +67,5 @@ export function useStudyState(langId: string | undefined, profile: Profile | und
       /** XP de siempre, todos los idiomas (para el nivel) */
       totalXp: allStats.reduce((s, r) => s + r.xp, 0),
     };
-  }, [langId, profile?.reviewCap, profile?.newPerDay, profile?.extraPerDay, profile?.nextDayNew]);
+  }, [langId, profile?.reviewCap, profile?.newPerDay, profile?.extraPerDay, profile?.nextDayNew, course]);
 }

@@ -8,6 +8,7 @@ import { BrowserRouter } from 'react-router';
 import { registerSW } from 'virtual:pwa-register';
 import { z } from 'zod';
 import { App } from './app/App';
+import { restoreAccess } from './core/access';
 import { initDemoFlag } from './core/plan';
 import { unlockSpeechOnFirstGesture } from './core/audio';
 import { startAutoSync } from './db/sync';
@@ -16,6 +17,7 @@ import { startAutoSync } from './db/sync';
 z.config({ jitless: true });
 
 initDemoFlag();
+void restoreAccess();
 registerSW({ immediate: true });
 
 // tras un despliegue nuevo, una pestaña abierta puede pedir trozos que ya no existen: se recarga una vez.

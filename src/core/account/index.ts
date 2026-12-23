@@ -6,6 +6,7 @@
  * dispositivo que ya tiene progreso de alguien más, no se mezclan.
  */
 import { createAuthClient } from 'better-auth/client';
+import { clearAccess, refreshAccess } from '@/core/access';
 import { db, type LingoDB } from '@/db';
 import { onLocalChange } from '@/db/stamps';
 import { disableSync, useSyncStore } from '@/db/sync';
@@ -58,6 +59,7 @@ async function claimDevice(user: AccountUser, database: LingoDB): Promise<'ok' |
 
 async function enter(user: AccountUser, database: LingoDB = db) {
   await setMeta(database, 'account', user);
+  await refreshAccess(user.id, database);
   const claim = await claimDevice(user, database);
   if (claim === 'conflict') {
     useAccount.setState({ status: 'conflict', user, offline: false });
@@ -98,7 +100,10 @@ export async function initAccount(database: LingoDB = db): Promise<void> {
   try {
     const { data } = await auth().getSession();
     if (data?.user) await enter({ id: data.user.id, name: data.user.name, email: data.user.email }, database);
-    else useAccount.setState({ status: 'signedOut', user: null });
+    else {
+      await clearAccess(database);
+      useAccount.setState({ status: 'signedOut', user: null });
+    }
   } catch {
     if (cached) useAccount.setState({ status: 'signedIn', user: cached, offline: true });
     else useAccount.setState({ status: 'signedOut', user: null });
@@ -160,6 +165,7 @@ export async function signOut(wipe: boolean, database: LingoDB = db): Promise<Re
   await auth()
     .signOut()
     .catch(() => null);
+  await clearAccess(database);
   await database.meta.delete('account');
   if (wipe) {
     await wipeLocal(database);
@@ -184,6 +190,7 @@ export async function replaceDeviceData(database: LingoDB = db): Promise<void> {
 export async function deleteAccount(password: string | undefined, database: LingoDB = db): Promise<Result> {
   const { error } = await auth().deleteUser(password ? { password } : {});
   if (error) return { ok: false, error: explain(error) };
+  await clearAccess(database);
   await database.meta.bulkDelete(['account', 'owner']);
   await resetSyncCursors(database);
   useAccount.setState({ status: 'signedOut', user: null });

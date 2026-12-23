@@ -1,4 +1,5 @@
-import { effectiveCardKinds, isTrial } from '@/core/plan';
+import { effectiveCardKinds } from '@/core/plan';
+import { useTrial } from '@/hooks/useTrial';
 import { TrialCard } from '@/features/trial/TrialCard';
 import { ArrowLeft, DownloadSimple, ShieldCheck, Trash, UploadSimple, Warning } from '@phosphor-icons/react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -14,7 +15,7 @@ import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { Switch } from '@/components/ui/Switch';
 import { hasVoiceFor, speak, ttsSupported } from '@/core/audio';
 import { requestPersistence, updateProfile, type CardKind, type ThemePref } from '@/db';
-import { downloadBackup, importData, wipeData } from '@/db/backup';
+import { downloadBackup, importData, MAX_BACKUP_BYTES, wipeData } from '@/db/backup';
 import { disableSync, useSyncStore } from '@/db/sync';
 import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
@@ -55,6 +56,7 @@ export function SettingsPage() {
   const [confirmWipe, setConfirmWipe] = useState(false);
   const [name, setName] = useState<string | null>(null);
   const accountStatus = useAccount((s) => s.status);
+  const trial = useTrial() ?? false;
   const legacyCode = useSyncStore((s) => s.code);
 
   useEffect(() => {
@@ -66,7 +68,6 @@ export function SettingsPage() {
 
   if (!profile) return <ScreenSkeleton />;
   const lang = getLanguage(profile.activeLang) ?? languages[0];
-  const trial = isTrial(profile);
   const kinds: CardKind[] = effectiveCardKinds(profile.cardKinds, trial);
   const goal = profile.goals?.[lang.id];
 
@@ -432,6 +433,7 @@ export function SettingsPage() {
               e.target.value = '';
               if (!file) return;
               try {
+                if (file.size > MAX_BACKUP_BYTES) throw new Error('El archivo es demasiado grande para ser un respaldo de Seki.');
                 const { cards } = await importData(JSON.parse(await file.text()));
                 toast.success(`Progreso importado: ${cards} tarjetas`);
               } catch (err) {

@@ -64,13 +64,12 @@ test('versión de prueba: solo el primer nivel, tope diario y funciones bloquead
   await page.goto('/prueba/A1');
   await expect(page.getByTestId('trial-lock')).toHaveCount(0);
 
-  // código malo: no desbloquea
+  // el código se usa con una cuenta: sin sesión, la hoja lleva a crearla
   await page.goto('/ajustes');
   await page.getByTestId('trial-card').click();
-  await page.getByLabel('Código').fill('AAAA-BBBB-CCCC-DDDD');
+  await expect(page.getByLabel('Código')).toHaveCount(0);
   await shot(page, 'prueba-05-codigo');
-  await page.getByRole('button', { name: 'Desbloquear' }).click();
-  await expect(page.getByRole('alert')).toContainText('no es válido');
+  await expect(page.getByRole('button', { name: 'Ir a mi cuenta' })).toBeVisible();
   await page.keyboard.press('Escape');
 
   // tope diario: con 3 lecciones hechas hoy, una lección nueva queda para mañana

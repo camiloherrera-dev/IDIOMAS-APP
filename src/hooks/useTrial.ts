@@ -1,8 +1,8 @@
+import { useAccess } from '@/core/access';
 import { isTrial } from '@/core/plan';
-import { useProfile } from './useProfile';
 
-/** ¿versión de prueba? undefined mientras carga el perfil */
+/** ¿versión de prueba? undefined mientras se lee el permiso guardado */
 export function useTrial(): boolean | undefined {
-  const profile = useProfile();
-  return profile ? isTrial(profile) : undefined;
+  const { ready, full } = useAccess();
+  return ready ? isTrial({ full }) : undefined;
 }

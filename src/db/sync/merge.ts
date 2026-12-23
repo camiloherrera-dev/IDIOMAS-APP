@@ -71,10 +71,7 @@ function pickProfile(a: Profile, b: Profile): Profile {
   // gana el perfil editado más recientemente; los idiomas se unen
   const [newer, older] = profileTime(b) > profileTime(a) ? [b, a] : [a, b];
   const langs = [...new Set([...newer.langs, ...older.langs])];
-  const out: Profile = { ...newer, langs, onboarded: newer.onboarded || older.onboarded };
-  // la versión completa desbloqueada en un dispositivo vale en todos
-  if (newer.plan === 'full' || older.plan === 'full') out.plan = 'full';
-  return out;
+  return { ...newer, langs, onboarded: newer.onboarded || older.onboarded };
 }
 
 /** momento de la última edición local de una fila (lo pone el motor de sincronización) */
@@ -252,10 +249,12 @@ export function rowKey(tbl: RowTable, row: Record<string, unknown>): string {
   }
 }
 
-/** quita lo que es solo local: el id autoincremental del historial y la marca de cambios pendientes */
+/** quita lo que es solo local: el id autoincremental del historial, la marca de cambios pendientes y el plan antiguo */
 export function cleanRow(tbl: RowTable, row: Record<string, unknown>): Record<string, unknown> {
   const { _ts: _drop, ...rest } = row;
   if (tbl === 'reviewLogs') delete rest.id;
+  // el permiso de versión completa lo da el servidor (api/entitlement.ts): nunca viaja con el perfil
+  if (tbl === 'profile') delete rest.plan;
   return rest;
 }
 

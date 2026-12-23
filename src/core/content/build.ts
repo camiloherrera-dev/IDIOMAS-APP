@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { examBankSchema } from '../exams';
 import { guideFrontmatterSchema, termSchema, unitSchema } from '../schema';
+import type { CoursePart } from '../access/parts';
 import type { Guide, LanguageContent } from '../types';
 import { idFromPath, parseFrontmatter } from './frontmatter';
 
@@ -25,8 +26,27 @@ const byPath = <T>(loader: Loader<T>) =>
       .map(async ([path, load]) => [path, await load()] as const),
   );
 
+const loaded = <T>(files: Record<string, unknown> | undefined): Loader<T> =>
+  Object.fromEntries(Object.entries(files ?? {}).map(([path, raw]) => [path, () => Promise.resolve(raw as T)]));
+
+/** suma a los archivos de la compilación los de los niveles que llegaron con permiso */
+function withParts(sources: ContentSources, parts: CoursePart[]): ContentSources {
+  const all = <T>(kind: 'units' | 'vocab' | 'grammar' | 'exams'): Loader<T> =>
+    Object.assign({}, ...parts.map((p) => loaded<T>(p[kind])));
+  const glossary = parts.find((p) => p.glossary)?.glossary;
+  return {
+    ...sources,
+    units: { ...sources.units, ...all('units') },
+    vocab: { ...sources.vocab, ...all('vocab') },
+    grammar: { ...sources.grammar, ...all<string>('grammar') },
+    exams: sources.exams && { ...sources.exams, ...all('exams') },
+    glossary: glossary ? () => Promise.resolve(glossary) : sources.glossary,
+  };
+}
+
 /** carga perezosa + validación del contenido de un paquete de idioma */
-export async function buildContent(sources: ContentSources): Promise<LanguageContent> {
+export async function buildContent(base: ContentSources, parts: CoursePart[] = []): Promise<LanguageContent> {
+  const sources = parts.length ? withParts(base, parts) : base;
   const [units, vocab, grammar, legacy, legacyLessons, glossary, exams] = await Promise.all([
     byPath(sources.units),
     byPath(sources.vocab),

@@ -24,7 +24,7 @@ let n = 0;
 
 beforeAll(async () => {
   pg = new PGlite();
-  await pg.exec(`CREATE TABLE "user" (id text PRIMARY KEY)`);
+  await pg.exec(`CREATE TABLE "user" (id text PRIMARY KEY, "createdAt" timestamptz NOT NULL DEFAULT now())`);
   for (const sql of ROWS_DDL) await pg.exec(sql);
 });
 
