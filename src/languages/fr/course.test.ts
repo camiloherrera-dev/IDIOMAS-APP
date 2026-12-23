@@ -115,7 +115,7 @@ describe('curso de francés', () => {
     // cada intento es distinto: otras frases y otros tipos de ejercicio
     const sig = sessions.map((items) => items.map((i) => (i.kind === 'exercise' ? JSON.stringify(i.data) : '')).join('|'));
     expect(new Set(sig).size).toBe(4);
-    // huecos, significado, ordenar y ordenar oyendo (dictado), con palabras de sobra al ordenar
+    // completar, elegir la traducción, escribir y ordenar, con palabras de sobra al ordenar
     const kinds = new Set(
       sessions.flat().map((i) => {
         if (i.kind !== 'exercise') return '';

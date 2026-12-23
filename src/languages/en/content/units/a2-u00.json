@@ -12,330 +12,575 @@
    "kind": "grammar",
    "sentences": [
     {
-     "text": "I [am] Ana.",
-     "tr": "Yo soy Ana.",
-     "skill": "ser-afirmativa"
+     "text": "My parents [are] teachers.",
+     "tr": "Mis papás son profesores.",
+     "skill": "ser-afirmativa",
+     "wrong": [
+      "is",
+      "am",
+      "be"
+     ],
+     "hint": "be"
     },
     {
-     "text": "You [are] my friend.",
-     "tr": "Tú eres mi amigo.",
-     "skill": "ser-afirmativa"
+     "text": "[I] [am] twenty years old.",
+     "tr": "Tengo veinte años.",
+     "skill": "ser-afirmativa",
+     "wrong": [
+      "I have",
+      "I has",
+      "I"
+     ]
     },
     {
-     "text": "He [is] a good man.",
-     "tr": "Él es un buen hombre.",
-     "skill": "ser-afirmativa"
+     "text": "[It] [is] very cold today.",
+     "tr": "Hoy hace mucho frío.",
+     "skill": "ser-afirmativa",
+     "wrong": [
+      "Is",
+      "It has",
+      "It makes"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "She [is] a nice woman.",
-     "tr": "Ella es una mujer agradable.",
-     "skill": "ser-afirmativa"
+     "text": "Ana and I [are] friends.",
+     "tr": "Ana y yo somos amigas.",
+     "skill": "ser-afirmativa",
+     "wrong": [
+      "am",
+      "is",
+      "be"
+     ],
+     "hint": "be",
+     "freeOrder": true
     },
     {
-     "text": "It [is] a good question.",
-     "tr": "Es una buena pregunta.",
-     "skill": "ser-afirmativa"
+     "text": "[She] [is] hungry.",
+     "tr": "Ella tiene hambre.",
+     "skill": "ser-afirmativa",
+     "wrong": [
+      "She has",
+      "Is",
+      "She have"
+     ]
     },
     {
-     "text": "I am [a] friend.",
-     "tr": "Soy un amigo.",
-     "skill": "a-an"
+     "text": "My sister is [an] engineer.",
+     "tr": "Mi hermana es ingeniera.",
+     "skill": "a-an",
+     "wrong": [
+      "a",
+      "the",
+      "one"
+     ]
     },
     {
-     "text": "It is [a] good question.",
-     "tr": "Es una buena pregunta.",
-     "skill": "a-an"
+     "text": "He is [a] doctor.",
+     "tr": "Él es médico.",
+     "skill": "a-an",
+     "wrong": [
+      "an",
+      "one",
+      "the"
+     ]
     },
     {
-     "text": "I have [an] answer.",
-     "tr": "Tengo una respuesta.",
-     "skill": "a-an"
+     "text": "It is [an] old house.",
+     "tr": "Es una casa vieja.",
+     "skill": "a-an",
+     "wrong": [
+      "a",
+      "one",
+      "some"
+     ]
     },
     {
-     "text": "She is [an] English woman.",
-     "tr": "Ella es una mujer inglesa.",
-     "skill": "a-an"
+     "text": "She works in [an] office.",
+     "tr": "Ella trabaja en una oficina.",
+     "skill": "a-an",
+     "wrong": [
+      "a",
+      "one",
+      "the"
+     ]
     },
     {
-     "text": "This is [an] excellent idea.",
-     "tr": "Esta es una idea excelente.",
-     "skill": "a-an"
+     "text": "We wait for [an] hour.",
+     "tr": "Esperamos una hora.",
+     "skill": "a-an",
+     "wrong": [
+      "a",
+      "the",
+      "some"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Ana [isn't] a nurse.",
-     "tr": "Ana no es enfermera.",
-     "skill": "ser-negativa-preguntas"
+     "text": "[Are] your friends at home?",
+     "tr": "¿Tus amigos están en la casa?",
+     "skill": "ser-negativa-preguntas",
+     "wrong": [
+      "Is",
+      "Do",
+      "Am"
+     ],
+     "hint": "be",
+     "freeOrder": true
     },
     {
-     "text": "[Is] Carlos a student?",
-     "tr": "¿Carlos es estudiante?",
-     "skill": "ser-negativa-preguntas"
+     "text": "I [am] [not] tired.",
+     "tr": "No estoy cansado.",
+     "skill": "ser-negativa-preguntas",
+     "wrong": [
+      "amn't",
+      "not am",
+      "don't be"
+     ]
     },
     {
-     "text": "[Are] you tired?",
-     "tr": "¿Estás cansado?",
-     "skill": "ser-negativa-preguntas"
+     "text": "They [aren't] from Spain.",
+     "tr": "Ellos no son de España.",
+     "skill": "ser-negativa-preguntas",
+     "wrong": [
+      "isn't",
+      "don't",
+      "not are"
+     ]
     },
     {
-     "text": "We [aren't] sad.",
-     "tr": "No estamos tristes.",
-     "skill": "ser-negativa-preguntas"
+     "text": "[Is] [she] your sister?",
+     "tr": "¿Ella es tu hermana?",
+     "skill": "ser-negativa-preguntas",
+     "wrong": [
+      "She is",
+      "Does she",
+      "Are she"
+     ]
     },
     {
-     "text": "I [am] not married.",
-     "tr": "No estoy casado.",
-     "skill": "ser-negativa-preguntas"
+     "text": "We [aren't] busy.",
+     "tr": "No estamos ocupados.",
+     "skill": "ser-negativa-preguntas",
+     "wrong": [
+      "isn't",
+      "don't",
+      "not are"
+     ]
     },
     {
-     "text": "This is [my] book.",
-     "tr": "Este es mi libro.",
-     "skill": "posesivos"
+     "text": "Carlos loves [his] daughter.",
+     "tr": "Carlos ama a su hija.",
+     "skill": "posesivos",
+     "wrong": [
+      "her",
+      "your",
+      "he"
+     ]
     },
     {
-     "text": "Is that [your] phone?",
-     "tr": "¿Ese es tu celular?",
-     "skill": "posesivos"
+     "text": "Ana is with [her] husband.",
+     "tr": "Ana está con su esposo.",
+     "skill": "posesivos",
+     "wrong": [
+      "his",
+      "she",
+      "your"
+     ]
     },
     {
-     "text": "[His] name is Carlos.",
-     "tr": "Su nombre (de él) es Carlos.",
-     "skill": "posesivos"
+     "text": "The dog is in [its] bed.",
+     "tr": "El perro está en su cama.",
+     "skill": "posesivos",
+     "wrong": [
+      "it's",
+      "his's",
+      "it"
+     ]
     },
     {
-     "text": "[Her] job is in an office.",
-     "tr": "Su trabajo (de ella) es en una oficina.",
-     "skill": "posesivos"
+     "text": "My cousins love [their] school.",
+     "tr": "Mis primos aman su colegio.",
+     "skill": "posesivos",
+     "wrong": [
+      "they",
+      "his",
+      "there"
+     ]
     },
     {
-     "text": "[Their] home is in Cali.",
-     "tr": "Su casa (de ellos) está en Cali.",
-     "skill": "posesivos"
+     "text": "We live with [our] parents.",
+     "tr": "Vivimos con nuestros papás.",
+     "skill": "posesivos",
+     "wrong": [
+      "us",
+      "we",
+      "ours"
+     ]
     },
     {
-     "text": "I [have] a brother.",
-     "tr": "Tengo un hermano.",
-     "skill": "have-has"
+     "text": "My brother [has] a new car.",
+     "tr": "Mi hermano tiene un carro nuevo.",
+     "skill": "have-has",
+     "wrong": [
+      "have",
+      "is",
+      "haves"
+     ],
+     "hint": "have"
     },
     {
-     "text": "She [has] long hair.",
-     "tr": "Ella tiene el pelo largo.",
-     "skill": "have-has"
+     "text": "They [have] two children.",
+     "tr": "Ellos tienen dos hijos.",
+     "skill": "have-has",
+     "wrong": [
+      "has",
+      "are",
+      "haves"
+     ],
+     "hint": "have"
     },
     {
-     "text": "We [have] a small dog.",
-     "tr": "Tenemos un perro pequeño.",
-     "skill": "have-has"
+     "text": "The house [has] a big garden.",
+     "tr": "La casa tiene un jardín grande.",
+     "skill": "have-has",
+     "wrong": [
+      "have",
+      "there is",
+      "is"
+     ],
+     "hint": "have"
     },
     {
-     "text": "He [has] dark eyes.",
-     "tr": "Él tiene ojos oscuros.",
-     "skill": "have-has"
+     "text": "[Do] [you] [have] a pen?",
+     "tr": "¿Tienes un lapicero?",
+     "skill": "have-has",
+     "wrong": [
+      "Do you has",
+      "Are you have",
+      "Does you have"
+     ]
     },
     {
-     "text": "They [have] a baby.",
-     "tr": "Tienen un bebé.",
-     "skill": "have-has"
+     "text": "Laura [doesn't] [have] a dog.",
+     "tr": "Laura no tiene perro.",
+     "skill": "have-has",
+     "wrong": [
+      "hasn't a",
+      "don't have",
+      "doesn't has"
+     ]
     },
     {
-     "text": "Carlos is a [tall] man.",
-     "tr": "Carlos es un hombre alto.",
-     "skill": "adjetivo-antes"
+     "text": "They live in a [big] [house].",
+     "tr": "Viven en una casa grande.",
+     "skill": "adjetivo-antes",
+     "wrong": [
+      "house big",
+      "bigs house",
+      "big houses"
+     ]
     },
     {
-     "text": "She has [long] hair.",
-     "tr": "Ella tiene el pelo largo.",
-     "skill": "adjetivo-antes"
+     "text": "I have two [black] [dogs].",
+     "tr": "Tengo dos perros negros.",
+     "skill": "adjetivo-antes",
+     "wrong": [
+      "dogs black",
+      "blacks dogs",
+      "black dog"
+     ]
     },
     {
-     "text": "Maria has a [beautiful] face.",
-     "tr": "María tiene una cara hermosa.",
-     "skill": "adjetivo-antes"
+     "text": "She is wearing a [red] [dress].",
+     "tr": "Ella lleva un vestido rojo.",
+     "skill": "adjetivo-antes",
+     "wrong": [
+      "dress red",
+      "red dresses",
+      "reds dress"
+     ]
     },
     {
-     "text": "I have a [funny] brother.",
-     "tr": "Tengo un hermano gracioso.",
-     "skill": "adjetivo-antes"
+     "text": "We need [new] [shoes].",
+     "tr": "Necesitamos zapatos nuevos.",
+     "skill": "adjetivo-antes",
+     "wrong": [
+      "shoes new",
+      "news shoes",
+      "new shoe"
+     ]
     },
     {
-     "text": "My aunt is a [kind] woman.",
-     "tr": "Mi tía es una mujer amable.",
-     "skill": "adjetivo-antes"
+     "text": "He is a [very] [good] [student].",
+     "tr": "Es un estudiante muy bueno.",
+     "skill": "adjetivo-antes",
+     "wrong": [
+      "student very good",
+      "very student good",
+      "good very student"
+     ]
     },
     {
-     "text": "[Ana's] brother is tall.",
-     "tr": "El hermano de Ana es alto.",
-     "skill": "posesivo-s"
+     "text": "[My] [mother's] car is blue.",
+     "tr": "El carro de mi mamá es azul.",
+     "skill": "posesivo-s",
+     "wrong": [
+      "The my mother",
+      "My mother",
+      "My mothers"
+     ]
     },
     {
-     "text": "This is [Carlos's] dog.",
-     "tr": "Este es el perro de Carlos.",
-     "skill": "posesivo-s"
+     "text": "This is [Laura's] [phone].",
+     "tr": "Este es el celular de Laura.",
+     "skill": "posesivo-s",
+     "wrong": [
+      "the phone Laura's",
+      "Laura phone",
+      "the Laura's phone"
+     ]
     },
     {
-     "text": "My [mother's] name is Maria.",
-     "tr": "El nombre de mi mamá es María.",
-     "skill": "posesivo-s"
+     "text": "[My] [parents'] house is old.",
+     "tr": "La casa de mis papás es vieja.",
+     "skill": "posesivo-s",
+     "wrong": [
+      "My parent's",
+      "The my parents",
+      "My parents his"
+     ]
     },
     {
-     "text": "The [boy's] cat is small.",
-     "tr": "El gato del niño es pequeño.",
-     "skill": "posesivo-s"
+     "text": "Where is [David's] jacket?",
+     "tr": "¿Dónde está la chaqueta de David?",
+     "skill": "posesivo-s",
+     "wrong": [
+      "the David",
+      "Davids",
+      "of David"
+     ]
     },
     {
-     "text": "The [girl's] hair is long.",
-     "tr": "El pelo de la niña es largo.",
-     "skill": "posesivo-s"
+     "text": "[The] [teacher's] name is Mike.",
+     "tr": "El nombre del profesor es Mike.",
+     "skill": "posesivo-s",
+     "wrong": [
+      "The teacher",
+      "Of the teacher",
+      "The teachers"
+     ]
     },
     {
-     "text": "The class is [at] ten o'clock.",
-     "tr": "La clase es a las diez.",
-     "skill": "at-on-in"
+     "text": "My birthday is [in] July.",
+     "tr": "Mi cumpleaños es en julio.",
+     "skill": "at-on-in",
+     "wrong": [
+      "on",
+      "at",
+      "the"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "We have class on Friday [at] half past two.",
-     "tr": "Tenemos clase el viernes a las dos y media.",
-     "skill": "at-on-in"
+     "text": "We play soccer [on] Sunday.",
+     "tr": "Jugamos fútbol el domingo.",
+     "skill": "at-on-in",
+     "wrong": [
+      "in",
+      "at",
+      "the"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "I am at home [at] night.",
-     "tr": "Estoy en casa en la noche.",
-     "skill": "at-on-in"
+     "text": "The bus leaves [at] seven.",
+     "tr": "El bus sale a las siete.",
+     "skill": "at-on-in",
+     "wrong": [
+      "in",
+      "on",
+      "to"
+     ]
     },
     {
-     "text": "I am here [in] the morning.",
-     "tr": "Estoy aquí en la mañana.",
-     "skill": "at-on-in"
+     "text": "I study [in] the evening.",
+     "tr": "Estudio por la noche.",
+     "skill": "at-on-in",
+     "wrong": [
+      "at",
+      "on",
+      "for"
+     ]
     },
     {
-     "text": "It is my birthday [on] Wednesday.",
-     "tr": "Mi cumpleaños es el miércoles.",
-     "skill": "at-on-in"
+     "text": "The party is [on] May 5.",
+     "tr": "La fiesta es el 5 de mayo.",
+     "skill": "at-on-in",
+     "wrong": [
+      "in",
+      "at",
+      "the"
+     ]
     },
     {
-     "text": "It is half [past] seven.",
-     "tr": "Son las siete y media.",
-     "skill": "la-hora"
-    },
-    {
-     "text": "It is a [quarter] past two.",
-     "tr": "Son las dos y cuarto.",
-     "skill": "la-hora"
-    },
-    {
-     "text": "It is a quarter [to] five.",
-     "tr": "Es un cuarto para las cinco.",
-     "skill": "la-hora"
-    },
-    {
-     "text": "It is [half] past three.",
+     "text": "It is [half] [past] three.",
      "tr": "Son las tres y media.",
-     "skill": "la-hora"
+     "skill": "la-hora",
+     "wrong": [
+      "three and half",
+      "half to",
+      "middle past"
+     ]
     },
     {
-     "text": "It is a quarter [past] nine.",
-     "tr": "Son las nueve y cuarto.",
-     "skill": "la-hora"
+     "text": "It is [a] [quarter] [to] five.",
+     "tr": "Es un cuarto para las cinco.",
+     "skill": "la-hora",
+     "wrong": [
+      "a quarter past",
+      "quarter for",
+      "five less quarter"
+     ]
     },
     {
-     "text": "I [work] in an office.",
-     "tr": "Trabajo en una oficina.",
-     "skill": "presente-simple"
+     "text": "[What] [time] is it?",
+     "tr": "¿Qué hora es?",
+     "skill": "la-hora",
+     "wrong": [
+      "What hour",
+      "Which hours",
+      "How time"
+     ]
     },
     {
-     "text": "She [works] in a school.",
-     "tr": "Ella trabaja en una escuela.",
-     "skill": "presente-simple"
+     "text": "It is ten [past] six.",
+     "tr": "Son las seis y diez.",
+     "skill": "la-hora",
+     "wrong": [
+      "to",
+      "and",
+      "for"
+     ]
     },
     {
-     "text": "My father [goes] to work at seven.",
-     "tr": "Mi papá va al trabajo a las siete.",
-     "skill": "presente-simple"
+     "text": "[It] [is] one o'clock.",
+     "tr": "Es la una.",
+     "skill": "la-hora",
+     "wrong": [
+      "They are",
+      "Are",
+      "It has"
+     ]
     },
     {
-     "text": "They [go] to school on Monday.",
-     "tr": "Ellos van a la escuela el lunes.",
-     "skill": "presente-simple"
+     "text": "My father [watches] TV every night.",
+     "tr": "Mi papá ve televisión todas las noches.",
+     "skill": "presente-simple",
+     "wrong": [
+      "watch",
+      "watchs",
+      "watching"
+     ],
+     "hint": "watch",
+     "freeOrder": true
     },
     {
-     "text": "He [washes] the dog on Sunday.",
-     "tr": "Él baña al perro el domingo.",
-     "skill": "presente-simple"
+     "text": "We [go] to school by bus.",
+     "tr": "Vamos al colegio en bus.",
+     "skill": "presente-simple",
+     "wrong": [
+      "goes",
+      "going",
+      "are go"
+     ],
+     "hint": "go"
     },
     {
-     "text": "I [don't] eat breakfast.",
-     "tr": "No desayuno.",
-     "skill": "presente-simple-neg-preg"
+     "text": "Ana [studies] English at home.",
+     "tr": "Ana estudia inglés en la casa.",
+     "skill": "presente-simple",
+     "wrong": [
+      "study",
+      "studys",
+      "studying"
+     ],
+     "hint": "study",
+     "freeOrder": true
     },
     {
-     "text": "She [doesn't] work on Sunday.",
-     "tr": "Ella no trabaja los domingos.",
-     "skill": "presente-simple-neg-preg"
+     "text": "The store [opens] at nine.",
+     "tr": "La tienda abre a las nueve.",
+     "skill": "presente-simple",
+     "wrong": [
+      "open",
+      "openes",
+      "opening"
+     ],
+     "hint": "open"
     },
     {
-     "text": "[Do] you drink coffee?",
-     "tr": "¿Tomas café?",
-     "skill": "presente-simple-neg-preg"
+     "text": "They [live] near the park.",
+     "tr": "Ellos viven cerca del parque.",
+     "skill": "presente-simple",
+     "wrong": [
+      "lives",
+      "living",
+      "are live"
+     ],
+     "hint": "live"
     },
     {
-     "text": "We [don't] go to school on Saturday.",
-     "tr": "No vamos a la escuela los sábados.",
-     "skill": "presente-simple-neg-preg"
+     "text": "[Does] your brother speak English?",
+     "tr": "¿Tu hermano habla inglés?",
+     "skill": "presente-simple-neg-preg",
+     "wrong": [
+      "Do",
+      "Is",
+      "Speaks"
+     ]
     },
     {
-     "text": "[Does] your mother work in an office?",
-     "tr": "¿Tu mamá trabaja en una oficina?",
-     "skill": "presente-simple-neg-preg"
+     "text": "They [don't] like fish.",
+     "tr": "A ellos no les gusta el pescado.",
+     "skill": "presente-simple-neg-preg",
+     "wrong": [
+      "doesn't",
+      "aren't",
+      "not"
+     ]
+    },
+    {
+     "text": "He [doesn't] [work] on Mondays.",
+     "tr": "Él no trabaja los lunes.",
+     "skill": "presente-simple-neg-preg",
+     "wrong": [
+      "don't work",
+      "doesn't works",
+      "not works"
+     ],
+     "freeOrder": true
+    },
+    {
+     "text": "Where [do] [you] [live]?",
+     "tr": "¿Dónde vives?",
+     "skill": "presente-simple-neg-preg",
+     "wrong": [
+      "you live",
+      "live you",
+      "does you live"
+     ]
+    },
+    {
+     "text": "[Do] your parents drive?",
+     "tr": "¿Tus papás manejan?",
+     "skill": "presente-simple-neg-preg",
+     "wrong": [
+      "Does",
+      "Are",
+      "Drive"
+     ]
     }
-   ],
-   "choices": [
-    "am",
-    "is",
-    "are",
-    "a",
-    "an",
-    "any",
-    "isn't",
-    "aren't",
-    "my",
-    "your",
-    "his",
-    "her",
-    "our",
-    "their",
-    "have",
-    "has",
-    "having",
-    "tall",
-    "long",
-    "beautiful",
-    "funny",
-    "kind",
-    "Ana's",
-    "Carlos's",
-    "mother's",
-    "Sofia's",
-    "boy's",
-    "girl's",
-    "at",
-    "on",
-    "in",
-    "past",
-    "to",
-    "o'clock",
-    "half",
-    "quarter",
-    "work",
-    "works",
-    "go",
-    "goes",
-    "watch",
-    "watches",
-    "wash",
-    "washes",
-    "do",
-    "does",
-    "don't",
-    "doesn't"
    ],
    "sampleBySkill": true,
    "optional": true,
@@ -349,327 +594,578 @@
    "kind": "grammar",
    "sentences": [
     {
-     "text": "I [always] drink coffee.",
-     "tr": "Siempre tomo café.",
-     "skill": "frecuencia"
+     "text": "She [is] [always] happy.",
+     "tr": "Ella siempre está feliz.",
+     "skill": "frecuencia",
+     "wrong": [
+      "always is",
+      "does always",
+      "always"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "She is [never] late.",
-     "tr": "Ella nunca llega tarde.",
-     "skill": "frecuencia"
+     "text": "I [never] [eat] meat.",
+     "tr": "Nunca como carne.",
+     "skill": "frecuencia",
+     "wrong": [
+      "eat never",
+      "don't never eat",
+      "never eats"
+     ]
     },
     {
-     "text": "We [sometimes] watch television.",
-     "tr": "A veces vemos televisión.",
-     "skill": "frecuencia"
+     "text": "We [usually] [have] lunch at one.",
+     "tr": "Usualmente almorzamos a la una.",
+     "skill": "frecuencia",
+     "wrong": [
+      "have usually",
+      "usually has",
+      "are usually have"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "He [usually] eats at home.",
-     "tr": "Él normalmente come en casa.",
-     "skill": "frecuencia"
+     "text": "He [is] [often] late.",
+     "tr": "Él llega tarde con frecuencia.",
+     "skill": "frecuencia",
+     "wrong": [
+      "often is",
+      "does often",
+      "often"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "My father is [always] busy.",
-     "tr": "Mi papá siempre está ocupado.",
-     "skill": "frecuencia"
+     "text": "[Do] [you] [often] cook?",
+     "tr": "¿Cocinas con frecuencia?",
+     "skill": "frecuencia",
+     "wrong": [
+      "Often you",
+      "You do often",
+      "Are you often"
+     ]
     },
     {
-     "text": "There [is] a table in the kitchen.",
-     "tr": "Hay una mesa en la cocina.",
-     "skill": "there-is-are"
+     "text": "[There] [are] two bathrooms in the house.",
+     "tr": "Hay dos baños en la casa.",
+     "skill": "there-is-are",
+     "wrong": [
+      "There is",
+      "Have",
+      "They are"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "There [are] four chairs.",
-     "tr": "Hay cuatro sillas.",
-     "skill": "there-is-are"
+     "text": "[Is] [there] a bank near here?",
+     "tr": "¿Hay un banco cerca de aquí?",
+     "skill": "there-is-are",
+     "wrong": [
+      "There is",
+      "Are there",
+      "Has"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "[Is] there a mirror in the bathroom?",
-     "tr": "¿Hay un espejo en el baño?",
-     "skill": "there-is-are"
+     "text": "[There] [isn't] any milk.",
+     "tr": "No hay leche.",
+     "skill": "there-is-are",
+     "wrong": [
+      "There aren't",
+      "Don't have",
+      "It isn't"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "[Are] there books on the shelf?",
-     "tr": "¿Hay libros en el estante?",
-     "skill": "there-is-are"
+     "text": "[There] [is] a cat on the bed.",
+     "tr": "Hay un gato en la cama.",
+     "skill": "there-is-are",
+     "wrong": [
+      "It has",
+      "There are",
+      "Is"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "There [aren't] windows in the room.",
-     "tr": "No hay ventanas en el cuarto.",
-     "skill": "there-is-are"
+     "text": "How many chairs [are] [there]?",
+     "tr": "¿Cuántas sillas hay?",
+     "skill": "there-is-are",
+     "wrong": [
+      "there are",
+      "is there",
+      "have"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "The book is [on] the table.",
-     "tr": "El libro está sobre la mesa.",
-     "skill": "preposiciones-lugar"
+     "text": "The shoes are [under] the bed.",
+     "tr": "Los zapatos están debajo de la cama.",
+     "skill": "preposiciones-lugar",
+     "wrong": [
+      "on",
+      "between",
+      "above"
+     ]
     },
     {
-     "text": "The cat is [under] the table.",
-     "tr": "El gato está debajo de la mesa.",
-     "skill": "preposiciones-lugar"
+     "text": "The bank is [next] [to] the school.",
+     "tr": "El banco está al lado del colegio.",
+     "skill": "preposiciones-lugar",
+     "wrong": [
+      "next",
+      "next of",
+      "near to of"
+     ]
     },
     {
-     "text": "The key is [in] the box.",
-     "tr": "La llave está en la caja.",
-     "skill": "preposiciones-lugar"
+     "text": "My phone is [in] my bag.",
+     "tr": "Mi celular está en mi bolso.",
+     "skill": "preposiciones-lugar",
+     "wrong": [
+      "on",
+      "at",
+      "between"
+     ]
     },
     {
-     "text": "The bed is [between] the window and the desk.",
-     "tr": "La cama está entre la ventana y el escritorio.",
-     "skill": "preposiciones-lugar"
+     "text": "The table is [between] the two chairs.",
+     "tr": "La mesa está entre las dos sillas.",
+     "skill": "preposiciones-lugar",
+     "wrong": [
+      "next to",
+      "behind",
+      "on"
+     ]
     },
     {
-     "text": "The clock is [above] the door.",
-     "tr": "El reloj está arriba de la puerta.",
-     "skill": "preposiciones-lugar"
+     "text": "The garden is [behind] the house.",
+     "tr": "El jardín está detrás de la casa.",
+     "skill": "preposiciones-lugar",
+     "wrong": [
+      "in front of",
+      "behind of",
+      "under"
+     ]
     },
     {
-     "text": "I eat [an] apple.",
-     "tr": "Me como una manzana.",
-     "skill": "contables-incontables"
+     "text": "I need [some] money.",
+     "tr": "Necesito plata.",
+     "skill": "contables-incontables",
+     "wrong": [
+      "a",
+      "an",
+      "many"
+     ]
     },
     {
-     "text": "I drink [some] water.",
-     "tr": "Tomo un poco de agua.",
-     "skill": "contables-incontables"
+     "text": "There isn't [any] bread.",
+     "tr": "No hay pan.",
+     "skill": "contables-incontables",
+     "wrong": [
+      "a",
+      "no",
+      "many"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Do you have [any] milk?",
-     "tr": "¿Tienes leche?",
-     "skill": "contables-incontables"
+     "text": "Do you have [any] eggs?",
+     "tr": "¿Tienes huevos?",
+     "skill": "contables-incontables",
+     "wrong": [
+      "an",
+      "a",
+      "much"
+     ]
     },
     {
-     "text": "I don't have [any] sugar.",
-     "tr": "No tengo azúcar.",
-     "skill": "contables-incontables"
+     "text": "We eat a lot of [rice].",
+     "tr": "Comemos mucho arroz.",
+     "skill": "contables-incontables",
+     "wrong": [
+      "rices",
+      "a rice",
+      "the rices"
+     ],
+     "hint": "rice"
     },
     {
-     "text": "There is [a] table in the kitchen.",
-     "tr": "Hay una mesa en la cocina.",
-     "skill": "contables-incontables"
+     "text": "She wants [a] [cup] [of] milk.",
+     "tr": "Ella quiere una taza de leche.",
+     "skill": "contables-incontables",
+     "wrong": [
+      "a milk of",
+      "a cup",
+      "one cup"
+     ]
     },
     {
-     "text": "I [would] like some water, please.",
-     "tr": "Quisiera un poco de agua, por favor.",
-     "skill": "would-like"
+     "text": "I [would] [like] a coffee, please.",
+     "tr": "Quisiera un café, por favor.",
+     "skill": "would-like",
+     "wrong": [
+      "would to like",
+      "will like",
+      "would likes"
+     ]
     },
     {
-     "text": "[Would] you like some tea?",
-     "tr": "¿Quieres un poco de té?",
-     "skill": "would-like"
+     "text": "[Would] [you] [like] to eat now?",
+     "tr": "¿Te gustaría comer ya?",
+     "skill": "would-like",
+     "wrong": [
+      "Do you would like",
+      "You would like",
+      "Are you like"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "I'd [like] a cup of coffee.",
-     "tr": "Quisiera una taza de café.",
-     "skill": "would-like"
+     "text": "She would like [to] [go] home.",
+     "tr": "A ella le gustaría irse a la casa.",
+     "skill": "would-like",
+     "wrong": [
+      "go",
+      "going",
+      "to going"
+     ],
+     "hint": "go"
     },
     {
-     "text": "[Would] you like a cup of coffee?",
-     "tr": "¿Quiere una taza de café?",
-     "skill": "would-like"
+     "text": "[What] [would] you like to drink?",
+     "tr": "¿Qué le gustaría tomar?",
+     "skill": "would-like",
+     "wrong": [
+      "What do",
+      "What you would",
+      "What are"
+     ]
     },
     {
-     "text": "[Would] you like some soup?",
-     "tr": "¿Le gustaría un poco de sopa?",
-     "skill": "would-like"
+     "text": "We [would] [like] a table for four.",
+     "tr": "Quisiéramos una mesa para cuatro.",
+     "skill": "would-like",
+     "wrong": [
+      "would likes",
+      "like would",
+      "are like"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "[This] shirt is new.",
-     "tr": "Esta camisa es nueva.",
-     "skill": "this-that-these-those"
+     "text": "[These] books are new.",
+     "tr": "Estos libros son nuevos.",
+     "skill": "this-that-these-those",
+     "wrong": [
+      "This",
+      "That",
+      "Those"
+     ]
     },
     {
-     "text": "[That] jacket is expensive.",
-     "tr": "Esa chaqueta es cara.",
-     "skill": "this-that-these-those"
+     "text": "[Those] mountains are beautiful.",
+     "tr": "Esas montañas son hermosas.",
+     "skill": "this-that-these-those",
+     "wrong": [
+      "That",
+      "These",
+      "This"
+     ]
     },
     {
-     "text": "[These] shoes are cheap.",
-     "tr": "Estos zapatos son baratos.",
-     "skill": "this-that-these-those"
+     "text": "I like [this] shirt here.",
+     "tr": "Me gusta esta camisa de aquí.",
+     "skill": "this-that-these-those",
+     "wrong": [
+      "these",
+      "that",
+      "those"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "[Those] pants are tight.",
-     "tr": "Esos pantalones están apretados.",
-     "skill": "this-that-these-those"
+     "text": "Who is [that] man over there?",
+     "tr": "¿Quién es ese hombre de allá?",
+     "skill": "this-that-these-those",
+     "wrong": [
+      "those",
+      "these",
+      "this"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Are [these] your keys?",
-     "tr": "¿Estas son tus llaves?",
-     "skill": "this-that-these-those"
+     "text": "How much are [these] pants?",
+     "tr": "¿Cuánto cuesta este pantalón?",
+     "skill": "this-that-these-those",
+     "wrong": [
+      "this",
+      "that",
+      "them"
+     ]
     },
     {
-     "text": "How [much] is this shirt?",
-     "tr": "¿Cuánto cuesta esta camisa?",
-     "skill": "how-much-many"
+     "text": "[How] [many] brothers do you have?",
+     "tr": "¿Cuántos hermanos tienes?",
+     "skill": "how-much-many",
+     "wrong": [
+      "How much",
+      "How",
+      "What many"
+     ]
     },
     {
-     "text": "How [much] are these shoes?",
-     "tr": "¿Cuánto cuestan estos zapatos?",
-     "skill": "how-much-many"
+     "text": "[How] [much] milk do we need?",
+     "tr": "¿Cuánta leche necesitamos?",
+     "skill": "how-much-many",
+     "wrong": [
+      "How many",
+      "How",
+      "What much"
+     ]
     },
     {
-     "text": "How [many] shoes do you have?",
-     "tr": "¿Cuántos zapatos tienes?",
-     "skill": "how-much-many"
+     "text": "How much [does] [it] [cost]?",
+     "tr": "¿Cuánto cuesta?",
+     "skill": "how-much-many",
+     "wrong": [
+      "it costs",
+      "costs it",
+      "does it costs"
+     ]
     },
     {
-     "text": "How [much] milk do you have?",
-     "tr": "¿Cuánta leche tienes?",
-     "skill": "how-much-many"
+     "text": "How many [people] are there?",
+     "tr": "¿Cuántas personas hay?",
+     "skill": "how-much-many",
+     "wrong": [
+      "person",
+      "peoples",
+      "persones"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "How [many] children do you have?",
-     "tr": "¿Cuántos hijos tienes?",
-     "skill": "how-much-many"
+     "text": "[How] [much] are the tickets?",
+     "tr": "¿Cuánto cuestan los boletos?",
+     "skill": "how-much-many",
+     "wrong": [
+      "How many",
+      "What",
+      "How"
+     ]
     },
     {
-     "text": "[Turn] left at the corner.",
-     "tr": "Gira a la izquierda en la esquina.",
-     "skill": "imperativo"
+     "text": "[Don't] [open] the window.",
+     "tr": "No abras la ventana.",
+     "skill": "imperativo",
+     "wrong": [
+      "Not open",
+      "No open",
+      "Doesn't open"
+     ]
     },
     {
-     "text": "[Go] straight for two blocks.",
-     "tr": "Sigue derecho dos cuadras.",
-     "skill": "imperativo"
+     "text": "[Close] the door, please.",
+     "tr": "Cierra la puerta, por favor.",
+     "skill": "imperativo",
+     "wrong": [
+      "Closes",
+      "You close",
+      "To close"
+     ],
+     "hint": "close"
     },
     {
-     "text": "[Cross] the street here.",
-     "tr": "Cruza la calle aquí.",
-     "skill": "imperativo"
+     "text": "[Be] quiet.",
+     "tr": "Haz silencio.",
+     "skill": "imperativo",
+     "wrong": [
+      "Are",
+      "Is",
+      "Do"
+     ]
     },
     {
-     "text": "[Don't] stop here.",
-     "tr": "No pares aquí.",
-     "skill": "imperativo"
+     "text": "[Don't] [be] late!",
+     "tr": "¡No llegues tarde!",
+     "skill": "imperativo",
+     "wrong": [
+      "Not be",
+      "Don't are",
+      "No be"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Please [stop] at the light.",
-     "tr": "Por favor, para en el semáforo.",
-     "skill": "imperativo"
+     "text": "[Go] straight, please.",
+     "tr": "Siga derecho, por favor.",
+     "skill": "imperativo",
+     "wrong": [
+      "Goes",
+      "You go",
+      "To go"
+     ],
+     "hint": "go"
     },
     {
-     "text": "Where [is] the bank?",
-     "tr": "¿Dónde está el banco?",
-     "skill": "where-is"
-    },
-    {
-     "text": "Where [are] the shoes?",
-     "tr": "¿Dónde están los zapatos?",
-     "skill": "where-is"
-    },
-    {
-     "text": "Where [is] the post office?",
-     "tr": "¿Dónde queda la oficina de correos?",
-     "skill": "where-is"
-    },
-    {
-     "text": "Where [are] my keys?",
+     "text": "Where [are] [my] [keys]?",
      "tr": "¿Dónde están mis llaves?",
-     "skill": "where-is"
+     "skill": "where-is",
+     "wrong": [
+      "my keys are",
+      "is my keys",
+      "do my keys"
+     ]
     },
     {
-     "text": "Where [is] my phone?",
-     "tr": "¿Dónde está mi celular?",
-     "skill": "where-is"
+     "text": "Where [is] [the] [bathroom]?",
+     "tr": "¿Dónde está el baño?",
+     "skill": "where-is",
+     "wrong": [
+      "the bathroom is",
+      "does the bathroom",
+      "are the bathroom"
+     ]
     },
     {
-     "text": "I like [swimming].",
-     "tr": "Me gusta nadar.",
-     "skill": "like-ing"
+     "text": "[Where] [is] your brother?",
+     "tr": "¿Dónde está tu hermano?",
+     "skill": "where-is",
+     "wrong": [
+      "Where",
+      "Where are",
+      "Where does"
+     ]
     },
     {
-     "text": "She loves [dancing].",
-     "tr": "A ella le encanta bailar.",
-     "skill": "like-ing"
+     "text": "Where [are] [they] from?",
+     "tr": "¿De dónde son ellos?",
+     "skill": "where-is",
+     "wrong": [
+      "they are",
+      "do they",
+      "is they"
+     ]
     },
     {
-     "text": "We hate [running].",
-     "tr": "Odiamos correr.",
-     "skill": "like-ing"
+     "text": "[Where] [are] the children?",
+     "tr": "¿Dónde están los niños?",
+     "skill": "where-is",
+     "wrong": [
+      "Where is",
+      "Where do",
+      "Where"
+     ]
     },
     {
-     "text": "He enjoys [cooking].",
-     "tr": "Él disfruta cocinar.",
-     "skill": "like-ing"
+     "text": "My son [likes] [playing] basketball.",
+     "tr": "A mi hijo le gusta jugar baloncesto.",
+     "skill": "like-ing",
+     "wrong": [
+      "like playing",
+      "likes play",
+      "likes plays"
+     ]
     },
     {
-     "text": "Do you like [playing] soccer?",
-     "tr": "¿Te gusta jugar fútbol?",
-     "skill": "like-ing"
+     "text": "[Do] [you] [like] cooking?",
+     "tr": "¿Te gusta cocinar?",
+     "skill": "like-ing",
+     "wrong": [
+      "Are you like",
+      "You like do",
+      "Does you like"
+     ]
     },
     {
-     "text": "I [can] swim.",
-     "tr": "Sé nadar.",
-     "skill": "can-habilidad"
+     "text": "They [don't] [like] running.",
+     "tr": "A ellos no les gusta correr.",
+     "skill": "like-ing",
+     "wrong": [
+      "doesn't like",
+      "not like",
+      "aren't like"
+     ]
     },
     {
-     "text": "He [can't] drive.",
-     "tr": "Él no sabe manejar.",
-     "skill": "can-habilidad"
+     "text": "I love [reading] at night.",
+     "tr": "Me encanta leer por la noche.",
+     "skill": "like-ing",
+     "wrong": [
+      "read",
+      "to reading",
+      "reads"
+     ],
+     "hint": "read",
+     "freeOrder": true
     },
     {
-     "text": "[Can] you sing?",
-     "tr": "¿Sabes cantar?",
-     "skill": "can-habilidad"
+     "text": "She hates [getting] [up] early.",
+     "tr": "Ella odia levantarse temprano.",
+     "skill": "like-ing",
+     "wrong": [
+      "get up",
+      "gets up",
+      "get upping"
+     ],
+     "hint": "get up",
+     "freeOrder": true
     },
     {
-     "text": "She [can't] run fast.",
-     "tr": "Ella no puede correr rápido.",
-     "skill": "can-habilidad"
+     "text": "She [can] [play] the piano.",
+     "tr": "Ella sabe tocar piano.",
+     "skill": "can-habilidad",
+     "wrong": [
+      "can to play",
+      "cans play",
+      "can plays"
+     ]
     },
     {
-     "text": "[Can] your brother play soccer?",
-     "tr": "¿Tu hermano sabe jugar fútbol?",
-     "skill": "can-habilidad"
+     "text": "[Can] [you] swim?",
+     "tr": "¿Sabes nadar?",
+     "skill": "can-habilidad",
+     "wrong": [
+      "Do you can",
+      "You can to",
+      "Are you can"
+     ]
+    },
+    {
+     "text": "My father [can't] [cook].",
+     "tr": "Mi papá no sabe cocinar.",
+     "skill": "can-habilidad",
+     "wrong": [
+      "can't to cook",
+      "doesn't can cook",
+      "can't cooks"
+     ]
+    },
+    {
+     "text": "They [can] speak three languages.",
+     "tr": "Ellos saben hablar tres idiomas.",
+     "skill": "can-habilidad",
+     "wrong": [
+      "cans",
+      "can to",
+      "are can"
+     ]
+    },
+    {
+     "text": "[Can] [she] drive?",
+     "tr": "¿Ella sabe manejar?",
+     "skill": "can-habilidad",
+     "wrong": [
+      "Does she can",
+      "She can to",
+      "Cans she"
+     ]
     }
-   ],
-   "choices": [
-    "always",
-    "usually",
-    "often",
-    "sometimes",
-    "never",
-    "is",
-    "are",
-    "isn't",
-    "aren't",
-    "in",
-    "on",
-    "under",
-    "between",
-    "behind",
-    "above",
-    "a",
-    "an",
-    "some",
-    "any",
-    "would",
-    "like",
-    "to",
-    "wants",
-    "this",
-    "that",
-    "these",
-    "those",
-    "much",
-    "many",
-    "turn",
-    "go",
-    "cross",
-    "stop",
-    "follow",
-    "don't",
-    "am",
-    "be",
-    "swimming",
-    "running",
-    "dancing",
-    "cooking",
-    "playing",
-    "singing",
-    "can",
-    "can't"
    ],
    "sampleBySkill": true,
    "optional": true,
@@ -683,301 +1179,531 @@
    "kind": "grammar",
    "sentences": [
     {
-     "text": "It is [snowing] in the mountains.",
-     "tr": "Está nevando en las montañas.",
-     "skill": "presente-continuo"
+     "text": "They [are] [eating] now.",
+     "tr": "Ellos están comiendo ahora.",
+     "skill": "presente-continuo",
+     "wrong": [
+      "is eating",
+      "are eat",
+      "eating"
+     ],
+     "hint": "eat",
+     "freeOrder": true
     },
     {
-     "text": "She is [wearing] a red dress.",
-     "tr": "Ella lleva un vestido rojo.",
-     "skill": "presente-continuo"
+     "text": "Look! It [is] [raining].",
+     "tr": "¡Mira! Está lloviendo.",
+     "skill": "presente-continuo",
+     "wrong": [
+      "rains",
+      "raining",
+      "is rain"
+     ],
+     "hint": "rain"
     },
     {
-     "text": "He is [carrying] a big box.",
-     "tr": "Él está cargando una caja grande.",
-     "skill": "presente-continuo"
+     "text": "My mother [is] [making] a cake.",
+     "tr": "Mi mamá está haciendo una torta.",
+     "skill": "presente-continuo",
+     "wrong": [
+      "is makeing",
+      "making",
+      "are making"
+     ],
+     "hint": "make"
     },
     {
-     "text": "I am [holding] an umbrella.",
-     "tr": "Estoy sosteniendo un paraguas.",
-     "skill": "presente-continuo"
+     "text": "We [are] [waiting] for the bus.",
+     "tr": "Estamos esperando el bus.",
+     "skill": "presente-continuo",
+     "wrong": [
+      "are wait",
+      "waiting",
+      "is waiting"
+     ],
+     "hint": "wait",
+     "freeOrder": true
     },
     {
-     "text": "They are [staying] at home.",
-     "tr": "Ellos se quedan en casa.",
-     "skill": "presente-continuo"
+     "text": "I [am] [writing] an email.",
+     "tr": "Estoy escribiendo un correo.",
+     "skill": "presente-continuo",
+     "wrong": [
+      "am writting",
+      "is writing",
+      "am write"
+     ],
+     "hint": "write"
     },
     {
-     "text": "I [am] not working.",
-     "tr": "No estoy trabajando.",
-     "skill": "presente-continuo-neg-preg"
+     "text": "[Are] [you] listening to me?",
+     "tr": "¿Me estás escuchando?",
+     "skill": "presente-continuo-neg-preg",
+     "wrong": [
+      "Do you",
+      "You are",
+      "Is you"
+     ]
     },
     {
-     "text": "She [isn't] sleeping.",
-     "tr": "Ella no está durmiendo.",
-     "skill": "presente-continuo-neg-preg"
+     "text": "What [are] [they] [doing]?",
+     "tr": "¿Qué están haciendo ellos?",
+     "skill": "presente-continuo-neg-preg",
+     "wrong": [
+      "they are doing",
+      "do they doing",
+      "are they do"
+     ]
     },
     {
-     "text": "[Are] you watching television?",
-     "tr": "¿Estás viendo televisión?",
-     "skill": "presente-continuo-neg-preg"
+     "text": "He [isn't] [studying].",
+     "tr": "Él no está estudiando.",
+     "skill": "presente-continuo-neg-preg",
+     "wrong": [
+      "doesn't studying",
+      "not is studying",
+      "isn't study"
+     ]
     },
     {
-     "text": "[Is] it raining?",
-     "tr": "¿Está lloviendo?",
-     "skill": "presente-continuo-neg-preg"
+     "text": "We [aren't] [watching] TV.",
+     "tr": "No estamos viendo televisión.",
+     "skill": "presente-continuo-neg-preg",
+     "wrong": [
+      "don't watching",
+      "aren't watch",
+      "isn't watching"
+     ]
     },
     {
-     "text": "What [are] you doing?",
-     "tr": "¿Qué estás haciendo?",
-     "skill": "presente-continuo-neg-preg"
+     "text": "[Is] [Ana] cooking dinner?",
+     "tr": "¿Ana está haciendo la comida?",
+     "skill": "presente-continuo-neg-preg",
+     "wrong": [
+      "Does Ana",
+      "Ana is",
+      "Are Ana"
+     ]
     },
     {
-     "text": "What time [does] the train arrive?",
-     "tr": "¿A qué hora llega el tren?",
-     "skill": "preguntas-wh"
+     "text": "Where [does] [she] [work]?",
+     "tr": "¿Dónde trabaja ella?",
+     "skill": "preguntas-wh",
+     "wrong": [
+      "she works",
+      "does she works",
+      "do she work"
+     ]
     },
     {
-     "text": "How [do] you get to the airport?",
-     "tr": "¿Cómo llegas al aeropuerto?",
-     "skill": "preguntas-wh"
+     "text": "What [do] [you] [want]?",
+     "tr": "¿Qué quieres?",
+     "skill": "preguntas-wh",
+     "wrong": [
+      "you want",
+      "want you",
+      "does you want"
+     ]
     },
     {
-     "text": "Where [does] your brother live?",
-     "tr": "¿Dónde vive tu hermano?",
-     "skill": "preguntas-wh"
+     "text": "[Who] is that woman?",
+     "tr": "¿Quién es esa mujer?",
+     "skill": "preguntas-wh",
+     "wrong": [
+      "Which",
+      "Whose",
+      "Where"
+     ]
     },
     {
-     "text": "Why [do] you take the bus?",
-     "tr": "¿Por qué tomas el bus?",
-     "skill": "preguntas-wh"
+     "text": "[Why] are you sad?",
+     "tr": "¿Por qué estás triste?",
+     "skill": "preguntas-wh",
+     "wrong": [
+      "Because",
+      "What",
+      "Who"
+     ]
     },
     {
-     "text": "How [does] she go to school?",
-     "tr": "¿Cómo va ella a la escuela?",
-     "skill": "preguntas-wh"
+     "text": "[When] is your birthday?",
+     "tr": "¿Cuándo es tu cumpleaños?",
+     "skill": "preguntas-wh",
+     "wrong": [
+      "Where",
+      "What",
+      "Who"
+     ]
     },
     {
-     "text": "How [long] is the trip?",
-     "tr": "¿Cuánto dura el viaje?",
-     "skill": "how-questions"
+     "text": "[How] [old] is your son?",
+     "tr": "¿Cuántos años tiene tu hijo?",
+     "skill": "how-questions",
+     "wrong": [
+      "How many years",
+      "What age has",
+      "How years"
+     ]
     },
     {
-     "text": "How [far] is the airport?",
-     "tr": "¿Qué tan lejos queda el aeropuerto?",
-     "skill": "how-questions"
+     "text": "[How] [often] do you go to the beach?",
+     "tr": "¿Cada cuánto vas a la playa?",
+     "skill": "how-questions",
+     "wrong": [
+      "How long",
+      "How many",
+      "How much times"
+     ]
     },
     {
-     "text": "How [often] do you travel?",
-     "tr": "¿Cada cuánto viajas?",
-     "skill": "how-questions"
+     "text": "[How] [tall] are you?",
+     "tr": "¿Cuánto mides?",
+     "skill": "how-questions",
+     "wrong": [
+      "How high",
+      "What tall",
+      "How long"
+     ]
     },
     {
-     "text": "How [much] does the ticket cost?",
-     "tr": "¿Cuánto cuesta el tiquete?",
-     "skill": "how-questions"
+     "text": "[How] [far] is the beach?",
+     "tr": "¿Qué tan lejos está la playa?",
+     "skill": "how-questions",
+     "wrong": [
+      "How long",
+      "How much far",
+      "What far"
+     ]
     },
     {
-     "text": "How [many] suitcases do you have?",
-     "tr": "¿Cuántas maletas tienes?",
-     "skill": "how-questions"
+     "text": "[How] [long] does it take?",
+     "tr": "¿Cuánto tiempo toma?",
+     "skill": "how-questions",
+     "wrong": [
+      "How much",
+      "How far",
+      "How many time"
+     ]
     },
     {
-     "text": "I [have] a headache.",
-     "tr": "Tengo dolor de cabeza.",
-     "skill": "have-dolor"
+     "text": "He [has] [a] headache.",
+     "tr": "A él le duele la cabeza.",
+     "skill": "have-dolor",
+     "wrong": [
+      "has",
+      "is a",
+      "have a"
+     ]
     },
     {
-     "text": "She [has] a fever.",
-     "tr": "Ella tiene fiebre.",
-     "skill": "have-dolor"
+     "text": "My back [hurts].",
+     "tr": "Me duele la espalda.",
+     "skill": "have-dolor",
+     "wrong": [
+      "hurt",
+      "pains",
+      "is hurt"
+     ],
+     "hint": "hurt"
     },
     {
-     "text": "My head [hurts].",
-     "tr": "Me duele la cabeza.",
-     "skill": "have-dolor"
+     "text": "[I] [have] a cough.",
+     "tr": "Tengo tos.",
+     "skill": "have-dolor",
+     "wrong": [
+      "I am",
+      "I has",
+      "Me have"
+     ]
     },
     {
-     "text": "He [has] a cough.",
-     "tr": "Él tiene tos.",
-     "skill": "have-dolor"
+     "text": "Her feet [hurt].",
+     "tr": "A ella le duelen los pies.",
+     "skill": "have-dolor",
+     "wrong": [
+      "hurts",
+      "are hurt",
+      "have hurt"
+     ],
+     "hint": "hurt"
     },
     {
-     "text": "They [have] a cold.",
-     "tr": "Ellos tienen un resfriado.",
-     "skill": "have-dolor"
+     "text": "Do you have [a] [fever]?",
+     "tr": "¿Tienes fiebre?",
+     "skill": "have-dolor",
+     "wrong": [
+      "fever",
+      "the fevers",
+      "fevers"
+     ]
     },
     {
-     "text": "You [shouldn't] work today.",
-     "tr": "No deberías trabajar hoy.",
-     "skill": "should"
+     "text": "You [should] [drink] more water.",
+     "tr": "Deberías tomar más agua.",
+     "skill": "should",
+     "wrong": [
+      "should to drink",
+      "should drinks",
+      "should drinking"
+     ]
     },
     {
-     "text": "She [should] see a doctor.",
-     "tr": "Ella debería ver a un médico.",
-     "skill": "should"
+     "text": "He [shouldn't] [eat] so much.",
+     "tr": "Él no debería comer tanto.",
+     "skill": "should",
+     "wrong": [
+      "shouldn't to eat",
+      "doesn't should eat",
+      "shouldn't eats"
+     ]
     },
     {
-     "text": "We [should] eat vegetables.",
-     "tr": "Deberíamos comer verduras.",
-     "skill": "should"
+     "text": "[Should] [I] call the doctor?",
+     "tr": "¿Debería llamar al médico?",
+     "skill": "should",
+     "wrong": [
+      "Do I should",
+      "I should to",
+      "Am I should"
+     ]
     },
     {
-     "text": "He [shouldn't] drink coffee.",
-     "tr": "Él no debería tomar café.",
-     "skill": "should"
+     "text": "She [should] [rest].",
+     "tr": "Ella debería descansar.",
+     "skill": "should",
+     "wrong": [
+      "shoulds rest",
+      "should rests",
+      "should to rest"
+     ]
     },
     {
-     "text": "[Should] I take this medicine?",
-     "tr": "¿Debo tomar esta medicina?",
-     "skill": "should"
+     "text": "What [should] [we] [do]?",
+     "tr": "¿Qué deberíamos hacer?",
+     "skill": "should",
+     "wrong": [
+      "we should do",
+      "do we should",
+      "should we to do"
+     ]
     },
     {
-     "text": "I [was] tired yesterday.",
-     "tr": "Ayer estaba cansado.",
-     "skill": "was-were"
+     "text": "We [were] at the beach.",
+     "tr": "Estábamos en la playa.",
+     "skill": "was-were",
+     "wrong": [
+      "was",
+      "are",
+      "did"
+     ],
+     "hint": "be"
     },
     {
-     "text": "She [wasn't] at home.",
-     "tr": "Ella no estaba en casa.",
-     "skill": "was-were"
+     "text": "[Was] [she] at work yesterday?",
+     "tr": "¿Ella estuvo ayer en el trabajo?",
+     "skill": "was-were",
+     "wrong": [
+      "Were she",
+      "Did she was",
+      "She was"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "[Were] they at the party?",
-     "tr": "¿Estaban ellos en la fiesta?",
-     "skill": "was-were"
+     "text": "They [weren't] happy.",
+     "tr": "Ellos no estaban felices.",
+     "skill": "was-were",
+     "wrong": [
+      "wasn't",
+      "didn't",
+      "aren't"
+     ]
     },
     {
-     "text": "We [were] in Cali last year.",
-     "tr": "Estuvimos en Cali el año pasado.",
-     "skill": "was-were"
+     "text": "My grandmother [was] a nurse.",
+     "tr": "Mi abuela era enfermera.",
+     "skill": "was-were",
+     "wrong": [
+      "were",
+      "is",
+      "did"
+     ],
+     "hint": "be"
     },
     {
-     "text": "It [was] a great day.",
-     "tr": "Fue un gran día.",
-     "skill": "was-were"
+     "text": "Where [were] [you] last night?",
+     "tr": "¿Dónde estabas anoche?",
+     "skill": "was-were",
+     "wrong": [
+      "you were",
+      "was you",
+      "did you"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "I [played] soccer yesterday.",
-     "tr": "Ayer jugué fútbol.",
-     "skill": "pasado-regular"
+     "text": "We [stopped] at the store.",
+     "tr": "Paramos en la tienda.",
+     "skill": "pasado-regular",
+     "wrong": [
+      "stoped",
+      "stop",
+      "stopping"
+     ],
+     "hint": "stop"
     },
     {
-     "text": "She [watched] a movie.",
-     "tr": "Ella vio una película.",
-     "skill": "pasado-regular"
+     "text": "She [studied] all night.",
+     "tr": "Ella estudió toda la noche.",
+     "skill": "pasado-regular",
+     "wrong": [
+      "studyed",
+      "study",
+      "studies"
+     ],
+     "hint": "study"
     },
     {
-     "text": "We [moved] to Bogota.",
-     "tr": "Nos mudamos a Bogotá.",
-     "skill": "pasado-regular"
+     "text": "They [arrived] late.",
+     "tr": "Ellos llegaron tarde.",
+     "skill": "pasado-regular",
+     "wrong": [
+      "arrive",
+      "arriveed",
+      "arrives"
+     ],
+     "hint": "arrive",
+     "freeOrder": true
     },
     {
-     "text": "The baby [cried] all night.",
-     "tr": "El bebé lloró toda la noche.",
-     "skill": "pasado-regular"
+     "text": "I [cooked] dinner last night.",
+     "tr": "Hice la comida anoche.",
+     "skill": "pasado-regular",
+     "wrong": [
+      "cook",
+      "cooking",
+      "was cook"
+     ],
+     "hint": "cook",
+     "freeOrder": true
     },
     {
-     "text": "He [talked] to his mother.",
-     "tr": "Él habló con su mamá.",
-     "skill": "pasado-regular"
+     "text": "He [tried] to help.",
+     "tr": "Él trató de ayudar.",
+     "skill": "pasado-regular",
+     "wrong": [
+      "tryed",
+      "trys",
+      "tries"
+     ],
+     "hint": "try"
     },
     {
-     "text": "I [went] to the beach.",
-     "tr": "Fui a la playa.",
-     "skill": "pasado-irregular"
+     "text": "We [ate] pizza last night.",
+     "tr": "Comimos pizza anoche.",
+     "skill": "pasado-irregular",
+     "wrong": [
+      "eat",
+      "eated",
+      "eaten"
+     ],
+     "hint": "eat",
+     "freeOrder": true
     },
     {
-     "text": "She [saw] a bird.",
-     "tr": "Ella vio un pájaro.",
-     "skill": "pasado-irregular"
+     "text": "She [bought] a new bag.",
+     "tr": "Ella compró un bolso nuevo.",
+     "skill": "pasado-irregular",
+     "wrong": [
+      "buyed",
+      "buy",
+      "brought"
+     ],
+     "hint": "buy"
     },
     {
-     "text": "He [bought] a jacket.",
-     "tr": "Él compró una chaqueta.",
-     "skill": "pasado-irregular"
+     "text": "I [had] a bad day.",
+     "tr": "Tuve un mal día.",
+     "skill": "pasado-irregular",
+     "wrong": [
+      "have",
+      "haved",
+      "was"
+     ],
+     "hint": "have"
     },
     {
-     "text": "They [took] a taxi.",
-     "tr": "Ellos tomaron un taxi.",
-     "skill": "pasado-irregular"
+     "text": "They [came] to my house.",
+     "tr": "Ellos vinieron a mi casa.",
+     "skill": "pasado-irregular",
+     "wrong": [
+      "come",
+      "comed",
+      "went"
+     ],
+     "hint": "come"
     },
     {
-     "text": "Ana [came] to my house.",
-     "tr": "Ana vino a mi casa.",
-     "skill": "pasado-irregular"
+     "text": "He [took] the bus.",
+     "tr": "Él tomó el bus.",
+     "skill": "pasado-irregular",
+     "wrong": [
+      "taked",
+      "take",
+      "taken"
+     ],
+     "hint": "take"
     },
     {
-     "text": "I [didn't] go to school.",
-     "tr": "No fui a la escuela.",
-     "skill": "pasado-neg-preg"
+     "text": "She [didn't] [go] to work.",
+     "tr": "Ella no fue al trabajo.",
+     "skill": "pasado-neg-preg",
+     "wrong": [
+      "didn't went",
+      "don't went",
+      "not went"
+     ]
     },
     {
-     "text": "[Did] you see the movie?",
-     "tr": "¿Viste la película?",
-     "skill": "pasado-neg-preg"
+     "text": "[Did] [they] arrive on time?",
+     "tr": "¿Llegaron a tiempo?",
+     "skill": "pasado-neg-preg",
+     "wrong": [
+      "Do they",
+      "Were they",
+      "They did"
+     ]
     },
     {
-     "text": "She [didn't] call me.",
-     "tr": "Ella no me llamó.",
-     "skill": "pasado-neg-preg"
+     "text": "What [did] [you] [eat]?",
+     "tr": "¿Qué comiste?",
+     "skill": "pasado-neg-preg",
+     "wrong": [
+      "did you ate",
+      "you ate",
+      "do you ate"
+     ]
     },
     {
-     "text": "[Did] they eat lunch?",
-     "tr": "¿Almorzaron ellos?",
-     "skill": "pasado-neg-preg"
+     "text": "We [didn't] [have] money.",
+     "tr": "No teníamos plata.",
+     "skill": "pasado-neg-preg",
+     "wrong": [
+      "didn't had",
+      "hadn't",
+      "don't had"
+     ]
     },
     {
-     "text": "We [didn't] watch television.",
-     "tr": "No vimos televisión.",
-     "skill": "pasado-neg-preg"
+     "text": "Where [did] [he] [buy] it?",
+     "tr": "¿Dónde lo compró él?",
+     "skill": "pasado-neg-preg",
+     "wrong": [
+      "he bought",
+      "did he bought",
+      "does he bought"
+     ]
     }
-   ],
-   "choices": [
-    "raining",
-    "snowing",
-    "wearing",
-    "carrying",
-    "holding",
-    "staying",
-    "am",
-    "is",
-    "are",
-    "isn't",
-    "aren't",
-    "do",
-    "does",
-    "old",
-    "long",
-    "far",
-    "often",
-    "much",
-    "many",
-    "have",
-    "has",
-    "hurts",
-    "hurt",
-    "should",
-    "shouldn't",
-    "to",
-    "was",
-    "were",
-    "wasn't",
-    "weren't",
-    "played",
-    "watched",
-    "moved",
-    "cried",
-    "stopped",
-    "talked",
-    "went",
-    "ate",
-    "saw",
-    "bought",
-    "took",
-    "came",
-    "did",
-    "didn't"
    ],
    "sampleBySkill": true,
    "optional": true,

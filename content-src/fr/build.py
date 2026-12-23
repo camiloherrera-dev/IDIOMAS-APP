@@ -37,7 +37,7 @@ Formato de curso/*.txt:
     n: nota para la ficha
   + fr-w-maison                  ← palabra ya presentada que esta lección repasa
 """
-import json, re, sys, os, glob, collections, unicodedata, subprocess
+import importlib.util, json, re, sys, os, glob, collections, unicodedata, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -493,6 +493,16 @@ for lv in LEVELS:
 # Unidad 0 de cada nivel (desde A2): repaso de la gramática de los niveles anteriores, como en chino.
 # Una pregunta por punto, con una frase al azar de todas las del punto, tipo de ejercicio sorteado y
 # opciones difíciles: cada intento es distinto. No bloquea nada, no tiene jefe y lo fallado queda como punto débil.
+# Las preguntas salen del banco escrito a mano (repaso/<nivel>.txt, ver content-src/en/banco.py); si un punto no está, de su guía.
+FREE_ORDER = re.compile(r"\b(hier|demain|aujourd'hui|maintenant|souvent|toujours|jamais|ici|lundi|samedi|soir|matin|tôt|tard|jours|"
+                        r"avant|en (été|avril|\d+)|très|trop|déjà|week-end|ensemble)\b", re.I)
+_spec = importlib.util.spec_from_file_location('banco', os.path.join(HERE, '..', 'en', 'banco.py'))
+banco = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(banco)
+bank = {lv: banco.load(((w, norm(l)) for w, l in read_lines('repaso', lv)), {g['id'] for g in grammar[lv]},
+                       lambda t, where, lv=lv: lx.check(t, lv, where, warnings, cognates_used), FREE_ORDER, warnings.append) for lv in LEVELS[:3]}
+for lv in LEVELS[:3]:
+    for g in grammar[lv]:
+        if bank[lv] and g['id'] not in bank[lv]: warnings.append(f"repaso/{lv.lower()}.txt: falta el punto «{g['id']}»")
 for li, lv in enumerate(LEVELS):
     if li == 0 or not any(u['level'] == lv for u in units): continue
     uid = f'fr-{lv.lower()}-u00'
@@ -502,13 +512,14 @@ for li, lv in enumerate(LEVELS):
         if not pts: continue
         sents, chs = [], []
         for g in pts:
+            if g['id'] in bank[prev]: sents += bank[prev][g['id']]; continue
             sents += [{**sn, 'skill': g['id']} for sn in g['sentences']]
             chs += g['choices'] + [w for sn in g['sentences'] for w in re.findall(r'\[([^\]]+)\]', sn['text'])]
         lid = f'{uid}-g{prev.lower()}'
         if lid in all_ids: errors.append(f'id de lección repetido: {lid}')
         all_ids.add(lid)
         out.append({'id': lid, 'unit': uid, 'title': f'Repaso de gramática: {prev}', 'level': lv, 'kind': 'grammar',
-                    'sentences': sents, 'choices': list(dict.fromkeys(chs))[:120], 'sampleBySkill': True, 'optional': True,
+                    'sentences': sents, **({'choices': list(dict.fromkeys(chs))[:120]} if chs else {}), 'sampleBySkill': True, 'optional': True,
                     'questions': len(pts)})
         n_lessons[f'{lv} repaso-gramatica'] += 1
     if out:

@@ -70,7 +70,7 @@ export function reviewExercise(kind: ReviewKind, s: Sentence, lang: LanguagePack
     .map((t) => t.word)
     .filter(Boolean);
   // con comas o muy corta hay más de un orden posible, o ninguno que pensar
-  if (words.length < 4 || words.length > 9 || /[,;:]/.test(plain)) return undefined;
+  if (words.length < 4 || words.length > 9 || /[,;:]|[.?!]\s*\S/.test(plain)) return undefined;
   const has = new Set(words.map((w) => w.toLowerCase()));
   const extra = [...new Set(s.wrong.flatMap((w) => w.split(/\s+/)))].filter((w) => !has.has(w.toLowerCase()));
   if (!extra.length) return undefined;

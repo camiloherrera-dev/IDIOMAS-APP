@@ -52,6 +52,7 @@ import json, re, sys, os, glob, collections, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import banco
 from lemas import split_choices, cloze_gaps, Lexicon, words, term_forms, term_pieces, matches_unit, bare_term, IRREGULAR
 import afi
 
@@ -520,6 +521,14 @@ for lv in LEVELS:
 # jefe y lo fallado queda como punto débil en «Refuerza». Los niveles largos se parten en lecciones de ~12 puntos.
 REPASO_SIN = {'correo-informal', 'telefono', 'pedir-ayuda', 'cantidades-receta', 'puntuacion-c1'}   # frases hechas o puntuación, no estructura
 REPASO_PUNTOS = 12
+# Las preguntas salen del banco escrito a mano (repaso/<nivel>.txt, ver banco.py); si un punto no está en el banco, de su guía.
+FREE_ORDER = re.compile(r"\b(yesterday|tomorrow|today|tonight|now|last|this (morning|time|year)|every|always|here|there|early|late|soon|"
+                        r"also|already|probably|on (sunday|monday|friday|saturday)s?|at (night|home|six|one)|in (june|may|july)|for|since|and)\b", re.I)
+bank = {lv: banco.load(read_lines('repaso', lv), {g['id'] for g in grammar[lv]},
+                       lambda t, where, lv=lv: lx.check(t, lv, where, warnings, cognates_used), FREE_ORDER, warnings.append) for lv in LEVELS[:4]}
+for lv in LEVELS[:4]:
+    for g in grammar[lv]:
+        if bank[lv] and g['id'] not in REPASO_SIN and g['id'] not in bank[lv] and len(g['sentences']) >= 4: warnings.append(f"repaso/{lv.lower()}.txt: falta el punto «{g['id']}»")
 for li, lv in enumerate(LEVELS[:5]):
     if li < 1: continue
     uid = f'en-{lv.lower()}-u00'
@@ -534,6 +543,7 @@ for li, lv in enumerate(LEVELS[:5]):
             chunk = pts[c * size:(c + 1) * size]
             sents, chs = [], []
             for g in chunk:
+                if g['id'] in bank[prev]: sents += bank[prev][g['id']]; continue
                 # las 5 frases más largas del punto (más contexto, más exigente que «I am a friend»); sin perder el orden
                 longest = sorted(sorted(g['sentences'], key=lambda sn: -len(sn['text'].split()))[:5], key=g['sentences'].index)
                 for sn in longest: sents.append({**sn, 'skill': g['id']})
@@ -543,7 +553,7 @@ for li, lv in enumerate(LEVELS[:5]):
             all_ids.add(lid)
             title = f'Repaso de gramática: {prev}' + (f' ({c + 1} de {parts})' if parts > 1 else '')
             lessons.append({'id': lid, 'unit': uid, 'title': title, 'level': lv, 'kind': 'grammar', 'sentences': sents,
-                            'choices': list(dict.fromkeys(chs))[:80], 'sampleBySkill': True, 'optional': True, 'questions': len(chunk)})
+                            **({'choices': list(dict.fromkeys(chs))[:80]} if chs else {}), 'sampleBySkill': True, 'optional': True, 'questions': len(chunk)})
             n_lessons[f'{lv} repaso-gramatica'] += 1
     if not lessons: continue
     dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'),

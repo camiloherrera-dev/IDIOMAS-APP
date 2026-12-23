@@ -12,847 +12,1250 @@
    "kind": "grammar",
    "sentences": [
     {
-     "text": "[Salut], Paul !",
-     "tr": "¡Hola, Paul!",
-     "skill": "tu-vous"
+     "text": "[Vous] [êtes] le professeur de français ?",
+     "tr": "¿Usted es el profesor de francés?",
+     "skill": "tu-vous",
+     "wrong": [
+      "Tu es",
+      "Vous es",
+      "Tu êtes"
+     ]
     },
     {
-     "text": "[Bonjour], madame !",
-     "tr": "¡Buenos días, señora!",
-     "skill": "tu-vous"
+     "text": "Bonjour, madame. Comment [allez-vous] ?",
+     "tr": "Buenos días, señora. ¿Cómo está usted?",
+     "skill": "tu-vous",
+     "wrong": [
+      "vas-tu",
+      "allez-tu",
+      "vas-vous"
+     ]
     },
     {
-     "text": "Merci, [monsieur] !",
-     "tr": "¡Gracias, señor!",
-     "skill": "tu-vous"
+     "text": "[Tu] [parles] anglais, Paul ?",
+     "tr": "¿Hablas inglés, Paul?",
+     "skill": "tu-vous",
+     "wrong": [
+      "Vous parlez",
+      "Tu parle",
+      "Tu parlez"
+     ]
     },
     {
-     "text": "Un café, [s'il] [vous] [plaît].",
-     "tr": "Un café, por favor.",
-     "skill": "tu-vous"
+     "text": "Monsieur, [vous] [avez] un billet ?",
+     "tr": "Señor, ¿tiene usted un boleto?",
+     "skill": "tu-vous",
+     "wrong": [
+      "tu as",
+      "vous as",
+      "vous êtes"
+     ]
     },
     {
-     "text": "Merci, Léa ! [À] [demain] !",
-     "tr": "¡Gracias, Léa! ¡Hasta mañana!",
-     "skill": "tu-vous"
+     "text": "Salut, Léa ! [Tu] [vas] bien ?",
+     "tr": "¡Hola, Léa! ¿Estás bien?",
+     "skill": "tu-vous",
+     "wrong": [
+      "Vous allez",
+      "Tu va",
+      "Tu allez"
+     ]
     },
     {
-     "text": "[Bonsoir], monsieur Dupont.",
-     "tr": "Buenas noches, señor Dupont.",
-     "skill": "tu-vous"
+     "text": "Nous [sommes] très fatigués.",
+     "tr": "Estamos muy cansados.",
+     "skill": "etre",
+     "wrong": [
+      "avons",
+      "êtes",
+      "sont"
+     ],
+     "hint": "être",
+     "freeOrder": true
     },
     {
-     "text": "Je [suis] étudiant.",
-     "tr": "Soy estudiante.",
-     "skill": "etre"
+     "text": "Mes parents [sont] professeurs.",
+     "tr": "Mis papás son profesores.",
+     "skill": "etre",
+     "wrong": [
+      "ont",
+      "sommes",
+      "est"
+     ],
+     "hint": "être"
     },
     {
-     "text": "Tu [es] fatigué ?",
-     "tr": "¿Estás cansado?",
-     "skill": "etre"
+     "text": "Vous [êtes] célibataire ?",
+     "tr": "¿Usted es soltero?",
+     "skill": "etre",
+     "wrong": [
+      "avez",
+      "sommes",
+      "est"
+     ],
+     "hint": "être"
     },
     {
-     "text": "Elle [est] contente.",
-     "tr": "Ella está contenta.",
-     "skill": "etre"
+     "text": "Marie [est] à la maison.",
+     "tr": "Marie está en la casa.",
+     "skill": "etre",
+     "wrong": [
+      "es",
+      "a",
+      "sont"
+     ],
+     "hint": "être"
     },
     {
-     "text": "Nous [sommes] amis.",
-     "tr": "Somos amigos.",
-     "skill": "etre"
+     "text": "Tu [es] en retard !",
+     "tr": "¡Llegas tarde!",
+     "skill": "etre",
+     "wrong": [
+      "est",
+      "as",
+      "suis"
+     ],
+     "hint": "être"
     },
     {
-     "text": "Vous [êtes] madame Moreau ?",
-     "tr": "¿Usted es la señora Moreau?",
-     "skill": "etre"
+     "text": "Ma sœur habite [au] Mexique.",
+     "tr": "Mi hermana vive en México.",
+     "skill": "pays-prepositions",
+     "wrong": [
+      "en",
+      "à",
+      "dans"
+     ]
     },
     {
-     "text": "Ils [sont] à Paris.",
-     "tr": "Ellos están en París.",
-     "skill": "etre"
+     "text": "Nous travaillons [en] Espagne.",
+     "tr": "Trabajamos en España.",
+     "skill": "pays-prepositions",
+     "wrong": [
+      "au",
+      "à",
+      "à la"
+     ]
     },
     {
-     "text": "J'habite [à] Bogota.",
-     "tr": "Vivo en Bogotá.",
-     "skill": "pays-prepositions"
+     "text": "Il habite [à] Paris.",
+     "tr": "Él vive en París.",
+     "skill": "pays-prepositions",
+     "wrong": [
+      "en",
+      "au",
+      "dans"
+     ]
     },
     {
-     "text": "Ils habitent [en] France.",
-     "tr": "Viven en Francia.",
-     "skill": "pays-prepositions"
+     "text": "Mon ami travaille [aux] États-Unis.",
+     "tr": "Mi amigo trabaja en Estados Unidos.",
+     "skill": "pays-prepositions",
+     "wrong": [
+      "en",
+      "au",
+      "à"
+     ]
     },
     {
-     "text": "Elle travaille [au] Canada.",
-     "tr": "Ella trabaja en Canadá.",
-     "skill": "pays-prepositions"
+     "text": "Tu habites [au] Canada ?",
+     "tr": "¿Vives en Canadá?",
+     "skill": "pays-prepositions",
+     "wrong": [
+      "en",
+      "à",
+      "à la"
+     ]
     },
     {
-     "text": "Je viens [de] Colombie.",
-     "tr": "Vengo de Colombia.",
-     "skill": "pays-prepositions"
+     "text": "[J'ai] trente ans.",
+     "tr": "Tengo treinta años.",
+     "skill": "avoir",
+     "wrong": [
+      "Je suis",
+      "J'as",
+      "Je ai"
+     ]
     },
     {
-     "text": "Tu viens [du] Mexique ?",
-     "tr": "¿Vienes de México?",
-     "skill": "pays-prepositions"
+     "text": "Nous [avons] deux enfants.",
+     "tr": "Tenemos dos hijos.",
+     "skill": "avoir",
+     "wrong": [
+      "sommes",
+      "ont",
+      "avez"
+     ],
+     "hint": "avoir"
     },
     {
-     "text": "Marie est [à] Lyon.",
-     "tr": "Marie está en Lyon.",
-     "skill": "pays-prepositions"
+     "text": "Ils [ont] une grande maison.",
+     "tr": "Ellos tienen una casa grande.",
+     "skill": "avoir",
+     "wrong": [
+      "sont",
+      "avons",
+      "a"
+     ],
+     "hint": "avoir"
     },
     {
-     "text": "[J'ai] vingt ans.",
-     "tr": "Tengo veinte años.",
-     "skill": "avoir"
+     "text": "Quel âge [as-tu] ?",
+     "tr": "¿Cuántos años tienes?",
+     "skill": "avoir",
+     "wrong": [
+      "es-tu",
+      "a-tu",
+      "as-vous"
+     ]
     },
     {
-     "text": "Tu [as] un mail ?",
-     "tr": "¿Tienes un correo?",
-     "skill": "avoir"
+     "text": "Mon frère [a] faim.",
+     "tr": "Mi hermano tiene hambre.",
+     "skill": "avoir",
+     "wrong": [
+      "est",
+      "as",
+      "ont"
+     ],
+     "hint": "avoir"
     },
     {
-     "text": "Il [a] un téléphone.",
-     "tr": "Él tiene un teléfono.",
-     "skill": "avoir"
+     "text": "Je [ne] [parle] [pas] allemand.",
+     "tr": "No hablo alemán.",
+     "skill": "negation",
+     "wrong": [
+      "ne pas parle",
+      "non parle",
+      "parle ne pas"
+     ]
     },
     {
-     "text": "Nous [avons] un cours.",
-     "tr": "Tenemos una clase.",
-     "skill": "avoir"
+     "text": "Nous [n'avons] [pas] d'enfants.",
+     "tr": "No tenemos hijos.",
+     "skill": "negation",
+     "wrong": [
+      "ne avons pas",
+      "avons n'pas",
+      "non avons"
+     ]
     },
     {
-     "text": "Vous [avez] quel âge ?",
-     "tr": "¿Cuántos años tiene usted?",
-     "skill": "avoir"
+     "text": "Elle [n'aime] [pas] le poisson.",
+     "tr": "A ella no le gusta el pescado.",
+     "skill": "negation",
+     "wrong": [
+      "ne pas aime",
+      "non aime",
+      "ne aime pas"
+     ]
     },
     {
-     "text": "Elles [ont] une maison.",
-     "tr": "Ellas tienen una casa.",
-     "skill": "avoir"
+     "text": "Je n'ai pas [de] voiture.",
+     "tr": "No tengo carro.",
+     "skill": "negation",
+     "wrong": [
+      "une",
+      "la",
+      "du"
+     ]
     },
     {
-     "text": "Je [ne] suis [pas] avocat.",
-     "tr": "No soy abogado.",
-     "skill": "negation"
+     "text": "Ce [n'est] [pas] mon sac.",
+     "tr": "Este no es mi bolso.",
+     "skill": "negation",
+     "wrong": [
+      "ne pas est",
+      "non est",
+      "n'est rien"
+     ]
     },
     {
-     "text": "Elle [n'] habite [pas] à Paris.",
-     "tr": "Ella no vive en París.",
-     "skill": "negation"
+     "text": "[Le] lait est dans la cuisine.",
+     "tr": "La leche está en la cocina.",
+     "skill": "articles-genre",
+     "wrong": [
+      "La",
+      "Les",
+      "L'"
+     ]
     },
     {
-     "text": "Nous [ne] travaillons [pas] ici.",
-     "tr": "No trabajamos aquí.",
-     "skill": "negation"
+     "text": "[La] voiture de Paul est rouge.",
+     "tr": "El carro de Paul es rojo.",
+     "skill": "articles-genre",
+     "wrong": [
+      "Le",
+      "Les",
+      "Un"
+     ]
     },
     {
-     "text": "Je n'ai pas [de] travail.",
-     "tr": "No tengo trabajo.",
-     "skill": "negation"
+     "text": "J'ai [une] question.",
+     "tr": "Tengo una pregunta.",
+     "skill": "articles-genre",
+     "wrong": [
+      "un",
+      "des",
+      "la"
+     ]
     },
     {
-     "text": "Il ne parle [pas] anglais.",
-     "tr": "Él no habla inglés.",
-     "skill": "negation"
+     "text": "Il y a [des] fleurs dans le jardin.",
+     "tr": "Hay flores en el jardín.",
+     "skill": "articles-genre",
+     "wrong": [
+      "les",
+      "de",
+      "une"
+     ]
     },
     {
-     "text": "Ils n'ont pas [d'] entreprise.",
-     "tr": "No tienen empresa.",
-     "skill": "negation"
+     "text": "[Les] légumes sont chers.",
+     "tr": "Las verduras son caras.",
+     "skill": "articles-genre",
+     "wrong": [
+      "Des",
+      "La",
+      "Le"
+     ]
     },
     {
-     "text": "[Le] père de Marie est médecin.",
-     "tr": "El papá de Marie es médico.",
-     "skill": "articles-genre"
+     "text": "[Son] mari est médecin.",
+     "tr": "El esposo de ella es médico.",
+     "skill": "possessifs",
+     "wrong": [
+      "Sa",
+      "Ses",
+      "Leur"
+     ]
     },
     {
-     "text": "[La] sœur de Paul est jeune.",
-     "tr": "La hermana de Paul es joven.",
-     "skill": "articles-genre"
-    },
-    {
-     "text": "[L'] enfant est petit.",
-     "tr": "El niño es pequeño.",
-     "skill": "articles-genre"
-    },
-    {
-     "text": "[Les] parents de Léa sont à Lyon.",
-     "tr": "Los papás de Léa están en Lyon.",
-     "skill": "articles-genre"
-    },
-    {
-     "text": "J'ai [un] frère et [une] sœur.",
-     "tr": "Tengo un hermano y una hermana.",
-     "skill": "articles-genre"
-    },
-    {
-     "text": "Ils ont [des] enfants.",
-     "tr": "Tienen hijos.",
-     "skill": "articles-genre"
-    },
-    {
-     "text": "C'est [mon] mari.",
-     "tr": "Es mi esposo.",
-     "skill": "possessifs"
-    },
-    {
-     "text": "[Ma] tante habite à Nice.",
-     "tr": "Mi tía vive en Niza.",
-     "skill": "possessifs"
-    },
-    {
-     "text": "[Mes] cousins sont jeunes.",
-     "tr": "Mis primos son jóvenes.",
-     "skill": "possessifs"
-    },
-    {
-     "text": "Elle aime [son] oncle.",
-     "tr": "Ella quiere a su tío.",
-     "skill": "possessifs"
-    },
-    {
-     "text": "C'est [ta] grand-mère ?",
-     "tr": "¿Es tu abuela?",
-     "skill": "possessifs"
+     "text": "[Mon] amie Léa est canadienne.",
+     "tr": "Mi amiga Léa es canadiense.",
+     "skill": "possessifs",
+     "wrong": [
+      "Ma",
+      "Mes",
+      "Me"
+     ]
     },
     {
      "text": "[Leurs] enfants sont petits.",
-     "tr": "Sus hijos (de ellos) son pequeños.",
-     "skill": "possessifs"
+     "tr": "Los hijos de ellos son pequeños.",
+     "skill": "possessifs",
+     "wrong": [
+      "Ses",
+      "Leur",
+      "Son"
+     ]
     },
     {
-     "text": "Ma sœur est [petite].",
-     "tr": "Mi hermana es bajita.",
-     "skill": "adjectifs-accord"
+     "text": "[Notre] maison est loin de la gare.",
+     "tr": "Nuestra casa está lejos de la estación.",
+     "skill": "possessifs",
+     "wrong": [
+      "Nos",
+      "Votre",
+      "Notres"
+     ]
     },
     {
-     "text": "Le frère de Léa est [grand].",
-     "tr": "El hermano de Léa es alto.",
-     "skill": "adjectifs-accord"
+     "text": "Où sont [tes] chaussures ?",
+     "tr": "¿Dónde están tus zapatos?",
+     "skill": "possessifs",
+     "wrong": [
+      "ton",
+      "ta",
+      "ses"
+     ]
     },
     {
-     "text": "Ta tante est très [gentille].",
-     "tr": "Tu tía es muy amable.",
-     "skill": "adjectifs-accord"
+     "text": "Marie est très [heureuse].",
+     "tr": "Marie está muy feliz.",
+     "skill": "adjectifs-accord",
+     "wrong": [
+      "heureux",
+      "heureuses",
+      "heureus"
+     ],
+     "hint": "heureux",
+     "freeOrder": true
+    },
+    {
+     "text": "Ma mère a une [vieille] voiture.",
+     "tr": "Mi mamá tiene un carro viejo.",
+     "skill": "adjectifs-accord",
+     "wrong": [
+      "vieux",
+      "vieil",
+      "vieilles"
+     ],
+     "hint": "vieux"
     },
     {
      "text": "C'est une [belle] maison.",
      "tr": "Es una casa bonita.",
-     "skill": "adjectifs-accord"
+     "skill": "adjectifs-accord",
+     "wrong": [
+      "beau",
+      "bel",
+      "belles"
+     ],
+     "hint": "beau"
     },
     {
-     "text": "Mon grand-père est [vieux].",
-     "tr": "Mi abuelo es viejo.",
-     "skill": "adjectifs-accord"
+     "text": "Les robes [blanches] sont jolies.",
+     "tr": "Los vestidos blancos son bonitos.",
+     "skill": "adjectifs-accord",
+     "wrong": [
+      "blancs",
+      "blanche",
+      "blanc"
+     ],
+     "hint": "blanc"
     },
     {
-     "text": "Ma grand-mère est [vieille].",
-     "tr": "Mi abuela es vieja.",
-     "skill": "adjectifs-accord"
-    },
-    {
-     "text": "Il est huit [heures].",
-     "tr": "Son las ocho.",
-     "skill": "heure"
-    },
-    {
-     "text": "Il est une [heure].",
-     "tr": "Es la una.",
-     "skill": "heure"
+     "text": "Mes sœurs sont [grandes].",
+     "tr": "Mis hermanas son altas.",
+     "skill": "adjectifs-accord",
+     "wrong": [
+      "grands",
+      "grande",
+      "grand"
+     ],
+     "hint": "grand"
     },
     {
      "text": "Il est deux heures [et] [demie].",
      "tr": "Son las dos y media.",
-     "skill": "heure"
+     "skill": "heure",
+     "wrong": [
+      "et trente",
+      "demie",
+      "et moitié"
+     ]
     },
     {
-     "text": "Il est six heures [et] [quart].",
-     "tr": "Son las seis y cuarto.",
-     "skill": "heure"
+     "text": "[Il] [est] une heure.",
+     "tr": "Es la una.",
+     "skill": "heure",
+     "wrong": [
+      "Ils sont",
+      "C'est la",
+      "Elle est"
+     ]
     },
     {
-     "text": "Il est [midi].",
-     "tr": "Es mediodía.",
-     "skill": "heure"
+     "text": "Il est midi [et] [quart].",
+     "tr": "Son las doce y cuarto.",
+     "skill": "heure",
+     "wrong": [
+      "et le quart",
+      "plus quart",
+      "quart"
+     ]
     },
     {
-     "text": "Le cours est [à] dix heures.",
-     "tr": "La clase es a las diez.",
-     "skill": "heure"
+     "text": "Le train part [à] neuf heures.",
+     "tr": "El tren sale a las nueve.",
+     "skill": "heure",
+     "wrong": [
+      "aux",
+      "les",
+      "en"
+     ]
     },
     {
-     "text": "Je [me] lève tôt.",
-     "tr": "Me levanto temprano.",
-     "skill": "pronominaux"
+     "text": "Il est trois heures [moins] [le] [quart].",
+     "tr": "Son las tres menos cuarto.",
+     "skill": "heure",
+     "wrong": [
+      "moins quart",
+      "et moins quart",
+      "moins un quart"
+     ]
     },
     {
-     "text": "Tu [te] réveilles à sept heures ?",
-     "tr": "¿Te despiertas a las siete?",
-     "skill": "pronominaux"
+     "text": "Nous [nous] [levons] tôt.",
+     "tr": "Nos levantamos temprano.",
+     "skill": "pronominaux",
+     "wrong": [
+      "se levons",
+      "levons",
+      "nous lever"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Il [s'] habille vite.",
-     "tr": "Él se viste rápido.",
-     "skill": "pronominaux"
+     "text": "Mon fils [se] [couche] à neuf heures.",
+     "tr": "Mi hijo se acuesta a las nueve.",
+     "skill": "pronominaux",
+     "wrong": [
+      "couche",
+      "me couche",
+      "se couches"
+     ]
     },
     {
-     "text": "Nous [nous] levons tard.",
-     "tr": "Nos levantamos tarde.",
-     "skill": "pronominaux"
+     "text": "Tu [t'habilles] vite.",
+     "tr": "Te vistes rápido.",
+     "skill": "pronominaux",
+     "wrong": [
+      "te habilles",
+      "s'habilles",
+      "habilles-te"
+     ]
     },
     {
-     "text": "Vous [vous] appelez comment ?",
-     "tr": "¿Cómo se llama usted?",
-     "skill": "pronominaux"
+     "text": "Les enfants [se] [lavent] les mains.",
+     "tr": "Los niños se lavan las manos.",
+     "skill": "pronominaux",
+     "wrong": [
+      "se lave",
+      "leur lavent",
+      "lavent se"
+     ]
     },
     {
-     "text": "Elles [se] lavent le matin.",
-     "tr": "Ellas se bañan por la mañana.",
-     "skill": "pronominaux"
+     "text": "Je [ne] [me] [repose] [pas].",
+     "tr": "No descanso.",
+     "skill": "pronominaux",
+     "wrong": [
+      "me ne repose pas",
+      "ne repose me pas",
+      "ne me pas repose"
+     ]
     },
     {
-     "text": "Je [parle] un peu français.",
-     "tr": "Hablo un poco de francés.",
-     "skill": "present-er"
+     "text": "Nous [mangeons] ensemble.",
+     "tr": "Comemos juntos.",
+     "skill": "present-er",
+     "wrong": [
+      "mangons",
+      "mangez",
+      "mangent"
+     ],
+     "hint": "manger",
+     "freeOrder": true
     },
     {
-     "text": "Tu [parles] anglais ?",
-     "tr": "¿Hablas inglés?",
-     "skill": "present-er"
+     "text": "Ils [écoutent] la radio.",
+     "tr": "Ellos escuchan la radio.",
+     "skill": "present-er",
+     "wrong": [
+      "écoute",
+      "écoutons",
+      "écoutes"
+     ],
+     "hint": "écouter"
     },
     {
-     "text": "Nous [parlons] espagnol.",
-     "tr": "Hablamos español.",
-     "skill": "present-er"
+     "text": "Vous [travaillez] dans un bureau ?",
+     "tr": "¿Usted trabaja en una oficina?",
+     "skill": "present-er",
+     "wrong": [
+      "travaille",
+      "travaillent",
+      "travailler"
+     ],
+     "hint": "travailler"
     },
     {
-     "text": "Vous [parlez] lentement.",
-     "tr": "Usted habla despacio.",
-     "skill": "present-er"
+     "text": "Tu [cherches] tes clés ?",
+     "tr": "¿Buscas tus llaves?",
+     "skill": "present-er",
+     "wrong": [
+      "cherche",
+      "cherchez",
+      "cherchent"
+     ],
+     "hint": "chercher"
     },
     {
-     "text": "Ils [parlent] italien.",
-     "tr": "Ellos hablan italiano.",
-     "skill": "present-er"
+     "text": "Paul [aime] la musique.",
+     "tr": "A Paul le gusta la música.",
+     "skill": "present-er",
+     "wrong": [
+      "aimes",
+      "aiment",
+      "lui aime"
+     ],
+     "hint": "aimer"
     },
     {
-     "text": "Nous [commençons] à huit heures.",
-     "tr": "Empezamos a las ocho.",
-     "skill": "present-er"
+     "text": "[Il] [y] [a] trois chambres.",
+     "tr": "Hay tres habitaciones.",
+     "skill": "il-y-a",
+     "wrong": [
+      "Il a",
+      "Ils sont",
+      "Il y ont"
+     ]
     },
     {
-     "text": "[Il] [y] [a] une lampe dans le salon.",
-     "tr": "Hay una lámpara en la sala.",
-     "skill": "il-y-a"
+     "text": "Le sac est [sous] la table.",
+     "tr": "El bolso está debajo de la mesa.",
+     "skill": "il-y-a",
+     "wrong": [
+      "sur",
+      "sous de",
+      "dans"
+     ]
     },
     {
-     "text": "Le livre est [sur] la table.",
-     "tr": "El libro está sobre la mesa.",
-     "skill": "il-y-a"
+     "text": "La lampe est [à] [côté] [du] lit.",
+     "tr": "La lámpara está al lado de la cama.",
+     "skill": "il-y-a",
+     "wrong": [
+      "à côté de le",
+      "à côté le",
+      "à côté de"
+     ]
     },
     {
-     "text": "Le sac est [sous] la chaise.",
-     "tr": "El bolso está debajo de la silla.",
-     "skill": "il-y-a"
-    },
-    {
-     "text": "Il n'y a pas [de] jardin.",
-     "tr": "No hay jardín.",
-     "skill": "il-y-a"
-    },
-    {
-     "text": "La télé est [devant] le canapé.",
-     "tr": "La tele está delante del sofá.",
-     "skill": "il-y-a"
+     "text": "[Il] [n'y] [a] [pas] de chaises.",
+     "tr": "No hay sillas.",
+     "skill": "il-y-a",
+     "wrong": [
+      "Il ne y a pas",
+      "Il n'a pas",
+      "Il y a pas des"
+     ]
     },
     {
      "text": "Le jardin est [derrière] la maison.",
      "tr": "El jardín está detrás de la casa.",
-     "skill": "il-y-a"
+     "skill": "il-y-a",
+     "wrong": [
+      "devant",
+      "derrière de",
+      "sous"
+     ]
     },
     {
-     "text": "Je mange [du] pain.",
-     "tr": "Como pan.",
-     "skill": "partitif"
+     "text": "Je bois [de] [l'eau].",
+     "tr": "Tomo agua.",
+     "skill": "partitif",
+     "wrong": [
+      "l'eau",
+      "de eau",
+      "du eau"
+     ]
     },
     {
-     "text": "Tu veux [de] [la] confiture ?",
-     "tr": "¿Quieres mermelada?",
-     "skill": "partitif"
+     "text": "Tu veux [du] fromage ?",
+     "tr": "¿Quieres queso?",
+     "skill": "partitif",
+     "wrong": [
+      "le",
+      "de la",
+      "de"
+     ]
     },
     {
-     "text": "Il boit [de] [l'] eau.",
-     "tr": "Él toma agua.",
-     "skill": "partitif"
+     "text": "Il ne mange pas [de] viande.",
+     "tr": "Él no come carne.",
+     "skill": "partitif",
+     "wrong": [
+      "de la",
+      "la",
+      "du"
+     ]
     },
     {
-     "text": "Nous mangeons [des] légumes.",
-     "tr": "Comemos verduras.",
-     "skill": "partitif"
+     "text": "Nous achetons [de] [la] soupe.",
+     "tr": "Compramos sopa.",
+     "skill": "partitif",
+     "wrong": [
+      "du",
+      "la",
+      "de"
+     ]
     },
     {
-     "text": "Elle ne mange pas [de] viande.",
-     "tr": "Ella no come carne.",
-     "skill": "partitif"
+     "text": "Je mets [du] beurre sur le pain.",
+     "tr": "Le pongo mantequilla al pan.",
+     "skill": "partitif",
+     "wrong": [
+      "de la",
+      "le",
+      "de"
+     ]
     },
     {
-     "text": "J'aime [le] fromage.",
-     "tr": "Me gusta el queso.",
-     "skill": "partitif"
-    },
-    {
-     "text": "J'aime [ce] pantalon.",
-     "tr": "Me gusta este pantalón.",
-     "skill": "demonstratifs"
-    },
-    {
-     "text": "[Cette] chemise est belle.",
-     "tr": "Esta camisa es bonita.",
-     "skill": "demonstratifs"
+     "text": "[Cet] homme est mon oncle.",
+     "tr": "Este hombre es mi tío.",
+     "skill": "demonstratifs",
+     "wrong": [
+      "Ce",
+      "Cette",
+      "Ces"
+     ]
     },
     {
      "text": "[Ces] chaussures sont chères.",
      "tr": "Estos zapatos son caros.",
-     "skill": "demonstratifs"
+     "skill": "demonstratifs",
+     "wrong": [
+      "Cettes",
+      "Cette",
+      "Ses"
+     ]
     },
     {
-     "text": "[Cet] hôtel est grand.",
-     "tr": "Este hotel es grande.",
-     "skill": "demonstratifs"
+     "text": "Je prends [cette] jupe.",
+     "tr": "Me llevo esta falda.",
+     "skill": "demonstratifs",
+     "wrong": [
+      "cet",
+      "ce",
+      "ces"
+     ]
     },
     {
-     "text": "Je prends [ça].",
-     "tr": "Me llevo esto.",
-     "skill": "demonstratifs"
+     "text": "[Cet] appartement est très clair.",
+     "tr": "Este apartamento es muy iluminado.",
+     "skill": "demonstratifs",
+     "wrong": [
+      "Ce",
+      "Cette",
+      "Ces"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "[Cette] robe est jolie.",
-     "tr": "Este vestido es lindo.",
-     "skill": "demonstratifs"
+     "text": "Combien coûte [ce] manteau ?",
+     "tr": "¿Cuánto cuesta este abrigo?",
+     "skill": "demonstratifs",
+     "wrong": [
+      "cet",
+      "cette",
+      "ces"
+     ]
     },
     {
-     "text": "Je [vais] à la gare.",
-     "tr": "Voy a la estación.",
-     "skill": "aller-a"
+     "text": "Nous allons [au] marché.",
+     "tr": "Vamos al mercado.",
+     "skill": "aller-a",
+     "wrong": [
+      "à le",
+      "à la",
+      "en"
+     ]
     },
     {
-     "text": "Tu [vas] au cinéma ?",
-     "tr": "¿Vas al cine?",
-     "skill": "aller-a"
+     "text": "Je vais [à] [la] piscine.",
+     "tr": "Voy a la piscina.",
+     "skill": "aller-a",
+     "wrong": [
+      "au",
+      "à",
+      "en"
+     ]
     },
     {
-     "text": "Nous [allons] à la piscine.",
-     "tr": "Vamos a la piscina.",
-     "skill": "aller-a"
+     "text": "Mes parents [vont] à l'église.",
+     "tr": "Mis papás van a la iglesia.",
+     "skill": "aller-a",
+     "wrong": [
+      "va",
+      "allent",
+      "allons"
+     ],
+     "hint": "aller"
     },
     {
-     "text": "Ils vont [au] cinéma.",
-     "tr": "Ellos van al cine.",
-     "skill": "aller-a"
+     "text": "Elle va [aux] toilettes.",
+     "tr": "Ella va al baño.",
+     "skill": "aller-a",
+     "wrong": [
+      "à les",
+      "au",
+      "à la"
+     ]
     },
     {
-     "text": "Elle va [à] [l'] église.",
-     "tr": "Ella va a la iglesia.",
-     "skill": "aller-a"
+     "text": "Vous [allez] à la plage ?",
+     "tr": "¿Ustedes van a la playa?",
+     "skill": "aller-a",
+     "wrong": [
+      "vont",
+      "aller",
+      "allons"
+     ],
+     "hint": "aller"
     },
     {
-     "text": "Je vais [chez] Paul.",
-     "tr": "Voy a la casa de Paul.",
-     "skill": "aller-a"
+     "text": "Paul, [ferme] la porte !",
+     "tr": "¡Paul, cierra la puerta!",
+     "skill": "imperatif",
+     "wrong": [
+      "fermes",
+      "fermez",
+      "fermer"
+     ],
+     "hint": "fermer"
     },
     {
-     "text": "[Tournez] à gauche, madame.",
-     "tr": "Gire a la izquierda, señora.",
-     "skill": "imperatif"
+     "text": "[Allons] au cinéma !",
+     "tr": "¡Vamos al cine!",
+     "skill": "imperatif",
+     "wrong": [
+      "Allez",
+      "Vamos",
+      "Vont"
+     ]
     },
     {
-     "text": "[Traverse] la rue !",
-     "tr": "¡Cruza la calle!",
-     "skill": "imperatif"
+     "text": "[Ne] [mange] [pas] ça !",
+     "tr": "¡No comas eso!",
+     "skill": "imperatif",
+     "wrong": [
+      "Ne manges pas",
+      "Ne pas mange",
+      "Non mange"
+     ]
     },
     {
-     "text": "[Prenez] la rue à droite.",
-     "tr": "Tome la calle a la derecha.",
-     "skill": "imperatif"
+     "text": "Monsieur, [prenez] la première rue.",
+     "tr": "Señor, tome la primera calle.",
+     "skill": "imperatif",
+     "wrong": [
+      "prends",
+      "prendez",
+      "prendre"
+     ],
+     "hint": "prendre"
     },
     {
-     "text": "[Va] tout droit !",
-     "tr": "¡Sigue derecho!",
-     "skill": "imperatif"
-    },
-    {
-     "text": "[Continuez] jusqu'à la place.",
-     "tr": "Siga hasta la plaza.",
-     "skill": "imperatif"
-    },
-    {
-     "text": "[Prends] le métro !",
-     "tr": "¡Toma el metro!",
-     "skill": "imperatif"
-    },
-    {
-     "text": "Je [fais] du vélo le dimanche.",
-     "tr": "Monto en bicicleta los domingos.",
-     "skill": "faire-jouer"
-    },
-    {
-     "text": "Ils [font] du sport.",
-     "tr": "Ellos hacen deporte.",
-     "skill": "faire-jouer"
-    },
-    {
-     "text": "Vous [faites] du sport ?",
-     "tr": "¿Usted hace deporte?",
-     "skill": "faire-jouer"
+     "text": "[Écoute] le professeur, Léa.",
+     "tr": "Escucha al profesor, Léa.",
+     "skill": "imperatif",
+     "wrong": [
+      "Écoutes",
+      "Écoutez",
+      "Écouter"
+     ]
     },
     {
      "text": "Il joue [au] football.",
      "tr": "Él juega fútbol.",
-     "skill": "faire-jouer"
+     "skill": "faire-jouer",
+     "wrong": [
+      "du",
+      "le",
+      "à le"
+     ]
     },
     {
      "text": "Elle joue [de] [la] guitare.",
-     "tr": "Ella toca la guitarra.",
-     "skill": "faire-jouer"
+     "tr": "Ella toca guitarra.",
+     "skill": "faire-jouer",
+     "wrong": [
+      "à la",
+      "la",
+      "au"
+     ]
     },
     {
-     "text": "Tu joues [du] piano ?",
-     "tr": "¿Tocas piano?",
-     "skill": "faire-jouer"
+     "text": "Nous [faisons] du sport le samedi.",
+     "tr": "Hacemos deporte los sábados.",
+     "skill": "faire-jouer",
+     "wrong": [
+      "jouons",
+      "fasons",
+      "font"
+     ],
+     "hint": "faire",
+     "freeOrder": true
     },
     {
-     "text": "Je [peux] venir demain.",
-     "tr": "Puedo venir mañana.",
-     "skill": "pouvoir-vouloir"
+     "text": "Vous [faites] du vélo ?",
+     "tr": "¿Ustedes montan en bicicleta?",
+     "skill": "faire-jouer",
+     "wrong": [
+      "faisez",
+      "font",
+      "jouez"
+     ],
+     "hint": "faire"
     },
     {
-     "text": "Tu [veux] sortir ce soir ?",
-     "tr": "¿Quieres salir esta noche?",
-     "skill": "pouvoir-vouloir"
+     "text": "Je fais [de] [la] randonnée.",
+     "tr": "Hago senderismo.",
+     "skill": "faire-jouer",
+     "wrong": [
+      "du",
+      "la",
+      "à la"
+     ]
     },
     {
-     "text": "Elle [sait] nager.",
-     "tr": "Ella sabe nadar.",
-     "skill": "pouvoir-vouloir"
+     "text": "Nous [voulons] une table pour deux.",
+     "tr": "Queremos una mesa para dos.",
+     "skill": "pouvoir-vouloir",
+     "wrong": [
+      "veulons",
+      "voulez",
+      "pouvons"
+     ],
+     "hint": "vouloir"
     },
     {
-     "text": "Vous [pouvez] répéter, s'il vous plaît ?",
-     "tr": "¿Puede repetir, por favor?",
-     "skill": "pouvoir-vouloir"
+     "text": "Ils [peuvent] venir demain.",
+     "tr": "Ellos pueden venir mañana.",
+     "skill": "pouvoir-vouloir",
+     "wrong": [
+      "pouvent",
+      "peut",
+      "veulent"
+     ],
+     "hint": "pouvoir",
+     "freeOrder": true
     },
     {
-     "text": "Ils ne [savent] pas danser.",
-     "tr": "No saben bailar.",
-     "skill": "pouvoir-vouloir"
+     "text": "Tu [peux] ouvrir la fenêtre ?",
+     "tr": "¿Puedes abrir la ventana?",
+     "skill": "pouvoir-vouloir",
+     "wrong": [
+      "peut",
+      "veux",
+      "pouvez"
+     ],
+     "hint": "pouvoir"
     },
     {
-     "text": "Il [veut] jouer au football.",
-     "tr": "Quiere jugar fútbol.",
-     "skill": "pouvoir-vouloir"
+     "text": "Elle [veut] dormir.",
+     "tr": "Ella quiere dormir.",
+     "skill": "pouvoir-vouloir",
+     "wrong": [
+      "veux",
+      "peut",
+      "voulez"
+     ],
+     "hint": "vouloir"
     },
     {
-     "text": "Il [fait] beau aujourd'hui.",
-     "tr": "Hoy hace buen tiempo.",
-     "skill": "il-fait"
+     "text": "Je [ne] [peux] [pas] sortir.",
+     "tr": "No puedo salir.",
+     "skill": "pouvoir-vouloir",
+     "wrong": [
+      "ne pas peux",
+      "peux ne pas",
+      "ne veux pas"
+     ]
     },
     {
-     "text": "Il [pleut] souvent à Bogota.",
-     "tr": "Llueve a menudo en Bogotá.",
-     "skill": "il-fait"
+     "text": "[Il] [fait] froid ce matin.",
+     "tr": "Hace frío esta mañana.",
+     "skill": "il-fait",
+     "wrong": [
+      "Il est",
+      "C'est",
+      "Il y a"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Il [neige] en hiver.",
-     "tr": "Nieva en invierno.",
-     "skill": "il-fait"
-    },
-    {
-     "text": "Il [y] [a] du vent.",
+     "text": "[Il] [y] [a] du vent.",
      "tr": "Hace viento.",
-     "skill": "il-fait"
+     "skill": "il-fait",
+     "wrong": [
+      "Il fait",
+      "Il est",
+      "C'est"
+     ]
     },
     {
-     "text": "[En] été, il fait chaud.",
-     "tr": "En verano hace calor.",
-     "skill": "il-fait"
+     "text": "[Il] [neige] à la montagne.",
+     "tr": "Nieva en la montaña.",
+     "skill": "il-fait",
+     "wrong": [
+      "Il fait neige",
+      "Neige",
+      "C'est neige"
+     ]
     },
     {
-     "text": "[Au] printemps, il fait beau.",
-     "tr": "En primavera hace buen tiempo.",
-     "skill": "il-fait"
+     "text": "[Il] [fait] trente degrés.",
+     "tr": "Hace treinta grados.",
+     "skill": "il-fait",
+     "wrong": [
+      "Il est",
+      "Il y a",
+      "Ils font"
+     ]
     },
     {
-     "text": "Je [vais] aller à la plage.",
-     "tr": "Voy a ir a la playa.",
-     "skill": "futur-proche"
+     "text": "En été, [il] [fait] très chaud.",
+     "tr": "En verano hace mucho calor.",
+     "skill": "il-fait",
+     "wrong": [
+      "il est",
+      "il a",
+      "fait"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Il [va] pleuvoir demain.",
-     "tr": "Va a llover mañana.",
-     "skill": "futur-proche"
+     "text": "Nous [allons] [partir] demain.",
+     "tr": "Vamos a salir mañana.",
+     "skill": "futur-proche",
+     "wrong": [
+      "allons à partir",
+      "allons partons",
+      "partir allons"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Nous [allons] partir à la montagne.",
-     "tr": "Nos vamos a ir a la montaña.",
-     "skill": "futur-proche"
+     "text": "Tu [vas] [prendre] le train ?",
+     "tr": "¿Vas a tomar el tren?",
+     "skill": "futur-proche",
+     "wrong": [
+      "vas à prendre",
+      "vas prends",
+      "va prendre"
+     ]
     },
     {
-     "text": "Tu [vas] prendre un parapluie ?",
-     "tr": "¿Vas a llevar un paraguas?",
-     "skill": "futur-proche"
+     "text": "Ils [vont] [acheter] une maison.",
+     "tr": "Van a comprar una casa.",
+     "skill": "futur-proche",
+     "wrong": [
+      "vont à acheter",
+      "va acheter",
+      "vont achètent"
+     ]
     },
     {
-     "text": "Ils ne [vont] pas venir.",
-     "tr": "No van a venir.",
-     "skill": "futur-proche"
+     "text": "Je [ne] [vais] [pas] [travailler].",
+     "tr": "No voy a trabajar.",
+     "skill": "futur-proche",
+     "wrong": [
+      "vais ne pas travailler",
+      "ne vais travailler pas",
+      "ne vais pas à travailler"
+     ]
     },
     {
-     "text": "Vous [allez] faire un pique-nique ?",
-     "tr": "¿Van a hacer un pícnic?",
-     "skill": "futur-proche"
-    },
-    {
-     "text": "[Est-ce] [que] le train part à huit heures ?",
-     "tr": "¿El tren sale a las ocho?",
-     "skill": "questions"
-    },
-    {
-     "text": "[Où] est la gare ?",
-     "tr": "¿Dónde está la estación?",
-     "skill": "questions"
+     "text": "Vous [allez] [voir] la mer.",
+     "tr": "Ustedes van a ver el mar.",
+     "skill": "futur-proche",
+     "wrong": [
+      "allez à voir",
+      "allez voyez",
+      "vont voir"
+     ]
     },
     {
      "text": "[Quand] est-ce que tu pars ?",
      "tr": "¿Cuándo te vas?",
-     "skill": "questions"
+     "skill": "questions",
+     "wrong": [
+      "Quant",
+      "Où",
+      "Quel"
+     ]
     },
     {
-     "text": "[Combien] coûte le billet ?",
-     "tr": "¿Cuánto cuesta el tiquete?",
-     "skill": "questions"
+     "text": "[Pourquoi] est-ce qu'il part ?",
+     "tr": "¿Por qué se va él?",
+     "skill": "questions",
+     "wrong": [
+      "Parce que",
+      "Quoi",
+      "Pour que"
+     ]
     },
     {
-     "text": "[Pourquoi] tu voyages en avion ?",
-     "tr": "¿Por qué viajas en avión?",
-     "skill": "questions"
+     "text": "[Qu'est-ce] [que] tu manges ?",
+     "tr": "¿Qué comes?",
+     "skill": "questions",
+     "wrong": [
+      "Est-ce que",
+      "Quoi",
+      "Quel"
+     ]
     },
     {
-     "text": "[Qu'est-ce] [que] tu fais demain ?",
-     "tr": "¿Qué haces mañana?",
-     "skill": "questions"
+     "text": "[Quel] est ton numéro de téléphone ?",
+     "tr": "¿Cuál es tu número de teléfono?",
+     "skill": "questions",
+     "wrong": [
+      "Qui",
+      "Quelle",
+      "Que"
+     ]
     },
     {
-     "text": "J'ai mal [à] [la] tête.",
-     "tr": "Me duele la cabeza.",
-     "skill": "avoir-mal"
-    },
-    {
-     "text": "Il a mal [au] dos.",
-     "tr": "Le duele la espalda.",
-     "skill": "avoir-mal"
+     "text": "[Est-ce] [que] tu aimes le café ?",
+     "tr": "¿Te gusta el café?",
+     "skill": "questions",
+     "wrong": [
+      "Qu'est-ce que",
+      "Est que",
+      "Qui est-ce que"
+     ]
     },
     {
      "text": "Elle a mal [aux] dents.",
-     "tr": "Le duelen los dientes.",
-     "skill": "avoir-mal"
+     "tr": "A ella le duelen los dientes.",
+     "skill": "avoir-mal",
+     "wrong": [
+      "les",
+      "à les",
+      "au"
+     ]
     },
     {
-     "text": "Tu as mal [à] [l'] oreille ?",
-     "tr": "¿Te duele el oído?",
-     "skill": "avoir-mal"
+     "text": "Tu as mal [au] pied ?",
+     "tr": "¿Te duele el pie?",
+     "skill": "avoir-mal",
+     "wrong": [
+      "à le",
+      "le",
+      "à la"
+     ]
     },
     {
-     "text": "J'ai mal [au] ventre.",
-     "tr": "Me duele la barriga.",
-     "skill": "avoir-mal"
+     "text": "[J'ai] [mal] à la gorge.",
+     "tr": "Me duele la garganta.",
+     "skill": "avoir-mal",
+     "wrong": [
+      "Je suis mal",
+      "Me fait mal",
+      "J'ai malade"
+     ]
     },
     {
-     "text": "Nous avons mal [aux] jambes.",
-     "tr": "Nos duelen las piernas.",
-     "skill": "avoir-mal"
+     "text": "J'ai mal [à] [l'] oreille.",
+     "tr": "Me duele el oído.",
+     "skill": "avoir-mal",
+     "wrong": [
+      "au",
+      "à la",
+      "l'"
+     ]
     },
     {
-     "text": "Il [faut] dormir huit heures.",
-     "tr": "Hay que dormir ocho horas.",
-     "skill": "il-faut"
+     "text": "Mon père [a] [mal] au genou.",
+     "tr": "A mi papá le duele la rodilla.",
+     "skill": "avoir-mal",
+     "wrong": [
+      "est mal",
+      "fait mal",
+      "a malade"
+     ]
     },
     {
-     "text": "Tu [dois] prendre ce médicament.",
-     "tr": "Tienes que tomar este medicamento.",
-     "skill": "il-faut"
+     "text": "Il faut [manger] des légumes.",
+     "tr": "Hay que comer verduras.",
+     "skill": "il-faut",
+     "wrong": [
+      "mange",
+      "à manger",
+      "de manger"
+     ],
+     "hint": "manger"
     },
     {
-     "text": "Il ne [faut] pas fumer ici.",
-     "tr": "No se puede fumar aquí.",
-     "skill": "il-faut"
+     "text": "Vous [devez] rester au lit.",
+     "tr": "Usted tiene que quedarse en cama.",
+     "skill": "il-faut",
+     "wrong": [
+      "doivez",
+      "doit",
+      "devoir"
+     ],
+     "hint": "devoir"
     },
     {
-     "text": "Vous [devez] vous reposer.",
-     "tr": "Usted tiene que descansar.",
-     "skill": "il-faut"
+     "text": "[Il] [ne] [faut] [pas] fumer ici.",
+     "tr": "No se debe fumar aquí.",
+     "skill": "il-faut",
+     "wrong": [
+      "Il faut pas de",
+      "Ne faut pas",
+      "Il ne pas faut"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Nous [devons] partir tôt.",
-     "tr": "Tenemos que salir temprano.",
-     "skill": "il-faut"
+     "text": "Je [dois] partir maintenant.",
+     "tr": "Tengo que irme ahora.",
+     "skill": "il-faut",
+     "wrong": [
+      "doit",
+      "dois de",
+      "devois"
+     ],
+     "hint": "devoir",
+     "freeOrder": true
     },
     {
-     "text": "Elle [doit] aller chez le médecin.",
-     "tr": "Ella tiene que ir al médico.",
-     "skill": "il-faut"
+     "text": "Ils [doivent] prendre un médicament.",
+     "tr": "Ellos tienen que tomar un medicamento.",
+     "skill": "il-faut",
+     "wrong": [
+      "devent",
+      "doit",
+      "dois"
+     ],
+     "hint": "devoir"
     },
     {
-     "text": "[J'ai] mangé au restaurant.",
-     "tr": "Comí en el restaurante.",
-     "skill": "passe-compose"
+     "text": "Nous [avons] [regardé] un film.",
+     "tr": "Vimos una película.",
+     "skill": "passe-compose",
+     "wrong": [
+      "avons regarder",
+      "sommes regardé",
+      "avons regardons"
+     ]
     },
     {
-     "text": "Tu [as] vu le film ?",
-     "tr": "¿Viste la película?",
-     "skill": "passe-compose"
-    },
-    {
-     "text": "Nous [avons] passé une bonne journée.",
-     "tr": "Pasamos un buen día.",
-     "skill": "passe-compose"
-    },
-    {
-     "text": "Je [suis] allé à la plage.",
-     "tr": "Fui a la playa.",
-     "skill": "passe-compose"
-    },
-    {
-     "text": "Elle [est] partie hier.",
+     "text": "Elle [est] [partie] hier.",
      "tr": "Ella se fue ayer.",
-     "skill": "passe-compose"
+     "skill": "passe-compose",
+     "wrong": [
+      "a parti",
+      "est parti",
+      "a partie"
+     ],
+     "freeOrder": true
     },
     {
-     "text": "Ils [sont] restés chez eux.",
-     "tr": "Se quedaron en su casa.",
-     "skill": "passe-compose"
+     "text": "Je [n'ai] [pas] [dormi].",
+     "tr": "No dormí.",
+     "skill": "passe-compose",
+     "wrong": [
+      "n'ai dormi pas",
+      "ne suis pas dormi",
+      "n'ai pas dormir"
+     ]
+    },
+    {
+     "text": "Ils [ont] [fait] une fête.",
+     "tr": "Hicieron una fiesta.",
+     "skill": "passe-compose",
+     "wrong": [
+      "sont fait",
+      "ont faisé",
+      "ont faire"
+     ]
+    },
+    {
+     "text": "Mon frère [est] [arrivé] en retard.",
+     "tr": "Mi hermano llegó tarde.",
+     "skill": "passe-compose",
+     "wrong": [
+      "a arrivé",
+      "est arriver",
+      "est arrivée"
+     ]
     }
-   ],
-   "choices": [
-    "tu",
-    "vous",
-    "Salut",
-    "Bonjour",
-    "monsieur",
-    "s'il",
-    "plaît",
-    "À",
-    "demain",
-    "Bonsoir",
-    "suis",
-    "es",
-    "est",
-    "sommes",
-    "êtes",
-    "sont",
-    "à",
-    "en",
-    "au",
-    "de",
-    "du",
-    "ai",
-    "as",
-    "a",
-    "avons",
-    "avez",
-    "ont",
-    "J'ai",
-    "ne",
-    "n'",
-    "pas",
-    "d'",
-    "le",
-    "la",
-    "l'",
-    "les",
-    "un",
-    "une",
-    "des",
-    "Le",
-    "La",
-    "L'",
-    "Les",
-    "mon",
-    "ma",
-    "mes",
-    "ton",
-    "ta",
-    "tes",
-    "son",
-    "sa",
-    "ses",
-    "notre",
-    "nos",
-    "votre",
-    "vos",
-    "leur",
-    "leurs",
-    "Ma",
-    "Mes",
-    "Leurs",
-    "petit",
-    "petite",
-    "grand",
-    "grande",
-    "gentil",
-    "gentille",
-    "beau",
-    "belle",
-    "vieux",
-    "vieille",
-    "heures",
-    "heure",
-    "et",
-    "demie",
-    "quart",
-    "moins",
-    "midi",
-    "minuit",
-    "me",
-    "m'",
-    "te",
-    "t'",
-    "se",
-    "s'",
-    "nous",
-    "parle",
-    "parles",
-    "parlons",
-    "parlez",
-    "parlent",
-    "commence",
-    "commençons",
-    "mangeons",
-    "il",
-    "y",
-    "sur",
-    "sous",
-    "dans",
-    "devant",
-    "derrière",
-    "Il",
-    "ce",
-    "cet",
-    "cette",
-    "ces",
-    "ça",
-    "Cette",
-    "Ces",
-    "Cet",
-    "vais",
-    "vas",
-    "va",
-    "allons",
-    "allez",
-    "vont",
-    "aux",
-    "chez",
-    "tourne",
-    "tournez"
    ],
    "sampleBySkill": true,
    "optional": true,
