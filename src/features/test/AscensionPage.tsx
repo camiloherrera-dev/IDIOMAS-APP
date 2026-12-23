@@ -40,7 +40,8 @@ export function AscensionPage() {
   // la animación del ascenso, lista desde que se abre la prueba
   const nextSeal = rank ? Math.min(rank.rank + 1, RANKS.length - 1) : undefined;
   useEffect(() => {
-    if (nextSeal !== undefined) void preloadImages(stampImages(hankoAsset(`imprint-rank-${nextSeal}.webp`)));
+    if (nextSeal !== undefined)
+      void preloadImages(stampImages(hankoAsset(`imprint-rank-${nextSeal}.webp`), nextSeal - 1, nextSeal));
   }, [nextSeal]);
 
   const level = rank?.nextLevel?.id;

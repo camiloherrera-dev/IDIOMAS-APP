@@ -106,7 +106,7 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
                   cur ? 'border-[var(--hk-accent)] bg-[var(--hk-surface)]' : 'border-transparent',
                 )}
               >
-                <Mascot rank={i} size={30} ghost={!got} mood={cur ? 'happy' : 'normal'} />
+                <Mascot rank={i} size={30} ghost={!got} />
                 <span
                   className={cn(
                     'mt-0.5 text-[10.5px] leading-tight',
@@ -151,7 +151,7 @@ function Hero({ rank, lang, name }: { rank: Rank; lang: LanguagePack; name: stri
   return (
     <>
       <div className="relative mx-auto w-fit">
-        <Mascot rank={rank.rank} cls={rank.index} size={104} mood="happy" />
+        <Mascot rank={rank.rank} cls={rank.index} size={104} />
         {/* si la clase lleva algo en la mano derecha (pincel, cincel), el sello se corre para no taparlo */}
         <SekiEmblem
           size={74}

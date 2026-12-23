@@ -1,6 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { cn } from '@/components/ui/cn';
 import { playStamp } from '@/core/audio';
+import { mascotBody, mascotFeet, mascotHappy } from './Mascot';
 import { imagesReady, preloadImages } from '@/core/preload';
 
 const ASSET = (name: string) => `${import.meta.env.BASE_URL}hanko/${name}`;
@@ -8,11 +9,11 @@ const ASSET = (name: string) => `${import.meta.env.BASE_URL}hanko/${name}`;
 /** lo máximo que se espera a las imágenes antes de sellar */
 const IMAGES_WAIT_MS = 2500;
 /** todas las imágenes de la escena: conviene pedirlas (preloadImages) unas pantallas antes de mostrarla */
-export const stampImages = (imprintSrc: string) => [
-  ASSET('mascot-body.webp'),
-  ASSET('mascot-feet.webp'),
+export const stampImages = (imprintSrc: string, rank = 0, happyRank = rank) => [
+  mascotBody(rank),
+  mascotFeet(rank),
   imprintSrc,
-  ASSET('mascot-happy.webp'),
+  mascotHappy(happyRank),
 ];
 
 /** momentos de la animación (ms): el sello cae, golpea, se queda un instante y se va */
@@ -29,6 +30,10 @@ export interface SealStampHandle {
 }
 
 interface Props {
+  /** material de la mascota mientras sella (0 = Madera) */
+  rank?: number;
+  /** material con el que celebra: en un ascenso, el nuevo */
+  happyRank?: number;
   /** marca que queda en el papel (imagen con fondo transparente) */
   imprintSrc: string;
   imprintAlt: string;
@@ -47,7 +52,7 @@ interface Props {
  * celebra. La usan el pacto de la bienvenida (se toca para sellar) y el ascenso de rango (sella sola).
  */
 export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
-  { imprintSrc, imprintAlt, zoneLabel, prompt, autoStartMs, onPhase, className },
+  { rank = 0, happyRank = rank, imprintSrc, imprintAlt, zoneLabel, prompt, autoStartMs, onPhase, className },
   ref,
 ) {
   // Se anima siempre, aunque el sistema pida reducir movimiento (en Windows, «Efectos de animación» apagados lo
@@ -72,17 +77,17 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
   };
 
   useEffect(() => {
-    void preloadImages(stampImages(imprintSrc));
+    void preloadImages(stampImages(imprintSrc, rank, happyRank));
     const t = timers.current;
     return () => {
       waiting.current = false;
       t.forEach((id) => window.clearTimeout(id));
     };
-  }, [imprintSrc]);
+  }, [imprintSrc, rank, happyRank]);
 
   const seal = () => {
     if (phaseRef.current !== 'idle' || waiting.current) return;
-    const srcs = stampImages(imprintSrc);
+    const srcs = stampImages(imprintSrc, rank, happyRank);
     if (imagesReady(srcs)) return start();
     // con mala red las imágenes pueden no haber llegado: se espera un poco antes de saltar (y si no llegan, se sella igual)
     waiting.current = true;
@@ -134,7 +139,7 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
       <div className="relative z-10 flex h-[6.6rem] w-[6.5rem] shrink-0 items-end justify-center">
         {done ? (
           <img
-            src={ASSET('mascot-happy.webp')}
+            src={mascotHappy(happyRank)}
             decoding="sync"
             alt=""
             width={104}
@@ -153,8 +158,8 @@ export const SealStamp = forwardRef<SealStampHandle, Props>(function SealStamp(
               <span className="pact-shadow" />
               <div className="pact-y">
                 <div className="pact-body">
-                  <img className="pact-feet" src={ASSET('mascot-feet.webp')} alt="" width={85} height={100} />
-                  <img src={ASSET('mascot-body.webp')} alt="" width={85} height={100} />
+                  <img className="pact-feet" src={mascotFeet(rank)} alt="" width={85} height={100} />
+                  <img src={mascotBody(rank)} alt="" width={85} height={100} />
                 </div>
               </div>
             </div>
