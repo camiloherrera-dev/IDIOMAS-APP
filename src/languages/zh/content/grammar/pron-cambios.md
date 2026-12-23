@@ -31,7 +31,6 @@ Delante de cualquier otro tono, el tercero se queda **bajo**, sin subir: 老师 
 不要 | bù yào → suena bú yào | no querer
 不吃 | bù chī | no comer (no cambia)
 不来 | bù lái | no venir (no cambia)
-不好 | bù hǎo | no estar bien (no cambia)
 ```
 
 ## 3. 一 (yī)
@@ -46,7 +45,7 @@ Delante de cualquier otro tono, el tercero se queda **bajo**, sin subir: 老师 
 一样 | yī yàng → suena yí yàng | igual
 一天 | yī tiān → suena yì tiān | un día
 一年 | yī nián → suena yì nián | un año
-一起 | yī qǐ → suena yì qǐ | juntos
+一点儿 | yī diǎnr → suena yì diǎnr | un poco
 ```
 
 ## Qué hacer con esto
