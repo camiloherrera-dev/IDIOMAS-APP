@@ -116,8 +116,9 @@ function cancelSpeech() {
 }
 
 function play(utterances: SpeechSynthesisUtterance[], opts: SpeakOptions) {
-  stopClips();
+  // primero el turno y luego el corte: quien estaba sonando avisa su final sabiendo que ya lo relevaron
   const my = ++generation;
+  stopClips();
   let started = false;
   let finished = false;
   const finish = () => {
@@ -330,8 +331,8 @@ export function clipUrl(text: string, locale: string, pitch = 1, reading?: strin
 
 /** reproduce varios audios seguidos; si uno no carga, `fallback` lee todo con la voz del navegador */
 function playClips(urls: string[], rate: number, opts: SpeakOptions, fallback: () => void) {
-  stopClips();
   const my = ++generation;
+  stopClips();
   cancelSpeech();
   const el = (clipEl ??= new Audio());
   let i = 0;
@@ -468,8 +469,53 @@ function speakSequenceNow(parts: SpeechPart[], locale: string, { rate = 0.9, ...
     play(us, opts);
   };
   const urls = parts.map((part) => clipUrl(part.text, locale, part.pitch ?? 1));
-  if (parts.length > 0 && urls.every(Boolean)) playClips(urls as string[], rate, opts, tts);
-  else tts();
+  if (parts.length === 0 || !urls.some(Boolean)) return tts();
+  if (urls.every(Boolean)) return playClips(urls as string[], rate, opts, tts);
+
+  // A medias (falta el audio de algún turno): lo grabado suena grabado y solo lo que falta lo lee la voz del
+  // navegador. Antes, con un solo turno sin audio, todo el diálogo sonaba con la voz robótica.
+  urls.forEach((u) => u && void fetchClip(u));
+  const steps: { urls?: string[]; part?: SpeechPart }[] = [];
+  parts.forEach((part, i) => {
+    const u = urls[i];
+    const last = steps[steps.length - 1];
+    if (u && last?.urls) last.urls.push(u);
+    else steps.push(u ? { urls: [u] } : { part });
+  });
+  let n = 0;
+  let begun = false;
+  let mine = generation;
+  const ended = () => opts.onEnd?.();
+  const stepOpts = (): SpeakOptions => ({
+    onStart: () => {
+      if (!begun) {
+        begun = true;
+        opts.onStart?.();
+      }
+    },
+    onBlocked: () => opts.onBlocked?.(),
+    onEnd: () => {
+      // otro audio tomó el relevo (o se cortó): la cadena termina aquí
+      if (generation !== mine || ++n >= steps.length) ended();
+      else run();
+    },
+  });
+  const speakPart = (part: SpeechPart, o: SpeakOptions) => {
+    if (!ttsSupported() || !part.text.trim()) return o.onEnd?.();
+    const u = new SpeechSynthesisUtterance(part.text);
+    u.lang = locale;
+    u.rate = rate;
+    u.pitch = part.pitch ?? 1;
+    play([u], o);
+  };
+  const run = () => {
+    const step = steps[n];
+    const o = stepOpts();
+    if (step.urls) playClips(step.urls, rate, o, () => o.onEnd?.());
+    else speakPart(step.part as SpeechPart, o);
+    mine = generation;
+  };
+  run();
 }
 
 export function stopSpeaking(): void {

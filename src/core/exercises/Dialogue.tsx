@@ -21,6 +21,8 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
 
   const count = useRef(0);
   const limit = data.maxPlays;
+  // una pregunta escrita en español (niveles iniciales) no se lee con la voz del idioma que se estudia: se muestra
+  const silentQuestion = data.questionFirst || /^[¿¡]/.test(data.question.trim());
   const play = useCallback(() => {
     if (limit && count.current >= limit) return;
     setPlaying(true);
@@ -29,7 +31,7 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
     speakSequence(
       [
         ...data.turns.map((t) => ({ text: t.text, pitch: PITCH[t.s] })),
-        ...(data.questionFirst ? [] : [{ text: data.question, pitch: 1 }]),
+        ...(silentQuestion ? [] : [{ text: data.question, pitch: 1 }]),
       ],
       lang.locale,
       {
@@ -37,7 +39,7 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
         onEnd: () => setPlaying(false),
       },
     );
-  }, [data, lang.locale, rate, limit]);
+  }, [data, lang.locale, rate, limit, silentQuestion]);
 
   // intento de reproducción automática (iOS puede exigir un toque)
   // con límite de escuchas (pruebas) no se reproduce solo: en iOS el audio sin toque puede no sonar y gastaría una escucha
@@ -78,7 +80,9 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
                 ? 'Ya puedes leer lo que dicen.'
                 : plays > 1
                   ? 'En el examen real suena una sola vez. A la tercera escucha aparece el texto.'
-                  : 'La pregunta se oye al final.'}
+                  : silentQuestion
+                    ? 'Escucha y responde la pregunta.'
+                    : 'La pregunta se oye al final.'}
         </p>
       </div>
 
@@ -101,7 +105,7 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
         className={cn(
           'font-semibold',
           lang.script === 'hanzi' ? 'font-han text-xl' : 'text-lg',
-          !checked && plays < 1 && !data.questionFirst && 'invisible',
+          !checked && plays < 1 && !silentQuestion && 'invisible',
         )}
       >
         {data.question}

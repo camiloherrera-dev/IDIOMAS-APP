@@ -231,6 +231,35 @@ describe('audio pregrabado', () => {
     expect(synth.spoken).toHaveLength(0);
   });
 
+  it('si a un diálogo le falta el audio de un turno, lo grabado suena grabado y solo ese turno usa la voz', async () => {
+    const { audio, synth } = await loadClips({ '你好|p1.15': 'aaa0000001', 他们说什么: 'aaa0000003' });
+    const onEnd = vi.fn();
+    const onStart = vi.fn();
+    audio.speakSequence([{ text: '你好', pitch: 1.15 }, { text: '你好吗', pitch: 0.85 }, { text: '他们说什么' }], 'zh-CN', {
+      onEnd,
+      onStart,
+    });
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(FakeAudio.instances[0].played).toEqual(['/audio/zh/aaa0000001.mp3', '/audio/zh/aaa0000003.mp3']);
+    expect(synth.spoken.map((u) => u.text)).toEqual(['你好吗']);
+    expect(onStart).toHaveBeenCalledOnce();
+    expect(onEnd).toHaveBeenCalledOnce();
+  });
+
+  it('cortar un diálogo a medias avisa el final una sola vez y no sigue con el resto', async () => {
+    const { audio, synth } = await loadClips({ '你好|p1.15': 'aaa0000001', 他们说什么: 'aaa0000003' });
+    const onEnd = vi.fn();
+    audio.speakSequence([{ text: '你好', pitch: 1.15 }, { text: '你好吗', pitch: 0.85 }, { text: '他们说什么' }], 'zh-CN', {
+      onEnd,
+    });
+    await vi.advanceTimersByTimeAsync(10);
+    audio.stopSpeaking();
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(onEnd).toHaveBeenCalledOnce();
+    expect(synth.spoken).toHaveLength(0);
+    expect(FakeAudio.instances[0].played).toHaveLength(1);
+  });
+
   it('el primer toque estrena el reproductor con un silencio (Safari deja sonar solo después)', async () => {
     const { audio } = await loadClips({ 谢谢: 'abc1234567' });
     audio.unlockSpeechOnFirstGesture();
@@ -331,10 +360,11 @@ describe('audio pregrabado', () => {
       'zh-CN',
       { onEnd },
     );
-    await vi.advanceTimersByTimeAsync(300);
-    // la voz grave (0.85) no existe en la lista: todo el diálogo cae a la voz del navegador
-    expect(FakeAudio.instances[0]?.played ?? []).toHaveLength(0);
-    expect(synth.spoken).toHaveLength(2);
+    await vi.advanceTimersByTimeAsync(600);
+    // la voz grave (0.85) no existe en la lista: solo ese turno lo lee la voz del navegador
+    expect(FakeAudio.instances[0].played).toEqual(['/audio/zh/a000000002.mp3']);
+    expect(synth.spoken).toHaveLength(1);
+    FakeAudio.instances[0].played = [];
 
     audio.speakSequence(
       [
