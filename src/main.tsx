@@ -22,12 +22,12 @@ registerSW({ immediate: true });
 // Si el error llega porque la página se está yendo (el navegador corta sus cargas), no se hace nada.
 let leaving = false;
 window.addEventListener('pagehide', () => (leaving = true));
-window.addEventListener('vite:preloadError', (event) => {
+window.addEventListener('vite:preloadError', () => {
   if (leaving) return;
   const KEY = 'lingo-reloaded-at';
   const last = Number(sessionStorage.getItem(KEY) ?? 0);
   if (Date.now() - last < 30_000) return; // ya se intentó: no entrar en un ciclo
-  event.preventDefault();
+  // sin preventDefault: con él, el import() daría `undefined` y React fallaría con un error que no dice la causa
   setTimeout(() => {
     if (leaving) return;
     sessionStorage.setItem(KEY, String(Date.now()));

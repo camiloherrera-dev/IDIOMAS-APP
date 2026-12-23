@@ -6,10 +6,11 @@ const SHOTS = process.env.E2E_SHOTS;
  * - audio y trazos no disponibles en los navegadores de prueba;
  * - en WebKit, `page.goto` corta las cargas en curso de la página anterior y Safari informa el
  *   import o la hoja de estilos abortados. Si el contenido de verdad no cargara, las aserciones
- *   de la prueba (textos, lecciones, ejercicios) fallarían antes.
+ *   de la prueba (textos, lecciones, ejercicios) fallarían antes. Con un fetch cortado dice «…localhost… due to
+ *   access control checks»: solo se ignora en localhost, un fallo de CORS con otro servidor sí cuenta.
  */
 export const IGNORED_ERRORS =
-  /speechSynthesis|hanzi-writer-data|Failed to load resource|Importing a module script failed|Unable to preload CSS|\[contenido \w+\]/i;
+  /localhost:\d+\/\S* due to access control checks|speechSynthesis|hanzi-writer-data|Failed to load resource|Importing a module script failed|Unable to preload CSS|\[contenido \w+\]/i;
 
 export const shot = async (page: Page, name: string) => {
   if (!SHOTS) return;
