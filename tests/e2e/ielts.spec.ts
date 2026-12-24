@@ -20,7 +20,10 @@ test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Lis
   await shot(page, 'ielts-inicio');
 
   // Reading
-  await page.getByRole('button', { name: /^Reading/ }).first().click();
+  await page
+    .getByRole('button', { name: /^Reading/ })
+    .first()
+    .click();
   await page.getByRole('button', { name: 'Empezar' }).click();
   await expect(page.getByTestId('ielts-clock')).toContainText('60:0');
   await shot(page, 'ielts-reading');
@@ -37,7 +40,10 @@ test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Lis
   await page.getByRole('button', { name: 'Volver' }).click();
 
   // Listening: cada parte suena una vez y no se vuelve atrás
-  await page.getByRole('button', { name: /^Listening/ }).first().click();
+  await page
+    .getByRole('button', { name: /^Listening/ })
+    .first()
+    .click();
   await expect(page.getByText(/una sola vez/)).toBeVisible();
   await page.getByRole('button', { name: 'Empezar' }).click();
   for (let part = 1; part <= 4; part++) {
@@ -68,4 +74,18 @@ test('IELTS simulacro 2: aparece en el inicio y Reading carga con sus tipos de p
   await shot(page, 'ielts-e2-reading');
   await page.getByRole('tab', { name: 'Passage 3' }).click();
   await expect(page.getByRole('heading', { name: 'Spacing out: why cramming fails' })).toBeVisible();
+});
+
+test('IELTS simulacro 3: Reading con titulares y banco de palabras, y Listening con plano', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.route('**/audio/en/ielts/*.mp3', (r) => r.fulfill({ status: 200, contentType: 'audio/mpeg', body: silence }));
+  await onboard(page, 'Inglés');
+  await page.goto('/ielts');
+  await expect(page.getByText(/Simulacro 3/)).toBeVisible();
+  await page.goto('/ielts/e3/reading');
+  await page.getByRole('button', { name: 'Empezar' }).click();
+  await expect(page.getByRole('heading', { name: 'The disappearing dark' })).toBeVisible();
+  await shot(page, 'ielts-e3-reading');
+  await page.getByRole('tab', { name: 'Passage 2' }).click();
+  await expect(page.getByRole('heading', { name: /White gold/ })).toBeVisible();
 });
