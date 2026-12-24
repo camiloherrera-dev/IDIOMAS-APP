@@ -20,7 +20,7 @@ test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Lis
   await shot(page, 'ielts-inicio');
 
   // Reading
-  await page.getByRole('button', { name: /^Reading/ }).click();
+  await page.getByRole('button', { name: /^Reading/ }).first().click();
   await page.getByRole('button', { name: 'Empezar' }).click();
   await expect(page.getByTestId('ielts-clock')).toContainText('60:0');
   await shot(page, 'ielts-reading');
@@ -37,7 +37,7 @@ test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Lis
   await page.getByRole('button', { name: 'Volver' }).click();
 
   // Listening: cada parte suena una vez y no se vuelve atrás
-  await page.getByRole('button', { name: /^Listening/ }).click();
+  await page.getByRole('button', { name: /^Listening/ }).first().click();
   await expect(page.getByText(/una sola vez/)).toBeVisible();
   await page.getByRole('button', { name: 'Empezar' }).click();
   for (let part = 1; part <= 4; part++) {
@@ -53,4 +53,19 @@ test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Lis
   await expect(page.getByTestId('ielts-result')).toContainText('1 de 40');
   await shot(page, 'ielts-listening-resultado');
   expect(errors).toEqual([]);
+});
+
+test('IELTS simulacro 2: aparece en el inicio y Reading carga con sus tipos de pregunta', async ({ page }) => {
+  test.setTimeout(120_000);
+  await onboard(page, 'Inglés');
+  await page.goto('/ielts');
+  await expect(page.getByText(/Simulacro 2/)).toBeVisible();
+  await expect(page.getByText('Te faltan 2 exámenes')).toHaveCount(0);
+  await page.goto('/ielts/e2/reading');
+  await page.getByRole('button', { name: 'Empezar' }).click();
+  await expect(page.getByTestId('ielts-clock')).toContainText('60:0');
+  await expect(page.getByRole('heading', { name: 'Rebuilding a river: the beavers of Eskmoor' })).toBeVisible();
+  await shot(page, 'ielts-e2-reading');
+  await page.getByRole('tab', { name: 'Passage 3' }).click();
+  await expect(page.getByRole('heading', { name: 'Spacing out: why cramming fails' })).toBeVisible();
 });

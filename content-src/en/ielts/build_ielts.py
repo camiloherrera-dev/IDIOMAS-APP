@@ -20,8 +20,8 @@ def mc(n, stem, opts, ans, ev, why):
 def match(n, item, ans, ev): return {'n': n, 'kind': 'match', 'item': item, 'answer': ans, 'evidence': ev}
 def tfng(n, st, a, ev, v): return {'n': n, 'kind': 'tfng', 'variant': v, 'statement': st, 'answer': a, 'evidence': ev}
 def pool(items): return [{'id': i, 'text': t} for i, t in items]
-def transcript(turns):
-    names = {'bf_emma': 'Receptionist', 'bm_george': 'Caller', 'am_michael': 'Warden', 'bf_isabella': 'Maya', 'bm_daniel': 'Tom', 'am_adam': 'Dr Patel', 'bm_lewis': 'Lecturer'}
+def transcript(turns, names=None):
+    names = names or {'bf_emma': 'Receptionist', 'bm_george': 'Caller', 'am_michael': 'Warden', 'bf_isabella': 'Maya', 'bm_daniel': 'Tom', 'am_adam': 'Dr Patel', 'bm_lewis': 'Lecturer'}
     mono = len({t[0] for t in turns}) == 1
     return '\n\n'.join(t[1] if mono else f"{names[t[0]]}: {t[1]}" for t in turns)
 
