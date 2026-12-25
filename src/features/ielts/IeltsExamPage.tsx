@@ -16,6 +16,8 @@ import { loadIeltsExam } from './exams';
 const PREVIEW_S = 30;
 const CHECK_S = 30;
 const FINAL_CHECK_S = 120;
+/** segundos sin que el audio avance para ofrecer una salida */
+const STALL_S = 6;
 
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
@@ -47,6 +49,7 @@ function Listening({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, cle
   const [part, setPart] = useState(0);
   const [stage, setStage] = useState<'intro' | 'preview' | 'audio' | 'check'>('intro');
   const [blocked, setBlocked] = useState(false);
+  const [stalled, setStalled] = useState(false);
   const audio = useRef<HTMLAudioElement | null>(null);
   const answersRef = useRef(answers);
   answersRef.current = answers;
@@ -60,8 +63,28 @@ function Listening({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, cle
     const a = audio.current;
     if (!a) return;
     setBlocked(false);
+    setStalled(false);
+    // tras un fallo de red hay que volver a cargarlo; sigue desde donde se cortó, no desde el principio
+    if (a.error) {
+      const at = a.currentTime;
+      a.load();
+      if (at) a.currentTime = at;
+    }
     a.play().catch(() => setBlocked(true));
   }, []);
+  // si el audio se corta (red, dispositivo sin sonido), nadie debe quedarse atrapado en «Escuchando…»
+  useEffect(() => {
+    if (stage !== 'audio') return;
+    let pos = -1;
+    let still = 0;
+    const t = setInterval(() => {
+      const now = audio.current?.currentTime ?? 0;
+      still = now === pos ? still + 1 : 0;
+      pos = now;
+      setStalled(still >= STALL_S);
+    }, 1000);
+    return () => clearInterval(t);
+  }, [stage, part]);
   const left = useCountdown(stage === 'preview' ? PREVIEW_S : stage === 'check' ? (last ? FINAL_CHECK_S : CHECK_S) : null, () => {
     if (stage === 'preview') playAudio();
     else next();
@@ -128,7 +151,22 @@ function Listening({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, cle
           Empezar el audio ya
         </Button>
       )}
-      {stage === 'audio' && blocked && <Button onClick={playAudio}>Toca para empezar el audio</Button>}
+      {stage === 'audio' && blocked && !stalled && <Button onClick={playAudio}>Toca para empezar el audio</Button>}
+      {stage === 'audio' && stalled && (
+        <div className="grid gap-3 rounded-xl bg-accent-soft p-4" role="alert">
+          <p className="text-sm">
+            <b>El audio no avanza.</b> Revisa tu conexión y el volumen. Tus respuestas siguen aquí.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <Button size="sm" onClick={playAudio}>
+              Reintentar
+            </Button>
+            <Button size="sm" variant="ghost" onClick={() => setStage('check')}>
+              Seguir sin el audio
+            </Button>
+          </div>
+        </div>
+      )}
       {stage === 'check' && (
         <Button variant="secondary" onClick={next}>
           {last ? 'Terminar el examen' : 'Pasar a la siguiente parte'}
