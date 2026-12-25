@@ -88,7 +88,7 @@ test('niveles cerrados: sin permiso no llegan; con un código se abren, funciona
 
   // el simulacro del IELTS llega del servidor
   await page.goto('/ielts');
-  await expect(page.getByRole('button', { name: /^Reading/ })).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByRole('button', { name: /^Reading/ }).first()).toBeVisible({ timeout: 20_000 });
   await pickSecondLevel(page);
 
   // sin conexión con el servidor: el nivel sigue en el dispositivo

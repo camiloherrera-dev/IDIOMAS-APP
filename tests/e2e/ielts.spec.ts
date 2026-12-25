@@ -1,17 +1,36 @@
 import { readFileSync } from 'node:fs';
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 import { IGNORED_ERRORS, onboard, shot } from './helpers';
 
 const silence = readFileSync('tests/fixtures/silence.mp3');
 
+/**
+ * Reproductor simulado. Safari baja el audio por fuera de `page.route`: sonaría el real, de 4 minutos, y la prueba no
+ * llegaría al final. `termina`: acaba enseguida; `cortado`: dice que suena, pero no avanza. Se cambia con `setAudio`.
+ */
+const fakeAudio = (page: Page, mode: 'termina' | 'cortado') =>
+  page.addInitScript((m) => {
+    const w = window as unknown as { __audio: string };
+    w.__audio = m;
+    HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+      if (w.__audio === 'termina') setTimeout(() => this.dispatchEvent(new Event('ended')), 300);
+      return Promise.resolve();
+    };
+  }, mode);
+const setAudio = (page: Page, mode: 'termina' | 'cortado') =>
+  page.evaluate((m) => void ((window as unknown as { __audio: string }).__audio = m), mode);
+
 test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Listening con audio de una sola vez', async ({
   page,
+  browserName,
 }) => {
   test.setTimeout(240_000);
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => m.type() === 'error' && !IGNORED_ERRORS.test(m.text()) && errors.push(m.text()));
+  // en Chrome suena un MP3 de verdad (medio segundo de silencio)
   await page.route('**/audio/en/ielts/*.mp3', (r) => r.fulfill({ status: 200, contentType: 'audio/mpeg', body: silence }));
+  if (browserName === 'webkit') await fakeAudio(page, 'termina');
 
   await onboard(page, 'Inglés');
   await page.goto('/ielts');
@@ -51,11 +70,7 @@ test('IELTS: inicio con la advertencia de C1, Reading con reloj y resultado, Lis
     if (part === 1) await shot(page, 'ielts-listening-parte1');
     await page.getByRole('button', { name: 'Empezar el audio ya' }).click();
     const next = page.getByRole('button', { name: part === 4 ? 'Terminar el examen' : 'Pasar a la siguiente parte' });
-    // en un equipo sin salida de sonido (la CI con Safari) el audio no avanza: se usa la salida que da la app
-    const skip = page.getByRole('button', { name: 'Seguir sin el audio' });
-    await expect(next.or(skip)).toBeVisible({ timeout: 20_000 });
-    if (await skip.isVisible()) await skip.click();
-    await expect(next).toBeVisible();
+    await expect(next).toBeVisible({ timeout: 15_000 });
     if (part === 1) await page.getByLabel('Pregunta 1', { exact: true }).fill('pottery');
     await next.click();
   }
@@ -96,11 +111,8 @@ test('IELTS simulacro 3: Reading con titulares y banco de palabras, y Listening 
   await expect(page.getByRole('heading', { name: /White gold/ })).toBeVisible();
 });
 
-test('IELTS Listening: si el audio falla, se puede reintentar o seguir', async ({ page, browserName }) => {
-  let broken = true;
-  await page.route('**/audio/en/ielts/*.mp3', (r) =>
-    broken ? r.fulfill({ status: 503, body: '' }) : r.fulfill({ status: 200, contentType: 'audio/mpeg', body: silence }),
-  );
+test('IELTS Listening: si el audio se corta, se puede reintentar o seguir', async ({ page }) => {
+  await fakeAudio(page, 'cortado');
   await onboard(page, 'Inglés');
   await page.goto('/ielts/e1/listening');
   await page.getByRole('button', { name: 'Empezar' }).click();
@@ -112,13 +124,10 @@ test('IELTS Listening: si el audio falla, se puede reintentar o seguir', async (
   await expect(page.getByLabel('Pregunta 1', { exact: true })).toHaveValue('pottery');
   await page.getByRole('button', { name: 'Pasar a la siguiente parte' }).click();
 
-  // en la parte 2 la red vuelve: reintentar lo hace sonar y termina solo
+  // en la parte 2 vuelve: al reintentar suena, termina y se sigue como siempre
   await page.getByRole('button', { name: 'Empezar el audio ya' }).click();
   await expect(page.getByText('El audio no avanza.')).toBeVisible({ timeout: 15_000 });
-  broken = false;
+  await setAudio(page, 'termina');
   await page.getByRole('button', { name: 'Reintentar' }).click();
-  const next = page.getByRole('button', { name: 'Pasar a la siguiente parte' });
-  const skip = page.getByRole('button', { name: 'Seguir sin el audio' });
-  // Safari en la CI no tiene salida de sonido: ahí el audio nunca avanza
-  await expect(browserName === 'webkit' ? next.or(skip) : next).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByRole('button', { name: 'Pasar a la siguiente parte' })).toBeVisible();
 });
