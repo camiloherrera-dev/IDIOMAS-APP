@@ -17,11 +17,15 @@ describe('simulacros IELTS (contenido propio)', () => {
     describe(e.id, () => {
       it('cada hueco escrito tiene su respuesta en el guion o en el texto', () => {
         for (const part of [...e.listening, ...e.reading]) {
-          const source = squash('transcript' in part ? part.transcript : part.passage.paragraphs.map((p) => p.text).join(' '));
+          const audio = 'transcript' in part;
+          const source = squash(audio ? part.transcript : part.passage.paragraphs.map((p) => p.text).join(' ')).replace(
+            /(\d) (\d{3})\b/g,
+            '$1$2',
+          );
           for (const q of part.sets.flatMap((s) => s.questions)) {
             if (q.kind !== 'fill') continue;
-            const wordsOnly = q.answers.filter((a) => !/\d/.test(a));
-            if (!wordsOnly.length) continue; // cifras: el guion las dice con letras
+            const wordsOnly = audio ? q.answers.filter((a) => !/\d/.test(a)) : q.answers.map((a) => a.replace(/,/g, ''));
+            if (!wordsOnly.length) continue; // en audio las cifras se dicen con letras
             expect(
               wordsOnly.some((a) => source.includes(squash(a))),
               `pregunta ${q.n}`,

@@ -7,10 +7,13 @@ import numpy as np, sherpa_onnx, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 spec = importlib.util.spec_from_file_location('gen_audio', f'{ROOT}/scripts/audio/gen_audio.py'); ga = importlib.util.module_from_spec(spec); spec.loader.exec_module(ga)
-import e1_listening as L
+import importlib
+EXAM = sys.argv[sys.argv.index('--exam') + 1] if '--exam' in sys.argv else 'e1'
+L = importlib.import_module(f'{EXAM}_listening')
 
 models = sys.argv[1]
 only = sys.argv[sys.argv.index('--only') + 1:] if '--only' in sys.argv else None
+if only and '--exam' in sys.argv: only = [o for o in only if o != EXAM and o != '--exam']
 OUT = f'{ROOT}/public/audio/en/ielts'; os.makedirs(OUT, exist_ok=True)
 d = glob.glob(f'{models}/kokoro-multi-lang-*')[0]
 tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
@@ -56,7 +59,7 @@ def render(key, turns):
     return bad
 
 report = {}
-for key, turns in [('e1-l1', L.P1_TURNS), ('e1-l2', L.P2_TURNS), ('e1-l3', L.P3_TURNS), ('e1-l4', L.P4_TURNS)]:
+for key, turns in [(f'{EXAM}-l1', L.P1_TURNS), (f'{EXAM}-l2', L.P2_TURNS), (f'{EXAM}-l3', L.P3_TURNS), (f'{EXAM}-l4', L.P4_TURNS)]:
     if only and key not in only: continue
     report[key] = [s for s, _ in render(key, turns)]
-json.dump(report, open(f'{HERE}/audio_report.json', 'w'), indent=1)
+json.dump(report, open(f'{HERE}/audio_report_{EXAM}.json', 'w'), indent=1)

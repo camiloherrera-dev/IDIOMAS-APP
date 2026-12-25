@@ -1,0 +1,1137 @@
+{
+ "id": "e2",
+ "title": "Simulacro 2 · Listening y Academic Reading",
+ "note": "Textos, audios y datos inventados para este simulacro: las personas, instituciones y cifras no son reales.",
+ "listening": [
+  {
+   "part": 1,
+   "title": "Hiring bicycles",
+   "audio": "e2-l1.mp3",
+   "accents": [
+    "us"
+   ],
+   "transcript": "Clerk: Greenway Cycle Hire, good morning. Daniel speaking.\n\nCustomer: Hi there. I'd like to book some bikes for a weekend trip, if you have any available. It would be for the second weekend in June.\n\nClerk: I think we can help with that. Can I take a name first?\n\nCustomer: Yes, it's Linda Okafor.\n\nClerk: Could you spell the surname for me?\n\nCustomer: Sure. O, K, A, F, O, R.\n\nClerk: Thanks, Linda. And a contact number, in case we need to reach you?\n\nCustomer: My mobile is oh seven seven double oh, nine double oh, four two nine.\n\nClerk: Four two nine.\n\nCustomer: Oh, sorry, I've got that wrong. It ends in four two seven.\n\nClerk: Four two seven. Got it. Now, how many bikes would you like?\n\nCustomer: Three. There's me, my husband and our daughter. Oh, hold on, my brother has just said he'd like to come too, so make it four, please.\n\nClerk: Four. Is your daughter a young child? We have smaller bikes for children.\n\nCustomer: She's eleven, so she'll need a child's bike, yes. But for the three adults I wanted to ask your advice. What types of bike do you have?\n\nClerk: We've got ordinary hybrid bikes, mountain bikes and electric bikes. It depends on where you're going.\n\nCustomer: We were thinking of hybrids, but the route has some long hills, and my husband had an operation on his knee last year. So I suppose electric would be better, even though they cost more.\n\nClerk: If there are hills, I'd definitely go electric. The price is twenty-eight pounds a day in the high season, but the high season doesn't start until the first of July, so for the second weekend in June it's twenty-two pounds a day.\n\nCustomer: That's much better than I expected. And the child's bike?\n\nClerk: That's a plain hybrid, eighteen pounds a day. Now, there's also a deposit. It used to be fifty pounds per bike, but we reduced it this year, so it's forty pounds for each bike. You get it back when you return the bikes undamaged.\n\nCustomer: That's fine.\n\nClerk: Where are you planning to go?\n\nCustomer: We want to cycle from here to Millford, stay overnight, and come back on Sunday.\n\nClerk: There are three ways to do it. The road is shortest, but I wouldn't recommend it, because it's very busy at weekends. The canal towpath is pretty, but it's long, and some of the surface is rough. The best option is the old railway path. It's quiet and almost completely flat, apart from a steep stretch just before you reach Millford, where the electric bikes will really help.\n\nCustomer: Then the railway path it is. We'd have to be on the road early, I suppose.\n\nClerk: We open at eight, but most people collect their bikes at nine thirty on Saturday morning.\n\nCustomer: We're driving over from Kingsford, so nine thirty might be a bit tight. Could we collect them at ten?\n\nClerk: Ten is fine, though I'd advise you not to leave it any later than that. The path gets busy by the middle of the day.\n\nCustomer: Understood. Ten it is.\n\nClerk: Do you need anything for your luggage? We can supply panniers, which are the bags that fit on either side of the back wheel, or you can have a basket for the front.\n\nCustomer: We'll be carrying clothes for two nights, so panniers would be best. We have our own helmets, so we won't need those.\n\nClerk: No problem. Last thing: I'll need to see some photo identification when you collect the bikes, either a passport or a driving licence.\n\nCustomer: I haven't got my driving licence at the moment, because it's being renewed. So I'll bring my passport.\n\nClerk: Perfect. I'll email you a confirmation this afternoon. Thank you for calling, Linda, and have a good trip.\n\nCustomer: Thanks very much. Goodbye.",
+   "sets": [
+    {
+     "id": "l1a",
+     "title": "Form completion",
+     "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+     "body": "# Greenway Cycle Hire: booking form\nSurname: {1}\nMobile: 07700 900 {2}\nNumber of bikes: {3}\nType of bike for adults: {4}\nPrice per day (adult bike): £{5}\nDeposit per bike: £{6}\nRoute: along the old {7} path\nCollection time on Saturday: {8} am\nAlso hire: {9}\nPhoto ID needed: a {10}",
+     "questions": [
+      {
+       "n": 1,
+       "kind": "fill",
+       "answers": [
+        "Okafor"
+       ],
+       "maxWords": 1,
+       "evidence": "O, K, A, F, O, R"
+      },
+      {
+       "n": 2,
+       "kind": "fill",
+       "answers": [
+        "427"
+       ],
+       "maxWords": 1,
+       "evidence": "she corrects herself: It ends in four two seven"
+      },
+      {
+       "n": 3,
+       "kind": "fill",
+       "answers": [
+        "4",
+        "four"
+       ],
+       "maxWords": 1,
+       "evidence": "make it four, please (she first said three)"
+      },
+      {
+       "n": 4,
+       "kind": "fill",
+       "answers": [
+        "electric",
+        "electric bikes"
+       ],
+       "maxWords": 2,
+       "evidence": "I suppose electric would be better (she first thought of hybrids)"
+      },
+      {
+       "n": 5,
+       "kind": "fill",
+       "answers": [
+        "22"
+       ],
+       "maxWords": 1,
+       "evidence": "for the second weekend in June it's twenty-two pounds a day (twenty-eight is the high-season price)"
+      },
+      {
+       "n": 6,
+       "kind": "fill",
+       "answers": [
+        "40"
+       ],
+       "maxWords": 1,
+       "evidence": "it's forty pounds for each bike (it used to be fifty)"
+      },
+      {
+       "n": 7,
+       "kind": "fill",
+       "answers": [
+        "railway",
+        "rail"
+       ],
+       "maxWords": 1,
+       "evidence": "The best option is the old railway path; she chooses it"
+      },
+      {
+       "n": 8,
+       "kind": "fill",
+       "answers": [
+        "10",
+        "10.00",
+        "10:00",
+        "10 am",
+        "ten"
+       ],
+       "maxWords": 2,
+       "evidence": "Could we collect them at ten? ... Ten it is"
+      },
+      {
+       "n": 9,
+       "kind": "fill",
+       "answers": [
+        "panniers"
+       ],
+       "maxWords": 1,
+       "evidence": "so panniers would be best"
+      },
+      {
+       "n": 10,
+       "kind": "fill",
+       "answers": [
+        "passport"
+       ],
+       "maxWords": 1,
+       "evidence": "I'll bring my passport (her driving licence is being renewed)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "A talk at a leisure centre",
+   "audio": "e2-l2.mp3",
+   "accents": [
+    "uk"
+   ],
+   "transcript": "Good evening, everyone, and welcome to the open evening at Eastgate Leisure Centre. I'm Martin Hale, the centre manager, and I'd like to spend the next few minutes telling you what has changed since we reopened, and what we can offer you.\n\nMost of you will know that we were closed for almost a year. People often assume we were extending the building, and we did add some new changing rooms, but that was a small job. The real reason was the roof over the main pool. Engineers found that the old roof was no longer safe, so it had to be replaced completely, and that couldn't be done while people were swimming underneath it.\n\nNow, membership. There are two kinds. Standard membership is thirty-four pounds a month, and you can use everything at the centre as often as you like. Flexi membership costs eighteen pounds a month, and it includes eight visits. Some people think Flexi is for people who work shifts, but that isn't really what it's designed for. It suits anyone who comes once or twice a week, because you won't be paying for visits you never make. If you expect to come more often than that, Standard is better value.\n\nThere's normally a joining fee of twenty-five pounds, but anyone who signs up before the end of this month won't have to pay it. We also offer a free personal session with a trainer, but that's only for people who take out a year's membership in one payment, so it doesn't apply to everyone. And members can bring a guest for free once a month, which is useful, but that's a benefit for people who've already joined.\n\nA word about getting here. We have a car park behind the building. The first two hours are free for everyone, and members can stay for four hours. There's no need to pay by app, as the machine takes coins and cards, so you can't be caught out. We'd still encourage you to cycle or walk if you can, because the car park does fill up on Saturday mornings.\n\nSafety in the pool is taken very seriously. Children under eight must always be accompanied in the water by an adult. They don't have to pass a swimming test, and armbands are allowed but not compulsory. Older children can swim on their own once they've shown a lifeguard that they can swim twenty-five metres.\n\nNow let me run through the classes, because the timetable has changed. Our aqua aerobics class used to be on Mondays, but it has moved to Tuesday evenings, because the new boxing fitness class has taken the Monday slot. Boxing fitness is very popular, so please book early. The beginners' swimming course for adults is on Thursday evenings. If you've always wanted to learn, this is a friendly group, and nobody will be watching you.\n\nOn Wednesdays we've started something rather different, which is walking football. It's a slower version of the game, and it's aimed at people over fifty. Some have not played for thirty years, and they're having a great time. Yoga was on the programme on Fridays, but we've had to cancel it for this term because the instructor has left, and we hope to bring it back in January.\n\nFinally, the weekend. On Saturday mornings we run a climbing session for families, on the new wall in the sports hall, with equipment provided. Children from six upwards can join with a parent. Sunday is a quieter day, and we use it for private hire, such as children's parties.\n\nIf you'd like to join tonight, my colleagues at the front desk can set you up in a few minutes. Thank you very much for coming, and I hope to see you in the pool.",
+   "sets": [
+    {
+     "id": "l2a",
+     "title": "Multiple choice",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "kind": "mc",
+       "stem": "The centre was closed last year because",
+       "options": [
+        "new changing rooms were being built.",
+        "the roof of the main pool had to be replaced.",
+        "the heating system had broken down."
+       ],
+       "answer": 1,
+       "evidence": "The real reason was the roof over the main pool",
+       "why": "The new changing rooms were only 'a small job'."
+      },
+      {
+       "n": 12,
+       "kind": "mc",
+       "stem": "According to the manager, Flexi membership is best for people who",
+       "options": [
+        "visit once or twice a week.",
+        "work shifts.",
+        "live outside the town."
+       ],
+       "answer": 0,
+       "evidence": "It suits anyone who comes once or twice a week",
+       "why": "He says it isn't really designed for shift workers."
+      },
+      {
+       "n": 13,
+       "kind": "mc",
+       "stem": "People who join before the end of the month will",
+       "options": [
+        "not pay a joining fee.",
+        "receive a free personal session.",
+        "be able to bring a guest."
+       ],
+       "answer": 0,
+       "evidence": "anyone who signs up before the end of this month won't have to pay it",
+       "why": "The free session is for annual payers; the guest is for existing members."
+      },
+      {
+       "n": 14,
+       "kind": "mc",
+       "stem": "What does the manager say about the car park?",
+       "options": [
+        "Visitors must pay using an app.",
+        "Members can stay longer without paying.",
+        "It never fills up."
+       ],
+       "answer": 1,
+       "evidence": "The first two hours are free for everyone, and members can stay for four hours",
+       "why": "Payment is by coins or cards, and it does fill up on Saturday mornings."
+      },
+      {
+       "n": 15,
+       "kind": "mc",
+       "stem": "Children under eight in the pool must",
+       "options": [
+        "pass a swimming test.",
+        "wear armbands.",
+        "be with an adult in the water."
+       ],
+       "answer": 2,
+       "evidence": "Children under eight must always be accompanied in the water by an adult",
+       "why": "They don't have to pass a test, and armbands are optional."
+      }
+     ]
+    },
+    {
+     "id": "l2b",
+     "title": "Matching",
+     "instructions": "On which day is each class held? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 16–20.",
+     "pool": [
+      {
+       "id": "A",
+       "text": "Monday"
+      },
+      {
+       "id": "B",
+       "text": "Tuesday"
+      },
+      {
+       "id": "C",
+       "text": "Wednesday"
+      },
+      {
+       "id": "D",
+       "text": "Thursday"
+      },
+      {
+       "id": "E",
+       "text": "Friday"
+      },
+      {
+       "id": "F",
+       "text": "Saturday"
+      }
+     ],
+     "poolTitle": "Days",
+     "questions": [
+      {
+       "n": 16,
+       "kind": "match",
+       "item": "Aqua aerobics",
+       "answer": "B",
+       "evidence": "it has moved to Tuesday evenings"
+      },
+      {
+       "n": 17,
+       "kind": "match",
+       "item": "Beginners' swimming for adults",
+       "answer": "D",
+       "evidence": "The beginners' swimming course for adults is on Thursday evenings"
+      },
+      {
+       "n": 18,
+       "kind": "match",
+       "item": "Boxing fitness",
+       "answer": "A",
+       "evidence": "the new boxing fitness class has taken the Monday slot"
+      },
+      {
+       "n": 19,
+       "kind": "match",
+       "item": "Walking football",
+       "answer": "C",
+       "evidence": "On Wednesdays we've started ... walking football"
+      },
+      {
+       "n": 20,
+       "kind": "match",
+       "item": "Family climbing",
+       "answer": "F",
+       "evidence": "On Saturday mornings we run a climbing session for families"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Planning a presentation",
+   "audio": "e2-l3.mp3",
+   "accents": [
+    "uk",
+    "us"
+   ],
+   "transcript": "Hannah: Hi, Ravi. Have you got a few minutes to plan our presentation on wave energy? We've only got a week.\n\nRavi: Sure. Where should we start? I'm still not completely clear why you suggested wave energy and not solar power.\n\nHannah: Everybody does solar. And my uncle was a fisherman, so I've always been curious about the sea. But what really decided it was reading that the technology is about thirty years behind wind power, and I wanted to find out why.\n\nRavi: That's an interesting angle. So the main question for the presentation is why it hasn't taken off.\n\nHannah: Exactly. I think the answer has three parts. Cost, reliability and the effect on the environment.\n\nRavi: I'd put reliability first. I found an article about a wave device that was installed off the north coast. It was destroyed by a storm in its first winter. The engineers had tested it in a tank, but they hadn't allowed for waves that big.\n\nHannah: That's a good case study. Actually, I'd rather use the one from the south-west, because there's a lot more data on it, and it ran for four years. We could compare the two.\n\nRavi: Okay, but I'd like to keep the north coast one as a short example. It makes the point quickly.\n\nHannah: Fine. Now, what do we say about cost?\n\nRavi: I read that a unit costs roughly three times as much as a wind turbine for the same output. But the price should come down if more are built. Wind power did exactly that.\n\nHannah: True, though I'm not sure the comparison is fair. A turbine can be built in a factory and driven to the site. Wave devices have to be anchored in rough water, which is expensive and dangerous.\n\nRavi: Good point. I suppose we can say both things and leave the audience to decide.\n\nHannah: Right. And on the environment, I looked at the research on marine life. I thought the main worry would be the noise, because noise harms whales, but the studies say the devices are quiet. The worry is the cables on the seabed, which can tangle with fishing nets.\n\nRavi: That's where your uncle's experience could come in. You could ask him what fishermen think.\n\nHannah: I'd thought of that. He's retired, but I'll phone him this weekend.\n\nRavi: Great. Now, the structure. How long have we got?\n\nHannah: Fifteen minutes in total, and then five minutes for questions. Dr Okonjo said she doesn't mind how we divide it, so long as both of us speak for about the same time.\n\nRavi: So I'll do the introduction. I'm good at getting people's attention. I thought I'd start with a short video of a big wave hitting a sea wall.\n\nHannah: Yes, that would work. I'm happy to leave that to you. And the explanation of how the devices actually work, I think I should do that, because I had to learn it for my physics module, and I've got a diagram that I drew.\n\nRavi: Perfect. Then the case studies, the north coast and the south-west. I'll take the storm one and you take the south-west one, since you've found the data.\n\nHannah: Agreed. The costs section is the hardest, because the figures vary so much between sources. I suggest we do that together, and one of us can talk while the other points to the graph.\n\nRavi: That sounds sensible. And the conclusion?\n\nHannah: I'd say we both do it. I'll summarise the three problems, and you can say what you think the future is. That way it ends on your opinion, which is more interesting than mine.\n\nRavi: Thanks, I think. What about the slides? Who's going to make them?\n\nHannah: I'll set up the template tonight, and we can both add to it. The thing I'm worried about is the practice. Last time we ran out of time at the end.\n\nRavi: That was because I spoke for too long on my part. I'll time myself this time.\n\nHannah: Let's do a run-through on Thursday, then, in the library, and ask Dr Okonjo for feedback on Friday.\n\nRavi: Sounds like a plan. I'll send you the video link this evening.",
+   "sets": [
+    {
+     "id": "l3a",
+     "title": "Multiple choice",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "kind": "mc",
+       "stem": "What finally made Hannah choose wave energy as the topic?",
+       "options": [
+        "Her uncle worked at sea.",
+        "Other students were doing solar power.",
+        "The technology is far less developed than wind power."
+       ],
+       "answer": 2,
+       "evidence": "what really decided it was reading that the technology is about thirty years behind wind power",
+       "why": "Her uncle and the popularity of solar are background reasons only."
+      },
+      {
+       "n": 22,
+       "kind": "mc",
+       "stem": "Why did Hannah want to use the south-west project as the main case study?",
+       "options": [
+        "It was in operation for longer.",
+        "It was more successful.",
+        "More information about it was available."
+       ],
+       "answer": 2,
+       "evidence": "there's a lot more data on it, and it ran for four years",
+       "why": "It did run for four years, but she gives the amount of data as her reason."
+      },
+      {
+       "n": 23,
+       "kind": "mc",
+       "stem": "What do the students decide about the north coast example?",
+       "options": [
+        "They will leave it out.",
+        "They will include it briefly.",
+        "They will compare it in detail with the south-west one."
+       ],
+       "answer": 1,
+       "evidence": "I'd like to keep the north coast one as a short example"
+      },
+      {
+       "n": 24,
+       "kind": "mc",
+       "stem": "What does Hannah say about comparing the cost of wave and wind power?",
+       "options": [
+        "The figures are the same for both.",
+        "The comparison may not be fair.",
+        "Wave power will soon be cheaper."
+       ],
+       "answer": 1,
+       "evidence": "I'm not sure the comparison is fair"
+      },
+      {
+       "n": 25,
+       "kind": "mc",
+       "stem": "What environmental problem does Hannah say is most serious?",
+       "options": [
+        "Noise harming whales.",
+        "Damage to fishing nets from cables.",
+        "Pollution from the anchors."
+       ],
+       "answer": 1,
+       "evidence": "The worry is the cables on the seabed, which can tangle with fishing nets",
+       "why": "She expected noise to be the main worry, but the studies say the devices are quiet."
+      }
+     ]
+    },
+    {
+     "id": "l3b",
+     "title": "Matching",
+     "instructions": "Who will present each part of the talk? Choose the correct letter, A, B or C, next to Questions 26–30. You may use any letter more than once.",
+     "pool": [
+      {
+       "id": "A",
+       "text": "Hannah"
+      },
+      {
+       "id": "B",
+       "text": "Ravi"
+      },
+      {
+       "id": "C",
+       "text": "Both of them"
+      }
+     ],
+     "poolTitle": "Speakers",
+     "questions": [
+      {
+       "n": 26,
+       "kind": "match",
+       "item": "Introduction",
+       "answer": "B",
+       "evidence": "So I'll do the introduction ... I'm happy to leave that to you"
+      },
+      {
+       "n": 27,
+       "kind": "match",
+       "item": "How the devices work",
+       "answer": "A",
+       "evidence": "the explanation of how the devices actually work, I think I should do that"
+      },
+      {
+       "n": 28,
+       "kind": "match",
+       "item": "Case study of the north coast device",
+       "answer": "B",
+       "evidence": "I'll take the storm one"
+      },
+      {
+       "n": 29,
+       "kind": "match",
+       "item": "Costs",
+       "answer": "C",
+       "evidence": "I suggest we do that together"
+      },
+      {
+       "n": 30,
+       "kind": "match",
+       "item": "Conclusion",
+       "answer": "C",
+       "evidence": "I'd say we both do it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "A lecture on green roofs",
+   "audio": "e2-l4.mp3",
+   "accents": [
+    "us"
+   ],
+   "transcript": "Good morning. Today's lecture is about green roofs, which are roofs covered with soil and plants, and the part they can play in keeping our cities cooler. I'll start with the problem they are meant to solve, then describe how a green roof is built, and finally look at what a recent study found.\n\nThe problem is known as the urban heat island effect. On a summer night, the centre of a large city can be several degrees warmer than the countryside around it. There are two main causes. The first is the materials that cities are built from. Dark surfaces such as asphalt and roof tiles absorb heat from the sun all day and release it slowly during the night. The second is the lack of plants. A tree or a lawn cools the air by releasing water vapour, and a large tree can release as much as four hundred litres a day. A city with few of them loses that effect.\n\nThe consequences are not just a matter of comfort. In a heatwave, hot nights are especially dangerous for elderly people, because their bodies don't get the chance to recover. In last summer's heatwave, electricity demand in the city rose by twelve per cent, since more people switched on air conditioning, and that in turn adds to the problem, because air conditioners push hot air out into the street.\n\nSo what is a green roof? In its simplest form, it has four layers. At the bottom is a waterproof membrane, to protect the building. Above that is a layer which drains away extra water, then a layer of soil, which engineers call the growing medium, and finally the plants. For a light roof, it's usually a mixture of low plants such as sedum, a type of succulent, which needs very little water. This kind of roof is thin, and only about ten centimetres deep. A deeper roof, with up to a metre of soil, can support shrubs, and even small trees, but it's much heavier, and the building must be strengthened to carry it.\n\nHow do green roofs cool a city? In three ways. Firstly, plants shade the roof, so the surface doesn't heat up as much. Secondly, as I said before, they release water vapour, which cools the air. And thirdly, the soil acts as insulation, so that less heat passes through the roof into the rooms below. The same insulation works in winter too, keeping heat inside, so there are savings on heating as well, about eight per cent in the Marlow buildings.\n\nLet me describe a study from the city of Marlow, which has been fitting green roofs since two thousand and twelve. Researchers placed temperature sensors on twelve buildings, six with green roofs and six with conventional ones. On the hottest day of the summer, the surface of a conventional roof reached sixty-eight degrees Celsius. The surface of a green roof only reached thirty-one. Inside, the top floor of a building with a green roof was on average three degrees cooler.\n\nThe effect on the air was smaller, but still measurable. When a single building has a green roof, the change in the street below is almost nothing. But the researchers calculated that if forty per cent of the roofs in a district were green, the air temperature at street level would fall by about one degree. That doesn't sound like much, but it's enough to reduce the number of very hot nights.\n\nThe researchers also looked at rainwater. A conventional roof sends water straight into the drains, and in a storm this can overload the sewers. A green roof holds the rain, and the plants use some of it. They found that green roofs kept about half of the rain that fell on them, and released the rest slowly.\n\nHowever, green roofs have disadvantages. The first is cost. Installing one costs roughly twice as much as a normal roof, though it lasts longer, because the plants protect the membrane from sunlight. The second is maintenance. Even sedum roofs need weeding and checking twice a year, and in a dry summer they may need watering. Finally, not every building can carry the weight.\n\nFor that reason, many cities now offer grants to building owners. In Marlow, the council pays a third of the cost, and the number of green roofs has doubled in five years. Next week, I'll look at a different approach to the same problem: planting street trees. Thank you.",
+   "sets": [
+    {
+     "id": "l4a",
+     "title": "Note completion",
+     "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+     "body": "# Green roofs and the urban heat island\nDark surfaces such as {31} store heat and release it at night\nA large tree can release up to {32} litres of water a day\nElectricity demand rose by {33} per cent in last summer's heatwave\nA thin green roof is mostly planted with {34}, and is about ten centimetres deep\nWinter heating savings in the Marlow buildings: about {35} per cent\nMarlow study: surface temperature of a green roof on the hottest day reached {36} degrees\nIf {37} per cent of roofs in a district were green, street temperature would fall by about one degree\nGreen roofs kept about half of the {38} that fell on them\nEven sedum roofs need weeding {39} a year\nMarlow council pays a {40} of the cost of installing a green roof",
+     "questions": [
+      {
+       "n": 31,
+       "kind": "fill",
+       "answers": [
+        "asphalt",
+        "roof tiles",
+        "tiles"
+       ],
+       "maxWords": 2,
+       "evidence": "Dark surfaces such as asphalt and roof tiles absorb heat from the sun all day and release it slowly during the night"
+      },
+      {
+       "n": 32,
+       "kind": "fill",
+       "answers": [
+        "400",
+        "four hundred"
+       ],
+       "maxWords": 1,
+       "evidence": "a large tree can release as much as four hundred litres a day"
+      },
+      {
+       "n": 33,
+       "kind": "fill",
+       "answers": [
+        "12",
+        "twelve"
+       ],
+       "maxWords": 1,
+       "evidence": "electricity demand in the city rose by twelve per cent"
+      },
+      {
+       "n": 34,
+       "kind": "fill",
+       "answers": [
+        "sedum"
+       ],
+       "maxWords": 1,
+       "evidence": "low plants such as sedum"
+      },
+      {
+       "n": 35,
+       "kind": "fill",
+       "answers": [
+        "8",
+        "eight"
+       ],
+       "maxWords": 1,
+       "evidence": "savings on heating as well, about eight per cent"
+      },
+      {
+       "n": 36,
+       "kind": "fill",
+       "answers": [
+        "31",
+        "thirty-one",
+        "thirty one"
+       ],
+       "maxWords": 1,
+       "evidence": "The surface of a green roof only reached thirty-one (a conventional roof reached sixty-eight)"
+      },
+      {
+       "n": 37,
+       "kind": "fill",
+       "answers": [
+        "40",
+        "forty"
+       ],
+       "maxWords": 1,
+       "evidence": "if forty per cent of the roofs in a district were green, the air temperature at street level would fall by about one degree"
+      },
+      {
+       "n": 38,
+       "kind": "fill",
+       "answers": [
+        "rain",
+        "rainwater",
+        "rain water"
+       ],
+       "maxWords": 1,
+       "evidence": "green roofs kept about half of the rain that fell on them"
+      },
+      {
+       "n": 39,
+       "kind": "fill",
+       "answers": [
+        "twice",
+        "2 times",
+        "two times",
+        "twice a year"
+       ],
+       "maxWords": 1,
+       "evidence": "Even sedum roofs need weeding and checking twice a year"
+      },
+      {
+       "n": 40,
+       "kind": "fill",
+       "answers": [
+        "third",
+        "a third",
+        "1/3",
+        "one third"
+       ],
+       "maxWords": 1,
+       "evidence": "the council pays a third of the cost"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "part": 1,
+   "passage": {
+    "title": "Rebuilding a river: the beavers of Eskmoor",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Four hundred years ago the beaver disappeared from the rivers of this country. It was hunted for its dense fur, and for an oily substance from its body that was used in medicines and perfume, until the last animals were killed in the sixteenth century. The rivers, however, changed with it. Without beavers to build dams, the streams of the uplands ran faster and straighter, and the wet woodland that once lined them was cleared for grazing. In recent years, a number of ecologists have argued that bringing the animal back could repair some of that damage. The idea has aroused strong feelings on both sides. The question is more than a matter of sentiment. Wetlands of the kind that beavers create store carbon, filter pollution and support a wide range of species, and much of the country's wet woodland has gone. Those who favour reintroduction see the beaver as a cheap and tireless engineer, working without wages in places where people cannot easily work. Those who oppose it see an animal that will behave in ways that no one can fully control."
+     },
+     {
+      "label": "B",
+      "text": "The most closely studied attempt is in the valley of Eskmoor. In 2016 the Eskmoor Rivers Trust released two beaver families into a fenced area of twelve hectares of wooded valley. The Trust chose an enclosed site deliberately. A fence meant that the animals could be watched throughout, and that no neighbouring land would be affected while the effects were still unknown. The beavers set to work at once. By the end of the first year they had built four dams, and four years later there were twenty-one, forming a chain of ponds along the stream. Before the release, the Trust held more than thirty public meetings and consulted every landowner within ten kilometres of the valley, a step that its director later described as the most important part of the whole project."
+     },
+     {
+      "label": "C",
+      "text": "The most striking results concern water. Dams hold back water when it rains and release it slowly, and the Trust's instruments showed that during storms the peak flow of water leaving the site was thirty-four per cent lower than it had been before the beavers arrived. The effect was just as clear in dry weather. In the summer of 2022, when two nearby streams without beavers stopped flowing altogether, the Eskmoor stream continued to run, fed by water stored in the ponds. The ponds also trapped silt, which meant that the water leaving the site was visibly cleaner than the water entering it."
+     },
+     {
+      "label": "D",
+      "text": "Wildlife responded quickly. The ponds provided breeding places for frogs, and counts of frogspawn rose to three times their earlier level within three years. Dragonflies and damselflies benefited too: the number of species recorded on the site rose from nine to twenty-three. The change that worried some observers was the effect on fish, since a dam could in theory prevent trout from travelling upstream to spawn. In practice, surveys found that during periods of high water the fish were able to pass over or around the dams, and young trout were found in the ponds in larger numbers than in the unmodified stretches of the stream. Birds followed. Within five years the site had been visited by species of duck that had not been seen in the valley for decades, and a pair of otters began to use the ponds. Researchers caution that these are early results from a single small site, and that wildlife populations rise and fall for many reasons. Nevertheless, the trend has been consistent from one year to the next."
+     },
+     {
+      "label": "E",
+      "text": "Not everyone is persuaded. Farmers in other parts of the country have pointed out that a beaver pond can flood fields that are higher up the valley, and that beavers bring down trees, including ones that landowners value. They can also dig into riverbanks and weaken them. The Trust has tried to answer these worries in practical ways. Pipes fitted through some dams keep water levels below a set height, and individual trees that are worth protecting are wrapped in wire mesh, which beavers cannot chew through. Where a farmer's land is flooded by the animals, a compensation fund pays for the lost crop."
+     },
+     {
+      "label": "F",
+      "text": "The government is now considering whether to allow beavers to be released into the wild. Any licence is likely to depend on the consent of the landowners involved, and the process is expected to take at least ten years. Supporters stress that the approach is not expensive. Monitoring the Eskmoor site costs about £60,000 a year, which, according to one estimate, is a small fraction of the cost of building the flood barriers that would be needed to achieve the same reduction in peak flow downstream. Critics reply that the comparison ignores the cost of compensation, which will rise as the number of beavers grows."
+     }
+    ]
+   },
+   "sets": [
+    {
+     "id": "r1a",
+     "title": "Matching information",
+     "instructions": "Reading Passage 1 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, next to Questions 1–5. You may use any letter more than once.",
+     "pool": [
+      {
+       "id": "A",
+       "text": "Paragraph A"
+      },
+      {
+       "id": "B",
+       "text": "Paragraph B"
+      },
+      {
+       "id": "C",
+       "text": "Paragraph C"
+      },
+      {
+       "id": "D",
+       "text": "Paragraph D"
+      },
+      {
+       "id": "E",
+       "text": "Paragraph E"
+      },
+      {
+       "id": "F",
+       "text": "Paragraph F"
+      }
+     ],
+     "questions": [
+      {
+       "n": 1,
+       "kind": "match",
+       "item": "a reason why the animals originally disappeared",
+       "answer": "A",
+       "evidence": "It was hunted for its dense fur, and for an oily substance from its body"
+      },
+      {
+       "n": 2,
+       "kind": "match",
+       "item": "the number of dams that had been built after four years",
+       "answer": "B",
+       "evidence": "four years later there were twenty-one"
+      },
+      {
+       "n": 3,
+       "kind": "match",
+       "item": "a comparison between streams with beavers and streams without them in a dry period",
+       "answer": "C",
+       "evidence": "two nearby streams without beavers stopped flowing altogether, the Eskmoor stream continued to run"
+      },
+      {
+       "n": 4,
+       "kind": "match",
+       "item": "a description of a way of protecting valuable trees",
+       "answer": "E",
+       "evidence": "individual trees that are worth protecting are wrapped in wire mesh"
+      },
+      {
+       "n": 5,
+       "kind": "match",
+       "item": "a comparison between the cost of the scheme and the cost of an alternative",
+       "answer": "F",
+       "evidence": "a small fraction of the cost of building the flood barriers"
+      }
+     ]
+    },
+    {
+     "id": "r1b",
+     "title": "Sentence endings",
+     "instructions": "Complete each sentence with the correct ending, A–H, from the box below. Write the correct letter next to Questions 6–9.",
+     "pool": [
+      {
+       "id": "A",
+       "text": "they hold back water during storms and release it slowly."
+      },
+      {
+       "id": "B",
+       "text": "it allowed the animals to be watched without affecting neighbouring land."
+      },
+      {
+       "id": "C",
+       "text": "during periods of high water they can pass over or around them."
+      },
+      {
+       "id": "D",
+       "text": "their land is flooded by beaver ponds."
+      },
+      {
+       "id": "E",
+       "text": "pipes have been fitted through some of the dams."
+      },
+      {
+       "id": "F",
+       "text": "the animals have damaged valuable trees."
+      },
+      {
+       "id": "G",
+       "text": "the ponds trap silt and clean the water."
+      },
+      {
+       "id": "H",
+       "text": "it stopped the animals from escaping onto farmland."
+      }
+     ],
+     "poolTitle": "Endings",
+     "questions": [
+      {
+       "n": 6,
+       "kind": "match",
+       "item": "The Trust released the beavers into a fenced area because",
+       "answer": "B",
+       "evidence": "A fence meant that the animals could be watched throughout, and that no neighbouring land would be affected"
+      },
+      {
+       "n": 7,
+       "kind": "match",
+       "item": "Dams reduce the risk of flooding downstream because",
+       "answer": "A",
+       "evidence": "Dams hold back water when it rains and release it slowly"
+      },
+      {
+       "n": 8,
+       "kind": "match",
+       "item": "Trout are able to travel upstream because",
+       "answer": "C",
+       "evidence": "during periods of high water the fish were able to pass over or around the dams"
+      },
+      {
+       "n": 9,
+       "kind": "match",
+       "item": "Farmers receive money from the Trust when",
+       "answer": "D",
+       "evidence": "Where a farmer's land is flooded by the animals, a compensation fund pays for the lost crop"
+      }
+     ]
+    },
+    {
+     "id": "r1c",
+     "title": "Note completion",
+     "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+     "body": "# Complete the notes below.\nNumber of dams after four years: {10}\nReduction in peak flow during storms: {11} per cent\nFish found in larger numbers in the ponds: young {12}\nCost of monitoring the site each year: £{13}",
+     "questions": [
+      {
+       "n": 10,
+       "kind": "fill",
+       "answers": [
+        "21",
+        "twenty-one",
+        "twenty one"
+       ],
+       "maxWords": 1,
+       "evidence": "four years later there were twenty-one"
+      },
+      {
+       "n": 11,
+       "kind": "fill",
+       "answers": [
+        "34",
+        "thirty-four",
+        "thirty four"
+       ],
+       "maxWords": 1,
+       "evidence": "thirty-four per cent lower"
+      },
+      {
+       "n": 12,
+       "kind": "fill",
+       "answers": [
+        "trout"
+       ],
+       "maxWords": 1,
+       "evidence": "young trout were found in the ponds in larger numbers"
+      },
+      {
+       "n": 13,
+       "kind": "fill",
+       "answers": [
+        "60,000",
+        "60000",
+        "sixty thousand"
+       ],
+       "maxWords": 1,
+       "evidence": "costs about £60,000 a year"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "passage": {
+    "title": "Time by the railway",
+    "paragraphs": [
+     {
+      "text": "In the first half of the nineteenth century, time in the kingdom of Valmora was a local matter. Each town set its clocks by the sun, so that noon came a few minutes earlier in the east of the country than in the west. A town fifty kilometres from its neighbour might be as much as eight minutes ahead of it. Nobody was troubled by this. People rarely travelled far, and the church clock was accepted as the final word on what the time was. A difference of a few minutes between one town and the next was too small to matter."
+     },
+     {
+      "text": "The railways changed that. The Northern Valmoran Railway opened in 1839, running 140 kilometres between the cities of Carrow and Tennet. Its first timetables gave the departure times from each station in the local time of that station. A passenger who wanted to know when his train would reach Tennet therefore had to do arithmetic, and one who set his watch by the Carrow clock before leaving found on arrival that it was seventeen minutes wrong. Stationmasters kept several clocks on the wall and consulted a printed table of differences. Everyone agreed that this was tiresome, but for a decade nothing was done. The company's directors thought the matter beneath their attention. The timetables were printed in a hurry by a local firm, and the engineers who laid the track had little interest in how passengers would use them."
+     },
+     {
+      "text": "What forced a change was an accident. In October 1851, two trains collided head-on near the village of Dunmere, on a stretch of single track. Eleven people died. The two stationmasters involved had been working to times that differed by nine minutes, and each had believed that the other train was not yet due. The inquiry blamed the lack of a common standard, and within a month the company had introduced a single 'railway time' for all its stations. A signal was sent each morning by telegraph from the observatory at Port Alder, and the stationmasters set their clocks to it. Within five years, nine out of ten railway companies in the country had followed the example."
+     },
+     {
+      "text": "The towns were slower to give in. For a generation, many kept to their own time, and the result was a curious double life. In the town of Merrin, the clock on the church tower had two minute hands, one showing the time by the sun and one showing railway time. Shopkeepers advertised that their goods were sold 'by town time' or 'by train time', and a visitor was well advised to ask which was meant. Some people objected on principle, arguing that it was wrong to set the rhythm of daily life by the needs of a company. Others simply disliked change. The newspapers of the period were full of letters on the subject. One correspondent complained that the railway had stolen the morning from the town; another replied that anyone who had ever missed a train by a minute would think differently."
+     },
+     {
+      "text": "The argument was settled by Parliament. In 1880 it passed the Standard Time Act, which declared the time shown by the railway clocks to be the legal time throughout the kingdom. The Act said nothing about how it would be enforced, and it seems to have been obeyed without much difficulty, because by then most people had already adopted the new time for themselves. The telegraph had made all this possible. Without it, a common time would have been out of the question, because the only way to carry a signal faster than a train was along a wire. Schools, factories and offices fell into line, and the habit of arriving at a fixed minute, rather than at some point in the morning, became part of ordinary life."
+     },
+     {
+      "text": "Historians disagree about whether this was entirely a good thing. Some stress the practical benefits: travel became safer, trade became easier, and a shared time made it possible to organise things on a national scale. Others have argued that it came at a price. Workers who had once started the day when the light allowed were now fined for arriving a few minutes late, and the time on the factory clock, set by the owner, became a tool of control. Few historians would deny, however, that the habit of watching the clock is one of the most lasting legacies of the railway age."
+     }
+    ]
+   },
+   "sets": [
+    {
+     "id": "r2a",
+     "title": "True/False/Not Given",
+     "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+     "questions": [
+      {
+       "n": 14,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "Before the railways, people in Valmora were generally unconcerned about differences in time between towns.",
+       "answer": "T",
+       "evidence": "Nobody was troubled by this ... A difference of a few minutes ... was too small to matter."
+      },
+      {
+       "n": 15,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "The first timetables of the Northern Valmoran Railway used a single standard time.",
+       "answer": "F",
+       "evidence": "Its first timetables gave the departure times from each station in the local time of that station."
+      },
+      {
+       "n": 16,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "The collision at Dunmere was the worst railway accident in the history of Valmora.",
+       "answer": "N",
+       "evidence": "The text says eleven people died but does not say whether this was the worst accident."
+      },
+      {
+       "n": 17,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "The railway company introduced a single time soon after the Dunmere collision.",
+       "answer": "T",
+       "evidence": "within a month the company had introduced a single 'railway time'"
+      },
+      {
+       "n": 18,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "The clock in Merrin's church tower showed two different times.",
+       "answer": "T",
+       "evidence": "the clock on the church tower had two minute hands, one showing the time by the sun and one showing railway time"
+      },
+      {
+       "n": 19,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "A majority of members of Parliament opposed the Standard Time Act.",
+       "answer": "N",
+       "evidence": "The text says Parliament passed the Act but gives no information about how members voted."
+      },
+      {
+       "n": 20,
+       "kind": "tfng",
+       "variant": "tf",
+       "statement": "All historians agree that standard time was good for workers.",
+       "answer": "F",
+       "evidence": "Others have argued that it came at a price. Workers ... were now fined for arriving a few minutes late"
+      }
+     ]
+    },
+    {
+     "id": "r2b",
+     "title": "Summary completion",
+     "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+     "body": "# Complete the summary below.\nBefore the railways, towns set their clocks by the {21}. The railway timetable was confusing because times were given in the local time of each {22}.\nAfter the collision at Dunmere, a signal was sent every morning by {23} from an observatory.\nMany towns kept their own time for a generation, but in 1880 {24} made railway time the legal time.\nCritics of the change claim that the factory clock became a tool of {25}, while supporters point out that travel became {26}.",
+     "questions": [
+      {
+       "n": 21,
+       "kind": "fill",
+       "answers": [
+        "sun"
+       ],
+       "maxWords": 1,
+       "evidence": "Each town set its clocks by the sun"
+      },
+      {
+       "n": 22,
+       "kind": "fill",
+       "answers": [
+        "station"
+       ],
+       "maxWords": 1,
+       "evidence": "in the local time of that station"
+      },
+      {
+       "n": 23,
+       "kind": "fill",
+       "answers": [
+        "telegraph"
+       ],
+       "maxWords": 1,
+       "evidence": "A signal was sent each morning by telegraph from the observatory at Port Alder"
+      },
+      {
+       "n": 24,
+       "kind": "fill",
+       "answers": [
+        "Parliament"
+       ],
+       "maxWords": 1,
+       "evidence": "The argument was settled by Parliament"
+      },
+      {
+       "n": 25,
+       "kind": "fill",
+       "answers": [
+        "control"
+       ],
+       "maxWords": 1,
+       "evidence": "became a tool of control"
+      },
+      {
+       "n": 26,
+       "kind": "fill",
+       "answers": [
+        "safer"
+       ],
+       "maxWords": 1,
+       "evidence": "travel became safer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "passage": {
+    "title": "Spacing out: why cramming fails",
+    "paragraphs": [
+     {
+      "text": "Ask students how they prepare for an examination and most will describe the same routine: a long session of reading and re-reading the night before, fuelled by coffee. The method is so common that it has acquired a name, and teachers who disapprove of it rarely stop to ask why it persists. The answer, I suspect, is that cramming works, up to a point. The problem is that the point is a very short distance away, and most students do not realise that they have passed it."
+     },
+     {
+      "text": "The first systematic study of forgetting was carried out in the 1880s by the German psychologist Hermann Ebbinghaus, who spent months memorising lists of meaningless syllables and testing himself at intervals. He found that forgetting follows a regular pattern. Most of what is learned is lost within the first day or two, after which the loss slows down. More important, he found that every time he reviewed the material, the curve became flatter, so that it took longer to forget it again. Reviewing a little, at the right moments, did more than reviewing a lot all at once. Although his only subject was himself, the pattern has been confirmed many times since, in experiments with thousands of participants and with material ranging from foreign vocabulary to anatomy."
+     },
+     {
+      "text": "A modern version of the experiment was carried out by Dr Lena Hoffmann at Northvale University. She asked 240 students to learn sixty items of vocabulary in an unfamiliar language. Half of them studied for three hours in a single session. The other half spent the same three hours, but divided it into six half-hour sessions spread over three weeks. When both groups were tested the following day, the result favoured the crammers, who averaged 83 per cent, against 79 per cent for the others. The students had not been told that a second test would take place, so they had no reason to review the words in the intervening weeks. A month later, the picture was reversed. The group who had spaced their study remembered 71 per cent of the words, while the crammers remembered only 38 per cent."
+     },
+     {
+      "text": "Why does spacing work so well? The usual explanation is that retrieving something from memory is itself a form of learning. When a student reads a page for the third time in an evening, the words are fresh and the effort is small. When the same page is reviewed a week later, the student has to struggle to recall it, and this struggle strengthens the memory. The psychologist Robert Bjork has called such struggles 'desirable difficulties', because they make learning feel harder while making it last longer."
+     },
+     {
+      "text": "That, I think, is the heart of the problem. Students judge how well they are learning by how easy it feels, and easy study is almost always poor study. In one survey, nearly three-quarters of the students asked said that re-reading was one of their most effective methods, and fewer than one in five used any form of self-testing. It is not stupidity that makes them choose this way. Re-reading creates a pleasant sense of familiarity, and familiarity is easily mistaken for knowledge. Schools, which rarely explain how memory works, do little to correct the mistake. Teachers, for their part, are under pressure to cover the syllabus, and revisiting old topics can feel like a luxury. Yet a syllabus that is covered once and never returned to is, in effect, a syllabus that will be forgotten."
+     },
+     {
+      "text": "None of this means that spacing is a magic cure. The best gap between sessions depends on how long the student needs to remember the material: to remember something for a week, a gap of a day or two is about right, while a gap of several weeks suits material that must last for a year. Nor will an app solve the problem on its own. Many of the programs now sold to students schedule reviews automatically, but a student who flips through the cards without making an effort to recall the answers has simply found a more elegant way of re-reading. The tool matters less than the habit, and the habit would be easier to form if every school taught it. That would cost very little, and the potential gain is large."
+     }
+    ]
+   },
+   "sets": [
+    {
+     "id": "r3a",
+     "title": "Yes/No/Not Given",
+     "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if it contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+     "questions": [
+      {
+       "n": 27,
+       "kind": "tfng",
+       "variant": "yn",
+       "statement": "The writer believes that cramming is of no use at all.",
+       "answer": "F",
+       "evidence": "cramming works, up to a point"
+      },
+      {
+       "n": 28,
+       "kind": "tfng",
+       "variant": "yn",
+       "statement": "The writer thinks that teachers should ask more often why students cram.",
+       "answer": "T",
+       "evidence": "teachers who disapprove of it rarely stop to ask why it persists"
+      },
+      {
+       "n": 29,
+       "kind": "tfng",
+       "variant": "yn",
+       "statement": "The writer considers Ebbinghaus's experiments to have been poorly designed.",
+       "answer": "N",
+       "evidence": "The writer describes Ebbinghaus's method and findings but does not evaluate the design."
+      },
+      {
+       "n": 30,
+       "kind": "tfng",
+       "variant": "yn",
+       "statement": "The writer blames students' lack of intelligence for their poor study habits.",
+       "answer": "F",
+       "evidence": "It is not stupidity that makes them choose this way."
+      },
+      {
+       "n": 31,
+       "kind": "tfng",
+       "variant": "yn",
+       "statement": "The writer believes that apps are the best way of helping students to space their study.",
+       "answer": "F",
+       "evidence": "Nor will an app solve the problem on its own ... The tool matters less than the habit"
+      }
+     ]
+    },
+    {
+     "id": "r3b",
+     "title": "Multiple choice",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 32,
+       "kind": "mc",
+       "stem": "What did Ebbinghaus discover about reviewing material?",
+       "options": [
+        "Reviewing is more useful after the first day than before it.",
+        "Each review makes the memory fade more slowly.",
+        "Reviewing many times in one day gives the best result."
+       ],
+       "answer": 1,
+       "evidence": "every time he reviewed the material, the curve became flatter, so that it took longer to forget it again"
+      },
+      {
+       "n": 33,
+       "kind": "mc",
+       "stem": "What happened in Dr Hoffmann's study when students were tested the day after learning?",
+       "options": [
+        "Those who had crammed scored slightly higher.",
+        "Both groups scored the same.",
+        "Those who had spaced their study scored much higher."
+       ],
+       "answer": 0,
+       "evidence": "the result favoured the crammers, who averaged 83 per cent, against 79 per cent"
+      },
+      {
+       "n": 34,
+       "kind": "mc",
+       "stem": "According to Bjork, 'desirable difficulties' are useful because they",
+       "options": [
+        "make the material seem more interesting.",
+        "help memories to last longer.",
+        "allow students to study for fewer hours."
+       ],
+       "answer": 1,
+       "evidence": "they make learning feel harder while making it last longer"
+      },
+      {
+       "n": 35,
+       "kind": "mc",
+       "stem": "What does the writer say about re-reading?",
+       "options": [
+        "Many students choose it because it makes them feel that they know the material.",
+        "Many students avoid it because it takes too long.",
+        "Teachers encourage it because it is quick to supervise."
+       ],
+       "answer": 0,
+       "evidence": "Students judge how well they are learning by how easy it feels ... nearly three-quarters ... said that re-reading was one of their most effective methods",
+       "why": "Teachers are not said to recommend it."
+      }
+     ]
+    },
+    {
+     "id": "r3c",
+     "title": "Table completion",
+     "instructions": "Complete the table below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+     "body": "Feature | Detail\nEbbinghaus's material | Lists of {36} syllables\nStudents in Hoffmann's study | {37} in total\nLength of the spaced study period | {38} weeks\nCrammers' recall after a month | {39} per cent\nGap suited to material needed for a year | Several {40}",
+     "questions": [
+      {
+       "n": 36,
+       "kind": "fill",
+       "answers": [
+        "meaningless",
+        "meaningless syllables"
+       ],
+       "maxWords": 1,
+       "evidence": "lists of meaningless syllables"
+      },
+      {
+       "n": 37,
+       "kind": "fill",
+       "answers": [
+        "240"
+       ],
+       "maxWords": 1,
+       "evidence": "She asked 240 students"
+      },
+      {
+       "n": 38,
+       "kind": "fill",
+       "answers": [
+        "three",
+        "3"
+       ],
+       "maxWords": 1,
+       "evidence": "six half-hour sessions spread over three weeks"
+      },
+      {
+       "n": 39,
+       "kind": "fill",
+       "answers": [
+        "38"
+       ],
+       "maxWords": 1,
+       "evidence": "the crammers remembered only 38 per cent"
+      },
+      {
+       "n": 40,
+       "kind": "fill",
+       "answers": [
+        "weeks"
+       ],
+       "maxWords": 1,
+       "evidence": "a gap of several weeks suits material that must last for a year"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "task1": {
+   "prompt": "The graph below shows the number of visitors to three museums in the city of Marlow between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words. (Suggested time: 20 minutes.)",
+   "image": "ielts/e2/task1.svg",
+   "imageAlt": "Line graph of visitors in thousands to three museums in Marlow, 2000 to 2020: City Museum 310, 340, 380, 360, 220; Science Centre 120, 210, 330, 420, 390; Art Gallery 260, 250, 240, 230, 235"
+  },
+  "task2": {
+   "prompt": "Some people believe that museums and art galleries should be free for everyone. Others think that visitors should pay an entrance fee.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words. (Suggested time: 40 minutes.)"
+  }
+ },
+ "speaking": {
+  "part1": [
+   "Let's talk about your home town. What is it best known for?",
+   "Do you enjoy cooking? Why or why not?",
+   "How do you usually keep in touch with your friends?",
+   "Tell me about a time of day when you feel most productive.",
+   "Do you prefer to travel alone or with other people? Why?",
+   "How important is it for you to keep fit?"
+  ],
+  "part2": {
+   "topic": "Describe a skill that you learned as an adult.",
+   "points": [
+    "what the skill is",
+    "how you learned it",
+    "how long it took you"
+   ],
+   "closing": "and explain how useful this skill has been for you."
+  },
+  "part3": [
+   "Why do some people find it easier to learn new skills than others?",
+   "Do you think that schools should spend more time teaching practical skills?",
+   "How has technology changed the way adults learn?",
+   "Is it better to be good at one thing or to know a little about many things?"
+  ]
+ }
+}
