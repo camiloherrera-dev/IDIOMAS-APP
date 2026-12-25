@@ -55,7 +55,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/apple-touch-icon-180.png', 'icons/favicon.svg', 'icons/favicon.ico'],
+      includeAssets: ['icons/apple-touch-icon-180.png', 'icons/seki-favicon.svg', 'icons/seki-favicon.ico'],
       manifest: {
         name: 'Seki',
         short_name: 'Seki',
