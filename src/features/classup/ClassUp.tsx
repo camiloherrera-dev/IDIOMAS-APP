@@ -4,6 +4,7 @@ import { ACCESSORY_NAMES, Mascot, MascotAccessory, mascotBody, mascotFeet } from
 import { imagesReady, preloadImages } from '@/core/preload';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
+import { useEscapeOnTop } from '@/components/ui/dialogStack';
 import { CLASSES, RANKS, title } from '@/core/gamification/ranks';
 import { ShareButton } from '@/features/share/ShareButton';
 import { getLanguage } from '@/languages';
@@ -84,13 +85,7 @@ function ClassUpCard({
   useEffect(() => {
     if (done) btn.current?.focus();
   }, [done]);
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
+  useEscapeOnTop(true, onClose);
 
   // los textos ocupan su sitio desde el principio (invisibles): al aparecer no se mueve la tarjeta
   const show = (delay = 0) => ({

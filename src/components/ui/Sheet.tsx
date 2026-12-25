@@ -2,6 +2,7 @@ import { AnimatePresence, motion, useDragControls, useReducedMotion } from 'moti
 import { useEffect, useId, useRef, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { useDesktop } from '@/hooks/useMediaQuery';
+import { useEscapeOnTop } from './dialogStack';
 
 interface SheetProps {
   open: boolean;
@@ -22,22 +23,20 @@ export function Sheet({ open, onClose, title, children }: SheetProps) {
   const desk = useDesktop();
   const slide = !reduce && !desk;
 
+  useEscapeOnTop(open, onClose);
+  // al abrir, el foco entra en la hoja; al cerrar, vuelve a donde estaba
   useEffect(() => {
     if (!open) return;
     const prev = document.activeElement as HTMLElement | null;
     panelRef.current?.focus();
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
-    window.addEventListener('keydown', onKey);
-    return () => {
-      window.removeEventListener('keydown', onKey);
-      prev?.focus?.();
-    };
-  }, [open, onClose]);
+    return () => prev?.focus?.();
+  }, [open]);
 
   return createPortal(
     <AnimatePresence>
+      {/* por encima de todo, también de la subida de clase (z-50), que abre la hoja de compartir */}
       {open && (
-        <div className="fixed inset-0 z-40 flex items-end justify-center lg:items-center lg:p-6">
+        <div className="fixed inset-0 z-60 flex items-end justify-center lg:items-center lg:p-6">
           <motion.div
             className="absolute inset-0 bg-[oklch(0.15_0.01_262/0.4)]"
             initial={{ opacity: 0 }}

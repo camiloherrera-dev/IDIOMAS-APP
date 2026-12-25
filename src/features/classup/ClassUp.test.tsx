@@ -1,5 +1,6 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { Sheet } from '@/components/ui/Sheet';
 import { CLASS_UP_TOTAL_MS, ClassUp } from './ClassUp';
 
 describe('animación de subida de clase', () => {
@@ -28,5 +29,27 @@ describe('animación de subida de clase', () => {
     expect(screen.getByRole('heading', { name: 'Ahora eres Maestro Sellador de Piedra' })).toBeTruthy();
     expect(screen.getByText('Stein-Siegelmeister')).toBeTruthy();
     expect(screen.getByText(/clase más alta/)).toBeTruthy();
+  });
+
+  it('Escape cierra primero la hoja de compartir y después la subida de clase', () => {
+    const onClose = vi.fn();
+    const onSheet = vi.fn();
+    const ui = (open: boolean) => (
+      <>
+        <ClassUp langId="de" rank={1} cls={2} from={1} onClose={onClose} />
+        <Sheet open={open} onClose={onSheet} title="Compartir sello">
+          x
+        </Sheet>
+      </>
+    );
+    const { rerender } = render(ui(false));
+    rerender(ui(true));
+    fireEvent.keyDown(document.body, { key: 'Escape' });
+    expect(onSheet).toHaveBeenCalledOnce();
+    expect(onClose).not.toHaveBeenCalled();
+    rerender(ui(false));
+    fireEvent.keyDown(document.body, { key: 'Escape' });
+    expect(onSheet).toHaveBeenCalledOnce();
+    expect(onClose).toHaveBeenCalledOnce();
   });
 });
