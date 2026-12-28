@@ -89,7 +89,7 @@ Diferencias con Anki que conviene saber: no hay editor de mazos ni de plantillas
 
 ### 2.6 Tutor
 
-El prompt está en [`TUTOR_CHINO.md`](./TUTOR_CHINO.md), en español y con la meta de HSK 3. Se pega una vez en las instrucciones de un Proyecto de Claude. Antes de cada sesión, **Perfil → Copiar contexto para el tutor** genera un resumen con la lección actual, la cobertura por nivel, las palabras recientes, las que se resisten, los puntos débiles y la actividad de la semana.
+El prompt está en [`TUTOR_CHINO.md`](../TUTOR_CHINO.md), en español y con la meta de HSK 3. Se pega una vez en las instrucciones de un Proyecto de Claude. Antes de cada sesión, **Perfil → Copiar contexto para el tutor** genera un resumen con la lección actual, la cobertura por nivel, las palabras recientes, las que se resisten, los puntos débiles y la actividad de la semana.
 
 ---
 

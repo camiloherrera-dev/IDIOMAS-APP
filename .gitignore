@@ -39,3 +39,12 @@ content-src/fr/referencia/
 content-src/fr/_a2/
 content-src/fr/_b1/
 content-src/fr/_b2/
+
+# material local (estudio, marca, voces, clave de firma del APK): nunca al repositorio
+/MATERIAL/
+/ESTUDIO/
+/_para-borrar/
+/Claude outputs/
+*.keystore
+*firma-android*
+*.bundle

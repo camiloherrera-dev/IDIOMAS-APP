@@ -1,16 +1,23 @@
-# Lingo Lab
+# Seki
 
-Web app instalable (PWA) para estudiar **portugués (pt-BR)**, **chino mandarín (zh-CN)** y **alemán (de-DE, A1 a B1)** a diario, pensada primero para iPhone. Funciona sin internet, guarda todo en el dispositivo y, si quieres, lo sincroniza en la nube (Neon) entre tus dispositivos. Agregar un idioma nuevo consiste en crear una carpeta.
+Web app instalable (PWA) para estudiar **chino** (HSK 1 a 5), **inglés** (A1 a C1), **alemán**, **portugués de Brasil** y **francés** (A1 a B2) a diario, pensada primero para iPhone. Funciona sin internet, guarda todo en el dispositivo y, con una cuenta, lo sincroniza entre dispositivos (Neon). Antes se llamó Lingo Lab y Hanko: esos nombres siguen en algunas rutas y claves internas (`public/hanko/`, `lingo-*`), que no se cambian para no perder el progreso guardado.
 
-La planeación original está en [`PLANEACION_APP_IDIOMAS.md`](./PLANEACION_APP_IDIOMAS.md) y el plan del curso de chino en [`PLAN_CHINO_HSK3_LINGOLAB.md`](./PLAN_CHINO_HSK3_LINGOLAB.md).
+Los documentos están en [`docs/`](./docs/README.md).
 
 ## Qué incluye
 
 - **Hoy**: la meta diaria con su anillo de XP, la racha (con un congelador por semana) y un botón que decide qué toca: repasar, seguir la ruta o practicar.
 - **Ruta**: organizada por niveles, con una pestaña por nivel. Se puede entrar a cualquier nivel o saltarlo con una **prueba de nivel** (25 preguntas, 85 % para pasar).
-  - Chino: **HSK 1 a HSK 4 completo (HSK 3.0)**: 106 unidades, 476 lecciones y las 2.000 palabras de las listas oficiales, con 1.593 frases de ejemplo, 64 guías de gramática y 110 diálogos de escucha.
-  - Alemán: 18 unidades y 54 lecciones (A1, A2 y B1), unas 560 palabras y 33 guías.
-  - Portugués: 4 unidades y 12 lecciones.
+
+    | Curso | Niveles | Unidades | Lecciones | Palabras | Guías |
+    |---|---|---|---|---|---|
+    | Chino | HSK 1 a 5 (HSK 3.0) | 169 | 906 | 3.607 | 117 |
+    | Inglés | A1 a C1 + 3 simulacros IELTS | 70 | 802 | 3.462 | 119 |
+    | Alemán | A1 a B2 | 83 | 730 | 3.585 | 41 |
+    | Francés | A1 a B2 (en preparación) | 61 | 588 | 2.252 | 99 |
+    | Portugués | A1 a B2 | 57 | 490 | 1.913 | 68 |
+
+    _Contado en el repositorio el 28 de diciembre de 2026._
 - **Lecciones generadas**: en chino cada lección indica solo sus palabras y frases; los ejercicios se arman al abrirla (reconocer, escuchar, significado → palabra, tonos, escribir el pinyin, parejas, completar la frase, ordenar, dictado). Hay cuatro tipos de lección: vocabulario, gramática (abre con la explicación), escucha (diálogos a dos voces con la pregunta al final, como en el HSK) y repaso de unidad.
 - **Puntos débiles**: cada ejercicio de gramática o escucha cuenta para su tema. Con 3 fallos el tema aparece en Hoy como «Refuerza: …» y se limpia con 5 aciertos seguidos. Cada guía tiene «Practicar este punto».
 - **Ejercicios**:
@@ -32,7 +39,7 @@ La planeación original está en [`PLANEACION_APP_IDIOMAS.md`](./PLANEACION_APP_
   - Chino: números al oído (hora con 差 y 刻, precios, descuentos, cifras), entrenador de tonos, orden de trazos (hanzi-writer) y radicales.
   - Alemán: tabla de casos, verbos irregulares y preposiciones con su caso.
 - **Diccionario personal**: búsqueda, filtros, ficha de cada palabra (en chino, con sus trazos) y palabras propias.
-- **Progreso**: estadísticas, mapa de actividad, previsión de repasos, cobertura por nivel y logros. El botón **Copiar contexto para el tutor** resume tu estado (lección, cobertura, palabras recientes y difíciles, puntos débiles) para pegarlo en una conversación con Claude; el prompt del tutor está en [`TUTOR_CHINO.md`](./TUTOR_CHINO.md).
+- **Progreso**: estadísticas, mapa de actividad, previsión de repasos, cobertura por nivel y logros. El botón **Copiar contexto para el tutor** resume tu estado (lección, cobertura, palabras recientes y difíciles, puntos débiles) para pegarlo en una conversación con Claude; el prompt del tutor está en [`docs/TUTOR_CHINO.md`](./docs/TUTOR_CHINO.md).
 - **Ajustes**: tema claro, oscuro o del sistema; velocidad de voz; meta; límites diarios; exportar o importar el progreso en JSON; proteger el almacenamiento.
 - **Cuenta (opcional)**: correo y contraseña o Google; el progreso se sincroniza entre dispositivos (Vercel + Neon). Ver más abajo.
 - **PWA**: funciona offline, se instala en iOS (con instrucciones dentro de la app) y respeta las zonas seguras de la pantalla.
@@ -55,7 +62,6 @@ npm run test:e2e:permisos # niveles con permiso y demo (compila las dos)
 npm run serve:full        # app + API + base en memoria, para probar cuentas en local
 npm run validate-content  # valida todos los paquetes de idioma (también corre en CI)
 npm run new-language fr "Francés" fr-FR Français   # crea un idioma desde la plantilla
-npm run icons             # regenera los iconos PWA
 npm run lint              # revisa el formato con Prettier
 ```
 
@@ -69,7 +75,7 @@ La app se publica sola en **GitHub Pages** con cada push a `main` (workflow `.gi
 
 ## Cuentas y sincronización (Vercel + Neon)
 
-Sin cuenta, la app guarda todo en el dispositivo (IndexedDB) y funciona sin internet. Con una cuenta (correo y contraseña, o Google), el progreso se guarda en Neon y llega a cada dispositivo donde inicies sesión. La guía paso a paso está en [`CONFIGURAR_CUENTAS.md`](./CONFIGURAR_CUENTAS.md); en resumen:
+Sin cuenta, la app guarda todo en el dispositivo (IndexedDB) y funciona sin internet. Con una cuenta (correo y contraseña, o Google), el progreso se guarda en Neon y llega a cada dispositivo donde inicies sesión. La guía paso a paso está en [`docs/CONFIGURAR_CUENTAS.md`](./docs/CONFIGURAR_CUENTAS.md); en resumen:
 
 1. En Vercel, pestaña **Storage → Create → Neon**, conecta la base al proyecto (agrega `DATABASE_URL`).
 2. En **Settings → Environment Variables**, agrega `BETTER_AUTH_SECRET` (32+ caracteres aleatorios) y vuelve a desplegar.
@@ -117,7 +123,9 @@ src/
 │  ├─ _template/   plantilla para un idioma nuevo
 │  ├─ pt/          config, contenido, conjugador, ejercicio de conjugar, herramientas
 │  ├─ zh/          config, contenido, pinyin, ejercicio de tonos, trazos, radicales
-│  └─ de/          config, contenido A1 a B1, ejercicios der/die/das y huecos, tablas
+│  ├─ de/          config, contenido, ejercicios der/die/das y huecos, tablas
+│  ├─ en/          config, contenido y simulacros IELTS
+│  └─ fr/          config y contenido
 ├─ db/             esquema Dexie, marcas de cambio, export/import
 │  └─ sync/        fusión, sincronización con la cuenta y por código
 ├─ features/       pantallas
@@ -129,8 +137,11 @@ api/
 ├─ legacy-import.ts pasa un código de sincronización antiguo a la cuenta
 ├─ sync.ts         sistema anterior de sincronización por código
 └─ _lib/           conexión a Neon, configuración de Better Auth, almacén de filas
-content-src/
-└─ zh/             fuentes del curso de chino y su generador (build.py)
+content-src/       fuentes de cada curso y su generador (build.py): zh, de, pt, en, fr
+public/            audio, iconos y arte de la mascota
+scripts/           validador, servidor local, audio/ (voces) y mascota/
+tests/             pruebas de conjunto; e2e/, e2e-cuentas/ y e2e-permisos/ con Playwright
+docs/              guías y planes anteriores
 ```
 
 **Agregar un idioma**: ejecuta `npm run new-language <id> "<Nombre>" <locale>`, escribe el contenido en `content/` y corre `npm run validate-content`. El idioma aparece solo en el selector y el núcleo no se toca. Si el idioma necesita ejercicios propios, regístralos en `exercises` del `language.config.ts` y declara su esquema en `exercises/schemas.ts`.
@@ -174,9 +185,7 @@ content-src/
 
 El generador agrupa las palabras por tema en lecciones de unas 8, coloca cada frase en la lección de su palabra más tardía, reparte la gramática y la escucha entre las unidades y avisa si una frase usa palabras de un nivel superior (`--report`). `--lessons` muestra la agrupación y `--missing=4` las palabras que aún no tienen frase. Cada lectura va en la primera unidad en la que casi todas sus palabras ya se enseñaron, y desde HSK 3 lleva límite de tiempo. Las lecciones de gramática, escucha, lectura y repaso tienen ids propios (`zh-g-<punto>`, `zh-h3-e2`, `zh-h3-r1`, `<unidad>-rep`), así que añadir o mover una no desplaza el progreso de las demás.
 
-La gramática de HSK 1 a 3 sigue la lista oficial del programa HSK 3.0 (2025); la de HSK 4 está pendiente de comparar. El plan del modo de escritura a mano está en `PLAN_ESCRITURA_A_MANO.md`.
-
-Para llegar a HSK 5 falta traducir sus 1.600 palabras en `es/h5.txt` y añadir `5` a `LEVELS`.
+La gramática de HSK 1 a 3 sigue la lista oficial del programa HSK 3.0 (2025); la de HSK 4 está pendiente de comparar. El plan del modo de escritura a mano está en `docs/historico/PLAN_ESCRITURA_A_MANO.md`.
 
 ## Diseño
 

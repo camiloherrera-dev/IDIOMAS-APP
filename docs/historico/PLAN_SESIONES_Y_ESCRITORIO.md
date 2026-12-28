@@ -5,7 +5,7 @@
 
 ## Estado (25 de noviembre de 2026)
 
-El **bloque B (cuentas y sincronización) está implementado** en la rama `feat/cuentas-y-sync`; falta configurarlo en Vercel siguiendo [`CONFIGURAR_CUENTAS.md`](./CONFIGURAR_CUENTAS.md). El bloque A (escritorio) sigue pendiente.
+El **bloque B (cuentas y sincronización) está implementado** en la rama `feat/cuentas-y-sync`; falta configurarlo en Vercel siguiendo [`CONFIGURAR_CUENTAS.md`](../CONFIGURAR_CUENTAS.md). El bloque A (escritorio) sigue pendiente.
 
 Cambios respecto a lo planeado:
 
