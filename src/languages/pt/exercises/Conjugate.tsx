@@ -10,7 +10,7 @@ function Conjugate({ data, answer, setAnswer, status, result, submit }: Exercise
   const value = typeof answer === 'string' ? answer : '';
   const inputRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    if (window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+    if (window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus({ preventScroll: true });
   }, []);
   const [before, after] = data.sentence?.split('___') ?? [];
 

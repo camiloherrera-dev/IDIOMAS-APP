@@ -67,7 +67,7 @@ function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: Exer
     // con límite de escuchas no suena solo (en iOS podría no sonar y gastar una escucha)
     if (data.audioText && !limit) play();
     else if (data.audioText) return;
-    else if (window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+    else if (window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus({ preventScroll: true });
   }, [data.audioText, play, limit]);
 
   const exhausted = Boolean(limit && plays >= limit);

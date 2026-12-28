@@ -23,6 +23,7 @@ import { useAccount } from '@/core/account/store';
 import { useProfile } from '@/hooks/useProfile';
 import { getLanguage, languages } from '@/languages';
 import { isIOS, isStandalone } from '@/app/InstallBanner';
+import { useScrollTop } from '@/hooks/useScrollTop';
 import { PactStep } from './PactStep';
 
 const GOALS = [
@@ -39,6 +40,7 @@ export function OnboardingPage() {
   const reduce = useReducedMotion();
   const showInstall = isIOS() && !isStandalone();
   const [step, setStep] = useState(0);
+  useScrollTop(step);
   const [name, setName] = useState('');
   const [langs, setLangs] = useState<string[]>([]);
   const [goal, setGoal] = useState(3);

@@ -20,7 +20,7 @@ function Gap({ data, ctx, answer, setAnswer, status, result, submit }: ExerciseP
   const checked = status === 'checked';
   const inputRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    if (!data.options && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+    if (!data.options && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus({ preventScroll: true });
   }, [data.options]);
   const [before, after] = data.sentence.split('___');
   const full = `${before}${data.answers[0]}${after}`;

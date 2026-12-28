@@ -32,6 +32,7 @@ import { flattenLessons } from '@/core/lessons';
 import { gradeCard, Rating } from '@/core/srs';
 import { db } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
+import { useScrollTop } from '@/hooks/useScrollTop';
 
 /** hanzi-writer solo entiende hex/rgb: resolvemos el token CSS (oklch) a rgb pintando 1px */
 function cssVarToRgb(name: string, fallback: string): string {
@@ -176,6 +177,7 @@ export function HandwritingPage() {
   const [idx, setIdx] = useState(0);
   const [step, setStep] = useState<Step>('see');
   const [paper, setPaper] = useState(false);
+  useScrollTop(`${idx}:${step}`);
   const [reveal, setReveal] = useState(false);
   // si miró los trazos mientras escribía de memoria, cuenta como «Otra vez»
   const [peeked, setPeeked] = useState(false);

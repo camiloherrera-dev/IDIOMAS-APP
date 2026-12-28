@@ -16,6 +16,7 @@ import { GuideBody } from '@/features/guides/GuideBody';
 import { useProfile } from '@/hooks/useProfile';
 import { Tx } from '@/i18n/Tx';
 import { useSessionShortcuts, useShortcutHelp } from '@/core/keys';
+import { scrollPageTop, useScrollTop } from '@/hooks/useScrollTop';
 import { IntroCard } from './IntroCard';
 
 export interface SessionSummary {
@@ -77,6 +78,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
   const [now, setNow] = useState(() => Date.now());
 
   const entry = queue[pos];
+  useScrollTop(pos);
 
   // al empezar, deja descargando los audios de toda la sesión; y siempre en memoria los del ejercicio actual y los 2 siguientes
   useEffect(() => {
@@ -289,7 +291,8 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
 
       <main className="flex-1 px-5 pt-4 pb-48">
         <h1 className="sr-only">Sesión de estudio</h1>
-        <AnimatePresence mode="wait" initial={false}>
+        {/* la anterior se va antes de que entre la nueva: se sube otra vez cuando ya no está */}
+        <AnimatePresence mode="wait" initial={false} onExitComplete={scrollPageTop}>
           <motion.div
             key={`${entry.item.key}-${pos}`}
             initial={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateX(24px)' }}

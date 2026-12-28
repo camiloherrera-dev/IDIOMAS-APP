@@ -53,6 +53,7 @@ import { useActiveLanguage } from '@/hooks/useLanguage';
 import { Tx } from '@/i18n/Tx';
 import { checkDictation, dictationGap, GAP, listenMode, listenText } from '@/core/listen';
 import { pressSpeak, useShortcutHelp } from '@/core/keys';
+import { useScrollTop } from '@/hooks/useScrollTop';
 import { afterReviewSession } from '../session/complete';
 
 const GRADES: { grade: Grade; label: string; tone: string }[] = [
@@ -114,6 +115,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   const [terms, setTerms] = useState<Map<string, Term> | null>(null);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  useScrollTop(index);
   const [typed, setTyped] = useState('');
   const [typedResult, setTypedResult] = useState<CheckResult | null>(null);
   const [suggested, setSuggested] = useState<Grade | null>(null);
@@ -212,13 +214,14 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       };
     }
     setAudio('idle');
-    if (kind === 'produce' && !flipped && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+    if (kind === 'produce' && !flipped && window.matchMedia('(pointer: fine)').matches)
+      inputRef.current?.focus({ preventScroll: true });
     return undefined;
   }, [card, term, lang, kind, flipped, playListen, canHear]);
 
   // dictado: con teclado físico, el cursor ya está en el campo (en el celular no, para no tapar la frase con el teclado)
   useEffect(() => {
-    if (dictation && !flipped && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+    if (dictation && !flipped && window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus({ preventScroll: true });
   }, [dictation, flipped, card]);
 
   // baja ya los audios de esta tarjeta y las 3 siguientes: así suenan sin esperar a la red

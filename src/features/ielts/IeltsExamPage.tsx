@@ -8,6 +8,7 @@ import { IELTS_C1_ADVICE, IELTS_LISTENING_MIN, IELTS_READING_MIN } from '@/core/
 import { addIeltsAttempt } from '@/core/exams/ielts-attempts';
 import { scoreIeltsPart, type IeltsPartScore } from '@/core/exams/ielts-score';
 import { partSets, type IeltsExam, type IeltsSet } from '@/core/exams/ielts-schema';
+import { useScrollTop } from '@/hooks/useScrollTop';
 import { IeltsProduction } from './IeltsProduction';
 import { IeltsResult } from './IeltsResult';
 import { IeltsSetView, type Answers } from './IeltsSetView';
@@ -49,6 +50,7 @@ function Listening({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, cle
   const [part, setPart] = useState(0);
   const [stage, setStage] = useState<'intro' | 'preview' | 'audio' | 'check'>('intro');
   const [blocked, setBlocked] = useState(false);
+  useScrollTop(`${part}:${stage === 'intro'}`);
   const [stalled, setStalled] = useState(false);
   const audio = useRef<HTMLAudioElement | null>(null);
   const answersRef = useRef(answers);
@@ -193,6 +195,7 @@ function Reading({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, clean
   const [part, setPart] = useState(0);
   const [view, setView] = useState<'text' | 'questions'>('text');
   const [started, setStarted] = useState(false);
+  useScrollTop(`${part}:${started}`);
   const [confirm, setConfirm] = useState(false);
   const answersRef = useRef(answers);
   answersRef.current = answers;
@@ -234,7 +237,7 @@ function Reading({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, clean
     );
 
   const passage = (
-    <article className="card grid gap-3 p-5 lg:max-h-[calc(100dvh-9rem)] lg:overflow-y-auto" aria-label="Texto">
+    <article key={part} className="card grid gap-3 p-5 lg:max-h-[calc(100dvh-9rem)] lg:overflow-y-auto" aria-label="Texto">
       <h2 className="text-xl font-bold leading-tight">{set.passage.title}</h2>
       {set.passage.paragraphs.map((p, i) => (
         <p key={i} className="text-[0.95rem] leading-relaxed">
@@ -245,7 +248,7 @@ function Reading({ exam, onDone }: { exam: IeltsExam; onDone: (a: Answers, clean
     </article>
   );
   const questions = (
-    <div className="grid gap-8 lg:max-h-[calc(100dvh-9rem)] lg:overflow-y-auto lg:pr-1">
+    <div key={part} className="grid gap-8 lg:max-h-[calc(100dvh-9rem)] lg:overflow-y-auto lg:pr-1">
       {set.sets.map((x) => (
         <IeltsSetView
           key={x.id}

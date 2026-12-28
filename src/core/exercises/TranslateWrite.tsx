@@ -14,7 +14,7 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
 
   useEffect(() => {
     // en iOS el teclado solo se abre con foco tras un toque; en escritorio ayuda
-    if (window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus();
+    if (window.matchMedia('(pointer: fine)').matches) inputRef.current?.focus({ preventScroll: true });
   }, []);
 
   return (
