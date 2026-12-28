@@ -1,4 +1,4 @@
-import '@fontsource-variable/plus-jakarta-sans';
+import './styles/fonts.css';
 import '@fontsource-variable/source-serif-4';
 import './styles/index.css';
 
