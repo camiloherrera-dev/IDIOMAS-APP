@@ -23,7 +23,7 @@ Es reanudable: salta los MP3 que ya existen.
 
 El chino sigue con scripts/audio/gen_zh.py (verificación por pinyin y su propio modelo de voz).
 """
-import glob, hashlib, json, os, re, subprocess, sys, tempfile, unicodedata
+import glob, hashlib, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -68,7 +68,10 @@ def keys_for(lang, level):
                         if turn.get('s') in PITCH: voiced.add(f"{norm(turn['text'])}|p{PITCH[turn['s']]}")
                         else: add(turn.get('text'))
                     add(ex.get('question'))
-                elif t == 'listen-choose': add(ex.get('audioText'))
+                elif t == 'listen-choose':
+                    add(ex.get('audioText'))
+                    for w in ex.get('compare', []) or []: add(w['text'])  # pares de pronunciación: suena cualquiera
+                elif t == 'gap-write': add(ex.get('audioText'))
                 elif t == 'multiple-choice':
                     if ex.get('speakPrompt'): add(ex.get('prompt'))
                     add(ex.get('reveal'))
@@ -164,7 +167,11 @@ EN_HOMO = {w: c for c, ws in {
 
 # lo que se le da al motor de voz cuando lo escrito sale mal: «Ana» (nombre español) sale como «honest» y «coursework» se
 # parte en «course you work». La clave del audio y la verificación siguen usando el texto original
-SPEAK_AS = {'en': [(r'\bAna\b', 'Anna'), (r'\bcoursework\b', 'course work')]}
+SPEAK_AS = {
+    # espeak alemán: «Vögel» sale con «v» de Wein y «Hotel» con la fuerza al principio
+    'de': [(r'\bVögel', 'Fögel'), (r'\bHotel\b', 'Hotell')],
+    'en': [(r'\bAna\b', 'Anna'), (r'\bcoursework\b', 'course work')],
+}
 
 
 def speak(text, lang):
@@ -414,6 +421,14 @@ def main():
     mpath = f'{out}/manifest.json'
     manifest = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {}
     failed = json.load(open(failed_path, encoding='utf-8')) if os.path.exists(failed_path) else {}
+    # las palabras de la unidad de pronunciación las hace gen_pares.py: se copian tal cual, también al regenerar todo
+    ppath = f'{ROOT}/scripts/audio/pares-{lang}.json'
+    for k, mid in (json.load(open(ppath, encoding='utf-8')) if os.path.exists(ppath) else {}).items():
+        have = f'{ROOT}/public/audio/{lang}/{mid}.mp3'
+        if k in keys and os.path.exists(have):
+            if not os.path.exists(f'{out}/{mid}.mp3'): shutil.copy(have, out)
+            manifest[k] = mid
+            keys.discard(k)
     todo = sorted(keys)
     if rescue: todo = [k for k in todo if k in failed]
     print(f'{len(todo)} textos, {sum(1 for k in todo if os.path.exists(f"{out}/{kid(lang, k)}.mp3"))} ya hechos', flush=True)

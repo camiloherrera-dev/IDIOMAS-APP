@@ -4,7 +4,7 @@ import { checkGapWrite } from '@/core/exercises/GapWrite';
 import german from '@/languages/de/language.config';
 
 const content = await german.loadContent();
-const lessons = content.units.filter((u) => u.id.endsWith('-u00')).flatMap((u) => u.lessons);
+const lessons = content.units.filter((u) => u.id.endsWith('-u00') && u.level !== 'A1').flatMap((u) => u.lessons);
 const seeded = (seed: number) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
 describe('repaso de gramática del alemán', () => {
