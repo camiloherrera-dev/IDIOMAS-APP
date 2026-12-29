@@ -1,6 +1,6 @@
 /**
  * Motor del simulacro con el formato del IELTS Academic (Listening y Academic Reading).
- * Exámenes propios de Seki: no son material oficial. La tabla de bandas es la publicada por IDP (promedios).
+ * Exámenes propios de Seki: no son material oficial. La tabla de bandas es un promedio: los puntos de referencia (16, 23, 30 y 35 aciertos para las bandas 5, 6, 7 y 8) coinciden con lo que publica ielts.org y el número exacto varía ligeramente entre versiones del examen.
  * Writing y Speaking no se certifican aquí: solo orientan (ver IELTS_C1_RULE).
  */
 
@@ -106,4 +106,4 @@ export function criteriaBand(criteria: [number, number, number, number]): number
 export const IELTS_C1_ADVICE =
   'Este simulacro es muy exigente. Se aconseja haber completado antes el nivel C1 del curso para tener resultados satisfactorios.';
 export const IELTS_NOT_OFFICIAL =
-  'Simulacro propio con el formato del IELTS Academic. No es material oficial; en Writing y Speaking la banda es solo una estimación.';
+  'Simulacro propio con el formato del IELTS Academic. No es material oficial. La conversión de aciertos a banda es un promedio (en el examen real varía un poco de una versión a otra) y en Writing y Speaking la banda es solo una estimación.';

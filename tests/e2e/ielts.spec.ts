@@ -89,3 +89,29 @@ test('IELTS simulacro 3: Reading con titulares y banco de palabras, y Listening 
   await page.getByRole('tab', { name: 'Passage 2' }).click();
   await expect(page.getByRole('heading', { name: /White gold/ })).toBeVisible();
 });
+
+for (const ex of ['e2', 'e3']) {
+  test(`IELTS ${ex}: Listening de las cuatro partes con audio de una sola vez, sin errores y con resultado`, async ({ page }) => {
+    test.setTimeout(120_000);
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(String(e)));
+    await page.route('**/audio/en/ielts/*.mp3', (r) => r.fulfill({ status: 200, contentType: 'audio/mpeg', body: silence }));
+    await onboard(page, 'Inglés');
+    await page.goto(`/ielts/${ex}/listening`);
+    await expect(page.getByText(/una sola vez/)).toBeVisible();
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    for (let part = 1; part <= 4; part++) {
+      await expect(page.getByText(new RegExp(`Part ${part} ·`))).toBeVisible();
+      if (ex === 'e3' && part === 2) {
+        await expect(page.getByRole('img', { name: /Plan of a university campus/ })).toBeVisible();
+        await shot(page, 'ielts-e3-listening-plano');
+      }
+      await page.getByRole('button', { name: 'Empezar el audio ya' }).click();
+      const next = page.getByRole('button', { name: part === 4 ? 'Terminar el examen' : 'Pasar a la siguiente parte' });
+      await expect(next).toBeVisible({ timeout: 15_000 });
+      await next.click();
+    }
+    await expect(page.getByTestId('ielts-result')).toContainText('de 40 aciertos');
+    expect(errors).toEqual([]);
+  });
+}
