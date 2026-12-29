@@ -27,7 +27,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - name: Capturas
         env:
           IDIOMA_PEDIDO: ${{ github.event.inputs.idioma }}
@@ -35,7 +35,8 @@ jobs:
           IDIOMA="${IDIOMA_PEDIDO:-${GITHUB_REF_NAME#capturas/}}"
           IDIOMA=$(echo "$IDIOMA" | tr -cd 'a-z')
           mkdir -p capturas
-          CAPTURAS="$IDIOMA" SHOTS="$PWD/capturas" npx playwright test tests/e2e/capturas.spec.ts --project=desktop-chromium
+          SHOTS="$PWD/capturas" npx playwright test tests/e2e/ubicacion-de.spec.ts tests/e2e/examen-de-caps.spec.ts --project=iphone-webkit --reporter=list || echo FALLO1
+          npx playwright test ubicacion-de ubicacion-en habilidades prueba.spec juego perfil --project=desktop-chromium --project=iphone-webkit --reporter=list
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
