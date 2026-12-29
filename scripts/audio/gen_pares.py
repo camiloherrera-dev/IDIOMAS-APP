@@ -340,8 +340,8 @@ def main():
         vs, worst = V[w], np.min(gs, axis=0)
         heard = [v['heard'] for v in vs]
         right = np.array([unaccent(plain(h)).endswith(unaccent(plain(w))) for h in heard])
-        # gana la que Whisper escribe bien y se separa de su rival; a igualdad, la primera (suelta y a la velocidad del curso)
-        rank = sorted(range(len(vs)), key=lambda i: (not right[i], worst[i] <= MARGIN / 2, i))
+        # gana la que más se separa de su rival; que Whisper la escriba bien suma, sin mandar: no distingue «maio» de «maiô»
+        rank = sorted(range(len(vs)), key=lambda i: (-(worst[i] + 2 * right[i]), i))
         i = rank[0]
         lonely = w in single and len(gs) == 1 and not np.any(gs)
         if lonely and not right.any(): bad.append(w)
