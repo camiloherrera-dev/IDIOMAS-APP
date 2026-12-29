@@ -42,6 +42,7 @@ const routes: Record<string, Mod> = {
   '/api/legacy-import': await import('../api/legacy-import.ts'),
   '/api/sync': await import('../api/sync.ts'),
   '/api/entitlement': await import('../api/entitlement.ts'),
+  '/api/legal': await import('../api/legal.ts'),
   '/api/content': await import('../api/content.ts'),
 };
 

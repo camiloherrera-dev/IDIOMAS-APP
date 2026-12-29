@@ -396,6 +396,20 @@
   --hk-seal: #e85742;
   --hk-ghost: #4a4c45;
 }
+/* tema Bosque: el perfil también va en verde oscuro */
+.dark[data-palette='bosque'] .hanko {
+  --hk-bg: #071a10;
+  --hk-app: #0b2015;
+  --hk-surface: #122c1e;
+  --hk-line: #29462f;
+  --hk-ink: #eef1e4;
+  --hk-muted: #a9b9a4;
+  --hk-soft: #1b3826;
+  --hk-accent: #7ccb8b;
+  --hk-on-accent: #0a1f13;
+  --hk-link: #93d9a0;
+  --hk-ghost: #3f5b45;
+}
 .font-hk-serif {
   font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
 }

@@ -6,6 +6,7 @@ import { Toaster } from 'sonner';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { TodayPage } from '@/features/today/TodayPage';
 import { TrialGate } from '@/features/trial/TrialGate';
+import { useLegal } from '@/core/account/legal';
 import { useAccount } from '@/core/account/store';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useApplyTheme } from '@/hooks/useTheme';
@@ -74,6 +75,8 @@ const AccountPage = lazy(() => import('@/features/account/AccountPage').then((m)
 const ResetPasswordPage = lazy(() =>
   import('@/features/account/ResetPasswordPage').then((m) => ({ default: m.ResetPasswordPage })),
 );
+const LegalPage = lazy(() => import('@/features/legal/LegalPage').then((m) => ({ default: m.LegalPage })));
+const LegalConsent = lazy(() => import('@/features/legal/LegalConsent').then((m) => ({ default: m.LegalConsent })));
 const AccountConflict = lazy(() => import('@/features/account/AccountConflict').then((m) => ({ default: m.AccountConflict })));
 // solo en desarrollo: ver la pantalla de ascenso sin pasar la prueba (/_demo/ascenso/2)
 const RankUpDemo = import.meta.env.DEV
@@ -112,6 +115,7 @@ function LessonRoute() {
 export function App() {
   const { profile, lang } = useActiveLanguage();
   const accountStatus = useAccount((s) => s.status);
+  const legalPending = useLegal((s) => s.pending);
   const location = useLocation();
   useApplyTheme(profile?.theme, lang, profile ? (profile.palette ?? 'auto') : undefined);
 
@@ -123,6 +127,8 @@ export function App() {
             <Route path="/bienvenida" element={<OnboardingPage />} />
             <Route path="/cuenta" element={<AccountPage />} />
             <Route path="/restablecer" element={<ResetPasswordPage />} />
+            <Route path="/legal" element={<LegalPage />} />
+            <Route path="/legal/:doc" element={<LegalPage />} />
             <Route element={<RequireOnboarding />}>
               <Route element={<AppShell />}>
                 <Route index element={<TodayPage />} />
@@ -155,6 +161,7 @@ export function App() {
               />
               <Route path="repasar/sesion" element={<ReviewSession />} />
               <Route path="repasar/libre" element={<ReviewSession free />} />
+              <Route path="repasar/fallos" element={<ReviewSession free failed />} />
               <Route path="practica" element={<PracticePage />} />
               <Route
                 path="ielts"
@@ -235,6 +242,7 @@ export function App() {
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          {accountStatus === 'signedIn' && legalPending && !location.pathname.startsWith('/legal') && <LegalConsent />}
           {accountStatus === 'conflict' && location.pathname !== '/cuenta' && <AccountConflict />}
           <ClassUpOverlay />
         </Suspense>

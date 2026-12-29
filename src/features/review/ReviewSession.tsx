@@ -41,12 +41,14 @@ import {
   reviewPace,
   Rating,
   setSuspended,
+  shuffleQueue,
   State,
   undoGrade,
   type Grade,
   type UndoToken,
   DEFAULT_EXTRA_PER_DAY,
 } from '@/core/srs';
+import { mostFailed } from '@/core/srs/failed';
 import type { CheckResult, Term } from '@/core/types';
 import { db, type CardKind, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
@@ -103,7 +105,8 @@ export function termsOfLevels(terms: Iterable<Term>, levels: string[]): Set<stri
   return out;
 }
 
-export function ReviewSession({ free = false }: { free?: boolean }) {
+/** `failed`: repaso libre solo con las tarjetas que más falla la persona */
+export function ReviewSession({ free = false, failed = false }: { free?: boolean; failed?: boolean }) {
   const { lang, profile, content } = useActiveLanguage();
   const navigate = useNavigate();
   const [params] = useSearchParams();
@@ -136,7 +139,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     if (!lang || !profile || !content || queue) return;
     void (async () => {
       let q: CardRow[];
-      if (free) {
+      if (failed) {
+        q = shuffleQueue((await mostFailed(lang.id)).map((f) => f.card));
+      } else if (free) {
         const levels = levelsParam.split(',').filter(Boolean);
         const wanted = wordsParam
           ? new Set(wordsParam.split(',').filter(Boolean))
@@ -158,7 +163,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       setQueue(q);
       shownAt.current = Date.now();
     })();
-  }, [lang, profile, content, queue, free, levelsParam, wordsParam]);
+  }, [lang, profile, content, queue, free, failed, levelsParam, wordsParam]);
 
   const card = queue?.[index];
   const term = card ? terms?.get(card.termId) : undefined;
@@ -425,9 +430,11 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
               ? free
                 ? `Repasaste ${reviewed} ${reviewed === 1 ? 'tarjeta' : 'tarjetas'}. Las que fallaste saldrán también en el repaso de mañana.`
                 : `Repasaste ${reviewed} ${reviewed === 1 ? 'tarjeta' : 'tarjetas'}. Vuelve mañana para las siguientes.`
-              : free
-                ? 'No hay tarjetas de esos niveles en tu mazo todavía.'
-                : 'No tienes tarjetas pendientes ahora mismo.'
+              : failed
+                ? 'No tienes tarjetas que falles seguido. Buena señal.'
+                : free
+                  ? 'No hay tarjetas de esos niveles en tu mazo todavía.'
+                  : 'No tienes tarjetas pendientes ahora mismo.'
           }
           action={
             <Button size="lg" onClick={() => (free ? navigate(-1) : navigate('/', { replace: true }))}>
@@ -453,7 +460,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
           <X size={22} weight="bold" />
         </IconButton>
         <p className="flex-1 text-center text-sm font-semibold text-ink-2 tabular-nums" aria-live="polite">
-          {free && 'Libre · '}
+          {failed ? 'Las que más fallas · ' : free && 'Libre · '}
           {dictation ? 'Dictado' : KIND_LABEL[kind]} · {remaining} {remaining === 1 ? 'restante' : 'restantes'}
           <span className="block text-xs font-medium text-ink-3">
             unos {formatDuration(estimateMs(queue.slice(index), pace))}

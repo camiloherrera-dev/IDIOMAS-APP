@@ -65,6 +65,13 @@ test('niveles cerrados: sin permiso no llegan; con un código se abren, funciona
   await page.getByRole('radio', { name: 'Crear cuenta' }).click();
   await page.getByLabel('Correo').fill(`permisos-${info.project.name}-${Date.now()}@example.com`);
   await page.getByLabel('Contraseña', { exact: true }).fill(PASSWORD);
+  // sin autorizar el uso de los datos no se crea la cuenta
+  const consent = page.getByRole('checkbox', { name: /autorizo el tratamiento de mis datos/ });
+  await expect(consent).not.toBeChecked();
+  await page.getByRole('button', { name: 'Crear cuenta' }).last().click();
+  await expect(page.getByRole('alert')).toContainText('Marca la casilla');
+  await consent.check();
+  await shot(page, 'legal-registro');
   await page.getByRole('button', { name: 'Crear cuenta' }).last().click();
   await expect(page).toHaveURL(/localhost:\d+\/$/, { timeout: 30_000 });
   await expect(page.getByTestId('trial-card')).toBeVisible();
@@ -138,4 +145,37 @@ test('demo: el primer nivel funciona y los demás no están ni con ?demo=0', asy
   expect(await cachedLocked(page)).toBe(0);
   const audio = await page.evaluate(async () => Object.keys(await (await fetch('/audio/en/manifest.json')).json()).length);
   expect(audio).toBeLessThan(4000);
+});
+
+test('legal: una cuenta que no ha aceptado la versión vigente ve el aviso una sola vez', async ({ page }, info) => {
+  await onboard(page, 'Alemán');
+  // cuenta creada sin pasar por la casilla, como las que entran con Google o las anteriores a los documentos
+  const status = await page.evaluate(
+    async ([email, password]) =>
+      (
+        await fetch('/api/auth/sign-up/email', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: 'Ana', email, password }),
+        })
+      ).status,
+    [`legal-${info.project.name}-${Date.now()}@example.com`, PASSWORD],
+  );
+  expect(status).toBe(200);
+  await page.goto('/');
+  const notice = page.getByRole('dialog', { name: 'Términos y privacidad' });
+  await expect(notice).toBeVisible();
+  await shot(page, 'legal-aviso');
+  // los documentos se pueden leer antes de decidir
+  await notice.getByRole('link', { name: 'Política de privacidad' }).click();
+  await expect(page.getByText('Responsable: Persona de Prueba')).toBeVisible();
+  await expect(page.getByRole('note')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Volver' }).click();
+  await notice.getByRole('button', { name: 'Aceptar y continuar' }).click();
+  await expect(notice).toHaveCount(0);
+  expect(await page.evaluate(async () => (await fetch('/api/legal')).json())).toHaveProperty('version');
+  await page.reload();
+  await expect(page.getByRole('navigation').first()).toBeVisible();
+  await page.waitForTimeout(1500);
+  await expect(notice).toHaveCount(0);
 });

@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/Button';
 import { Sheet } from '@/components/ui/Sheet';
+import { LEGAL_READY } from '@/core/legal';
 import { redeemCode } from '@/core/access';
 import { useAccount } from '@/core/account/store';
 import { APP_URL, CONTACT_URL, DEMO_EDITION, initDemoFlag } from '@/core/plan';
@@ -100,6 +101,17 @@ export function UnlockSheet({ open, onClose }: { open: boolean; onClose: () => v
           >
             No tengo código: pedir la versión completa
           </a>
+        )}
+        {LEGAL_READY && (
+          <p className="mt-4 text-center text-xs text-ink-3">
+            <Link to="/legal/terminos" className="underline underline-offset-2">
+              Términos de uso
+            </Link>
+            {' · '}
+            <Link to="/legal/reembolsos" className="underline underline-offset-2">
+              Reembolsos: 5 días hábiles para arrepentirte
+            </Link>
+          </p>
         )}
       </form>
     </Sheet>
