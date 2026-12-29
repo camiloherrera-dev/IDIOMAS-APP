@@ -15,7 +15,7 @@ order: 115
 Delante de vocal o h muda, *le* y *la* se vuelven **l'**: *l'enfant, l'école*. Por eso las fichas dicen el género entre paréntesis: *l'école (f)*.
 
 ## El plural
-Casi siempre **-s**, que no suena. Lo que se oye es el artículo: *le livre* («le») / *les livres* («le»).
+Casi siempre **-s**, que no suena. Lo que se oye es el artículo: *le livre* («lö») / *les livres* («lé»).
 
 ## Género distinto al español
 *la mer* (el mar), *le lait* (la leche), *la dent* (el diente), *le nez* (la nariz). Apréndelos siempre con su artículo.

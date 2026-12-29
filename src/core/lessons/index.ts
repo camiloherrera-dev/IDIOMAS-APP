@@ -94,9 +94,20 @@ export function shuffleChoices(data: ExerciseData, rand: Rand = Math.random): Ex
   if (!['multiple-choice', 'listen-choose', 'dialogue', 'reading'].includes(data.type) || !Array.isArray(data.options))
     return data;
   const options = data.options as string[];
-  const correct = options[data.answer as number];
-  const shuffled = shuffleArray(options, rand);
-  return { ...data, options: shuffled, answer: shuffled.indexOf(correct) };
+  const meanings = Array.isArray(data.meanings) ? (data.meanings as string[]) : undefined;
+  // pares mínimos: se sortea cuál suena
+  const answer = data.type === 'listen-choose' && data.pick ? Math.floor(rand() * options.length) : (data.answer as number);
+  const order = shuffleArray(
+    options.map((_, i) => i),
+    rand,
+  );
+  return {
+    ...data,
+    ...(data.pick ? { audioText: options[answer] } : {}),
+    options: order.map((i) => options[i]),
+    ...(meanings ? { meanings: order.map((i) => meanings[i]) } : {}),
+    answer: order.indexOf(answer),
+  };
 }
 
 // ---------------------------------------------------------------------------

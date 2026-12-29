@@ -1,3 +1,4 @@
+import { SpeakButton } from '@/components/SpeakButton';
 import { listenChooseSchema, type ListenChooseData } from '../schema';
 import type { ExercisePlugin, ExerciseProps } from '../types';
 import { ListenControls } from './ListenControls';
@@ -18,6 +19,7 @@ function ListenChoose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Li
         locale={lang.locale}
         rate={rate}
         reveal={status === 'checked'}
+        noSubtitle={data.pick}
         subtitleClassName={lang.script === 'hanzi' ? 'font-han text-xl' : undefined}
       />
 
@@ -39,6 +41,20 @@ function ListenChoose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Li
           </ChoiceButton>
         ))}
       </div>
+
+      {status === 'checked' && data.meanings && (
+        <ul className="flex flex-col gap-2" aria-label="Cómo suena cada una">
+          {data.options.map((opt, i) => (
+            <li key={`${i}-${opt}`} className="flex items-center gap-3">
+              <SpeakButton text={opt} locale={lang.locale} size="sm" label={`Escuchar «${opt}»`} />
+              <span lang={lang.locale} className="font-semibold text-ink">
+                {opt}
+              </span>
+              {data.meanings?.[i] && <span className="text-ink-2">{data.meanings[i]}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

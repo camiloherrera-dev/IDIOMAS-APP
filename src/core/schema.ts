@@ -129,6 +129,12 @@ export const listenChooseSchema = z.object({
   targetOptions: z.boolean().optional(),
   options: z.array(z.string().min(1)).min(2).max(6),
   answer: z.number().int().nonnegative(),
+  /**
+   * pares mínimos: en cada sesión se sortea cuál de las opciones suena (las opciones van en el idioma meta) y el
+   * texto no aparece como subtítulo; al comprobar se oyen todas con su significado (`meanings`, en el orden de `options`)
+   */
+  pick: z.boolean().optional(),
+  meanings: z.array(z.string()).optional(),
 });
 
 export const translateWriteSchema = z.object({
@@ -146,6 +152,8 @@ export const translateWriteSchema = z.object({
   reveal: z.string().optional(),
   /** una letra de más o de menos cuenta como error: se evalúa la forma («fiz», no «fez») */
   exact: z.boolean().optional(),
+  /** dictado: en lugar de leer `prompt` se oye este texto; `prompt` (el significado) se muestra al comprobar */
+  audioText: z.string().optional(),
 });
 
 export const wordOrderSchema = z.object({

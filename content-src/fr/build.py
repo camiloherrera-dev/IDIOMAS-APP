@@ -527,6 +527,58 @@ for li, lv in enumerate(LEVELS):
              'lessons': out, 'description': 'Una pregunta por cada punto de gramática de los niveles anteriores, distinta en cada intento. '
              'No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar.'})
 
+# Unidad 0 de A1: pronunciación (sonidos y letras), escrita a mano en pronunciacion.txt. Va antes de «Bonjour !», no
+# tiene jefe y sus lecciones son opcionales: a quien ya empezó A1 no le cierra nada.
+def read_pronunciation():
+    path = src('pronunciacion.txt')
+    if not os.path.exists(path): return
+    meta, lessons, cur = {}, [], None
+    for n, raw in enumerate(open(path, encoding='utf-8'), 1):
+        line = raw.strip()
+        where = f'pronunciacion.txt:{n}'
+        if not line or line.startswith('#'): continue
+        if line.startswith('@'):
+            k, _, v = line[1:].partition(':'); meta[k.strip()] = v.strip(); continue
+        if line.startswith('=='):
+            head = [x.strip() for x in line[2:].split('|')]
+            cur = {'key': head[0], 'title': head[1], 'intro': head[2] if len(head) > 2 and head[2] else None, 'exercises': []}
+            lessons.append(cur); continue
+        if cur is None: errors.append(f'{where}: línea fuera de una lección'); continue
+        kind, _, rest = line.partition(':')
+        parts = [x.strip() for x in rest.split('|')]
+        if kind == 'par':
+            words = [w.strip() for w in parts[0].split('/')]
+            means = [m.strip() for m in parts[1].split('/')] if len(parts) > 1 else []
+            if not 2 <= len(words) <= 3 or len(means) != len(words) or len(set(words)) != len(words):
+                errors.append(f'{where}: un par necesita 2 o 3 palabras distintas, cada una con su significado'); continue
+            cur['exercises'].append({'type': 'listen-choose', 'question': '¿Cuál oyes?', 'audioText': words[0], 'options': words,
+                                     'answer': 0, 'targetOptions': True, 'pick': True, 'meanings': means})
+        elif kind == 'mc':
+            if len(parts) < 4 or not parts[1]: errors.append(f'{where}: una pregunta necesita enunciado, respuesta y al menos una opción más'); continue
+            cur['exercises'].append({'type': 'multiple-choice', 'question': parts[0], 'prompt': parts[1], 'options': parts[2:], 'answer': 0})
+        elif kind == 'dic':
+            if len(parts) != 2: errors.append(f'{where}: el dictado es «palabra | significado»'); continue
+            cur['exercises'].append({'type': 'translate-write', 'prompt': parts[1], 'audioText': parts[0], 'answers': [parts[0]],
+                                     'direction': 'to-target', 'exact': True})
+        else: errors.append(f'{where}: tipo de línea desconocido «{kind}»')
+    uid = 'fr-a1-u00'
+    out = []
+    for l in lessons:
+        if len(l['exercises']) < 6: errors.append(f"pronunciación {l['key']}: solo {len(l['exercises'])} ejercicios")
+        lesson = {'id': f"fr-a1-{l['key']}", 'unit': uid, 'title': l['title'], 'level': 'A1',
+                  'kind': 'grammar' if l['intro'] else 'listening', 'exercises': l['exercises'], 'optional': True}
+        if l['intro']:
+            if l['intro'] not in guide_title: errors.append(f"pronunciación {l['key']}: la guía {l['intro']} no existe")
+            lesson.update(intro=l['intro'], skill=l['intro'])
+        if lesson['id'] in all_ids: errors.append(f"id de lección repetido: {lesson['id']}")
+        all_ids.add(lesson['id'])
+        out.append(lesson)
+        n_lessons['A1 pronunciacion'] += 1
+    dump(os.path.join(OUT, 'units', 'a1-u00.json'), {'id': uid, 'title': meta.get('titulo', 'Pronunciación'), 'boss': False, 'level': 'A1',
+         'lessons': out, 'description': meta.get('descripcion', 'Sonidos y letras del francés.')})
+
+read_pronunciation()
+
 # ids del curso anterior → ids actuales (las tarjetas y el progreso guardados siguen valiendo)
 def load_map(name, exists, what):
     path = src(name)

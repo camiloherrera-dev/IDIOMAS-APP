@@ -4,6 +4,7 @@ import { cn } from '@/components/ui/cn';
 import { checkText } from '../answer-check';
 import { translateWriteSchema, type TranslateWriteData } from '../schema';
 import type { ExercisePlugin, ExerciseProps } from '../types';
+import { ListenControls } from './ListenControls';
 import { ExerciseHeading } from './shared';
 
 function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }: ExerciseProps<TranslateWriteData>) {
@@ -20,18 +21,35 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
   return (
     <div className="flex flex-col gap-6">
       <ExerciseHeading>
-        {data.question ? data.question : toTarget ? `Escríbelo en ${lang.name.toLowerCase()}` : 'Escríbelo en español'}
+        {data.question
+          ? data.question
+          : data.audioText
+            ? 'Escucha y escríbelo'
+            : toTarget
+              ? `Escríbelo en ${lang.name.toLowerCase()}`
+              : 'Escríbelo en español'}
       </ExerciseHeading>
 
-      <div className="flex items-center gap-4 py-1">
-        {!toTarget && <SpeakButton text={data.prompt} locale={lang.locale} />}
-        <p
-          lang={toTarget && !data.context ? 'es' : lang.locale}
-          className={cn('font-semibold tracking-tight', !toTarget && lang.script === 'hanzi' ? 'text-3xl' : 'text-2xl')}
-        >
-          {data.prompt}
-        </p>
-      </div>
+      {data.audioText ? (
+        <ListenControls
+          text={data.audioText}
+          locale={lang.locale}
+          rate={ctx.prefs.voiceRate}
+          reveal={status === 'checked'}
+          noSubtitle
+        />
+      ) : (
+        <div className="flex items-center gap-4 py-1">
+          {!toTarget && <SpeakButton text={data.prompt} locale={lang.locale} />}
+          <p
+            lang={toTarget && !data.context ? 'es' : lang.locale}
+            className={cn('font-semibold tracking-tight', !toTarget && lang.script === 'hanzi' ? 'text-3xl' : 'text-2xl')}
+          >
+            {data.prompt}
+          </p>
+        </div>
+      )}
+      {data.audioText && status === 'checked' && <p className="-mt-3 text-center text-ink-2">{data.prompt}</p>}
       {data.context && <p className="-mt-3 text-ink-2">{data.context}</p>}
 
       <label className="flex flex-col gap-2">
@@ -63,7 +81,7 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
         {data.hint && <span className="text-sm text-ink-3">{data.hint}</span>}
       </label>
 
-      {status === 'checked' && toTarget && result?.solution && (
+      {status === 'checked' && toTarget && !data.audioText && result?.solution && (
         <div className="flex items-center gap-3">
           <SpeakButton text={data.reveal ?? result.solution} locale={lang.locale} size="sm" />
           <span lang={lang.locale} className="text-ink-2">

@@ -94,7 +94,9 @@ describe('curso de francés', () => {
       // ninguna frase usa gramática de un nivel posterior al que repasa
       const reviewed = r.lesson.title.slice(-2);
       const points = new Set(r.lesson.sentences.map((s) => s.skill));
-      const own = all.filter((x) => x.lesson.level === reviewed && x.lesson.kind === 'grammar' && !x.lesson.sampleBySkill);
+      const own = all.filter(
+        (x) => x.lesson.level === reviewed && x.lesson.kind === 'grammar' && !x.lesson.sampleBySkill && !x.lesson.optional,
+      );
       expect(points).toEqual(new Set(own.map((x) => x.lesson.skill)));
     }
     // la primera lección de B1 sigue abierta aunque el repaso no se haga
