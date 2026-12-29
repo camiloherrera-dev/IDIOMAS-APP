@@ -385,7 +385,11 @@ for lv in LEVELS:
 import pruebas
 exam_banks = pruebas.parse(lambda name: src('pruebas', name), LEVELS, lx, warnings, errors, compounds,
                            lambda gid: gid in guides_out or os.path.exists(os.path.join(OUT, 'grammar', f'{gid}.md')))
+# frases sin grabación propia (sonarían con la voz del dispositivo): no entran en la escucha ni en los dictados de una prueba
+no_audio = sorted({x.split('|')[0] for x in json.load(open(src('..', '..', 'scripts', 'audio', 'failed-de.json'), encoding='utf-8'))
+                   if x.split('|')[0][-1] in '.?!'})
 for lv, bank in exam_banks.items():
+    bank['noAudio'] = no_audio
     stats[f'prueba {lv}'] = len(bank['items']) + sum(len(t['questions']) for t in bank['texts'])
 
 
