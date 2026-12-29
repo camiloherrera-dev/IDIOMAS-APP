@@ -311,6 +311,17 @@
     },
     {
      "type": "multiple-choice",
+     "question": "¿Se dice igual la primera «o»?",
+     "prompt": "posso / poço",
+     "options": [
+      "No: en «posso» es abierta",
+      "Sí: las dos son iguales",
+      "No: en «poço» es nasal"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
      "question": "¿Qué indica el sombrerito de la «ê»?",
      "prompt": "você",
      "options": [
