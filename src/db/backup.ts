@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { clearAllPaused } from '@/core/lessons/paused';
 import { db, type LingoDB } from './index';
 import { cleanRow, ROW_LIMITS, rowKey } from './sync/merge';
 
@@ -100,11 +101,8 @@ export async function importData(raw: unknown, database: LingoDB = db): Promise<
 }
 
 export async function wipeData(database: LingoDB = db): Promise<void> {
-  await database.transaction(
-    'rw',
-    TABLES.map((t) => database.table(t)),
-    async () => {
-      for (const name of TABLES) await database.table(name).clear();
-    },
-  );
+  await database.transaction('rw', [...TABLES.map((t) => database.table(t)), database.meta], async () => {
+    for (const name of TABLES) await database.table(name).clear();
+    await clearAllPaused(database); // y las lecciones a medias
+  });
 }

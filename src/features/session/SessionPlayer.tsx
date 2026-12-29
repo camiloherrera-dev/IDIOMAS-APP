@@ -11,6 +11,7 @@ import { getPlugin } from '@/core/exercises';
 import { XP } from '@/core/gamification';
 import { recordSkill } from '@/core/skills';
 import type { SessionItem } from '@/core/lessons';
+import type { SessionProgress } from '@/core/lessons/paused';
 import type { CheckResult, ExerciseContext, LanguageContent, LanguagePack } from '@/core/types';
 import { GuideBody } from '@/features/guides/GuideBody';
 import { useProfile } from '@/hooks/useProfile';
@@ -53,6 +54,10 @@ interface Props {
   onFinish: (summary: SessionSummary) => void;
   onExit: () => void;
   exam?: ExamMode;
+  /** retomar donde se dejó (con los mismos `items`) */
+  resume?: SessionProgress;
+  /** la sesión se puede retomar: recibe el avance tras cada paso. Debe ser estable (useCallback) */
+  onProgress?: (progress: SessionProgress) => void;
 }
 
 interface QueueEntry {
@@ -60,19 +65,28 @@ interface QueueEntry {
   retry: boolean;
 }
 
-export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: Props) {
+export function SessionPlayer({ lang, content, items, onFinish, onExit, exam, resume, onProgress }: Props) {
   const profile = useProfile();
   const reduce = useReducedMotion();
-  const [queue, setQueue] = useState<QueueEntry[]>(() => items.map((item) => ({ item, retry: false })));
-  const [pos, setPos] = useState(0);
+  const [queue, setQueue] = useState<QueueEntry[]>(() =>
+    resume ? resume.queue.map((q) => ({ item: items[q.i], retry: q.retry })) : items.map((item) => ({ item, retry: false })),
+  );
+  const [pos, setPos] = useState(resume?.pos ?? 0);
   const [answer, setAnswer] = useState<unknown>(null);
   const [result, setResult] = useState<CheckResult | null>(null);
-  const [done, setDone] = useState<Set<string>>(new Set());
+  const [done, setDone] = useState<Set<string>>(() => new Set(resume?.done));
   const [confirmExit, setConfirmExit] = useState(false);
-  const stats = useRef({ xp: 0, answered: 0, correctFirstTry: 0, combo: 0, bestCombo: 0, start: Date.now() });
+  const stats = useRef({
+    xp: resume?.xp ?? 0,
+    answered: resume?.answered ?? 0,
+    correctFirstTry: resume?.correctFirstTry ?? 0,
+    combo: resume?.combo ?? 0,
+    bestCombo: resume?.bestCombo ?? 0,
+    start: Date.now() - (resume?.ms ?? 0),
+  });
   const finished = useRef(false);
   const examAnswers = useRef(new Map<string, boolean>());
-  const firstTry = useRef(new Map<string, boolean>());
+  const firstTry = useRef(new Map<string, boolean>(resume?.firstTry));
   // modo examen: fin de la parte en curso (ms) y reloj para la cuenta atrás
   const deadlines = useRef(new Map<string, number>());
   const [now, setNow] = useState(() => Date.now());
@@ -125,6 +139,26 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
       ...(answers ? { answers } : { firstTry: [...firstTry.current].map(([key, correct]) => ({ key, correct })) }),
     });
   }, [onFinish, exam, items]);
+
+  // retomada cuando ya no quedaban tarjetas: directo al resultado
+  useEffect(() => {
+    if (pos >= queue.length) finish();
+  }, [pos, queue.length, finish]);
+
+  // guarda el avance tras cada paso (no al salir: en el teléfono la app se puede cerrar sin avisar).
+  // Una tarjeta ya corregida cuenta como hecha, para no poder responderla otra vez al volver
+  useEffect(() => {
+    if (!onProgress || finished.current || (pos === 0 && !result)) return;
+    const { start, ...s } = stats.current;
+    onProgress({
+      ...s,
+      ms: Date.now() - start,
+      queue: queue.map((q) => ({ i: items.indexOf(q.item), retry: q.retry })),
+      pos: result ? pos + 1 : pos,
+      done: [...done],
+      firstTry: [...firstTry.current],
+    });
+  }, [onProgress, items, queue, pos, result, done]);
 
   const advance = useCallback(() => {
     // lo que siga sonando de esta tarjeta se corta: la siguiente arranca en silencio (o con su propio audio)
@@ -240,7 +274,9 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
 
   // 1–9, R, Esc y ? (Enter va arriba); la lista se abre con ? o con el botón de teclado
   const help = useShortcutHelp('lesson');
-  const requestExit = useCallback(() => (done.size > 0 ? setConfirmExit(true) : onExit()), [done.size, onExit]);
+  // si se puede retomar, avisa en cuanto hay algo guardado (aunque todo lo respondido esté fallado)
+  const started = onProgress ? pos > 0 || result !== null : done.size > 0;
+  const requestExit = useCallback(() => (started ? setConfirmExit(true) : onExit()), [started, onExit]);
   useSessionShortcuts({ onExit: requestExit, onHelp: help.open });
 
   if (!entry) return null;
@@ -383,13 +419,15 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam }: 
         <p className="px-2 pb-5 text-ink-2">
           {exam
             ? 'La prueba no se guardará y, si es una prueba de nivel, cuenta como un intento.'
-            : 'Lo que llevas de esta sesión no se guardará.'}
+            : onProgress
+              ? 'Tu avance queda guardado: al volver puedes retomarla donde ibas.'
+              : 'Lo que llevas de esta sesión no se guardará.'}
         </p>
         <div className="grid gap-2.5 pb-2">
           <Button size="lg" onClick={() => setConfirmExit(false)}>
             Seguir estudiando
           </Button>
-          <Button size="lg" variant="danger" onClick={onExit}>
+          <Button size="lg" variant={onProgress ? 'secondary' : 'danger'} onClick={onExit}>
             Salir
           </Button>
         </div>

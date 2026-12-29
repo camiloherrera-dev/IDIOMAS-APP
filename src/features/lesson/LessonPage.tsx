@@ -1,11 +1,13 @@
 import { warmLesson } from '@/core/audio/warm';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
+import { Sheet } from '@/components/ui/Sheet';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { buildLessonSession, flattenLessons, type SessionItem } from '@/core/lessons';
+import { clearPaused, loadPaused, savePaused, type PausedLesson, type SessionProgress } from '@/core/lessons/paused';
 import { markSeen, seenCounts } from '@/core/lessons/seen';
 import { withCard } from '@/core/cognates';
 import { termsInDeck } from '@/core/srs';
@@ -30,6 +32,9 @@ export function LessonPage() {
   const content = entry?.status === 'ready' ? entry.content : undefined;
 
   const [items, setItems] = useState<SessionItem[] | null>(null);
+  /** lección a medias guardada: undefined = aún buscando; null = no hay o ya se eligió */
+  const [paused, setPaused] = useState<PausedLesson | null | undefined>(undefined);
+  const [resume, setResume] = useState<SessionProgress>();
   const [result, setResult] = useState<{ summary: SessionSummary; completion: CompletionResult } | null>(null);
   const studyLoad = useStudyLoad(result ? lang.id : undefined);
 
@@ -43,6 +48,24 @@ export function LessonPage() {
 
   const ref = content ? flattenLessons(content).find((r) => r.lesson.id === lessonId) : undefined;
 
+  const lesson = ref?.lesson;
+  useEffect(() => {
+    if (!lesson) return;
+    let alive = true;
+    void loadPaused(db, lesson).then((p) => alive && setPaused(p));
+    return () => {
+      alive = false;
+    };
+  }, [lesson]);
+  const onProgress = useCallback(
+    (progress: SessionProgress) => {
+      if (lesson && items) void savePaused(db, lesson, items, progress);
+    },
+    [lesson, items],
+  );
+  // sin historial (la app se abrió directamente aquí) no hay a dónde volver: a la ruta
+  const leave = () => ((window.history.state as { idx?: number } | null)?.idx ? navigate(-1) : navigate('/ruta'));
+
   // presentar solo las palabras que aún no están en el mazo
   const known = useLiveQuery(async () => {
     if (!ref || !content) return undefined;
@@ -51,7 +74,7 @@ export function LessonPage() {
   }, [ref?.lesson.id]);
 
   useEffect(() => {
-    if (!ref || !content || known === undefined || items) return;
+    if (!ref || !content || known === undefined || items || paused !== null) return;
     setItems(
       buildLessonSession(ref.lesson, content, {
         introduce: !known,
@@ -60,7 +83,7 @@ export function LessonPage() {
         onChosen: (texts) => markSeen(ref.lesson.id, texts),
       }),
     );
-  }, [ref, content, known, items, lang]);
+  }, [ref, content, known, items, lang, paused]);
 
   // al terminar, deja descargando los audios de la lección siguiente
   const finishedOrder = result ? ref?.order : undefined;
@@ -80,7 +103,29 @@ export function LessonPage() {
       </div>
     );
   }
-  if (!content || !ref || !items) return <ScreenSkeleton />;
+  if (!content || !ref || !items)
+    return (
+      <>
+        <ScreenSkeleton />
+        <Sheet open={Boolean(paused)} onClose={leave} title="¿Retomar la lección?">
+          {paused && ref && (
+            <ResumeChoice
+              title={ref.lesson.title}
+              progress={paused.progress}
+              onResume={() => {
+                setResume(paused.progress);
+                setItems(paused.items);
+                setPaused(null);
+              }}
+              onRestart={() => {
+                void clearPaused(db, ref.lesson.id);
+                setPaused(null);
+              }}
+            />
+          )}
+        </Sheet>
+      </>
+    );
 
   if (result) {
     const all = flattenLessons(content);
@@ -109,10 +154,52 @@ export function LessonPage() {
       lang={lang}
       content={content}
       items={items}
-      onExit={() => navigate(-1)}
+      resume={resume}
+      onProgress={onProgress}
+      onExit={leave}
       onFinish={(summary) => {
-        void completeLesson(lang.id, ref.lesson, summary, content).then((completion) => setResult({ summary, completion }));
+        void completeLesson(lang.id, ref.lesson, summary, content).then((completion) => {
+          void clearPaused(db, ref.lesson.id);
+          setResult({ summary, completion });
+        });
       }}
     />
+  );
+}
+
+function ResumeChoice({
+  title,
+  progress,
+  onResume,
+  onRestart,
+}: {
+  title: string;
+  progress: SessionProgress;
+  onResume: () => void;
+  onRestart: () => void;
+}) {
+  const { pos, queue } = progress;
+  return (
+    <>
+      <div className="px-2 pb-5">
+        <p className="font-semibold">{title}</p>
+        <p className="mt-0.5 text-ink-2">
+          {pos < queue.length
+            ? `Ibas en la tarjeta ${pos + 1} de ${queue.length}.`
+            : 'Ya la respondiste toda: falta ver el resultado.'}
+        </p>
+        <div className="mt-3 h-2 overflow-hidden rounded-full bg-sunken" aria-hidden>
+          <div className="h-full rounded-full bg-accent" style={{ width: `${Math.max(4, (pos / queue.length) * 100)}%` }} />
+        </div>
+      </div>
+      <div className="grid gap-2.5 pb-2">
+        <Button size="lg" onClick={onResume}>
+          Retomar donde iba
+        </Button>
+        <Button size="lg" variant="secondary" onClick={onRestart}>
+          Empezar de nuevo
+        </Button>
+      </div>
+    </>
   );
 }
