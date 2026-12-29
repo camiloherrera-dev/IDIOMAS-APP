@@ -1,0 +1,2419 @@
+{
+ "level": "B2",
+ "items": [
+  {
+   "id": "de-x-b2-gram-e4d21257",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Minister sagte, er _____ von dem Vorfall nichts gewusst.",
+    "targetPrompt": true,
+    "reveal": "Der Minister sagte, er habe von dem Vorfall nichts gewusst.",
+    "options": [
+     "habe",
+     "sei",
+     "wäre",
+     "werde"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-i",
+   "tr": "El ministro dijo que no sabía nada del incidente."
+  },
+  {
+   "id": "de-x-b2-gram-60c16e01",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "In dem Bericht heißt es, die Lage _____ stabil.",
+    "targetPrompt": true,
+    "reveal": "In dem Bericht heißt es, die Lage sei stabil.",
+    "options": [
+     "sei",
+     "habe",
+     "werde",
+     "wären"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-i",
+   "tr": "En el informe se dice que la situación es estable."
+  },
+  {
+   "id": "de-x-b2-gram-a931d14b",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Zeuge behauptete, der Täter _____ sofort geflohen.",
+    "targetPrompt": true,
+    "reveal": "Der Zeuge behauptete, der Täter sei sofort geflohen.",
+    "options": [
+     "sei",
+     "habe",
+     "hätte",
+     "werde"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-i",
+   "tr": "El testigo afirmó que el autor había huido de inmediato."
+  },
+  {
+   "id": "de-x-b2-gram-fe6d142a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Wenn du mir Bescheid gesagt _____, wäre ich gekommen.",
+    "targetPrompt": true,
+    "reveal": "Wenn du mir Bescheid gesagt hättest, wäre ich gekommen.",
+    "options": [
+     "hättest",
+     "hast",
+     "wärst",
+     "würdest"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Si me hubieras avisado, habría venido."
+  },
+  {
+   "id": "de-x-b2-gram-f6f813ad",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich hätte dich _____, aber mein Akku war leer.",
+    "targetPrompt": true,
+    "reveal": "Ich hätte dich angerufen, aber mein Akku war leer.",
+    "options": [
+     "angerufen",
+     "anrufen",
+     "anzurufen",
+     "rufe an"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Te habría llamado, pero mi batería estaba descargada."
+  },
+  {
+   "id": "de-x-b2-gram-dc94f2cc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das hättest du mir früher sagen _____!",
+    "targetPrompt": true,
+    "reveal": "Das hättest du mir früher sagen sollen!",
+    "options": [
+     "sollen",
+     "gesollt",
+     "sollten",
+     "solltest"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "¡Eso me lo has debido decir antes!"
+  },
+  {
+   "id": "de-x-b2-gram-02c70f60",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ ich das gewusst, wäre ich zu Hause geblieben.",
+    "targetPrompt": true,
+    "reveal": "Hätte ich das gewusst, wäre ich zu Hause geblieben.",
+    "options": [
+     "Hätte",
+     "Wenn",
+     "Wäre",
+     "Würde"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "De haberlo sabido, me habría quedado en la casa."
+  },
+  {
+   "id": "de-x-b2-gram-6cb8bae4",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er muss gestern sehr spät nach Hause _____, denn heute ist er todmüde.",
+    "targetPrompt": true,
+    "reveal": "Er muss gestern sehr spät nach Hause gekommen sein, denn heute ist er todmüde.",
+    "options": [
+     "gekommen sein",
+     "gekommen haben",
+     "kommen",
+     "gekommen werden"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-subjetivos",
+   "tr": "Ayer debió de llegar muy tarde, porque hoy está rendido."
+  },
+  {
+   "id": "de-x-b2-gram-7cdbf541",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Laut Zeitung _____ der Schauspieler schwer krank sein.",
+    "targetPrompt": true,
+    "reveal": "Laut Zeitung soll der Schauspieler schwer krank sein.",
+    "options": [
+     "soll",
+     "will",
+     "darf",
+     "möchte"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-subjetivos",
+   "tr": "Según el periódico, el actor estaría gravemente enfermo."
+  },
+  {
+   "id": "de-x-b2-gram-1e7a4e2a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er _____ von nichts gewusst haben, aber ich glaube ihm kein Wort.",
+    "targetPrompt": true,
+    "reveal": "Er will von nichts gewusst haben, aber ich glaube ihm kein Wort.",
+    "options": [
+     "will",
+     "darf",
+     "möchte",
+     "hat"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-subjetivos",
+   "tr": "Él dice que no sabía nada, pero no le creo ni una palabra."
+  },
+  {
+   "id": "de-x-b2-gram-61debbf3",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die _____ Kosten machen vielen Familien Sorgen.",
+    "targetPrompt": true,
+    "reveal": "Die steigenden Kosten machen vielen Familien Sorgen.",
+    "options": [
+     "steigenden",
+     "gestiegen",
+     "steigend",
+     "steigende"
+    ],
+    "answer": 0
+   },
+   "guide": "participios-atributo",
+   "tr": "Los costos crecientes preocupan a muchas familias."
+  },
+  {
+   "id": "de-x-b2-gram-bc156b5e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die gestern _____ Entscheidung wird stark kritisiert.",
+    "targetPrompt": true,
+    "reveal": "Die gestern getroffene Entscheidung wird stark kritisiert.",
+    "options": [
+     "getroffene",
+     "treffende",
+     "getroffenen",
+     "getroffte"
+    ],
+    "answer": 0
+   },
+   "guide": "participios-atributo",
+   "tr": "La decisión tomada ayer es muy criticada."
+  },
+  {
+   "id": "de-x-b2-gram-2d51d6cc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das ist ein schwer _____ Problem.",
+    "targetPrompt": true,
+    "reveal": "Das ist ein schwer zu lösendes Problem.",
+    "options": [
+     "zu lösendes",
+     "lösendes",
+     "zu lösen",
+     "zu gelöstes"
+    ],
+    "answer": 0
+   },
+   "guide": "participios-atributo",
+   "tr": "Es un problema difícil de resolver."
+  },
+  {
+   "id": "de-x-b2-gram-49dd8dd8",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die Aufgabe _____ bis morgen zu erledigen.",
+    "targetPrompt": true,
+    "reveal": "Die Aufgabe ist bis morgen zu erledigen.",
+    "options": [
+     "ist",
+     "hat",
+     "wird",
+     "muss"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "La tarea debe quedar lista para mañana."
+  },
+  {
+   "id": "de-x-b2-gram-e9362be4",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das Problem _____ sich leicht lösen.",
+    "targetPrompt": true,
+    "reveal": "Das Problem lässt sich leicht lösen.",
+    "options": [
+     "lässt",
+     "ist",
+     "hat",
+     "wurde"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "El problema se puede resolver fácilmente."
+  },
+  {
+   "id": "de-x-b2-gram-c9244ae5",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Vertrag hätte schon längst unterschrieben _____.",
+    "targetPrompt": true,
+    "reveal": "Der Vertrag hätte schon längst unterschrieben werden müssen.",
+    "options": [
+     "werden müssen",
+     "müssen werden",
+     "worden müssen",
+     "werden gemusst"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "El contrato ha debido firmarse hace mucho."
+  },
+  {
+   "id": "de-x-b2-gram-b43c1e8d",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Hier _____ nicht geraucht werden.",
+    "targetPrompt": true,
+    "reveal": "Hier darf nicht geraucht werden.",
+    "options": [
+     "darf",
+     "dürfen",
+     "hat",
+     "ist"
+    ],
+    "answer": 0
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "Aquí no se puede fumar."
+  },
+  {
+   "id": "de-x-b2-gram-ad91d221",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Alles, _____ er sagte, war gelogen.",
+    "targetPrompt": true,
+    "reveal": "Alles, was er sagte, war gelogen.",
+    "options": [
+     "was",
+     "das",
+     "dass",
+     "welches"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "Todo lo que dijo era mentira."
+  },
+  {
+   "id": "de-x-b2-gram-e7474ce9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er hat die Prüfung bestanden, _____ uns alle überrascht hat.",
+    "targetPrompt": true,
+    "reveal": "Er hat die Prüfung bestanden, was uns alle überrascht hat.",
+    "options": [
+     "was",
+     "das",
+     "dass",
+     "welche"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "Pasó el examen, lo que nos sorprendió a todos."
+  },
+  {
+   "id": "de-x-b2-gram-473818ff",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das ist ein Thema, _____ ich mich schon lange beschäftige.",
+    "targetPrompt": true,
+    "reveal": "Das ist ein Thema, mit dem ich mich schon lange beschäftige.",
+    "options": [
+     "mit dem",
+     "womit dem",
+     "mit das",
+     "damit"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "Es un tema del que me ocupo desde hace mucho."
+  },
+  {
+   "id": "de-x-b2-gram-c58b3240",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ zuletzt kommt, muss aufräumen.",
+    "targetPrompt": true,
+    "reveal": "Wer zuletzt kommt, muss aufräumen.",
+    "options": [
+     "Wer",
+     "Der",
+     "Wen",
+     "Jemand"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "El que llegue de último tiene que arreglar."
+  },
+  {
+   "id": "de-x-b2-gram-9560c99c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich brauche Ruhe, _____ kann ich mich nicht konzentrieren.",
+    "targetPrompt": true,
+    "reveal": "Ich brauche Ruhe, sonst kann ich mich nicht konzentrieren.",
+    "options": [
+     "sonst",
+     "außer",
+     "trotzdem",
+     "falls"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-b2",
+   "tr": "Necesito silencio, si no, no me puedo concentrar."
+  },
+  {
+   "id": "de-x-b2-gram-ffa77fd1",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Sie hat das Problem gelöst, _____ sie einfach alles neu gestartet hat.",
+    "targetPrompt": true,
+    "reveal": "Sie hat das Problem gelöst, indem sie einfach alles neu gestartet hat.",
+    "options": [
+     "indem",
+     "sodass",
+     "damit",
+     "obwohl"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-b2",
+   "tr": "Resolvió el problema simplemente reiniciando todo."
+  },
+  {
+   "id": "de-x-b2-gram-afcd634e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er war so müde, _____ er im Zug einschlief.",
+    "targetPrompt": true,
+    "reveal": "Er war so müde, dass er im Zug einschlief.",
+    "options": [
+     "dass",
+     "damit",
+     "ob",
+     "was"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-b2",
+   "tr": "Estaba tan cansado que se quedó dormido en el tren."
+  },
+  {
+   "id": "de-x-b2-gram-f71a2bfc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ des hohen Preises ist das Gerät sehr beliebt.",
+    "targetPrompt": true,
+    "reveal": "Trotz des hohen Preises ist das Gerät sehr beliebt.",
+    "options": [
+     "Trotz",
+     "Obwohl",
+     "Trotzdem",
+     "Weil"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-b2",
+   "tr": "A pesar del alto precio, el aparato es muy popular."
+  },
+  {
+   "id": "de-x-b2-gram-fc07e1af",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ des starken Regens fand das Spiel nicht statt.",
+    "targetPrompt": true,
+    "reveal": "Aufgrund des starken Regens fand das Spiel nicht statt.",
+    "options": [
+     "Aufgrund",
+     "Trotz",
+     "Weil",
+     "Statt"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-b2",
+   "tr": "Debido a la fuerte lluvia se canceló el partido."
+  },
+  {
+   "id": "de-x-b2-gram-8b0c6c10",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ er viel verdient, gibt sie das meiste Geld aus.",
+    "targetPrompt": true,
+    "reveal": "Während er viel verdient, gibt sie das meiste Geld aus.",
+    "options": [
+     "Während",
+     "Wegen",
+     "Trotz",
+     "Dagegen"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-b2",
+   "tr": "Mientras que él gana mucho, ella es la que más gasta."
+  },
+  {
+   "id": "de-x-b2-gram-6b405354",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Nach _____ der Schule ging sie ins Ausland.",
+    "targetPrompt": true,
+    "reveal": "Nach dem Abschluss der Schule ging sie ins Ausland.",
+    "options": [
+     "dem Abschluss",
+     "abschließen",
+     "der Abschluss",
+     "den Abschluss"
+    ],
+    "answer": 0
+   },
+   "guide": "nominalizacion",
+   "tr": "Después de terminar el colegio se fue al exterior."
+  },
+  {
+   "id": "de-x-b2-gram-e07d3212",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Beim _____ des Fensters hat sie sich verletzt.",
+    "targetPrompt": true,
+    "reveal": "Beim Putzen des Fensters hat sie sich verletzt.",
+    "options": [
+     "Putzen",
+     "Putzens",
+     "geputzt",
+     "Geputze"
+    ],
+    "answer": 0
+   },
+   "guide": "nominalizacion",
+   "tr": "Se lastimó limpiando la ventana."
+  },
+  {
+   "id": "de-x-b2-gram-be4b987e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Nach langer _____ waren sich endlich alle einig.",
+    "targetPrompt": true,
+    "reveal": "Nach langer Diskussion waren sich endlich alle einig.",
+    "options": [
+     "Diskussion",
+     "diskutieren",
+     "diskutiert",
+     "Diskutierung"
+    ],
+    "answer": 0
+   },
+   "guide": "nominalizacion",
+   "tr": "Tras una larga discusión, por fin todos se pusieron de acuerdo."
+  },
+  {
+   "id": "de-x-b2-gram-82ac0967",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er tat so, als _____ er mich nicht gesehen.",
+    "targetPrompt": true,
+    "reveal": "Er tat so, als hätte er mich nicht gesehen.",
+    "options": [
+     "hätte",
+     "hatte",
+     "wäre",
+     "würde"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Hizo como si no me hubiera visto."
+  },
+  {
+   "id": "de-x-b2-gram-10677622",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die Ministerin betonte, man _____ die Sorgen der Bürger ernst nehmen.",
+    "targetPrompt": true,
+    "reveal": "Die Ministerin betonte, man müsse die Sorgen der Bürger ernst nehmen.",
+    "options": [
+     "müsse",
+     "musst",
+     "gemusst",
+     "müssten"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-i",
+   "tr": "La ministra subrayó que hay que tomar en serio las preocupaciones de los ciudadanos."
+  },
+  {
+   "id": "de-x-b2-gram-98270c48",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er _____ den Schlüssel verloren haben, ich weiß es aber nicht genau.",
+    "targetPrompt": true,
+    "reveal": "Er könnte den Schlüssel verloren haben, ich weiß es aber nicht genau.",
+    "options": [
+     "könnte",
+     "hätte",
+     "darf",
+     "ist"
+    ],
+    "answer": 0
+   },
+   "guide": "modales-subjetivos",
+   "tr": "Puede que haya perdido la llave, pero no estoy seguro."
+  },
+  {
+   "id": "de-x-b2-gram-852210b3",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das Dorf, _____ Bewohner alle in die Stadt gegangen sind, steht heute leer.",
+    "targetPrompt": true,
+    "reveal": "Das Dorf, dessen Bewohner alle in die Stadt gegangen sind, steht heute leer.",
+    "options": [
+     "dessen",
+     "deren",
+     "denen",
+     "das"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "El pueblo cuyos habitantes se fueron todos a la ciudad está hoy vacío."
+  },
+  {
+   "id": "de-x-b2-huec-3e33f9fe",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Er behauptet, er ___ zu dieser Zeit im Büro gewesen.",
+    "keyword": "sein · Konjunktiv I",
+    "answers": [
+     "sei"
+    ],
+    "solution": "Er behauptet, er sei zu dieser Zeit im Büro gewesen."
+   },
+   "guide": "konjunktiv-i",
+   "tr": "Afirma que a esa hora estaba en la oficina."
+  },
+  {
+   "id": "de-x-b2-huec-f9ef73c0",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Wenn ich das gewusst ___, wäre ich früher gekommen.",
+    "answers": [
+     "hätte"
+    ],
+    "solution": "Wenn ich das gewusst hätte, wäre ich früher gekommen."
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Si lo hubiera sabido, habría venido antes."
+  },
+  {
+   "id": "de-x-b2-huec-751cbac5",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Das ist etwas, ___ ich nie verstehen werde.",
+    "answers": [
+     "was",
+     "das"
+    ],
+    "solution": "Das ist etwas, was ich nie verstehen werde."
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "Eso es algo que nunca voy a entender."
+  },
+  {
+   "id": "de-x-b2-huec-4feb85c6",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Je länger ich darüber nachdenke, ___ weniger gefällt mir die Idee.",
+    "answers": [
+     "desto",
+     "umso"
+    ],
+    "solution": "Je länger ich darüber nachdenke, desto weniger gefällt mir die Idee."
+   },
+   "guide": "conectores-b2",
+   "tr": "Mientras más lo pienso, menos me gusta la idea."
+  },
+  {
+   "id": "de-x-b2-huec-30a373fb",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Man kann viel Geld sparen, ___ man selbst kocht.",
+    "answers": [
+     "indem",
+     "wenn"
+    ],
+    "solution": "Man kann viel Geld sparen, indem man selbst kocht."
+   },
+   "guide": "conectores-b2",
+   "tr": "Se puede ahorrar mucho cocinando uno mismo."
+  },
+  {
+   "id": "de-x-b2-huec-459ce8c5",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Der Text lässt ___ leicht übersetzen.",
+    "answers": [
+     "sich"
+    ],
+    "solution": "Der Text lässt sich leicht übersetzen."
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "El texto se deja traducir fácilmente."
+  },
+  {
+   "id": "de-x-b2-huec-6a370b19",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Die Firma hat ___ Umsatz im letzten Jahr stark erhöht.",
+    "answers": [
+     "ihren",
+     "den"
+    ],
+    "solution": "Die Firma hat ihren Umsatz im letzten Jahr stark erhöht."
+   },
+   "tr": "La empresa aumentó mucho sus ventas el año pasado."
+  },
+  {
+   "id": "de-x-b2-huec-e5ac6b4a",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Er kann nicht zu Hause sein, ___ würde ja das Licht brennen.",
+    "answers": [
+     "sonst",
+     "ansonsten"
+    ],
+    "solution": "Er kann nicht zu Hause sein, sonst würde ja das Licht brennen."
+   },
+   "guide": "conectores-b2",
+   "tr": "No puede estar en la casa; si no, la luz estaría prendida."
+  },
+  {
+   "id": "de-x-b2-huec-f3407e15",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Trotz ___ schlechten Ergebnisse gab das Team nicht auf.",
+    "answers": [
+     "der",
+     "seiner",
+     "dieser",
+     "ihrer"
+    ],
+    "solution": "Trotz der schlechten Ergebnisse gab das Team nicht auf."
+   },
+   "guide": "conectores-b2",
+   "tr": "A pesar de los malos resultados, el equipo no se rindió."
+  },
+  {
+   "id": "de-x-b2-huec-4ce78093",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Du hättest mich wenigstens anrufen ___!",
+    "answers": [
+     "können",
+     "sollen",
+     "müssen"
+    ],
+    "solution": "Du hättest mich wenigstens anrufen können!"
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "¡Al menos me habrías podido llamar!"
+  },
+  {
+   "id": "de-x-b2-huec-ec12339d",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Die Formulare ___ bis Freitag auszufüllen.",
+    "answers": [
+     "sind"
+    ],
+    "solution": "Die Formulare sind bis Freitag auszufüllen."
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "Los formularios se deben llenar antes del viernes."
+  },
+  {
+   "id": "de-x-b2-huec-aded6007",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Sie sind ohne mich abgefahren, ___ mich sehr geärgert hat.",
+    "answers": [
+     "was"
+    ],
+    "solution": "Sie sind ohne mich abgefahren, was mich sehr geärgert hat."
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "Se fueron sin mí, lo que me molestó mucho."
+  },
+  {
+   "id": "de-x-b2-huec-772c2df3",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ob wir morgen fahren, hängt ___ Wetter ab.",
+    "answers": [
+     "vom"
+    ],
+    "solution": "Ob wir morgen fahren, hängt vom Wetter ab."
+   },
+   "guide": "verbos-preposicion",
+   "tr": "Si salimos mañana, depende del clima."
+  },
+  {
+   "id": "de-x-b2-huec-3981ab44",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Sie spricht so gut Deutsch, als ___ sie hier geboren.",
+    "answers": [
+     "wäre",
+     "sei"
+    ],
+    "solution": "Sie spricht so gut Deutsch, als wäre sie hier geboren."
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Habla alemán tan bien como si hubiera nacido aquí."
+  },
+  {
+   "id": "de-x-b2-huec-8c41f2fd",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Er ist mit dem Ergebnis nicht zufrieden, ___ wenn alle anderen begeistert sind.",
+    "answers": [
+     "auch",
+     "selbst"
+    ],
+    "solution": "Er ist mit dem Ergebnis nicht zufrieden, auch wenn alle anderen begeistert sind."
+   },
+   "guide": "conectores-b2",
+   "tr": "No está contento con el resultado, aunque todos los demás estén entusiasmados."
+  },
+  {
+   "id": "de-x-b2-huec-676400c6",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "___ der Kritik hat er seine Meinung nicht geändert.",
+    "answers": [
+     "Trotz"
+    ],
+    "solution": "Trotz der Kritik hat er seine Meinung nicht geändert."
+   },
+   "guide": "conectores-b2",
+   "tr": "A pesar de la crítica, no cambió de opinión."
+  },
+  {
+   "id": "de-x-b2-voca-ac086e58",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die neue Regelung tritt am ersten Januar in _____.",
+    "targetPrompt": true,
+    "reveal": "Die neue Regelung tritt am ersten Januar in Kraft.",
+    "options": [
+     "Kraft",
+     "Macht",
+     "Stärke",
+     "Wirkung"
+    ],
+    "answer": 0
+   },
+   "tr": "La nueva norma entra en vigor el primero de enero."
+  },
+  {
+   "id": "de-x-b2-voca-dcb519a9",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Bei der Entscheidung spielt der Preis eine große _____.",
+    "targetPrompt": true,
+    "reveal": "Bei der Entscheidung spielt der Preis eine große Rolle.",
+    "options": [
+     "Rolle",
+     "Teil",
+     "Bedeutung",
+     "Wert"
+    ],
+    "answer": 0
+   },
+   "tr": "En la decisión, el precio juega un papel importante."
+  },
+  {
+   "id": "de-x-b2-voca-c3581792",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er hat die Hoffnung nie _____.",
+    "targetPrompt": true,
+    "reveal": "Er hat die Hoffnung nie aufgegeben.",
+    "options": [
+     "aufgegeben",
+     "ausgegeben",
+     "abgegeben",
+     "angegeben"
+    ],
+    "answer": 0
+   },
+   "tr": "Nunca perdió la esperanza."
+  },
+  {
+   "id": "de-x-b2-voca-afb506b8",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Wir müssen eine Lösung finden, die alle Interessen _____.",
+    "targetPrompt": true,
+    "reveal": "Wir müssen eine Lösung finden, die alle Interessen berücksichtigt.",
+    "options": [
+     "berücksichtigt",
+     "besichtigt",
+     "bezweifelt",
+     "beschädigt"
+    ],
+    "answer": 0
+   },
+   "tr": "Tenemos que hallar una solución que tenga en cuenta todos los intereses."
+  },
+  {
+   "id": "de-x-b2-voca-6ee50d3e",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Nach langen _____ haben beide Seiten den Vertrag unterschrieben.",
+    "targetPrompt": true,
+    "reveal": "Nach langen Verhandlungen haben beide Seiten den Vertrag unterschrieben.",
+    "options": [
+     "Verhandlungen",
+     "Behandlungen",
+     "Handlungen",
+     "Verhältnissen"
+    ],
+    "answer": 0
+   },
+   "tr": "Después de largas negociaciones, las dos partes firmaron el contrato."
+  },
+  {
+   "id": "de-x-b2-voca-54e0a351",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die Regierung will _____ gegen die hohe Arbeitslosigkeit ergreifen.",
+    "targetPrompt": true,
+    "reveal": "Die Regierung will Maßnahmen gegen die hohe Arbeitslosigkeit ergreifen.",
+    "options": [
+     "Maßnahmen",
+     "Vorwürfe",
+     "Vorteile",
+     "Versprechen"
+    ],
+    "answer": 0
+   },
+   "tr": "El gobierno quiere tomar medidas contra el alto desempleo."
+  },
+  {
+   "id": "de-x-b2-voca-94b5bebf",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Man sollte nicht alles glauben, sondern Informationen kritisch _____.",
+    "targetPrompt": true,
+    "reveal": "Man sollte nicht alles glauben, sondern Informationen kritisch hinterfragen.",
+    "options": [
+     "hinterfragen",
+     "verlangen",
+     "widersprechen",
+     "vorwerfen"
+    ],
+    "answer": 0
+   },
+   "tr": "No hay que creerlo todo, sino cuestionar la información con sentido crítico."
+  },
+  {
+   "id": "de-x-b2-voca-c43daff2",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Unter diesen _____ kann ich das Angebot leider nicht annehmen.",
+    "targetPrompt": true,
+    "reveal": "Unter diesen Bedingungen kann ich das Angebot leider nicht annehmen.",
+    "options": [
+     "Bedingungen",
+     "Bewerbungen",
+     "Beziehungen",
+     "Bewegungen"
+    ],
+    "answer": 0
+   },
+   "tr": "En estas condiciones lamentablemente no puedo aceptar la oferta."
+  },
+  {
+   "id": "de-x-b2-voca-1dbaf635",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Sie hat großen _____ auf die Entscheidungen der Firma.",
+    "targetPrompt": true,
+    "reveal": "Sie hat großen Einfluss auf die Entscheidungen der Firma.",
+    "options": [
+     "Einfluss",
+     "Eindruck",
+     "Einsatz",
+     "Einblick"
+    ],
+    "answer": 0
+   },
+   "tr": "Tiene gran influencia en las decisiones de la empresa."
+  },
+  {
+   "id": "de-x-b2-voca-90488bcf",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die Politikerin ging leider nicht auf meine Frage _____.",
+    "targetPrompt": true,
+    "reveal": "Die Politikerin ging leider nicht auf meine Frage ein.",
+    "options": [
+     "ein",
+     "an",
+     "zu",
+     "um"
+    ],
+    "answer": 0
+   },
+   "tr": "Lamentablemente, la política no respondió a mi pregunta."
+  },
+  {
+   "id": "de-x-b2-voca-7c4a6695",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich entscheide in Ruhe und lasse mich nicht unter _____ setzen.",
+    "targetPrompt": true,
+    "reveal": "Ich entscheide in Ruhe und lasse mich nicht unter Druck setzen.",
+    "options": [
+     "Druck",
+     "Stress",
+     "Kraft",
+     "Last"
+    ],
+    "answer": 0
+   },
+   "tr": "Decido con calma y no me dejo presionar."
+  },
+  {
+   "id": "de-x-b2-voca-f2765920",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Verdächtige hat die Tat _____ und muss jetzt ins Gefängnis.",
+    "targetPrompt": true,
+    "reveal": "Der Verdächtige hat die Tat gestanden und muss jetzt ins Gefängnis.",
+    "options": [
+     "gestanden",
+     "bestanden",
+     "verstanden",
+     "entstanden"
+    ],
+    "answer": 0
+   },
+   "tr": "El sospechoso confesó el delito y ahora tiene que ir a la cárcel."
+  },
+  {
+   "id": "de-x-b2-trad-f696c3fc",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Habría sido mejor quedarse en casa.",
+    "options": [
+     "Es wäre besser gewesen, zu Hause zu bleiben.",
+     "Es hätte besser gewesen, zu Hause zu bleiben.",
+     "Es würde besser gewesen, zu Hause zu bleiben.",
+     "Es wäre besser, zu Hause geblieben."
+    ],
+    "answer": 0
+   },
+   "tr": "Es wäre besser gewesen, zu Hause zu bleiben."
+  },
+  {
+   "id": "de-x-b2-trad-1d429c25",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Dicen que es muy inteligente.",
+    "options": [
+     "Er soll sehr intelligent sein.",
+     "Er will sehr intelligent sein.",
+     "Er sagt sehr intelligent zu sein.",
+     "Er sollte sehr intelligent sein."
+    ],
+    "answer": 0
+   },
+   "tr": "Er soll sehr intelligent sein."
+  },
+  {
+   "id": "de-x-b2-trad-6e76dcfe",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "No deberías haberlo hecho.",
+    "options": [
+     "Das hättest du nicht tun sollen.",
+     "Das solltest du nicht getan.",
+     "Das hättest du nicht getan sollen.",
+     "Du hast das nicht tun gesollt."
+    ],
+    "answer": 0
+   },
+   "tr": "Das hättest du nicht tun sollen."
+  },
+  {
+   "id": "de-x-b2-trad-51412dca",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "A más tardar mañana tiene que estar listo.",
+    "options": [
+     "Es muss spätestens morgen fertig sein.",
+     "Es muss zu spät morgen fertig sein.",
+     "Es muss mehr spät morgen fertig sein.",
+     "Es muss später als morgen fertig sein."
+    ],
+    "answer": 0
+   },
+   "tr": "Es muss spätestens morgen fertig sein."
+  },
+  {
+   "id": "de-x-b2-trad-ed63f146",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Me da igual lo que piensen.",
+    "options": [
+     "Es ist mir egal, was sie denken.",
+     "Es gibt mir gleich, was sie denken.",
+     "Ich bin egal, was sie denken.",
+     "Es ist mir egal, dass sie denken."
+    ],
+    "answer": 0
+   },
+   "tr": "Es ist mir egal, was sie denken."
+  },
+  {
+   "id": "de-x-b2-trad-8d3cba81",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "En vez de quejarse, debería ayudar.",
+    "options": [
+     "Statt sich zu beschweren, sollte er helfen.",
+     "Statt sich beschweren, sollte er helfen.",
+     "Statt zu sich beschweren, er sollte helfen.",
+     "Statt er beschwert sich, sollte er helfen."
+    ],
+    "answer": 0
+   },
+   "tr": "Statt sich zu beschweren, sollte er helfen."
+  },
+  {
+   "id": "de-x-b2-trad-f34c8b2f",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Cuanto antes empecemos, mejor.",
+    "options": [
+     "Je früher wir anfangen, desto besser.",
+     "Wie früher wir anfangen, so besser.",
+     "Je früher fangen wir an, desto besser.",
+     "Desto früher wir anfangen, je besser."
+    ],
+    "answer": 0
+   },
+   "tr": "Je früher wir anfangen, desto besser."
+  },
+  {
+   "id": "de-x-b2-trad-72f51224",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Se da por sentado que todos hablan alemán.",
+    "options": [
+     "Es gilt als selbstverständlich, dass alle Deutsch sprechen.",
+     "Es gibt sich als selbstverständlich, dass alle Deutsch sprechen.",
+     "Es gilt für selbstverständlich, alle Deutsch sprechen.",
+     "Es gilt als selbstverständlich, dass alle sprechen Deutsch."
+    ],
+    "answer": 0
+   },
+   "tr": "Es gilt als selbstverständlich, dass alle Deutsch sprechen."
+  },
+  {
+   "id": "de-x-b2-trad-bf975551",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "La mayoría está en contra de la propuesta.",
+    "options": [
+     "Die Mehrheit ist gegen den Vorschlag.",
+     "Die Mehrheit ist gegen dem Vorschlag.",
+     "Die Mehrheit sind im Gegenteil des Vorschlags.",
+     "Die Mehrheit ist gegen vom Vorschlag."
+    ],
+    "answer": 0
+   },
+   "tr": "Die Mehrheit ist gegen den Vorschlag."
+  },
+  {
+   "id": "de-x-b2-erro-443cb43b",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Wenn ich Zeit habe gehabt, wäre ich mitgekommen.",
+    "answers": [
+     "Wenn ich Zeit hätte gehabt, wäre ich mitgekommen.",
+     "hätte"
+    ],
+    "solution": "Wenn ich Zeit hätte gehabt, wäre ich mitgekommen."
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Si hubiera tenido tiempo, habría ido."
+  },
+  {
+   "id": "de-x-b2-erro-3e7cdf05",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Alles, das ich brauche, ist ein bisschen Ruhe.",
+    "answers": [
+     "Alles, was ich brauche, ist ein bisschen Ruhe.",
+     "was"
+    ],
+    "solution": "Alles, was ich brauche, ist ein bisschen Ruhe."
+   },
+   "guide": "oraciones-relativas-b2",
+   "tr": "Todo lo que necesito es un poco de tranquilidad."
+  },
+  {
+   "id": "de-x-b2-erro-8c99a45c",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Trotz es stark regnete, fand das Konzert statt.",
+    "answers": [
+     "Obwohl es stark regnete, fand das Konzert statt.",
+     "Obwohl"
+    ],
+    "solution": "Obwohl es stark regnete, fand das Konzert statt."
+   },
+   "guide": "conectores-b2",
+   "tr": "Aunque llovía fuerte, el concierto se llevó a cabo."
+  },
+  {
+   "id": "de-x-b2-erro-bb82be93",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Der Politiker sagte, er habe nicht verantwortlich.",
+    "answers": [
+     "Der Politiker sagte, er sei nicht verantwortlich.",
+     "sei"
+    ],
+    "solution": "Der Politiker sagte, er sei nicht verantwortlich."
+   },
+   "guide": "konjunktiv-i",
+   "tr": "El político dijo que él no era responsable."
+  },
+  {
+   "id": "de-x-b2-erro-0f4c52e3",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Das Problem lässt sich nicht so einfach gelöst.",
+    "answers": [
+     "Das Problem lässt sich nicht so einfach lösen.",
+     "lösen"
+    ],
+    "solution": "Das Problem lässt sich nicht so einfach lösen."
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "El problema no se puede resolver tan fácilmente."
+  },
+  {
+   "id": "de-x-b2-erro-9ae4188a",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Die steigende Mieten sind für viele Familien ein Problem.",
+    "answers": [
+     "Die steigenden Mieten sind für viele Familien ein Problem.",
+     "steigenden"
+    ],
+    "solution": "Die steigenden Mieten sind für viele Familien ein Problem."
+   },
+   "guide": "participios-atributo",
+   "tr": "Los arriendos en aumento son un problema para muchas familias."
+  },
+  {
+   "id": "de-x-b2-erro-60a9da11",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Du hättest mich fragen gesollt.",
+    "answers": [
+     "Du hättest mich fragen sollen.",
+     "sollen"
+    ],
+    "solution": "Du hättest mich fragen sollen."
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Me has debido preguntar."
+  },
+  {
+   "id": "de-x-b2-erro-cc049886",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Je mehr man liest, desto man weiß mehr.",
+    "answers": [
+     "Je mehr man liest, desto mehr weiß man.",
+     "mehr weiß man"
+    ],
+    "solution": "Je mehr man liest, desto mehr weiß man."
+   },
+   "guide": "conectores-b2",
+   "tr": "Mientras más lee uno, más sabe."
+  },
+  {
+   "id": "de-x-b2-form-14246009",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Die ___ des Problems hat mehrere Jahre gedauert.",
+    "keyword": "LÖSEN",
+    "answers": [
+     "Lösung"
+    ],
+    "solution": "Die Lösung des Problems hat mehrere Jahre gedauert."
+   },
+   "tr": "La solución del problema tomó varios años."
+  },
+  {
+   "id": "de-x-b2-form-e0d4098a",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Das Gerät ist sehr ___: Man kann es überall benutzen.",
+    "keyword": "PRAXIS",
+    "answers": [
+     "praktisch"
+    ],
+    "solution": "Das Gerät ist sehr praktisch: Man kann es überall benutzen."
+   },
+   "tr": "El aparato es muy práctico: se puede usar en todas partes."
+  },
+  {
+   "id": "de-x-b2-form-c9b24ecd",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Die ___ zwischen den beiden Ländern hat sich verbessert.",
+    "keyword": "ZUSAMMENARBEITEN",
+    "answers": [
+     "Zusammenarbeit"
+    ],
+    "solution": "Die Zusammenarbeit zwischen den beiden Ländern hat sich verbessert."
+   },
+   "tr": "La cooperación entre los dos países ha mejorado."
+  },
+  {
+   "id": "de-x-b2-form-18a65d2d",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Durch die neue Maschine ist die ___ der Fabrik stark gestiegen.",
+    "keyword": "PRODUZIEREN",
+    "answers": [
+     "Produktion"
+    ],
+    "solution": "Durch die neue Maschine ist die Produktion der Fabrik stark gestiegen."
+   },
+   "tr": "Con la nueva máquina, la producción de la fábrica aumentó mucho."
+  },
+  {
+   "id": "de-x-b2-form-f2679205",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Die ___ der Schüler war gegen den Plan. Nur drei waren dafür.",
+    "keyword": "MEHR",
+    "answers": [
+     "Mehrheit"
+    ],
+    "solution": "Die Mehrheit der Schüler war gegen den Plan. Nur drei waren dafür."
+   },
+   "tr": "La mayoría de los alumnos estaba en contra del plan. Solo tres estaban a favor."
+  },
+  {
+   "id": "de-x-b2-form-016b7f19",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Für die ___ des Projekts fehlt uns leider das Geld.",
+    "keyword": "FINANZIEREN",
+    "answers": [
+     "Finanzierung"
+    ],
+    "solution": "Für die Finanzierung des Projekts fehlt uns leider das Geld."
+   },
+   "tr": "Para la financiación del proyecto lamentablemente nos falta el dinero."
+  },
+  {
+   "id": "de-x-b2-form-a142e125",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Seine ___ ist in der ganzen Firma bekannt: Er kommt nie zu spät.",
+    "keyword": "PÜNKTLICH",
+    "answers": [
+     "Pünktlichkeit"
+    ],
+    "solution": "Seine Pünktlichkeit ist in der ganzen Firma bekannt: Er kommt nie zu spät."
+   },
+   "tr": "Su puntualidad es conocida en toda la empresa: nunca llega tarde."
+  },
+  {
+   "id": "de-x-b2-form-57e9ea81",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Seine Antwort war völlig ___. Niemand hat sie verstanden.",
+    "keyword": "VERSTEHEN",
+    "answers": [
+     "unverständlich"
+    ],
+    "solution": "Seine Antwort war völlig unverständlich. Niemand hat sie verstanden."
+   },
+   "tr": "Su respuesta fue totalmente incomprensible. Nadie la entendió."
+  },
+  {
+   "id": "de-x-b2-form-bc1e8f31",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Wir müssen die ___ der Stadt verbessern: Es gibt zu wenige Busse.",
+    "keyword": "VERBINDEN",
+    "answers": [
+     "Verbindungen",
+     "Verbindung"
+    ],
+    "solution": "Wir müssen die Verbindungen der Stadt verbessern: Es gibt zu wenige Busse."
+   },
+   "tr": "Tenemos que mejorar las conexiones de la ciudad: hay muy pocos buses."
+  },
+  {
+   "id": "de-x-b2-tran-55b0e2db",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Man kann das Problem leicht lösen.",
+    "text": "Das Problem ___ lösen.",
+    "keyword": "LÄSST",
+    "answers": [
+     "lässt sich leicht"
+    ],
+    "solution": "Das Problem lässt sich leicht lösen."
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "El problema se puede resolver fácilmente."
+  },
+  {
+   "id": "de-x-b2-tran-060d1b92",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Obwohl er krank war, ging er zur Arbeit.",
+    "text": "___ ging er zur Arbeit.",
+    "keyword": "TROTZ",
+    "answers": [
+     "Trotz seiner Krankheit",
+     "Trotz der Krankheit",
+     "Trotz Krankheit"
+    ],
+    "solution": "Trotz seiner Krankheit ging er zur Arbeit."
+   },
+   "guide": "conectores-b2",
+   "tr": "A pesar de su enfermedad, fue a trabajar."
+  },
+  {
+   "id": "de-x-b2-tran-99a20745",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Leider habe ich dich nicht angerufen.",
+    "text": "Ich ___ sollen.",
+    "keyword": "HÄTTE",
+    "answers": [
+     "hätte dich anrufen"
+    ],
+    "solution": "Ich hätte dich anrufen sollen."
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "He debido llamarte."
+  },
+  {
+   "id": "de-x-b2-tran-a144f8aa",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Man sagt, dass sie sehr reich ist.",
+    "text": "Sie ___.",
+    "keyword": "SOLL",
+    "answers": [
+     "soll sehr reich sein"
+    ],
+    "solution": "Sie soll sehr reich sein."
+   },
+   "guide": "modales-subjetivos",
+   "tr": "Dicen que es muy rica."
+  },
+  {
+   "id": "de-x-b2-tran-1aa18a62",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Wahrscheinlich hat er den Zug verpasst.",
+    "text": "Er ___ haben.",
+    "keyword": "MUSS",
+    "answers": [
+     "muss den Zug verpasst",
+     "muss wohl den Zug verpasst"
+    ],
+    "solution": "Er muss den Zug verpasst haben."
+   },
+   "guide": "modales-subjetivos",
+   "tr": "Debió de perder el tren."
+  },
+  {
+   "id": "de-x-b2-tran-7db5872b",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Die Rechnung muss bis Montag bezahlt werden.",
+    "text": "Die Rechnung ___ zu bezahlen.",
+    "keyword": "IST",
+    "answers": [
+     "ist bis Montag",
+     "ist bis zum Montag"
+    ],
+    "solution": "Die Rechnung ist bis Montag zu bezahlen."
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "La factura se debe pagar antes del lunes."
+  },
+  {
+   "id": "de-x-b2-tran-7e850a29",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Weil es stark regnete, fand das Spiel nicht statt.",
+    "text": "___ fand das Spiel nicht statt.",
+    "keyword": "WEGEN",
+    "answers": [
+     "Wegen des starken Regens",
+     "Wegen starken Regens",
+     "Wegen starkem Regen",
+     "Wegen dem starken Regen"
+    ],
+    "solution": "Wegen des starken Regens fand das Spiel nicht statt."
+   },
+   "guide": "conectores-b2",
+   "tr": "Por la fuerte lluvia se canceló el partido."
+  },
+  {
+   "id": "de-x-b2-tran-8aed7036",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Ich hatte kein Geld, deshalb bin ich nicht mitgefahren.",
+    "text": "Mit mehr Geld ___.",
+    "keyword": "WÄRE",
+    "answers": [
+     "wäre ich mitgefahren"
+    ],
+    "solution": "Mit mehr Geld wäre ich mitgefahren."
+   },
+   "guide": "konjunktiv-ii-pasado",
+   "tr": "Con más plata habría ido."
+  },
+  {
+   "id": "de-x-b2-tran-72cc31eb",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Er sagte: „Ich habe keine Zeit.“",
+    "text": "Er sagte, er ___.",
+    "keyword": "HABE",
+    "answers": [
+     "habe keine Zeit"
+    ],
+    "solution": "Er sagte, er habe keine Zeit."
+   },
+   "guide": "konjunktiv-i",
+   "tr": "Dijo que no tenía tiempo."
+  },
+  {
+   "id": "de-x-b2-tran-3a3acbdf",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Sie sagte: „Ich bin gestern krank gewesen.“",
+    "text": "Sie sagte, sie ___ gewesen.",
+    "keyword": "SEI",
+    "answers": [
+     "sei gestern krank",
+     "sei am Tag davor krank"
+    ],
+    "solution": "Sie sagte, sie sei gestern krank gewesen."
+   },
+   "guide": "konjunktiv-i",
+   "tr": "Dijo que ayer había estado enferma."
+  },
+  {
+   "id": "de-x-b2-tran-32e949e6",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Er arbeitet nicht, sondern spielt den ganzen Tag.",
+    "text": "___, spielt er den ganzen Tag.",
+    "keyword": "STATT",
+    "answers": [
+     "Statt zu arbeiten"
+    ],
+    "solution": "Statt zu arbeiten, spielt er den ganzen Tag."
+   },
+   "guide": "infinitivo-zu",
+   "tr": "En vez de trabajar, juega todo el día."
+  },
+  {
+   "id": "de-x-b2-tran-8a1af53e",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Nachdem er die Schule beendet hatte, zog er nach Wien.",
+    "text": "___ der Schule zog er nach Wien.",
+    "keyword": "NACH",
+    "answers": [
+     "Nach dem Ende",
+     "Nach Ende",
+     "Nach dem Abschluss",
+     "Nach Abschluss"
+    ],
+    "solution": "Nach dem Ende der Schule zog er nach Wien."
+   },
+   "guide": "nominalizacion",
+   "tr": "Después de terminar el colegio se fue a vivir a Viena."
+  },
+  {
+   "id": "de-x-b2-tran-a4f689a5",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Die Kosten, die ständig steigen, sind ein Problem.",
+    "text": "___ sind ein Problem.",
+    "keyword": "STEIGENDEN",
+    "answers": [
+     "Die ständig steigenden Kosten"
+    ],
+    "solution": "Die ständig steigenden Kosten sind ein Problem."
+   },
+   "guide": "participios-atributo",
+   "tr": "Los costos en constante aumento son un problema."
+  },
+  {
+   "id": "de-x-b2-tran-3284acf3",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Man repariert gerade mein Auto.",
+    "text": "Mein Auto ___.",
+    "keyword": "WIRD",
+    "answers": [
+     "wird gerade repariert"
+    ],
+    "solution": "Mein Auto wird gerade repariert."
+   },
+   "guide": "pasiva-avanzada",
+   "tr": "Mi carro lo están arreglando en este momento."
+  },
+  {
+   "id": "de-x-b2-tran-26bde28b",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Du musst mir nicht helfen.",
+    "text": "Ich ___.",
+    "keyword": "HILFE",
+    "answers": [
+     "brauche keine Hilfe",
+     "brauche deine Hilfe nicht"
+    ],
+    "solution": "Ich brauche keine Hilfe."
+   },
+   "tr": "No necesito ayuda."
+  },
+  {
+   "id": "de-x-b2-tran-6f3fa374",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Wenn man viel übt, lernt man schneller.",
+    "text": "___, desto schneller lernt man.",
+    "keyword": "JE",
+    "answers": [
+     "Je mehr man übt"
+    ],
+    "solution": "Je mehr man übt, desto schneller lernt man."
+   },
+   "guide": "conectores-b2",
+   "tr": "Mientras más se practica, más rápido se aprende."
+  },
+  {
+   "id": "de-x-b2-tran-32809ada",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Er hat mir nicht geholfen, obwohl er Zeit hatte.",
+    "text": "Er ging weg, ___ helfen.",
+    "keyword": "OHNE",
+    "answers": [
+     "ohne mir zu"
+    ],
+    "solution": "Er ging weg, ohne mir zu helfen."
+   },
+   "guide": "infinitivo-zu",
+   "tr": "Se fue sin ayudarme."
+  }
+ ],
+ "texts": [
+  {
+   "id": "de-x-b2-lect-84ea635e",
+   "title": "Der Preis der billigen Mode",
+   "text": "Ein T-Shirt für vier Euro, eine Hose für zwölf: Noch nie war Kleidung so billig wie heute. Durchschnittlich kauft jeder Deutsche sechzig neue Kleidungsstücke im Jahr, und viele davon werden kaum getragen. Manche landen sogar mit dem Preisschild im Müll.\nDen wahren Preis bezahlen allerdings andere. Für die Herstellung von nur einem T-Shirt werden mehr als zweitausend Liter Wasser verbraucht, und die Arbeiterinnen in den Fabriken verdienen oft so wenig, dass sie davon kaum leben können. Zwar versprechen immer mehr Unternehmen, auf die Umwelt zu achten, doch viele Experten bezweifeln, dass sich dadurch wirklich etwas ändert. Solange die Firmen jede Woche neue Ware in die Läden bringen, so ihr Argument, sei jedes Versprechen bloß Werbung.\nWas also tun? Experten raten, weniger, dafür aber bessere Kleidung zu kaufen und beschädigte Stücke zu reparieren. Auch der Handel mit gebrauchter Kleidung wächst. Allerdings hat selbst diese Entwicklung eine Schattenseite: Wer seine alten Sachen leicht verkaufen kann, kauft vielleicht erst recht neue.",
+   "tr": "Una camiseta por cuatro euros, un pantalón por doce: nunca la ropa había sido tan barata como hoy. En promedio, cada alemán compra sesenta prendas nuevas al año, y muchas casi no se usan. Algunas terminan en la basura incluso con la etiqueta del precio. Pero el verdadero precio lo pagan otros. Para fabricar una sola camiseta se gastan más de dos mil litros de agua, y las trabajadoras de las fábricas a menudo ganan tan poco que apenas pueden vivir de eso. Es cierto que cada vez más empresas prometen cuidar el medio ambiente, pero muchos expertos dudan de que eso cambie algo de verdad. Mientras las marcas lleven mercancía nueva a las tiendas cada semana, argumentan, toda promesa es simple publicidad. ¿Qué hacer, entonces? Los expertos aconsejan comprar menos ropa pero mejor, y arreglar las prendas dañadas. También crece el comercio de ropa usada. Sin embargo, incluso esta tendencia tiene su lado oscuro: quien puede vender fácilmente sus cosas viejas quizá compre todavía más cosas nuevas.",
+   "words": 158,
+   "questions": [
+    {
+     "question": "Was kritisiert der Text am Anfang?",
+     "options": [
+      "dass vieles gekauft, aber nicht genutzt wird",
+      "dass gute Kleidung zu teuer ist",
+      "dass alte Kleidung verkauft wird",
+      "dass die Preise ständig steigen"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wer trägt laut Text die Folgen der niedrigen Preise?",
+     "options": [
+      "die Umwelt und die Arbeiterinnen",
+      "die Kunden in Deutschland",
+      "die großen Unternehmen",
+      "die kleinen Läden"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was halten diese Experten von den Versprechen der Firmen?",
+     "options": [
+      "Sie glauben nicht daran.",
+      "Sie halten sie für einen guten Anfang.",
+      "Sie fordern strengere Versprechen.",
+      "Sie loben die Werbung dafür."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was empfehlen die Experten?",
+     "options": [
+      "Kleidung länger zu benutzen",
+      "nur noch gebrauchte Kleidung zu kaufen",
+      "teure Marken zu vermeiden",
+      "jede Woche weniger zu waschen"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Welches Problem sieht der Text beim Handel mit gebrauchter Kleidung?",
+     "options": [
+      "Er kann dazu führen, dass man noch mehr kauft.",
+      "Er ist schlecht für die Arbeiterinnen.",
+      "Die Qualität ist meistens schlecht.",
+      "Er wächst zu langsam."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-d6de605f",
+   "title": "Die Vier-Tage-Woche",
+   "text": "Weniger arbeiten und trotzdem gleich viel verdienen: Was wie ein Traum klingt, haben in den letzten Jahren mehrere Länder getestet. In einem großen Versuch arbeiteten fast dreitausend Angestellte ein halbes Jahr lang nur vier Tage pro Woche, ohne weniger Lohn zu bekommen.\nDie Ergebnisse waren überraschend. Der Umsatz der meisten Firmen blieb stabil oder stieg sogar leicht. Die Zahl der Krankheitstage ging deutlich zurück, und viele Teilnehmer gaben an, sie hätten weniger Schlafprobleme gehabt. Über neunzig Prozent der Unternehmen wollten das Modell nach dem Versuch behalten.\nDennoch warnen manche Ökonomen davor, die Zahlen zu überschätzen. Teilgenommen hätten nämlich nur Firmen, die von der Idee ohnehin überzeugt gewesen seien. Zudem lasse sich das Modell in einem Büro viel leichter umsetzen als in einem Krankenhaus oder in einer Bäckerei. Dort müssten zusätzliche Leute eingestellt werden, und genau die seien zurzeit kaum zu finden.",
+   "tr": "Trabajar menos y aun así ganar lo mismo: lo que suena como un sueño lo han probado varios países en los últimos años. En un gran ensayo, casi tres mil empleados trabajaron durante medio año solo cuatro días a la semana, sin recibir menos sueldo. Los resultados fueron sorprendentes. Las ventas de la mayoría de las empresas se mantuvieron estables o incluso subieron un poco. Los días de incapacidad bajaron claramente y muchos participantes dijeron haber tenido menos problemas de sueño. Más del noventa por ciento de las empresas quisieron conservar el modelo después del ensayo. Aun así, algunos economistas advierten que no hay que sobrestimar las cifras: solo habrían participado empresas que ya estaban convencidas de la idea. Además, el modelo sería mucho más fácil de aplicar en una oficina que en un hospital o una panadería. Allí habría que contratar gente adicional, y justamente esa gente casi no se consigue ahora.",
+   "words": 141,
+   "questions": [
+    {
+     "question": "Was galt für die Angestellten in dieser Zeit?",
+     "options": [
+      "Ihr Lohn blieb gleich.",
+      "Sie arbeiteten vier längere Tage.",
+      "Sie verdienten etwas weniger.",
+      "Sie konnten ihren freien Tag nicht wählen."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was zeigte sich bei den Firmen?",
+     "options": [
+      "Sie waren meistens genauso erfolgreich wie vorher.",
+      "Sie verloren viele Kunden.",
+      "Sie mussten Leute entlassen.",
+      "Ihr Umsatz wurde viel kleiner."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum zweifeln manche Ökonomen an den Zahlen?",
+     "options": [
+      "Die Teilnehmer waren von Anfang an dafür.",
+      "Der Versuch dauerte zu lange.",
+      "Die Zahlen waren falsch.",
+      "Es nahmen zu viele Länder teil."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was ist laut den Ökonomen das Problem in Krankenhäusern?",
+     "options": [
+      "Es fehlt an Personal.",
+      "Die Patienten sind dagegen.",
+      "Die Löhne sind dort zu hoch.",
+      "Es gibt dort zu viele Büros."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wie stellt der Text die Aussagen der Ökonomen dar?",
+     "options": [
+      "als deren Meinung, nicht als Tatsache",
+      "als bewiesene Tatsachen",
+      "als Meinung des Autors",
+      "als Gerücht ohne Grundlage"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-c9cb8646",
+   "title": "Zwei Sprachen im Kopf",
+   "text": "Lange Zeit glaubte man, dass es Kindern schade, mit zwei Sprachen aufzuwachsen. Lehrer rieten Eltern sogar, zu Hause nur die Sprache des Landes zu sprechen. Heute sieht die Wissenschaft das völlig anders.\nWer zwei Sprachen spricht, hat nämlich beide ständig im Kopf und muss die eine unterdrücken, während er die andere benutzt. Einige Forscher vermuten, dass dieses Training die Konzentration verbessert. Bei älteren Menschen, so eine Studie, würden Probleme mit der Erinnerung sogar vier Jahre später beginnen. Andere Wissenschaftler konnten diese Ergebnisse allerdings nicht bestätigen und halten die Wirkung für viel kleiner.\nEinig sind sich die Forscher dagegen in einem anderen Punkt: Kinder, die Wörter aus beiden Sprachen mischen, machen das keineswegs aus Schwäche. Sie greifen einfach auf das Wort zurück, das ihnen zuerst einfällt, und wissen meistens genau, mit wem sie welche Sprache sprechen müssen. Der größte Vorteil sei ohnehin nicht im Kopf zu suchen, meint eine Forscherin, sondern im Leben: Wer mit seiner Großmutter reden könne, brauche keine weitere Begründung.",
+   "tr": "Durante mucho tiempo se creyó que crecer con dos idiomas les hacía daño a los niños. Los profesores incluso les aconsejaban a los papás hablar en la casa solo el idioma del país. Hoy la ciencia lo ve de forma totalmente distinta. Quien habla dos idiomas los tiene siempre en la cabeza y debe reprimir uno mientras usa el otro. Algunos investigadores suponen que este entrenamiento mejora la concentración. En las personas mayores, según un estudio, los problemas de memoria empezarían incluso cuatro años más tarde. Otros científicos, sin embargo, no pudieron confirmar esos resultados y consideran que el efecto es mucho menor. En cambio, los investigadores coinciden en otro punto: los niños que mezclan palabras de ambos idiomas no lo hacen para nada por debilidad. Simplemente recurren a la palabra que se les ocurre primero y por lo general saben muy bien con quién tienen que hablar cada idioma. La mayor ventaja, opina una investigadora, no hay que buscarla en la cabeza, sino en la vida: quien puede hablar con su abuela no necesita más justificación.",
+   "words": 162,
+   "questions": [
+    {
+     "question": "Was rieten Lehrer früher den Eltern?",
+     "options": [
+      "mit den Kindern nur eine Sprache zu sprechen",
+      "die Kinder früh in Sprachkurse zu schicken",
+      "beide Sprachen gleich oft zu benutzen",
+      "in der Schule die zweite Sprache zu üben"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was sagt der Text über das Training im Kopf?",
+     "options": [
+      "Die Forscher sind sich darüber nicht einig.",
+      "Sie sind eindeutig bewiesen.",
+      "Es gibt sie nur bei Kindern.",
+      "Niemand hat sie untersucht."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum mischen Kinder die Sprachen?",
+     "options": [
+      "Sie nehmen das Wort, das schneller da ist.",
+      "Sie können keine Sprache richtig.",
+      "Sie wollen ihre Eltern ärgern.",
+      "Sie hören es so in der Schule."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was wissen diese Kinder meistens genau?",
+     "options": [
+      "welche Sprache zu welcher Person passt",
+      "welche Sprache schwieriger ist",
+      "wie man Wörter richtig schreibt",
+      "aus welcher Sprache ein Wort kommt"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was meint die Forscherin am Ende?",
+     "options": [
+      "Der menschliche Nutzen ist wichtiger als jeder andere.",
+      "Großeltern sollten mehr Sprachen lernen.",
+      "Man braucht mehr Studien über die Konzentration.",
+      "Zwei Sprachen machen Kinder intelligenter."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-63333317",
+   "title": "Tausend Fremde im Haus",
+   "text": "Als Marta die Wohnung ihrer Tante bekam, stand sie vor der Wahl: verkaufen, vermieten oder selbst einziehen? Sie entschied sich für eine vierte Möglichkeit und bot die Zimmer im Internet Touristen an. Schon nach drei Monaten verdiente sie damit mehr als in ihrem Beruf.\nDie Nachbarn waren weniger begeistert. Jede Nacht hörte man Koffer im Treppenhaus, Fremde klingelten an der falschen Tür, und im Müll fand niemand mehr Platz. Als die Hausverwaltung einen Brief schickte, wurde Marta zunächst wütend. Schließlich gehöre die Wohnung ihr. Erst ein Gespräch mit dem alten Herrn aus dem Erdgeschoss änderte ihre Meinung. Er erzählte ihr, dass von den zwölf Familien, die er früher gekannt habe, nur noch drei übrig seien. Alle anderen hätten ausziehen müssen, weil die Mieten im Viertel so stark gestiegen seien.\nSeit einem Jahr lebt nun ein junges Paar mit einem Baby in der Wohnung, zu einem fairen Preis. Marta verdient damit nicht einmal halb so viel. „Hätte ich nur gerechnet, wäre das eine dumme Entscheidung gewesen“, sagt sie. „Aber der alte Herr spricht jetzt wieder mit mir.“",
+   "tr": "Cuando Marta recibió el apartamento de su tía, tuvo que escoger: ¿vender, arrendar o pasarse a vivir ella misma? Se decidió por una cuarta posibilidad y ofreció los cuartos a turistas por internet. A los tres meses ya ganaba con eso más que en su profesión. Los vecinos estaban menos entusiasmados. Todas las noches se oían maletas en la escalera, extraños timbraban en la puerta equivocada y ya nadie encontraba espacio en la basura. Cuando la administración le mandó una carta, Marta al principio se puso furiosa: al fin y al cabo, el apartamento era suyo. Solo una conversación con el señor mayor del primer piso cambió su opinión. Le contó que de las doce familias que conocía antes solo quedaban tres. Las demás habían tenido que irse porque los arriendos del barrio habían subido tanto. Desde hace un año vive en el apartamento una pareja joven con un bebé, a un precio justo. Marta no gana con eso ni la mitad. «Si solo hubiera hecho cuentas, habría sido una decisión tonta», dice. «Pero el señor ahora vuelve a hablar conmigo».",
+   "words": 176,
+   "questions": [
+    {
+     "question": "Warum bot Marta die Wohnung zuerst Touristen an?",
+     "options": [
+      "Es brachte ihr viel Geld.",
+      "Sie fand keine Mieter.",
+      "Ihre Tante hatte es so gewollt.",
+      "Sie wollte neue Leute kennenlernen."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was dachte sie zuerst über die Beschwerden?",
+     "options": [
+      "Sie fühlte sich im Recht.",
+      "Sie wollte sich sofort entschuldigen.",
+      "Sie wollte selbst einziehen.",
+      "Sie wollte die Wohnung verkaufen."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was erfuhr sie von dem alten Herrn?",
+     "options": [
+      "Viele Familien konnten sich das Viertel nicht mehr leisten.",
+      "Er wollte selbst ausziehen.",
+      "Die Familien wohnten lieber außerhalb.",
+      "Früher war das Haus voller Touristen."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was hat sich finanziell für Marta geändert?",
+     "options": [
+      "Sie bekommt deutlich weniger als früher.",
+      "Sie verdient jetzt das Doppelte.",
+      "Sie muss Geld leihen.",
+      "Es ist fast gleich geblieben."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was will Marta mit dem letzten Satz sagen?",
+     "options": [
+      "Das Verhältnis zu den Nachbarn ist ihr mehr wert.",
+      "Sie bereut ihre Entscheidung.",
+      "Der alte Herr ist nicht sehr höflich.",
+      "Sie möchte bald wieder an Touristen vermieten."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-9baf2faf",
+   "title": "Die Stadt der Bienen",
+   "text": "Auf dem Dach der Oper leben Tausende von Bienen, mitten in der Großstadt, und sie produzieren jedes Jahr rund hundertfünfzig Kilo Honig. Was als Hobby eines Mitarbeiters begann, ist inzwischen Mode geworden: Hotels, Banken und sogar ein Ministerium haben eigene Bienen.\nDass sich die Tiere in der Stadt wohlfühlen, überrascht viele. Auf dem Land finden sie jedoch immer weniger Futter, weil dort riesige Felder mit nur einer Pflanze entstanden sind. In Parks, Gärten und auf Balkonen dagegen blüht vom Frühling bis in den Herbst fast immer etwas.\nFachleute sehen diese Mode trotzdem mit gemischten Gefühlen. Die Honigbiene sei keineswegs vom Aussterben bedroht, erklärt eine Biologin, denn um sie kümmere sich der Mensch. Gefährdet seien vielmehr die wilden Arten, von denen kaum jemand spreche. Je mehr Honigbienen es in einer Stadt gebe, desto weniger Futter bleibe für die anderen übrig. Wer wirklich helfen wolle, solle deshalb keine Bienen kaufen, sondern Blumen pflanzen.",
+   "tr": "En el techo de la ópera viven miles de abejas, en plena gran ciudad, y producen cada año unos ciento cincuenta kilos de miel. Lo que empezó como pasatiempo de un empleado se ha vuelto moda: hoteles, bancos y hasta un ministerio tienen sus propias abejas. A muchos les sorprende que los animales se sientan bien en la ciudad. Pero en el campo encuentran cada vez menos alimento, porque allá han surgido campos enormes con una sola planta. En parques, jardines y balcones, en cambio, casi siempre hay algo en flor desde la primavera hasta el otoño. Aun así, los especialistas ven esta moda con sentimientos encontrados. La abeja de la miel no está para nada en peligro de extinción, explica una bióloga, pues de ella se ocupa el ser humano. Las amenazadas serían más bien las especies silvestres, de las que casi nadie habla. Mientras más abejas de miel haya en una ciudad, menos alimento les queda a las demás. Quien de verdad quiera ayudar no debería comprar abejas, sino sembrar flores.",
+   "words": 151,
+   "questions": [
+    {
+     "question": "Wie hat alles angefangen?",
+     "options": [
+      "mit der Freizeitbeschäftigung eines Angestellten",
+      "mit einem Projekt des Ministeriums",
+      "mit der Werbung eines Hotels",
+      "mit einem Verkauf von Honig"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum leben Bienen auf dem Land oft schlechter?",
+     "options": [
+      "Dort gibt es wenig Abwechslung bei den Pflanzen.",
+      "Dort gibt es zu viele Straßen.",
+      "Dort ist es im Winter kälter.",
+      "Dort kümmert sich niemand um sie."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Welche Bienen sind wirklich in Gefahr?",
+     "options": [
+      "die wilden Arten",
+      "die Honigbienen in der Stadt",
+      "alle Bienen auf dem Land",
+      "die Bienen auf der Oper"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum kann diese Mode sogar gefährlich sein?",
+     "options": [
+      "Die Tiere konkurrieren um das Futter.",
+      "Der Honig ist von schlechter Qualität.",
+      "Die Bienen greifen Menschen an.",
+      "Die Dächer werden beschädigt."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was rät die Biologin?",
+     "options": [
+      "für mehr Blumen zu sorgen",
+      "eigene Bienen zu halten",
+      "weniger Honig zu essen",
+      "die Bienen aufs Land zu bringen"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-c2a6fb0f",
+   "title": "Allein mit dem Navi",
+   "text": "„In dreihundert Metern links abbiegen.“ Millionen Menschen folgen jeden Tag einer freundlichen Stimme, ohne darüber nachzudenken. Praktisch ist das ohne Zweifel. Doch was passiert mit unserer Orientierung, wenn wir sie nicht mehr brauchen?\nEine Forschungsgruppe hat das untersucht. Zwei Gruppen sollten sich in einer unbekannten Stadt zurechtfinden, die eine mit einer Karte, die andere mit einem „Navi“. Beide kamen ans Ziel. Als sie den Weg anschließend aufzeichnen sollten, war der Unterschied allerdings riesig: Wer das Gerät benutzt hatte, erinnerte sich kaum an Straßen oder Gebäude. Diese Teilnehmer waren zwar schneller gewesen, hatten aber offenbar nichts von der Stadt wahrgenommen.\nDie Forscher sind keineswegs gegen die Technik. Im Notfall könne ein solches Gerät Leben retten. Sie empfehlen aber, öfter einmal darauf zu verzichten, besonders auf bekannten Strecken. Wer sich hin und wieder verlaufe, verliere zwar ein paar Minuten, gewinne aber eine Karte im Kopf, für die man keinen Akku brauche.",
+   "tr": "«En trescientos metros, gire a la izquierda». Millones de personas siguen cada día una voz amable sin pensarlo. Es práctico, sin duda. Pero ¿qué pasa con nuestro sentido de la orientación cuando ya no lo necesitamos? Un grupo de investigación lo estudió. Dos grupos debían orientarse en una ciudad desconocida, uno con un mapa y el otro con un navegador. Ambos llegaron a la meta. Pero cuando después tuvieron que dibujar el camino, la diferencia fue enorme: quienes habían usado el aparato casi no recordaban calles ni edificios. Esos participantes habían sido más rápidos, pero al parecer no habían percibido nada de la ciudad. Los investigadores no están para nada en contra de la técnica. En una emergencia, un aparato así puede salvar vidas. Pero recomiendan prescindir de él más a menudo, sobre todo en recorridos conocidos. Quien se pierde de vez en cuando pierde unos minutos, pero gana un mapa en la cabeza que no necesita batería.",
+   "words": 149,
+   "questions": [
+    {
+     "question": "Worum geht es in dem Text?",
+     "options": [
+      "um die Folgen der Technik für unsere Orientierung",
+      "um die beste Technik für Autofahrer",
+      "um die Geschichte der Landkarte",
+      "um gefährliche Straßen in der Stadt"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was war bei beiden Gruppen gleich?",
+     "options": [
+      "Sie erreichten das Ziel.",
+      "Sie waren gleich schnell.",
+      "Sie konnten den Weg gut zeichnen.",
+      "Sie kannten die Stadt schon."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was fiel bei der Gruppe mit dem Gerät auf?",
+     "options": [
+      "Sie hatte sich fast nichts gemerkt.",
+      "Sie hatte sich oft verlaufen.",
+      "Sie brauchte mehr Zeit.",
+      "Sie war nicht zufrieden mit dem Gerät."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wie stehen die Forscher zu der Technik?",
+     "options": [
+      "Sie erkennen ihren Nutzen an, raten aber zu Pausen.",
+      "Sie möchten sie verbieten.",
+      "Sie halten sie für völlig sicher.",
+      "Sie wollen ein besseres Gerät entwickeln."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was ist mit der „Karte im Kopf“ gemeint?",
+     "options": [
+      "das eigene Wissen über den Weg",
+      "eine neue Funktion des Geräts",
+      "eine Karte aus Papier",
+      "ein Spiel zum Üben"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-67a8173c",
+   "title": "Der Mut, Nein zu sagen",
+   "text": "„Kannst du das schnell noch übernehmen?“ Wer im Büro diese Frage hört, sagt meistens Ja, auch wenn der eigene Schreibtisch längst voll ist. Aus Gewohnheit, aus Angst vor Konflikten oder weil man unbedingt beliebt sein will. Dabei hat jedes Ja seinen Preis: Man sagt damit gleichzeitig Nein zu etwas anderem, zum eigenen Feierabend etwa oder zur eigenen Gesundheit.\nDie Psychologin Renate Vogt hat jahrelang Menschen beraten, die durch dieses Verhalten fast krank geworden wären. Die meisten von ihnen, sagt sie, seien keineswegs schwach gewesen, im Gegenteil: Gerade die Zuverlässigen würden immer wieder gefragt. Oft hätten die Kollegen gar nicht gewusst, wie sehr sie diese Menschen belasteten.\nIhr wichtigster Rat klingt einfach: Zeit gewinnen. Statt sofort zuzusagen, könne man antworten, man müsse erst im Kalender nachsehen. In dieser Pause lasse sich in Ruhe prüfen, ob man wirklich helfen will. Und wer ablehnt, solle dies kurz und freundlich tun. Lange Entschuldigungen seien ein Fehler, denn sie würden den anderen nur dazu einladen, weiter zu verhandeln.",
+   "tr": "«¿Puedes encargarte rapidito de esto?». Quien oye esta pregunta en la oficina casi siempre dice que sí, aunque su propio escritorio lleve rato lleno. Por costumbre, por miedo a los conflictos o porque uno quiere caer bien a toda costa. Pero cada sí tiene su precio: con él se le dice que no a otra cosa, por ejemplo al propio descanso o a la propia salud. La psicóloga Renate Vogt asesoró durante años a personas que casi se enferman por este comportamiento. La mayoría, dice, no eran para nada débiles, al contrario: justamente a los cumplidos es a quienes siempre se les pide. Muchas veces los colegas ni sabían cuánto los sobrecargaban. Su consejo más importante suena sencillo: ganar tiempo. En vez de aceptar de inmediato, se puede contestar que primero hay que mirar el calendario. En esa pausa se puede pensar con calma si uno de verdad quiere ayudar. Y quien se niegue debe hacerlo de forma breve y amable. Las disculpas largas son un error, porque solo invitan al otro a seguir negociando.",
+   "words": 163,
+   "questions": [
+    {
+     "question": "Was meint der Text mit „jedes Ja hat seinen Preis“?",
+     "options": [
+      "Man verzichtet dafür auf etwas Eigenes.",
+      "Man sollte für Hilfe Geld verlangen.",
+      "Man verliert dadurch Freunde.",
+      "Man wird im Büro schlechter bezahlt."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wer wird laut Vogt besonders oft gefragt?",
+     "options": [
+      "Menschen, auf die man sich verlassen kann",
+      "Menschen mit wenig Arbeit",
+      "Menschen, die schwach wirken",
+      "Menschen, die neu in der Firma sind"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was sagt sie über die Kollegen?",
+     "options": [
+      "Sie merkten oft nicht, was sie verlangten.",
+      "Sie nutzten die anderen bewusst aus.",
+      "Sie halfen selbst nie.",
+      "Sie hatten Angst vor dem Chef."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum soll man zuerst vom Kalender sprechen?",
+     "options": [
+      "um in Ruhe entscheiden zu können",
+      "um pünktlicher zu arbeiten",
+      "um dem Kollegen einen Termin zu geben",
+      "um seine Termine zu zeigen"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum sind lange Entschuldigungen keine gute Idee?",
+     "options": [
+      "Der andere gibt dann nicht so schnell auf.",
+      "Sie klingen nicht freundlich.",
+      "Sie kosten zu viel Arbeitszeit.",
+      "Niemand glaubt sie."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-b2-lect-2ae91e8b",
+   "title": "Das leere Museum",
+   "text": "Als das kleine Museum für Stadtgeschichte im letzten Jahr wieder eröffnet wurde, trauten viele Besucher ihren Augen nicht: Die Räume waren fast leer. Statt der sechshundert Objekte, die dort früher in dunklen Schränken gestanden hatten, zeigt das Haus nur noch vierzig.\nDie neue Direktorin hatte diese Entscheidung gegen starken Widerstand durchgesetzt. Ein Stadtrat warf ihr vor, sie nehme den Bürgern ihre Geschichte weg, und in der Lokalzeitung erschienen wütende Briefe. Sie selbst nennt eine Untersuchung: Früher hätten die Besucher jedes Objekt im Durchschnitt nur ein paar Sekunden lang angesehen. Heute seien es fast zwei Minuten.\nZu jedem Objekt wird nun die Geschichte eines Menschen erzählt, dem er gehört hat: vom Kinderschuh eines Mädchens, das im Krieg fliehen musste, bis zum Kochlöffel eines Gastarbeiters aus Italien. Es kommen dreimal so viele Besucher wie früher. Sogar der Stadtrat ist inzwischen gekommen, wenn auch, wie er betont, „nur aus Interesse“. Er sei am Ende drei Stunden geblieben, verrät die Direktorin.",
+   "tr": "Cuando el pequeño museo de historia de la ciudad reabrió el año pasado, muchos visitantes no podían creerlo: las salas estaban casi vacías. En vez de los seiscientos objetos que antes estaban allí en armarios oscuros, la casa solo muestra cuarenta. La nueva directora impuso esta decisión contra una resistencia considerable. Un concejal le reprochó que les quitaba su historia a los ciudadanos, y en el periódico local aparecieron cartas furiosas. Ella menciona una investigación: antes los visitantes miraban cada objeto en promedio solo unos segundos. Hoy son casi dos minutos. Con cada objeto se cuenta ahora la historia de una persona a la que le perteneció: desde el zapato infantil de una niña que tuvo que huir en la guerra hasta la cuchara de cocina de un trabajador inmigrante de Italia. Van tres veces más visitantes que antes. Hasta el concejal vino ya, aunque, como subraya, «solo por interés». Al final se quedó tres horas, revela la directora.",
+   "words": 157,
+   "questions": [
+    {
+     "question": "Was überraschte die Besucher?",
+     "options": [
+      "Es wurde viel weniger ausgestellt als früher.",
+      "Das Museum war geschlossen.",
+      "Es gab keine Schränke.",
+      "Der Eintritt war kostenlos."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was warf der Stadtrat der Direktorin vor?",
+     "options": [
+      "Sie zeige den Bürgern zu wenig.",
+      "Sie gebe zu viel Geld aus.",
+      "Sie habe Objekte verkauft.",
+      "Sie erzähle falsche Geschichten."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Womit begründet die Direktorin ihre Entscheidung?",
+     "options": [
+      "Man sieht sich die Dinge jetzt genauer an.",
+      "Es gab nicht genug Platz.",
+      "Die alten Schränke waren beschädigt.",
+      "Die Zeitung hatte es gefordert."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was ist an der Ausstellung neu?",
+     "options": [
+      "Hinter jedem Objekt steht das Leben einer Person.",
+      "Man darf die Objekte kaufen.",
+      "Es geht nur noch um den Krieg.",
+      "Die Besucher bringen eigene Dinge mit."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was kann man aus dem letzten Satz schließen?",
+     "options": [
+      "Dem Stadtrat hat es besser gefallen, als er zugibt.",
+      "Der Stadtrat hat sich verlaufen.",
+      "Der Stadtrat will das Museum schließen.",
+      "Die Direktorin fand den Besuch zu lang."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "noAudio": [
+  "Berlin hat ungefähr dreieinhalb Millionen Einwohner.",
+  "Der Hund kriecht unter das Bett.",
+  "Die neue Regelung tritt am ersten Januar in Kraft.",
+  "Gern. Das macht zwölf Euro. Zahlen Sie bar?",
+  "Gut. Die Betreuer sind sehr nett, aber er ist fast taub.",
+  "Gut. Und was muss ich jetzt tun?",
+  "Gute Idee. Im Hof ist es kühl.",
+  "Ich habe am einundzwanzigsten März Geburtstag.",
+  "Mein Name ist Ana, A wie Anton, N wie Nordpol, A wie Anton.",
+  "Meine Nummer ist drei, sieben, null, zwei, acht.",
+  "Wohin kommen die alten Medikamente? In den Müll?"
+ ]
+}

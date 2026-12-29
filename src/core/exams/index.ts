@@ -1,12 +1,13 @@
 /**
  * Pruebas de nivel exigentes con banco de ítems (PLAN_CURSO_INGLES.md, sección 6). Las usa el idioma que
- * trae `content.exams` (por ahora el inglés); los demás siguen con `buildLevelTest`.
+ * trae `content.exams` (inglés y alemán); los demás siguen con `buildLevelTest`.
  *
  * - Prueba de nivel (salto y ascenso son la misma): cinco partes con tiempo, 80 % en total y 65 % en cada parte.
  *   Cada intento toma otro tramo del banco (el banco tiene al menos 4 veces lo que usa una prueba).
- * - Simulacro: tareas con la forma del examen de Cambridge del nivel (A2 Key, B1 Preliminary, B2 First).
+ * - Simulacro: tareas con la forma del examen de Cambridge del nivel (A2 Key, B1 Preliminary, B2 First). En los demás
+ *   idiomas son las mismas tareas con los textos de `SIM_TEXTS`, sin nombrar partes de ningún examen.
  * - Ubicación: cuatro bloques de 14 ítems; empieza en B1, sube con 75 % y baja con menos de 50 %. El nivel se estima
- *   con todos los bloques juntos y C1 pide haberlo pisado.
+ *   con todos los bloques juntos y el nivel más alto del idioma pide haberlo pisado.
  */
 import { z } from 'zod';
 import {
@@ -43,7 +44,13 @@ export const examTextSchema = z.object({
   words: z.number(),
   questions: z.array(z.object({ question: z.string(), options: z.array(z.string()).min(2), answer: z.number().int() })).min(1),
 });
-export const examBankSchema = z.object({ level: z.string(), items: z.array(examItemSchema), texts: z.array(examTextSchema) });
+export const examBankSchema = z.object({
+  level: z.string(),
+  items: z.array(examItemSchema),
+  texts: z.array(examTextSchema),
+  /** frases del curso sin grabación propia: no salen en la escucha ni en los dictados */
+  noAudio: z.array(z.string()).optional(),
+});
 export type ExamItem = z.infer<typeof examItemSchema>;
 export type ExamText = z.infer<typeof examTextSchema>;
 export type ExamBank = z.infer<typeof examBankSchema>;
@@ -344,14 +351,17 @@ function courseOf(content: LanguageContent, level: string, lang: LanguagePack, r
   const lessons = flattenLessons(content)
     .map((r) => r.lesson)
     .filter((l) => l.level === level);
+  const noAudio = new Set(content.exams?.[level]?.noAudio);
   const dialogues = lessons
     .filter((l) => l.kind === 'listening')
-    .flatMap((l) => l.exercises.filter((e) => e.type === 'dialogue'));
+    .flatMap((l) => l.exercises.filter((e) => e.type === 'dialogue'))
+    .filter((e) => !(e as unknown as { turns: { text: string }[] }).turns.some((t) => noAudio.has(t.text)));
   const dictations = [
     ...new Set(
       sentences
         .map((s) => plainSentence(s, lang))
         .filter((p) => {
+          if (noAudio.has(p)) return false;
           const n = p.split(/\s+/).length;
           return n >= (BASIC.has(level) ? 4 : 6) && n <= (BASIC.has(level) ? 8 : 12);
         }),
@@ -374,8 +384,15 @@ function courseOf(content: LanguageContent, level: string, lang: LanguagePack, r
   };
 }
 
+/** alemán: la pista es de la palabra, no del artículo ni del «sich» («der Tisch» no puede decir «empieza por d») */
+function germanHint(term: string, lang: LanguagePack): string | undefined {
+  const m = lang.id === 'de' && /^(der|die|das|sich) (\S+)$/.exec(term);
+  if (!m) return undefined;
+  return `${m[1] === 'sich' ? 'Con «sich»' : 'Con su artículo'} · la palabra empieza por «${m[2][0]}» · ${m[2].length} letras`;
+}
+
 /** escribir la palabra a partir del significado, con la primera letra y el largo para que haya una sola respuesta */
-function writeWord(t: Term, known: Term[]): ExerciseData {
+function writeWord(t: Term, known: Term[], lang: LanguagePack): ExerciseData {
   const same = known.filter((x) => x.meaning.es === t.meaning.es).map((x) => x.term);
   const pieces = t.term.split(/\s+/).length;
   return {
@@ -383,7 +400,9 @@ function writeWord(t: Term, known: Term[]): ExerciseData {
     prompt: t.meaning.es,
     answers: [...new Set([t.term, ...same])],
     direction: 'to-target',
-    hint: pieces > 1 ? `Empieza por «${t.term[0]}» · ${pieces} palabras` : `Empieza por «${t.term[0]}» · ${t.term.length} letras`,
+    hint:
+      germanHint(t.term, lang) ??
+      (pieces > 1 ? `Empieza por «${t.term[0]}» · ${pieces} palabras` : `Empieza por «${t.term[0]}» · ${t.term.length} letras`),
   };
 }
 
@@ -403,12 +422,14 @@ function definitionItem(t: Term, known: Term[], rand: Rand): ExerciseData | unde
   };
 }
 
-function dictation(text: string, plays: number): ExerciseData {
+function dictation(text: string, plays: number, lang: LanguagePack): ExerciseData {
   return {
     type: 'gap-write',
     instruction: 'Escucha y escribe la frase completa',
     audioText: text,
     maxPlays: plays,
+    // en alemán la diéresis cambia la palabra (konnte/könnte); se acepta «koennte»
+    ...(lang.id === 'de' && { strict: true }),
     answers: [text],
     solution: text,
   };
@@ -417,9 +438,11 @@ function dictation(text: string, plays: number): ExerciseData {
 const withPlays = (d: ExerciseData, plays: number): ExerciseData => ({ ...d, maxPlays: plays });
 
 // palabras con tarjeta que vale la pena preguntar: no las expresiones largas ni las que llevan comodín
-// («let someone know», «lose one's temper»: la respuesta exigida sería literalmente «someone»)
+// («let someone know», «lose one's temper»: la respuesta exigida sería literalmente «someone»; tampoco «weder ... noch»)
 const askable = (t: Term) =>
-  t.term.split(/\s+/).length <= 3 && t.term.length >= 3 && !/\b(someone|something|somebody|one's|oneself)\b/i.test(t.term);
+  t.term.split(/\s+/).length <= 3 &&
+  t.term.length >= 3 &&
+  !/\b(someone|something|somebody|one's|oneself)\b|…|\.\.\./i.test(t.term);
 
 // ---------------------------------------------------------------- prueba de nivel
 
@@ -458,15 +481,15 @@ export function buildExam(
   // dictados y diálogos también rotan por intento en la prueba (antes salían al azar y podían repetirse)
   const takeFrom = <T>(list: readonly T[], task: string, n: number) =>
     mode === 'test' ? rotate(list, `${level}-${task}`, attempt, n) : pick(list, n, rand);
-  const dictations = (n: number) => takeFrom(course.dictations, 'dictado', n).map((t) => ({ data: dictation(t, 2) }));
+  const dictations = (n: number) => takeFrom(course.dictations, 'dictado', n).map((t) => ({ data: dictation(t, 2, lang) }));
   const dialogues = (n: number) => takeFrom(course.dialogues, 'dialogo', n).map((d) => ({ data: withPlays(d, plays) }));
 
-  if (mode === 'sim') return buildSim(level, bank, course, { take, takeTexts, dictations, dialogues, sentenceEx }, rand);
+  if (mode === 'sim') return buildSim(level, bank, lang, { take, takeTexts, dictations, dialogues, sentenceEx }, rand);
 
   // 1) vocabulario: 5 del banco (trampas del hispanohablante), 5 escritos y 5 de reconocimiento difícil
   const vocab = [
     ...take(of('vocabulario', 'traduccion'), 'vocab', 5).map(fromItem),
-    ...Array.from({ length: 5 }, () => ({ data: writeWord(nextWord(), course.known) })),
+    ...Array.from({ length: 5 }, () => ({ data: writeWord(nextWord(), course.known, lang) })),
     ...Array.from({ length: 5 }, (_, i) => {
       const t = nextWord();
       const data = basic
@@ -528,7 +551,7 @@ export function buildExam(
         title: 'Escucha',
         body:
           plays === 1
-            ? 'Cada diálogo suena una sola vez, como en el examen. No hay texto.'
+            ? `Cada diálogo suena una sola vez${lang.id === 'en' ? ', como en el examen' : ''}. No hay texto.`
             : 'Cada diálogo se puede escuchar dos veces. No hay texto.',
         seconds: listening.length * 75,
       },
@@ -555,8 +578,25 @@ interface Takers {
   sentenceEx: (kind: 'order', n: number) => ExerciseData[];
 }
 
+/**
+ * Título y texto de cada parte del simulacro en los idiomas que no siguen a Cambridge. El Goethe no tiene una parte de
+ * gramática: esas tareas son del curso, y por eso no se dice «como la parte N».
+ */
+const SIM_TEXTS: Record<string, Record<string, [title: string, body: string]>> = {
+  de: {
+    notice: ['Lesen · avisos y mensajes', 'Qué dice cada aviso, nota o mensaje.'],
+    read: ['Lesen · textos', 'Lee el texto y responde: detalle, opinión y lo que se deduce.'],
+    mc: ['Gramática y vocabulario · elegir', 'La palabra o la forma exacta para cada hueco: casos, verbos y matices.'],
+    open: ['Gramática · completar', 'Una sola palabra por hueco, sin opciones. Las diéresis cuentan (vale ae, oe, ue).'],
+    form: ['Vocabulario · familias de palabras', 'Cambia la palabra en mayúsculas para que encaje en la frase.'],
+    trans: ['Gramática · transformaciones', 'Di lo mismo de otra forma: de 2 a 5 palabras, con la palabra clave sin cambiarla.'],
+    write: ['Schreiben · escribir bien', 'Corrige errores, escribe lo que oyes y completa frases. La ortografía cuenta.'],
+    listen: ['Hören · diálogos', 'Cada diálogo {veces}. No hay texto.'],
+  },
+};
+
 /** simulacro con las tareas del examen de Cambridge del nivel (sin copiar sus pruebas) */
-function buildSim(level: string, bank: ExamBank, _course: Course, t: Takers, rand: Rand): ExamPlan {
+function buildSim(level: string, bank: ExamBank, lang: LanguagePack, t: Takers, rand: Rand): ExamPlan {
   const of = (...tasks: string[]) => bank.items.filter((i) => tasks.includes(i.task));
   const texts = (n: number) => t.takeTexts(n).flatMap((x) => textExercises(x));
   const part = (
@@ -670,6 +710,13 @@ function buildSim(level: string, bank: ExamBank, _course: Course, t: Takers, ran
       part('listen', 'Escucha', 'Como el Listening: cada diálogo se oye dos veces.', 75, t.dialogues(5)),
     ];
   }
+  const own = SIM_TEXTS[lang.id];
+  if (own)
+    for (const { part: p } of sections) {
+      const [title, body] = own[p.id] ?? [p.title, p.body];
+      p.title = title;
+      p.body = body.replace('{veces}', level === 'B2' || level === 'C1' ? 'suena una sola vez' : 'se puede oír dos veces');
+    }
   return assemble(level, 'sim', sections, rand);
 }
 
@@ -709,7 +756,7 @@ export function buildPlacementBlock(
     ...(text ? textExercises(text, 3) : []),
     ...take(course.dialogues, 'dialogo', 3).map((d) => ({ data: withPlays(d, plays) })),
     // el dictado se oye y se escribe: en el perfil cuenta como escucha
-    ...take(course.dictations, 'dictado', 1).map((t) => ({ data: dictation(t, 2), task: 'dictado' })),
+    ...take(course.dictations, 'dictado', 1).map((t) => ({ data: dictation(t, 2, lang), task: 'dictado' })),
   ];
   return assemble(
     level,
