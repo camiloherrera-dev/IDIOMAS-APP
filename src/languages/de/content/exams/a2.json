@@ -1,0 +1,1911 @@
+{
+ "level": "A2",
+ "items": [
+  {
+   "id": "de-x-a2-gram-3ce0f1db",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Als Kind _____ ich in einem Dorf.",
+    "targetPrompt": true,
+    "reveal": "Als Kind war ich in einem Dorf.",
+    "options": [
+     "war",
+     "bin",
+     "habe",
+     "werde"
+    ],
+    "answer": 0
+   },
+   "guide": "praeteritum-basico",
+   "tr": "De niño vivía (estaba) en un pueblo."
+  },
+  {
+   "id": "de-x-a2-gram-8d2f438a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Früher _____ wir keinen Fernseher.",
+    "targetPrompt": true,
+    "reveal": "Früher hatten wir keinen Fernseher.",
+    "options": [
+     "hatten",
+     "waren",
+     "haben",
+     "sind"
+    ],
+    "answer": 0
+   },
+   "guide": "praeteritum-basico",
+   "tr": "Antes no teníamos televisor."
+  },
+  {
+   "id": "de-x-a2-gram-262b8421",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Gestern _____ ich nicht kommen, ich war krank.",
+    "targetPrompt": true,
+    "reveal": "Gestern konnte ich nicht kommen, ich war krank.",
+    "options": [
+     "konnte",
+     "kann",
+     "könnte",
+     "gekonnt"
+    ],
+    "answer": 0
+   },
+   "guide": "praeteritum-basico",
+   "tr": "Ayer no pude venir, estaba enfermo."
+  },
+  {
+   "id": "de-x-a2-gram-2881c6d0",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich helfe _____ Mutter in der Küche.",
+    "targetPrompt": true,
+    "reveal": "Ich helfe meiner Mutter in der Küche.",
+    "options": [
+     "meiner",
+     "meine",
+     "meinen",
+     "mein"
+    ],
+    "answer": 0
+   },
+   "guide": "dativo",
+   "tr": "Le ayudo a mi mamá en la cocina."
+  },
+  {
+   "id": "de-x-a2-gram-856751b9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das Fahrrad gehört _____ Kind.",
+    "targetPrompt": true,
+    "reveal": "Das Fahrrad gehört dem Kind.",
+    "options": [
+     "dem",
+     "das",
+     "den",
+     "der"
+    ],
+    "answer": 0
+   },
+   "guide": "dativo",
+   "tr": "La bicicleta es del niño."
+  },
+  {
+   "id": "de-x-a2-gram-b3083a30",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich schenke _____ Bruder ein Buch.",
+    "targetPrompt": true,
+    "reveal": "Ich schenke meinem Bruder ein Buch.",
+    "options": [
+     "meinem",
+     "meinen",
+     "mein",
+     "meiner"
+    ],
+    "answer": 0
+   },
+   "guide": "dativo",
+   "tr": "Le regalo un libro a mi hermano."
+  },
+  {
+   "id": "de-x-a2-gram-bc66b6ed",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Wir wohnen seit _____ Jahr in Köln.",
+    "targetPrompt": true,
+    "reveal": "Wir wohnen seit einem Jahr in Köln.",
+    "options": [
+     "einem",
+     "ein",
+     "einen",
+     "einer"
+    ],
+    "answer": 0
+   },
+   "guide": "dativo",
+   "tr": "Vivimos en Colonia desde hace un año."
+  },
+  {
+   "id": "de-x-a2-gram-af8280ee",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das Bild hängt an _____ Wand.",
+    "targetPrompt": true,
+    "reveal": "Das Bild hängt an der Wand.",
+    "options": [
+     "der",
+     "die",
+     "den",
+     "dem"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-cambio",
+   "tr": "El cuadro está colgado en la pared."
+  },
+  {
+   "id": "de-x-a2-gram-02d517a4",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich hänge das Bild an _____ Wand.",
+    "targetPrompt": true,
+    "reveal": "Ich hänge das Bild an die Wand.",
+    "options": [
+     "die",
+     "der",
+     "den",
+     "dem"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-cambio",
+   "tr": "Cuelgo el cuadro en la pared."
+  },
+  {
+   "id": "de-x-a2-gram-a394895f",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Leg das Buch bitte auf _____ Tisch!",
+    "targetPrompt": true,
+    "reveal": "Leg das Buch bitte auf den Tisch!",
+    "options": [
+     "den",
+     "dem",
+     "der",
+     "das"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-cambio",
+   "tr": "¡Pon el libro sobre la mesa, por favor!"
+  },
+  {
+   "id": "de-x-a2-gram-3a79b2c7",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die Kinder spielen in _____ Garten.",
+    "targetPrompt": true,
+    "reveal": "Die Kinder spielen in dem Garten.",
+    "options": [
+     "dem",
+     "den",
+     "der",
+     "das"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-cambio",
+   "tr": "Los niños juegan en el jardín."
+  },
+  {
+   "id": "de-x-a2-gram-eb634512",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich fühle _____ heute nicht gut.",
+    "targetPrompt": true,
+    "reveal": "Ich fühle mich heute nicht gut.",
+    "options": [
+     "mich",
+     "mir",
+     "sich",
+     "ich"
+    ],
+    "answer": 0
+   },
+   "guide": "verbos-reflexivos",
+   "tr": "Hoy no me siento bien."
+  },
+  {
+   "id": "de-x-a2-gram-5cb59d78",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er freut _____ über das Geschenk.",
+    "targetPrompt": true,
+    "reveal": "Er freut sich über das Geschenk.",
+    "options": [
+     "sich",
+     "ihn",
+     "ihm",
+     "mich"
+    ],
+    "answer": 0
+   },
+   "guide": "verbos-reflexivos",
+   "tr": "Él se alegra por el regalo."
+  },
+  {
+   "id": "de-x-a2-gram-55ce5cdb",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich wasche _____ die Hände.",
+    "targetPrompt": true,
+    "reveal": "Ich wasche mir die Hände.",
+    "options": [
+     "mir",
+     "mich",
+     "sich",
+     "ich"
+    ],
+    "answer": 0
+   },
+   "guide": "verbos-reflexivos",
+   "tr": "Me lavo las manos."
+  },
+  {
+   "id": "de-x-a2-gram-f0d726f0",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich lerne Deutsch, weil ich in Deutschland _____.",
+    "targetPrompt": true,
+    "reveal": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+    "options": [
+     "arbeiten möchte",
+     "möchte arbeiten",
+     "ich möchte arbeiten",
+     "arbeite möchte"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Estudio alemán porque quiero trabajar en Alemania."
+  },
+  {
+   "id": "de-x-a2-gram-eb240824",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Sie sagt, _____ sie heute keine Zeit hat.",
+    "targetPrompt": true,
+    "reveal": "Sie sagt, dass sie heute keine Zeit hat.",
+    "options": [
+     "dass",
+     "das",
+     "weil",
+     "wenn"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Ella dice que hoy no tiene tiempo."
+  },
+  {
+   "id": "de-x-a2-gram-9829cddb",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Weißt du, _____ der Zug pünktlich ist?",
+    "targetPrompt": true,
+    "reveal": "Weißt du, ob der Zug pünktlich ist?",
+    "options": [
+     "ob",
+     "wenn",
+     "als",
+     "dass"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "¿Sabes si el tren llega a tiempo?"
+  },
+  {
+   "id": "de-x-a2-gram-f2072bcb",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ ich Zeit habe, gehe ich gern in den Park.",
+    "targetPrompt": true,
+    "reveal": "Wenn ich Zeit habe, gehe ich gern in den Park.",
+    "options": [
+     "Wenn",
+     "Ob",
+     "Dass",
+     "Wann"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Cuando tengo tiempo, me gusta ir al parque."
+  },
+  {
+   "id": "de-x-a2-gram-8065c6ff",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ Sie mir bitte sagen, wo die Post ist?",
+    "targetPrompt": true,
+    "reveal": "Könnten Sie mir bitte sagen, wo die Post ist?",
+    "options": [
+     "Könnten",
+     "Konnten",
+     "Könnte",
+     "Kann"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-cortesia",
+   "tr": "¿Me podría decir dónde queda el correo?"
+  },
+  {
+   "id": "de-x-a2-gram-b172c663",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich _____ gern einen Termin für Montag.",
+    "targetPrompt": true,
+    "reveal": "Ich hätte gern einen Termin für Montag.",
+    "options": [
+     "hätte",
+     "wäre",
+     "würde",
+     "habe"
+    ],
+    "answer": 0
+   },
+   "guide": "konjunktiv-cortesia",
+   "tr": "Quisiera una cita para el lunes."
+  },
+  {
+   "id": "de-x-a2-gram-aa4a8252",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich trage heute mein _____ Kleid.",
+    "targetPrompt": true,
+    "reveal": "Ich trage heute mein neues Kleid.",
+    "options": [
+     "neues",
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "answer": 0
+   },
+   "guide": "adjetivos-declinacion",
+   "tr": "Hoy me pongo mi vestido nuevo."
+  },
+  {
+   "id": "de-x-a2-gram-bfc8a7e0",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er kauft einen _____ Pullover.",
+    "targetPrompt": true,
+    "reveal": "Er kauft einen warmen Pullover.",
+    "options": [
+     "warmen",
+     "warmer",
+     "warme",
+     "warmes"
+    ],
+    "answer": 0
+   },
+   "guide": "adjetivos-declinacion",
+   "tr": "Compra un saco abrigado."
+  },
+  {
+   "id": "de-x-a2-gram-f0255854",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Die _____ Schuhe gefallen mir nicht.",
+    "targetPrompt": true,
+    "reveal": "Die roten Schuhe gefallen mir nicht.",
+    "options": [
+     "roten",
+     "rote",
+     "roter",
+     "rotes"
+    ],
+    "answer": 0
+   },
+   "guide": "adjetivos-declinacion",
+   "tr": "Los zapatos rojos no me gustan."
+  },
+  {
+   "id": "de-x-a2-gram-2e70377a",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Wir wohnen in einer _____ Wohnung.",
+    "targetPrompt": true,
+    "reveal": "Wir wohnen in einer kleinen Wohnung.",
+    "options": [
+     "kleinen",
+     "kleine",
+     "kleiner",
+     "kleines"
+    ],
+    "answer": 0
+   },
+   "guide": "adjetivos-declinacion",
+   "tr": "Vivimos en un apartamento pequeño."
+  },
+  {
+   "id": "de-x-a2-gram-d3cb4117",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Mein Bruder ist _____ als ich.",
+    "targetPrompt": true,
+    "reveal": "Mein Bruder ist größer als ich.",
+    "options": [
+     "größer",
+     "mehr groß",
+     "großer",
+     "am größten"
+    ],
+    "answer": 0
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "Mi hermano es más alto que yo."
+  },
+  {
+   "id": "de-x-a2-gram-8f73dfe9",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich trinke _____ Tee als Kaffee.",
+    "targetPrompt": true,
+    "reveal": "Ich trinke lieber Tee als Kaffee.",
+    "options": [
+     "lieber",
+     "gerner",
+     "gern",
+     "am liebsten"
+    ],
+    "answer": 0
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "Prefiero el té al café."
+  },
+  {
+   "id": "de-x-a2-gram-1c5a2a7c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Zug ist schnell, aber das Flugzeug ist am _____.",
+    "targetPrompt": true,
+    "reveal": "Der Zug ist schnell, aber das Flugzeug ist am schnellsten.",
+    "options": [
+     "schnellsten",
+     "schneller",
+     "schnellste",
+     "schnell"
+    ],
+    "answer": 0
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "El tren es rápido, pero el avión es el más rápido."
+  },
+  {
+   "id": "de-x-a2-gram-be58dcfd",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Meine Tasche ist genauso teuer _____ deine.",
+    "targetPrompt": true,
+    "reveal": "Meine Tasche ist genauso teuer wie deine.",
+    "options": [
+     "wie",
+     "als",
+     "dass",
+     "so"
+    ],
+    "answer": 0
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "Mi bolso es tan caro como el tuyo."
+  },
+  {
+   "id": "de-x-a2-gram-0fcebe26",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich warte schon lange _____ den Bus.",
+    "targetPrompt": true,
+    "reveal": "Ich warte schon lange auf den Bus.",
+    "options": [
+     "auf",
+     "für",
+     "an",
+     "um"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-fijas",
+   "tr": "Llevo mucho rato esperando el bus."
+  },
+  {
+   "id": "de-x-a2-gram-1b5ab6db",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Kümmerst du dich heute _____ das Essen?",
+    "targetPrompt": true,
+    "reveal": "Kümmerst du dich heute um das Essen?",
+    "options": [
+     "um",
+     "für",
+     "an",
+     "mit"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-fijas",
+   "tr": "¿Te encargas hoy de la comida?"
+  },
+  {
+   "id": "de-x-a2-gram-d6428aa6",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich denke oft _____ meine Oma.",
+    "targetPrompt": true,
+    "reveal": "Ich denke oft an meine Oma.",
+    "options": [
+     "an",
+     "auf",
+     "in",
+     "von"
+    ],
+    "answer": 0
+   },
+   "guide": "preposiciones-fijas",
+   "tr": "Pienso mucho en mi abuela."
+  },
+  {
+   "id": "de-x-a2-gram-a5163cfc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Nächstes Jahr _____ wir nach Spanien fliegen.",
+    "targetPrompt": true,
+    "reveal": "Nächstes Jahr werden wir nach Spanien fliegen.",
+    "options": [
+     "werden",
+     "wird",
+     "sind",
+     "haben"
+    ],
+    "answer": 0
+   },
+   "guide": "futuro",
+   "tr": "El próximo año vamos a volar a España."
+  },
+  {
+   "id": "de-x-a2-gram-d9119bdd",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Es ist kalt. Morgen _____ es sicher schneien.",
+    "targetPrompt": true,
+    "reveal": "Es ist kalt. Morgen wird es sicher schneien.",
+    "options": [
+     "wird",
+     "werde",
+     "ist",
+     "hat"
+    ],
+    "answer": 0
+   },
+   "guide": "futuro",
+   "tr": "Hace frío. Mañana seguro va a nevar."
+  },
+  {
+   "id": "de-x-a2-gram-080f2345",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich gehe heute nicht zur Schule, _____ ich krank bin.",
+    "targetPrompt": true,
+    "reveal": "Ich gehe heute nicht zur Schule, weil ich krank bin.",
+    "options": [
+     "weil",
+     "denn",
+     "deshalb",
+     "aber"
+    ],
+    "answer": 0
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Hoy no voy al colegio porque estoy enfermo."
+  },
+  {
+   "id": "de-x-a2-huec-608a492b",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Als Kind ___ ich eine Katze. Sie war schwarz.",
+    "answers": [
+     "hatte"
+    ],
+    "solution": "Als Kind hatte ich eine Katze. Sie war schwarz."
+   },
+   "guide": "praeteritum-basico",
+   "tr": "De niño tenía una gata. Era negra."
+  },
+  {
+   "id": "de-x-a2-huec-1d041236",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ich gehe heute nicht zur Party, ___ ich müde bin.",
+    "answers": [
+     "weil",
+     "da"
+    ],
+    "solution": "Ich gehe heute nicht zur Party, weil ich müde bin."
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Hoy no voy a la fiesta porque estoy cansado."
+  },
+  {
+   "id": "de-x-a2-huec-548cb83a",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Mein Vater ist zwei Jahre älter ___ meine Mutter.",
+    "answers": [
+     "als"
+    ],
+    "solution": "Mein Vater ist zwei Jahre älter als meine Mutter."
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "Mi papá es dos años mayor que mi mamá."
+  },
+  {
+   "id": "de-x-a2-huec-874980e7",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Der Schlüssel liegt auf ___ Tisch, neben der Lampe.",
+    "answers": [
+     "dem",
+     "meinem",
+     "deinem",
+     "unserem",
+     "einem"
+    ],
+    "solution": "Der Schlüssel liegt auf dem Tisch, neben der Lampe."
+   },
+   "guide": "preposiciones-cambio",
+   "tr": "La llave está sobre la mesa, al lado de la lámpara."
+  },
+  {
+   "id": "de-x-a2-huec-6f37d8b8",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ich habe ___ gestern sehr geärgert.",
+    "answers": [
+     "mich"
+    ],
+    "solution": "Ich habe mich gestern sehr geärgert."
+   },
+   "guide": "verbos-reflexivos",
+   "tr": "Ayer me disgusté mucho."
+  },
+  {
+   "id": "de-x-a2-huec-e52839e8",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Wir warten seit einer Stunde ___ den Zug.",
+    "answers": [
+     "auf"
+    ],
+    "solution": "Wir warten seit einer Stunde auf den Zug."
+   },
+   "guide": "preposiciones-fijas",
+   "tr": "Llevamos una hora esperando el tren."
+  },
+  {
+   "id": "de-x-a2-huec-ebae821b",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Hast du dich gut mit ___ Eltern verstanden?",
+    "answers": [
+     "deinen",
+     "den",
+     "seinen",
+     "ihren",
+     "unseren",
+     "meinen"
+    ],
+    "solution": "Hast du dich gut mit deinen Eltern verstanden?"
+   },
+   "guide": "dativo",
+   "tr": "¿Te entendiste bien con tus papás?"
+  },
+  {
+   "id": "de-x-a2-huec-326530d8",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Kannst du mir bitte sagen, ___ der Bus schon weg ist?",
+    "answers": [
+     "ob"
+    ],
+    "solution": "Kannst du mir bitte sagen, ob der Bus schon weg ist?"
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "¿Me puedes decir si el bus ya se fue?"
+  },
+  {
+   "id": "de-x-a2-huec-112b89e0",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ich ___ gern ein Zimmer für zwei Nächte.",
+    "answers": [
+     "hätte"
+    ],
+    "solution": "Ich hätte gern ein Zimmer für zwei Nächte."
+   },
+   "guide": "konjunktiv-cortesia",
+   "tr": "Quisiera un cuarto para dos noches."
+  },
+  {
+   "id": "de-x-a2-huec-33303eb0",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Er hofft, ___ es morgen nicht regnet.",
+    "answers": [
+     "dass"
+    ],
+    "solution": "Er hofft, dass es morgen nicht regnet."
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Espera que mañana no llueva."
+  },
+  {
+   "id": "de-x-a2-huec-b4d3ee13",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Freust du dich ___ die Ferien? Sie beginnen morgen!",
+    "answers": [
+     "auf"
+    ],
+    "solution": "Freust du dich auf die Ferien? Sie beginnen morgen!"
+   },
+   "guide": "preposiciones-fijas",
+   "tr": "¿Te emocionan las vacaciones? ¡Empiezan mañana!"
+  },
+  {
+   "id": "de-x-a2-huec-ff98d025",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Heute ist der ___ Tag in meinem Leben! Ich heirate!",
+    "keyword": "schön",
+    "answers": [
+     "schönste"
+    ],
+    "solution": "Heute ist der schönste Tag in meinem Leben! Ich heirate!"
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "¡Hoy es el día más bonito de mi vida! ¡Me caso!"
+  },
+  {
+   "id": "de-x-a2-huec-c27579da",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ich fahre mit dem Fahrrad, denn der Bus ist teurer. Das Fahrrad ist am ___.",
+    "keyword": "billig",
+    "answers": [
+     "billigsten"
+    ],
+    "solution": "Ich fahre mit dem Fahrrad, denn der Bus ist teurer. Das Fahrrad ist am billigsten."
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "Voy en bicicleta porque el bus es más caro. La bicicleta es lo más barato."
+  },
+  {
+   "id": "de-x-a2-huec-2172ff2f",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Wir haben gestern mit ___ Freund aus Spanien telefoniert.",
+    "keyword": "ein",
+    "answers": [
+     "einem"
+    ],
+    "solution": "Wir haben gestern mit einem Freund aus Spanien telefoniert."
+   },
+   "guide": "dativo",
+   "tr": "Ayer hablamos por teléfono con un amigo de España."
+  },
+  {
+   "id": "de-x-a2-huec-c7c09cc3",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Sie trägt eine ___ Jacke.",
+    "keyword": "blau",
+    "answers": [
+     "blaue"
+    ],
+    "solution": "Sie trägt eine blaue Jacke."
+   },
+   "guide": "adjetivos-declinacion",
+   "tr": "Ella lleva una chaqueta azul."
+  },
+  {
+   "id": "de-x-a2-huec-d62bfdfa",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ich habe den ganzen Tag gearbeitet, ___ bin ich jetzt müde.",
+    "answers": [
+     "deshalb",
+     "also",
+     "deswegen",
+     "darum",
+     "daher",
+     "natürlich"
+    ],
+    "solution": "Ich habe den ganzen Tag gearbeitet, deshalb bin ich jetzt müde."
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Trabajé todo el día, por eso ahora estoy cansado."
+  },
+  {
+   "id": "de-x-a2-huec-e2d9ce6b",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Escribe la palabra que falta",
+    "text": "Gestern ___ ich lange arbeiten. Mein Chef wollte das so.",
+    "answers": [
+     "musste",
+     "sollte"
+    ],
+    "solution": "Gestern musste ich lange arbeiten. Mein Chef wollte das so."
+   },
+   "guide": "praeteritum-basico",
+   "tr": "Ayer tuve que trabajar hasta tarde. Mi jefe lo quiso así."
+  },
+  {
+   "id": "de-x-a2-voca-d86578df",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich habe den Bus _____ und bin zu spät gekommen.",
+    "targetPrompt": true,
+    "reveal": "Ich habe den Bus verpasst und bin zu spät gekommen.",
+    "options": [
+     "verpasst",
+     "verloren",
+     "vergessen",
+     "verschoben"
+    ],
+    "answer": 0
+   },
+   "tr": "Perdí el bus y llegué tarde."
+  },
+  {
+   "id": "de-x-a2-voca-704f68cf",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Er hat seinen Schlüssel _____ und kann nicht in die Wohnung.",
+    "targetPrompt": true,
+    "reveal": "Er hat seinen Schlüssel verloren und kann nicht in die Wohnung.",
+    "options": [
+     "verloren",
+     "verpasst",
+     "gewonnen",
+     "verboten"
+    ],
+    "answer": 0
+   },
+   "tr": "Perdió la llave y no puede entrar al apartamento."
+  },
+  {
+   "id": "de-x-a2-voca-581fd991",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Können wir den Termin auf Freitag _____?",
+    "targetPrompt": true,
+    "reveal": "Können wir den Termin auf Freitag verschieben?",
+    "options": [
+     "verschieben",
+     "umziehen",
+     "wechseln",
+     "umsteigen"
+    ],
+    "answer": 0
+   },
+   "tr": "¿Podemos aplazar la cita para el viernes?"
+  },
+  {
+   "id": "de-x-a2-voca-94a56bc9",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Zug hat zwanzig Minuten _____.",
+    "targetPrompt": true,
+    "reveal": "Der Zug hat zwanzig Minuten Verspätung.",
+    "options": [
+     "Verspätung",
+     "Verkehr",
+     "Besprechung",
+     "Bewegung"
+    ],
+    "answer": 0
+   },
+   "tr": "El tren tiene veinte minutos de retraso."
+  },
+  {
+   "id": "de-x-a2-voca-6c3002a9",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich _____ mich an meine Kindheit.",
+    "targetPrompt": true,
+    "reveal": "Ich erinnere mich an meine Kindheit.",
+    "options": [
+     "erinnere",
+     "freue",
+     "ärgere",
+     "ruhe"
+    ],
+    "answer": 0
+   },
+   "tr": "Me acuerdo de mi infancia."
+  },
+  {
+   "id": "de-x-a2-voca-4501cda5",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "In Köln müssen Sie _____ und den Zug nach Leipzig nehmen.",
+    "targetPrompt": true,
+    "reveal": "In Köln müssen Sie umsteigen und den Zug nach Leipzig nehmen.",
+    "options": [
+     "umsteigen",
+     "umziehen",
+     "einschlafen",
+     "aufwachen"
+    ],
+    "answer": 0
+   },
+   "tr": "En Colonia tiene que hacer transbordo y tomar el tren a Leipzig."
+  },
+  {
+   "id": "de-x-a2-voca-6f5d98de",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Der Arzt hat mir ein _____ für die Apotheke gegeben.",
+    "targetPrompt": true,
+    "reveal": "Der Arzt hat mir ein Rezept für die Apotheke gegeben.",
+    "options": [
+     "Rezept",
+     "Zeugnis",
+     "Gericht",
+     "Heft"
+    ],
+    "answer": 0
+   },
+   "tr": "El médico me dio una fórmula para la farmacia."
+  },
+  {
+   "id": "de-x-a2-voca-a6b1b7d0",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das Kleid ist mir zu _____. Haben Sie es größer?",
+    "targetPrompt": true,
+    "reveal": "Das Kleid ist mir zu eng. Haben Sie es größer?",
+    "options": [
+     "eng",
+     "weich",
+     "dünn",
+     "hart"
+    ],
+    "answer": 0
+   },
+   "tr": "El vestido me queda muy apretado. ¿Lo tiene más grande?"
+  },
+  {
+   "id": "de-x-a2-voca-48b97dbf",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich habe mich um eine Stelle im Hotel _____.",
+    "targetPrompt": true,
+    "reveal": "Ich habe mich um eine Stelle im Hotel beworben.",
+    "options": [
+     "beworben",
+     "bedankt",
+     "beschwert",
+     "beeilt"
+    ],
+    "answer": 0
+   },
+   "tr": "Me postulé a un puesto en el hotel."
+  },
+  {
+   "id": "de-x-a2-voca-9e0b64ba",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Das Essen war kalt. Wir haben uns _____.",
+    "targetPrompt": true,
+    "reveal": "Das Essen war kalt. Wir haben uns beschwert.",
+    "options": [
+     "beschwert",
+     "beworben",
+     "verliebt",
+     "beeilt"
+    ],
+    "answer": 0
+   },
+   "tr": "La comida estaba fría. Nos quejamos."
+  },
+  {
+   "id": "de-x-a2-voca-da6d9c67",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ich habe Hunger, aber der Kühlschrank ist _____.",
+    "targetPrompt": true,
+    "reveal": "Ich habe Hunger, aber der Kühlschrank ist leer.",
+    "options": [
+     "leer",
+     "voll",
+     "hart",
+     "offen"
+    ],
+    "answer": 0
+   },
+   "tr": "Tengo hambre, pero la nevera está vacía."
+  },
+  {
+   "id": "de-x-a2-voca-00645778",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Meine Oma ist nicht mehr da. Sie ist letztes Jahr _____.",
+    "targetPrompt": true,
+    "reveal": "Meine Oma ist nicht mehr da. Sie ist letztes Jahr gestorben.",
+    "options": [
+     "gestorben",
+     "geboren",
+     "eingeschlafen",
+     "verreist"
+    ],
+    "answer": 0
+   },
+   "tr": "Mi abuela ya no está. Murió el año pasado."
+  },
+  {
+   "id": "de-x-a2-trad-3db51bdd",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Me duele la cabeza.",
+    "options": [
+     "Mein Kopf tut weh.",
+     "Mich tut der Kopf weh.",
+     "Ich tue den Kopf weh.",
+     "Der Kopf tut mich weh."
+    ],
+    "answer": 0
+   },
+   "tr": "Mein Kopf tut weh."
+  },
+  {
+   "id": "de-x-a2-trad-eda81366",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Me gusta tu casa.",
+    "options": [
+     "Dein Haus gefällt mir.",
+     "Ich gefalle dein Haus.",
+     "Dein Haus gefällt mich.",
+     "Mir gefalle dein Haus."
+    ],
+    "answer": 0
+   },
+   "tr": "Dein Haus gefällt mir."
+  },
+  {
+   "id": "de-x-a2-trad-2fc3f225",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Llevo dos años viviendo aquí.",
+    "options": [
+     "Ich wohne seit zwei Jahren hier.",
+     "Ich trage hier zwei Jahre wohnen.",
+     "Ich wohne für zwei Jahren hier.",
+     "Ich habe zwei Jahre hier wohnen."
+    ],
+    "answer": 0
+   },
+   "tr": "Ich wohne seit zwei Jahren hier."
+  },
+  {
+   "id": "de-x-a2-trad-c2567eb5",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Cuando era niño, jugaba en la calle.",
+    "options": [
+     "Als ich Kind war, habe ich auf der Straße gespielt.",
+     "Wenn ich Kind war, habe ich auf der Straße gespielt.",
+     "Wann ich Kind war, habe ich auf der Straße gespielt.",
+     "Als ich war Kind, habe ich auf der Straße gespielt."
+    ],
+    "answer": 0
+   },
+   "tr": "Als ich Kind war, habe ich auf der Straße gespielt."
+  },
+  {
+   "id": "de-x-a2-trad-1fd65866",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Me voy a poner el abrigo.",
+    "options": [
+     "Ich ziehe den Mantel an.",
+     "Ich ziehe den Mantel um.",
+     "Ich setze den Mantel.",
+     "Ich lege den Mantel auf mich."
+    ],
+    "answer": 0
+   },
+   "tr": "Ich ziehe den Mantel an."
+  },
+  {
+   "id": "de-x-a2-trad-95811cab",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Quisiera hablar con el jefe.",
+    "options": [
+     "Ich würde gern mit dem Chef sprechen.",
+     "Ich würde gern mit den Chef sprechen.",
+     "Ich möchte mit dem Chef zu sprechen.",
+     "Ich würde sprechen gern mit dem Chef."
+    ],
+    "answer": 0
+   },
+   "tr": "Ich würde gern mit dem Chef sprechen."
+  },
+  {
+   "id": "de-x-a2-trad-6f739f85",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Ella es más alta que yo.",
+    "options": [
+     "Sie ist größer als ich.",
+     "Sie ist mehr groß als ich.",
+     "Sie ist größer wie mich.",
+     "Sie ist größer dass ich."
+    ],
+    "answer": 0
+   },
+   "tr": "Sie ist größer als ich."
+  },
+  {
+   "id": "de-x-a2-trad-2d17765c",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Nos vemos en la estación.",
+    "options": [
+     "Wir treffen uns am Bahnhof.",
+     "Wir sehen uns zum Bahnhof an.",
+     "Wir treffen am Bahnhof.",
+     "Wir treffen uns bei Bahnhof."
+    ],
+    "answer": 0
+   },
+   "tr": "Wir treffen uns am Bahnhof."
+  },
+  {
+   "id": "de-x-a2-trad-2145cb48",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "No sé si viene.",
+    "options": [
+     "Ich weiß nicht, ob er kommt.",
+     "Ich weiß nicht, wenn er kommt.",
+     "Ich weiß nicht, ob kommt er.",
+     "Ich kenne nicht, ob er kommt."
+    ],
+    "answer": 0
+   },
+   "tr": "Ich weiß nicht, ob er kommt."
+  },
+  {
+   "id": "de-x-a2-erro-2a8f390a",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Ich bleibe zu Hause, weil ich bin krank.",
+    "answers": [
+     "Ich bleibe zu Hause, weil ich krank bin.",
+     "krank bin"
+    ],
+    "solution": "Ich bleibe zu Hause, weil ich krank bin."
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Me quedo en la casa porque estoy enfermo."
+  },
+  {
+   "id": "de-x-a2-erro-7d0163ca",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Mein Bruder ist mehr alt als ich.",
+    "answers": [
+     "Mein Bruder ist älter als ich.",
+     "älter"
+    ],
+    "solution": "Mein Bruder ist älter als ich."
+   },
+   "guide": "comparativo-superlativo",
+   "tr": "Mi hermano es mayor que yo."
+  },
+  {
+   "id": "de-x-a2-erro-52ecc315",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Ich helfe meinen Vater im Garten.",
+    "answers": [
+     "Ich helfe meinem Vater im Garten.",
+     "meinem"
+    ],
+    "solution": "Ich helfe meinem Vater im Garten."
+   },
+   "guide": "dativo",
+   "tr": "Le ayudo a mi papá en el jardín."
+  },
+  {
+   "id": "de-x-a2-erro-fd829a37",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Wenn ich zehn Jahre alt war, hatte ich einen Hund.",
+    "answers": [
+     "Als ich zehn Jahre alt war, hatte ich einen Hund.",
+     "Als"
+    ],
+    "solution": "Als ich zehn Jahre alt war, hatte ich einen Hund."
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "Cuando tenía diez años, tenía un perro."
+  },
+  {
+   "id": "de-x-a2-erro-ee38287c",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Wir warten für den Bus.",
+    "answers": [
+     "Wir warten auf den Bus.",
+     "auf"
+    ],
+    "solution": "Wir warten auf den Bus."
+   },
+   "guide": "preposiciones-fijas",
+   "tr": "Esperamos el bus."
+  },
+  {
+   "id": "de-x-a2-erro-3160db7e",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Ich habe mir sehr über den Brief gefreut.",
+    "answers": [
+     "Ich habe mich sehr über den Brief gefreut.",
+     "mich"
+    ],
+    "solution": "Ich habe mich sehr über den Brief gefreut."
+   },
+   "guide": "verbos-reflexivos",
+   "tr": "Me alegró mucho la carta."
+  },
+  {
+   "id": "de-x-a2-erro-defc23b3",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Er stellt die Flasche auf dem Tisch.",
+    "answers": [
+     "Er stellt die Flasche auf den Tisch.",
+     "den"
+    ],
+    "solution": "Er stellt die Flasche auf den Tisch."
+   },
+   "guide": "preposiciones-cambio",
+   "tr": "Pone la botella sobre la mesa."
+  },
+  {
+   "id": "de-x-a2-erro-d690572b",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Ich weiß nicht, wenn er heute kommt.",
+    "answers": [
+     "Ich weiß nicht, ob er heute kommt.",
+     "ob"
+    ],
+    "solution": "Ich weiß nicht, ob er heute kommt."
+   },
+   "guide": "oraciones-subordinadas",
+   "tr": "No sé si él viene hoy."
+  },
+  {
+   "id": "de-x-a2-erro-f06e746e",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "strict": true,
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Sie hat einen neue Computer gekauft.",
+    "answers": [
+     "Sie hat einen neuen Computer gekauft.",
+     "neuen"
+    ],
+    "solution": "Sie hat einen neuen Computer gekauft."
+   },
+   "guide": "adjetivos-declinacion",
+   "tr": "Ella compró un computador nuevo."
+  },
+  {
+   "id": "de-x-a2-avis-f2f46dcd",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was passiert am Samstag?",
+    "prompt": "Liebe Gäste, unser Restaurant ist wegen einer Hochzeit am Samstag nur bis 15 Uhr geöffnet. Ab Sonntag sind wir wieder wie immer für Sie da.",
+    "targetPrompt": true,
+    "options": [
+     "Das Restaurant schließt früher.",
+     "Das Restaurant öffnet später.",
+     "Das Essen ist kostenlos.",
+     "Man muss einen Tisch reservieren."
+    ],
+    "answer": 0
+   },
+   "tr": "Estimados clientes: por una boda, el sábado nuestro restaurante solo abre hasta las 15. Desde el domingo volvemos a atenderlos como siempre."
+  },
+  {
+   "id": "de-x-a2-avis-8549df57",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was soll Jan machen?",
+    "prompt": "Hallo Jan, ich schaffe es heute nicht zum Training. Mein Knie tut immer noch weh. Kannst du bitte Paul Bescheid geben? Danke! Felix",
+    "targetPrompt": true,
+    "options": [
+     "mit Paul sprechen",
+     "Felix zum Arzt bringen",
+     "das Training verschieben",
+     "allein nach Hause gehen"
+    ],
+    "answer": 0
+   },
+   "tr": "Hola, Jan. Hoy no alcanzo a ir al entrenamiento. Todavía me duele la rodilla. ¿Le puedes avisar a Paul, por favor? ¡Gracias! Felix"
+  },
+  {
+   "id": "de-x-a2-avis-7821215c",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was kann man hier machen?",
+    "prompt": "Gefunden: schwarze Mütze, gestern in der Straßenbahn 4. Sie können sie im Büro im Erdgeschoss abholen.",
+    "targetPrompt": true,
+    "options": [
+     "seine Mütze zurückbekommen",
+     "eine Mütze kaufen",
+     "eine Fahrkarte kaufen",
+     "eine Mütze waschen"
+    ],
+    "answer": 0
+   },
+   "tr": "Encontrada: gorra negra, ayer en el tranvía línea 4. La puede recoger en la oficina del primer piso."
+  },
+  {
+   "id": "de-x-a2-avis-437fb2e5",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Warum schreibt Lisa?",
+    "prompt": "Liebe Nachbarn, am Freitag feiere ich meinen Geburtstag. Es kann ein bisschen laut werden. Kommen Sie doch auch! Ihre Lisa Wagner, 2. Stock",
+    "targetPrompt": true,
+    "options": [
+     "Sie möchte die Nachbarn informieren und einladen.",
+     "Sie möchte sich über laute Musik beschweren.",
+     "Sie sucht eine neue Wohnung.",
+     "Sie braucht Hilfe beim Umzug."
+    ],
+    "answer": 0
+   },
+   "tr": "Queridos vecinos: el viernes celebro mi cumpleaños. Puede haber un poco de ruido. ¡Vengan también! Lisa Wagner, segundo piso"
+  },
+  {
+   "id": "de-x-a2-avis-69b6cade",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was ist richtig?",
+    "prompt": "Nehmen Sie eine Tablette morgens und eine abends, immer nach dem Essen. Trinken Sie in dieser Zeit kein Bier und keinen Wein.",
+    "targetPrompt": true,
+    "options": [
+     "Man soll zuerst etwas essen.",
+     "Man nimmt drei Tabletten am Tag.",
+     "Man darf nichts trinken.",
+     "Man nimmt die Tablette nur abends."
+    ],
+    "answer": 0
+   },
+   "tr": "Tome una pastilla en la mañana y una en la noche, siempre después de comer. No tome cerveza ni vino durante este tiempo."
+  },
+  {
+   "id": "de-x-a2-avis-b947c1bf",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was braucht Herr Schmidt?",
+    "prompt": "Guten Tag, Herr Schmidt, Ihr Fahrrad ist fertig. Die Reparatur kostet 45 Euro. Bitte bringen Sie den Zettel mit, wenn Sie es abholen.",
+    "targetPrompt": true,
+    "options": [
+     "den Zettel und Geld",
+     "nur seinen Ausweis",
+     "ein neues Fahrrad",
+     "einen Termin beim Arzt"
+    ],
+    "answer": 0
+   },
+   "tr": "Buenos días, señor Schmidt: su bicicleta está lista. El arreglo cuesta 45 euros. Por favor traiga el papelito cuando venga a recogerla."
+  },
+  {
+   "id": "de-x-a2-avis-4788ef80",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was kann man jetzt noch machen?",
+    "prompt": "Der Workshop „Kochen ohne Fleisch“ ist leider schon voll. Der nächste Workshop findet im März statt. Anmeldung nur online.",
+    "targetPrompt": true,
+    "options": [
+     "im Internet einen Platz für März suchen",
+     "heute noch mitmachen",
+     "im Büro ein Ticket kaufen",
+     "im Februar kommen"
+    ],
+    "answer": 0
+   },
+   "tr": "El taller «Cocinar sin carne» ya está lleno. El próximo es en marzo. Inscripción solo en línea."
+  },
+  {
+   "id": "de-x-a2-avis-3aa53c96",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Wo isst Lukas heute?",
+    "prompt": "Hallo Mama, ich komme heute später. Ich gehe nach der Schule noch mit Tim ins Schwimmbad. Ich esse bei ihm. Bis acht! Lukas",
+    "targetPrompt": true,
+    "options": [
+     "bei Tim",
+     "zu Hause",
+     "in der Schule",
+     "im Schwimmbad"
+    ],
+    "answer": 0
+   },
+   "tr": "Hola, mamá. Hoy llego más tarde. Después del colegio voy con Tim a la piscina. Como en su casa. ¡Hasta las ocho! Lukas"
+  },
+  {
+   "id": "de-x-a2-avis-ce14ce53",
+   "task": "aviso",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Was ist ab Montag neu?",
+    "prompt": "Achtung: Ab Montag fährt der Bus 12 nicht mehr zum Bahnhof. Nehmen Sie bitte die Straßenbahn.",
+    "targetPrompt": true,
+    "options": [
+     "Zum Bahnhof fährt nur noch die Straßenbahn.",
+     "Der Bus 12 fährt jetzt schneller zum Bahnhof.",
+     "Die Straßenbahn ist kaputt.",
+     "Der Bahnhof ist geschlossen."
+    ],
+    "answer": 0
+   },
+   "tr": "Atención: desde el lunes el bus 12 ya no va a la estación. Por favor tome el tranvía."
+  }
+ ],
+ "texts": [
+  {
+   "id": "de-x-a2-lect-9cf37810",
+   "title": "Der Umzug",
+   "text": "Letzten Monat ist Familie Wagner umgezogen. Früher hatten sie eine kleine Wohnung im Zentrum. Sie war praktisch, aber für vier Personen zu eng. Jetzt wohnen sie in einem Haus mit Garten außerhalb der Stadt.\nDer Umzug war sehr anstrengend. Es hat den ganzen Tag geregnet, und ein Karton mit Tellern ist gefallen. Zum Glück haben viele Freunde geholfen. Am Abend haben alle zusammen auf dem Boden gesessen und Pizza gegessen, denn der Tisch war noch nicht da.\nDie Kinder finden das Haus toll, weil jedes Kind jetzt ein eigenes Zimmer hat. Nur Herr Wagner ist nicht ganz zufrieden: Sein Weg ins Büro dauert jetzt fast eine Stunde. Er möchte deshalb zwei Tage pro Woche zu Hause arbeiten.",
+   "tr": "El mes pasado la familia Wagner se trasteó. Antes tenían un apartamento pequeño en el centro. Era práctico, pero muy estrecho para cuatro personas. Ahora viven en una casa con jardín en las afueras. El trasteo fue muy agotador. Llovió todo el día y se cayó una caja con platos. Por suerte ayudaron muchos amigos. Por la noche todos se sentaron en el piso y comieron pizza, porque la mesa todavía no había llegado. A los niños les parece genial la casa, porque ahora cada uno tiene su propio cuarto. Solo el señor Wagner no está del todo contento: su camino a la oficina dura ahora casi una hora. Por eso quiere trabajar dos días a la semana en la casa.",
+   "words": 117,
+   "questions": [
+    {
+     "question": "Warum ist die Familie umgezogen?",
+     "options": [
+      "Die alte Wohnung war zu klein.",
+      "Die alte Wohnung war zu teuer.",
+      "Das Zentrum war zu laut.",
+      "Herr Wagner hat eine neue Stelle."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was ist beim Umzug passiert?",
+     "options": [
+      "Ein Karton ist gefallen.",
+      "Ein Freund hat sich verletzt.",
+      "Der Tisch ist kaputtgegangen.",
+      "Ein Kind war krank."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum haben sie auf dem Boden gegessen?",
+     "options": [
+      "Der Tisch war noch nicht im Haus.",
+      "Es waren zu viele Leute da.",
+      "Die Küche war schmutzig.",
+      "Die Kinder wollten es so."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was gefällt den Kindern besonders?",
+     "options": [
+      "das eigene Zimmer",
+      "der große Garten",
+      "die neue Schule",
+      "die Pizza"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was ist für Herrn Wagner ein Problem?",
+     "options": [
+      "Er braucht lange zur Arbeit.",
+      "Er hat kein Büro mehr.",
+      "Er muss jeden Tag zu Hause arbeiten.",
+      "Er findet das Haus zu groß."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-a2-lect-ead2a0ab",
+   "title": "Ohne Handy",
+   "text": "Julia ist achtzehn und benutzt ihr Handy sehr viel: morgens im Bus, in der Pause und abends im Bett. Vor zwei Wochen hat ihre Lehrerin einen Vorschlag gemacht: Die ganze Klasse soll eine Woche ohne Handy leben. Julia hatte zuerst keine Lust, aber sie hat mitgemacht.\nDie ersten Tage waren schrecklich. Julia war nervös und hat einmal den Bus verpasst, weil sie keine Uhr hatte. Sie wusste auch nicht, was ihre Freunde machen. Aber dann hat sie wieder angefangen, Bücher zu lesen, und sie hat besser geschlafen.\nAm Ende der Woche hat Julia ihr Handy wieder angemacht. Es waren mehr als zweihundert Nachrichten da, aber nur drei waren wirklich wichtig. Heute legt sie das Handy um neun Uhr abends in die Küche. „Ich brauche es“, sagt sie, „aber nicht immer.“",
+   "tr": "Julia tiene dieciocho años y usa muchísimo el celular: en la mañana en el bus, en el descanso y por la noche en la cama. Hace dos semanas su profesora hizo una propuesta: toda la clase debe vivir una semana sin celular. Al principio Julia no tenía ganas, pero participó. Los primeros días fueron terribles. Julia estaba nerviosa y una vez perdió el bus porque no tenía reloj. Tampoco sabía qué hacían sus amigos. Pero luego volvió a leer libros y durmió mejor. Al final de la semana Julia volvió a prender el celular. Había más de doscientos mensajes, pero solo tres eran realmente importantes. Hoy deja el celular en la cocina a las nueve de la noche. «Lo necesito», dice, «pero no siempre».",
+   "words": 130,
+   "questions": [
+    {
+     "question": "Wer hatte die Idee?",
+     "options": [
+      "die Lehrerin",
+      "Julia",
+      "ihre Eltern",
+      "ihre Freunde"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum hat Julia den Bus verpasst?",
+     "options": [
+      "Sie wusste nicht, wie spät es war.",
+      "Sie hat zu lange geschlafen.",
+      "Sie hat ein Buch gelesen.",
+      "Der Bus war zu früh."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was war in dieser Woche gut?",
+     "options": [
+      "Sie hat besser geschlafen.",
+      "Sie hat neue Freunde gefunden.",
+      "Sie hatte gute Noten.",
+      "Sie hat mehr Sport gemacht."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was war mit den Nachrichten?",
+     "options": [
+      "Fast alle waren nicht wichtig.",
+      "Alle waren wichtig.",
+      "Es gab nur drei.",
+      "Sie hat keine bekommen."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was macht Julia heute?",
+     "options": [
+      "Abends liegt das Handy nicht in ihrem Zimmer.",
+      "Sie benutzt kein Handy mehr.",
+      "Sie liest Nachrichten nur im Bus.",
+      "Sie hat ein neues Handy gekauft."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-a2-lect-3865690a",
+   "title": "Ein Kochkurs in Leipzig",
+   "text": "Mein Kollege Peter konnte lange nicht kochen. Er hat jeden Tag in der Cafeteria gegessen oder sich abends eine Pizza geholt. Dann hat ihm seine Freundin zum Geburtstag einen Kochkurs geschenkt. Peter hat gelacht, aber er ist hingegangen.\nZehn Leute haben mitgemacht, und der Kurs hat acht Wochen gedauert. Jede Woche haben sie ein anderes Gericht gekocht. Am Anfang hat Peter viele Fehler gemacht: Einmal hat er Zucker statt Salz genommen, und niemand konnte die Suppe essen. Der Lehrer war aber immer freundlich und lustig.\nHeute kocht Peter jedes Wochenende für seine Freunde. Am liebsten macht er Fisch mit Kartoffeln. Er kauft auf dem Markt ein, weil das Gemüse dort frischer ist. Er spart sogar Geld. Seine Freundin sagt: „Das war mein bestes Geschenk.“",
+   "tr": "Mi colega Peter durante mucho tiempo no supo cocinar. Todos los días comía en la cafetería o por la noche compraba una pizza. Entonces su novia le regaló de cumpleaños un curso de cocina. Peter se rio, pero fue. Participaron diez personas y el curso duró ocho semanas. Cada semana cocinaban un plato distinto. Al principio Peter cometió muchos errores: una vez echó azúcar en vez de sal y nadie se pudo tomar la sopa. Pero el profesor siempre fue amable y divertido. Hoy Peter cocina todos los fines de semana para sus amigos. Lo que más le gusta hacer es pescado con papas. Compra en el mercado porque allá las verduras son más frescas. Hasta ahorra plata. Su novia dice: «Ese fue mi mejor regalo».",
+   "words": 124,
+   "questions": [
+    {
+     "question": "Warum hat Peter den Kurs gemacht?",
+     "options": [
+      "Er hat ihn als Geschenk bekommen.",
+      "Er wollte Koch werden.",
+      "Sein Chef wollte das.",
+      "Er wollte Leute kennenlernen."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was war mit der Suppe?",
+     "options": [
+      "Sie war süß.",
+      "Sie war zu scharf.",
+      "Sie war kalt.",
+      "Sie war zu heiß."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wie war der Lehrer?",
+     "options": [
+      "Er war nett und lustig.",
+      "Er war streng.",
+      "Er war sehr jung.",
+      "Er hat wenig erklärt."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum kauft Peter auf dem Markt ein?",
+     "options": [
+      "wegen der Qualität",
+      "wegen der Preise",
+      "weil er dort arbeitet",
+      "weil der Supermarkt weit weg ist"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was ist jetzt auch neu?",
+     "options": [
+      "Peter gibt weniger Geld aus.",
+      "Peter isst jeden Tag in der Cafeteria.",
+      "Peter arbeitet am Wochenende.",
+      "Peter hat eine neue Freundin."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "de-x-a2-lect-484b71db",
+   "title": "Mit dem Rad ans Meer",
+   "text": "Im letzten Sommer sind Clara und ihr Vater mit dem Fahrrad von Berlin ans Meer gefahren. Der Weg war sehr lang. Sie hatten nur ein Zelt, zwei Rucksäcke und wenig Kleidung dabei.\nJeden Tag sind sie fünf oder sechs Stunden gefahren. Am dritten Tag hatte Clara einen Unfall: Sie ist auf der nassen Straße gefallen und hat sich am Knie verletzt. Eine Frau aus dem Dorf hat ihnen geholfen, und sie durften bei ihr übernachten.\nNach sechs Tagen haben sie endlich das Meer gesehen. Sie waren müde, aber sehr glücklich. Zurück sind sie mit dem Zug gefahren, denn der Vater musste am Montag wieder arbeiten. Nächstes Jahr möchten sie durch Österreich fahren, aber diesmal ohne Zelt: Der Vater möchte lieber in Hotels schlafen.",
+   "tr": "El verano pasado Clara y su papá viajaron en bicicleta desde Berlín hasta el mar. El camino era muy largo. Solo llevaban una carpa, dos morrales y poca ropa. Cada día montaban cinco o seis horas. Al tercer día Clara tuvo un accidente: se cayó en la carretera mojada y se lastimó la rodilla. Una señora del pueblo los ayudó y pudieron pasar la noche en su casa. Después de seis días por fin vieron el mar. Estaban cansados, pero muy felices. De regreso viajaron en tren, porque el papá de Clara tenía que trabajar el lunes. El próximo año quieren recorrer Austria, pero esta vez sin carpa: el papá de Clara prefiere dormir en hoteles.",
+   "words": 123,
+   "questions": [
+    {
+     "question": "Was hatten Clara und ihr Vater dabei?",
+     "options": [
+      "nicht viel Gepäck",
+      "drei Koffer",
+      "viel Essen",
+      "einen Reiseführer"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum ist Clara gefallen?",
+     "options": [
+      "Die Straße war nass.",
+      "Sie ist zu schnell gefahren.",
+      "Ihr Fahrrad war kaputt.",
+      "Es war dunkel."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wer hat ihnen geholfen?",
+     "options": [
+      "eine Frau aus dem Dorf",
+      "ein Arzt",
+      "die Polizei",
+      "andere Touristen"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Warum sind sie mit dem Zug zurückgefahren?",
+     "options": [
+      "Der Vater hatte keine Zeit mehr.",
+      "Clara konnte nicht mehr fahren.",
+      "Das Wetter war schlecht.",
+      "Die Fahrräder waren kaputt."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Was soll nächstes Jahr neu sein?",
+     "options": [
+      "die Unterkunft",
+      "das Verkehrsmittel",
+      "die Personen",
+      "der Monat"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

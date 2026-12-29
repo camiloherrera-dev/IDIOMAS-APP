@@ -8,13 +8,14 @@ Construye el curso de alemán a partir de las fuentes de esta carpeta:
   gramatica/{nivel}.txt     puntos gramaticales con explicación y frases
   escucha/{nivel}.txt       diálogos de escucha
   lecturas/{nivel}.txt      lecturas con preguntas
+  pruebas/{nivel}.txt       banco de las pruebas de nivel, la ubicación y los simulacros (ver pruebas.py)
   pronunciacion.txt         unidad 0 de A1: pares de palabras, dictados y fuerza de la sílaba
   base.txt                  palabras gramaticales y sus formas (no son tarjetas, pero se pueden usar)
   nombres.txt               nombres propios
   legacy-terms.json         ids antiguos de términos → id actual
   legacy-lecciones.json     ids antiguos de lecciones → id actual
 
-Escribe src/languages/de/content/{vocab,units,grammar}/, legacy.json y legacy-lessons.json.
+Escribe src/languages/de/content/{vocab,units,grammar,exams}/, legacy.json y legacy-lessons.json.
 
 Uso: python3 content-src/de/build.py [--report] [--strict] [--cobertura]
   --report     muestra los avisos (palabras fuera de nivel, lecciones con pocas frases)
@@ -380,6 +381,14 @@ for lv in LEVELS:
         stats[f'lecturas {lv}'] += 1
 
 
+# ---------------------------------------------------------------- banco de las pruebas de nivel (pruebas.py)
+import pruebas
+exam_banks = pruebas.parse(lambda name: src('pruebas', name), LEVELS, lx, warnings, errors, compounds,
+                           lambda gid: gid in guides_out or os.path.exists(os.path.join(OUT, 'grammar', f'{gid}.md')))
+for lv, bank in exam_banks.items():
+    stats[f'prueba {lv}'] = len(bank['items']) + sum(len(t['questions']) for t in bank['texts'])
+
+
 # ---------------------------------------------------------------- escribir
 def clean(t):
     d = {k: v for k, v in t.items() if not k.startswith('_')}
@@ -404,7 +413,8 @@ if errors:
     for e in errors: print('✗', e)
     sys.exit(1)
 
-for old in glob.glob(os.path.join(OUT, 'vocab', '*.json')) + glob.glob(os.path.join(OUT, 'units', '*.json')): os.remove(old)
+for old in glob.glob(os.path.join(OUT, 'vocab', '*.json')) + glob.glob(os.path.join(OUT, 'units', '*.json')) + glob.glob(os.path.join(OUT, 'exams', '*.json')): os.remove(old)
+for lv, bank in exam_banks.items(): dump(os.path.join(OUT, 'exams', f'{lv.lower()}.json'), bank)
 for lv in LEVELS:
     own = [clean(t) for t in terms if t['level'] == lv]
     if own: dump(os.path.join(OUT, 'vocab', f'{lv.lower()}.json'), own)
