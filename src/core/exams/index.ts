@@ -1,12 +1,13 @@
 /**
  * Pruebas de nivel exigentes con banco de ítems (PLAN_CURSO_INGLES.md, sección 6). Las usa el idioma que
- * trae `content.exams` (por ahora el inglés); los demás siguen con `buildLevelTest`.
+ * trae `content.exams` (inglés y portugués); los demás siguen con `buildLevelTest`.
  *
  * - Prueba de nivel (salto y ascenso son la misma): cinco partes con tiempo, 80 % en total y 65 % en cada parte.
  *   Cada intento toma otro tramo del banco (el banco tiene al menos 4 veces lo que usa una prueba).
- * - Simulacro: tareas con la forma del examen de Cambridge del nivel (A2 Key, B1 Preliminary, B2 First).
+ * - Simulacro: tareas con la forma del examen de Cambridge del nivel (A2 Key, B1 Preliminary, B2 First); en otros
+ *   idiomas, las mismas tareas sin nombrar ese examen.
  * - Ubicación: cuatro bloques de 14 ítems; empieza en B1, sube con 75 % y baja con menos de 50 %. El nivel se estima
- *   con todos los bloques juntos y C1 pide haberlo pisado.
+ *   con todos los bloques juntos y el nivel más alto pide haberlo pisado.
  */
 import { z } from 'zod';
 import {
@@ -21,6 +22,7 @@ import {
 } from '../lessons';
 import { seeded, shuffleArray } from '../lessons/random';
 import { plainSentence } from '../lessons/sentences';
+import { isCognate } from '../cognates';
 import { exerciseBaseSchema } from '../schema';
 import type { ExerciseData, LanguageContent, LanguagePack, Term } from '../types';
 
@@ -418,8 +420,12 @@ const withPlays = (d: ExerciseData, plays: number): ExerciseData => ({ ...d, max
 
 // palabras con tarjeta que vale la pena preguntar: no las expresiones largas ni las que llevan comodín
 // («let someone know», «lose one's temper»: la respuesta exigida sería literalmente «someone»)
+// ni los cognados obvios, que se aciertan sin saber el idioma
 const askable = (t: Term) =>
-  t.term.split(/\s+/).length <= 3 && t.term.length >= 3 && !/\b(someone|something|somebody|one's|oneself)\b/i.test(t.term);
+  !isCognate(t) &&
+  t.term.split(/\s+/).length <= 3 &&
+  t.term.length >= 3 &&
+  !/\b(someone|something|somebody|one's|oneself)\b/i.test(t.term);
 
 // ---------------------------------------------------------------- prueba de nivel
 
@@ -461,7 +467,7 @@ export function buildExam(
   const dictations = (n: number) => takeFrom(course.dictations, 'dictado', n).map((t) => ({ data: dictation(t, 2) }));
   const dialogues = (n: number) => takeFrom(course.dialogues, 'dialogo', n).map((d) => ({ data: withPlays(d, plays) }));
 
-  if (mode === 'sim') return buildSim(level, bank, course, { take, takeTexts, dictations, dialogues, sentenceEx }, rand);
+  if (mode === 'sim') return buildSim(lang.id, level, bank, course, { take, takeTexts, dictations, dialogues, sentenceEx }, rand);
 
   // 1) vocabulario: 5 del banco (trampas del hispanohablante), 5 escritos y 5 de reconocimiento difícil
   const vocab = [
@@ -555,8 +561,14 @@ interface Takers {
   sentenceEx: (kind: 'order', n: number) => ExerciseData[];
 }
 
+/** «Como la parte 1 del B2 First: la palabra…» → «La palabra…»: en otros idiomas no hay examen de Cambridge que nombrar */
+const withoutCambridge = (body: string) => {
+  const text = body.replace(/^Como (?:las? partes?|el Listening)[^:]*:\s*/, '');
+  return text.charAt(0).toUpperCase() + text.slice(1);
+};
+
 /** simulacro con las tareas del examen de Cambridge del nivel (sin copiar sus pruebas) */
-function buildSim(level: string, bank: ExamBank, _course: Course, t: Takers, rand: Rand): ExamPlan {
+function buildSim(langId: string, level: string, bank: ExamBank, _course: Course, t: Takers, rand: Rand): ExamPlan {
   const of = (...tasks: string[]) => bank.items.filter((i) => tasks.includes(i.task));
   const texts = (n: number) => t.takeTexts(n).flatMap((x) => textExercises(x));
   const part = (
@@ -566,7 +578,12 @@ function buildSim(level: string, bank: ExamBank, _course: Course, t: Takers, ran
     perItem: number,
     exercises: { data: ExerciseData; guide?: string; tr?: string }[],
   ) => ({
-    part: { id, title, body, seconds: Math.max(120, Math.round((exercises.length * perItem) / 30) * 30) },
+    part: {
+      id,
+      title: langId === 'en' ? title : title.replace('Uso del inglés', 'Uso del idioma'),
+      body: langId === 'en' ? body : withoutCambridge(body),
+      seconds: Math.max(120, Math.round((exercises.length * perItem) / 30) * 30),
+    },
     exercises,
   });
   let sections;

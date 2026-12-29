@@ -56,7 +56,7 @@ export function LevelTestPage() {
 
   const name = lang?.levels.find((l) => l.id === level)?.name ?? level;
   const short = name.split(' · ')[0];
-  // idioma con banco de ítems (inglés): prueba exigente por partes (PLAN_CURSO_INGLES.md, 6.3 y 6.5)
+  // idioma con banco de ítems (inglés, portugués): prueba exigente por partes (PLAN_CURSO_INGLES.md, 6.3 y 6.5)
   if (lang && content && banked) {
     return (
       <ExamFlow
