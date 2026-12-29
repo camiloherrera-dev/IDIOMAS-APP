@@ -18,13 +18,15 @@ interface Props {
   subtitleClassName?: string;
   /** si true, el texto se muestra ya (ejercicio comprobado) */
   reveal?: boolean;
+  /** false: el texto no aparece a la tercera escucha (cuando sería la respuesta) */
+  subtitle?: boolean;
 }
 
 /**
  * Botones de audio de los ejercicios de escucha. Suena solo al aparecer; cada vez que se
  * vuelve a oír va un poco más lento, y a la tercera escucha aparece el texto como subtítulo.
  */
-export function ListenControls({ text, locale, rate, subtitleClassName, reveal }: Props) {
+export function ListenControls({ text, locale, rate, subtitleClassName, reveal, subtitle: hints = true }: Props) {
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
   const count = useRef(0);
@@ -49,7 +51,7 @@ export function ListenControls({ text, locale, rate, subtitleClassName, reveal }
     play();
   }, [play]);
 
-  const subtitle = reveal || plays >= SUBTITLE_AFTER;
+  const subtitle = reveal || (hints && plays >= SUBTITLE_AFTER);
   return (
     <div className="flex flex-col items-center gap-3 py-2">
       <div className="flex items-center justify-center gap-4">
@@ -84,7 +86,7 @@ export function ListenControls({ text, locale, rate, subtitleClassName, reveal }
           {text}
         </p>
       ) : (
-        plays >= 2 && <p className="text-center text-sm text-ink-3">Si lo escuchas una vez más, aparece el texto.</p>
+        hints && plays >= 2 && <p className="text-center text-sm text-ink-3">Si lo escuchas una vez más, aparece el texto.</p>
       )}
     </div>
   );

@@ -62,6 +62,10 @@ function exerciseTexts(d: Data): string[] {
     case 'match-pairs':
       for (const p of (d.pairs as [string, string][]) ?? []) out.push(p[0]);
       break;
+    case 'sound-pair':
+      for (const w of d.words as { text: string }[]) out.push(w.text);
+      break;
+    case 'gap-write':
     case 'listen-choose':
     case 'word-order':
       out.push(str(d.audioText));

@@ -1,0 +1,1804 @@
+{
+ "id": "pt-a1-u00",
+ "title": "Pronunciación: sonidos y letras",
+ "boss": false,
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "pt-a1-u00-p1",
+   "unit": "pt-a1-u00",
+   "title": "Vocales nasales",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-nasais",
+   "skill": "pron-nasais",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pão",
+       "tr": "pan"
+      },
+      {
+       "text": "pau",
+       "tr": "palo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "mão",
+       "tr": "mano"
+      },
+      {
+       "text": "mau",
+       "tr": "malo"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Por dónde sale el aire en la «ã»?",
+     "prompt": "irmã",
+     "options": [
+      "Por la boca y la nariz",
+      "Solo por la boca",
+      "Solo por la nariz"
+     ],
+     "answer": 0,
+     "reveal": "irmã"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "irmã",
+       "tr": "hermana"
+      },
+      {
+       "text": "irmão",
+       "tr": "hermano"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "lã",
+       "tr": "lana"
+      },
+      {
+       "text": "lá",
+       "tr": "allá"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "vim",
+       "tr": "vine"
+      },
+      {
+       "text": "vi",
+       "tr": "vi"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué hacen los labios al final?",
+     "prompt": "bom",
+     "options": [
+      "No llegan a cerrarse",
+      "Se cierran del todo",
+      "Se abren en sonrisa"
+     ],
+     "answer": 0,
+     "reveal": "bom"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "pão",
+     "answers": [
+      "pão"
+     ],
+     "strict": true,
+     "solution": "pão = pan"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "mundo",
+       "tr": "mundo"
+      },
+      {
+       "text": "mudo",
+       "tr": "mudo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "lindo",
+       "tr": "lindo"
+      },
+      {
+       "text": "lido",
+       "tr": "leído"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "manta",
+       "tr": "cobija"
+      },
+      {
+       "text": "mata",
+       "tr": "bosque"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué letra vuelve nasal la «i»?",
+     "prompt": "lindo",
+     "options": [
+      "La n",
+      "La l",
+      "La d"
+     ],
+     "answer": 0,
+     "reveal": "lindo"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "tampa",
+       "tr": "tapa"
+      },
+      {
+       "text": "tapa",
+       "tr": "cachetada"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "ponte",
+       "tr": "puente"
+      },
+      {
+       "text": "pote",
+       "tr": "frasco"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sim",
+       "tr": "sí (afirmación)"
+      },
+      {
+       "text": "si",
+       "tr": "sí (a sí mismo)"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "não",
+     "answers": [
+      "não"
+     ],
+     "strict": true,
+     "solution": "não = no"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "mãe",
+     "answers": [
+      "mãe"
+     ],
+     "strict": true,
+     "solution": "mãe = mamá"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "amanhã",
+     "answers": [
+      "amanhã"
+     ],
+     "strict": true,
+     "solution": "amanhã = mañana"
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p2",
+   "unit": "pt-a1-u00",
+   "title": "Abiertas y cerradas: é, ê, ó, ô",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-abertas",
+   "skill": "pron-abertas",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "avó",
+       "tr": "abuela"
+      },
+      {
+       "text": "avô",
+       "tr": "abuelo"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se dice la «ó»?",
+     "prompt": "avó",
+     "options": [
+      "Con la boca más abierta",
+      "Con los labios más cerrados",
+      "Con el aire por la nariz"
+     ],
+     "answer": 0,
+     "reveal": "avó"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "vovó",
+       "tr": "abuelita"
+      },
+      {
+       "text": "vovô",
+       "tr": "abuelito"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pode",
+       "tr": "puede"
+      },
+      {
+       "text": "pôde",
+       "tr": "pudo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "posso",
+       "tr": "puedo"
+      },
+      {
+       "text": "poço",
+       "tr": "pozo"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué indica el sombrerito de la «ê»?",
+     "prompt": "você",
+     "options": [
+      "Vocal cerrada y fuerte",
+      "Vocal abierta y fuerte",
+      "Vocal nasal y suave"
+     ],
+     "answer": 0,
+     "reveal": "você"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "céu",
+       "tr": "cielo"
+      },
+      {
+       "text": "seu",
+       "tr": "su"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "mel",
+       "tr": "miel"
+      },
+      {
+       "text": "meu",
+       "tr": "mi"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "você",
+     "answers": [
+      "você"
+     ],
+     "strict": true,
+     "solution": "você = tú"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pé",
+       "tr": "pie"
+      },
+      {
+       "text": "pê",
+       "tr": "la letra p"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pós",
+       "tr": "polvos"
+      },
+      {
+       "text": "pôs",
+       "tr": "puso"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cuál completa la frase?",
+     "prompt": "Ontem ele não ___ vir.",
+     "options": [
+      "pôde",
+      "pode",
+      "póde"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "café",
+     "answers": [
+      "café"
+     ],
+     "strict": true,
+     "solution": "café = café"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "até",
+     "answers": [
+      "até"
+     ],
+     "strict": true,
+     "solution": "até = hasta"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿De quién hablan?",
+     "prompt": "Meu avô",
+     "options": [
+      "Del abuelo",
+      "De la abuela",
+      "De los dos"
+     ],
+     "answer": 0,
+     "reveal": "Meu avô"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "português",
+     "answers": [
+      "português"
+     ],
+     "strict": true,
+     "solution": "português = portugués"
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p3",
+   "unit": "pt-a1-u00",
+   "title": "Lo que se escribe o, e, l y suena distinto",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-finais",
+   "skill": "pron-finais",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la última letra?",
+     "prompt": "obrigado",
+     "options": [
+      "Como una «u»",
+      "Como una «o»",
+      "No suena"
+     ],
+     "answer": 0,
+     "reveal": "obrigado"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la última letra?",
+     "prompt": "leite",
+     "options": [
+      "Como una «i»",
+      "Como una «e»",
+      "No suena"
+     ],
+     "answer": 0,
+     "reveal": "leite"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "leite",
+       "tr": "leche"
+      },
+      {
+       "text": "leito",
+       "tr": "lecho"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la última letra?",
+     "prompt": "Brasil",
+     "options": [
+      "Como una «u»",
+      "Como una «l»",
+      "No suena"
+     ],
+     "answer": 0,
+     "reveal": "Brasil"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "livro",
+     "answers": [
+      "livro"
+     ],
+     "strict": true,
+     "solution": "livro = libro"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sete",
+       "tr": "siete"
+      },
+      {
+       "text": "seta",
+       "tr": "flecha"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suenan igual?",
+     "prompt": "mal / mau",
+     "options": [
+      "Sí",
+      "No"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suenan igual?",
+     "prompt": "avó / avô",
+     "options": [
+      "No",
+      "Sí"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "ponte",
+       "tr": "puente"
+      },
+      {
+       "text": "ponto",
+       "tr": "punto"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suenan igual?",
+     "prompt": "alto / auto",
+     "options": [
+      "Sí",
+      "No"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "livro",
+       "tr": "libro"
+      },
+      {
+       "text": "livre",
+       "tr": "libre"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "papel",
+     "answers": [
+      "papel"
+     ],
+     "strict": true,
+     "solution": "papel = papel"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿En cuál la «l» suena como en español?",
+     "prompt": "Mira qué viene después de la l",
+     "options": [
+      "livro",
+      "alto",
+      "papel"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "onde",
+       "tr": "dónde"
+      },
+      {
+       "text": "onda",
+       "tr": "ola"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "parte",
+       "tr": "parte"
+      },
+      {
+       "text": "parto",
+       "tr": "parto"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se lee?",
+     "prompt": "hotel",
+     "options": [
+      "«otéu»",
+      "«otél»",
+      "«jotél»"
+     ],
+     "answer": 0,
+     "reveal": "hotel"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "futebol",
+     "answers": [
+      "futebol"
+     ],
+     "strict": true,
+     "solution": "futebol = fútbol"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "azul",
+     "answers": [
+      "azul"
+     ],
+     "strict": true,
+     "solution": "azul = azul"
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p4",
+   "unit": "pt-a1-u00",
+   "title": "ti, di, te, de",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-ti-di",
+   "skill": "pron-ti-di",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «t»?",
+     "prompt": "tia",
+     "options": [
+      "Como la ch de «chico»",
+      "Como la t de «tapa»",
+      "Como la s de «sopa»"
+     ],
+     "answer": 0,
+     "reveal": "tia"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "tia",
+       "tr": "tía"
+      },
+      {
+       "text": "dia",
+       "tr": "día"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «d»?",
+     "prompt": "dia",
+     "options": [
+      "Como la j de «jeans»",
+      "Como la d de «dedo»",
+      "Como la ch de «chico»"
+     ],
+     "answer": 0,
+     "reveal": "dia"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pote",
+       "tr": "frasco"
+      },
+      {
+       "text": "pode",
+       "tr": "puede"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "mete",
+       "tr": "mete"
+      },
+      {
+       "text": "mede",
+       "tr": "mide"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿En cuál suena «ch»?",
+     "prompt": "La t antes del sonido «i»",
+     "options": [
+      "noite",
+      "tudo",
+      "tempo"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "tente",
+       "tr": "intente"
+      },
+      {
+       "text": "dente",
+       "tr": "diente"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "noite",
+     "answers": [
+      "noite"
+     ],
+     "strict": true,
+     "solution": "noite = noche"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "gente",
+       "tr": "gente"
+      },
+      {
+       "text": "dente",
+       "tr": "diente"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿En cuál suena la j de «jeans»?",
+     "prompt": "La d antes del sonido «i»",
+     "options": [
+      "cidade",
+      "dois",
+      "dado"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "noite",
+       "tr": "noche"
+      },
+      {
+       "text": "noiva",
+       "tr": "novia"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "verde",
+       "tr": "verde"
+      },
+      {
+       "text": "verdade",
+       "tr": "verdad"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cambia la «t» en esta palabra?",
+     "prompt": "tudo",
+     "options": [
+      "No: después va una «u»",
+      "Sí: suena como «ch»",
+      "Sí: suena como «d»"
+     ],
+     "answer": 0,
+     "reveal": "tudo"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "cidade",
+     "answers": [
+      "cidade"
+     ],
+     "strict": true,
+     "solution": "cidade = ciudad"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "tarde",
+     "answers": [
+      "tarde"
+     ],
+     "strict": true,
+     "solution": "tarde = tarde"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Se dice así en todo Brasil?",
+     "prompt": "boa noite",
+     "options": [
+      "No: en partes del nordeste y del sur no cambia",
+      "Sí: es igual en todas las regiones del país"
+     ],
+     "answer": 0,
+     "reveal": "boa noite"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "dia",
+     "answers": [
+      "dia"
+     ],
+     "strict": true,
+     "solution": "dia = día"
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p5",
+   "unit": "pt-a1-u00",
+   "title": "s, z, ch, j, v",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-s-z",
+   "skill": "pron-s-z",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "caçar",
+       "tr": "cazar"
+      },
+      {
+       "text": "casar",
+       "tr": "casarse"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «s»?",
+     "prompt": "casa",
+     "options": [
+      "Con zumbido de abeja",
+      "Como la s del español",
+      "Como «sh»"
+     ],
+     "answer": 0,
+     "reveal": "casa"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "caça",
+       "tr": "caza"
+      },
+      {
+       "text": "casa",
+       "tr": "casa"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "assa",
+       "tr": "asa (al horno)"
+      },
+      {
+       "text": "asa",
+       "tr": "ala"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "doce",
+       "tr": "dulce"
+      },
+      {
+       "text": "doze",
+       "tr": "doce"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿En cuál la «s» no zumba?",
+     "prompt": "Mira si hay una s o dos",
+     "options": [
+      "passo",
+      "mesa",
+      "coisa"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "roça",
+       "tr": "campo, finca"
+      },
+      {
+       "text": "rosa",
+       "tr": "rosa"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "mesa",
+     "answers": [
+      "mesa"
+     ],
+     "strict": true,
+     "solution": "mesa = mesa"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "chá",
+       "tr": "té"
+      },
+      {
+       "text": "já",
+       "tr": "ya"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "queixo",
+       "tr": "mentón"
+      },
+      {
+       "text": "queijo",
+       "tr": "queso"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «j»?",
+     "prompt": "hoje",
+     "options": [
+      "Como «sh», pero con voz",
+      "Como la j de «jamón»",
+      "No suena"
+     ],
+     "answer": 0,
+     "reveal": "hoje"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "acha",
+       "tr": "cree, opina"
+      },
+      {
+       "text": "haja",
+       "tr": "haya"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "vela",
+       "tr": "vela"
+      },
+      {
+       "text": "bela",
+       "tr": "bella"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "voto",
+       "tr": "voto"
+      },
+      {
+       "text": "boto",
+       "tr": "delfín rosado"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué hace la boca en la «v»?",
+     "prompt": "vinho",
+     "options": [
+      "Los dientes tocan el labio",
+      "Los dos labios se juntan",
+      "La lengua toca los dientes"
+     ],
+     "answer": 0,
+     "reveal": "vinho"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "faca",
+       "tr": "cuchillo"
+      },
+      {
+       "text": "vaca",
+       "tr": "vaca"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "chuva",
+     "answers": [
+      "chuva"
+     ],
+     "strict": true,
+     "solution": "chuva = lluvia"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "hoje",
+     "answers": [
+      "hoje"
+     ],
+     "strict": true,
+     "solution": "hoje = hoy"
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p6",
+   "unit": "pt-a1-u00",
+   "title": "r y rr, lh, nh",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-r-lh",
+   "skill": "pron-r-lh",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "caro",
+       "tr": "caro"
+      },
+      {
+       "text": "carro",
+       "tr": "carro"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la primera letra?",
+     "prompt": "rua",
+     "options": [
+      "Como una j suave",
+      "Como la rr de «perro»",
+      "Como la r de «pero»"
+     ],
+     "answer": 0,
+     "reveal": "rua"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "muro",
+       "tr": "muro"
+      },
+      {
+       "text": "murro",
+       "tr": "puñetazo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "era",
+       "tr": "era"
+      },
+      {
+       "text": "erra",
+       "tr": "se equivoca"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "coro",
+       "tr": "coro"
+      },
+      {
+       "text": "corro",
+       "tr": "corro (de correr)"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿En cuál la «r» es la suave del español?",
+     "prompt": "Mira dónde está la r",
+     "options": [
+      "caro",
+      "rato",
+      "carro"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "fila",
+       "tr": "fila"
+      },
+      {
+       "text": "filha",
+       "tr": "hija"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "vela",
+       "tr": "vela"
+      },
+      {
+       "text": "velha",
+       "tr": "vieja"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena «lh»?",
+     "prompt": "trabalho",
+     "options": [
+      "Como «li» muy rápido",
+      "Como una «l» larga",
+      "Como la j de «ajo»"
+     ],
+     "answer": 0,
+     "reveal": "trabalho"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "mala",
+       "tr": "maleta"
+      },
+      {
+       "text": "malha",
+       "tr": "malla"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "galo",
+       "tr": "gallo"
+      },
+      {
+       "text": "galho",
+       "tr": "rama"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "filho",
+     "answers": [
+      "filho"
+     ],
+     "strict": true,
+     "solution": "filho = hijo"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "bola",
+       "tr": "pelota"
+      },
+      {
+       "text": "bolha",
+       "tr": "burbuja"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sono",
+       "tr": "sueño (ganas de dormir)"
+      },
+      {
+       "text": "sonho",
+       "tr": "sueño (lo que sueñas)"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena «nh»?",
+     "prompt": "vinho",
+     "options": [
+      "Casi como la «ñ»",
+      "Como la «n» de «vino»",
+      "Como «n» y luego «j»"
+     ],
+     "answer": 0,
+     "reveal": "vinho"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "una",
+       "tr": "una (de unir)"
+      },
+      {
+       "text": "unha",
+       "tr": "uña"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "vinho",
+     "answers": [
+      "vinho"
+     ],
+     "strict": true,
+     "solution": "vinho = vino"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "cachorro",
+     "answers": [
+      "cachorro"
+     ],
+     "strict": true,
+     "solution": "cachorro = perro"
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p7",
+   "unit": "pt-a1-u00",
+   "title": "Dónde va la fuerza",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-tonica",
+   "skill": "pron-tonica",
+   "exercises": [
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "polícia",
+     "tr": "policía",
+     "targetOptions": true,
+     "options": [
+      "po·LÍ·cia",
+      "po·li·CIA"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "país",
+       "tr": "país"
+      },
+      {
+       "text": "pais",
+       "tr": "papás"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "academia",
+     "tr": "academia",
+     "targetOptions": true,
+     "options": [
+      "a·ca·de·MI·a",
+      "a·ca·DE·mi·a"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "telefone",
+     "tr": "teléfono",
+     "targetOptions": true,
+     "options": [
+      "te·le·FO·ne",
+      "te·LE·fo·ne"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "está",
+       "tr": "está"
+      },
+      {
+       "text": "esta",
+       "tr": "esta"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "nível",
+     "tr": "nivel",
+     "targetOptions": true,
+     "options": [
+      "NÍ·vel",
+      "ni·VEL"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "limite",
+     "tr": "límite",
+     "targetOptions": true,
+     "options": [
+      "li·MI·te",
+      "LI·mi·te"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "coco",
+       "tr": "coco"
+      },
+      {
+       "text": "cocô",
+       "tr": "popó"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "maio",
+       "tr": "mayo"
+      },
+      {
+       "text": "maiô",
+       "tr": "vestido de baño"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "cérebro",
+     "tr": "cerebro",
+     "targetOptions": true,
+     "options": [
+      "CÉ·re·bro",
+      "ce·RE·bro"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "alguém",
+     "tr": "alguien",
+     "targetOptions": true,
+     "options": [
+      "al·GUÉM",
+      "AL·guém"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "secretária",
+       "tr": "secretaria (persona)"
+      },
+      {
+       "text": "secretaria",
+       "tr": "secretaría (oficina)"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "herói",
+     "tr": "héroe",
+     "targetOptions": true,
+     "options": [
+      "he·RÓI",
+      "HE·rói"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "democracia",
+     "tr": "democracia",
+     "targetOptions": true,
+     "options": [
+      "de·mo·cra·CI·a",
+      "de·mo·CRA·ci·a"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "fábrica",
+       "tr": "fábrica"
+      },
+      {
+       "text": "fabrica",
+       "tr": "fabrica"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "alergia",
+     "tr": "alergia",
+     "targetOptions": true,
+     "options": [
+      "a·ler·GI·a",
+      "a·LER·gi·a"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sábia",
+       "tr": "sabia"
+      },
+      {
+       "text": "sabia",
+       "tr": "sabía"
+      },
+      {
+       "text": "sabiá",
+       "tr": "zorzal (pájaro)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt-a1-u00-p8",
+   "unit": "pt-a1-u00",
+   "title": "Repaso de oído",
+   "level": "A1",
+   "kind": "listening",
+   "optional": true,
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pão",
+       "tr": "pan"
+      },
+      {
+       "text": "pau",
+       "tr": "palo"
+      },
+      {
+       "text": "pó",
+       "tr": "polvo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "tia",
+       "tr": "tía"
+      },
+      {
+       "text": "dia",
+       "tr": "día"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "avó",
+       "tr": "abuela"
+      },
+      {
+       "text": "avô",
+       "tr": "abuelo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "caçar",
+       "tr": "cazar"
+      },
+      {
+       "text": "casar",
+       "tr": "casarse"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "polícia",
+     "tr": "policía",
+     "targetOptions": true,
+     "options": [
+      "po·LÍ·cia",
+      "po·li·CIA"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "vela",
+       "tr": "vela"
+      },
+      {
+       "text": "bela",
+       "tr": "bella"
+      },
+      {
+       "text": "velha",
+       "tr": "vieja"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "caro",
+       "tr": "caro"
+      },
+      {
+       "text": "carro",
+       "tr": "carro"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "coração",
+     "answers": [
+      "coração"
+     ],
+     "strict": true,
+     "solution": "coração = corazón"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pote",
+       "tr": "frasco"
+      },
+      {
+       "text": "pode",
+       "tr": "puede"
+      },
+      {
+       "text": "pôde",
+       "tr": "pudo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "irmã",
+       "tr": "hermana"
+      },
+      {
+       "text": "irmão",
+       "tr": "hermano"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "chá",
+       "tr": "té"
+      },
+      {
+       "text": "já",
+       "tr": "ya"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sábia",
+       "tr": "sabia"
+      },
+      {
+       "text": "sabia",
+       "tr": "sabía"
+      },
+      {
+       "text": "sabiá",
+       "tr": "zorzal (pájaro)"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "limite",
+     "tr": "límite",
+     "targetOptions": true,
+     "options": [
+      "li·MI·te",
+      "LI·mi·te"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sono",
+       "tr": "sueño (ganas de dormir)"
+      },
+      {
+       "text": "sonho",
+       "tr": "sueño (lo que sueñas)"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "posso",
+       "tr": "puedo"
+      },
+      {
+       "text": "poço",
+       "tr": "pozo"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "trabalho",
+     "answers": [
+      "trabalho"
+     ],
+     "strict": true,
+     "solution": "trabalho = trabajo"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "doce",
+       "tr": "dulce"
+      },
+      {
+       "text": "doze",
+       "tr": "doce"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "description": "El portugués se lee casi como el español, pero suena distinto. Aquí entrenas el oído con parejas de palabras que solo cambian en un sonido. Es opcional y puedes volver cuando quieras."
+}

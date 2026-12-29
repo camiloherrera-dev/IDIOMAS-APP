@@ -292,6 +292,9 @@ def main():
     for lv in levels:
         p, v = keys_for(lang, lv)
         keys |= p | v
+    # las palabras de la unidad de pronunciación las hace gen_pares.py, que distingue «avó» de «avô»
+    pares = f'{ROOT}/scripts/audio/pares-{lang}.json'
+    if os.path.exists(pares): keys -= set(json.load(open(pares, encoding='utf-8')))
     if shard:
         i, n = map(int, shard.split('/'))
         keys = {k for j, k in enumerate(sorted(keys)) if j % n == i}

@@ -20,6 +20,7 @@ function ListenChoose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Li
         reveal={status === 'checked'}
         subtitleClassName={lang.script === 'hanzi' ? 'font-han text-xl' : undefined}
       />
+      {status === 'checked' && data.tr && <p className="-mt-5 text-center text-ink-2">{data.tr}</p>}
 
       <div className="grid gap-2.5" role="group" aria-label="Opciones">
         {data.options.map((opt, i) => (
