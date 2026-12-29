@@ -186,3 +186,10 @@ es incontable: tarjeta). La lista sale en el informe (`cognados aceptados sin ta
 - Es mejor una frase sencilla y segura que una vistosa y dudosa. No inventes datos: los textos son casos
   claramente ficticios.
 - Di en tu informe final qué probaste, qué no y de qué frases o palabras no estás seguro.
+
+## Unidad 0 de A1: pronunciación
+
+`pronunciacion.txt` (formato al inicio del archivo) → `units/a1-u00.json` (lo escribe `build.py`); las guías son `grammar/pron-*.md`. Ocho lecciones: siete con guía y un repaso de oído. El audio de las palabras lo hace `scripts/audio/gen_pares_en.py` (Kokoro en-us, la voz del curso; compara cada palabra con su pareja con Whisper y un parecido acústico; lo que no se distingue se cambia, no se publica). Para rehacerlo: `python3 -I scripts/audio/gen_pares_en.py en /tmp/models-en --cache /tmp/pcache`.
+- Solo parejas que la voz y Whisper distinguen. Fallaron y se quitaron: think/sink, thin/sin, thank/sank (th/s), vest/best.
+- La sílaba fuerte no se puede puntuar de forma automática: solo se comprueba que se entienda la palabra. Se revisa de oído.
+- Dictados: nada de homófonos (right/write, two/to…).
