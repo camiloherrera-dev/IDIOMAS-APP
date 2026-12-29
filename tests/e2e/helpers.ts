@@ -117,7 +117,12 @@ export async function playLesson(page: Page, done = /Lección (perfecta|completa
     const continuar = footer.getByRole('button', { name: 'Continuar' });
     const comprobar = footer.getByRole('button', { name: 'Comprobar' });
 
-    if (await entendido.isVisible()) {
+    // una lección que la prueba dejó a medias pregunta si retomarla: se hace desde el principio
+    const otraVez = page.getByRole('button', { name: 'Empezar de nuevo' });
+    if (await otraVez.isVisible()) {
+      await otraVez.click();
+      await otraVez.waitFor({ state: 'hidden' });
+    } else if (await entendido.isVisible()) {
       if (step === 0) await shot(page, '05-palabra-nueva');
       await entendido.click();
     } else if (await continuar.isVisible()) {

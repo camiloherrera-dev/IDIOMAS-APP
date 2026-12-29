@@ -42,7 +42,8 @@ test('lección: cada tarjeta nueva empieza arriba', async ({ page }) => {
 
 test('repaso: al calificar, la siguiente tarjeta empieza arriba; el resumen de la lección también', async ({ page }) => {
   await onboard(page, 'Portugués');
-  await page.getByRole('button', { name: 'Empezar la primera lección' }).click();
+  // la primera de la ruta es de pronunciación y no deja tarjetas
+  await page.goto('/leccion/pt-u01-l01');
   await playLesson(page);
   expect(await scrollY(page), 'el resumen abre arriba').toBe(0);
 
