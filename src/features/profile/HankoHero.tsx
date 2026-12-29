@@ -8,8 +8,8 @@ import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { Sheet } from '@/components/ui/Sheet';
 import { computeStreak, streakDay } from '@/core/gamification';
-import { CLASSES, RANKS, materialLabel, materialTarget, rankName } from '@/core/gamification/ranks';
-import { useImmersionLang } from '@/i18n/Tx';
+import { CLASSES, RANKS, materialLabel, materialTarget, rankName, sealName } from '@/core/gamification/ranks';
+import { Tx, useImmersionLang, useT } from '@/i18n/Tx';
 import { render } from '@/i18n/strings';
 import type { LanguagePack } from '@/core/types';
 import { db } from '@/db';
@@ -148,6 +148,7 @@ export function HankoHero({ name, langs, initial }: { name: string; langs: strin
 }
 
 function Hero({ rank, lang, name, immersion }: { rank: Rank; lang: LanguagePack; name: string; immersion: boolean }) {
+  const tr = useT();
   const m = RANKS[rank.rank];
   // con la inmersión manda el título en el idioma y el español queda debajo, como ayuda
   const swap = immersion && Boolean(rank.title.target);
@@ -155,10 +156,10 @@ function Hero({ rank, lang, name, immersion }: { rank: Rank; lang: LanguagePack;
   const target = swap ? rank.title.es : rank.title.target;
   const [mainLang, subLang] = swap ? [LOCALE[lang.id], 'es'] : ['es', LOCALE[lang.id]];
   const level = rank.nextLevel
-    ? `${shortLevel(rank.nextLevel.name)} en curso`
+    ? tr('{n} en curso', { n: shortLevel(rank.nextLevel.name) })
     : rank.nextRank
-      ? 'Maestría del curso'
-      : 'Nivel máximo';
+      ? tr('Maestría del curso')
+      : tr('Nivel máximo');
   return (
     <>
       <div className="relative mx-auto w-fit">
@@ -190,7 +191,7 @@ function Hero({ rank, lang, name, immersion }: { rank: Rank; lang: LanguagePack;
         </p>
       )}
       <p className="mt-2 text-[13px] text-[var(--hk-ink)]">
-        {name} · {lang.name} · {level}
+        {name} · {immersion ? lang.nativeName : lang.name} · {level}
       </p>
 
       <div className="mt-5 text-left">
@@ -198,7 +199,7 @@ function Hero({ rank, lang, name, immersion }: { rank: Rank; lang: LanguagePack;
           <span className="text-[var(--hk-muted)]">
             {rank.next
               ? render('Hacia {n}', immersion ? lang.id : undefined, { n: rankName(rank.next, lang.id, immersion) }).text
-              : 'Hacia la prueba de ascenso'}
+              : tr('Hacia la prueba de ascenso')}
           </span>
           <span className="font-semibold text-[var(--hk-ink)] tabular-nums">
             {rank.next ? `${fmt(rank.xp - rank.cls.min)} / ${fmt(rank.next.min - rank.cls.min)} XP` : `${fmt(rank.xp)} XP`}
@@ -263,16 +264,24 @@ function RanksSheet({
   strict?: boolean;
   immersion: boolean;
 }) {
+  const tr = useT();
   const navigate = useNavigate();
   const reached = new Map(rank.history.map((h) => [h.n, h]));
   // Madera no tiene fecha de ascenso: la tarjeta lleva la de hoy (fija, para no redibujarla en cada render)
   const [opened] = useState(() => Date.now());
   return (
-    <Sheet open={open} onClose={onClose} title={`Rangos · ${lang.name}`}>
+    <Sheet open={open} onClose={onClose} title={`${tr('Rangos')} · ${immersion ? lang.nativeName : lang.name}`}>
       <div className="hanko px-2 pb-4">
         {rank.nextRank && rank.mastery && (
           <div className="mb-4 rounded-[14px] bg-[var(--hk-soft)] px-4 py-3.5">
-            <p className="text-sm font-semibold text-[var(--hk-ink)]">Siguiente sello: {rank.nextRank.es} (maestría)</p>
+            <p className="text-sm font-semibold text-[var(--hk-ink)]">
+              {
+                render('Siguiente sello: {n}', immersion ? lang.id : undefined, {
+                  n: rankName(rank.nextRank, lang.id, immersion),
+                }).text
+              }{' '}
+              (maestría)
+            </p>
             <p className="mt-0.5 text-sm text-[var(--hk-muted)]">
               El curso no tiene más niveles: este sello se gana dominando lo que ya enseña.
             </p>
@@ -294,7 +303,7 @@ function RanksSheet({
             </ul>
             {rank.canAscend && (
               <Button className="mt-3 w-full" onClick={() => navigate('/ascenso')}>
-                Sellar el {rank.nextRank.es} <ArrowRight size={18} weight="bold" />
+                {sealName(rank.rank + 1, lang.id, immersion)} <ArrowRight size={18} weight="bold" />
               </Button>
             )}
           </div>
@@ -311,11 +320,15 @@ function RanksSheet({
             <p className="mt-0.5 text-sm text-[var(--hk-muted)]">
               {rank.canAscend
                 ? `Terminaste ${shortLevel(rank.nextLevel.name)}. Aprueba la prueba de ascenso con ${strict ? '80 % en total y 65 % en cada parte' : '70 % o más'}.`
-                : `Termina las lecciones de ${shortLevel(rank.nextLevel.name)} (${rank.lessons.done} de ${rank.lessons.total}) y aprueba la prueba de ascenso.`}
+                : tr('Termina las lecciones de {l} ({a} de {b}) y aprueba la prueba de ascenso.', {
+                    l: shortLevel(rank.nextLevel.name),
+                    a: rank.lessons.done,
+                    b: rank.lessons.total,
+                  })}
             </p>
             {rank.canAscend && (
               <Button className="mt-3 w-full" onClick={() => navigate('/ascenso')}>
-                Hacer la prueba de ascenso <ArrowRight size={18} weight="bold" />
+                <Tx k="Hacer la prueba de ascenso" /> <ArrowRight size={18} weight="bold" />
               </Button>
             )}
           </div>
@@ -340,23 +353,26 @@ function RanksSheet({
                 <Mascot rank={i} size={34} ghost={!got} />
                 <span className="min-w-0 flex-1">
                   <span className={cn('block text-[0.95rem] text-[var(--hk-ink)]', cur && 'font-bold')}>
-                    Sello de {m.es}
+                    {(immersion && t) || `Sello de ${m.es}`}{' '}
                     {t && (
-                      <span lang={LOCALE[lang.id]} className="ml-1.5 text-sm font-normal text-[var(--hk-muted)]">
-                        {t}
+                      <span
+                        lang={immersion ? 'es' : LOCALE[lang.id]}
+                        className="ml-1.5 text-sm font-normal text-[var(--hk-muted)]"
+                      >
+                        {immersion ? `Sello de ${m.es}` : t}
                       </span>
                     )}
                   </span>
                   <span className="block text-xs text-[var(--hk-muted)]">
                     {i === 0
-                      ? 'Rango inicial'
+                      ? tr('Rango inicial')
                       : lv
                         ? h
                           ? `Ascendiste como ${CLASSES[h.cls].es} · ${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' })}`
-                          : `Al aprobar ${shortLevel(lv.name)}`
+                          : tr('Al aprobar {n}', { n: shortLevel(lv.name) })
                         : h
                           ? `Ascendiste como ${CLASSES[h.cls].es} · ${new Date(h.at).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' })}`
-                          : 'Sello de maestría: dominar todo el curso'}
+                          : tr('Sello de maestría: dominar todo el curso')}
                   </span>
                 </span>
                 {got ? (
@@ -385,7 +401,9 @@ function RanksSheet({
           })}
         </ol>
 
-        <h3 className="font-hk-serif mt-5 px-1 text-base font-bold text-[var(--hk-ink)]">Clases en este rango</h3>
+        <h3 className="font-hk-serif mt-5 px-1 text-base font-bold text-[var(--hk-ink)]">
+          <Tx k="Clases en este rango" />
+        </h3>
         <p className="px-1 text-sm text-[var(--hk-muted)]">
           Suben con el XP que ganas desde el último ascenso y vuelven a Aprendiz al ascender. Solo con lecciones llegas a
           Guardasellos; Maestro Sellador pide extras: misiones, metas y jefes de unidad.
@@ -403,9 +421,12 @@ function RanksSheet({
                     : 'border-[var(--hk-line)] text-[var(--hk-muted)]',
               )}
             >
-              {c.es}
+              {rankName(c, lang.id, immersion)}{' '}
+              <span lang={immersion ? 'es' : LOCALE[lang.id]} className="block text-xs font-normal text-[var(--hk-muted)]">
+                {immersion ? c.es : c[lang.id as 'zh']}
+              </span>{' '}
               <span className="block text-xs font-normal text-[var(--hk-muted)] tabular-nums">
-                desde {fmt(rank.thresholds[i])} XP
+                {tr('desde {n} XP', { n: fmt(rank.thresholds[i]) })}
               </span>
             </li>
           ))}

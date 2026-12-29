@@ -1,4 +1,5 @@
-import { BookBookmark, BookOpenText, CaretRight, Cards, CheckCircle, Shuffle } from '@phosphor-icons/react';
+import { Tx, useT } from '@/i18n/Tx';
+import { BookBookmark, BookOpenText, CaretRight, Cards, CheckCircle, Shuffle, Target } from '@phosphor-icons/react';
 import { useMemo, useState } from 'react';
 import { CoverageCard } from '@/components/CoverageCard';
 import { TermText } from '@/components/TermText';
@@ -21,12 +22,14 @@ import {
   State,
   DEFAULT_EXTRA_PER_DAY,
 } from '@/core/srs';
+import { mostFailed } from '@/core/srs/failed';
 import { db } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { HandwritingCard } from '@/features/handwriting/HandwritingCard';
 import { useStudyState } from '@/hooks/useStudyState';
 
 export function ReviewHome() {
+  const tr = useT();
   const { lang, profile, content } = useActiveLanguage();
   const coverage = useCoverage(lang, content);
   const state = useStudyState(lang?.id, profile);
@@ -50,6 +53,8 @@ export function ReviewHome() {
       apart: everything.filter((c) => c.suspended && !c.retired).sort((a, b) => b.lapses - a.lapses),
     };
   }, [lang?.id, profile?.nextDayNew]);
+
+  const failed = useLiveQuery(() => (lang ? mostFailed(lang.id) : undefined), [lang?.id]);
 
   // tu ritmo real: mediana de lo que tardas por tarjeta en los últimos repasos
   const pace = useLiveQuery(() => (lang ? reviewPace(lang.id) : undefined), [lang?.id, state?.dueCount]);
@@ -77,7 +82,7 @@ export function ReviewHome() {
 
   return (
     <div>
-      <PageHeader title="Repasar" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <PageHeader title={tr('Repasar')} right={<LanguageSwitcher lang={lang} profile={profile} />} />
 
       <div className="px-5 lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-5">
         <div>
@@ -87,33 +92,37 @@ export function ReviewHome() {
             </span>
             {empty ? (
               <>
-                <h2 className="mt-4 text-2xl font-bold tracking-tight">Tu mazo está vacío</h2>
+                <h2 className="mt-4 text-2xl font-bold tracking-tight">
+                  <Tx k="Tu mazo está vacío" />
+                </h2>
                 <p className="mt-1 text-ink-2">
-                  Las palabras de cada lección que completes entran aquí para repasarlas en el momento justo.
+                  <Tx k="Las palabras de cada lección que completes entran aquí para repasarlas en el momento justo." />
                 </p>
                 <Button size="lg" className="mt-6" onClick={() => navigate('/ruta')}>
-                  Ir a la ruta
+                  <Tx k="Ir a la ruta" />
                 </Button>
               </>
             ) : state.dueCount > 0 ? (
               <>
                 <h2 className="mt-4 text-2xl font-bold tracking-tight tabular-nums">
-                  {state.dueCount} {state.dueCount === 1 ? 'tarjeta' : 'tarjetas'} para hoy
+                  <Tx k={state.dueCount === 1 ? '1 tarjeta para hoy' : '{n} tarjetas para hoy'} vars={{ n: state.dueCount }} />
                 </h2>
                 <p className="mt-1 text-ink-2">
                   Unos {formatDuration(estimateMs(state.dueCards, pace))}
                   {own ? ' a tu ritmo' : ''}. Repasar justo antes de olvidar es lo que fija la memoria.
                 </p>
                 <Button size="lg" className="mt-6" onClick={() => navigate('/repasar/sesion')}>
-                  Empezar repaso
+                  <Tx k="Empezar repaso" />
                 </Button>
               </>
             ) : (
               <>
-                <h2 className="mt-4 text-2xl font-bold tracking-tight">Todo al día</h2>
+                <h2 className="mt-4 text-2xl font-bold tracking-tight">
+                  <Tx k="Todo al día" />
+                </h2>
                 <p className="mt-1 text-ink-2">
-                  {stats.nextIn ? `El próximo repaso llega ${stats.nextIn}.` : 'No hay repasos programados.'} Mientras tanto
-                  puedes practicar.
+                  {stats.nextIn ? `El próximo repaso llega ${stats.nextIn}.` : 'No hay repasos programados.'}{' '}
+                  <Tx k="Mientras tanto puedes practicar." />
                 </p>
                 <Button
                   size="lg"
@@ -122,7 +131,7 @@ export function ReviewHome() {
                   onClick={() => navigate('/practica')}
                   disabled={state.deckSize < 4}
                 >
-                  Práctica rápida
+                  <Tx k="Práctica rápida" />
                 </Button>
               </>
             )}
@@ -131,10 +140,10 @@ export function ReviewHome() {
           {!empty && (
             <dl className="mt-4 grid grid-cols-4 gap-2 text-center">
               {[
-                ['Nuevas', stats.newCount],
-                ['Aprendiendo', stats.learning],
-                ['Jóvenes', stats.young],
-                ['Maduras', stats.mature],
+                [tr('Nuevas'), stats.newCount],
+                [tr('Aprendiendo'), stats.learning],
+                [tr('Jóvenes'), stats.young],
+                [tr('Maduras'), stats.mature],
               ].map(([k, v]) => (
                 <div key={k} className="rounded-[var(--radius-control)] bg-surface px-1 py-3 hairline">
                   <dd className="text-xl font-bold tabular-nums">{v}</dd>
@@ -153,10 +162,42 @@ export function ReviewHome() {
           {lang.id === 'zh' && content && <HandwritingCard langId={lang.id} content={content} profile={profile} />}
         </div>
         <div>
+          {content && failed && failed.length > 0 && (
+            <section className="card mt-4 p-5" aria-labelledby="failed-h">
+              <h2 id="failed-h" className="font-bold tracking-tight">
+                <Tx k="Las que más fallas" />
+              </h2>
+              <p className="text-sm text-ink-3">
+                Salen de tus propios repasos. Una tarjeta deja esta lista cuando la aciertas varias veces seguidas.
+              </p>
+              <ul className="mt-3 divide-y divide-line">
+                {failed.slice(0, 4).map(({ card, fails }) => {
+                  const term = termMap(content).get(card.termId);
+                  if (!term) return null;
+                  return (
+                    <li key={card.id} className="flex items-center gap-3 py-2.5">
+                      <span className="min-w-0 flex-1">
+                        <TermText lang={lang} term={term} size="sm" />
+                        <span className="block truncate text-sm text-ink-2">{term.meaning.es}</span>
+                      </span>
+                      <span className="shrink-0 rounded-full bg-bad-soft px-2.5 py-1 text-xs font-semibold text-bad tabular-nums">
+                        {tr('{n} fallos', { n: fails })}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+              <Button className="mt-3" variant="secondary" onClick={() => navigate('/repasar/fallos')}>
+                <Target size={18} weight="bold" />
+                <Tx k={failed.length === 1 ? 'Repasar 1 tarjeta' : 'Repasar {n} tarjetas'} vars={{ n: failed.length }} />
+              </Button>
+            </section>
+          )}
+
           {byLevel.length > 0 && (
             <section className="card mt-4 p-5" aria-labelledby="free-h">
               <h2 id="free-h" className="font-bold tracking-tight">
-                Repaso libre
+                <Tx k="Repaso libre" />
               </h2>
               <p className="text-sm text-ink-3">
                 Todas las tarjetas de los niveles que elijas, mezcladas, cuando quieras. Una palabra puede tener hasta tres
@@ -177,7 +218,7 @@ export function ReviewHome() {
                         on ? 'bg-accent text-accent-ink' : 'bg-sunken text-ink-2',
                       )}
                     >
-                      {l.name} · {new Set(l.deck.map((c) => (c as { termId: string }).termId)).size} palabras
+                      {l.name} · {new Set(l.deck.map((c) => (c as { termId: string }).termId)).size} {tr('palabras')}
                     </button>
                   );
                 })}
@@ -189,7 +230,7 @@ export function ReviewHome() {
                 onClick={() => navigate(`/repasar/libre?niveles=${encodeURIComponent(chosen.join(','))}`)}
               >
                 <Shuffle size={18} weight="bold" />
-                Repasar {freeCount} {freeCount === 1 ? 'tarjeta' : 'tarjetas'}
+                <Tx k={freeCount === 1 ? 'Repasar 1 tarjeta' : 'Repasar {n} tarjetas'} vars={{ n: freeCount }} />
               </Button>
               {freeCount > 0 && (
                 <p className="mt-2 text-sm text-ink-3 tabular-nums" data-testid="estimado-libre">
@@ -228,7 +269,7 @@ export function ReviewHome() {
                           </span>
                         </span>
                         <Button size="sm" variant="secondary" onClick={() => void setSuspended(c.id, false)}>
-                          Reactivar
+                          <Tx k="Reactivar" />
                         </Button>
                       </div>
                       <input
@@ -253,8 +294,12 @@ export function ReviewHome() {
               <BookOpenText size={22} weight="fill" />
             </span>
             <span className="flex-1">
-              <span className="block font-semibold">Lecturas</span>
-              <span className="block text-sm text-ink-3">Textos con preguntas y escritura, cuando quieras</span>
+              <span className="block font-semibold">
+                <Tx k="Lecturas" />
+              </span>
+              <span className="block text-sm text-ink-3">
+                <Tx k="Textos con preguntas y escritura, cuando quieras" />
+              </span>
             </span>
             <CaretRight size={18} weight="bold" className="text-ink-3" />
           </Link>
@@ -264,8 +309,12 @@ export function ReviewHome() {
               <BookBookmark size={22} weight="fill" />
             </span>
             <span className="flex-1">
-              <span className="block font-semibold">Vocabulario</span>
-              <span className="block text-sm text-ink-3">Palabras por nivel y tema, con su estado, y palabras propias</span>
+              <span className="block font-semibold">
+                <Tx k="Vocabulario" />
+              </span>
+              <span className="block text-sm text-ink-3">
+                <Tx k="Palabras por nivel y tema, con su estado, y palabras propias" />
+              </span>
             </span>
             <CaretRight size={18} weight="bold" className="text-ink-3" />
           </Link>

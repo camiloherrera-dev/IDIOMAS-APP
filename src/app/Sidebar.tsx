@@ -117,7 +117,7 @@ export function Sidebar({ lang, profile, due }: { lang?: LanguagePack; profile?:
             <Flame size={17} weight="fill" className={streak.activeToday ? 'text-[var(--c-flame)]' : 'text-ink-3'} />
             <span>
               <span className="font-semibold text-ink tabular-nums">{streak.current}</span>{' '}
-              {streak.current === 1 ? 'día' : 'días'} de racha
+              <Tx k={streak.current === 1 ? 'día de racha' : 'días de racha'} />
             </span>
           </p>
         )}
@@ -127,7 +127,7 @@ export function Sidebar({ lang, profile, due }: { lang?: LanguagePack; profile?:
           className="-mx-2.5 flex items-center gap-2 rounded-[0.6rem] px-2.5 py-1.5 text-left text-ink-3 transition-colors hover:bg-sunken hover:text-ink-2"
         >
           <Keyboard size={17} />
-          Atajos de teclado
+          <Tx k="Atajos de teclado" />
         </button>
       </div>
       <ShortcutsSheet open={keys} onClose={() => setKeys(false)} />

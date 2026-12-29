@@ -1,3 +1,4 @@
+import { Tx } from '@/i18n/Tx';
 import { useState } from 'react';
 import { cn } from '@/components/ui/cn';
 import { clozeBoxSchema, type ClozeBoxData } from '../schema';
@@ -91,7 +92,9 @@ function ClozeBox({ data, ctx, answer, setAnswer, status, result }: ExerciseProp
 
       {checked && data.tr && <p className="text-sm text-ink-2">{data.tr}</p>}
       {checked && result && !result.correct && result.solution && (
-        <p className="text-sm font-medium text-ink-2">Respuestas: {result.solution}</p>
+        <p className="text-sm font-medium text-ink-2">
+          <Tx k="Respuestas:" /> {result.solution}
+        </p>
       )}
     </div>
   );

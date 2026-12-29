@@ -1,9 +1,10 @@
+import { Tx, useImmersionLang, useT } from '@/i18n/Tx';
 import { motion } from 'motion/react';
 import { useState } from 'react';
 import { SealStamp, hankoAsset, type StampPhase } from '@/components/hanko/SealStamp';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
-import { CLASSES, RANKS, materialTarget, title } from '@/core/gamification/ranks';
+import { CLASSES, RANKS, materialTarget, rankName, title } from '@/core/gamification/ranks';
 import type { LanguagePack } from '@/core/types';
 import { ShareButton } from '@/features/share/ShareButton';
 
@@ -32,6 +33,8 @@ export function RankUp({
   onProfile: () => void;
   onToday: () => void;
 }) {
+  const tr = useT();
+  const immersion = useImmersionLang();
   // como el sello: siempre animado, también con «reducir movimiento» (ver SealStamp)
   const reduce = false;
   const [phase, setPhase] = useState<StampPhase>('idle');
@@ -42,6 +45,10 @@ export function RankUp({
   const t = title(to, 0, lang.id);
   const prev = title(to - 1, from, lang.id);
   const native = materialTarget(to, lang.id);
+  /* con la inmersión, los títulos van en el idioma y el español queda de ayuda */ const say = (x: {
+    es: string;
+    target?: string;
+  }) => (immersion && x.target) || x.es;
   // los textos ocupan su sitio desde el principio (invisibles): al aparecer no se mueve la escena
   const show = (delay = 0) =>
     reduce
@@ -54,16 +61,20 @@ export function RankUp({
 
   return (
     <div className="pt-safe pb-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5 py-8">
-      <p className="text-center text-sm font-semibold tracking-[0.2em] text-accent uppercase">Ascenso</p>
-      <h1 className="font-hk-serif mt-2 text-center text-[2.25rem] leading-tight font-bold tracking-tight">Sello de {r.es}</h1>
-      {native && <p className="mt-0.5 text-center text-lg text-ink-3">{native}</p>}
+      <p className="text-center text-sm font-semibold tracking-[0.2em] text-accent uppercase">
+        <Tx k="Ascenso" />
+      </p>
+      <h1 className="font-hk-serif mt-2 text-center text-[2.25rem] leading-tight font-bold tracking-tight">
+        {(immersion && native) || `Sello de ${r.es}`}
+      </h1>
+      {native && <p className="mt-0.5 text-center text-lg text-ink-3">{immersion ? `Sello de ${r.es}` : native}</p>}
 
       <div className={cn('card relative mt-6 p-4', phase === 'stamping' && 'pact-shake')}>
         <ul className="flex justify-center gap-1 min-[400px]:gap-1.5" aria-label={`Rangos: llegaste a ${r.es}`}>
           {RANKS.map((x, i) => (
             <li
               key={x.es}
-              title={x.es}
+              title={rankName(x, lang.id, Boolean(immersion))}
               lang="zh"
               aria-current={i === to ? 'step' : undefined}
               className={cn(
@@ -91,12 +102,12 @@ export function RankUp({
 
       <div aria-live="polite" aria-hidden={!done && !reduce}>
         <motion.p {...show(0)} className="mx-auto mt-6 max-w-[34ch] text-center text-ink-2">
-          {reason} y ascendiste como <strong className="text-ink">{prev.es}</strong>. Queda guardado en tu perfil.
+          {reason}. {tr('Ascendiste como {t}. Queda guardado en tu perfil.', { t: say(prev) })}
         </motion.p>
         <motion.p {...show(0.08)} className="mx-auto mt-3 max-w-[34ch] text-center text-sm text-ink-3">
-          Ahora eres <strong className="text-ink-2">{t.es}</strong>
-          {t.target && <> ({t.target})</>}. Nueva meta: {CLASSES[CLASSES.length - 1].es} de {r.es}, con el XP que ganes en este
-          rango.
+          <strong className="text-ink-2">{tr('Ahora eres {t}', { t: say(t) })}</strong>{' '}
+          {t.target && <> ({immersion ? t.es : t.target})</>}.{' '}
+          {tr('Nueva meta: {t}, con el XP que ganes en este rango.', { t: say(title(to, CLASSES.length - 1, lang.id)) })}
         </motion.p>
       </div>
 
@@ -104,10 +115,10 @@ export function RankUp({
         className={cn('mt-8 transition-opacity duration-300', done || reduce ? 'opacity-100' : 'pointer-events-none opacity-0')}
       >
         <Button size="lg" className="w-full" onClick={onProfile} disabled={!done && !reduce}>
-          Ver mi rango
+          <Tx k="Ver mi rango" />
         </Button>
         <Button size="lg" variant="ghost" className="mt-2 w-full" onClick={onToday} disabled={!done && !reduce}>
-          Ir a Hoy
+          <Tx k="Ir a Hoy" />
         </Button>
         <ShareButton
           className="mt-2 w-full"

@@ -30,6 +30,7 @@ export const RULES = {
   content: { window: 3600, max: 150 },
   // cambiar la hora, activar o pedir un aviso de prueba
   reminders: { window: 3600, max: 40 },
+  legal: { window: 3600, max: 20 },
   mailTo: { window: 3600, max: 3 },
   mailTotal: { window: 24 * 3600, max: 200 },
   signUpTotal: { window: 24 * 3600, max: 200 },

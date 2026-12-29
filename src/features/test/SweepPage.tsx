@@ -1,3 +1,4 @@
+import { Tx, levelWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { ArrowCounterClockwise, Check, Lightning, X } from '@phosphor-icons/react';
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
@@ -32,6 +33,8 @@ const EMPTY_REC: SweepRecord = { pending: true, known: 0, unknown: 0, controls: 
  * terminarlo, así que se puede dejar y retomar.
  */
 export function SweepPage() {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const { level = '' } = useParams();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
@@ -61,7 +64,8 @@ export function SweepPage() {
   const pool = useMemo(() => (content ? levelTerms(content, level) : []), [content, level]);
 
   if (!lang || !content || !pending) return <ScreenSkeleton />;
-  const name = lang.levels.find((l) => l.id === level)?.name ?? level;
+  const name = levelWord(lang.levels.find((l) => l.id === level)?.name ?? level, immersion);
+  const short = name.split(' · ')[0];
 
   if (pool.length === 0) {
     return (
@@ -70,7 +74,11 @@ export function SweepPage() {
           icon={<Lightning size={28} weight="fill" />}
           title="Este nivel no existe"
           body="No encontramos palabras para repasar."
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -83,17 +91,17 @@ export function SweepPage() {
   const header = (
     <div className="flex items-center justify-between gap-3 py-4">
       <p className="text-sm font-semibold text-ink-2 tabular-nums">
-        Repaso rápido · {level.toUpperCase()}
+        <Tx k="Repaso rápido" /> · {short}
         {groups.length > 0 && phase !== 'end' && (
           <>
             {' '}
-            · grupo {Math.min(group + 1, groups.length)} de {groups.length}
+            · <Tx k="grupo {a} de {b}" vars={{ a: Math.min(group + 1, groups.length), b: groups.length }} />
           </>
         )}
       </p>
       {phase !== 'end' && phase !== 'intro' && (
         <button type="button" className="pressable text-sm font-semibold text-ink-2" onClick={() => setPhase('end')}>
-          Terminar por ahora
+          <Tx k="Terminar por ahora" />
         </button>
       )}
     </div>
@@ -124,6 +132,22 @@ export function SweepPage() {
     }
   };
 
+  // quien domina el nivel no tiene que marcar cientos de palabras una por una
+  const acceptAll = async () => {
+    setSaving(true);
+    const next = await applyGroup(
+      lang.id,
+      level,
+      { known: pending.map((x) => x.id), unknown: [], failed: [], controls: [] },
+      content,
+    );
+    await finishSweep(lang.id, level);
+    setRec(next);
+    setProcessed(pending.length);
+    setSaving(false);
+    setPhase('end');
+  };
+
   // ---- portada ----
   if (phase === 'intro') {
     const total = pending.length;
@@ -131,21 +155,28 @@ export function SweepPage() {
       <div className="flex flex-1 flex-col justify-center">
         <EmptyState
           icon={<Lightning size={28} weight="fill" />}
-          title={total ? `Repaso rápido de ${name}` : `${name} ya está en tu mazo`}
+          title={total ? tr('Repaso rápido de {n}', { n: name }) : `${name} ya está en tu mazo`}
           body={
             total
-              ? `Te mostramos ${total} palabras en grupos de ${groups[0].length}. Marca «La sé» o «No la sé». De vez en cuando te preguntamos el significado de alguna que marcaste como sabida, para comprobar. Las que sabes entran al repaso como aprendidas; las que no, como nuevas, sin llenarte el día. Puedes parar cuando quieras y seguir después.`
+              ? `Te mostramos ${total} palabras en grupos de ${groups[0].length}. Marca «${tr('La sé')}» o «${tr('No la sé')}». De vez en cuando te preguntamos el significado de alguna que marcaste como sabida, para comprobar. Las que sabes entran al repaso como aprendidas; las que no, como nuevas, sin llenarte el día. Puedes parar cuando quieras y seguir después.`
               : 'No queda ninguna palabra de este nivel por repasar.'
           }
           action={
             <div className="grid gap-2.5">
               {total > 0 && (
                 <Button size="lg" onClick={() => setPhase('mark')}>
-                  Empezar
+                  <Tx k="Empezar" />
                 </Button>
               )}
+              {total > 0 && (
+                <Button size="lg" variant="secondary" disabled={saving} onClick={() => void acceptAll()}>
+                  {' '}
+                  <Tx k="Darlas todas por sabidas" />{' '}
+                </Button>
+              )}{' '}
               <Button size="lg" variant="ghost" onClick={() => navigate('/ruta', { replace: true })}>
-                {total ? 'Ahora no' : 'Ir a la ruta'}
+                {' '}
+                {total ? tr('Ahora no') : tr('Ir a la ruta')}
               </Button>
             </div>
           }
@@ -172,10 +203,10 @@ export function SweepPage() {
           </div>
           <div className="grid gap-2.5">
             <Button size="lg" onClick={() => setPhase('mark')}>
-              Seguir con el repaso
+              <Tx k="Seguir con el repaso" />
             </Button>
             <Button size="lg" variant="secondary" onClick={() => setPhase('end')}>
-              Terminar y estudiar el nivel
+              <Tx k="Terminar y estudiar el nivel" />
             </Button>
           </div>
         </div>
@@ -191,7 +222,7 @@ export function SweepPage() {
       <div className="flex flex-1 flex-col justify-center gap-8 py-10">
         <div>
           <h1 className="text-[2.25rem] leading-[1.05] font-bold tracking-tight text-balance">
-            {warn ? 'Conviene estudiar el nivel' : 'Repaso guardado'}
+            {warn ? tr('Conviene estudiar el nivel') : tr('Repaso guardado')}
           </h1>
           <p className="mt-3 text-lg text-ink-2">
             {rec.known} palabras entraron como aprendidas y {rec.unknown} como nuevas.
@@ -203,10 +234,10 @@ export function SweepPage() {
         </div>
         <div className="grid gap-2.5">
           <Button size="lg" onClick={() => navigate('/ruta', { replace: true })}>
-            Ir a la ruta
+            <Tx k="Ir a la ruta" />
           </Button>
           <Button size="lg" variant="ghost" onClick={() => navigate('/', { replace: true })}>
-            Ir a Hoy
+            <Tx k="Ir a Hoy" />
           </Button>
         </div>
       </div>,
@@ -239,10 +270,14 @@ export function SweepPage() {
         <div className="flex flex-1 flex-col justify-center gap-6 pb-10">
           <div>
             <p className="text-sm font-semibold text-accent">
-              Control {ci + 1} de {controls.length}
+              <Tx k="Control {a} de {b}" vars={{ a: ci + 1, b: controls.length }} />
             </p>
-            <h1 className="mt-2 text-[2.25rem] leading-tight font-bold tracking-tight">{q.term.term}</h1>
-            <p className="mt-2 text-ink-2">Marcaste esta palabra como sabida. ¿Qué significa?</p>
+            <h1 className="mt-2 text-[2.25rem] leading-tight font-bold tracking-tight" lang={lang.locale}>
+              {q.term.term}
+            </h1>
+            <p className="mt-2 text-ink-2">
+              <Tx k="Marcaste esta palabra como sabida. ¿Qué significa?" />
+            </p>
           </div>
           <div className="grid gap-2.5" role="group" aria-label="Opciones">
             {q.options.map((o, i) => (
@@ -295,22 +330,25 @@ export function SweepPage() {
           <div className="mb-5 h-1.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
             <div className="h-full rounded-full bg-accent" style={{ width: `${(item / g.length) * 100}%` }} />
           </div>
-          <p className="text-sm font-semibold text-ink-2 tabular-nums">
-            {item + 1} de {g.length}
+          <p className="text-sm font-semibold text-ink-2 tabular-nums">{tr('{a} de {b}', { a: item + 1, b: g.length })}</p>
+          <h1 className="mt-3 text-[2.75rem] leading-tight font-bold tracking-tight break-words" lang={lang.locale}>
+            {t.term}
+          </h1>
+          <p className="mt-2 text-ink-2">
+            {/* en chino, el pinyin daría la respuesta: saber el carácter es saber leerlo */}{' '}
+            {[t.pos, lang.id === 'zh' ? undefined : t.reading].filter(Boolean).join(' · ')}
           </p>
-          <h1 className="mt-3 text-[2.75rem] leading-tight font-bold tracking-tight break-words">{t.term}</h1>
-          <p className="mt-2 text-ink-2">{[t.pos, t.reading].filter(Boolean).join(' · ')}</p>
         </div>
         <div className="grid gap-2.5">
           <Button size="lg" disabled={saving} onClick={() => void mark(true)}>
-            <Check size={20} weight="bold" /> La sé
+            <Check size={20} weight="bold" /> <Tx k="La sé" />
           </Button>
           <Button size="lg" variant="secondary" disabled={saving} onClick={() => void mark(false)}>
-            <X size={20} weight="bold" /> No la sé
+            <X size={20} weight="bold" /> <Tx k="No la sé" />
           </Button>
           {item > 0 && (
             <Button variant="ghost" size="sm" className="justify-self-center" onClick={() => setItem(item - 1)}>
-              <ArrowCounterClockwise size={16} weight="bold" /> Corregir la anterior
+              <ArrowCounterClockwise size={16} weight="bold" /> <Tx k="Corregir la anterior" />
             </Button>
           )}
         </div>

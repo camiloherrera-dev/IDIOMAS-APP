@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Lightning, Target, Timer } from '@phosphor-icons/react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useEffect, useRef, type ReactNode } from 'react';
@@ -18,6 +19,7 @@ interface Props {
 }
 
 export function SessionSummaryView({ title, subtitle, summary, newWords, primary, secondary, notice, celebration }: Props) {
+  const tr = useT();
   const reduce = useReducedMotion();
   // el foco va al botón, pero sin bajar la página: el resumen empieza arriba aunque no quepa
   const next = useRef<HTMLButtonElement>(null);
@@ -27,8 +29,8 @@ export function SessionSummaryView({ title, subtitle, summary, newWords, primary
 
   const stats: { icon: ReactNode; value: string; label: string }[] = [
     { icon: <Lightning size={20} weight="fill" />, value: `+${summary.xp}`, label: 'XP' },
-    { icon: <Target size={20} weight="fill" />, value: `${accuracy}%`, label: 'Precisión' },
-    { icon: <Timer size={20} weight="fill" />, value: `${minutes} min`, label: 'Tiempo' },
+    { icon: <Target size={20} weight="fill" />, value: `${accuracy}%`, label: tr('Precisión') },
+    { icon: <Timer size={20} weight="fill" />, value: `${minutes} min`, label: tr('Tiempo') },
   ];
 
   return (
@@ -63,7 +65,14 @@ export function SessionSummaryView({ title, subtitle, summary, newWords, primary
 
         {newWords !== undefined && newWords > 0 && (
           <p className="rounded-[var(--radius-control)] bg-accent-soft px-4 py-3 text-ink">
-            {newWords === 1 ? '1 palabra nueva entró' : `${newWords} palabras nuevas entraron`} a tu mazo de repaso.
+            <Tx
+              k={
+                newWords === 1
+                  ? '1 palabra nueva entró a tu mazo de repaso.'
+                  : '{n} palabras nuevas entraron a tu mazo de repaso.'
+              }
+              vars={{ n: newWords }}
+            />
           </p>
         )}
         {notice}

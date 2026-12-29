@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { levelLocked } from '@/core/plan';
 import { useTrial } from '@/hooks/useTrial';
 import { BookOpenText, CaretRight, CheckCircle, LockSimple, Timer } from '@phosphor-icons/react';
@@ -18,6 +19,7 @@ import { SessionSummaryView } from '../session/SessionSummaryView';
 
 /** lecturas del curso para practicar en cualquier momento, fuera de la ruta */
 export function ReadingsPage() {
+  const tr = useT();
   const { lang, profile, content } = useActiveLanguage();
   const state = useStudyState(lang?.id, profile);
 
@@ -30,7 +32,7 @@ export function ReadingsPage() {
 
   return (
     <div>
-      <PageHeader title="Biblioteca" right={profile ? <LanguageSwitcher lang={lang} profile={profile} /> : undefined} />
+      <PageHeader title={tr('Biblioteca')} right={profile ? <LanguageSwitcher lang={lang} profile={profile} /> : undefined} />
       <LibraryTabs />
       <div className="px-5 pb-8">
         {groups.length === 0 ? (
@@ -92,6 +94,7 @@ export function ReadingsPage() {
 }
 
 export function ReadingSessionPage() {
+  const tr = useT();
   const { id = '' } = useParams();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
@@ -119,11 +122,11 @@ export function ReadingSessionPage() {
   if (summary) {
     return (
       <SessionSummaryView
-        title="Lectura terminada"
+        title={tr('Lectura terminada')}
         summary={summary}
-        primary={{ label: 'Otra lectura', onClick: () => navigate('/lecturas', { replace: true }) }}
+        primary={{ label: tr('Otra lectura'), onClick: () => navigate('/lecturas', { replace: true }) }}
         secondary={{
-          label: 'Repetir esta',
+          label: tr('Repetir esta'),
           onClick: () => {
             setSummary(null);
             setRound((r) => r + 1);

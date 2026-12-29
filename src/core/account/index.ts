@@ -12,6 +12,7 @@ import { onLocalChange } from '@/db/stamps';
 import { disableSync, useSyncStore } from '@/db/sync';
 import { getMeta, resetSyncCursors, setMeta, syncAccount, useAccountSync, wipeLocal } from '@/db/sync/account';
 import { clearReminder, refreshReminder } from '@/core/reminders';
+import { acceptLegal, checkLegal, clearLegal } from './legal';
 import { useAccount, type AccountUser } from './store';
 
 export { useAccount, type AccountStatus, type AccountUser } from './store';
@@ -69,6 +70,7 @@ async function enter(user: AccountUser, database: LingoDB = db) {
   useAccountSync.setState({ lastSyncAt: await getMeta<number | null>(database, 'lastSyncAt', null) });
   useAccount.setState({ status: 'signedIn', user, offline: false });
   startScheduler();
+  void checkLegal();
   void syncAccount(database);
   void refreshReminder(useAccount.getState().push, database);
 }
@@ -116,9 +118,11 @@ export async function initAccount(database: LingoDB = db): Promise<void> {
 
 export type Result = { ok: true } | { ok: false; error: string };
 
-export async function signUp(name: string, email: string, password: string): Promise<Result> {
+/** `accepted`: marcó la casilla de términos y datos; queda guardado en el servidor antes de subir nada */
+export async function signUp(name: string, email: string, password: string, accepted = false): Promise<Result> {
   const { data, error } = await auth().signUp.email({ name: name.trim() || email.split('@')[0], email: email.trim(), password });
   if (error || !data?.user) return { ok: false, error: explain(error) };
+  if (accepted) await acceptLegal();
   await enter({ id: data.user.id, name: data.user.name, email: data.user.email });
   return { ok: true };
 }
@@ -170,6 +174,7 @@ export async function signOut(wipe: boolean, database: LingoDB = db): Promise<Re
     .signOut()
     .catch(() => null);
   await clearAccess(database);
+  clearLegal();
   await database.meta.delete('account');
   if (wipe) {
     await wipeLocal(database);

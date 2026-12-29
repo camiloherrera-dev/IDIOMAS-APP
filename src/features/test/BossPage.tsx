@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Crown } from '@phosphor-icons/react';
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
@@ -14,6 +15,7 @@ import { SessionSummaryView } from '../session/SessionSummaryView';
 
 /** jefe de unidad: una mini prueba de la unidad terminada; sin errores se gana la medalla */
 export function BossPage() {
+  const tr = useT();
   const { unitId = '' } = useParams();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
@@ -35,7 +37,11 @@ export function BossPage() {
           icon={<Crown size={28} weight="fill" />}
           title="No hay jefe para esta unidad"
           body="La unidad no existe o tiene muy pocas palabras."
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -45,15 +51,15 @@ export function BossPage() {
     const wrong = result.summary.answered - result.summary.correctFirstTry;
     return (
       <SessionSummaryView
-        title={result.perfect ? (result.first ? '¡Medalla ganada!' : 'Otra vez perfecto') : 'Casi'}
+        title={result.perfect ? (result.first ? tr('¡Medalla ganada!') : 'Otra vez perfecto') : tr('Casi')}
         subtitle={
           result.perfect
             ? `Venciste al jefe de «${unit.title}» sin un solo error.`
             : `Fallaste ${wrong} ${wrong === 1 ? 'vez' : 'veces'}. La medalla pide cero errores: repásalo y vuelve a intentarlo.`
         }
         summary={result.summary}
-        primary={{ label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) }}
-        secondary={{ label: 'Intentar otra vez', onClick: () => window.location.reload() }}
+        primary={{ label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) }}
+        secondary={{ label: tr('Intentar otra vez'), onClick: () => window.location.reload() }}
       />
     );
   }
@@ -68,10 +74,10 @@ export function BossPage() {
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => setStarted(true)}>
-                Enfrentar al jefe
+                <Tx k="Enfrentar al jefe" />
               </Button>
               <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
-                Volver
+                <Tx k="Volver" />
               </Button>
             </div>
           }

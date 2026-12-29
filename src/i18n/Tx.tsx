@@ -1,12 +1,27 @@
-import { useCallback, useEffect, useRef, useState, type PointerEvent, type MouseEvent } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type MouseEvent,
+  type PointerEvent,
+  type ReactNode,
+} from 'react';
 import { useProfile } from '@/hooks/useProfile';
 import { render } from './strings';
 
-/** idioma de la interfaz: el que estudias si activaste la inmersión; si no, undefined (español) */
-export function useImmersionLang(): string | undefined {
+const Immersion = createContext<string | undefined>(undefined);
+
+/** lee el perfil una sola vez y lo reparte: hay cientos de textos por pantalla y cada uno no debe consultar la base */
+export function ImmersionProvider({ children }: { children: ReactNode }) {
   const profile = useProfile();
-  return profile?.immersion ? profile.activeLang : undefined;
+  return <Immersion value={profile?.immersion ? profile.activeLang : undefined}>{children}</Immersion>;
 }
+
+/** idioma de la interfaz: el que estudias si activaste la inmersión; si no, undefined (español) */
+export const useImmersionLang = () => useContext(Immersion);
 
 /** traducción como texto plano (para aria-label, toasts, títulos) */
 export function useT() {
@@ -84,3 +99,12 @@ export function Tx({ k, vars }: { k: string; vars?: Record<string, string | numb
     </span>
   );
 }
+
+/** el idioma dentro de una frase: «alemán», o «Deutsch», «português»… con la inmersión */
+export function langWord(lang: { id: string; name: string; nativeName: string }, immersion: string | undefined): string {
+  if (!immersion) return lang.name.toLowerCase();
+  return lang.id === 'pt' || lang.id === 'fr' ? lang.nativeName.toLowerCase() : lang.nativeName;
+}
+
+/** «A1 · Principiante»; con la inmersión solo «A1», que se entiende en cualquier idioma */
+export const levelWord = (name: string, immersion: string | boolean | undefined) => (immersion ? name.split(' · ')[0] : name);

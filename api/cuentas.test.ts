@@ -16,6 +16,7 @@ let auth: typeof import('./auth');
 let rows: typeof import('./rows');
 let content: typeof import('./content');
 let entitlement: typeof import('./entitlement');
+let legal: typeof import('./legal');
 
 beforeAll(async () => {
   pg = await PGlite.create();
@@ -30,6 +31,7 @@ beforeAll(async () => {
   rows = await import('./rows');
   content = await import('./content');
   entitlement = await import('./entitlement');
+  legal = await import('./legal');
 }, 60_000);
 
 afterAll(async () => {
@@ -176,5 +178,31 @@ describe('cuentas', () => {
       status.push((await entitlement.POST(post('/api/entitlement', { code: `MALO-MALO-MALO-${1000 + i}` }, cookie))).status);
     expect(status.slice(0, 10).every((s) => s === 404)).toBe(true);
     expect(status[10]).toBe(429);
+  });
+});
+
+describe('aceptación de los términos y de la política de datos', () => {
+  const get = async (cookie = '') => legal.GET(new Request(`${ORIGIN}/api/legal`, { headers: { cookie } }));
+
+  it('guarda qué versión aceptó cada cuenta y conserva la fecha de la primera vez', async () => {
+    expect((await get()).status).toBe(401);
+    const { cookie, user } = await signUp('legal@example.com');
+    expect(await (await get(cookie)).json()).toEqual({ version: null });
+    expect((await legal.POST(post('/api/legal', { version: 'cualquiera' }, cookie))).status).toBe(400);
+    expect((await legal.POST(post('/api/legal', { version: '2026-12-29' }, cookie))).status).toBe(200);
+    const when = async () =>
+      (await pg.query<{ accepted_at: Date }>('SELECT accepted_at FROM legal_acceptances WHERE user_id = $1', [user.id])).rows;
+    const first = await when();
+    await legal.POST(post('/api/legal', { version: '2026-12-29' }, cookie));
+    expect(await when()).toEqual(first);
+    await legal.POST(post('/api/legal', { version: '2027-03-01' }, cookie));
+    expect(await (await get(cookie)).json()).toEqual({ version: '2027-03-01' });
+  });
+
+  it('se borra con la cuenta', async () => {
+    const { cookie, user } = await signUp('legal-borrar@example.com');
+    await legal.POST(post('/api/legal', { version: '2026-12-29' }, cookie));
+    await pg.query('DELETE FROM "user" WHERE id = $1', [user.id]);
+    expect((await pg.query('SELECT 1 FROM legal_acceptances WHERE user_id = $1', [user.id])).rows).toEqual([]);
   });
 });

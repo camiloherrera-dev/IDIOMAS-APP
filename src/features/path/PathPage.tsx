@@ -31,7 +31,7 @@ import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useStudyState } from '@/hooks/useStudyState';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '@/db';
-import { Tx } from '@/i18n/Tx';
+import { Tx, levelWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { ContentError } from '../ContentError';
 import { useDesktop } from '@/hooks/useMediaQuery';
 import type { Icon } from '@phosphor-icons/react';
@@ -50,6 +50,8 @@ const KIND_LABEL: Partial<Record<string, string>> = {
 const OFFSETS = [0, 44, 64, 44, 0, -44, -64, -44];
 
 export function PathPage() {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const { lang, profile, content, error } = useActiveLanguage();
   const state = useStudyState(lang?.id, profile);
   const navigate = useNavigate();
@@ -65,7 +67,10 @@ export function PathPage() {
     [],
   );
 
-  const sweeps = useLiveQuery(async (): Promise<string[]> => (lang ? sweepPendingLevels(lang.id) : []), [lang?.id]);
+  const sweeps = useLiveQuery(
+    async (): Promise<string[]> => (lang ? sweepPendingLevels(lang.id, content) : []),
+    [lang?.id, content],
+  );
 
   useEffect(() => {
     if (ready) currentRef.current?.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
@@ -84,7 +89,7 @@ export function PathPage() {
     ? lang.levels.map((l) => l.id).filter((l) => loadedLevels.includes(l) || l in content.missing!)
     : loadedLevels;
   const level = picked ?? current?.lesson.level ?? levels[0];
-  const levelName = (id: string) => lang.levels.find((l) => l.id === id)?.name ?? id;
+  const levelName = (id: string) => levelWord(lang.levels.find((l) => l.id === id)?.name ?? id, immersion);
   const levelRefs = all.filter((r) => r.lesson.level === level);
   const levelTotal = levelRefs.length || (content.missing?.[level] ?? 0);
   const levelDone = levelRefs.filter((r) => state.completed.has(r.lesson.id)).length;
@@ -93,12 +98,12 @@ export function PathPage() {
 
   return (
     <div>
-      <PageHeader title="Ruta" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <PageHeader title={tr('Ruta')} right={<LanguageSwitcher lang={lang} profile={profile} />} />
 
       {levels.length > 1 && (
         <div className="px-5 pt-1 lg:max-w-xl">
           <Segmented
-            label="Nivel"
+            label={tr('Nivel')}
             value={level}
             onChange={setPicked}
             options={levels.map((l) => ({
@@ -115,12 +120,12 @@ export function PathPage() {
           />
           <div className="mt-3 flex items-center justify-between gap-3 px-1">
             <p className="text-sm text-ink-2 tabular-nums">
-              {levelDone} de {levelTotal} lecciones
+              <Tx k="{a} de {b} lecciones" vars={{ a: levelDone, b: levelTotal }} />
             </p>
             {levelDone < levelRefs.length && !locked && (
               <Link to={`/prueba/${level}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
                 <Exam size={16} weight="bold" />
-                Ya lo sé: hacer la prueba
+                <Tx k="Ya lo sé: hacer la prueba" />
               </Link>
             )}
           </div>
@@ -130,13 +135,13 @@ export function PathPage() {
               className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-semibold text-accent"
             >
               <Lightning size={16} weight="bold" />
-              Te falta el repaso rápido de {levelName(level)}
+              <Tx k="Te falta el repaso rápido de {n}" vars={{ n: levelName(level) }} />
             </Link>
           )}
           {placementLevels(content).length > 0 && !trial && (
             <Link to="/ubicacion" className="mt-1 inline-flex items-center gap-1.5 px-1 text-sm font-medium text-ink-2">
               <Compass size={16} weight="bold" />
-              ¿No sabes por dónde empezar? Prueba de ubicación
+              <Tx k="¿No sabes por dónde empezar? Prueba de ubicación" />
             </Link>
           )}
           {lang?.id === 'en' && !trial && (
@@ -178,7 +183,7 @@ export function PathPage() {
           <p className="font-semibold">No se pudo bajar {levelName(level)}</p>
           <p className="mt-0.5 text-sm text-ink-2">Revisa tu conexión. Una vez descargado, queda en este dispositivo.</p>
           <Button className="mt-3" onClick={() => void reload()}>
-            Reintentar
+            <Tx k="Reintentar" />
           </Button>
         </div>
       )}
@@ -213,7 +218,7 @@ export function PathPage() {
                       className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
                     >
                       <BookOpenText size={16} weight="bold" />
-                      Leer la guía
+                      <Tx k="Leer la guía" />
                     </Link>
                   )}
                   {unit.boss && refs.length > 0 && doneCount === refs.length && (
@@ -222,7 +227,7 @@ export function PathPage() {
                       className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
                     >
                       <Crown size={16} weight={bosses?.has(unit.id) ? 'fill' : 'bold'} />
-                      {bosses?.has(unit.id) ? 'Medalla ganada' : <Tx k="Jefe de unidad" />}
+                      {bosses?.has(unit.id) ? tr('Medalla ganada') : <Tx k="Jefe de unidad" />}
                     </Link>
                   )}
                 </div>
@@ -263,8 +268,8 @@ export function PathPage() {
                           <span className="min-w-0 flex-1">
                             <span className="line-clamp-2 block text-sm leading-snug font-semibold">{ref.lesson.title}</span>
                             <span className="block text-xs text-ink-3">
-                              {KIND_LABEL[ref.lesson.kind] ?? 'Lección'}
-                              {current && !done && ' · siguiente'}
+                              {tr(KIND_LABEL[ref.lesson.kind] ?? 'Lección')}
+                              {current && !done && ` · ${tr('siguiente')}`}
                             </span>
                           </span>
                         </button>

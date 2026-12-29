@@ -1,3 +1,4 @@
+import { sealName } from '@/core/gamification/ranks';
 import { warmCards, warmLesson } from '@/core/audio/warm';
 import { useTrial } from '@/hooks/useTrial';
 import { TrialCard } from '@/features/trial/TrialCard';
@@ -33,7 +34,7 @@ import { InstallBanner } from '@/app/InstallBanner';
 import { markGoalMet, spendShield } from '@/core/gamification/actions';
 import { readiness } from '@/core/gamification/missions';
 import { useGame } from '@/hooks/useGame';
-import { Tx } from '@/i18n/Tx';
+import { Tx, useT } from '@/i18n/Tx';
 import { useEffect } from 'react';
 import { ExamCard, MissionsCard } from './GameCards';
 import { useRank } from '@/hooks/useRank';
@@ -55,6 +56,7 @@ function Greeting({ name }: { name: string }) {
 }
 
 export function TodayPage() {
+  const tr = useT();
   const { lang, profile, content, error } = useActiveLanguage();
   const state = useStudyState(lang?.id, profile);
   const navigate = useNavigate();
@@ -213,7 +215,9 @@ export function TodayPage() {
                       </span>
                     </p>
                   ) : (
-                    <p className="text-2xl font-bold tracking-tight">Repaso</p>
+                    <p className="text-2xl font-bold tracking-tight">
+                      <Tx k="Repaso" />
+                    </p>
                   )}
                   <p className="mt-0.5 text-sm text-ink-2">
                     {goalMet ? (
@@ -247,13 +251,13 @@ export function TodayPage() {
               {state.streak.frozenDays.length > 0 && (
                 <p className="mt-4 flex items-center gap-2 text-sm text-ink-2">
                   <Snowflake size={16} weight="bold" className="text-accent" />
-                  El congelador de esta semana salvó tu racha.
+                  <Tx k="El congelador de esta semana salvó tu racha." />
                 </p>
               )}
               {!state.streak.activeToday && (
                 <p className="mt-4 flex items-start gap-2 text-sm text-ink-2">
                   <Flame size={16} weight="fill" className="mt-0.5 shrink-0 text-ink-3" />
-                  Para que hoy cuente en tu racha: haz una lección nueva, cumple la meta o termina el repaso.
+                  <Tx k="Para que hoy cuente en tu racha: haz una lección nueva, cumple la meta o termina el repaso." />
                 </p>
               )}
               {next?.lesson.kind === 'vocab' && <StudyLoadNotice load={load} className="mt-4" />}
@@ -271,14 +275,16 @@ export function TodayPage() {
                   <span className="min-w-0 flex-1">
                     {rank.nextLevel ? (
                       <>
-                        <span className="block font-semibold">Prueba de ascenso disponible</span>
+                        <span className="block font-semibold">
+                          <Tx k="Prueba de ascenso disponible" />
+                        </span>
                         <span className="block text-sm text-ink-3">
                           Terminaste {rank.nextLevel.name}: apruébala con 70 % y sellas tu rango en {rank.nextRank.es}.
                         </span>
                       </>
                     ) : (
                       <>
-                        <span className="block font-semibold">Sello de {rank.nextRank.es} disponible</span>
+                        <span className="block font-semibold">{sealName(rank.rank + 1, lang.id, profile.immersion)}</span>
                         <span className="block text-sm text-ink-3">Cumpliste los requisitos de maestría. Séllalo.</span>
                       </>
                     )}
@@ -304,7 +310,7 @@ export function TodayPage() {
                 />
               )}
               {!next && (
-                <Row to="/ruta" icon={GraduationCap} title="Ruta completada" detail={`Terminaste las ${total} lecciones`} />
+                <Row to="/ruta" icon={GraduationCap} title={tr('Ruta completada')} detail={`Terminaste las ${total} lecciones`} />
               )}
               {pace && (
                 <Row
@@ -356,7 +362,7 @@ export function TodayPage() {
                 <Row
                   to={`/refuerzo/${weakest.skill}`}
                   icon={Target}
-                  title={`Refuerza: ${weakTitle}`}
+                  title={<Tx k="Refuerza: {n}" vars={{ n: weakTitle }} />}
                   detail={
                     weakest.total === 0
                       ? 'Lo marcaste como punto débil. 10 ejercicios para fijarlo.'
@@ -368,13 +374,20 @@ export function TodayPage() {
                 to="/repasar"
                 icon={Cards}
                 title={state.dueCount > 0 ? <Tx k="{n} por repasar" vars={{ n: state.dueCount }} /> : <Tx k="Repasos al día" />}
-                detail={`${state.deckSize} ${state.deckSize === 1 ? 'palabra' : 'palabras'} en tu mazo`}
+                detail={
+                  <Tx
+                    k={state.deckSize === 1 ? '1 palabra en tu mazo' : '{n} palabras en tu mazo'}
+                    vars={{ n: state.deckSize }}
+                  />
+                }
               />
               <Row
                 to="/practica"
                 icon={Barbell}
                 title={<Tx k="Práctica rápida" />}
-                detail={state.deckSize >= 4 ? <Tx k="Ejercicios con lo que ya sabes" /> : 'Disponible cuando tengas 4 palabras'}
+                detail={
+                  state.deckSize >= 4 ? <Tx k="Ejercicios con lo que ya sabes" /> : tr('Disponible cuando tengas 4 palabras')
+                }
                 disabled={state.deckSize < 4}
               />
             </motion.ul>

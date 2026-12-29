@@ -1,3 +1,4 @@
+import { Tx } from '@/i18n/Tx';
 import { cn } from '@/components/ui/cn';
 
 export interface SkillRow {
@@ -16,7 +17,7 @@ export function SkillLevels({ rows, note }: { rows: SkillRow[]; note?: string })
   return (
     <section aria-labelledby="habilidades" className="card p-5" data-testid="nivel-por-habilidad">
       <h2 id="habilidades" className="font-semibold">
-        Tu nivel por habilidad
+        <Tx k="Tu nivel por habilidad" />
       </h2>
       <ul className="mt-4 grid gap-3.5">
         {rows.map((r) => {

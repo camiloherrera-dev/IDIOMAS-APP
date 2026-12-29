@@ -3,6 +3,8 @@
  * La clave es el texto en español; `{n}` se reemplaza por un número.
  * Chino: [caracteres, pinyin].
  */
+import { MORE } from './more';
+
 export interface Translation {
   zh?: [string, string];
   de?: string;
@@ -584,6 +586,8 @@ export const STRINGS: Record<string, Translation> = {
   '1 día': { zh: ['1 天', 'yì tiān'], de: '1 Tag', pt: '1 dia', en: '1 day', fr: '1 jour' },
   '{n} días': { zh: ['{n} 天', '{n} tiān'], de: '{n} Tage', pt: '{n} dias', en: '{n} days', fr: '{n} jours' },
 };
+
+for (const [es, zh, pinyin, de, pt, en, fr] of MORE) STRINGS[es] ??= { zh: [zh, pinyin], de, pt, en, fr };
 
 const fill = (s: string, vars?: Record<string, string | number>) =>
   vars ? s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? '')) : s;

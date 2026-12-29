@@ -14,7 +14,7 @@ import { Sheet } from '@/components/ui/Sheet';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { Switch } from '@/components/ui/Switch';
 import { hasVoiceFor, speak, ttsSupported } from '@/core/audio';
-import { requestPersistence, updateProfile, type CardKind, type ThemePref } from '@/db';
+import { requestPersistence, updateProfile, type CardKind } from '@/db';
 import { downloadBackup, importData, MAX_BACKUP_BYTES, wipeData } from '@/db/backup';
 import { disableSync, useSyncStore } from '@/db/sync';
 import { useAccount } from '@/core/account/store';
@@ -27,6 +27,7 @@ import { OPCIONES } from '@/core/opciones';
 import { HabitGroup } from './HabitGroup';
 import { PalettePicker } from './PalettePicker';
 import { SyncSection } from './SyncSection';
+import { applyTheme, themeChoice, type ThemeChoice } from './theme';
 
 const VOICE_SAMPLES: Record<string, string> = {
   pt: 'Olá, tudo bem? Muito prazer.',
@@ -103,14 +104,15 @@ export function SettingsPage() {
           </label>
           <div className="px-4 py-3.5">
             <p className="mb-2 font-semibold">Tema</p>
-            <Segmented<ThemePref>
+            <Segmented<ThemeChoice>
               label="Tema"
-              value={profile.theme}
-              onChange={(theme) => void updateProfile({ theme })}
+              value={themeChoice(profile)}
+              onChange={(choice) => void updateProfile(applyTheme(choice, profile))}
               options={[
                 { value: 'system', label: 'Sistema' },
                 { value: 'light', label: 'Claro' },
                 { value: 'dark', label: 'Oscuro' },
+                { value: 'forest', label: 'Bosque' },
               ]}
             />
           </div>

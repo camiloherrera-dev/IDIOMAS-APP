@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { ArrowLeft, Wrench } from '@phosphor-icons/react';
 import { Suspense } from 'react';
 import { useNavigate, useParams } from 'react-router';
@@ -8,6 +9,7 @@ import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 
 export function ToolPage() {
+  const tr = useT();
   const { toolId } = useParams();
   const navigate = useNavigate();
   const { lang } = useActiveLanguage();
@@ -29,7 +31,7 @@ export function ToolPage() {
   return (
     <div>
       <header className="pt-safe flex items-center gap-1 px-3 pb-2">
-        <IconButton label="Volver" onClick={() => navigate(-1)}>
+        <IconButton label={tr('Volver')} onClick={() => navigate(-1)}>
           <ArrowLeft size={22} weight="bold" />
         </IconButton>
         <h1 className="text-xl font-bold tracking-tight">{tool.title}</h1>

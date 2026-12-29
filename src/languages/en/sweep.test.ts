@@ -110,11 +110,11 @@ describe('repaso rápido tras saltar un nivel', () => {
 
   it('el nivel queda pendiente hasta que se termina y no se pisa un repaso empezado', async () => {
     await startSweep('en', 'B1', db);
-    expect(await sweepPendingLevels('en', db)).toEqual(['B1']);
+    expect(await sweepPendingLevels('en', undefined, db)).toEqual(['B1']);
     const [g] = groupsOf(levelTerms(content, 'B1'));
     await applyGroup('en', 'B1', { known: g.map((t) => t.id), unknown: [], failed: [], controls: [] }, content, new Date(), db);
     await startSweep('en', 'B1', db);
     expect((await getSweep('en', 'B1', db))?.known).toBe(g.length);
-    expect(await sweepPendingLevels('zh', db)).toEqual([]);
+    expect(await sweepPendingLevels('zh', undefined, db)).toEqual([]);
   });
 });

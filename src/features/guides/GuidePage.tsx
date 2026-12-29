@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { ArrowLeft, Flag, Target } from '@phosphor-icons/react';
 import { toast } from 'sonner';
 import { lessonsForSkill } from '@/core/lessons';
@@ -11,6 +12,7 @@ import { useActiveLanguage } from '@/hooks/useLanguage';
 import { GuideBody } from './GuideBody';
 
 export function GuidePage() {
+  const tr = useT();
   const { guideId } = useParams();
   const navigate = useNavigate();
   const { lang, content } = useActiveLanguage();
@@ -33,7 +35,7 @@ export function GuidePage() {
   return (
     <article>
       <header className="pt-safe sticky top-0 z-10 flex items-center gap-2 bg-bg/90 px-3 pb-1 backdrop-blur-lg">
-        <IconButton label="Volver" onClick={() => navigate(-1)}>
+        <IconButton label={tr('Volver')} onClick={() => navigate(-1)}>
           <ArrowLeft size={22} weight="bold" />
         </IconButton>
       </header>
@@ -42,7 +44,7 @@ export function GuidePage() {
         <p className="mt-2 text-lg text-ink-2">{guide.summary}</p>
         {guide.level && (
           <span className="mt-3 inline-block rounded-full bg-accent-soft px-2.5 py-1 text-xs font-semibold text-accent">
-            Nivel {guide.level}
+            <Tx k="Nivel" /> {guide.level}
           </span>
         )}
         {practice && (

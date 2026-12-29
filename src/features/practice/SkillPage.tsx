@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { Target } from '@phosphor-icons/react';
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
@@ -12,6 +13,7 @@ import { SessionSummaryView } from '../session/SessionSummaryView';
 
 /** refuerzo de un punto concreto (una estructura gramatical): 10 ejercicios distintos cada vez */
 export function SkillPage() {
+  const tr = useT();
   const { skill = '' } = useParams();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
@@ -42,18 +44,18 @@ export function SkillPage() {
   if (summary) {
     return (
       <SessionSummaryView
-        title="Refuerzo terminado"
+        title={tr('Refuerzo terminado')}
         subtitle={title}
         summary={summary}
         primary={{
-          label: 'Otra ronda',
+          label: tr('Otra ronda'),
           onClick: () => {
             setSummary(null);
             setItems(null);
             setRound((r) => r + 1);
           },
         }}
-        secondary={{ label: 'Ir a Hoy', onClick: () => navigate('/') }}
+        secondary={{ label: tr('Ir a Hoy'), onClick: () => navigate('/') }}
       />
     );
   }

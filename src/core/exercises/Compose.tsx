@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Check, PencilSimpleLine } from '@phosphor-icons/react';
 import { SpeakButton } from '@/components/SpeakButton';
 import { cn } from '@/components/ui/cn';
@@ -58,6 +59,7 @@ export function checkCompose(data: ComposeData, answer: unknown): CheckResult {
 }
 
 function Compose({ data, ctx, answer, setAnswer, status }: ExerciseProps<ComposeData>) {
+  const tr = useT();
   const { lang } = ctx;
   const checked = status === 'checked';
   const a = answer as ComposeAnswer | null;
@@ -69,7 +71,9 @@ function Compose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Compose
   return (
     <div className="flex flex-col gap-5">
       <div>
-        <p className="text-sm font-semibold text-accent">Escritura</p>
+        <p className="text-sm font-semibold text-accent">
+          <Tx k="Escritura" />
+        </p>
         <ExerciseHeading>{data.prompt}</ExerciseHeading>
       </div>
 
@@ -116,7 +120,7 @@ function Compose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Compose
           onChange={(e) => setAnswer(e.target.value.trim() ? { text: e.target.value } : null)}
           rows={5}
           placeholder="Escribe aquí con el teclado de pinyin"
-          aria-label="Tu texto"
+          aria-label={tr('Tu texto')}
           className={cn(
             'w-full resize-none rounded-[var(--radius-control)] bg-surface p-4 text-ink outline-none hairline placeholder:font-sans placeholder:text-base placeholder:text-ink-3 focus:shadow-[inset_0_0_0_2px_var(--c-accent)]',
             han ? 'font-han text-xl leading-relaxed' : 'text-lg',
@@ -136,9 +140,11 @@ function Compose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Compose
 
       {checked && (
         <div className="rounded-[var(--radius-control)] bg-sunken p-4">
-          <p className="text-sm font-semibold text-ink-2">Texto modelo</p>
+          <p className="text-sm font-semibold text-ink-2">
+            <Tx k="Texto modelo" />
+          </p>
           <div className="mt-2 flex items-start gap-3">
-            <SpeakButton text={data.model} locale={lang.locale} size="sm" label="Escuchar el modelo" />
+            <SpeakButton text={data.model} locale={lang.locale} size="sm" label={tr('Escuchar el modelo')} />
             <div className="min-w-0">
               <p lang={lang.locale} className={cn(han ? 'font-han text-lg leading-relaxed' : 'font-medium')}>
                 {data.model}

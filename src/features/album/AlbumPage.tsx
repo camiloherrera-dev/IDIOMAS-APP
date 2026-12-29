@@ -11,7 +11,7 @@ import { isKnown, termsInDeck } from '@/core/srs';
 import type { Term } from '@/core/types';
 import type { CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
-import { Tx } from '@/i18n/Tx';
+import { Tx, useT } from '@/i18n/Tx';
 import { StrokeCanvas } from '@/languages/zh/tools/StrokeTool';
 
 type CharStatus = 0 | 1 | 2 | 3;
@@ -41,6 +41,7 @@ interface CharInfo {
 
 /** álbum de caracteres: todos los caracteres del curso por nivel, coloreados según lo bien que los sabes */
 export function AlbumPage() {
+  const tr = useT();
   const { lang, profile, content } = useActiveLanguage();
   const deck = useLiveQuery(() => (lang && content ? termsInDeck(lang.id, content.legacy) : undefined), [lang?.id, content]);
   const [selected, setSelected] = useState<CharInfo | null>(null);
@@ -72,7 +73,7 @@ export function AlbumPage() {
 
   return (
     <div>
-      <PageHeader title="Biblioteca" right={profile ? <LanguageSwitcher lang={lang} profile={profile} /> : undefined} />
+      <PageHeader title={tr('Biblioteca')} right={profile ? <LanguageSwitcher lang={lang} profile={profile} /> : undefined} />
       <LibraryTabs />
       <div className="px-5 pb-8">
         <section className="card mt-3 p-5" aria-labelledby="album-h">

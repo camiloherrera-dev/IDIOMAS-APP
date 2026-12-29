@@ -1,3 +1,4 @@
+import { Tx } from '@/i18n/Tx';
 import { useEffect } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
 import { TermText } from '@/components/TermText';
@@ -20,7 +21,9 @@ export function IntroCard({ term, lang }: { term: Term; lang: LanguagePack }) {
   const facts = lang.introFacts?.(term) ?? [];
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>Palabra nueva</ExerciseHeading>
+      <ExerciseHeading>
+        <Tx k="Palabra nueva" />
+      </ExerciseHeading>
 
       <div className="card flex flex-col items-center gap-5 px-6 pt-10 pb-8 text-center">
         <TermText lang={lang} term={term} size="xl" />

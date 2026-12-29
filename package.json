@@ -20,7 +20,8 @@
     "test:e2e:permisos": "playwright test -c playwright.permisos.config.ts",
     "unlock-code": "tsx scripts/unlock-code.ts",
     "audio:subir": "node scripts/audio/subir-r2.mjs",
-    "recordatorio:claves": "node scripts/claves-recordatorio.mjs"
+    "recordatorio:claves": "node scripts/claves-recordatorio.mjs",
+    "licencias": "node scripts/licencias.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",

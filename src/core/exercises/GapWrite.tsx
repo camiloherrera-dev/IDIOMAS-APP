@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Play } from '@phosphor-icons/react';
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import { cn } from '@/components/ui/cn';
@@ -47,6 +48,7 @@ export function checkGapWrite(data: GapWriteData, answer: unknown, lang: Pick<La
 
 /** escribir la respuesta exacta: hueco, forma de la palabra, transformación, corrección o dictado */
 function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: ExerciseProps<GapWriteData>) {
+  const tr = useT();
   const { lang } = ctx;
   const inputRef = useRef<HTMLInputElement>(null);
   const value = typeof answer === 'string' ? answer : '';
@@ -91,7 +93,7 @@ function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: Exer
               ? exhausted
                 ? 'Ya no quedan escuchas.'
                 : `${plays === 0 ? 'Toca para escuchar. ' : ''}Se puede escuchar ${limit === 1 ? 'una sola vez' : `${limit} veces`}. Llevas ${plays}.`
-              : 'Escúchala las veces que quieras.'}
+              : tr('Escúchala las veces que quieras.')}
           </p>
         </div>
       )}
@@ -107,7 +109,7 @@ function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: Exer
 
       {data.keyword && (
         <p className="flex items-center gap-2 text-sm text-ink-2">
-          {data.strict ? 'Pista' : data.lead ? 'Palabra clave' : 'Palabra'}
+          {data.strict ? tr('Pista') : data.lead ? tr('Palabra clave') : 'Palabra'}
           <span
             lang={lang.locale}
             className={cn(
@@ -121,7 +123,9 @@ function GapWrite({ data, ctx, answer, setAnswer, status, result, submit }: Exer
       )}
 
       <label className="flex flex-col gap-2">
-        <span className="text-sm font-medium text-ink-2">Tu respuesta</span>
+        <span className="text-sm font-medium text-ink-2">
+          <Tx k="Tu respuesta" />
+        </span>
         <input
           ref={inputRef}
           lang={lang.locale}

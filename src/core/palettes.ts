@@ -147,6 +147,38 @@ export const PALETTES: Palette[] = [
       secondary: 'oklch(0.646 0.184 31)',
     },
   },
+  // el tercer tema de la identidad, junto a papel y tinta: noche de bosque, musgo y corteza
+  {
+    id: 'bosque',
+    name: 'Bosque',
+    native: 'Seki',
+    group: null,
+    description: 'Verde oscuro de bosque, musgo y corteza.',
+    light: {
+      bg: 'oklch(0.955 0.02 140)',
+      surface: 'oklch(0.99 0.009 135)',
+      sunken: 'oklch(0.922 0.028 142)',
+      line: 'oklch(0.872 0.034 145)',
+      ink: 'oklch(0.225 0.03 158)',
+      ink2: 'oklch(0.385 0.035 157)',
+      ink3: 'oklch(0.475 0.035 155)',
+      accent: 'oklch(0.42 0.085 156)',
+      accentInk: 'oklch(0.99 0.009 135)',
+      secondary: 'oklch(0.56 0.105 52)',
+    },
+    dark: {
+      bg: 'oklch(0.225 0.036 160)',
+      surface: 'oklch(0.272 0.043 160)',
+      sunken: 'oklch(0.248 0.039 160)',
+      line: 'oklch(0.37 0.05 158)',
+      ink: 'oklch(0.955 0.017 115)',
+      ink2: 'oklch(0.84 0.03 132)',
+      ink3: 'oklch(0.745 0.035 140)',
+      accent: 'oklch(0.8 0.115 145)',
+      accentInk: 'oklch(0.21 0.04 158)',
+      secondary: 'oklch(0.735 0.105 58)',
+    },
+  },
   // ---------- chino ----------
   palette(
     {
@@ -573,6 +605,8 @@ export const PALETTE_GROUPS: { id: Palette['group']; title: string }[] = [
 export const AUTO_PALETTE = 'auto';
 /** la paleta con la que empieza un perfil nuevo (en modo claro) */
 export const DEFAULT_PALETTE = 'seki';
+/** la paleta del tema Bosque, que se elige como un tema más en Ajustes */
+export const FOREST_PALETTE = 'bosque';
 
 export function getPalette(id: string | undefined): Palette | undefined {
   return id && id !== AUTO_PALETTE ? PALETTES.find((p) => p.id === id) : undefined;

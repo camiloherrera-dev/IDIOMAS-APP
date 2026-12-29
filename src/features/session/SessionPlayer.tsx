@@ -15,7 +15,7 @@ import type { SessionProgress } from '@/core/lessons/paused';
 import type { CheckResult, ExerciseContext, LanguageContent, LanguagePack } from '@/core/types';
 import { GuideBody } from '@/features/guides/GuideBody';
 import { useProfile } from '@/hooks/useProfile';
-import { Tx } from '@/i18n/Tx';
+import { Tx, useT } from '@/i18n/Tx';
 import { useSessionShortcuts, useShortcutHelp } from '@/core/keys';
 import { scrollPageTop, useScrollTop } from '@/hooks/useScrollTop';
 import { IntroCard } from './IntroCard';
@@ -66,6 +66,7 @@ interface QueueEntry {
 }
 
 export function SessionPlayer({ lang, content, items, onFinish, onExit, exam, resume, onProgress }: Props) {
+  const tr = useT();
   const profile = useProfile();
   const reduce = useReducedMotion();
   const [queue, setQueue] = useState<QueueEntry[]>(() =>
@@ -339,7 +340,7 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam, re
             {entry.retry && (
               <p className="mb-4 inline-flex items-center gap-1.5 rounded-full bg-warn-soft px-3 py-1 text-sm font-semibold text-ink">
                 <ArrowCounterClockwise size={14} weight="bold" />
-                Repaso de un error
+                <Tx k="Repaso de un error" />
               </p>
             )}
             {entry.item.kind === 'intro' ? (
@@ -352,7 +353,9 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam, re
               </div>
             ) : entry.item.kind === 'guide' ? (
               <div>
-                <p className="text-sm font-semibold text-accent">Antes de practicar</p>
+                <p className="text-sm font-semibold text-accent">
+                  <Tx k="Antes de practicar" />
+                </p>
                 <h1 className="mt-1 text-2xl leading-tight font-bold tracking-tight text-balance">{entry.item.guide.title}</h1>
                 <p className="mt-2 text-ink-2">{entry.item.guide.summary}</p>
                 <GuideBody body={entry.item.guide.body.split(/\n## Ejemplos\n/)[0]} lang={lang} className="mt-5" keepPage />
@@ -400,7 +403,9 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam, re
                 <Tx k="Continuar" />
               </Button>
             ) : plugin?.autoSubmit ? (
-              <p className="flex h-14 items-center justify-center text-sm text-ink-3">Toca una palabra y luego su pareja</p>
+              <p className="flex h-14 items-center justify-center text-sm text-ink-3">
+                <Tx k="Toca una palabra y luego su pareja" />
+              </p>
             ) : (
               <Button size="lg" disabled={answer === null} onClick={() => check()}>
                 <Tx k={exam ? 'Siguiente' : 'Comprobar'} />
@@ -414,21 +419,21 @@ export function SessionPlayer({ lang, content, items, onFinish, onExit, exam, re
       <Sheet
         open={confirmExit}
         onClose={() => setConfirmExit(false)}
-        title={exam ? '¿Salir de la prueba?' : '¿Salir de la sesión?'}
+        title={exam ? tr('¿Salir de la prueba?') : tr('¿Salir de la sesión?')}
       >
         <p className="px-2 pb-5 text-ink-2">
           {exam
             ? 'La prueba no se guardará y, si es una prueba de nivel, cuenta como un intento.'
             : onProgress
-              ? 'Tu avance queda guardado: al volver puedes retomarla donde ibas.'
+              ? tr('Tu avance queda guardado: al volver puedes retomarla donde ibas.')
               : 'Lo que llevas de esta sesión no se guardará.'}
         </p>
         <div className="grid gap-2.5 pb-2">
           <Button size="lg" onClick={() => setConfirmExit(false)}>
-            Seguir estudiando
+            <Tx k="Seguir estudiando" />
           </Button>
           <Button size="lg" variant={onProgress ? 'secondary' : 'danger'} onClick={onExit}>
-            Salir
+            <Tx k="Salir" />
           </Button>
         </div>
       </Sheet>
@@ -459,7 +464,9 @@ function FeedbackPanel({ result, reduce }: { result: CheckResult; reduce: boolea
           {result.feedback && <p className="text-ink">{result.feedback}</p>}
           {result.solution && (!ok || result.partial) && (
             <p className="mt-1 text-ink">
-              <span className="text-ink-2">Respuesta: </span>
+              <span className="text-ink-2">
+                <Tx k="Respuesta:" />{' '}
+              </span>
               <strong className="font-semibold">{result.solution}</strong>
             </p>
           )}
@@ -470,6 +477,7 @@ function FeedbackPanel({ result, reduce }: { result: CheckResult; reduce: boolea
 }
 
 function ComboBadge({ combo }: { combo: number }) {
+  const tr = useT();
   const reduce = useReducedMotion();
   return (
     <div className="flex w-14 justify-end" aria-live="polite">
@@ -482,7 +490,7 @@ function ComboBadge({ combo }: { combo: number }) {
             exit={{ opacity: 0 }}
             transition={{ type: 'spring', duration: 0.35, bounce: 0.3 }}
             className="flex items-center gap-0.5 text-sm font-bold text-accent tabular-nums"
-            aria-label={`${combo} aciertos seguidos`}
+            aria-label={tr('{n} aciertos seguidos', { n: combo })}
           >
             <Lightning size={16} weight="fill" />
             {combo}

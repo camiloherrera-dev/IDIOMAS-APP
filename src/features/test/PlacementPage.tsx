@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Compass } from '@phosphor-icons/react';
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router';
@@ -30,6 +31,7 @@ import { SkillLevels } from './SkillLevels';
  * habilidad. Recomienda un nivel; no desbloquea nada por sí sola.
  */
 export function PlacementPage() {
+  const tr = useT();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
   const levels = useMemo(() => (content ? placementLevels(content) : []), [content]);
@@ -53,7 +55,11 @@ export function PlacementPage() {
           icon={<Compass size={28} weight="fill" />}
           title="Sin prueba de ubicación"
           body={`${lang.name} todavía no tiene banco de preguntas para ubicarte. Empieza por el primer nivel o usa «Ya lo sé» en la ruta.`}
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -110,11 +116,11 @@ export function PlacementPage() {
             </Button>
           ) : (
             <Button size="lg" onClick={() => navigate('/ruta')}>
-              Ir a la ruta
+              <Tx k="Ir a la ruta" />
             </Button>
           )}
           <Button size="lg" variant="ghost" onClick={() => navigate(below.length > 0 ? '/ruta' : '/')}>
-            {below.length > 0 ? 'Ir a la ruta' : 'Ir a Hoy'}
+            {below.length > 0 ? tr('Ir a la ruta') : tr('Ir a Hoy')}
           </Button>
         </div>
       </div>
@@ -170,10 +176,10 @@ export function PlacementPage() {
         action={
           <div className="grid gap-2.5">
             <Button size="lg" onClick={() => start(first, 1)}>
-              Empezar
+              <Tx k="Empezar" />
             </Button>
             <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
-              Volver
+              <Tx k="Volver" />
             </Button>
           </div>
         }

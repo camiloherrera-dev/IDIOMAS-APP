@@ -1,3 +1,4 @@
+import { Tx, langWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { CaretRight } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Link } from 'react-router';
@@ -11,6 +12,8 @@ const short = (name: string) => name.split(' · ')[0];
 
 /** cuánto del curso del idioma lleva el estudiante: una barra con un tramo por nivel */
 export function CourseProgressCard({ lang, content }: { lang: LanguagePack; content: LanguageContent }) {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const p = useLiveQuery(async () => {
     const progress = await db.lessonProgress.where('langId').equals(lang.id).toArray();
     const completed = new Set(progress.map((r) => r.lessonId));
@@ -30,7 +33,7 @@ export function CourseProgressCard({ lang, content }: { lang: LanguagePack; cont
     <section className="card p-5" aria-labelledby="curso-h" data-testid="avance-curso">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="curso-h" className="font-bold tracking-tight">
-          Tu avance en {lang.name.toLowerCase()}
+          <Tx k="Tu avance en {n}" vars={{ n: langWord(lang, immersion) }} />
         </h2>
         <span className="text-[1.5rem] leading-none font-bold tracking-tight tabular-nums">
           {p.done > 0 && pct === 0 ? '<1' : pct} %
@@ -38,10 +41,10 @@ export function CourseProgressCard({ lang, content }: { lang: LanguagePack; cont
       </div>
       <p className="mt-1 text-sm text-ink-2">
         {finished
-          ? 'Terminaste todas las lecciones del curso.'
+          ? tr('Terminaste todas las lecciones del curso.')
           : p.leftInCurrent === 1
-            ? `Te falta 1 lección para terminar ${name(p.current)}.`
-            : `Vas en ${name(p.current)}: te faltan ${p.leftInCurrent} lecciones para terminarlo.`}
+            ? tr('Te falta 1 lección para terminar {l}.', { l: name(p.current) })
+            : tr('Vas en {l}: te faltan {n} lecciones para terminarlo.', { l: name(p.current), n: p.leftInCurrent })}
       </p>
 
       <div
@@ -74,10 +77,10 @@ export function CourseProgressCard({ lang, content }: { lang: LanguagePack; cont
         className="mt-3 -mx-2 flex items-center justify-between gap-3 rounded-[0.7rem] px-2 py-1 text-sm text-ink-2 pressable"
       >
         <span className="tabular-nums">
-          {p.done} de {p.total} lecciones del curso
+          <Tx k="{a} de {b} lecciones del curso" vars={{ a: p.done, b: p.total }} />
         </span>
         <span className="inline-flex items-center gap-1 font-semibold text-accent">
-          Ver la ruta <CaretRight size={12} weight="bold" />
+          <Tx k="Ver la ruta" /> <CaretRight size={12} weight="bold" />
         </span>
       </Link>
     </section>

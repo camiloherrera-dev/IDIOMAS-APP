@@ -3,6 +3,7 @@ import { lessonPace, projectFinish, requiredUpTo } from '@/core/lessons/pace';
 import { weakSkills } from '@/core/skills';
 import { isCognate } from '@/core/cognates';
 import { coverageOf, isKnown, kindOf, State, termsInDeck } from '@/core/srs';
+import { mostFailed } from '@/core/srs/failed';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import { db, type Profile } from '@/db';
 
@@ -12,12 +13,13 @@ import { db, type Profile } from '@/db';
  */
 export async function buildTutorContext(lang: LanguagePack, content: LanguageContent, profile: Profile): Promise<string> {
   const terms = termMap(content);
-  const [deck, cards, progress, weak, stats] = await Promise.all([
+  const [deck, cards, progress, weak, stats, failed] = await Promise.all([
     termsInDeck(lang.id, content.legacy),
     db.cards.where('langId').equals(lang.id).toArray(),
     db.lessonProgress.where('langId').equals(lang.id).toArray(),
     weakSkills(lang.id),
     db.dailyStats.where('langId').equals(lang.id).toArray(),
+    mostFailed(lang.id),
   ]);
   const completed = new Set(progress.map((p) => p.lessonId));
   const last = progress.reduce<(typeof progress)[number] | undefined>(
@@ -34,11 +36,10 @@ export async function buildTutorContext(lang: LanguagePack, content: LanguageCon
     .sort((a, b) => (b.last_review ?? 0) - (a.last_review ?? 0))
     .slice(0, 80)
     .flatMap((c) => word(c.termId) ?? []);
-  const hard = cards
-    .filter((c) => c.suspended || c.lapses >= 3)
-    .sort((a, b) => b.lapses - a.lapses)
-    .slice(0, 25)
-    .flatMap((c) => word(c.termId) ?? []);
+  // las apartadas por fallarlas demasiado y las mismas que muestra «Las que más fallas» en Repasar
+  const apart = cards.filter((c) => c.suspended && !c.retired).sort((a, b) => b.lapses - a.lapses);
+  const hard = [...new Set([...failed.map((f) => f.card), ...apart].flatMap((c) => word(c.termId) ?? []))].slice(0, 25);
+  const list = (words: string[]) => words.join(lang.script === 'hanzi' ? '、' : ', ') || 'Ninguna.';
   const recent = recog
     .filter((c) => c.state !== State.New)
     .sort((a, b) => b.createdAt - a.createdAt)
@@ -105,12 +106,12 @@ export async function buildTutorContext(lang: LanguagePack, content: LanguageCon
   );
   lines.push('');
   lines.push('## Palabras nuevas recientes');
-  lines.push(recent.join('、') || 'Ninguna.');
+  lines.push(list(recent));
   lines.push('');
   lines.push('## Palabras en aprendizaje (úsalas en el calentamiento y los juegos de rol)');
-  lines.push(learning.join('、') || 'Ninguna.');
+  lines.push(list(learning));
   lines.push('');
   lines.push('## Palabras que más falla');
-  lines.push(hard.join('、') || 'Ninguna.');
+  lines.push(list(hard));
   return lines.join('\n');
 }

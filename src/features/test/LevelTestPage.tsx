@@ -1,3 +1,4 @@
+import { Tx, levelWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { Exam } from '@phosphor-icons/react';
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router';
@@ -38,8 +39,10 @@ function skillRows(items: SessionItem[], summary: SessionSummary, levelShort: st
   return scoreBySkill(graded).map((r) => ({ ...r, ...levelVerdict(r.pct, PASS_SCORE, levelShort) }));
 }
 
-/** prueba para saltar un nivel: si se aprueba, el nivel queda completo y sus palabras entran al mazo como sabidas */
+/** prueba para saltar un nivel: si se aprueba, el nivel queda completo y sus palabras se deciden en el repaso rápido */
 export function LevelTestPage() {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const { level = '' } = useParams();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
@@ -47,14 +50,14 @@ export function LevelTestPage() {
   const sim = useSearchParams()[0].get('simulacro') === '1';
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [started, setStarted] = useState(false);
-  const [result, setResult] = useState<{ summary: SessionSummary; passed: boolean; words: number; lessons: number } | null>(null);
+  const [result, setResult] = useState<{ summary: SessionSummary; passed: boolean; lessons: number } | null>(null);
 
   const banked = Boolean(content && (hasExam(content, level) || (sim && hasFormatSim(content, level))));
   useEffect(() => {
     if (lang && content && !items && !banked) setItems(buildLevelTest(content, level, lang));
   }, [lang, content, level, items, banked]);
 
-  const name = lang?.levels.find((l) => l.id === level)?.name ?? level;
+  const name = levelWord(lang?.levels.find((l) => l.id === level)?.name ?? level, immersion);
   const short = name.split(' · ')[0];
   // idioma con banco de ítems (inglés): prueba exigente por partes (PLAN_CURSO_INGLES.md, 6.3 y 6.5)
   if (lang && content && banked) {
@@ -65,7 +68,7 @@ export function LevelTestPage() {
         content={content}
         level={level}
         mode={sim ? 'sim' : 'test'}
-        heading={sim ? `Simulacro de ${name}` : `Prueba de ${name}`}
+        heading={sim ? tr('Simulacro de {n}', { n: name }) : tr('Prueba de {n}', { n: name })}
         reward={`Si apruebas, ${name} queda completo y haces un repaso rápido de sus palabras.`}
         onDone={async (score, summary) => {
           const pct = `${Math.round(score.total * 100)} %`;
@@ -75,27 +78,27 @@ export function LevelTestPage() {
             return {
               title: pct,
               subtitle: `Simulacro de ${name}. ${score.passed ? 'Vas por encima de la referencia.' : 'Todavía por debajo de la referencia.'} Tu ruta y tu mazo no cambiaron.`,
-              primary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
-              secondary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
+              primary: { label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) },
+              secondary: { label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) },
             };
           }
           if (score.passed) {
             // con banco de ítems las palabras no entran todas al mazo: se decide una por una en el repaso rápido (plan 6.4)
             const r = await completeLevelTest(lang.id, content, level, summary, false);
             return {
-              title: `${name} superado`,
+              title: tr('{n} superado', { n: name }),
               subtitle: `Sacaste ${pct}. Marcamos ${r.lessons} lecciones como completas. Falta un paso: un repaso rápido de las palabras del nivel, para que solo entren al repaso las que de verdad no sabes.`,
-              primary: { label: 'Hacer el repaso rápido', onClick: () => navigate(`/barrido/${level}`, { replace: true }) },
-              secondary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
+              primary: { label: tr('Hacer el repaso rápido'), onClick: () => navigate(`/barrido/${level}`, { replace: true }) },
+              secondary: { label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) },
             };
           }
           await completePractice(lang.id, summary, 'test');
           const low = score.byPart.filter((p) => score.weak.includes(p.id)).map((p) => p.title.toLowerCase());
           return {
-            title: 'Todavía no',
+            title: tr('Todavía no'),
             subtitle: `Sacaste ${pct}. ${low.length ? `Quedaron por debajo del 65 %: ${low.join(', ')}. ` : ''}Puedes estudiar el nivel o repetir la prueba en 24 horas, con otras preguntas.`,
-            primary: { label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) },
-            secondary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+            primary: { label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) },
+            secondary: { label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) },
           };
         }}
       />
@@ -111,7 +114,11 @@ export function LevelTestPage() {
           icon={<Exam size={28} weight="fill" />}
           title="No hay prueba para este nivel"
           body="El nivel no existe o todavía no tiene suficientes palabras."
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -131,8 +138,8 @@ export function LevelTestPage() {
         }
         summary={result.summary}
         notice={<SkillLevels rows={skillRows(items, result.summary, short)} note={skillNote(short)} />}
-        primary={{ label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) }}
-        secondary={{ label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) }}
+        primary={{ label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) }}
+        secondary={{ label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) }}
       />
     );
   }
@@ -141,16 +148,24 @@ export function LevelTestPage() {
     const pct = Math.round((result.summary.correctFirstTry / Math.max(1, result.summary.answered)) * 100);
     return (
       <SessionSummaryView
-        title={result.passed ? `${name} superado` : 'Todavía no'}
+        title={result.passed ? tr('{n} superado', { n: name }) : tr('Todavía no')}
         subtitle={
           result.passed
-            ? `Acertaste el ${pct} %. Marcamos ${result.lessons} lecciones como completas y ${result.words} palabras entraron al repaso como sabidas: irán saliendo en las próximas tres semanas para comprobarlas.`
+            ? `Acertaste el ${pct} %. Marcamos ${result.lessons} lecciones como completas. Falta un paso: un repaso rápido de las palabras del nivel, para que solo entren al repaso las que de verdad no sabes.`
             : `Acertaste el ${pct} % y hacen falta ${Math.round(PASS_SCORE * 100)} %. Puedes estudiar el nivel o repetir la prueba cuando quieras.`
         }
         summary={result.summary}
         notice={<SkillLevels rows={skillRows(items, result.summary, short)} note={skillNote(short)} />}
-        primary={{ label: 'Ir a la ruta', onClick: () => navigate('/ruta', { replace: true }) }}
-        secondary={{ label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) }}
+        primary={
+          result.passed
+            ? { label: tr('Hacer el repaso rápido'), onClick: () => navigate(`/barrido/${level}`, { replace: true }) }
+            : { label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) }
+        }
+        secondary={
+          result.passed
+            ? { label: tr('Ir a la ruta'), onClick: () => navigate('/ruta', { replace: true }) }
+            : { label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) }
+        }
       />
     );
   }
@@ -160,15 +175,15 @@ export function LevelTestPage() {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={<Exam size={28} weight="fill" />}
-          title={sim ? `Simulacro de ${name}` : `Prueba de ${name}`}
+          title={sim ? tr('Simulacro de {n}', { n: name }) : tr('Prueba de {n}', { n: name })}
           body={`${items.filter((i) => i.kind === 'exercise').length} preguntas en tres partes, como el examen: escucha, lectura y escritura. Unos 10 minutos. ${sim ? 'Solo mide cómo vas: no marca lecciones ni cambia tu mazo.' : `Con ${Math.round(PASS_SCORE * 100)} % o más al primer intento, el nivel queda completo y puedes seguir con el siguiente. Si no, no pasa nada.`}`}
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => setStarted(true)}>
-                {sim ? 'Empezar el simulacro' : 'Empezar la prueba'}
+                {sim ? tr('Empezar el simulacro') : tr('Empezar la prueba')}
               </Button>
               <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
-                Volver
+                <Tx k="Volver" />
               </Button>
             </div>
           }
@@ -189,10 +204,12 @@ export function LevelTestPage() {
         if (sim) {
           void recordSimulacro(lang.id, level, score)
             .then(() => completePractice(lang.id, summary, 'test'))
-            .then(() => setResult({ summary, passed, words: 0, lessons: 0 }));
+            .then(() => setResult({ summary, passed, lessons: 0 }));
         } else if (passed)
-          void completeLevelTest(lang.id, content, level, summary).then((r) => setResult({ summary, passed, ...r }));
-        else void completePractice(lang.id, summary, 'test').then(() => setResult({ summary, passed, words: 0, lessons: 0 }));
+          void completeLevelTest(lang.id, content, level, summary, false).then((r) =>
+            setResult({ summary, passed, lessons: r.lessons }),
+          );
+        else void completePractice(lang.id, summary, 'test').then(() => setResult({ summary, passed, lessons: 0 }));
       }}
     />
   );

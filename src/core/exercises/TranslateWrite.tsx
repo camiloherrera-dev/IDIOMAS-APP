@@ -1,3 +1,4 @@
+import { Tx, langWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { useEffect, useRef } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
 import { cn } from '@/components/ui/cn';
@@ -8,6 +9,8 @@ import { ListenControls } from './ListenControls';
 import { ExerciseHeading } from './shared';
 
 function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }: ExerciseProps<TranslateWriteData>) {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const { lang } = ctx;
   const toTarget = data.direction === 'to-target';
   const inputRef = useRef<HTMLTextAreaElement>(null);
@@ -24,10 +27,10 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
         {data.question
           ? data.question
           : data.audioText
-            ? 'Escucha y escríbelo'
+            ? tr('Escucha y escríbelo')
             : toTarget
-              ? `Escríbelo en ${lang.name.toLowerCase()}`
-              : 'Escríbelo en español'}
+              ? tr('Escríbelo en {n}', { n: langWord(lang, immersion) })
+              : tr('Escríbelo en español')}
       </ExerciseHeading>
 
       {data.audioText ? (
@@ -53,7 +56,9 @@ function TranslateWrite({ data, ctx, answer, setAnswer, status, result, submit }
       {data.context && <p className="-mt-3 text-ink-2">{data.context}</p>}
 
       <label className="flex flex-col gap-2">
-        <span className="text-sm font-medium text-ink-2">Tu respuesta</span>
+        <span className="text-sm font-medium text-ink-2">
+          <Tx k="Tu respuesta" />
+        </span>
         <textarea
           ref={inputRef}
           lang={toTarget ? lang.locale : 'es'}

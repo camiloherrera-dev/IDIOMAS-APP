@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { warmLesson } from '@/core/audio/warm';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useCallback, useState } from 'react';
@@ -24,6 +25,7 @@ import { FirstSeal } from '../session/FirstSeal';
 import { SessionSummaryView } from '../session/SessionSummaryView';
 
 export function LessonPage() {
+  const tr = useT();
   const { lessonId = '' } = useParams();
   const navigate = useNavigate();
   const langId = lessonId.split('-')[0];
@@ -99,7 +101,11 @@ export function LessonPage() {
           icon={<MapTrifold size={28} weight="fill" />}
           title="Lección no encontrada"
           body="Puede que el enlace sea de una versión anterior del curso."
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -108,7 +114,7 @@ export function LessonPage() {
     return (
       <>
         <ScreenSkeleton />
-        <Sheet open={Boolean(paused)} onClose={leave} title="¿Retomar la lección?">
+        <Sheet open={Boolean(paused)} onClose={leave} title={tr('¿Retomar la lección?')}>
           {paused && ref && (
             <ResumeChoice
               title={ref.lesson.title}
@@ -134,7 +140,7 @@ export function LessonPage() {
     const accuracy = result.summary.answered ? result.summary.correctFirstTry / result.summary.answered : 1;
     return (
       <SessionSummaryView
-        title={accuracy === 1 ? 'Lección perfecta' : 'Lección completada'}
+        title={accuracy === 1 ? tr('Lección perfecta') : tr('Lección completada')}
         subtitle={ref.lesson.title}
         summary={{ ...result.summary, xp: result.completion.xp }}
         newWords={result.completion.newWords}
@@ -142,10 +148,10 @@ export function LessonPage() {
         notice={following?.lesson.kind === 'vocab' ? <StudyLoadNotice load={studyLoad} /> : undefined}
         primary={
           following
-            ? { label: 'Siguiente lección', onClick: () => navigate(`/leccion/${following.lesson.id}`, { replace: true }) }
-            : { label: 'Volver a la ruta', onClick: () => navigate('/ruta') }
+            ? { label: tr('Siguiente lección'), onClick: () => navigate(`/leccion/${following.lesson.id}`, { replace: true }) }
+            : { label: tr('Volver a la ruta'), onClick: () => navigate('/ruta') }
         }
-        secondary={{ label: 'Ir a Hoy', onClick: () => navigate('/') }}
+        secondary={{ label: tr('Ir a Hoy'), onClick: () => navigate('/') }}
       />
     );
   }
@@ -180,6 +186,7 @@ function ResumeChoice({
   onResume: () => void;
   onRestart: () => void;
 }) {
+  const tr = useT();
   const { pos, queue } = progress;
   return (
     <>
@@ -187,8 +194,8 @@ function ResumeChoice({
         <p className="font-semibold">{title}</p>
         <p className="mt-0.5 text-ink-2">
           {pos < queue.length
-            ? `Ibas en la tarjeta ${pos + 1} de ${queue.length}.`
-            : 'Ya la respondiste toda: falta ver el resultado.'}
+            ? tr('Ibas en la tarjeta {a} de {b}.', { a: pos + 1, b: queue.length })
+            : tr('Ya la respondiste toda: falta ver el resultado.')}
         </p>
         <div className="mt-3 h-2 overflow-hidden rounded-full bg-sunken" aria-hidden>
           <div className="h-full rounded-full bg-accent" style={{ width: `${Math.max(4, (pos / queue.length) * 100)}%` }} />
@@ -196,10 +203,10 @@ function ResumeChoice({
       </div>
       <div className="grid gap-2.5 pb-2">
         <Button size="lg" onClick={onResume}>
-          Retomar donde iba
+          <Tx k="Retomar donde iba" />
         </Button>
         <Button size="lg" variant="secondary" onClick={onRestart}>
-          Empezar de nuevo
+          <Tx k="Empezar de nuevo" />
         </Button>
       </div>
     </>

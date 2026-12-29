@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Microphone, Stop } from '@phosphor-icons/react';
 import { useEffect, useRef, useState } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
@@ -10,6 +11,7 @@ type Rating = 'ok' | 'again';
 
 /** grabarse y compararse con el modelo; la grabación no sale del dispositivo ni se guarda */
 function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<SpeakRecordData>) {
+  const tr = useT();
   const han = ctx.lang.script === 'hanzi';
   const [state, setState] = useState<'idle' | 'recording' | 'done' | 'denied'>('idle');
   const [url, setUrl] = useState<string | null>(null);
@@ -56,7 +58,7 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
   const text = cn('leading-relaxed', han ? 'font-han text-2xl font-medium' : 'text-2xl font-semibold');
   return (
     <div className="flex flex-col gap-5">
-      <ExerciseHeading>{data.mode === 'read' ? 'Lee en voz alta' : 'Responde en voz alta'}</ExerciseHeading>
+      <ExerciseHeading>{data.mode === 'read' ? tr('Lee en voz alta') : tr('Responde en voz alta')}</ExerciseHeading>
       <div className="flex items-start gap-3 rounded-[var(--radius-control)] bg-surface p-4 hairline">
         <SpeakButton text={data.prompt} locale={ctx.lang.locale} />
         <p lang={ctx.lang.locale} className={text}>
@@ -72,7 +74,7 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
               onClick={stop}
               className="pressable flex min-h-14 items-center justify-center gap-2 rounded-[var(--radius-control)] bg-bad text-white font-semibold"
             >
-              <Stop size={20} weight="fill" /> Parar la grabación
+              <Stop size={20} weight="fill" /> <Tx k="Parar la grabación" />
             </button>
           ) : (
             <button
@@ -82,7 +84,7 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
               onClick={() => void start()}
               className="pressable flex min-h-14 items-center justify-center gap-2 rounded-[var(--radius-control)] bg-accent-soft font-semibold text-accent"
             >
-              <Microphone size={20} weight="fill" /> {state === 'done' ? 'Grabar otra vez' : 'Grabarme'}
+              <Microphone size={20} weight="fill" /> {state === 'done' ? tr('Grabar otra vez') : tr('Grabarme')}
             </button>
           )
         ) : (
@@ -92,7 +94,7 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
               : 'Este navegador no puede grabar: dilo en voz alta y valórate igual.'}
           </p>
         )}
-        {url && <audio controls src={url} className="w-full" aria-label="Tu grabación" />}
+        {url && <audio controls src={url} className="w-full" aria-label={tr('Tu grabación')} />}
       </div>
 
       {/* valorarse no exige grabar: se puede decir en voz alta (o saltarlo) y seguir */}
@@ -105,8 +107,8 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
           </p>
           {(
             [
-              ['ok', 'Se entendía bien'],
-              ['again', 'Tengo que repetirlo'],
+              ['ok', tr('Se entendía bien')],
+              ['again', tr('Tengo que repetirlo')],
             ] as [Rating, string][]
           ).map(([v, label]) => (
             <button
@@ -130,7 +132,7 @@ function SpeakRecord({ data, ctx, answer, setAnswer, status }: ExerciseProps<Spe
       {(checked || state === 'done') && (
         <div className="rounded-[var(--radius-control)] bg-sunken p-3">
           <div className="flex items-start gap-3">
-            <SpeakButton text={data.model} locale={ctx.lang.locale} size="sm" label="Escuchar el modelo" />
+            <SpeakButton text={data.model} locale={ctx.lang.locale} size="sm" label={tr('Escuchar el modelo')} />
             <p lang={ctx.lang.locale} className={cn(han ? 'font-han text-lg' : 'text-lg', 'font-medium')}>
               {data.model}
             </p>

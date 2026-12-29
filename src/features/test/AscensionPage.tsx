@@ -1,3 +1,4 @@
+import { Tx, levelWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { hankoAsset, stampImages } from '@/components/hanko/SealStamp';
 import { preloadImages } from '@/core/preload';
 import { Crown, LockSimple, Sparkle } from '@phosphor-icons/react';
@@ -7,7 +8,7 @@ import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { ascend, recordSimulacro } from '@/core/gamification/actions';
-import { ASCENT_SCORE, RANKS } from '@/core/gamification/ranks';
+import { ASCENT_SCORE, RANKS, sealName } from '@/core/gamification/ranks';
 import { buildLevelTest, type SessionItem } from '@/core/lessons';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useRank } from '@/hooks/useRank';
@@ -20,6 +21,8 @@ import { SessionSummaryView } from '../session/SessionSummaryView';
 
 /** prueba de ascenso: la prueba del nivel con 70 % para subir al rango siguiente */
 export function AscensionPage() {
+  const immersion = Boolean(useImmersionLang());
+  const tr = useT();
   const { lang, content } = useActiveLanguage();
   const rank = useRank(lang, content);
   const navigate = useNavigate();
@@ -59,8 +62,11 @@ export function AscensionPage() {
         from={result.from}
         reason={
           result.score === undefined
-            ? 'Dominaste lo que enseña el curso'
-            : `Aprobaste la prueba de ${result.level ?? rank.nextLevel?.name ?? 'nivel'} con ${Math.round(result.score * 100)} %`
+            ? tr('Dominaste lo que enseña el curso')
+            : tr('Aprobaste la prueba de {n} con {p} %', {
+                n: levelWord(result.level ?? rank.nextLevel?.name ?? 'nivel', immersion),
+                p: Math.round(result.score * 100),
+              })
         }
         level={result.score === undefined ? undefined : (result.level ?? rank.nextLevel?.name)?.split(' · ')[0]}
         onProfile={() => navigate('/perfil', { replace: true })}
@@ -75,8 +81,8 @@ export function AscensionPage() {
         title={`${Math.round(result.score * 100)} %`}
         subtitle={`Para ascender hace falta ${Math.round(ASCENT_SCORE * 100)} %. Repasa lo que fallaste y vuelve a intentarlo cuando quieras: la prueba cambia cada vez.`}
         summary={result.summary}
-        primary={{ label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) }}
-        secondary={{ label: 'Ver mi rango', onClick: () => navigate('/perfil', { replace: true }) }}
+        primary={{ label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) }}
+        secondary={{ label: tr('Ver mi rango'), onClick: () => navigate('/perfil', { replace: true }) }}
       />
     );
   }
@@ -88,7 +94,7 @@ export function AscensionPage() {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={rank.canAscend ? <Sparkle size={28} weight="fill" /> : <LockSimple size={28} weight="fill" />}
-          title={`Sello de ${next.es} (maestría)`}
+          title={`${sealName(rank.rank + 1, lang.id, immersion)} (maestría)`}
           body={
             <>
               <span className="block">El curso no tiene más niveles: este sello se gana dominando lo que ya enseña.</span>
@@ -120,7 +126,9 @@ export function AscensionPage() {
                 Sellar el {next.es}
               </Button>
             ) : (
-              <Button onClick={() => navigate('/perfil')}>Ver mi rango</Button>
+              <Button onClick={() => navigate('/perfil')}>
+                <Tx k="Ver mi rango" />
+              </Button>
             )
           }
         />
@@ -133,9 +141,13 @@ export function AscensionPage() {
       <div className="pt-safe">
         <EmptyState
           icon={<Crown size={28} weight="fill" />}
-          title="Sello de Jade"
+          title={sealName(RANKS.length - 1, lang.id, immersion)}
           body="Tienes el sello más alto: dominaste todo lo que enseña este curso."
-          action={<Button onClick={() => navigate('/perfil')}>Ver mi rango</Button>}
+          action={
+            <Button onClick={() => navigate('/perfil')}>
+              <Tx k="Ver mi rango" />
+            </Button>
+          }
         />
       </div>
     );
@@ -146,9 +158,13 @@ export function AscensionPage() {
       <div className="pt-safe">
         <EmptyState
           icon={<LockSimple size={28} weight="fill" />}
-          title={`Prueba de ascenso al Sello de ${rank.nextRank.es}`}
+          title={`${tr('Prueba de ascenso')}: ${sealName(rank.rank + 1, lang.id, immersion)}`}
           body={`Se abre cuando termines todas las lecciones de ${rank.nextLevel.name}: llevas ${rank.lessons.done} de ${rank.lessons.total}.`}
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -165,7 +181,7 @@ export function AscensionPage() {
         content={content}
         level={level.id}
         mode="test"
-        heading={`Prueba de ascenso: Sello de ${nextRank.es}`}
+        heading={`${tr('Prueba de ascenso')}: ${sealName(rank.rank + 1, lang.id, immersion)}`}
         reward={`Si apruebas, asciendes al Sello de ${nextRank.es}.`}
         onDone={async (score, summary) => {
           await recordSimulacro(lang.id, level.id, score.total);
@@ -178,17 +194,17 @@ export function AscensionPage() {
           }
           if (ascended || score.passed) {
             return {
-              title: `Sello de ${nextRank.es}`,
+              title: sealName(rank.rank + 1, lang.id, immersion),
               subtitle: `Aprobaste la prueba de ${level.name} con ${Math.round(score.total * 100)} %.`,
-              primary: { label: 'Ver mi rango', onClick: () => navigate('/perfil', { replace: true }) },
-              secondary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
+              primary: { label: tr('Ver mi rango'), onClick: () => navigate('/perfil', { replace: true }) },
+              secondary: { label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) },
             };
           }
           return {
-            title: 'Todavía no',
+            title: tr('Todavía no'),
             subtitle: `Sacaste ${Math.round(score.total * 100)} %. Hace falta 80 % en total y 65 % en cada parte. Repasa lo que fallaste: podrás repetirla en 24 horas, con otras preguntas.`,
-            primary: { label: 'Ir a Hoy', onClick: () => navigate('/', { replace: true }) },
-            secondary: { label: 'Ver mi rango', onClick: () => navigate('/perfil', { replace: true }) },
+            primary: { label: tr('Ir a Hoy'), onClick: () => navigate('/', { replace: true }) },
+            secondary: { label: tr('Ver mi rango'), onClick: () => navigate('/perfil', { replace: true }) },
           };
         }}
       />
@@ -201,15 +217,15 @@ export function AscensionPage() {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={<Sparkle size={28} weight="fill" />}
-          title={`Prueba de ascenso: Sello de ${rank.nextRank.es}`}
+          title={`${tr('Prueba de ascenso')}: ${sealName(rank.rank + 1, lang.id, immersion)}`}
           body={`La prueba de ${rank.nextLevel.name}: ${items.filter((i) => i.kind === 'exercise').length} preguntas de escucha, lectura y escritura. Con ${Math.round(ASCENT_SCORE * 100)} % o más al primer intento asciendes al Sello de ${rank.nextRank.es}. No marca lecciones ni cambia tu mazo.`}
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => setStarted(true)}>
-                Empezar la prueba
+                <Tx k="Empezar la prueba" />
               </Button>
               <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
-                Volver
+                <Tx k="Volver" />
               </Button>
             </div>
           }

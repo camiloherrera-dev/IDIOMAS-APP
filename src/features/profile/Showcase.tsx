@@ -2,14 +2,14 @@ import { CalendarCheck, CaretDown, Crown, Exam, Fire, LockSimple, Target, Trophy
 import { cn } from '@/components/ui/cn';
 import { ACHIEVEMENTS, computeStreak } from '@/core/gamification';
 import { examScale } from '@/core/gamification/missions';
-import { CLASSES, RANKS } from '@/core/gamification/ranks';
 import { firstSealImage } from '@/core/gamification/firstSeal';
 import { hankoAsset } from '@/components/hanko/SealStamp';
 import { ShareButton } from '@/features/share/ShareButton';
 import { getLanguage } from '@/languages';
+import { CLASSES, sealName, title } from '@/core/gamification/ranks';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import type { AchievementRow, DailyStatRow } from '@/db';
-import { Tx } from '@/i18n/Tx';
+import { Tx, levelWord, useImmersionLang, useT } from '@/i18n/Tx';
 
 const fmt = (t: number) => new Date(t).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' });
 
@@ -40,6 +40,8 @@ export function Showcase({
   /** ascensos de rango con la clase que se tenía al ascender */
   ascents?: { n: number; cls: number }[];
 }) {
+  const immersion = Boolean(useImmersionLang());
+  const tr = useT();
   const byId = new Map(marks.map((m) => [m.id, m]));
   const earned = ACHIEVEMENTS.filter((a) => byId.has(a.id)).sort(
     (a, b) => byId.get(b.id)!.unlockedAt - byId.get(a.id)!.unlockedAt,
@@ -72,14 +74,16 @@ export function Showcase({
   return (
     <section className="card p-5" aria-labelledby="vitrina-h">
       <h2 id="vitrina-h" className="font-bold tracking-tight">
-        Vitrina
+        <Tx k="Vitrina" />
       </h2>
-      <p className="text-sm text-ink-3">Todo lo que has ganado, en un solo lugar.</p>
+      <p className="text-sm text-ink-3">
+        <Tx k="Todo lo que has ganado, en un solo lugar." />
+      </p>
 
       <div className="mt-4 grid grid-cols-3 gap-2">
-        <Highlight icon={Trophy} value={`${earned.length}/${ACHIEVEMENTS.length}`} label="estampillas" />
-        <Highlight icon={Crown} value={`${bossWon}/${bossTotal}`} label="medallas de jefe" />
-        <Highlight icon={CalendarCheck} value={String(weeks)} label={weeks === 1 ? 'reto semanal' : 'retos semanales'} />
+        <Highlight icon={Trophy} value={`${earned.length}/${ACHIEVEMENTS.length}`} label={tr('estampillas')} />
+        <Highlight icon={Crown} value={`${bossWon}/${bossTotal}`} label={tr('medallas de jefe')} />
+        <Highlight icon={CalendarCheck} value={String(weeks)} label={tr(weeks === 1 ? 'reto semanal' : 'retos semanales')} />
       </div>
 
       {firstSeals.length > 0 && (
@@ -115,27 +119,31 @@ export function Showcase({
         </>
       )}
 
-      <h3 className="mt-5 text-sm font-bold">Récords</h3>
+      <h3 className="mt-5 text-sm font-bold">
+        <Tx k="Récords" />
+      </h3>
       <ul className="mt-2 grid gap-1.5">
         <li className="flex items-center gap-2.5 text-sm">
           <Fire size={18} weight="fill" className="text-accent" />
-          <span className="flex-1">Mejor racha</span>
-          <span className="font-semibold tabular-nums">
-            {bestStreak} {bestStreak === 1 ? 'día' : 'días'}
+          <span className="flex-1">
+            <Tx k="Mejor racha" />
           </span>
+          <span className="font-semibold tabular-nums">{tr(bestStreak === 1 ? '1 día' : '{n} días', { n: bestStreak })}</span>
         </li>
         <li className="flex items-center gap-2.5 text-sm">
           <Target size={18} weight="fill" className="text-accent" />
-          <span className="flex-1">Mejor racha de meta</span>
-          <span className="font-semibold tabular-nums">
-            {goalBest} {goalBest === 1 ? 'día' : 'días'}
+          <span className="flex-1">
+            <Tx k="Mejor racha de meta" />
           </span>
+          <span className="font-semibold tabular-nums">{tr(goalBest === 1 ? '1 día' : '{n} días', { n: goalBest })}</span>
         </li>
         {ascents.map((a) => (
           <li key={a.n} className="flex items-center gap-2.5 text-sm">
             <Crown size={18} weight="fill" className="text-accent" />
-            <span className="flex-1">Sello de {RANKS[a.n].es}</span>
-            <span className="font-semibold">como {CLASSES[a.cls].es}</span>
+            <span className="flex-1">{sealName(a.n, lang.id, immersion)}</span>
+            <span className="font-semibold">
+              {immersion ? title(a.n - 1, a.cls, lang.id).target : `como ${CLASSES[a.cls].es}`}
+            </span>
           </li>
         ))}
         {sims.map(({ level, sim }) => {
@@ -144,7 +152,9 @@ export function Showcase({
           return (
             <li key={level.id} className="flex items-center gap-2.5 text-sm">
               <Exam size={18} weight="fill" className="text-accent" />
-              <span className="flex-1">Mejor simulacro {level.name}</span>
+              <span className="flex-1">
+                <Tx k="Mejor simulacro" /> {levelWord(level.name, immersion)}
+              </span>
               <span className="font-semibold tabular-nums">
                 {scale ? `${Math.round(best * scale.max)}/${scale.max}` : `${Math.round(best * 100)} %`}
               </span>
@@ -156,7 +166,7 @@ export function Showcase({
       {levels.length > 0 && (
         <>
           <h3 className="mt-5 text-sm font-bold">
-            <Tx k="Jefe de unidad" />: medallas
+            <Tx k="Medallas de unidad" />
           </h3>
           <ul className="mt-2 grid gap-3">
             {levels.map((l) => {
@@ -164,7 +174,7 @@ export function Showcase({
               return (
                 <li key={l.id}>
                   <p className="flex justify-between text-xs text-ink-3">
-                    <span className="font-semibold text-ink-2">{l.name}</span>
+                    <span className="font-semibold text-ink-2">{levelWord(l.name, immersion)}</span>
                     <span className="tabular-nums">
                       {won}/{l.units.length}
                     </span>
@@ -194,9 +204,13 @@ export function Showcase({
         </>
       )}
 
-      <h3 className="mt-5 text-sm font-bold">Estampillas ganadas</h3>
+      <h3 className="mt-5 text-sm font-bold">
+        <Tx k="Estampillas ganadas" />
+      </h3>
       {earned.length === 0 ? (
-        <p className="mt-1 text-sm text-ink-3">Aún ninguno. El primero llega al completar una lección.</p>
+        <p className="mt-1 text-sm text-ink-3">
+          <Tx k="Aún ninguna. La primera llega al completar una lección." />
+        </p>
       ) : (
         <ul className="mt-2 grid grid-cols-2 gap-2">
           {earned.map((a) => (
@@ -204,7 +218,9 @@ export function Showcase({
               <span className="flex size-9 items-center justify-center rounded-full bg-accent text-accent-ink">
                 <Trophy size={18} weight="fill" />
               </span>
-              <p className="mt-2 text-sm font-semibold">{a.title}</p>
+              <p className="mt-2 text-sm font-semibold">
+                <Tx k={a.title} />
+              </p>
               <p className="text-xs leading-snug text-ink-3">{a.description}</p>
               <p className="mt-1 text-[0.7rem] font-medium text-accent">{fmt(byId.get(a.id)!.unlockedAt)}</p>
             </li>
@@ -215,7 +231,7 @@ export function Showcase({
       {locked.length > 0 && (
         <details className="group mt-4">
           <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-semibold text-ink-2">
-            Por ganar ({locked.length})
+            <Tx k="Por ganar" /> ({locked.length})
             <CaretDown size={14} weight="bold" className="transition-transform group-open:rotate-180" />
           </summary>
           <ul className="mt-2 grid grid-cols-2 gap-2">
@@ -224,7 +240,9 @@ export function Showcase({
                 <span className="flex size-9 items-center justify-center rounded-full bg-surface text-ink-3">
                   <LockSimple size={16} weight="fill" />
                 </span>
-                <p className="mt-2 text-sm font-semibold text-ink-2">{a.title}</p>
+                <p className="mt-2 text-sm font-semibold text-ink-2">
+                  <Tx k={a.title} />
+                </p>
                 <p className="text-xs leading-snug text-ink-3">{a.description}</p>
               </li>
             ))}

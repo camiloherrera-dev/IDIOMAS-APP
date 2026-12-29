@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { CaretRight, MagnifyingGlass, Wrench } from '@phosphor-icons/react';
 import { useState } from 'react';
 import { Link } from 'react-router';
@@ -9,6 +10,7 @@ import { useActiveLanguage } from '@/hooks/useLanguage';
 import { ContentError } from '../ContentError';
 
 export function GuidesPage() {
+  const tr = useT();
   const { lang, profile, content, error } = useActiveLanguage();
   const [q, setQ] = useState('');
 
@@ -20,7 +22,7 @@ export function GuidesPage() {
 
   return (
     <div>
-      <PageHeader title="Biblioteca" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <PageHeader title={tr('Biblioteca')} right={<LanguageSwitcher lang={lang} profile={profile} />} />
       <LibraryTabs />
 
       <div className="px-5">

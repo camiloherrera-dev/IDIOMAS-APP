@@ -41,16 +41,18 @@ import {
   reviewPace,
   Rating,
   setSuspended,
+  shuffleQueue,
   State,
   undoGrade,
   type Grade,
   type UndoToken,
   DEFAULT_EXTRA_PER_DAY,
 } from '@/core/srs';
+import { mostFailed } from '@/core/srs/failed';
 import type { CheckResult, Term } from '@/core/types';
 import { db, type CardKind, type CardRow } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
-import { Tx } from '@/i18n/Tx';
+import { Tx, langWord, useImmersionLang, useT } from '@/i18n/Tx';
 import { checkDictation, dictationGap, GAP, listenMode, listenText } from '@/core/listen';
 import { pressSpeak, useShortcutHelp } from '@/core/keys';
 import { useScrollTop } from '@/hooks/useScrollTop';
@@ -103,7 +105,10 @@ export function termsOfLevels(terms: Iterable<Term>, levels: string[]): Set<stri
   return out;
 }
 
-export function ReviewSession({ free = false }: { free?: boolean }) {
+/** `failed`: repaso libre solo con las tarjetas que más falla la persona */
+export function ReviewSession({ free = false, failed = false }: { free?: boolean; failed?: boolean }) {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const { lang, profile, content } = useActiveLanguage();
   const navigate = useNavigate();
   const [params] = useSearchParams();
@@ -136,7 +141,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
     if (!lang || !profile || !content || queue) return;
     void (async () => {
       let q: CardRow[];
-      if (free) {
+      if (failed) {
+        q = shuffleQueue((await mostFailed(lang.id)).map((f) => f.card));
+      } else if (free) {
         const levels = levelsParam.split(',').filter(Boolean);
         const wanted = wordsParam
           ? new Set(wordsParam.split(',').filter(Boolean))
@@ -158,7 +165,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       setQueue(q);
       shownAt.current = Date.now();
     })();
-  }, [lang, profile, content, queue, free, levelsParam, wordsParam]);
+  }, [lang, profile, content, queue, free, failed, levelsParam, wordsParam]);
 
   const card = queue?.[index];
   const term = card ? terms?.get(card.termId) : undefined;
@@ -419,19 +426,21 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
       <div className="pt-safe mx-auto flex min-h-[100dvh] max-w-lg flex-col justify-center px-5">
         <EmptyState
           icon={<CheckCircle size={28} weight="fill" />}
-          title={reviewed ? 'Repaso terminado' : 'Nada que repasar'}
+          title={reviewed ? tr('Repaso terminado') : tr('Nada que repasar')}
           body={
             reviewed
               ? free
                 ? `Repasaste ${reviewed} ${reviewed === 1 ? 'tarjeta' : 'tarjetas'}. Las que fallaste saldrán también en el repaso de mañana.`
                 : `Repasaste ${reviewed} ${reviewed === 1 ? 'tarjeta' : 'tarjetas'}. Vuelve mañana para las siguientes.`
-              : free
-                ? 'No hay tarjetas de esos niveles en tu mazo todavía.'
-                : 'No tienes tarjetas pendientes ahora mismo.'
+              : failed
+                ? 'No tienes tarjetas que falles seguido. Buena señal.'
+                : free
+                  ? 'No hay tarjetas de esos niveles en tu mazo todavía.'
+                  : tr('No tienes tarjetas pendientes ahora mismo.')
           }
           action={
             <Button size="lg" onClick={() => (free ? navigate(-1) : navigate('/', { replace: true }))}>
-              {free ? 'Volver' : 'Ir a Hoy'}
+              {free ? tr('Volver') : tr('Ir a Hoy')}
             </Button>
           }
         />
@@ -449,17 +458,18 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
   return (
     <div className="mx-auto flex min-h-[100dvh] max-w-lg flex-col">
       <header className="pt-safe flex items-center justify-between gap-1 px-3 pb-2">
-        <IconButton label="Terminar repaso" onClick={() => navigate(-1)}>
+        <IconButton label={tr('Terminar repaso')} onClick={() => navigate(-1)}>
           <X size={22} weight="bold" />
         </IconButton>
         <p className="flex-1 text-center text-sm font-semibold text-ink-2 tabular-nums" aria-live="polite">
-          {free && 'Libre · '}
-          {dictation ? 'Dictado' : KIND_LABEL[kind]} · {remaining} {remaining === 1 ? 'restante' : 'restantes'}
+          {failed ? `${tr('Las que más fallas')} · ` : free && 'Libre · '}
+          {dictation ? tr('Dictado') : tr(KIND_LABEL[kind])} ·{' '}
+          {tr(remaining === 1 ? '1 restante' : '{n} restantes', { n: remaining })}
           <span className="block text-xs font-medium text-ink-3">
             unos {formatDuration(estimateMs(queue.slice(index), pace))}
           </span>
         </p>
-        <IconButton label="Deshacer el último repaso" onClick={() => void undoLast()} disabled={!undo || busy}>
+        <IconButton label={tr('Deshacer el último repaso')} onClick={() => void undoLast()} disabled={!undo || busy}>
           <ArrowCounterClockwise size={20} weight="bold" className={undo ? '' : 'opacity-30'} />
         </IconButton>
         <IconButton label="Apartar esta tarjeta" onClick={() => void suspend()} disabled={!term}>
@@ -480,7 +490,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                 setIndex((i) => i + 1);
               }}
             >
-              Saltar
+              <Tx k="Saltar" />
             </Button>
           </div>
         ) : (
@@ -510,7 +520,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
               {kind === 'recog' && (
                 <>
                   <TermText lang={lang} term={term} size="xl" showReading={frontReading} className="text-center" />
-                  <p className="text-sm text-ink-3">Toca para ver el significado</p>
+                  <p className="text-sm text-ink-3">
+                    <Tx k="Toca para ver el significado" />
+                  </p>
                 </>
               )}
               {kind === 'listen' && !dictation && audio !== 'novoice' && (
@@ -524,7 +536,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                       e.stopPropagation();
                       playListen();
                     }}
-                    aria-label={audio === 'blocked' ? 'Toca para escuchar' : 'Escuchar de nuevo'}
+                    aria-label={audio === 'blocked' ? tr('Toca para escuchar') : tr('Escuchar de nuevo')}
                     className={cn(
                       'pressable inline-flex size-20 items-center justify-center rounded-full',
                       audio === 'blocked' ? 'animate-pulse bg-accent text-accent-ink shadow-lg' : 'bg-accent-soft text-accent',
@@ -536,7 +548,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   <p className="text-sm text-ink-3">
                     {audio === 'blocked'
                       ? 'Toca el altavoz para escuchar. Si no suena, revisa el volumen y que el teléfono no esté en silencio.'
-                      : 'Escucha y recuerda qué significa. Toca la tarjeta para comprobar.'}
+                      : tr('Escucha y recuerda qué significa. Toca la tarjeta para comprobar.')}
                   </p>
                   {subtitle && (
                     <p
@@ -571,7 +583,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                     <button
                       type="button"
                       onClick={playListen}
-                      aria-label={audio === 'blocked' ? 'Toca para escuchar' : 'Escuchar de nuevo'}
+                      aria-label={audio === 'blocked' ? tr('Toca para escuchar') : tr('Escuchar de nuevo')}
                       className={cn(
                         'pressable inline-flex size-16 items-center justify-center rounded-full',
                         audio === 'blocked' ? 'animate-pulse bg-accent text-accent-ink shadow-lg' : 'bg-accent-soft text-accent',
@@ -615,10 +627,10 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   </label>
                   <div className="grid w-full grid-cols-2 gap-2">
                     <Button type="button" variant="secondary" onClick={flip}>
-                      No lo sé
+                      <Tx k="No lo sé" />
                     </Button>
                     <Button type="submit" disabled={!typed.trim()}>
-                      Comprobar
+                      <Tx k="Comprobar" />
                     </Button>
                   </div>
                   <p className="hidden text-xs text-ink-3 pointer-fine:block">Enter comprueba · Esc sale del campo y R repite</p>
@@ -637,7 +649,9 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   </span>
                   <p className="text-2xl font-semibold tracking-tight text-balance">{term.meaning.es}</p>
                   <label className="flex w-full flex-col gap-2 text-left">
-                    <span className="text-sm font-medium text-ink-2">Escríbela en {lang.name.toLowerCase()}</span>
+                    <span className="text-sm font-medium text-ink-2">
+                      {tr('Escríbelo en {n}', { n: langWord(lang, immersion) })}
+                    </span>
                     <input
                       ref={inputRef}
                       lang={lang.locale}
@@ -656,10 +670,10 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   </label>
                   <div className="grid w-full grid-cols-2 gap-2">
                     <Button type="button" variant="secondary" onClick={flip}>
-                      No la sé
+                      <Tx k="No la sé" />
                     </Button>
                     <Button type="submit" disabled={!typed.trim()}>
-                      Comprobar
+                      <Tx k="Comprobar" />
                     </Button>
                   </div>
                 </form>
@@ -681,7 +695,11 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   )}
                 >
                   {typedResult.correct ? <CheckCircle size={16} weight="fill" /> : <XCircle size={16} weight="fill" />}
-                  {typedResult.correct ? (typedResult.partial ? 'Casi' : 'Correcto') : `Escribiste: ${typed}`}
+                  {typedResult.correct
+                    ? typedResult.partial
+                      ? tr('Casi')
+                      : tr('Correcto')
+                    : tr('Escribiste: {t}', { t: typed })}
                 </p>
               )}
               <TermText lang={lang} term={term} size="lg" />
@@ -715,7 +733,11 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
                   </div>
                 </div>
               )}
-              {card.note && <p className="text-sm text-ink-2">Tu truco: {card.note}</p>}
+              {card.note && (
+                <p className="text-sm text-ink-2">
+                  <Tx k="Tu truco:" /> {card.note}
+                </p>
+              )}
             </div>
           </motion.div>
         )}
@@ -723,7 +745,7 @@ export function ReviewSession({ free = false }: { free?: boolean }) {
 
       <footer className="pb-safe px-5 pt-2">
         {flipped ? (
-          <div className="grid grid-cols-4 gap-2" role="group" aria-label="¿Qué tal la recordaste?">
+          <div className="grid grid-cols-4 gap-2" role="group" aria-label={tr('¿Qué tal la recordaste?')}>
             {GRADES.map(({ grade: g, label, tone }) => (
               <button
                 key={g}
