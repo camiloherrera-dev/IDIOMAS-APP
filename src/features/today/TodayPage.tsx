@@ -24,7 +24,7 @@ import { cn } from '@/components/ui/cn';
 import { ProgressRing } from '@/components/ui/ProgressRing';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
 import { flattenLessons, levelsOf, nextLesson } from '@/core/lessons';
-import { playerLevel, projectFinish } from '@/core/lessons/pace';
+import { playerLevel, projectFinish, requiredUpTo, wordsUpTo } from '@/core/lessons/pace';
 import { weakSkills } from '@/core/skills';
 import { useCoverage } from '@/hooks/useCoverage';
 import { useActiveLanguage } from '@/hooks/useLanguage';
@@ -104,16 +104,15 @@ export function TodayPage() {
   const pace = (() => {
     const level = goalCfg && levels.includes(goalCfg.level) ? goalCfg.level : next?.lesson.level;
     if (!level) return undefined;
-    const idx = levels.indexOf(level);
-    const left = all.filter((r) => levels.indexOf(r.lesson.level) <= idx && !state.completed.has(r.lesson.id)).length;
-    const cov = coverage?.find((c) => c.level === level);
+    const left = requiredUpTo(all, levels, level).filter((r) => !state.completed.has(r.lesson.id)).length;
+    const words = wordsUpTo(coverage ?? [], levels, level);
     const name = lang.levels.find((l) => l.id === level)?.name ?? level;
     const finish = projectFinish(left, state.pace);
     const deadline = goalCfg?.level === level ? goalCfg.date : undefined;
     const days = deadline ? Math.ceil((new Date(`${deadline}T23:59:59`).getTime() - Date.now()) / 86_400_000) : 0;
     const when = deadline ? shortDate(new Date(`${deadline}T12:00:00`)) : undefined;
     const late = !!(deadline && finish && finish.getTime() > new Date(`${deadline}T23:59:59`).getTime());
-    return { left, days, perDay: days > 0 ? Math.ceil(left / days) : left, cov, name, when, finish, late, hasGoal: !!deadline };
+    return { left, days, perDay: days > 0 ? Math.ceil(left / days) : left, words, name, when, finish, late, hasGoal: !!deadline };
   })();
   // meta diaria: lecciones (elegidas o las que pide tu meta de nivel) + dejar el repaso al día
   const lessonGoal =
@@ -131,12 +130,10 @@ export function TodayPage() {
   // preparación para el examen de la meta: lecciones y palabras hasta ese nivel, y el mejor simulacro
   const examReady = (() => {
     if (!goalCfg || !levels.includes(goalCfg.level)) return undefined;
-    const idx = levels.indexOf(goalCfg.level);
-    const upTo = all.filter((r) => levels.indexOf(r.lesson.level) <= idx);
-    const cov = (coverage ?? []).filter((c) => levels.indexOf(c.level) <= idx && levels.indexOf(c.level) >= 0);
+    const upTo = requiredUpTo(all, levels, goalCfg.level);
     return readiness(
       { done: upTo.filter((r) => state.completed.has(r.lesson.id)).length, total: upTo.length },
-      { known: cov.reduce((s, c) => s + c.known, 0), total: cov.reduce((s, c) => s + c.total, 0) },
+      wordsUpTo(coverage ?? [], levels, goalCfg.level),
       game?.sims.get(goalCfg.level),
     );
   })();
@@ -320,7 +317,7 @@ export function TodayPage() {
                   }
                   detail={[
                     pace.finish && pace.left > 0
-                      ? `${state.pace.toLocaleString('es', { maximumFractionDigits: 1 })} al día`
+                      ? `Haces ${state.pace.toLocaleString('es', { maximumFractionDigits: 1 })} lecciones al día y quedan ${pace.left}`
                       : undefined,
                     pace.hasGoal
                       ? pace.days > 0
@@ -329,11 +326,28 @@ export function TodayPage() {
                           : `llegas antes del ${pace.when}`
                         : `la fecha era el ${pace.when}`
                       : undefined,
-                    `quedan ${pace.left}`,
-                    pace.cov ? `sabes ${pace.cov.known} de ${pace.cov.total} palabras` : undefined,
                   ]
                     .filter(Boolean)
                     .join(' · ')}
+                  extra={
+                    pace.words.total > 0 && (
+                      <span className="mt-2 block">
+                        <span className="block text-sm leading-snug text-ink-3">
+                          Sabes{' '}
+                          <b className="font-semibold text-ink tabular-nums">
+                            {pace.words.known.toLocaleString('es', { useGrouping: 'always' })}
+                          </b>{' '}
+                          de {pace.words.total.toLocaleString('es', { useGrouping: 'always' })} palabras hasta {pace.name}
+                        </span>
+                        <span className="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-sunken" aria-hidden>
+                          <span
+                            className="block h-full rounded-full bg-accent"
+                            style={{ width: `${(pace.words.known / pace.words.total) * 100}%` }}
+                          />
+                        </span>
+                      </span>
+                    )
+                  }
                 />
               )}
               {weakest && weakTitle && (
@@ -381,12 +395,15 @@ function Row({
   icon: RowIcon,
   title,
   detail,
+  extra,
   disabled,
 }: {
   to: string;
   icon: Icon;
   title: ReactNode;
   detail: ReactNode;
+  /** debajo del detalle, sin recortar */
+  extra?: ReactNode;
   disabled?: boolean;
 }) {
   const inner = (
@@ -402,6 +419,7 @@ function Row({
       <span className="min-w-0 flex-1">
         <span className={cn('line-clamp-2 block leading-snug font-semibold', disabled && 'text-ink-3')}>{title}</span>
         <span className="mt-0.5 line-clamp-2 block text-sm leading-snug text-ink-3">{detail}</span>
+        {extra}
       </span>
       {!disabled && <CaretRight size={18} weight="bold" className="text-ink-3" />}
     </>

@@ -1,4 +1,5 @@
-import { flattenLessons, nextLesson, termMap } from '@/core/lessons';
+import { flattenLessons, levelsOf, nextLesson, termMap } from '@/core/lessons';
+import { lessonPace, projectFinish, requiredUpTo } from '@/core/lessons/pace';
 import { weakSkills } from '@/core/skills';
 import { isCognate } from '@/core/cognates';
 import { coverageOf, isKnown, kindOf, State, termsInDeck } from '@/core/srs';
@@ -69,6 +70,19 @@ export async function buildTutorContext(lang: LanguagePack, content: LanguageCon
   lines.push(`- Lecciones completadas: ${all.filter((r) => completed.has(r.lesson.id)).length} de ${all.length}`);
   const goal = profile.goals?.[lang.id];
   if (goal) lines.push(`- Meta: terminar ${goal.level} antes del ${goal.date}`);
+  // los mismos números que Hoy, para que el tutor no calcule fechas con un ritmo supuesto
+  const levels = levelsOf(content);
+  const target = goal && levels.includes(goal.level) ? goal.level : next?.lesson.level;
+  const perDay = lessonPace(progress);
+  if (target && perDay > 0) {
+    const left = requiredUpTo(all, levels, target).filter((r) => !completed.has(r.lesson.id)).length;
+    const finish = projectFinish(left, perDay);
+    lines.push(
+      `- Ritmo real: ${perDay.toLocaleString('es', { maximumFractionDigits: 1 })} lecciones al día (últimos 14 días, con los días sin estudiar). Le faltan ${left} para terminar ${target}, sin contar las opcionales${
+        left > 0 && finish ? `; a ese ritmo, el ${finish.toLocaleDateString('es', { dateStyle: 'long' })}` : ''
+      }`,
+    );
+  }
   for (const c of lang.coverage ?? []) {
     const cov = coverageOf(
       content.vocab.filter((t) => t.level === c.level && !isCognate(t)).map((t) => t.id),
