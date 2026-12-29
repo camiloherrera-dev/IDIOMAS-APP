@@ -9,7 +9,9 @@ test('flujo completo: onboarding, lección, repaso y pantallas', async ({ page }
   await onboard(page, 'Portugués');
   await shot(page, '03-hoy');
 
-  await page.getByRole('button', { name: 'Empezar la primera lección' }).click();
+  // la ruta abre con la unidad de pronunciación, que no deja tarjetas: se estudia la primera de vocabulario
+  await expect(page.getByRole('button', { name: 'Empezar la primera lección' })).toBeVisible();
+  await page.goto('/leccion/pt-u01-l01');
   await playLesson(page);
   await shot(page, '07-resumen');
   await expect(page.getByText(/palabras nuevas entraron/)).toBeVisible();

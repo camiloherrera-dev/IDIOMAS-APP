@@ -7,6 +7,7 @@ import { listenChoosePlugin } from './ListenChoose';
 import { matchPairsPlugin } from './MatchPairs';
 import { multipleChoicePlugin } from './MultipleChoice';
 import { readingPlugin } from './Reading';
+import { soundPairPlugin } from './SoundPair';
 import { speakRecordPlugin } from './SpeakRecord';
 import { translateWritePlugin } from './TranslateWrite';
 import { wordOrderPlugin } from './WordOrder';
@@ -14,6 +15,7 @@ import { wordOrderPlugin } from './WordOrder';
 export const CORE_PLUGINS: ExercisePlugin<any>[] = [
   multipleChoicePlugin,
   listenChoosePlugin,
+  soundPairPlugin,
   translateWritePlugin,
   wordOrderPlugin,
   matchPairsPlugin,

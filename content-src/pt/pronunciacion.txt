@@ -1,0 +1,162 @@
+# Unidad 0 de A1: pronunciación (sonidos y letras). La lee read_pronunciation() en build.py.
+#   == p1 | título | guía            abre una lección (sin guía es un repaso)
+#   par: avó / avô | abuela / abuelo   «¿Cuál oyes?»: 2 o 3 palabras; en cada sesión se sortea cuál suena
+#   mc: pregunta | enunciado | correcta | otra | otra    regla de lectura; con * al final del enunciado, se oye al comprobar
+#   dic: pão | pan                   se oye y se escribe (solo palabras con una única escritura posible)
+#   fuerza: polícia | policía | po·LÍ·cia | po·li·CIA    se oye y se elige la sílaba fuerte (la primera es la correcta)
+# El audio de todas las palabras lo hace scripts/audio/gen_pares_pt.py: una pareja solo entra si se distingue.
+
+== p1 | Vocales nasales | pron-nasais
+par: pão / pau | pan / palo
+par: mão / mau | mano / malo
+mc: ¿Por dónde sale el aire en la «ã»? | irmã* | Por la boca y la nariz | Solo por la boca | Solo por la nariz
+par: irmã / irmão | hermana / hermano
+par: lã / lá | lana / allá
+par: vim / vi | vine / vi
+mc: ¿Qué hacen los labios al final? | bom* | No llegan a cerrarse | Se cierran del todo | Se abren en sonrisa
+dic: pão | pan
+par: mundo / mudo | mundo / mudo
+par: lindo / lido | lindo / leído
+par: manta / mata | cobija / bosque
+mc: ¿Qué letra vuelve nasal la «i»? | lindo* | La n | La l | La d
+par: tampa / tapa | tapa / cachetada
+par: ponte / pote | puente / frasco
+par: sim / si | sí (afirmación) / sí (a sí mismo)
+dic: não | no
+dic: mãe | mamá
+dic: amanhã | mañana
+
+== p2 | Abiertas y cerradas: é, ê, ó, ô | pron-abertas
+par: avó / avô | abuela / abuelo
+mc: ¿Cómo se dice la «ó»? | avó* | Con la boca más abierta | Con los labios más cerrados | Con el aire por la nariz
+par: vovó / vovô | abuelita / abuelito
+par: pode / pôde | puede / pudo
+par: posso / poço | puedo / pozo
+mc: ¿Qué indica el sombrerito de la «ê»? | você* | Vocal cerrada y fuerte | Vocal abierta y fuerte | Vocal nasal y suave
+par: céu / seu | cielo / su
+par: mel / meu | miel / mi
+dic: você | tú
+par: pé / pê | pie / la letra p
+par: pós / pôs | polvos / puso
+mc: ¿Cuál completa la frase? | Ontem ele não ___ vir. | pôde | pode | póde
+dic: café | café
+dic: até | hasta
+mc: ¿De quién hablan? | Meu avô* | Del abuelo | De la abuela | De los dos
+dic: português | portugués
+
+== p3 | Lo que se escribe o, e, l y suena distinto | pron-finais
+mc: ¿Cómo suena la última letra? | obrigado* | Como una «u» | Como una «o» | No suena
+mc: ¿Cómo suena la última letra? | leite* | Como una «i» | Como una «e» | No suena
+par: leite / leito | leche / lecho
+mc: ¿Cómo suena la última letra? | Brasil* | Como una «u» | Como una «l» | No suena
+dic: livro | libro
+par: sete / seta | siete / flecha
+mc: ¿Suenan igual? | mal / mau | Sí | No
+mc: ¿Suenan igual? | avó / avô | No | Sí
+par: ponte / ponto | puente / punto
+mc: ¿Suenan igual? | alto / auto | Sí | No
+par: livro / livre | libro / libre
+dic: papel | papel
+mc: ¿En cuál la «l» suena como en español? | Mira qué viene después de la l | livro | alto | papel
+par: onde / onda | dónde / ola
+par: parte / parto | parte / parto
+mc: ¿Cómo se lee? | hotel* | «otéu» | «otél» | «jotél»
+dic: futebol | fútbol
+dic: azul | azul
+
+== p4 | ti, di, te, de | pron-ti-di
+mc: ¿Cómo suena la «t»? | tia* | Como la ch de «chico» | Como la t de «tapa» | Como la s de «sopa»
+par: tia / dia | tía / día
+mc: ¿Cómo suena la «d»? | dia* | Como la j de «jeans» | Como la d de «dedo» | Como la ch de «chico»
+par: pote / pode | frasco / puede
+par: mete / mede | mete / mide
+mc: ¿En cuál suena «ch»? | La t antes del sonido «i» | noite | tudo | tempo
+par: tente / dente | intente / diente
+dic: noite | noche
+par: gente / dente | gente / diente
+mc: ¿En cuál suena la j de «jeans»? | La d antes del sonido «i» | cidade | dois | dado
+par: noite / noiva | noche / novia
+par: verde / verdade | verde / verdad
+mc: ¿Cambia la «t» en esta palabra? | tudo* | No: después va una «u» | Sí: suena como «ch» | Sí: suena como «d»
+dic: cidade | ciudad
+dic: tarde | tarde
+mc: ¿Se dice así en todo Brasil? | boa noite* | No: en partes del nordeste y del sur no cambia | Sí: es igual en todas las regiones del país
+dic: dia | día
+
+== p5 | s, z, ch, j, v | pron-s-z
+par: caçar / casar | cazar / casarse
+mc: ¿Cómo suena la «s»? | casa* | Con zumbido de abeja | Como la s del español | Como «sh»
+par: caça / casa | caza / casa
+par: assa / asa | asa (al horno) / ala
+par: doce / doze | dulce / doce
+mc: ¿En cuál la «s» no zumba? | Mira si hay una s o dos | passo | mesa | coisa
+par: roça / rosa | campo, finca / rosa
+dic: mesa | mesa
+par: chá / já | té / ya
+par: queixo / queijo | mentón / queso
+mc: ¿Cómo suena la «j»? | hoje* | Como «sh», pero con voz | Como la j de «jamón» | No suena
+par: acha / haja | cree, opina / haya
+par: vela / bela | vela / bella
+par: voto / boto | voto / delfín rosado
+mc: ¿Qué hace la boca en la «v»? | vinho* | Los dientes tocan el labio | Los dos labios se juntan | La lengua toca los dientes
+par: foto / voto | foto / voto
+dic: chuva | lluvia
+dic: hoje | hoy
+
+== p6 | r y rr, lh, nh | pron-r-lh
+par: caro / carro | caro / carro
+mc: ¿Cómo suena la primera letra? | rua* | Como una j suave | Como la rr de «perro» | Como la r de «pero»
+par: muro / murro | muro / puñetazo
+par: era / erra | era / se equivoca
+par: coro / corro | coro / corro (de correr)
+mc: ¿En cuál la «r» es la suave del español? | Mira dónde está la r | caro | rato | carro
+par: fila / filha | fila / hija
+par: vela / velha | vela / vieja
+mc: ¿Cómo suena «lh»? | trabalho* | Como «li» muy rápido | Como una «l» larga | Como la j de «ajo»
+par: mala / malha | maleta / malla
+par: galo / galho | gallo / rama
+dic: filho | hijo
+par: bola / bolha | pelota / burbuja
+par: sono / sonho | sueño (ganas de dormir) / sueño (lo que sueñas)
+mc: ¿Cómo suena «nh»? | vinho* | Casi como la «ñ» | Como la «n» de «vino» | Como «n» y luego «j»
+par: una / unha | una (de unir) / uña
+dic: vinho | vino
+dic: cachorro | perro
+
+== p7 | Dónde va la fuerza | pron-tonica
+fuerza: polícia | policía | po·LÍ·cia | po·li·CIA
+par: país / pais | país / papás
+fuerza: academia | academia | a·ca·de·MI·a | a·ca·DE·mi·a
+fuerza: telefone | teléfono | te·le·FO·ne | te·LE·fo·ne
+par: está / esta | está / esta
+fuerza: nível | nivel | NÍ·vel | ni·VEL
+fuerza: limite | límite | li·MI·te | LI·mi·te
+par: coco / cocô | coco / popó
+par: maio / maiô | mayo / vestido de baño
+fuerza: cérebro | cerebro | CÉ·re·bro | ce·RE·bro
+fuerza: alguém | alguien | al·GUÉM | AL·guém
+par: secretária / secretaria | secretaria (persona) / secretaría (oficina)
+fuerza: herói | héroe | he·RÓI | HE·rói
+fuerza: democracia | democracia | de·mo·cra·CI·a | de·mo·CRA·ci·a
+par: fábrica / fabrica | fábrica / fabrica
+fuerza: alergia | alergia | a·ler·GI·a | a·LER·gi·a
+par: sábia / sabia / sabiá | sabia / sabía / zorzal (pájaro)
+
+== p8 | Repaso de oído
+par: pão / pau / pó | pan / palo / polvo
+par: tia / dia | tía / día
+par: avó / avô | abuela / abuelo
+par: caçar / casar | cazar / casarse
+fuerza: polícia | policía | po·LÍ·cia | po·li·CIA
+par: vela / bela / velha | vela / bella / vieja
+par: caro / carro | caro / carro
+dic: coração | corazón
+par: pote / pode / pôde | frasco / puede / pudo
+par: irmã / irmão | hermana / hermano
+par: chá / já | té / ya
+par: sábia / sabia / sabiá | sabia / sabía / zorzal (pájaro)
+fuerza: limite | límite | li·MI·te | LI·mi·te
+par: sono / sonho | sueño (ganas de dormir) / sueño (lo que sueñas)
+par: posso / poço | puedo / pozo
+dic: trabalho | trabajo
+par: doce / doze | dulce / doce

@@ -127,6 +127,8 @@ export const listenChooseSchema = z.object({
   audioText: z.string().min(1),
   /** si true, las opciones están en el idioma meta (escuchar y elegir lo que se dijo) */
   targetOptions: z.boolean().optional(),
+  /** significado de lo que se oye: se muestra al comprobar */
+  tr: z.string().optional(),
   /**
    * pronunciación: palabras que se distinguen por un solo sonido, en el mismo orden que `options`. En cada sesión se
    * sortea cuál suena (`shuffleChoices`) y, al comprobar, se pueden oír todas seguidas con su significado.
@@ -139,6 +141,22 @@ export const listenChooseSchema = z.object({
   options: z.array(z.string().min(1)).min(2).max(6),
   answer: z.number().int().nonnegative(),
 });
+
+/**
+ * Pares mínimos («¿Cuál oyes?»): dos o tres palabras que solo cambian en un sonido. Cuál suena se sortea al armar
+ * la sesión (`answer`); al comprobar se oyen todas y se ve qué significa cada una.
+ */
+export const soundPairSchema = z
+  .object({
+    type: z.literal('sound-pair'),
+    question: z.string().optional(),
+    words: z
+      .array(z.object({ text: z.string().min(1), tr: z.string().min(1) }))
+      .min(2)
+      .max(3),
+    answer: z.number().int().nonnegative().optional(),
+  })
+  .refine((d) => new Set(d.words.map((w) => w.text)).size === d.words.length, { message: 'palabras repetidas' });
 
 export const translateWriteSchema = z.object({
   type: z.literal('translate-write'),
@@ -300,6 +318,7 @@ export const coreExerciseSchemas = {
   compose: composeSchema,
   'multiple-choice': multipleChoiceSchema,
   'listen-choose': listenChooseSchema,
+  'sound-pair': soundPairSchema,
   'translate-write': translateWriteSchema,
   'word-order': wordOrderSchema,
   'match-pairs': matchPairsSchema,
@@ -317,6 +336,7 @@ export type Lesson = z.infer<typeof lessonSchema>;
 export type Unit = z.infer<typeof unitSchema>;
 export type MultipleChoiceData = z.infer<typeof multipleChoiceSchema>;
 export type ListenChooseData = z.infer<typeof listenChooseSchema>;
+export type SoundPairData = z.infer<typeof soundPairSchema>;
 export type TranslateWriteData = z.infer<typeof translateWriteSchema>;
 export type WordOrderData = z.infer<typeof wordOrderSchema>;
 export type GapWriteData = z.infer<typeof gapWriteSchema>;

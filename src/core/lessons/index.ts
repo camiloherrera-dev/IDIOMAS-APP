@@ -91,6 +91,9 @@ export function levelsOf(content: LanguageContent): string[] {
 
 /** baraja las opciones de los ejercicios de elección para que la posición no dé pistas */
 export function shuffleChoices(data: ExerciseData, rand: Rand = Math.random): ExerciseData {
+  // pares mínimos: en cada sesión se sortea cuál de las palabras suena
+  if (data.type === 'sound-pair' && data.answer === undefined && Array.isArray(data.words))
+    return { ...data, answer: Math.floor(rand() * data.words.length) };
   if (!['multiple-choice', 'listen-choose', 'dialogue', 'reading'].includes(data.type) || !Array.isArray(data.options))
     return data;
   const options = data.options as string[];

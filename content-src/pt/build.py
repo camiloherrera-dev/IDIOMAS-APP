@@ -12,6 +12,7 @@ Construye el curso de portugués de Brasil a partir de las fuentes de esta carpe
   cognados.txt              cognados transparentes: se aceptan en las frases sin tarjeta (decisión 3 del plan)
   sin-tarjeta.txt           palabras del curso que son cognados obvios: se enseñan, pero no crean tarjeta de repaso
   nombres.txt               nombres propios
+  pronunciacion.txt         unidad 0 de A1: ejercicios de oído y reglas de lectura (sus guías, pron-*.md, van en content/grammar)
   repaso/<nivel>.txt        banco de preguntas del repaso de gramática (unidad 0 de los niveles siguientes)
   glosas.txt                significado de las palabras sin tarjeta, para el glosario de las lecturas
   legacy-terms.json         ids antiguos de términos → id actual
@@ -492,6 +493,54 @@ for lv in LEVELS:
         if 'sin-repaso' not in u['flags']: add(f"{u['id']}-rep", 'review', f"Repaso: {u['title']}")
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
+
+# ---------------------------------------------------------------- pronunciación (unidad 0 de A1)
+def read_pronunciation():
+    """pronunciacion.txt → lecciones de la unidad 0 (formato explicado al inicio de ese archivo)"""
+    lessons, cur, where = [], None, ''
+    bad = lambda why: errors.append(f'{where}: {why}')
+    if not os.path.exists(src('pronunciacion.txt')): return lessons
+    for ln, line in enumerate(open(src('pronunciacion.txt'), encoding='utf-8'), 1):
+        line, where = line.strip(), f'pronunciacion.txt:{ln}'
+        if not line or line.startswith('#'): continue
+        if line.startswith('== '):
+            p = [x.strip() for x in line[3:].split('|')]
+            guide = p[2] if len(p) > 2 else None
+            if len(p) < 2: bad('se espera «== id | título | guía»'); continue
+            if guide and guide not in guide_title: bad(f'la guía {guide} no existe')
+            cur = {'id': f'pt-a1-u00-{p[0]}', 'unit': 'pt-a1-u00', 'title': p[1], 'level': 'A1', 'kind': 'grammar' if guide else 'listening',
+                   'optional': True, **({'intro': guide, 'skill': guide} if guide else {}), 'exercises': []}
+            if cur['id'] in all_ids: bad(f"id de lección repetido: {cur['id']}")
+            all_ids.add(cur['id']); lessons.append(cur)
+            continue
+        tag, _, rest = line.partition(':')
+        p = [x.strip() for x in rest.split('|')]
+        if cur is None or not all(p): bad('línea fuera de una lección o con un campo vacío'); continue
+        if tag == 'par' and len(p) == 2:
+            ws, trs = [[x.strip() for x in f.split(' / ')] for f in p]
+            if len(ws) not in (2, 3) or len(ws) != len(trs) or len(set(ws)) != len(ws): bad('par: 2 o 3 palabras distintas, cada una con su significado'); continue
+            ex = {'type': 'sound-pair', 'words': [{'text': w, 'tr': t} for w, t in zip(ws, trs)]}
+        elif tag == 'mc' and len(p) >= 4:
+            if len(set(p[2:])) != len(p) - 2: bad('mc: opciones repetidas')
+            ex = {'type': 'multiple-choice', 'question': p[0], 'prompt': p[1].rstrip('*'), 'options': p[2:], 'answer': 0,
+                  **({'reveal': p[1].rstrip('*')} if p[1].endswith('*') else {})}
+        elif tag == 'dic' and len(p) == 2:
+            ex = {'type': 'gap-write', 'instruction': 'Escribe lo que oyes', 'audioText': p[0], 'answers': [p[0]], 'strict': True, 'solution': f'{p[0]} = {p[1]}'}
+        elif tag == 'fuerza' and len(p) >= 4:
+            for o in p[2:]:
+                if o.replace('·', '').lower() != p[0] and strip_accents(o.replace('·', '').lower()) != strip_accents(p[0]): bad(f'fuerza: «{o}» no es «{p[0]}» en sílabas')
+                if sum(any(c.isupper() for c in s) for s in o.split('·')) != 1: bad(f'fuerza: «{o}» necesita una sola sílaba en mayúsculas')
+            ex = {'type': 'listen-choose', 'question': '¿Dónde va la fuerza?', 'audioText': p[0], 'tr': p[1], 'targetOptions': True, 'options': p[2:], 'answer': 0}
+        else: bad(f'línea no reconocida: {line}'); continue
+        cur['exercises'].append(ex)
+    return lessons
+
+
+pron = read_pronunciation()
+if pron:
+    dump(os.path.join(OUT, 'units', 'a1-u00.json'),
+         {'id': 'pt-a1-u00', 'title': 'Pronunciación: sonidos y letras', 'boss': False, 'level': 'A1', 'lessons': pron,
+          'description': 'El portugués se lee casi como el español, pero suena distinto. Aquí entrenas el oído con parejas de palabras que solo cambian en un sonido. Es opcional y puedes volver cuando quieras.'})
 
 # ---------------------------------------------------------------- repaso de gramática (unidad 0)
 # Al inicio de cada nivel desde el A2: un repaso por cada nivel anterior, con una pregunta por punto. No salen de

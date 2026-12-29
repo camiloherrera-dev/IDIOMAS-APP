@@ -149,3 +149,13 @@ decidir*) **no lleva tarjeta**: va en `cognados.txt` y se puede usar en frases y
 - Es mejor una frase sencilla y segura que una vistosa y dudosa. No inventes datos: los textos son casos
   claramente ficticios.
 - Di en tu informe final qué probaste, qué no y de qué frases o palabras no estás seguro.
+
+## Pronunciación (`pronunciacion.txt`)
+
+Unidad 0 de A1. El formato está explicado al inicio del archivo; las guías `pron-*.md` se escriben a mano en `content/grammar`.
+
+- Una pareja solo entra si el audio la distingue. Tras cambiar palabras: `python3 content-src/pt/build.py` y
+  `python3 -I scripts/audio/gen_pares_pt.py pt MODELOS --prueba` (mide sin escribir); sin `--prueba` deja los MP3.
+- La voz dice mal las palabras sueltas («tapa» suena «sapo», «pau» suena «paus»): por eso `gen_pares_pt.py` las dice dentro
+  de una frase y las recorta. `gen_audio.py` no toca las palabras de `scripts/audio/pares-pt.json`.
+- El dictado (`dic:`) solo lleva palabras con una única escritura posible.
