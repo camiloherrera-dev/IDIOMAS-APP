@@ -4,7 +4,7 @@
 #   mc: pregunta | enunciado | correcta | otra | otra
 #   dic: schön | bonito                         se oye y se escribe (las diéresis cuentan)
 #   fuerza: verstehen | entender | ver·STE·hen | VER·ste·hen | ver·ste·HEN      la primera es la correcta
-# El audio de estas palabras lo hace scripts/audio/gen_pares.py, no gen_audio.py.
+# El audio de estas palabras lo hace scripts/audio/gen_pares_de.py, no gen_audio.py.
 == p1 | Vocales largas y cortas | pron-vocales
 mc: ¿Qué cambia entre estas dos palabras? | Staat · Stadt | Lo que dura la vocal | La consonante inicial | Dónde va la fuerza
 par: Staat / Stadt | estado / ciudad

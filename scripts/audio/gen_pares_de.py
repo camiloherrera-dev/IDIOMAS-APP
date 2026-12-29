@@ -11,7 +11,7 @@ gen_audio.py no sirve para esto por dos razones: Piper dice flojas las palabras 
   5. Se queda la versión que mejor se entiende. Un par se acepta si las dos palabras se entienden y el audio de cada
      una favorece a su palabra frente al audio de la otra (así no pesa que una palabra sea más frecuente).
 
-Uso:  python3 -I scripts/audio/gen_pares.py IDIOMA MODELOS_DIR TRABAJO_DIR [--shard I/N] [--more] [--write]
+Uso:  python3 -I scripts/audio/gen_pares_de.py IDIOMA MODELOS_DIR TRABAJO_DIR [--shard I/N] [--more] [--write]
   MODELOS_DIR  vits-piper-*-<voz>/, sherpa-onnx-whisper-turbo/ y
                sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/ (de las publicaciones de k2-fsa/sherpa-onnx)
   TRABAJO_DIR  versiones y puntajes; se puede cortar y seguir
