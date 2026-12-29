@@ -1,0 +1,2528 @@
+{
+ "level": "B2",
+ "items": [
+  {
+   "id": "pt-x-b2-gram-60033688",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Se eu tivesse estudado, _____ na prova.",
+    "targetPrompt": true,
+    "reveal": "Se eu tivesse estudado, teria passado na prova.",
+    "options": [
+     "teria passado",
+     "tivesse passado",
+     "teria passada",
+     "terei passado"
+    ],
+    "answer": 0
+   },
+   "guide": "condicional-composto",
+   "tr": "Si hubiera estudiado, habría pasado el examen."
+  },
+  {
+   "id": "pt-x-b2-gram-cb38ece5",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Nós _____ mais cedo se soubéssemos do trânsito.",
+    "targetPrompt": true,
+    "reveal": "Nós teríamos saído mais cedo se soubéssemos do trânsito.",
+    "options": [
+     "teríamos saído",
+     "tivemos saído",
+     "teríamos saindo",
+     "tenhamos saído"
+    ],
+    "answer": 0
+   },
+   "guide": "condicional-composto",
+   "tr": "Habríamos salido más temprano si hubiéramos sabido del trancón."
+  },
+  {
+   "id": "pt-x-b2-gram-c3fa870c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Embora ela _____ muito, não conseguiu a vaga.",
+    "targetPrompt": true,
+    "reveal": "Embora ela tivesse se preparado muito, não conseguiu a vaga.",
+    "options": [
+     "tivesse se preparado",
+     "tinha se preparado",
+     "teria se preparado",
+     "tiver se preparado"
+    ],
+    "answer": 0
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Aunque ella se había preparado mucho, no consiguió la vacante."
+  },
+  {
+   "id": "pt-x-b2-gram-a63cc93d",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Espero que eles já _____ em casa.",
+    "targetPrompt": true,
+    "reveal": "Espero que eles já tenham chegado em casa.",
+    "options": [
+     "tenham chegado",
+     "têm chegado",
+     "tiverem chegado",
+     "tinham chegado"
+    ],
+    "answer": 0
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Espero que ya hayan llegado a la casa."
+  },
+  {
+   "id": "pt-x-b2-gram-edf364fc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Quando você _____ o livro, me devolva.",
+    "targetPrompt": true,
+    "reveal": "Quando você tiver lido o livro, me devolva.",
+    "options": [
+     "tiver lido",
+     "tenha lido",
+     "tem lido",
+     "teria lido"
+    ],
+    "answer": 0
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Cuando hayas leído el libro, devuélvemelo."
+  },
+  {
+   "id": "pt-x-b2-gram-e06a1723",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Duvido que ele _____ isso sozinho ontem.",
+    "targetPrompt": true,
+    "reveal": "Duvido que ele tenha feito isso sozinho ontem.",
+    "options": [
+     "tenha feito",
+     "tiver feito",
+     "tem feito",
+     "terá feito"
+    ],
+    "answer": 0
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Dudo que él haya hecho eso solo ayer."
+  },
+  {
+   "id": "pt-x-b2-gram-946619b8",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Até dezembro, nós já _____ a obra.",
+    "targetPrompt": true,
+    "reveal": "Até dezembro, nós já teremos terminado a obra.",
+    "options": [
+     "teremos terminado",
+     "tenhamos terminado",
+     "teremos terminada",
+     "tivermos terminado"
+    ],
+    "answer": 0
+   },
+   "guide": "futuro-composto",
+   "tr": "Para diciembre ya habremos terminado la obra."
+  },
+  {
+   "id": "pt-x-b2-gram-c5eb3a33",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Quando você chegar, eu já _____.",
+    "targetPrompt": true,
+    "reveal": "Quando você chegar, eu já terei saído.",
+    "options": [
+     "terei saído",
+     "tenho saído",
+     "tiver saído",
+     "teria saído"
+    ],
+    "answer": 0
+   },
+   "guide": "futuro-composto",
+   "tr": "Cuando llegues, ya habré salido."
+  },
+  {
+   "id": "pt-x-b2-gram-dc56638e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____-se casas na praia.",
+    "targetPrompt": true,
+    "reveal": "Alugam-se casas na praia.",
+    "options": [
+     "Alugam",
+     "Aluga",
+     "Alugar",
+     "Alugado"
+    ],
+    "answer": 0
+   },
+   "guide": "passiva-com-se",
+   "tr": "Se alquilan casas en la playa."
+  },
+  {
+   "id": "pt-x-b2-gram-f1f548eb",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Não se _____ mais cartas como antigamente.",
+    "targetPrompt": true,
+    "reveal": "Não se escrevem mais cartas como antigamente.",
+    "options": [
+     "escrevem",
+     "escreverem",
+     "escrito",
+     "escrevendo"
+    ],
+    "answer": 0
+   },
+   "guide": "passiva-com-se",
+   "tr": "Ya no se escriben cartas como antes."
+  },
+  {
+   "id": "pt-x-b2-gram-dbe7b77b",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Precisa-se _____ vendedores com experiência.",
+    "targetPrompt": true,
+    "reveal": "Precisa-se de vendedores com experiência.",
+    "options": [
+     "de",
+     "a",
+     "em",
+     "por"
+    ],
+    "answer": 0
+   },
+   "guide": "passiva-com-se",
+   "tr": "Se necesitan vendedores con experiencia."
+  },
+  {
+   "id": "pt-x-b2-gram-adee1b1e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Vou _____ farmácia comprar um remédio.",
+    "targetPrompt": true,
+    "reveal": "Vou à farmácia comprar um remédio.",
+    "options": [
+     "à",
+     "a",
+     "há",
+     "ao"
+    ],
+    "answer": 0
+   },
+   "guide": "crase",
+   "tr": "Voy a la farmacia a comprar un remedio."
+  },
+  {
+   "id": "pt-x-b2-gram-f1148bed",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ele começou _____ trabalhar em março.",
+    "targetPrompt": true,
+    "reveal": "Ele começou a trabalhar em março.",
+    "options": [
+     "a",
+     "à",
+     "há",
+     "às"
+    ],
+    "answer": 0
+   },
+   "guide": "crase",
+   "tr": "Empezó a trabajar en marzo."
+  },
+  {
+   "id": "pt-x-b2-gram-c7225d28",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Entreguei o relatório _____ diretora.",
+    "targetPrompt": true,
+    "reveal": "Entreguei o relatório à diretora.",
+    "options": [
+     "à",
+     "a",
+     "há",
+     "ao"
+    ],
+    "answer": 0
+   },
+   "guide": "crase",
+   "tr": "Le entregué el informe a la directora."
+  },
+  {
+   "id": "pt-x-b2-gram-27cdc71c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Não me refiro _____ ninguém em particular.",
+    "targetPrompt": true,
+    "reveal": "Não me refiro a ninguém em particular.",
+    "options": [
+     "a",
+     "à",
+     "há",
+     "em"
+    ],
+    "answer": 0
+   },
+   "guide": "crase",
+   "tr": "No me refiero a nadie en particular."
+  },
+  {
+   "id": "pt-x-b2-gram-d4bc898c",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ele obedece _____ regras da casa.",
+    "targetPrompt": true,
+    "reveal": "Ele obedece às regras da casa.",
+    "options": [
+     "às",
+     "as",
+     "nas",
+     "com as"
+    ],
+    "answer": 0
+   },
+   "guide": "regencia-verbal",
+   "tr": "Él obedece las reglas de la casa."
+  },
+  {
+   "id": "pt-x-b2-gram-62163d66",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Simpatizei _____ os novos vizinhos.",
+    "targetPrompt": true,
+    "reveal": "Simpatizei com os novos vizinhos.",
+    "options": [
+     "com",
+     "me com",
+     "a",
+     "por"
+    ],
+    "answer": 0
+   },
+   "guide": "regencia-verbal",
+   "tr": "Me cayeron bien los nuevos vecinos."
+  },
+  {
+   "id": "pt-x-b2-gram-0b5ca83e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ela se dedica _____ estudos.",
+    "targetPrompt": true,
+    "reveal": "Ela se dedica aos estudos.",
+    "options": [
+     "aos",
+     "os",
+     "nos",
+     "dos"
+    ],
+    "answer": 0
+   },
+   "guide": "regencia-verbal",
+   "tr": "Ella se dedica a los estudios."
+  },
+  {
+   "id": "pt-x-b2-gram-5b2cbf05",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O filme _____ assisti era ótimo.",
+    "targetPrompt": true,
+    "reveal": "O filme a que assisti era ótimo.",
+    "options": [
+     "a que",
+     "o que",
+     "em que",
+     "cujo"
+    ],
+    "answer": 0
+   },
+   "guide": "regencia-verbal",
+   "tr": "La película que vi era buenísima."
+  },
+  {
+   "id": "pt-x-b2-gram-f1e6a203",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Não _____ nada sobre isso.",
+    "targetPrompt": true,
+    "reveal": "Não me disseram nada sobre isso.",
+    "options": [
+     "me disseram",
+     "disseram-me",
+     "disse-me-ram",
+     "me dizerem"
+    ],
+    "answer": 0
+   },
+   "guide": "colocacao-pronominal",
+   "tr": "No me dijeron nada sobre eso."
+  },
+  {
+   "id": "pt-x-b2-gram-869f5e67",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Espero que ela _____ da reunião.",
+    "targetPrompt": true,
+    "reveal": "Espero que ela se lembre da reunião.",
+    "options": [
+     "se lembre",
+     "lembre-se",
+     "se lembra",
+     "lembra-se"
+    ],
+    "answer": 0
+   },
+   "guide": "colocacao-pronominal",
+   "tr": "Espero que ella se acuerde de la reunión."
+  },
+  {
+   "id": "pt-x-b2-gram-812a2371",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Quem _____ isso?",
+    "targetPrompt": true,
+    "reveal": "Quem te contou isso?",
+    "options": [
+     "te contou",
+     "contou-te",
+     "contar-te",
+     "te contar"
+    ],
+    "answer": 0
+   },
+   "guide": "colocacao-pronominal",
+   "tr": "¿Quién te contó eso?"
+  },
+  {
+   "id": "pt-x-b2-gram-6c5df8c6",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ o trabalho, foram embora.",
+    "targetPrompt": true,
+    "reveal": "Terminado o trabalho, foram embora.",
+    "options": [
+     "Terminado",
+     "Terminada",
+     "Terminarem",
+     "Terminados"
+    ],
+    "answer": 0
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Terminado el trabajo, se fueron."
+  },
+  {
+   "id": "pt-x-b2-gram-ac2107fd",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ao _____ a notícia, ela chorou.",
+    "targetPrompt": true,
+    "reveal": "Ao ouvir a notícia, ela chorou.",
+    "options": [
+     "ouvir",
+     "ouvindo",
+     "ouvido",
+     "ouviu"
+    ],
+    "answer": 0
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Al oír la noticia, ella lloró."
+  },
+  {
+   "id": "pt-x-b2-gram-9b3a1fdc",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Mesmo _____ cansado, ele foi à aula.",
+    "targetPrompt": true,
+    "reveal": "Mesmo estando cansado, ele foi à aula.",
+    "options": [
+     "estando",
+     "esteve",
+     "estava",
+     "esteja"
+    ],
+    "answer": 0
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Aun estando cansado, fue a la clase."
+  },
+  {
+   "id": "pt-x-b2-gram-f52538b3",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ela _____ de sair. Você ainda a alcança.",
+    "targetPrompt": true,
+    "reveal": "Ela acabou de sair. Você ainda a alcança.",
+    "options": [
+     "acabou",
+     "parou",
+     "deixou",
+     "tratou"
+    ],
+    "answer": 0
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Ella acaba de salir. Todavía la alcanzas."
+  },
+  {
+   "id": "pt-x-b2-gram-b86df4f8",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Faz horas que ele _____ reclamando.",
+    "targetPrompt": true,
+    "reveal": "Faz horas que ele vem reclamando.",
+    "options": [
+     "vem",
+     "deixa",
+     "acaba",
+     "volta"
+    ],
+    "answer": 0
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Lleva horas quejándose."
+  },
+  {
+   "id": "pt-x-b2-gram-527e3707",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Depois do acidente, ele voltou _____ dirigir.",
+    "targetPrompt": true,
+    "reveal": "Depois do acidente, ele voltou a dirigir.",
+    "options": [
+     "a",
+     "de",
+     "em",
+     "por"
+    ],
+    "answer": 0
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Después del accidente volvió a manejar."
+  },
+  {
+   "id": "pt-x-b2-gram-7f80841d",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O projeto é caro; _____, traz muitos benefícios.",
+    "targetPrompt": true,
+    "reveal": "O projeto é caro; em contrapartida, traz muitos benefícios.",
+    "options": [
+     "em contrapartida",
+     "ou seja",
+     "portanto",
+     "por conseguinte"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-argumentativos",
+   "tr": "El proyecto es caro; en contrapartida, trae muchos beneficios."
+  },
+  {
+   "id": "pt-x-b2-gram-64a80d68",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "As vendas caíram; _____, a loja vai fechar.",
+    "targetPrompt": true,
+    "reveal": "As vendas caíram; por conseguinte, a loja vai fechar.",
+    "options": [
+     "por conseguinte",
+     "todavia",
+     "contudo",
+     "não obstante"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-argumentativos",
+   "tr": "Las ventas cayeron; por consiguiente, la tienda va a cerrar."
+  },
+  {
+   "id": "pt-x-b2-gram-1df0e04e",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "_____ o prazo seja curto, vamos entregar tudo.",
+    "targetPrompt": true,
+    "reveal": "Ainda que o prazo seja curto, vamos entregar tudo.",
+    "options": [
+     "Ainda que",
+     "Apesar de",
+     "Visto que",
+     "Contudo"
+    ],
+    "answer": 0
+   },
+   "guide": "conectores-argumentativos",
+   "tr": "Aunque el plazo sea corto, vamos a entregar todo."
+  },
+  {
+   "id": "pt-x-b2-gram-8c05e125",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O ministro negou que _____ do problema.",
+    "targetPrompt": true,
+    "reveal": "O ministro negou que soubesse do problema.",
+    "options": [
+     "soubesse",
+     "sabia",
+     "souber",
+     "saberia"
+    ],
+    "answer": 0
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "El ministro negó que supiera del problema."
+  },
+  {
+   "id": "pt-x-b2-gram-0c597a11",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ela sugeriu que nós _____ mais um dia.",
+    "targetPrompt": true,
+    "reveal": "Ela sugeriu que nós esperássemos mais um dia.",
+    "options": [
+     "esperássemos",
+     "esperaríamos",
+     "esperamos",
+     "esperarmos"
+    ],
+    "answer": 0
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "Ella sugirió que esperáramos un día más."
+  },
+  {
+   "id": "pt-x-b2-gram-84c9effb",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ele prometeu que _____ no dia seguinte.",
+    "targetPrompt": true,
+    "reveal": "Ele prometeu que voltaria no dia seguinte.",
+    "options": [
+     "voltaria",
+     "voltasse",
+     "voltar",
+     "volte"
+    ],
+    "answer": 0
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "Prometió que volvería al día siguiente."
+  },
+  {
+   "id": "pt-x-b2-gram-3a3e1cf2",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "A _____ dos preços preocupa as famílias.",
+    "targetPrompt": true,
+    "reveal": "A subida dos preços preocupa as famílias.",
+    "options": [
+     "subida",
+     "subir",
+     "subido",
+     "subindo"
+    ],
+    "answer": 0
+   },
+   "guide": "nominalizacao",
+   "tr": "La subida de los precios preocupa a las familias."
+  },
+  {
+   "id": "pt-x-b2-gram-ec45b7fd",
+   "task": "gramatica",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Prezado senhor, _____ o envio dos documentos.",
+    "targetPrompt": true,
+    "reveal": "Prezado senhor, solicitamos o envio dos documentos.",
+    "options": [
+     "solicitamos",
+     "a gente quer",
+     "me manda",
+     "pede aí"
+    ],
+    "answer": 0
+   },
+   "guide": "registro-formal-informal",
+   "tr": "Estimado señor: solicitamos el envío de los documentos."
+  },
+  {
+   "id": "pt-x-b2-huec-31179cde",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Se eu tivesse sabido, eu ___ ajudado você. (ter)",
+    "answers": [
+     "teria"
+    ],
+    "solution": "Se eu tivesse sabido, eu teria ajudado você. (ter)"
+   },
+   "guide": "condicional-composto",
+   "tr": "Si hubiera sabido, te habría ayudado."
+  },
+  {
+   "id": "pt-x-b2-huec-e16e2031",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Se vocês ___ avisado, eu teria esperado. (ter)",
+    "answers": [
+     "tivessem"
+    ],
+    "solution": "Se vocês tivessem avisado, eu teria esperado. (ter)"
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Si ustedes hubieran avisado, yo habría esperado."
+  },
+  {
+   "id": "pt-x-b2-huec-e230fa72",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "É possível que ela já ___ saído. (ter)",
+    "answers": [
+     "tenha"
+    ],
+    "solution": "É possível que ela já tenha saído. (ter)"
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Es posible que ella ya haya salido."
+  },
+  {
+   "id": "pt-x-b2-huec-4c6d6f3b",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Assim que nós ___ terminado, avisaremos. (ter)",
+    "answers": [
+     "tivermos"
+    ],
+    "solution": "Assim que nós tivermos terminado, avisaremos. (ter)"
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Apenas hayamos terminado, avisaremos."
+  },
+  {
+   "id": "pt-x-b2-huec-a7e32371",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Daqui a um ano, eles já ___ se formado. (ter)",
+    "answers": [
+     "terão"
+    ],
+    "solution": "Daqui a um ano, eles já terão se formado. (ter)"
+   },
+   "guide": "futuro-composto",
+   "tr": "En un año ya se habrán graduado."
+  },
+  {
+   "id": "pt-x-b2-huec-e5788383",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Na semana passada ___-se dois apartamentos neste prédio. (vender)",
+    "answers": [
+     "venderam"
+    ],
+    "solution": "Na semana passada venderam-se dois apartamentos neste prédio. (vender)"
+   },
+   "guide": "passiva-com-se",
+   "tr": "La semana pasada se vendieron dos apartamentos en este edificio."
+  },
+  {
+   "id": "pt-x-b2-huec-78d82d28",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Cheguei ___ duas horas da tarde.",
+    "answers": [
+     "às"
+    ],
+    "solution": "Cheguei às duas horas da tarde."
+   },
+   "guide": "crase",
+   "tr": "Llegué a las dos de la tarde."
+  },
+  {
+   "id": "pt-x-b2-huec-3118525a",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ele foi ___ praia com os filhos.",
+    "answers": [
+     "à"
+    ],
+    "solution": "Ele foi à praia com os filhos."
+   },
+   "guide": "crase",
+   "tr": "Él fue a la playa con los hijos."
+  },
+  {
+   "id": "pt-x-b2-huec-b7abb5df",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ela aspira ___ um cargo melhor.",
+    "answers": [
+     "a"
+    ],
+    "solution": "Ela aspira a um cargo melhor."
+   },
+   "guide": "regencia-verbal",
+   "tr": "Ella aspira a un cargo mejor."
+  },
+  {
+   "id": "pt-x-b2-huec-00f03875",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Esta é a escola ___ que eu estudei.",
+    "answers": [
+     "em"
+    ],
+    "solution": "Esta é a escola em que eu estudei."
+   },
+   "guide": "regencia-verbal",
+   "tr": "Esta es la escuela en la que estudié."
+  },
+  {
+   "id": "pt-x-b2-huec-72105afb",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ele nunca ___ esquece do meu aniversário.",
+    "answers": [
+     "se"
+    ],
+    "solution": "Ele nunca se esquece do meu aniversário."
+   },
+   "guide": "colocacao-pronominal",
+   "tr": "Él nunca se olvida de mi cumpleaños."
+  },
+  {
+   "id": "pt-x-b2-huec-ebe7b991",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ao ___ de casa, percebi que chovia. (sair)",
+    "answers": [
+     "sair"
+    ],
+    "solution": "Ao sair de casa, percebi que chovia. (sair)"
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Al salir de la casa, me di cuenta de que llovía."
+  },
+  {
+   "id": "pt-x-b2-huec-0da51c3b",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "___ as contas, foram dormir. (pagar)",
+    "answers": [
+     "Pagas"
+    ],
+    "solution": "Pagas as contas, foram dormir. (pagar)"
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Pagadas las cuentas, se fueron a dormir."
+  },
+  {
+   "id": "pt-x-b2-huec-e871560d",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ela parou ___ fumar há um ano.",
+    "answers": [
+     "de"
+    ],
+    "solution": "Ela parou de fumar há um ano."
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Ella dejó de fumar hace un año."
+  },
+  {
+   "id": "pt-x-b2-huec-7fe8c1e5",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "O médico recomendou que ele ___ mais. (dormir)",
+    "answers": [
+     "dormisse"
+    ],
+    "solution": "O médico recomendou que ele dormisse mais. (dormir)"
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "El médico le recomendó que durmiera más."
+  },
+  {
+   "id": "pt-x-b2-huec-023b1663",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Não ___ o preço, a casa seria perfeita. (ser)",
+    "answers": [
+     "fosse"
+    ],
+    "solution": "Não fosse o preço, a casa seria perfeita. (ser)"
+   },
+   "guide": "imperfeito-subjuntivo",
+   "tr": "Si no fuera por el precio, la casa sería perfecta."
+  },
+  {
+   "id": "pt-x-b2-huec-8eb3ee2f",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Ele viu tudo, mas fez vista ___.",
+    "answers": [
+     "grossa"
+    ],
+    "solution": "Ele viu tudo, mas fez vista grossa."
+   },
+   "guide": "expressoes-idiomaticas",
+   "tr": "Él vio todo, pero se hizo el de la vista gorda."
+  },
+  {
+   "id": "pt-x-b2-huec-c925d006",
+   "task": "hueco",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la palabra que falta",
+    "text": "Paguei os olhos da ___ por este celular.",
+    "answers": [
+     "cara"
+    ],
+    "solution": "Paguei os olhos da cara por este celular."
+   },
+   "guide": "expressoes-idiomaticas",
+   "tr": "Este celular me costó un ojo de la cara."
+  },
+  {
+   "id": "pt-x-b2-voca-0ff3db56",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O governo _____ novas medidas contra a crise.",
+    "targetPrompt": true,
+    "reveal": "O governo anunciou novas medidas contra a crise.",
+    "options": [
+     "anunciou",
+     "espirrou",
+     "vazou",
+     "tropeçou"
+    ],
+    "answer": 0
+   },
+   "tr": "El gobierno anunció nuevas medidas contra la crisis."
+  },
+  {
+   "id": "pt-x-b2-voca-d9c180d1",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "A pesquisa _____ que os jovens leem mais.",
+    "targetPrompt": true,
+    "reveal": "A pesquisa revelou que os jovens leem mais.",
+    "options": [
+     "revelou",
+     "cobrou",
+     "recusou",
+     "herdou"
+    ],
+    "answer": 0
+   },
+   "tr": "La encuesta reveló que los jóvenes leen más."
+  },
+  {
+   "id": "pt-x-b2-voca-77fa41f2",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O juiz considerou o acusado _____.",
+    "targetPrompt": true,
+    "reveal": "O juiz considerou o acusado culpado.",
+    "options": [
+     "culpado",
+     "vazio",
+     "gratuito",
+     "nublado"
+    ],
+    "answer": 0
+   },
+   "tr": "El juez consideró culpable al acusado."
+  },
+  {
+   "id": "pt-x-b2-voca-df7fae46",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "É preciso _____ os impactos no meio ambiente.",
+    "targetPrompt": true,
+    "reveal": "É preciso reduzir os impactos no meio ambiente.",
+    "options": [
+     "reduzir",
+     "emprestar",
+     "torcer",
+     "hospedar"
+    ],
+    "answer": 0
+   },
+   "tr": "Es necesario reducir los impactos en el medio ambiente."
+  },
+  {
+   "id": "pt-x-b2-voca-caa6072c",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ela pisou na _____ e teve que pedir desculpas.",
+    "targetPrompt": true,
+    "reveal": "Ela pisou na bola e teve que pedir desculpas.",
+    "options": [
+     "bola",
+     "mesa",
+     "porta",
+     "roupa"
+    ],
+    "answer": 0
+   },
+   "tr": "Ella la embarró y tuvo que pedir disculpas."
+  },
+  {
+   "id": "pt-x-b2-voca-87c77f9b",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Ele ficou de _____ caído com a surpresa.",
+    "targetPrompt": true,
+    "reveal": "Ele ficou de queixo caído com a surpresa.",
+    "options": [
+     "queixo",
+     "braço",
+     "pé",
+     "ombro"
+    ],
+    "answer": 0
+   },
+   "tr": "Quedó boquiabierto con la sorpresa."
+  },
+  {
+   "id": "pt-x-b2-voca-c08b8842",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Vamos _____ em conta a opinião de todos.",
+    "targetPrompt": true,
+    "reveal": "Vamos levar em conta a opinião de todos.",
+    "options": [
+     "levar",
+     "pegar",
+     "trazer",
+     "tirar"
+    ],
+    "answer": 0
+   },
+   "tr": "Vamos a tener en cuenta la opinión de todos."
+  },
+  {
+   "id": "pt-x-b2-voca-781f8d07",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O contrato _____ no fim do mês.",
+    "targetPrompt": true,
+    "reveal": "O contrato vence no fim do mês.",
+    "options": [
+     "vence",
+     "cai",
+     "perde",
+     "morre"
+    ],
+    "answer": 0
+   },
+   "tr": "El contrato se vence a fin de mes."
+  },
+  {
+   "id": "pt-x-b2-voca-6f606de7",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "A empresa vai _____ dinheiro em tecnologia.",
+    "targetPrompt": true,
+    "reveal": "A empresa vai investir dinheiro em tecnologia.",
+    "options": [
+     "investir",
+     "inverter",
+     "invejar",
+     "inventar"
+    ],
+    "answer": 0
+   },
+   "tr": "La empresa va a invertir dinero en tecnología."
+  },
+  {
+   "id": "pt-x-b2-voca-2a8162c0",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "As autoridades querem _____ a violência.",
+    "targetPrompt": true,
+    "reveal": "As autoridades querem combater a violência.",
+    "options": [
+     "combater",
+     "sustentar",
+     "aproveitar",
+     "elogiar"
+    ],
+    "answer": 0
+   },
+   "tr": "Las autoridades quieren combatir la violencia."
+  },
+  {
+   "id": "pt-x-b2-voca-2b5f982c",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O acordo foi _____ pelos dois países.",
+    "targetPrompt": true,
+    "reveal": "O acordo foi aceito pelos dois países.",
+    "options": [
+     "aceito",
+     "demitido",
+     "aposentado",
+     "casado"
+    ],
+    "answer": 0
+   },
+   "tr": "El acuerdo fue aceptado por los dos países."
+  },
+  {
+   "id": "pt-x-b2-voca-73bd0ce2",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "Os sindicatos entraram em _____ por melhores salários.",
+    "targetPrompt": true,
+    "reveal": "Os sindicatos entraram em greve por melhores salários.",
+    "options": [
+     "greve",
+     "multa",
+     "dívida",
+     "herança"
+    ],
+    "answer": 0
+   },
+   "tr": "Los sindicatos entraron en huelga por mejores salarios."
+  },
+  {
+   "id": "pt-x-b2-voca-295139bb",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O artigo _____ a importância da educação.",
+    "targetPrompt": true,
+    "reveal": "O artigo destaca a importância da educação.",
+    "options": [
+     "destaca",
+     "desce",
+     "devolve",
+     "descansa"
+    ],
+    "answer": 0
+   },
+   "tr": "El artículo destaca la importancia de la educación."
+  },
+  {
+   "id": "pt-x-b2-voca-590f7bce",
+   "task": "vocabulario",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "Elige la opción correcta",
+    "prompt": "O número de _____ caiu depois da criação de empregos.",
+    "targetPrompt": true,
+    "reveal": "O número de desempregados caiu depois da criação de empregos.",
+    "options": [
+     "desempregados",
+     "aposentados",
+     "formados",
+     "casados"
+    ],
+    "answer": 0
+   },
+   "tr": "El número de desempleados bajó después de la creación de empleos."
+  },
+  {
+   "id": "pt-x-b2-trad-10215d3e",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Ojalá hubieras venido.",
+    "options": [
+     "Quem dera você tivesse vindo.",
+     "Quem dera você teria vindo.",
+     "Tomara que você tinha vindo.",
+     "Oxalá você havia vindo."
+    ],
+    "answer": 0
+   },
+   "tr": "Quem dera você tivesse vindo."
+  },
+  {
+   "id": "pt-x-b2-trad-ad1b6f45",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Se venden apartamentos.",
+    "options": [
+     "Vendem-se apartamentos.",
+     "Se vendem os apartamentos a.",
+     "Vende-se os apartamento.",
+     "São vendendo apartamentos."
+    ],
+    "answer": 0
+   },
+   "tr": "Vendem-se apartamentos."
+  },
+  {
+   "id": "pt-x-b2-trad-ac11dfe9",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "De haberlo sabido, no habría ido.",
+    "options": [
+     "Se eu soubesse, não teria ido.",
+     "De ter sabido, não tivesse ido.",
+     "Se eu saberia, não teria ido.",
+     "Se eu sei, não terei ido."
+    ],
+    "answer": 0
+   },
+   "tr": "Se eu soubesse, não teria ido."
+  },
+  {
+   "id": "pt-x-b2-trad-05f73757",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Acaban de llegar.",
+    "options": [
+     "Eles acabaram de chegar.",
+     "Eles acabam a chegar.",
+     "Eles terminaram de chegar já.",
+     "Eles acabaram chegando de."
+    ],
+    "answer": 0
+   },
+   "tr": "Eles acabaram de chegar."
+  },
+  {
+   "id": "pt-x-b2-trad-90dc9ad6",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Me costó un ojo de la cara.",
+    "options": [
+     "Me custou os olhos da cara.",
+     "Me custou um olho do rosto.",
+     "Me custou a cara dos olhos.",
+     "Me custou um olho na cara."
+    ],
+    "answer": 0
+   },
+   "tr": "Me custou os olhos da cara."
+  },
+  {
+   "id": "pt-x-b2-trad-e5a9233a",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Lleva tres meses buscando trabajo.",
+    "options": [
+     "Faz três meses que procura emprego.",
+     "Leva três meses procurando a emprego.",
+     "Tem três meses de procurar emprego.",
+     "Faz três meses que buscou emprego."
+    ],
+    "answer": 0
+   },
+   "tr": "Faz três meses que procura emprego."
+  },
+  {
+   "id": "pt-x-b2-trad-7276d844",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Cuanto más leo, más aprendo.",
+    "options": [
+     "Quanto mais leio, mais aprendo.",
+     "Quanto mais leio, mas aprendo.",
+     "Enquanto mais leio, mais aprendo.",
+     "Tanto mais leio, quanto aprendo."
+    ],
+    "answer": 0
+   },
+   "tr": "Quanto mais leio, mais aprendo."
+  },
+  {
+   "id": "pt-x-b2-trad-cb25b994",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "No me di cuenta de nada.",
+    "options": [
+     "Não percebi nada.",
+     "Não me realizei de nada.",
+     "Não me dei conta a nada.",
+     "Não me dei a conta nada."
+    ],
+    "answer": 0
+   },
+   "tr": "Não percebi nada."
+  },
+  {
+   "id": "pt-x-b2-trad-a7bc3e61",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Terminó aceptando la propuesta.",
+    "options": [
+     "Acabou aceitando a proposta.",
+     "Acabou de aceitar a proposta.",
+     "Terminou de aceitar a proposta.",
+     "Acabou a aceitar a proposta."
+    ],
+    "answer": 0
+   },
+   "tr": "Acabou aceitando a proposta."
+  },
+  {
+   "id": "pt-x-b2-trad-c75fd076",
+   "task": "traduccion",
+   "ex": {
+    "type": "multiple-choice",
+    "question": "¿Cuál es la traducción correcta?",
+    "prompt": "Le guste o no, tendrá que venir.",
+    "options": [
+     "Goste ou não, terá que vir.",
+     "Gosta ou não, terá que vir.",
+     "Gostar ou não, terá que vir.",
+     "Lhe goste ou não, terá que vir."
+    ],
+    "answer": 0
+   },
+   "tr": "Goste ou não, terá que vir."
+  },
+  {
+   "id": "pt-x-b2-erro-6100e639",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Se eu teria sabido, teria ligado.",
+    "answers": [
+     "Se eu tivesse sabido, teria ligado.",
+     "tivesse"
+    ],
+    "solution": "Se eu tivesse sabido, teria ligado."
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Si hubiera sabido, habría llamado."
+  },
+  {
+   "id": "pt-x-b2-erro-b9205095",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Vende-se carros usados.",
+    "answers": [
+     "Vendem-se carros usados.",
+     "Vendem-se"
+    ],
+    "solution": "Vendem-se carros usados."
+   },
+   "guide": "passiva-com-se",
+   "tr": "Se venden carros usados."
+  },
+  {
+   "id": "pt-x-b2-erro-bdaa292c",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Cheguei à pé.",
+    "answers": [
+     "Cheguei a pé.",
+     "a"
+    ],
+    "solution": "Cheguei a pé."
+   },
+   "guide": "crase",
+   "tr": "Llegué a pie."
+  },
+  {
+   "id": "pt-x-b2-erro-43ec685f",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Ele não lembrou-se da data.",
+    "answers": [
+     "Ele não se lembrou da data.",
+     "se lembrou"
+    ],
+    "solution": "Ele não se lembrou da data."
+   },
+   "guide": "colocacao-pronominal",
+   "tr": "Él no se acordó de la fecha."
+  },
+  {
+   "id": "pt-x-b2-erro-0227a9f1",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Prefiro ficar em casa do que sair.",
+    "answers": [
+     "Prefiro ficar em casa a sair.",
+     "a"
+    ],
+    "solution": "Prefiro ficar em casa a sair."
+   },
+   "guide": "regencia-verbal",
+   "tr": "Prefiero quedarme en la casa que salir."
+  },
+  {
+   "id": "pt-x-b2-erro-83d66705",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Terminado a reunião, saímos.",
+    "answers": [
+     "Terminada a reunião, saímos.",
+     "Terminada"
+    ],
+    "solution": "Terminada a reunião, saímos."
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Terminada la reunión, salimos."
+  },
+  {
+   "id": "pt-x-b2-erro-dee83298",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "O livro que preciso está esgotado.",
+    "answers": [
+     "O livro de que preciso está esgotado.",
+     "de que"
+    ],
+    "solution": "O livro de que preciso está esgotado."
+   },
+   "guide": "regencia-verbal",
+   "tr": "El libro que necesito está agotado."
+  },
+  {
+   "id": "pt-x-b2-erro-f2f4544a",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Quando você tenha terminado, me avise.",
+    "answers": [
+     "Quando você tiver terminado, me avise.",
+     "tiver"
+    ],
+    "solution": "Quando você tiver terminado, me avise."
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Cuando hayas terminado, avísame."
+  },
+  {
+   "id": "pt-x-b2-erro-106c3418",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "Ela acabou aceitar o convite.",
+    "answers": [
+     "Ela acabou aceitando o convite.",
+     "aceitando"
+    ],
+    "solution": "Ela acabou aceitando o convite."
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Ella terminó aceptando la invitación."
+  },
+  {
+   "id": "pt-x-b2-erro-a5ca9cb0",
+   "task": "error",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Esta frase tiene un error. Escribe la frase corregida o solo la parte corregida.",
+    "text": "O chefe pediu que eles chegam cedo.",
+    "answers": [
+     "O chefe pediu que eles chegassem cedo.",
+     "chegassem"
+    ],
+    "solution": "O chefe pediu que eles chegassem cedo."
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "El jefe pidió que llegaran temprano."
+  },
+  {
+   "id": "pt-x-b2-form-cb3a3877",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "O ___ das florestas preocupa os cientistas.",
+    "keyword": "DESAPARECER",
+    "answers": [
+     "desaparecimento"
+    ],
+    "solution": "O desaparecimento das florestas preocupa os cientistas."
+   },
+   "tr": "La desaparición de los bosques preocupa a los científicos."
+  },
+  {
+   "id": "pt-x-b2-form-c0d74820",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "A ___ dos alunos foi excelente.",
+    "keyword": "PARTICIPAR",
+    "answers": [
+     "participação"
+    ],
+    "solution": "A participação dos alunos foi excelente."
+   },
+   "tr": "La participación de los alumnos fue excelente."
+  },
+  {
+   "id": "pt-x-b2-form-e12330ea",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Foi uma decisão ___; ninguém a esperava.",
+    "keyword": "ESPERAR",
+    "answers": [
+     "inesperada"
+    ],
+    "solution": "Foi uma decisão inesperada; ninguém a esperava."
+   },
+   "tr": "Fue una decisión inesperada; nadie la esperaba."
+  },
+  {
+   "id": "pt-x-b2-form-2f0ab202",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "A ___ de emprego afeta muitos jovens.",
+    "keyword": "FALTAR",
+    "answers": [
+     "falta"
+    ],
+    "solution": "A falta de emprego afeta muitos jovens."
+   },
+   "tr": "La falta de empleo afecta a muchos jóvenes."
+  },
+  {
+   "id": "pt-x-b2-form-dfca2f4b",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "O governo prometeu mais ___ nas ruas.",
+    "keyword": "SEGURO",
+    "answers": [
+     "segurança"
+    ],
+    "solution": "O governo prometeu mais segurança nas ruas."
+   },
+   "tr": "El gobierno prometió más seguridad en las calles."
+  },
+  {
+   "id": "pt-x-b2-form-df11e547",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "A ___ é um problema em muitas cidades.",
+    "keyword": "POBRE",
+    "answers": [
+     "pobreza"
+    ],
+    "solution": "A pobreza é um problema em muitas cidades."
+   },
+   "tr": "La pobreza es un problema en muchas ciudades."
+  },
+  {
+   "id": "pt-x-b2-form-7fce8dc2",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "Ele respondeu com ___ e perdeu o cliente.",
+    "keyword": "GROSSEIRO",
+    "answers": [
+     "grosseria"
+    ],
+    "solution": "Ele respondeu com grosseria e perdeu o cliente."
+   },
+   "tr": "Respondió con grosería y perdió el cliente."
+  },
+  {
+   "id": "pt-x-b2-form-590ae356",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "O ___ da reunião foi mudado para as dez.",
+    "keyword": "INICIAR",
+    "answers": [
+     "início"
+    ],
+    "solution": "O início da reunião foi mudado para as dez."
+   },
+   "tr": "El inicio de la reunión se cambió para las diez."
+  },
+  {
+   "id": "pt-x-b2-form-26a44c61",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "A ___ do problema exige tempo.",
+    "keyword": "RESOLVER",
+    "answers": [
+     "resolução"
+    ],
+    "solution": "A resolução do problema exige tempo."
+   },
+   "tr": "La resolución del problema exige tiempo."
+  },
+  {
+   "id": "pt-x-b2-form-cea935f5",
+   "task": "forma",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Escribe la forma correcta de la palabra en mayúsculas",
+    "text": "O ___ da população é um desafio.",
+    "keyword": "ENVELHECER",
+    "answers": [
+     "envelhecimento"
+    ],
+    "solution": "O envelhecimento da população é um desafio."
+   },
+   "tr": "El envejecimiento de la población es un reto."
+  },
+  {
+   "id": "pt-x-b2-tran-1e7b777d",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Não fui à festa porque estava doente.",
+    "text": "Se não estivesse doente, eu ___ à festa.",
+    "keyword": "TERIA",
+    "answers": [
+     "teria ido"
+    ],
+    "solution": "Se não estivesse doente, eu teria ido à festa."
+   },
+   "guide": "condicional-composto",
+   "tr": "No fui a la fiesta porque estaba enfermo. Si no hubiera estado enfermo, habría ido a la fiesta."
+  },
+  {
+   "id": "pt-x-b2-tran-83f4c995",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Ela saiu há um minuto.",
+    "text": "Ela ___ sair.",
+    "keyword": "ACABOU",
+    "answers": [
+     "acabou de"
+    ],
+    "solution": "Ela acabou de sair."
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Ella salió hace un minuto. Ella acaba de salir."
+  },
+  {
+   "id": "pt-x-b2-tran-e56a83f2",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Construíram a ponte em 1980.",
+    "text": "A ponte ___ em 1980.",
+    "keyword": "FOI",
+    "answers": [
+     "foi construída"
+    ],
+    "solution": "A ponte foi construída em 1980."
+   },
+   "guide": "voz-passiva",
+   "tr": "Construyeron el puente en 1980. El puente fue construido en 1980."
+  },
+  {
+   "id": "pt-x-b2-tran-8bfedab7",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Apesar de estar cansado, ele trabalhou.",
+    "text": "Ele trabalhou, ___ cansado.",
+    "keyword": "EMBORA",
+    "answers": [
+     "embora estivesse"
+    ],
+    "solution": "Ele trabalhou, embora estivesse cansado."
+   },
+   "guide": "conectores-argumentativos",
+   "tr": "A pesar de estar cansado, trabajó. Trabajó, aunque estaba cansado."
+  },
+  {
+   "id": "pt-x-b2-tran-7a77f2de",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Ele não fuma mais.",
+    "text": "Ele ___.",
+    "keyword": "PAROU",
+    "answers": [
+     "parou de fumar"
+    ],
+    "solution": "Ele parou de fumar."
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Él ya no fuma. Él dejó de fumar."
+  },
+  {
+   "id": "pt-x-b2-tran-b7ffe762",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "«Feche a janela», ela me disse.",
+    "text": "Ela me pediu que ___ janela.",
+    "keyword": "FECHASSE",
+    "answers": [
+     "fechasse a",
+     "eu fechasse a"
+    ],
+    "solution": "Ela me pediu que fechasse a janela."
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "«Cierra la ventana», me dijo. Me pidió que cerrara la ventana."
+  },
+  {
+   "id": "pt-x-b2-tran-969a31fe",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Quando ouviu a notícia, ele sorriu.",
+    "text": "___ a notícia, ele sorriu.",
+    "keyword": "AO",
+    "answers": [
+     "Ao ouvir"
+    ],
+    "solution": "Ao ouvir a notícia, ele sorriu."
+   },
+   "guide": "oracoes-reduzidas",
+   "tr": "Cuando oyó la noticia, sonrió. Al oír la noticia, sonrió."
+  },
+  {
+   "id": "pt-x-b2-tran-8f0b2684",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Os resultados são publicados aqui.",
+    "text": "Aqui ___ os resultados.",
+    "keyword": "SE",
+    "answers": [
+     "se publicam"
+    ],
+    "solution": "Aqui se publicam os resultados."
+   },
+   "guide": "passiva-com-se",
+   "tr": "Los resultados son publicados aquí. Aquí se publican los resultados."
+  },
+  {
+   "id": "pt-x-b2-tran-c92f7432",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Vou terminar o relatório antes de sexta.",
+    "text": "Na sexta, eu já ___ o relatório.",
+    "keyword": "TEREI",
+    "answers": [
+     "terei terminado",
+     "terei acabado"
+    ],
+    "solution": "Na sexta, eu já terei terminado o relatório."
+   },
+   "guide": "futuro-composto",
+   "tr": "Voy a terminar el informe antes del viernes. El viernes ya habré terminado el informe."
+  },
+  {
+   "id": "pt-x-b2-tran-fa487bbb",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Talvez eles já tenham saído.",
+    "text": "___ eles já tenham saído.",
+    "keyword": "POSSÍVEL",
+    "answers": [
+     "É possível que"
+    ],
+    "solution": "É possível que eles já tenham saído."
+   },
+   "guide": "subjuntivos-compostos",
+   "tr": "Tal vez ya salieron. Es posible que ya hayan salido."
+  },
+  {
+   "id": "pt-x-b2-tran-6d737d8c",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Gosto mais de cinema do que de teatro.",
+    "text": "___ a teatro.",
+    "keyword": "PREFIRO",
+    "answers": [
+     "Prefiro cinema",
+     "Eu prefiro cinema"
+    ],
+    "solution": "Prefiro cinema a teatro."
+   },
+   "guide": "regencia-verbal",
+   "tr": "Me gusta más el cine que el teatro. Prefiero el cine al teatro."
+  },
+  {
+   "id": "pt-x-b2-tran-ad5d7d40",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Começou a chover de novo.",
+    "text": "___ chover.",
+    "keyword": "VOLTOU",
+    "answers": [
+     "Voltou a"
+    ],
+    "solution": "Voltou a chover."
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Empezó a llover otra vez. Volvió a llover."
+  },
+  {
+   "id": "pt-x-b2-tran-617f724c",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Este bolo é melhor do que aquele.",
+    "text": "Aquele bolo ___ este.",
+    "keyword": "PIOR",
+    "answers": [
+     "é pior do que",
+     "é pior que"
+    ],
+    "solution": "Aquele bolo é pior do que este."
+   },
+   "guide": "comparativos",
+   "tr": "Este pastel es mejor que aquel. Aquel pastel es peor que este."
+  },
+  {
+   "id": "pt-x-b2-tran-44985ae7",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Moro aqui desde que nasci, há vinte anos.",
+    "text": "___ que moro aqui.",
+    "keyword": "FAZ",
+    "answers": [
+     "Faz vinte anos"
+    ],
+    "solution": "Faz vinte anos que moro aqui."
+   },
+   "guide": "tempo-ja-ainda",
+   "tr": "Vivo aquí desde que nací, hace veinte años. Hace veinte años que vivo aquí."
+  },
+  {
+   "id": "pt-x-b2-tran-6eed4e6e",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "No fim, ela aceitou o convite.",
+    "text": "Ela ___ o convite.",
+    "keyword": "ACABOU",
+    "answers": [
+     "acabou aceitando",
+     "acabou por aceitar"
+    ],
+    "solution": "Ela acabou aceitando o convite."
+   },
+   "guide": "perifrases-verbais",
+   "tr": "Al final, ella aceptó la invitación. Ella terminó aceptando la invitación."
+  },
+  {
+   "id": "pt-x-b2-tran-c8edc8b4",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "Preciso muito deste livro.",
+    "text": "Este é o livro de ___ muito.",
+    "keyword": "QUE",
+    "answers": [
+     "que preciso",
+     "que eu preciso"
+    ],
+    "solution": "Este é o livro de que preciso muito."
+   },
+   "guide": "regencia-verbal",
+   "tr": "Necesito mucho este libro. Este es el libro que necesito mucho."
+  },
+  {
+   "id": "pt-x-b2-tran-8b6ab534",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "«Você trabalha aqui?», ele me perguntou.",
+    "text": "Ele me perguntou ___ ali.",
+    "keyword": "SE",
+    "answers": [
+     "se eu trabalhava",
+     "se trabalhava"
+    ],
+    "solution": "Ele me perguntou se eu trabalhava ali."
+   },
+   "guide": "discurso-indireto-avancado",
+   "tr": "«¿Trabajas aquí?», me preguntó. Me preguntó si trabajaba ahí."
+  },
+  {
+   "id": "pt-x-b2-tran-b2dfd7af",
+   "task": "transformacion",
+   "ex": {
+    "type": "gap-write",
+    "instruction": "Completa la segunda frase para que diga lo mismo que la primera. Usa la palabra clave sin cambiarla y de 2 a 5 palabras.",
+    "lead": "É necessário que nós saiamos agora.",
+    "text": "É necessário ___ agora.",
+    "keyword": "SAIRMOS",
+    "answers": [
+     "nós sairmos"
+    ],
+    "solution": "É necessário nós sairmos agora."
+   },
+   "guide": "infinitivo-pessoal",
+   "tr": "Es necesario que salgamos ahora."
+  }
+ ],
+ "texts": [
+  {
+   "id": "pt-x-b2-lect-86ff90c0",
+   "title": "O silêncio como luxo",
+   "text": "Quando o arquiteto Henrique se mudou para o centro de São Paulo, achou que se acostumaria ao ruído em poucas semanas. Dois anos depois, dormia mal, irritava-se com facilidade e tinha instalado janelas que custaram mais do que o carro. Só então procurou os vizinhos e descobriu que quase todos sofriam em silêncio, por assim dizer.\nPesquisas recentes mostram que a exposição constante ao ruído aumenta o risco de doenças do coração, mesmo entre quem afirma já não percebê-lo. O corpo reage, ainda que a pessoa não acorde. O problema, porém, não se distribui por igual: os bairros mais ricos costumam ter ruas mais tranquilas, ao passo que as grandes avenidas atravessam regiões onde o aluguel é baixo.\nAlgumas prefeituras já medem o ruído rua por rua e limitam a velocidade durante a noite. São medidas baratas, mas impopulares entre os motoristas. Para Henrique, a discussão está só começando. «Ninguém aceitaria beber água suja só porque mora no centro», argumenta. «Por que aceitamos isto?»",
+   "tr": "Cuando el arquitecto Henrique se mudó al centro de São Paulo, creyó que se acostumbraría al ruido en pocas semanas. Dos años después dormía mal, se irritaba con facilidad y había instalado ventanas que costaron más que el carro. Solo entonces buscó a los vecinos y descubrió que casi todos sufrían en silencio, por decirlo así. Investigaciones recientes muestran que la exposición constante al ruido aumenta el riesgo de enfermedades del corazón, incluso entre quienes dicen que ya no lo perciben. El cuerpo reacciona aunque la persona no se despierte. Sin embargo, el problema no se reparte por igual: los barrios más ricos suelen tener calles más tranquilas, mientras que las grandes avenidas atraviesan zonas donde el arriendo es bajo. Algunas alcaldías ya miden el ruido calle por calle y limitan la velocidad en la noche. Son medidas baratas, pero impopulares entre los conductores. Para Henrique, la discusión apenas empieza. «Nadie aceptaría tomar agua sucia solo porque vive en el centro», argumenta. «¿Por qué aceptamos esto?»",
+   "words": 164,
+   "questions": [
+    {
+     "question": "O que Henrique descobriu ao falar com os vizinhos?",
+     "options": [
+      "Que eles tinham o mesmo problema",
+      "Que ninguém ouvia o ruído",
+      "Que as janelas eram baratas",
+      "Que todos queriam mudar de bairro"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que o texto afirma sobre quem diz não ouvir o ruído?",
+     "options": [
+      "Que também pode ter a saúde afetada",
+      "Que se adaptou completamente",
+      "Que dorme melhor do que os outros",
+      "Que vive em bairros tranquilos"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Por que o problema é desigual?",
+     "options": [
+      "Porque afeta mais quem paga pouco aluguel",
+      "Porque os ricos fazem mais ruído",
+      "Porque só existe no centro das grandes cidades",
+      "Porque as avenidas são todas iguais"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Qual é a dificuldade das medidas citadas?",
+     "options": [
+      "Desagradam a quem dirige",
+      "Custam caro demais",
+      "Só funcionam de dia",
+      "Ninguém sabe medir o ruído"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Para que Henrique fala da água suja?",
+     "options": [
+      "Para mostrar que o ruído também é inaceitável",
+      "Para criticar a qualidade da água no centro da cidade",
+      "Para explicar uma doença",
+      "Para defender os motoristas"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-09b6b8bd",
+   "title": "A língua que quase sumiu",
+   "text": "No meio dos anos noventa, restavam menos de dez falantes de uma das línguas indígenas do oeste do Brasil, todos com mais de sessenta anos. Os filhos a entendiam, mas respondiam em português; os netos nem isso. Durante décadas, falar a língua na escola tinha sido motivo de castigo, e muitos pais decidiram não ensiná-la para proteger as crianças.\nA mudança partiu de uma jovem professora da própria comunidade, que começou a gravar as conversas da avó. Com a ajuda de pesquisadores de uma universidade, as gravações deram origem a um dicionário e, mais tarde, a livros escolares. Ela insiste, no entanto, que o essencial não foi o papel, e sim as tardes em que velhos e crianças cozinhavam juntos sem usar uma palavra de português.\nHoje, cerca de quarenta crianças falam a língua com alguma fluência. É pouco, reconhecem os pesquisadores, e nada garante que elas a transmitam aos filhos. Mas, como lembra a professora, ninguém teria apostado que chegariam até aqui.",
+   "tr": "A mediados de los años noventa quedaban menos de diez hablantes de una de las lenguas indígenas del oeste de Brasil, todos de más de sesenta años. Los hijos la entendían, pero respondían en portugués; los nietos ni eso. Durante décadas, hablar la lengua en la escuela había sido motivo de castigo, y muchos papás decidieron no enseñarla para proteger a los niños. El cambio partió de una joven profesora de la propia comunidad, que empezó a grabar las conversaciones de la abuela. Con la ayuda de investigadores de una universidad, las grabaciones dieron origen a un diccionario y, más tarde, a libros escolares. Sin embargo, ella insiste en que lo esencial no fue el papel, sino las tardes en que viejos y niños cocinaban juntos sin usar una palabra de portugués. Hoy cerca de cuarenta niños hablan la lengua con alguna fluidez. Es poco, reconocen los investigadores, y nada garantiza que se la transmitan a los hijos. Pero, como recuerda la profesora, nadie habría apostado a que llegarían hasta aquí.",
+   "words": 163,
+   "questions": [
+    {
+     "question": "Por que muitos pais deixaram de ensinar a língua?",
+     "options": [
+      "Para evitar que os filhos fossem castigados",
+      "Porque eles mesmos já não falavam a língua",
+      "Porque preferiam outra língua indígena",
+      "Porque a universidade pediu"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Como começou a recuperação?",
+     "options": [
+      "Com gravações feitas em família",
+      "Com um dicionário antigo",
+      "Com uma lei do governo brasileiro",
+      "Com aulas na universidade"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que foi mais importante, segundo a professora?",
+     "options": [
+      "O convívio entre gerações",
+      "Os livros escolares",
+      "A ajuda dos pesquisadores",
+      "O português das crianças"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Como os pesquisadores veem o futuro da língua?",
+     "options": [
+      "Com cautela",
+      "Com total certeza",
+      "Com indiferença",
+      "Sem nenhuma esperança"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que se entende da última frase?",
+     "options": [
+      "Que o resultado superou o que se esperava",
+      "Que alguém ganhou uma aposta",
+      "Que o projeto chegou ao fim",
+      "Que ainda faltam muitas crianças no projeto"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-f2ab54e5",
+   "title": "Comida demais, fome demais",
+   "text": "Todos os anos, o Brasil joga fora toneladas de alimentos que ainda poderiam ser consumidos. Uma parte se perde no transporte, em estradas ruins; outra, nos supermercados, que retiram da venda frutas feias, porém perfeitamente boas. O restante, e não é pouco, vai para o lixo das nossas próprias casas.\nEm Porto Alegre, um grupo de voluntários decidiu agir no meio do caminho. Todas as noites, eles passam por feiras e padarias, recolhem o que sobrou e preparam pratos que são distribuídos no dia seguinte. A maior dificuldade não foi conseguir comida, e sim convencer os donos das lojas, que temiam problemas com a justiça caso alguém passasse mal.\nOs próprios voluntários admitem que o trabalho deles não resolve a fome, cuja causa é a falta de renda, não a de alimentos. «Se todos tivessem salário digno, nós seríamos desnecessários, e seria ótimo», diz a coordenadora. Enquanto isso não acontece, continuam cozinhando.",
+   "tr": "Todos los años Brasil bota toneladas de alimentos que todavía podrían consumirse. Una parte se pierde en el transporte, en carreteras malas; otra, en los supermercados, que retiran de la venta frutas feas, pero perfectamente buenas. El resto, y no es poco, va a la basura de nuestras propias casas. En Porto Alegre, un grupo de voluntarios decidió actuar a mitad de camino. Todas las noches pasan por plazas de mercado y panaderías, recogen lo que sobró y preparan platos que se reparten al día siguiente. La mayor dificultad no fue conseguir comida, sino convencer a los dueños de las tiendas, que temían problemas con la justicia si alguien se enfermaba. Los mismos voluntarios admiten que su trabajo no resuelve el hambre, cuya causa es la falta de ingresos, no la de alimentos. «Si todos tuvieran un salario digno, nosotros seríamos innecesarios, y sería buenísimo», dice la coordinadora. Mientras eso no pase, siguen cocinando.",
+   "words": 152,
+   "questions": [
+    {
+     "question": "Por que os supermercados descartam certas frutas?",
+     "options": [
+      "Por causa da aparência",
+      "Porque estão estragadas",
+      "Porque são caras demais",
+      "Porque ninguém as transporta"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Qual foi o maior obstáculo do grupo?",
+     "options": [
+      "O medo dos comerciantes",
+      "A falta de comida",
+      "O preço das panelas",
+      "A falta de voluntários"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "De acordo com o texto, qual é a origem da fome?",
+     "options": [
+      "A pobreza",
+      "A produção insuficiente",
+      "O desperdício nas casas",
+      "As estradas ruins"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que a coordenadora quer dizer?",
+     "options": [
+      "Que o ideal seria não precisar deles",
+      "Que os voluntários deveriam ganhar mais",
+      "Que o grupo vai acabar em breve",
+      "Que o trabalho deles é inútil"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Qual é a atitude do autor diante do grupo?",
+     "options": [
+      "Reconhece o valor e os limites do trabalho",
+      "Critica a falta de organização dos voluntários",
+      "Pensa que a fome vai acabar logo",
+      "Acha que eles deveriam desistir"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-a240aedf",
+   "title": "O professor e a máquina",
+   "text": "Quando os alunos começaram a entregar redações perfeitas, a professora Helena desconfiou. Não havia erros, mas também não havia ninguém ali: os textos poderiam ter sido escritos por qualquer pessoa, ou por nenhuma. Em vez de proibir os programas de inteligência artificial, como fizeram os colegas, ela resolveu colocá-los no centro da aula.\nAgora os alunos pedem um texto ao programa e têm de corrigi-lo. Precisam encontrar afirmações falsas, trocar frases vazias e justificar cada mudança. No começo, muitos achavam que seria mais fácil do que escrever; logo perceberam que só corrige bem quem sabe o que quer dizer.\nNem todos aplaudem. Alguns pais temem que os filhos deixem de aprender o básico, e Helena não descarta esse risco: por isso, metade das redações continua sendo feita à mão, em sala. «Não sei se estou certa», confessa. «Mas fingir que isso não existe seria a pior das aulas.»",
+   "tr": "Cuando los alumnos empezaron a entregar redacciones perfectas, la profesora Helena desconfió. No había errores, pero tampoco había nadie ahí: los textos podrían haber sido escritos por cualquier persona, o por ninguna. En vez de prohibir los programas de inteligencia artificial, como hicieron los colegas, resolvió ponerlos en el centro de la clase. Ahora los alumnos le piden un texto al programa y tienen que corregirlo. Deben encontrar afirmaciones falsas, cambiar frases vacías y justificar cada cambio. Al comienzo muchos creían que sería más fácil que escribir; pronto se dieron cuenta de que solo corrige bien quien sabe lo que quiere decir. No todos aplauden. Algunos papás temen que los hijos dejen de aprender lo básico, y Helena no descarta ese riesgo: por eso, la mitad de las redacciones se sigue haciendo a mano, en el salón. «No sé si tengo razón», confiesa. «Pero fingir que esto no existe sería la peor de las clases.»",
+   "words": 148,
+   "questions": [
+    {
+     "question": "O que fez Helena desconfiar?",
+     "options": [
+      "Os textos não tinham personalidade",
+      "Os textos tinham erros demais para a idade",
+      "Os alunos escreviam à mão",
+      "Os colegas a avisaram"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Em que ela é diferente dos colegas?",
+     "options": [
+      "Usa os programas em vez de proibi-los",
+      "Proíbe qualquer tecnologia",
+      "Não corrige as redações",
+      "Deixa os alunos copiarem sem corrigir nada"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que os alunos perceberam?",
+     "options": [
+      "Que corrigir exige saber pensar",
+      "Que corrigir é mais fácil do que escrever",
+      "Que o programa nunca erra",
+      "Que as frases vazias são melhores"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Por que metade das redações é feita à mão?",
+     "options": [
+      "Por causa do risco que os pais apontam",
+      "Porque faltam computadores para todos na escola",
+      "Porque a escola obriga",
+      "Porque os alunos preferem"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Como Helena se sente em relação ao método?",
+     "options": [
+      "Tem dúvidas, mas acha necessário tentar",
+      "Tem certeza de que é o melhor de todos",
+      "Está arrependida",
+      "Quer voltar ao método antigo"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-2f344c26",
+   "title": "Turistas demais",
+   "text": "Durante anos, a pequena cidade de pescadores sonhou com turistas. Eles chegaram depois que um ator famoso publicou uma foto da praia, e em três verões o número de visitantes se multiplicou por dez. Abriram-se pousadas, criaram-se empregos e a escola, que estava prestes a fechar, ganhou novas turmas.\nO que ninguém previu foi o resto. As casas passaram a ser alugadas por semana, e os filhos dos pescadores tiveram de ir morar longe. A água começou a faltar justamente quando mais se precisava dela. «Hoje vendo o peixe pelo triplo», conta seu Raimundo, «mas não tenho para quem dar bom-dia no inverno.»\nNo ano passado, os moradores votaram a favor de um limite diário de visitantes e de uma taxa para financiar o abastecimento de água. Houve quem previsse a ruína do comércio. Até agora, o que se viu foi o contrário: vem menos gente, mas quem vem fica mais dias e gasta mais.",
+   "tr": "Durante años, la pequeña ciudad de pescadores soñó con turistas. Llegaron después de que un actor famoso publicó una foto de la playa, y en tres veranos el número de visitantes se multiplicó por diez. Se abrieron posadas, se crearon empleos y la escuela, que estaba a punto de cerrar, ganó nuevos grupos. Lo que nadie previó fue el resto. Las casas empezaron a alquilarse por semanas, y los hijos de los pescadores tuvieron que irse a vivir lejos. El agua empezó a faltar justo cuando más se necesitaba. «Hoy vendo el pescado al triple», cuenta don Raimundo, «pero no tengo a quién darle los buenos días en invierno.» El año pasado los habitantes votaron a favor de un límite diario de visitantes y de una tasa para financiar el abastecimiento de agua. Hubo quien predijo la ruina del comercio. Hasta ahora se ha visto lo contrario: viene menos gente, pero quien viene se queda más días y gasta más.",
+   "words": 155,
+   "questions": [
+    {
+     "question": "O que provocou a chegada dos turistas?",
+     "options": [
+      "Uma foto de alguém conhecido",
+      "Uma campanha da prefeitura",
+      "A abertura das pousadas",
+      "O preço do peixe"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Que efeito positivo teve o turismo?",
+     "options": [
+      "A escola não fechou",
+      "A água ficou mais barata",
+      "Os jovens voltaram à cidade",
+      "As casas ficaram vazias"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que seu Raimundo lamenta?",
+     "options": [
+      "A falta de vizinhos fora do verão",
+      "O preço baixo do peixe na cidade",
+      "O frio do inverno",
+      "A educação dos turistas"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Para que serve a taxa?",
+     "options": [
+      "Para garantir a água",
+      "Para pagar a escola",
+      "Para construir pousadas",
+      "Para ajudar o comércio"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que aconteceu depois da votação?",
+     "options": [
+      "Cada visitante passou a gastar mais",
+      "O comércio entrou em crise",
+      "O número de visitantes aumentou",
+      "Os turistas deixaram de vir"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-e05839ed",
+   "title": "A arte de desistir",
+   "text": "Aprendemos desde cedo que desistir é coisa de gente sem coragem. As histórias que admiramos falam de quem insistiu contra tudo e contra todos; raramente ouvimos as de quem insistiu e perdeu dez anos. A psicóloga Marília Duarte, que atende profissionais esgotados, acha que essa propaganda da persistência faz mais mal do que bem.\nSegundo ela, costumamos continuar em projetos ruins não porque confiemos neles, mas porque já investimos tempo demais. É como ficar até o fim de um filme péssimo só porque pagamos a entrada: o dinheiro não volta, e ainda por cima se perdem duas horas. O raciocínio parece óbvio no cinema; no trabalho ou no casamento, nem tanto.\nIsso não significa abandonar tudo na primeira dificuldade. Marília sugere uma pergunta: se eu começasse hoje, sabendo o que sei, escolheria este caminho? Se a resposta for não, talvez parar não seja um fracasso, e sim coragem de admitir que mudamos.",
+   "tr": "Aprendemos desde temprano que desistir es cosa de gente sin valentía. Las historias que admiramos hablan de quien insistió contra todo y contra todos; rara vez oímos las de quien insistió y perdió diez años. La psicóloga Marília Duarte, que atiende a profesionales agotados, cree que esa propaganda de la persistencia hace más mal que bien. Según ella, solemos seguir en proyectos malos no porque confiemos en ellos, sino porque ya invertimos demasiado tiempo. Es como quedarse hasta el final de una película pésima solo porque pagamos la entrada: la plata no vuelve, y encima se pierden dos horas. El razonamiento parece obvio en el cine; en el trabajo o en el matrimonio, no tanto. Eso no significa abandonar todo a la primera dificultad. Marília sugiere una pregunta: si empezara hoy, sabiendo lo que sé, ¿escogería este camino? Si la respuesta es no, tal vez parar no sea un fracaso, sino valentía para admitir que cambiamos.",
+   "words": 152,
+   "questions": [
+    {
+     "question": "O que o autor critica no começo?",
+     "options": [
+      "Que só se contem histórias de sucesso",
+      "Que as pessoas desistam cedo demais",
+      "Que os erros sejam admirados",
+      "Que ninguém insista em nada"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Por que continuamos em projetos ruins, segundo Marília?",
+     "options": [
+      "Por causa do tempo já gasto",
+      "Porque confiamos neles",
+      "Porque ganhamos dinheiro",
+      "Porque os outros nos obrigam"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Para que serve o exemplo do cinema?",
+     "options": [
+      "Para mostrar um erro de raciocínio comum",
+      "Para recomendar um bom filme",
+      "Para explicar o preço da entrada",
+      "Para comparar o cinema com o casamento"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que a pergunta de Marília ajuda a decidir?",
+     "options": [
+      "Se vale a pena seguir em frente",
+      "Se o começo foi fácil",
+      "Que filme escolher",
+      "Quando procurar um psicólogo"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Qual seria outro título para o texto?",
+     "options": [
+      "Saber parar também é uma virtude",
+      "Nunca abandone os seus sonhos",
+      "O fracasso dos jovens de hoje",
+      "Como terminar um filme ruim"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-a312ce23",
+   "title": "A cidade sem carros aos domingos",
+   "text": "Aos domingos, uma das avenidas mais movimentadas do país se transforma. Das nove às quatro, em vez de ônibus e buzinas, veem-se crianças aprendendo a andar de bicicleta, músicos e casais de idosos que caminham no meio da rua como se ela sempre tivesse sido deles.\nA ideia enfrentou forte resistência. Hospitais alegaram que as ambulâncias demorariam mais; moradores previram ruído. A prefeitura fez, então, algo pouco comum: em vez de discutir previsões, testou a medida e publicou os dados. O atendimento dos hospitais não piorou, a poluição caiu nas horas de fechamento e o comércio da região vendeu mais.\nOs críticos observam, com razão, que quem mora na periferia gasta duas horas para chegar até lá, e que a diversão deveria estar perto de casa. A prefeitura respondeu fechando ruas menores em outros bairros, embora com muito menos propaganda. Resta saber se elas receberão o mesmo cuidado.",
+   "tr": "Los domingos, una de las avenidas más concurridas del país se transforma. De nueve a cuatro, en vez de buses y pitos, se ven niños aprendiendo a montar en bicicleta, músicos y parejas de ancianos que caminan en la mitad de la calle como si siempre hubiera sido de ellos. La idea enfrentó una fuerte resistencia. Los hospitales alegaron que las ambulancias demorarían más; los vecinos predijeron ruido. La alcaldía hizo entonces algo poco común: en vez de discutir predicciones, probó la medida y publicó los datos. La atención de los hospitales no empeoró, la contaminación bajó en las horas de cierre y el comercio de la zona vendió más. Los críticos observan, con razón, que quien vive en la periferia gasta dos horas en llegar hasta allá, y que la diversión debería estar cerca de la casa. La alcaldía respondió cerrando calles más pequeñas en otros barrios, aunque con mucha menos propaganda. Queda por saber si recibirán el mismo cuidado.",
+   "words": 148,
+   "questions": [
+    {
+     "question": "O que se pode ver na avenida aos domingos?",
+     "options": [
+      "Pessoas de várias idades aproveitando a rua",
+      "Mais ônibus e carros do que durante a semana",
+      "Só ciclistas profissionais",
+      "Um protesto dos moradores"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que preocupava os hospitais?",
+     "options": [
+      "A chegada das ambulâncias",
+      "O ruído dos músicos na rua",
+      "A poluição do ar",
+      "O número de crianças"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Como a prefeitura respondeu às dúvidas?",
+     "options": [
+      "Com um teste e resultados públicos",
+      "Com uma campanha de propaganda",
+      "Com uma lei contra as buzinas",
+      "Com uma reunião de comerciantes"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Que crítica o autor considera justa?",
+     "options": [
+      "Que a avenida fica longe de muita gente",
+      "Que o comércio da região perdeu dinheiro",
+      "Que os idosos correm perigo",
+      "Que os dados são falsos"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Que tom tem a última frase?",
+     "options": [
+      "De dúvida",
+      "De entusiasmo",
+      "De raiva",
+      "De humor"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pt-x-b2-lect-3ccdcc9c",
+   "title": "Heranças que não cabem na mala",
+   "text": "Quando os meus avós saíram da Itália, trouxeram uma mala, um violino e uma receita que ninguém anotou. A mala se perdeu no porto, o violino foi vendido no primeiro inverno. A receita, essa sobreviveu, porque estava nas mãos da minha avó e não em objeto algum.\nAnos depois, já no Brasil, ela trocou os ingredientes que não encontrava por outros que lhe davam os vizinhos. Quando visitei a aldeia dela, preparei o prato para os primos. Eles comeram com educação e, por fim, um deles comentou que era delicioso, mas que nunca tinham provado nada parecido.\nA princípio me senti traído, como se alguém tivesse mentido durante décadas. Hoje penso de outro modo. O que a minha avó nos deixou não foi um pedaço da Itália, e sim a prova de que é possível recomeçar com o que se tem à mão.",
+   "tr": "Cuando mis abuelos salieron de Italia, trajeron una maleta, un violín y una receta que nadie anotó. La maleta se perdió en el puerto, el violín se vendió el primer invierno. La receta, esa sí sobrevivió, porque estaba en las manos de mi abuela y no en ningún objeto. Años después, ya en Brasil, ella cambió los ingredientes que no encontraba por otros que le daban los vecinos. Cuando visité su aldea, les preparé el plato a los primos. Comieron con educación y, al final, uno de ellos comentó que era delicioso, pero que nunca habían probado nada parecido. Al principio me sentí traicionado, como si alguien hubiera mentido durante décadas. Hoy pienso de otro modo. Lo que mi abuela nos dejó no fue un pedazo de Italia, sino la prueba de que es posible volver a empezar con lo que se tiene a la mano.",
+   "words": 143,
+   "questions": [
+    {
+     "question": "Por que a receita não se perdeu?",
+     "options": [
+      "Porque a avó a sabia de cor",
+      "Porque estava escrita num livro",
+      "Porque ficou na mala",
+      "Porque os primos a guardaram"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que a avó mudou no prato?",
+     "options": [
+      "Alguns ingredientes",
+      "O nome",
+      "O modo de servir",
+      "Nada"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que o comentário do primo revelou?",
+     "options": [
+      "Que o prato já não era italiano",
+      "Que a comida não estava muito boa",
+      "Que ele conhecia a receita",
+      "Que a avó cozinhava mal"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "O que o autor sentiu primeiro?",
+     "options": [
+      "Que tinha sido enganado",
+      "Que os primos não tinham educação",
+      "Saudade do violino",
+      "Alívio"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Qual é, para ele, a verdadeira herança?",
+     "options": [
+      "A capacidade de se adaptar",
+      "O violino que veio da Itália",
+      "A casa na aldeia",
+      "A receita original"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

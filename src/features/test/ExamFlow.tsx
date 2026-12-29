@@ -148,7 +148,7 @@ export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }
             <span>
               <span className="text-ink-3 tabular-nums">{i + 1}.</span> <span className="font-medium">{p.title}</span>
             </span>
-            <span className="text-ink-3 tabular-nums">{Math.round(p.seconds / 60)} min</span>
+            <span className="shrink-0 text-ink-3 tabular-nums">{Math.round(p.seconds / 60)} min</span>
           </li>
         ))}
       </ol>
@@ -175,9 +175,11 @@ export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }
           <>
             <li>Solo mide cómo vas: no marca lecciones, no cambia tu mazo y no cuenta como intento de la prueba de nivel.</li>
             <li>
-              {content.exams?.[level]
-                ? `Como referencia, en los exámenes ${lang.id === 'de' ? 'del Goethe-Institut' : 'de Cambridge'} se aprueba con un ${Math.round(SIM_REFERENCE * 100)} % aproximado.`
-                : `Como referencia, el HSK se aprueba con un ${Math.round(SIM_REFERENCE * 100)} % aproximado. La escritura no entra en la nota: se practica en las lecciones «Examen de escritura».`}
+              {!content.exams?.[level]
+                ? `Como referencia, el HSK se aprueba con un ${Math.round(SIM_REFERENCE * 100)} % aproximado. La escritura no entra en la nota: se practica en las lecciones «Examen de escritura».`
+                : lang.id === 'en' || lang.id === 'de'
+                  ? `Como referencia, en los exámenes ${lang.id === 'de' ? 'del Goethe-Institut' : 'de Cambridge'} se aprueba con un ${Math.round(SIM_REFERENCE * 100)} % aproximado.`
+                  : `Como referencia, un ${Math.round(SIM_REFERENCE * 100)} % es un resultado suficiente. No equivale a la nota de un examen oficial.`}
             </li>
             <li>Cada parte tiene su tiempo; si se acaba, lo que falte cuenta como error.</li>
           </>

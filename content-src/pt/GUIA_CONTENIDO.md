@@ -159,3 +159,16 @@ Unidad 0 de A1. El formato está explicado al inicio del archivo; las guías `pr
 - La voz dice mal las palabras sueltas («tapa» suena «sapo», «pau» suena «paus»): por eso `gen_pares_pt.py` las dice dentro
   de una frase y las recorta. `gen_audio.py` no toca las palabras de `scripts/audio/pares-pt.json`.
 - El dictado (`dic:`) solo lleva palabras con una única escritura posible.
+
+## Banco de las pruebas (`pruebas/<nivel>.txt`)
+
+Lo usan la prueba de ubicación, la prueba de nivel (salto y ascenso) y el simulacro. El formato está explicado, con un
+ejemplo de cada tarea, al comienzo de `pruebas.py`, que genera `src/languages/pt/content/exams/<nivel>.json`.
+
+- La primera opción es la correcta; la app las baraja. `~guía` enlaza el ítem con su guía y `= …` es la traducción.
+- `*forma` en una opción: error puesto a propósito (*fazo*, *vido*); no se busca en el vocabulario.
+- Tamaño mínimo: cuatro veces lo que usa una prueba. `build.py` avisa si falta. No bajar esos números.
+- Solo puede haber **una** respuesta posible sin ver la traducción, porque en la prueba la traducción no sale.
+  «Eles ___ a casa no sábado» admite *limparam*, *limpavam* y *limparão*; «**Ontem** eles ___ a casa» sin *limpavam*, no.
+- La correcta no puede ser casi siempre la opción más larga, sobre todo en las lecturas.
+- `pruebas/transparentes.txt`: palabras que el curso no enseña y que un hispanohablante entiende igual. Solo valen aquí.

@@ -35,6 +35,7 @@ const pt: LanguagePack = {
         legacy: () => import('./content/legacy.json').then((m) => m.default),
         glossary: () => import('./content/glossary.json').then((m) => m.default),
         legacyLessons: () => import('./content/legacy-lessons.json').then((m) => m.default),
+        exams: import.meta.glob('./content/exams/*.json', { import: 'default' }),
       },
       parts,
     ),
