@@ -66,26 +66,32 @@ export function checkForUpdatesOnReturn(registration: ServiceWorkerRegistration)
 
 /** pantallas principales: aquí recargar no corta nada (una lección, una prueba o un cierre de sesión sí) */
 const QUIET = new Set(['/', '/ruta', '/repasar', '/palabras', '/perfil']);
-let waiting = false;
+type Reload = () => unknown;
+let waiting: Reload | null = null;
 let path = '';
 
 /**
- * La versión nueva ya se instaló. Por defecto el registro recarga en ese instante, sin importar lo que se esté haciendo:
- * cortaba el cierre de sesión a la mitad. Se espera a estar en una pantalla principal y sin nada abierto encima.
+ * Recarga cuando no corta nada: en una pantalla principal y sin nada abierto encima; si no, espera a llegar a una.
+ * Antes la app se recargaba al instalarse la versión nueva o al fallar la descarga de un trozo, sin importar lo que se
+ * estuviera haciendo, y dejaba a medias el cierre de sesión. Varias peticiones seguidas hacen una sola recarga.
  */
-export function reloadWhenQuiet(reload: () => void = () => window.location.reload()) {
-  waiting = true;
-  tryReload(reload);
+export function reloadWhenQuiet(reload: Reload = () => window.location.reload()) {
+  waiting ??= reload;
+  tryReload();
 }
 
 /** la llama App en cada cambio de pantalla (ruta sin el prefijo de la publicación) */
-export function screenChanged(pathname: string, reload: () => void = () => window.location.reload()) {
+export function screenChanged(pathname: string) {
   path = pathname;
-  tryReload(reload);
+  tryReload();
 }
 
-function tryReload(reload: () => void) {
+/** en la cuenta nunca se recarga sola: ahí se cierra la sesión, se borran datos o se escribe la contraseña */
+export const onAccountScreen = () => path === '/cuenta' || path === '/restablecer';
+
+function tryReload() {
   if (!waiting || !QUIET.has(path) || document.querySelector('[role="dialog"]')) return;
-  waiting = false;
-  reload();
+  const reload = waiting;
+  waiting = null;
+  void reload();
 }
