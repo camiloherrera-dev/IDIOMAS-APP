@@ -44,7 +44,13 @@ export const examTextSchema = z.object({
   words: z.number(),
   questions: z.array(z.object({ question: z.string(), options: z.array(z.string()).min(2), answer: z.number().int() })).min(1),
 });
-export const examBankSchema = z.object({ level: z.string(), items: z.array(examItemSchema), texts: z.array(examTextSchema) });
+export const examBankSchema = z.object({
+  level: z.string(),
+  items: z.array(examItemSchema),
+  texts: z.array(examTextSchema),
+  /** frases del curso sin grabación propia: no salen en la escucha ni en los dictados */
+  noAudio: z.array(z.string()).optional(),
+});
 export type ExamItem = z.infer<typeof examItemSchema>;
 export type ExamText = z.infer<typeof examTextSchema>;
 export type ExamBank = z.infer<typeof examBankSchema>;
@@ -345,14 +351,17 @@ function courseOf(content: LanguageContent, level: string, lang: LanguagePack, r
   const lessons = flattenLessons(content)
     .map((r) => r.lesson)
     .filter((l) => l.level === level);
+  const noAudio = new Set(content.exams?.[level]?.noAudio);
   const dialogues = lessons
     .filter((l) => l.kind === 'listening')
-    .flatMap((l) => l.exercises.filter((e) => e.type === 'dialogue'));
+    .flatMap((l) => l.exercises.filter((e) => e.type === 'dialogue'))
+    .filter((e) => !(e as unknown as { turns: { text: string }[] }).turns.some((t) => noAudio.has(t.text)));
   const dictations = [
     ...new Set(
       sentences
         .map((s) => plainSentence(s, lang))
         .filter((p) => {
+          if (noAudio.has(p)) return false;
           const n = p.split(/\s+/).length;
           return n >= (BASIC.has(level) ? 4 : 6) && n <= (BASIC.has(level) ? 8 : 12);
         }),

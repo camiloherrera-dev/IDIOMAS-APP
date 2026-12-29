@@ -200,6 +200,23 @@ describe('pruebas de nivel de alemán', () => {
         }
   });
 
+  it('la escucha y los dictados solo usan frases con grabación propia', () => {
+    const missing = new Set(content.exams!.B1.noAudio);
+    expect(missing.size).toBeGreaterThan(5);
+    const heard = (plan: ExamPlan) =>
+      exercises(plan).flatMap((i) => {
+        const d = i.data as { audioText?: string; turns?: { text: string }[] };
+        return [...(d.audioText ? [d.audioText] : []), ...(d.turns ?? []).map((t) => t.text)];
+      });
+    for (const level of levels()) {
+      const plans = [
+        ...Array.from({ length: 20 }, (_, k) => buildExam(content, level, de, { attempt: k, rand: seeded(k) })!),
+        ...Array.from({ length: 4 }, (_, b) => buildPlacementBlock(content, level, de, b + 1, seeded(b))!),
+      ];
+      for (const text of plans.flatMap(heard)) expect(missing.has(text), text).toBe(false);
+    }
+  });
+
   it('los bloques de la ubicación no repiten ítems en el mismo nivel', () => {
     for (const level of placementLevels(content)) {
       const keys = (b: number) =>
