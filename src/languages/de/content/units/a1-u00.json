@@ -65,27 +65,6 @@
      "answer": 0
     },
     {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "raten",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "raten",
-       "tr": "adivinar"
-      },
-      {
-       "text": "Ratten",
-       "tr": "ratas"
-      }
-     ],
-     "options": [
-      "raten",
-      "Ratten"
-     ],
-     "answer": 0
-    },
-    {
      "type": "multiple-choice",
      "question": "¿Cómo se lee la vocal?",
      "prompt": "Bett",
@@ -93,48 +72,6 @@
       "Corta: sigue una consonante doble",
       "Larga: va antes de una consonante",
       "Larga: lleva fuerza"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "beten",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "beten",
-       "tr": "rezar"
-      },
-      {
-       "text": "Betten",
-       "tr": "camas"
-      }
-     ],
-     "options": [
-      "beten",
-      "Betten"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "Haken",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "Haken",
-       "tr": "gancho"
-      },
-      {
-       "text": "hacken",
-       "tr": "picar"
-      }
-     ],
-     "options": [
-      "Haken",
-      "hacken"
      ],
      "answer": 0
     },
@@ -162,21 +99,42 @@
     {
      "type": "listen-choose",
      "question": "¿Cuál oyes?",
-     "audioText": "wen",
+     "audioText": "spuken",
      "targetOptions": true,
      "compare": [
       {
-       "text": "wen",
-       "tr": "a quién"
+       "text": "spuken",
+       "tr": "haber fantasmas"
       },
       {
-       "text": "wenn",
-       "tr": "si, cuando"
+       "text": "spucken",
+       "tr": "escupir"
       }
      ],
      "options": [
-      "wen",
-      "wenn"
+      "spuken",
+      "spucken"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Saat",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Saat",
+       "tr": "siembra"
+      },
+      {
+       "text": "satt",
+       "tr": "lleno (sin hambre)"
+      }
+     ],
+     "options": [
+      "Saat",
+      "satt"
      ],
      "answer": 0
     },
@@ -213,6 +171,17 @@
      "answer": 0
     },
     {
+     "type": "multiple-choice",
+     "question": "¿Cómo se lee la vocal?",
+     "prompt": "Ofen",
+     "options": [
+      "Larga: sigue una sola consonante",
+      "Corta: sigue una sola consonante",
+      "Corta: la palabra termina en -en"
+     ],
+     "answer": 0
+    },
+    {
      "type": "gap-write",
      "instruction": "Escribe la palabra que oyes",
      "audioText": "offen",
@@ -231,6 +200,16 @@
      ],
      "strict": true,
      "solution": "Miete · alquiler"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "stehlen",
+     "answers": [
+      "stehlen"
+     ],
+     "strict": true,
+     "solution": "stehlen · robar"
     }
    ],
    "optional": true,
@@ -294,27 +273,6 @@
      "options": [
       "vier",
       "für"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "Mutter",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "Mutter",
-       "tr": "madre"
-      },
-      {
-       "text": "Mütter",
-       "tr": "madres"
-      }
-     ],
-     "options": [
-      "Mutter",
-      "Mütter"
      ],
      "answer": 0
     },
@@ -743,27 +701,6 @@
     {
      "type": "listen-choose",
      "question": "¿Cuál oyes?",
-     "audioText": "Eule",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "Eule",
-       "tr": "búho"
-      },
-      {
-       "text": "Eile",
-       "tr": "prisa"
-      }
-     ],
-     "options": [
-      "Eule",
-      "Eile"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
      "audioText": "Maus",
      "targetOptions": true,
      "compare": [
@@ -900,48 +837,6 @@
      "answer": 0
     },
     {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "dich",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "dich",
-       "tr": "a ti"
-      },
-      {
-       "text": "Tisch",
-       "tr": "mesa"
-      }
-     ],
-     "options": [
-      "dich",
-      "Tisch"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "mich",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "mich",
-       "tr": "a mí"
-      },
-      {
-       "text": "misch",
-       "tr": "¡mezcla!"
-      }
-     ],
-     "options": [
-      "mich",
-      "misch"
-     ],
-     "answer": 0
-    },
-    {
      "type": "multiple-choice",
      "question": "¿Cómo suena la ch?",
      "prompt": "Nacht",
@@ -997,27 +892,6 @@
     {
      "type": "listen-choose",
      "question": "¿Cuál oyes?",
-     "audioText": "doch",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "doch",
-       "tr": "sí, claro que sí"
-      },
-      {
-       "text": "Dock",
-       "tr": "muelle"
-      }
-     ],
-     "options": [
-      "doch",
-      "Dock"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
      "audioText": "lachen",
      "targetOptions": true,
      "compare": [
@@ -1065,6 +939,28 @@
       "Bücher",
       "Buch",
       "Nacht"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena?",
+     "prompt": "sch, como en Tisch",
+     "options": [
+      "Como el «shhh» de pedir silencio",
+      "Como la «ch» de «chico»",
+      "Como «sk»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena el final?",
+     "prompt": "zwanzig",
+     "options": [
+      "«ich»",
+      "«ig»",
+      "«ik»"
      ],
      "answer": 0
     },
@@ -1213,6 +1109,27 @@
      "options": [
       "Welle",
       "Felle"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Wort",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Wort",
+       "tr": "palabra"
+      },
+      {
+       "text": "fort",
+       "tr": "lejos, fuera"
+      }
+     ],
+     "options": [
+      "Wort",
+      "fort"
      ],
      "answer": 0
     },
@@ -1620,27 +1537,6 @@
     {
      "type": "listen-choose",
      "question": "¿Cuál oyes?",
-     "audioText": "Tag",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "Tag",
-       "tr": "día"
-      },
-      {
-       "text": "Tage",
-       "tr": "días"
-      }
-     ],
-     "options": [
-      "Tag",
-      "Tage"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
      "audioText": "Hund",
      "targetOptions": true,
      "compare": [
@@ -1960,27 +1856,6 @@
     {
      "type": "listen-choose",
      "question": "¿Cuál oyes?",
-     "audioText": "dich",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "dich",
-       "tr": "a ti"
-      },
-      {
-       "text": "Tisch",
-       "tr": "mesa"
-      }
-     ],
-     "options": [
-      "dich",
-      "Tisch"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
-     "question": "¿Cuál oyes?",
      "audioText": "vier",
      "targetOptions": true,
      "compare": [
@@ -2205,27 +2080,6 @@
     },
     {
      "type": "listen-choose",
-     "question": "¿Cuál oyes?",
-     "audioText": "Tag",
-     "targetOptions": true,
-     "compare": [
-      {
-       "text": "Tag",
-       "tr": "día"
-      },
-      {
-       "text": "Tage",
-       "tr": "días"
-      }
-     ],
-     "options": [
-      "Tag",
-      "Tage"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "listen-choose",
      "question": "¿Dónde va la fuerza? (entender)",
      "audioText": "verstehen",
      "targetOptions": true,
@@ -2249,12 +2103,12 @@
     {
      "type": "gap-write",
      "instruction": "Escribe la palabra que oyes",
-     "audioText": "Mütter",
+     "audioText": "Vögel",
      "answers": [
-      "Mütter"
+      "Vögel"
      ],
      "strict": true,
-     "solution": "Mütter · madres"
+     "solution": "Vögel · pájaros"
     },
     {
      "type": "gap-write",
