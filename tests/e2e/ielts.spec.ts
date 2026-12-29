@@ -133,11 +133,12 @@ test('IELTS Listening: si el audio se corta, se puede reintentar o seguir', asyn
 });
 
 for (const ex of ['e2', 'e3']) {
-  test(`IELTS ${ex}: Listening de las cuatro partes con audio de una sola vez, sin errores y con resultado`, async ({ page }) => {
+  test(`IELTS ${ex}: Listening de las cuatro partes con audio de una sola vez, sin errores y con resultado`, async ({ page, browserName }) => {
     test.setTimeout(120_000);
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(String(e)));
     await page.route('**/audio/en/ielts/*.mp3', (r) => r.fulfill({ status: 200, contentType: 'audio/mpeg', body: silence }));
+    if (browserName === 'webkit') await fakeAudio(page, 'termina');
     await onboard(page, 'Inglés');
     await page.goto(`/ielts/${ex}/listening`);
     await expect(page.getByText(/una sola vez/)).toBeVisible();
