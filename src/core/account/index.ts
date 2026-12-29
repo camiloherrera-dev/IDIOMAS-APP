@@ -11,6 +11,7 @@ import { db, type LingoDB } from '@/db';
 import { onLocalChange } from '@/db/stamps';
 import { disableSync, useSyncStore } from '@/db/sync';
 import { getMeta, resetSyncCursors, setMeta, syncAccount, useAccountSync, wipeLocal } from '@/db/sync/account';
+import { clearReminder, refreshReminder } from '@/core/reminders';
 import { useAccount, type AccountUser } from './store';
 
 export { useAccount, type AccountStatus, type AccountUser } from './store';
@@ -69,13 +70,14 @@ async function enter(user: AccountUser, database: LingoDB = db) {
   useAccount.setState({ status: 'signedIn', user, offline: false });
   startScheduler();
   void syncAccount(database);
+  void refreshReminder(useAccount.getState().push, database);
 }
 
 // ---------- arranque ----------
 
 /** consulta el servidor y la sesión. Se llama una vez al abrir la app. */
 export async function initAccount(database: LingoDB = db): Promise<void> {
-  let config: { accounts?: boolean; google?: boolean; reset?: boolean } | null = null;
+  let config: { accounts?: boolean; google?: boolean; reset?: boolean; push?: string | null } | null = null;
   try {
     const res = await fetch(`${BASE}api/config`, { credentials: 'same-origin' });
     if (res.ok && res.headers.get('content-type')?.includes('json')) config = await res.json();
@@ -96,7 +98,7 @@ export async function initAccount(database: LingoDB = db): Promise<void> {
     useAccount.setState({ status: 'unavailable', user: null });
     return;
   }
-  useAccount.setState({ google: Boolean(config.google), reset: Boolean(config.reset) });
+  useAccount.setState({ google: Boolean(config.google), reset: Boolean(config.reset), push: config.push ?? null });
   try {
     const { data } = await auth().getSession();
     if (data?.user) await enter({ id: data.user.id, name: data.user.name, email: data.user.email }, database);
@@ -162,6 +164,8 @@ export async function signInWithGoogle(): Promise<Result> {
 export async function signOut(wipe: boolean, database: LingoDB = db): Promise<Result> {
   // sube lo pendiente, solo si estos datos son de la cuenta que sale
   if (useAccount.getState().status === 'signedIn' && navigator.onLine !== false) await syncAccount(database);
+  // el recordatorio es de la cuenta: se apaga mientras la sesión todavía sirve
+  await clearReminder(database);
   await auth()
     .signOut()
     .catch(() => null);
@@ -180,6 +184,7 @@ export async function signOut(wipe: boolean, database: LingoDB = db): Promise<Re
 export async function replaceDeviceData(database: LingoDB = db): Promise<void> {
   const user = useAccount.getState().user;
   if (!user) return;
+  await clearReminder(database);
   await wipeLocal(database);
   disableSync();
   await setMeta(database, 'account', user);
@@ -190,6 +195,7 @@ export async function replaceDeviceData(database: LingoDB = db): Promise<void> {
 export async function deleteAccount(password: string | undefined, database: LingoDB = db): Promise<Result> {
   const { error } = await auth().deleteUser(password ? { password } : {});
   if (error) return { ok: false, error: explain(error) };
+  await clearReminder(database);
   await clearAccess(database);
   await database.meta.bulkDelete(['account', 'owner']);
   await resetSyncCursors(database);

@@ -28,6 +28,8 @@ export const RULES = {
   redeemIp: { window: 3600, max: 30 },
   // un idioma completo son 5 o 6 partes
   content: { window: 3600, max: 150 },
+  // cambiar la hora, activar o pedir un aviso de prueba
+  reminders: { window: 3600, max: 40 },
   mailTo: { window: 3600, max: 3 },
   mailTotal: { window: 24 * 3600, max: 200 },
   signUpTotal: { window: 24 * 3600, max: 200 },

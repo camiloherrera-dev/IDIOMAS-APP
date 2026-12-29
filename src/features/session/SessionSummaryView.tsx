@@ -1,6 +1,6 @@
 import { Lightning, Target, Timer } from '@phosphor-icons/react';
 import { motion, useReducedMotion } from 'motion/react';
-import type { ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { Button } from '@/components/ui/Button';
 import type { SessionSummary } from './SessionPlayer';
 
@@ -13,10 +13,15 @@ interface Props {
   secondary?: { label: string; onClick: () => void };
   /** aviso informativo encima de los botones (no cambia lo que hacen) */
   notice?: ReactNode;
+  /** celebración entre el título y las cifras (el primer sello) */
+  celebration?: ReactNode;
 }
 
-export function SessionSummaryView({ title, subtitle, summary, newWords, primary, secondary, notice }: Props) {
+export function SessionSummaryView({ title, subtitle, summary, newWords, primary, secondary, notice, celebration }: Props) {
   const reduce = useReducedMotion();
+  // el foco va al botón, pero sin bajar la página: el resumen empieza arriba aunque no quepa
+  const next = useRef<HTMLButtonElement>(null);
+  useEffect(() => next.current?.focus({ preventScroll: true }), []);
   const accuracy = summary.answered ? Math.round((summary.correctFirstTry / summary.answered) * 100) : 100;
   const minutes = Math.max(1, Math.round(summary.ms / 60000));
 
@@ -37,6 +42,8 @@ export function SessionSummaryView({ title, subtitle, summary, newWords, primary
           <h1 className="text-[2.5rem] leading-[1.05] font-bold tracking-tight text-balance">{title}</h1>
           {subtitle && <p className="mt-3 text-lg text-ink-2">{subtitle}</p>}
         </motion.div>
+
+        {celebration}
 
         <dl className="grid grid-cols-3 gap-2.5">
           {stats.map((s, i) => (
@@ -63,7 +70,7 @@ export function SessionSummaryView({ title, subtitle, summary, newWords, primary
       </div>
 
       <div className="grid gap-2.5 pb-2">
-        <Button size="lg" onClick={primary.onClick} autoFocus>
+        <Button size="lg" ref={next} onClick={primary.onClick}>
           {primary.label}
         </Button>
         {secondary && (

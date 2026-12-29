@@ -12,6 +12,7 @@ import { authOptions } from './auth.js';
 import { asDb, getPool } from './db.js';
 import { ENTITLEMENTS_DDL, keepEarlierAccounts } from './entitlements.js';
 import { LIMITS_DDL } from './limits.js';
+import { REMINDERS_DDL } from './reminders.js';
 import { ROWS_DDL } from './rowstore.js';
 
 let ready: Promise<void> | null = null;
@@ -19,7 +20,7 @@ let ready: Promise<void> | null = null;
 async function migrate() {
   const { runMigrations } = await getMigrations(authOptions());
   await runMigrations();
-  for (const sql of [...ROWS_DDL, ...LIMITS_DDL, ...ENTITLEMENTS_DDL]) await getPool().query(sql);
+  for (const sql of [...ROWS_DDL, ...LIMITS_DDL, ...ENTITLEMENTS_DDL, ...REMINDERS_DDL]) await getPool().query(sql);
   await keepEarlierAccounts(asDb(getPool()));
 }
 

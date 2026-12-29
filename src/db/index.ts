@@ -35,6 +35,8 @@ export interface Profile {
   cardKinds?: CardKind[];
   /** retención deseada del repaso espaciado (0.8 a 0.95) */
   retention?: number;
+  /** abrir «Tu semana» los domingos; por defecto sí */
+  weekRecap?: boolean;
   /** meta por idioma: terminar un nivel antes de una fecha (YYYY-MM-DD) */
   goals?: Record<string, { level: string; date: string }>;
   createdAt: number;
@@ -154,7 +156,8 @@ export interface DailyStatRow {
 /**
  * Logros desbloqueados. También guarda, con ids propios, otras marcas que se sincronizan:
  * `boss:<unidad>` (medalla del jefe), `sim:<idioma>:<nivel>` (último simulacro), `shields` (escudos),
- * `class:<idioma>:<rango>` (última clase celebrada).
+ * `class:<idioma>:<rango>` (última clase celebrada), `seal:<idioma>` (primer sello del idioma),
+ * `week:<lunes>` («Tu semana» ya vista).
  */
 export interface AchievementRow {
   id: string;

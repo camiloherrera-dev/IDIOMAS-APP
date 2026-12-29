@@ -51,11 +51,15 @@ export function ShareSheet({ open, onClose, card }: { open: boolean; onClose: ()
   };
 
   return (
-    <Sheet open={open} onClose={onClose} title={t('Compartir sello')}>
+    <Sheet open={open} onClose={onClose} title={t(card.kind === 'week' ? 'Compartir mi semana' : 'Compartir sello')}>
       <div className="grid gap-4 px-2 pb-4">
         <div className="mx-auto aspect-[9/16] w-44 overflow-hidden rounded-[1rem] bg-sunken hairline" aria-busy={!ready}>
           {ready ? (
-            <img src={ready.url} alt={t('Compartir sello')} className="size-full object-cover" />
+            <img
+              src={ready.url}
+              alt={t(card.kind === 'week' ? 'Compartir mi semana' : 'Compartir sello')}
+              className="size-full object-cover"
+            />
           ) : (
             <p className="flex size-full items-center justify-center px-4 text-center text-sm text-ink-3" role="status">
               {status === 'error' ? t('No se pudo crear la imagen. Inténtalo de nuevo.') : t('Preparando la imagen…')}

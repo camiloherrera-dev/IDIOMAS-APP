@@ -1,6 +1,7 @@
 import { markReviewsCleared } from '@/core/gamification/actions';
 import { toast } from 'sonner';
 import { evaluateAchievements, recordActivity, XP } from '@/core/gamification';
+import { claimFirstSeal } from '@/core/gamification/firstSeal';
 import { checkClassUp } from '@/core/gamification/classUp';
 import { useClassUp } from '@/stores/classUp';
 import { withCard } from '@/core/cognates';
@@ -15,6 +16,8 @@ import type { SessionSummary } from './SessionPlayer';
 export interface CompletionResult {
   xp: number;
   newWords: number;
+  /** acaba de terminar la primera lección de este idioma: toca estampar su primer sello */
+  firstSeal?: boolean;
 }
 
 function unitsByLang(): Record<string, LanguageContent['units']> {
@@ -71,6 +74,7 @@ export async function completeLesson(
   const perfect = summary.answered > 0 && summary.correctFirstTry === summary.answered;
   const xp = summary.xp + XP.lessonComplete + (perfect ? XP.perfectBonus : 0);
 
+  const firstSeal = await claimFirstSeal(langId);
   const prev = await db.lessonProgress.get(lesson.id);
   await db.lessonProgress.put({
     lessonId: lesson.id,
@@ -90,7 +94,7 @@ export async function completeLesson(
   });
   await announceAchievements();
   await announceClassUp(langId);
-  return { xp, newWords };
+  return { xp, newWords, firstSeal };
 }
 
 /** sesión fuera de la ruta; `kind` alimenta las misiones (reading, drill, practice, test, boss) */

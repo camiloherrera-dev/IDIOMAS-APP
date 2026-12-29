@@ -99,7 +99,7 @@ describe('tarjeta para compartir', () => {
     for (const l of LANGS)
       for (let rank = 0; rank < RANKS.length; rank++)
         for (let cls = 0; cls < CLASSES.length; cls++)
-          for (const kind of ['rank', 'class'] as const)
+          for (const kind of ['rank', 'class', 'first'] as const)
             check(
               {
                 kind,
@@ -122,6 +122,7 @@ describe('tarjeta para compartir', () => {
     expect(cardTexts({ ...base, kind: 'rank', rank: 5, cls: 0 }).line).toBe('Gané el Sello de Oro en alemán');
     expect(cardTexts({ ...base, kind: 'rank', rank: 0, cls: 0 }).line).toBe('Empecé a aprender alemán');
     expect(cardTexts({ ...base, kind: 'class', rank: 1, cls: 5 }).line).toBe('Subí a Guardasellos en alemán');
+    expect(cardTexts({ ...base, kind: 'first', rank: 0, cls: 0 }).line).toBe('Empecé a aprender alemán');
     const t = cardTexts({ ...base, kind: 'class', rank: 1, cls: 5 });
     expect(t.title).toBe('Bambus-Siegelbewahrer');
     expect(t.subtitle).toBe('Guardasellos de Bambú');

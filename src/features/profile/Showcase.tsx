@@ -3,6 +3,10 @@ import { cn } from '@/components/ui/cn';
 import { ACHIEVEMENTS, computeStreak } from '@/core/gamification';
 import { examScale } from '@/core/gamification/missions';
 import { CLASSES, RANKS } from '@/core/gamification/ranks';
+import { firstSealImage } from '@/core/gamification/firstSeal';
+import { hankoAsset } from '@/components/hanko/SealStamp';
+import { ShareButton } from '@/features/share/ShareButton';
+import { getLanguage } from '@/languages';
 import type { LanguageContent, LanguagePack } from '@/core/types';
 import type { AchievementRow, DailyStatRow } from '@/db';
 import { Tx } from '@/i18n/Tx';
@@ -59,6 +63,12 @@ export function Showcase({
     .map((l) => ({ level: l, sim: byId.get(`sim:${lang.id}:${l.id}`) }))
     .filter((x): x is { level: (typeof lang.levels)[number]; sim: AchievementRow } => Boolean(x.sim));
 
+  const firstSeals = marks
+    .filter((m) => m.id.startsWith('seal:'))
+    .map((m) => ({ lang: getLanguage(m.id.slice(5)), at: m.unlockedAt }))
+    .filter((x): x is { lang: LanguagePack; at: number } => Boolean(x.lang))
+    .sort((a, b) => a.at - b.at);
+
   return (
     <section className="card p-5" aria-labelledby="vitrina-h">
       <h2 id="vitrina-h" className="font-bold tracking-tight">
@@ -71,6 +81,39 @@ export function Showcase({
         <Highlight icon={Crown} value={`${bossWon}/${bossTotal}`} label="medallas de jefe" />
         <Highlight icon={CalendarCheck} value={String(weeks)} label={weeks === 1 ? 'reto semanal' : 'retos semanales'} />
       </div>
+
+      {firstSeals.length > 0 && (
+        <>
+          <h3 className="mt-5 text-sm font-bold">
+            <Tx k="Primeros sellos" />
+          </h3>
+          <ul className="mt-2 grid grid-cols-2 gap-2">
+            {firstSeals.map(({ lang: l, at }) => (
+              <li key={l.id} className="flex flex-col items-center rounded-[var(--radius-control)] bg-sunken p-3 text-center">
+                {/* papel claro siempre: la tinta roja no se lee sobre fondo oscuro */}
+                <span className="rounded-[1rem] bg-[#fbf7ee] p-1.5">
+                  <img src={hankoAsset(firstSealImage(l.id))} alt="" width={80} height={80} className="size-20 -rotate-6" />
+                </span>
+                <p className="mt-2 text-sm font-semibold">{l.name}</p>
+                <p className="text-xs text-ink-3">{fmt(at)}</p>
+                <ShareButton
+                  icon
+                  className="mt-1"
+                  card={{
+                    kind: 'first',
+                    langId: l.id,
+                    langName: l.name,
+                    langNative: l.nativeName,
+                    rank: 0,
+                    cls: 0,
+                    date: new Date(at),
+                  }}
+                />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
 
       <h3 className="mt-5 text-sm font-bold">Récords</h3>
       <ul className="mt-2 grid gap-1.5">

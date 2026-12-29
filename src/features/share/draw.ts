@@ -184,8 +184,9 @@ export function drawCard(ctx: Ctx, card: ShareCard, a: CardAssets, c: CardColors
     const stats = t.stats ?? [];
     const colW = 400;
     stats.forEach((s, i) => {
-      const cols = stats.length === 1 ? 1 : 2;
-      const cx = cols === 1 ? CX : CX + (i % 2 === 0 ? -colW / 2 : colW / 2);
+      // la última, si queda sola en su renglón, va centrada
+      const alone = stats.length % 2 === 1 && i === stats.length - 1;
+      const cx = alone ? CX : CX + (i % 2 === 0 ? -colW / 2 : colW / 2);
       const y = 950 + Math.floor(i / 2) * 190;
       ctx.textAlign = 'center';
       ctx.fillStyle = c.ink;

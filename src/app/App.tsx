@@ -87,6 +87,11 @@ const ClassUpDemo = import.meta.env.DEV
 const ShareCardDemo = import.meta.env.DEV
   ? lazy(() => import('@/features/share/ShareCardDemo').then((m) => ({ default: m.ShareCardDemo })))
   : null;
+// solo en desarrollo: el primer sello sin hacer una lección (/_demo/primer-sello?idioma=de)
+const FirstSealDemo = import.meta.env.DEV
+  ? lazy(() => import('@/features/session/FirstSealDemo').then((m) => ({ default: m.FirstSealDemo })))
+  : null;
+const WeekPage = lazy(() => import('@/features/week/WeekPage').then((m) => ({ default: m.WeekPage })));
 const CreditsPage = lazy(() => import('@/features/profile/CreditsPage').then((m) => ({ default: m.CreditsPage })));
 const SettingsPage = lazy(() =>
   import('@/features/settings/SettingsPage').then((m) => ({
@@ -228,9 +233,11 @@ export function App() {
                   </TrialGate>
                 }
               />
+              <Route path="semana" element={<WeekPage />} />
               <Route path="refuerzo/:skill" element={<SkillPage />} />
               {RankUpDemo && <Route path="_demo/ascenso/:to" element={<RankUpDemo />} />}
               {ClassUpDemo && <Route path="_demo/clase/:cls" element={<ClassUpDemo />} />}
+              {FirstSealDemo && <Route path="_demo/primer-sello" element={<FirstSealDemo />} />}
               {ShareCardDemo && <Route path="_demo/tarjeta" element={<ShareCardDemo />} />}
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />

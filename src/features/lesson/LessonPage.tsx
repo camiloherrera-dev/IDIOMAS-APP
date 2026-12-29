@@ -20,6 +20,7 @@ import { StudyLoadNotice } from '@/components/StudyLoadNotice';
 import { useStudyLoad } from '@/hooks/useStudyLoad';
 import { completeLesson, type CompletionResult } from '../session/complete';
 import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
+import { FirstSeal } from '../session/FirstSeal';
 import { SessionSummaryView } from '../session/SessionSummaryView';
 
 export function LessonPage() {
@@ -137,6 +138,7 @@ export function LessonPage() {
         subtitle={ref.lesson.title}
         summary={{ ...result.summary, xp: result.completion.xp }}
         newWords={result.completion.newWords}
+        celebration={result.completion.firstSeal ? <FirstSeal lang={lang} /> : undefined}
         notice={following?.lesson.kind === 'vocab' ? <StudyLoadNotice load={studyLoad} /> : undefined}
         primary={
           following

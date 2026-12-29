@@ -40,6 +40,7 @@ import { useRank } from '@/hooks/useRank';
 import { ContentError } from '../ContentError';
 import { useDesktop } from '@/hooks/useMediaQuery';
 import { StudyLoadNotice } from '@/components/StudyLoadNotice';
+import { useWeekPrompt } from '@/features/week/useWeekPrompt';
 import { useStudyLoad } from '@/hooks/useStudyLoad';
 
 function Greeting({ name }: { name: string }) {
@@ -66,6 +67,7 @@ export function TodayPage() {
   const rank = useRank(lang, content);
   const desk = useDesktop();
   const load = useStudyLoad(lang?.id);
+  useWeekPrompt(profile);
 
   // mientras miras Hoy, deja descargados los audios de lo que viene: el repaso pendiente y la lección siguiente
   const upNext = content && state ? nextLesson(content, state.completed, state.lastCompletedId)?.lesson : undefined;

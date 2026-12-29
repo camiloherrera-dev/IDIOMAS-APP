@@ -74,6 +74,8 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // avisos del recordatorio diario (public/push-sw.js)
+        importScripts: ['push-sw.js'],
         // Las fuentes CJK pesan decenas de MB divididas en subconjuntos: se cachean bajo demanda.
         globPatterns: [
           '**/*.{js,css,html,svg,png,webmanifest}',
@@ -82,7 +84,7 @@ export default defineConfig({
           'hanko/mascot-think.webp',
           'assets/plus-jakarta-sans*.woff2',
         ],
-        globIgnores: ['**/noto-sans-sc*'],
+        globIgnores: ['**/noto-sans-sc*', 'push-sw.js'],
         navigateFallback: `${base}index.html`,
         navigateFallbackDenylist: [/\/api\//],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,

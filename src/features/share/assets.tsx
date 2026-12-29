@@ -3,6 +3,7 @@ import { SekiEmblem, SekiWordmark } from '@/components/brand/SekiLogo';
 import { hankoAsset } from '@/components/hanko/SealStamp';
 import { MascotAccessory, mascotBody, mascotFeet } from '@/components/hanko/Mascot';
 import { oklchToHex } from '@/core/color';
+import { firstSealImage } from '@/core/gamification/firstSeal';
 import { RANKS } from '@/core/gamification/ranks';
 import { getPalette } from '@/core/palettes';
 import { CARD_H, CARD_W, cardTexts, type ShareCard } from './card';
@@ -64,7 +65,11 @@ export async function loadCardAssets(card: ShareCard, colors: CardColors): Promi
   const rank = Math.max(0, Math.min(card.rank, RANKS.length - 1));
   const cls = card.kind === 'week' ? 0 : card.cls;
   const [imprint, feet, body, accessory, emblem, wordmark] = await Promise.all([
-    loadImage(hankoAsset(card.kind === 'week' ? 'imprint.webp' : `imprint-rank-${rank}.webp`)),
+    loadImage(
+      hankoAsset(
+        card.kind === 'week' ? 'imprint.webp' : card.kind === 'first' ? firstSealImage(card.langId) : `imprint-rank-${rank}.webp`,
+      ),
+    ),
     loadImage(mascotFeet(rank)),
     loadImage(mascotBody(rank)),
     // el accesorio es un SVG de trazos; se amplía el lienzo para que el gorro o el pincel no se corten

@@ -10,6 +10,7 @@ const CASES: Record<string, ShareCard> = {
   fr: { kind: 'class', langId: 'fr', langName: 'Francés', langNative: 'Français', rank: 1, cls: 5, date: D },
   en: { kind: 'rank', langId: 'en', langName: 'Inglés', langNative: 'English', rank: 4, cls: 0, level: 'B2', date: D },
   pt: { kind: 'rank', langId: 'pt', langName: 'Portugués', langNative: 'Português', rank: 5, cls: 0, date: D },
+  primero: { kind: 'first', langId: 'de', langName: 'Alemán', langNative: 'Deutsch', rank: 0, cls: 0, date: D },
   semana: {
     kind: 'week',
     from: new Date(2026, 11, 14),

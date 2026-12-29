@@ -23,6 +23,8 @@ import { getLanguage, languages } from '@/languages';
 import { AccountRow } from './AccountRow';
 import { DEFAULT_EXTRA_PER_DAY } from '@/core/srs';
 import { DEFAULT_HAND_PER_DAY } from '@/core/handwriting';
+import { OPCIONES } from '@/core/opciones';
+import { HabitGroup } from './HabitGroup';
 import { PalettePicker } from './PalettePicker';
 import { SyncSection } from './SyncSection';
 
@@ -217,6 +219,12 @@ export function SettingsPage() {
             description="En chino el frente de la tarjeta ya muestra solo el hanzi; el pinyin va en el reverso."
           />
         </Group>
+
+        {(OPCIONES.recordatorio.activo || OPCIONES.semana.activo) && (
+          <Group title="Hábito">
+            <HabitGroup profile={profile} trial={trial} />
+          </Group>
+        )}
 
         <Group title="Tarjetas de repaso">
           {trial && (

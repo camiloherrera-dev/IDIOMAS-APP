@@ -1,4 +1,4 @@
-import { CaretRight, GearSix, Info, type Icon } from '@phosphor-icons/react';
+import { CalendarDots, CaretRight, GearSix, Info, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
@@ -103,6 +103,7 @@ export function ProfilePage() {
   const tutor = <TutorCard lang={lang} content={content} profile={profile} locked={trial !== false} />;
   const links = (
     <ul className="card mb-2 divide-y divide-line overflow-hidden">
+      <LinkRow to="/semana" icon={CalendarDots} label="Tu semana" />
       <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
       <LinkRow to="/creditos" icon={Info} label="Créditos y licencias" />
     </ul>

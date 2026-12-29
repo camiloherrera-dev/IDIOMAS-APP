@@ -17,7 +17,8 @@ interface Base {
 }
 
 export interface SealCard extends Base {
-  kind: 'rank' | 'class';
+  /** `first`: el primer sello del idioma (al terminar la primera lección) */
+  kind: 'rank' | 'class' | 'first';
   langId: string;
   /** «Alemán» */
   langName: string;
@@ -126,6 +127,15 @@ export function cardTexts(c: ShareCard): CardTexts {
       stats,
     };
   }
+  if (c.kind === 'first')
+    return {
+      eyebrow: 'MI PRIMER SELLO',
+      title: c.langNative || c.langName,
+      line: `Empecé a aprender ${langWord(c.langName)}`,
+      footer,
+      host: APP_HOST,
+      slogan: APP_SLOGAN,
+    };
   const r = RANKS[Math.min(c.rank, RANKS.length - 1)];
   const es = titleEs(c.rank, c.cls);
   const target = titleTarget(c.rank, c.cls, c.langId);
