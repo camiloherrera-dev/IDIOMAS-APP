@@ -1,0 +1,4687 @@
+{
+  "base": {
+    "pareja": ["basse"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Bas",
+        "unida": "Jeudi, Basse",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Bas",
+        "unida": "Jeudi, Basse",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Bas",
+        "unida": "Jeudi, Basse",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "base",
+        "unida": "Jeudi, base.",
+        "nota": 2
+      }
+    ]
+  },
+  "basse": {
+    "pareja": ["base"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "BAS",
+        "unida": "Jeudi, Basse",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Basse",
+        "unida": "Jeudi, Basse.",
+        "nota": 2
+      }
+    ]
+  },
+  "beau": {
+    "pareja": ["bon"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "...",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Vaux.",
+        "unida": "Jeudi, vous.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "D",
+        "unida": "Je dis de",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "\"beu\"",
+        "unida": "Je dis beau.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "...",
+        "unida": "je dis \"the\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "beau",
+        "unida": "Je dis beau.",
+        "nota": 2
+      }
+    ]
+  },
+  "blanc": {
+    "pareja": ["blanche", "blond"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Blanc",
+        "unida": "Jeudi, blanc.",
+        "nota": 2
+      }
+    ]
+  },
+  "blanche": {
+    "pareja": ["blanc"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Blanche",
+        "unida": "Jeudi, Blanche.",
+        "nota": 2
+      }
+    ]
+  },
+  "bleu": {
+    "pareja": ["blé"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Blu",
+        "unida": "Je dis plus.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "bleu",
+        "unida": "Je dis bleu.",
+        "nota": 2
+      }
+    ]
+  },
+  "blond": {
+    "pareja": ["blanc"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Blanc",
+        "unida": "Jeudi, Blanc.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Vlomb.",
+        "unida": "Je dis \"blanc\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Vélos !",
+        "unida": "Jeudi, Boulon.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Blanc",
+        "unida": "Jeudi, Blanc.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Plong !",
+        "unida": "Jeudi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Blanc",
+        "unida": "Jeudi, Blanc.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Blanc",
+        "unida": "Jeudi, Blanc.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Blanc",
+        "unida": "Jeudi, Blanc",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Blanc",
+        "unida": "Jeudi, blanc.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Blanc",
+        "unida": "Judy Blanc",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Plon",
+        "unida": "Jeudi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Plon",
+        "unida": "Jeudi, blond.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Plonk !",
+        "unida": "Jeudi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Brioon",
+        "unida": "Judy Blanc",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Plon",
+        "unida": "Jeudi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Blanc",
+        "unida": "Jeudi, blond.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Blanc.",
+        "unida": "Jeudi, Blanc.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "Roulion !",
+        "unida": "Jeudi, Blanc.",
+        "nota": 0
+      }
+    ]
+  },
+  "blé": {
+    "pareja": ["bleu"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Blé",
+        "unida": "Judi, blé.",
+        "nota": 2
+      }
+    ]
+  },
+  "bol": {
+    "pareja": ["vol"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Bal",
+        "unida": "Jeudi, balle.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "BALL",
+        "unida": "Jeudi, balle.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Val",
+        "unida": "Jeudi, val.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Bolle",
+        "unida": "Jeudi, bonne.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "balle",
+        "unida": "Jeudi, balle.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Bolle",
+        "unida": "Jeudi, bol.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Bal",
+        "unida": "Jeudi, balle.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "BALL",
+        "unida": "Jeudi, Ba'ul.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Val",
+        "unida": "J'ai dit Val.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Bolle",
+        "unida": "jeudi, bol",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Val",
+        "unida": "Jeudi, Val",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Bolle",
+        "unida": "Jeudi, bonne !",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Val",
+        "unida": "Jeudi, Val",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "BALL",
+        "unida": "Jeudi, balle.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Val",
+        "unida": "Jeudi, Val",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Bolle",
+        "unida": "Jeudi, bol.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Val",
+        "unida": "Jeudi, Val",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "Bolle",
+        "unida": "Jeudi, bol.",
+        "nota": 1
+      }
+    ]
+  },
+  "bon": {
+    "pareja": ["beau", "bonne"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Vont",
+        "unida": "Jeudi, vont.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Bon.",
+        "unida": "Je dis bon.",
+        "nota": 2
+      }
+    ]
+  },
+  "bonne": {
+    "pareja": ["bon"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Rant",
+        "unida": "Judy Blonde",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Bun",
+        "unida": "Jeudi, Bann",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Vann",
+        "unida": "Judi, van.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Bun",
+        "unida": "Judi, bonne !",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "\"L'un\"",
+        "unida": "Je dis \"blan\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Bonne.",
+        "unida": "Judi, bonne !",
+        "nota": 2
+      }
+    ]
+  },
+  "bouche": {
+    "pareja": ["bouge"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Bouches",
+        "unida": "Judi, bouche.",
+        "nota": 2
+      }
+    ]
+  },
+  "bouge": {
+    "pareja": ["bouche"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Bouge",
+        "unida": "Judi, bouge.",
+        "nota": 2
+      }
+    ]
+  },
+  "bout": {
+    "pareja": ["bu", "vous"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Nouvelle",
+        "unida": "Jeudi, Nouve",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Le zoo.",
+        "unida": "Jeudi, nous ouvrons...",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Bou",
+        "unida": "Je dis \"Bou\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "J'ouvre",
+        "unida": "Jeudi, Zouf.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "BOU",
+        "unida": "Je dis, boue !",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Le jour...",
+        "unida": "Jeudi, je veux...",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "VOU",
+        "unida": "Je dis vous.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "...",
+        "unida": "Judi, nous ouvrons.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Pou",
+        "unida": "Je dis beau.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Me j'ouvre",
+        "unida": "Jeudi, nous ouvrons.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "vous",
+        "unida": "Jeudi, boue.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "J'ouvre",
+        "unida": "Jeudi, jour",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Pouh !",
+        "unida": "Je dis \"vous\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "...",
+        "unida": "Jeudi, vous...",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Bouh",
+        "unida": "Je dis \"bou\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Je veux...",
+        "unida": "Judi, N'vous?",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "BOU",
+        "unida": "Jeudi, bou.",
+        "nota": 0
+      }
+    ]
+  },
+  "bu": {
+    "pareja": ["bout"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Ni",
+        "unida": "Judi, nuit.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "V",
+        "unida": "Je dis bu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Média...",
+        "unida": "Judi, m'ai eu...",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "...",
+        "unida": "Je dis plus.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Oui ?",
+        "unida": "Jeudi nuit",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "P",
+        "unida": "Je dis bu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Ni Ni",
+        "unida": "Jeudi. Mu.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "P",
+        "unida": "Je dis bu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Ni",
+        "unida": "Jeudi, nuit.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "P",
+        "unida": "Je dis bu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "...le...",
+        "unida": "Jeudi, lui?",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "P",
+        "unida": "Je dis bu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "...",
+        "unida": "Jeudi, muuuh",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "D",
+        "unida": "Je dis vu.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Mille ?",
+        "unida": "Jeudi, nuit.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Me ?",
+        "unida": "Je dis, mais...",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "V",
+        "unida": "Je dis bu.",
+        "nota": 1
+      }
+    ]
+  },
+  "cache": {
+    "pareja": ["cage"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "cash",
+        "unida": "Judy, cache.",
+        "nota": 2
+      }
+    ]
+  },
+  "café": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Gaffé",
+        "unida": "Jeudi, café.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Café",
+        "unida": "Jeudi, café.",
+        "nota": 2
+      }
+    ]
+  },
+  "cage": {
+    "pareja": ["cache"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Gage",
+        "unida": "Jeudi, gage.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "cage",
+        "unida": "jeudi, cage",
+        "nota": 2
+      }
+    ]
+  },
+  "ce": {
+    "pareja": ["ces"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Su",
+        "unida": "Je dis ce.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "S",
+        "unida": "Je dis ce.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Sous",
+        "unida": "Je dis ce.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "/s/",
+        "unida": "Je dis ce.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "sou",
+        "unida": "Je dis ce.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "S",
+        "unida": "Je dis ce.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "ce",
+        "unida": "Je dis ce.",
+        "nota": 2
+      }
+    ]
+  },
+  "cent": {
+    "pareja": ["sont"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "son",
+        "unida": "Jeudi 100.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "sont",
+        "unida": "Jeudi 100.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "100",
+        "unida": "Jeudi 100.",
+        "nota": 2
+      }
+    ]
+  },
+  "ces": {
+    "pareja": ["ce"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "C",
+        "unida": "Jeudi, c'est.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Si",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Si",
+        "unida": "Judi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Si.",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "C",
+        "unida": "Jeudi, c'est.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Si.",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "C",
+        "unida": "Jeudi, c'est.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "C",
+        "unida": "Jeudi, c'est",
+        "nota": 1
+      }
+    ]
+  },
+  "chapeau": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Chapeau",
+        "unida": "Judy, chapeau.",
+        "nota": 2
+      }
+    ]
+  },
+  "chou": {
+    "pareja": ["joue"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Chaud",
+        "unida": "Je dis choux.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Chaud !",
+        "unida": "Je dis choux.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "\"sous\"",
+        "unida": "Jeudi, choux.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Chou",
+        "unida": "Jeudi, chaud.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "- - - - - - -",
+        "unida": "Je dis choux.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Chaud",
+        "unida": "Je dis chaud.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Chaud",
+        "unida": "Je dis chaud.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Choup.",
+        "unida": "Jeudi, choup.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Chaud",
+        "unida": "Jeudi, chaud.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Choup.",
+        "unida": "Je dis choux.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Choup",
+        "unida": "Jeudi, choux.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Chaud",
+        "unida": "Jeudi, chaud.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Choupe",
+        "unida": "Jeudi, chaud.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Chaud",
+        "unida": "Jeudi, chaud.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Chaud",
+        "unida": "Jeudi, chaud.",
+        "nota": 0
+      }
+    ]
+  },
+  "cousin": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Cousin",
+        "unida": "Jeudi, Cousin",
+        "nota": 2
+      }
+    ]
+  },
+  "de": {
+    "pareja": ["des"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "de",
+        "unida": "Je dis deux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "de",
+        "unida": "jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "de",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "de",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "J",
+        "unida": "Judi 2",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "de",
+        "unida": "Je dis deux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "de",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "de",
+        "unida": "jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "de",
+        "unida": "Je dis de",
+        "nota": 2
+      }
+    ]
+  },
+  "dent": {
+    "pareja": ["don"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Don't",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Don't.",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Don't",
+        "unida": "Je dis dans.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Don't",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Don't",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Done.",
+        "unida": "Je dis dans",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Don't.",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "don't",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "D'en...",
+        "unida": "Jeudi, Dante.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Don't",
+        "unida": "Je dis dans",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Don't.",
+        "unida": "Je dis \"dans\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "dans",
+        "unida": "Je dis \"dans\".",
+        "nota": 2
+      }
+    ]
+  },
+  "des": {
+    "pareja": ["de", "deux"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "de",
+        "unida": "Judi, D",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "de",
+        "unida": "Judi, dé.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "de",
+        "unida": "Jeudi, t'es",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "de",
+        "unida": "Judi, D.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "de",
+        "unida": "Judi, dès.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "de",
+        "unida": "Judy Day",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "de",
+        "unida": "Judi, dès.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "de",
+        "unida": "Judi.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "de",
+        "unida": "Jeudi, t'es.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Day",
+        "unida": "Judi, d'E.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "...",
+        "unida": "Jeudi, t'es",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "D",
+        "unida": "Judi, dès.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "de",
+        "unida": "Judi, D.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "D",
+        "unida": "Judi, D.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "de",
+        "unida": "Jeudi, D",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "D",
+        "unida": "Judi.D.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "de",
+        "unida": "Judi, dès.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "de",
+        "unida": "Judi, D.",
+        "nota": 0
+      }
+    ]
+  },
+  "dessert": {
+    "pareja": ["désert"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "dessert",
+        "unida": "Jeudi, dessert",
+        "nota": 2
+      }
+    ]
+  },
+  "dessous": {
+    "pareja": ["dessus"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "de soupe.",
+        "unida": "Je dis, dessous.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "dessous.",
+        "unida": "Je dis \"dessous\".",
+        "nota": 2
+      }
+    ]
+  },
+  "dessus": {
+    "pareja": ["dessous"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Décis",
+        "unida": "Je dis dessus.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "de si",
+        "unida": "Je dis \"dessus\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Deuxi",
+        "unida": "Je dis, \"dessus\".",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "dessus",
+        "unida": "Je dis \"dessus\".",
+        "nota": 2
+      }
+    ]
+  },
+  "deux": {
+    "pareja": ["des", "doux"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "D...",
+        "unida": "Je dis deux.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "2",
+        "unida": "je dis deux",
+        "nota": 2
+      }
+    ]
+  },
+  "deux ans": {
+    "pareja": ["deux cents"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "2 ans",
+        "unida": "Jeudi, deux ans.",
+        "nota": 2
+      }
+    ]
+  },
+  "deux cents": {
+    "pareja": ["deux ans"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "200",
+        "unida": "Jeudi 200.",
+        "nota": 2
+      }
+    ]
+  },
+  "deux heures": {
+    "pareja": ["deux sœurs"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "deux heures",
+        "unida": "Jeudi, deux heures.",
+        "nota": 2
+      }
+    ]
+  },
+  "deux sœurs": {
+    "pareja": ["deux heures"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "2 sœurs",
+        "unida": "Jeudi, deux soeurs.",
+        "nota": 2
+      }
+    ]
+  },
+  "don": {
+    "pareja": ["dent"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "don",
+        "unida": "Je dis \"don\".",
+        "nota": 2
+      }
+    ]
+  },
+  "doux": {
+    "pareja": ["deux"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "2",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "2",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "D'où ?",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "2",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "D'où.",
+        "unida": "Je dis doux.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "2",
+        "unida": "Je dis \"dou\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "\"du\"",
+        "unida": "Je dis doux.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "D'où ?",
+        "unida": "Jeudi 2",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "deux",
+        "unida": "Jeudi, doux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "2",
+        "unida": "Je dis \"d'où?\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "deux",
+        "unida": "Jeudi, doux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "2",
+        "unida": "Je dis \"d'où?\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "deux",
+        "unida": "Je dis doux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Dup",
+        "unida": "Jeudi, doux.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "\"du\"",
+        "unida": "Je dis \"dou\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "2",
+        "unida": "Je dis doux.",
+        "nota": 0
+      }
+    ]
+  },
+  "désert": {
+    "pareja": ["dessert"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Désert",
+        "unida": "Jeudi, désert.",
+        "nota": 2
+      }
+    ]
+  },
+  "elle a": {
+    "pareja": ["elles ont"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Et là...",
+        "unida": "Jeudi, elle a...",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Ella",
+        "unida": "Jeudi, elle a",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "A la",
+        "unida": "Jeudi, elle a...",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Ella",
+        "unida": "Jeudi, elle a",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Elle a",
+        "unida": "Jeudi, elle a...",
+        "nota": 2
+      }
+    ]
+  },
+  "elles ont": {
+    "pareja": ["elle a"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Alizon",
+        "unida": "Jeudi, Alzon",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Elles ont",
+        "unida": "Jeudi, elles ont...",
+        "nota": 2
+      }
+    ]
+  },
+  "famille": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "famille",
+        "unida": "Jeudi, famille.",
+        "nota": 2
+      }
+    ]
+  },
+  "feu": {
+    "pareja": ["fou"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "foot",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "F",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Si",
+        "unida": "Jeudi, feu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "s",
+        "unida": "Je dis ce.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "sou",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "f",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Fou",
+        "unida": "Jeudi, feu.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "2",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "F",
+        "unida": "je dis feu",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "4",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "sou",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "f",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "f",
+        "unida": "jeudi, feu",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "4",
+        "unida": "Je dis \"f\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "FU",
+        "unida": "Jeudi, feu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "f",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "f",
+        "unida": "Je dis feu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "4",
+        "unida": "Je dis feu.",
+        "nota": 1
+      }
+    ]
+  },
+  "file": {
+    "pareja": ["fille"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Fille",
+        "unida": "Jeudi, fil.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Fil",
+        "unida": "Jeudi, file.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "file",
+        "unida": "J'ai dit fil.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "pile",
+        "unida": "Jeudi, pile.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "fil",
+        "unida": "Jeudi, file.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "fil",
+        "unida": "Je dis \"fil\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "file",
+        "unida": "Jeudi, file.",
+        "nota": 2
+      }
+    ]
+  },
+  "fille": {
+    "pareja": ["file"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "4",
+        "unida": "Jeudi, fie.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "4",
+        "unida": "Judi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "4",
+        "unida": "Judi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "FI",
+        "unida": "Jeudi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "4",
+        "unida": "Jeudi, f Jeudi, f",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "FI",
+        "unida": "Judi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "4",
+        "unida": "Jeudi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "4",
+        "unida": "Jeudi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Fille",
+        "unida": "J'ai dit, faillis.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "FI",
+        "unida": "J'ai dit \"fille\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "4",
+        "unida": "Jeudi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "FI",
+        "unida": "Judi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "4",
+        "unida": "Jeudi, fi.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Phi",
+        "unida": "Jeudi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "4",
+        "unida": "Judit, fille.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "4",
+        "unida": "Jeudi, fillée.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "4",
+        "unida": "Judi, fille.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "4",
+        "unida": "Judi, fille.",
+        "nota": 1
+      }
+    ]
+  },
+  "fou": {
+    "pareja": ["feu"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Fou",
+        "unida": "Je dis faux.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Fous.",
+        "unida": "Je dis fou.",
+        "nota": 2
+      }
+    ]
+  },
+  "français": {
+    "pareja": ["française"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Français",
+        "unida": "Jeudi, Français",
+        "nota": 2
+      }
+    ]
+  },
+  "française": {
+    "pareja": ["français"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Française",
+        "unida": "Jeudi, française.",
+        "nota": 2
+      }
+    ]
+  },
+  "froid": {
+    "pareja": ["froide"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Froid",
+        "unida": "Jeudi, froid.",
+        "nota": 2
+      }
+    ]
+  },
+  "froide": {
+    "pareja": ["froid"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "froide",
+        "unida": "Jeudi, froide.",
+        "nota": 2
+      }
+    ]
+  },
+  "garçon": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "garçon",
+        "unida": "Jeudi, garçon.",
+        "nota": 2
+      }
+    ]
+  },
+  "grand": {
+    "pareja": ["grande"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Grand",
+        "unida": "Jeudi, Brand",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Gros.",
+        "unida": "Jeudi, grand.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Grand",
+        "unida": "Jeudi, grand.",
+        "nota": 2
+      }
+    ]
+  },
+  "grande": {
+    "pareja": ["grand"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "grande",
+        "unida": "Jeudi grande",
+        "nota": 2
+      }
+    ]
+  },
+  "gris": {
+    "pareja": ["grise"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Gris",
+        "unida": "Jeudi, cri.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Gris",
+        "unida": "Jeudi, Gris",
+        "nota": 2
+      }
+    ]
+  },
+  "grise": {
+    "pareja": ["gris"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Grays",
+        "unida": "Jeudi, Grays",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Grise",
+        "unida": "Jeudi, Grise.",
+        "nota": 2
+      }
+    ]
+  },
+  "gros": {
+    "pareja": ["grosse"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "...",
+        "unida": "Judy Rowe",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "G'o",
+        "unida": "Jeudi, gros.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Bureaux",
+        "unida": "Judi, bureau.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "gros",
+        "unida": "Jeudi, gros.",
+        "nota": 2
+      }
+    ]
+  },
+  "grosse": {
+    "pareja": ["gros"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Grosse",
+        "unida": "Jeudi, grosso.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Grosse.",
+        "unida": "Jeudi, grosses.",
+        "nota": 2
+      }
+    ]
+  },
+  "il aime": {
+    "pareja": ["ils aiment"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Il aime.",
+        "unida": "Judi, il aime.",
+        "nota": 2
+      }
+    ]
+  },
+  "ils aiment": {
+    "pareja": ["il aime"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Ilsène",
+        "unida": "Judy Ilzaine",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Ils aiment",
+        "unida": "Judi, ils aiment.",
+        "nota": 2
+      }
+    ]
+  },
+  "ils ont": {
+    "pareja": ["ils sont"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Ils ont.",
+        "unida": "Je dis, ils ont.",
+        "nota": 2
+      }
+    ]
+  },
+  "ils sont": {
+    "pareja": ["ils ont"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Ils sont.",
+        "unida": "Je dis, ils sont.",
+        "nota": 2
+      }
+    ]
+  },
+  "j'ai": {
+    "pareja": ["je"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "G",
+        "unida": "Jeudi, j'ai...",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "G",
+        "unida": "Judi, G.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "G",
+        "unida": "Judi, J",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "G",
+        "unida": "Jeudi, J",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "G",
+        "unida": "Jeudi, j'ai...",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "G",
+        "unida": "Jeudi, j'ai...",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "G",
+        "unida": "Jeudi, j'ai...",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "G",
+        "unida": "Judi, j'ai...",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "G",
+        "unida": "Jeudi, G.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "G",
+        "unida": "Jeudi, j'ai...",
+        "nota": 1
+      }
+    ]
+  },
+  "je": {
+    "pareja": ["j'ai"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Je",
+        "unida": "je dis je",
+        "nota": 2
+      }
+    ]
+  },
+  "joue": {
+    "pareja": ["chou"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Jou",
+        "unida": "Jeudi, jour.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Jou",
+        "unida": "Jeudi, jour.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "J'ouvre.",
+        "unida": "Jeudi, jou.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Je joue.",
+        "unida": "Jeudi, jour.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Jou",
+        "unida": "Judi, jou.",
+        "nota": 2
+      }
+    ]
+  },
+  "l'hôtel": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "l'hôtel",
+        "unida": "Judy l'Hôtel",
+        "nota": 2
+      }
+    ]
+  },
+  "le": {
+    "pareja": ["les"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "le",
+        "unida": "Je dis le.",
+        "nota": 2
+      }
+    ]
+  },
+  "lent": {
+    "pareja": ["long"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Elan",
+        "unida": "Jeudi, 11.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Lang",
+        "unida": "Jeudi, l'an.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Langue",
+        "unida": "Je dis \"lan\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Lang",
+        "unida": "Je dis \"lan\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Lan",
+        "unida": "Jeudi, l'an.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Blanc",
+        "unida": "Jeudi, l'an.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Langue",
+        "unida": "Jeudi, l'an.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "lent",
+        "unida": "Jeudi, lent.",
+        "nota": 2
+      }
+    ]
+  },
+  "les": {
+    "pareja": ["le"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Lé",
+        "unida": "Jeudi, Lé",
+        "nota": 2
+      }
+    ]
+  },
+  "les héros": {
+    "pareja": ["les zéros"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "L'Euro",
+        "unida": "Jeudi, les héros.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "L'Héro",
+        "unida": "Je dis les héros.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "L'Héro",
+        "unida": "Je dis les héros.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "L'Héro",
+        "unida": "Jeudi, les héros.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "L'Héro",
+        "unida": "Jeudi, l'Héro",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "L'Éro",
+        "unida": "Jeudi, l'héro.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "L'Eiro",
+        "unida": "Jeudi, les héros.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "L'Héro",
+        "unida": "Jeudi, les héros.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Les héros",
+        "unida": "Jeudi, les héros.",
+        "nota": 2
+      }
+    ]
+  },
+  "les zéros": {
+    "pareja": ["les héros"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "les 0",
+        "unida": "Je dis les zéro.",
+        "nota": 2
+      }
+    ]
+  },
+  "lit": {
+    "pareja": ["riz"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "LIT",
+        "unida": "Judi, li.",
+        "nota": 2
+      }
+    ]
+  },
+  "long": {
+    "pareja": ["lent", "longue"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "long",
+        "unida": "Je dis \"lon\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "long",
+        "unida": "Je dis long.",
+        "nota": 2
+      }
+    ]
+  },
+  "longue": {
+    "pareja": ["long"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "longue",
+        "unida": "Je dis longue.",
+        "nota": 2
+      }
+    ]
+  },
+  "loup": {
+    "pareja": ["lu"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Loup",
+        "unida": "Je dis \"nous\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Lou",
+        "unida": "Je dis \"l'eau\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Lou",
+        "unida": "Je dis \"Loup\".",
+        "nota": 2
+      }
+    ]
+  },
+  "lu": {
+    "pareja": ["loup"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Le",
+        "unida": "Jeudi, Lue.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Li",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "LIT",
+        "unida": "Jeudi, Lui.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "lui",
+        "unida": "Jeudi, lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Le",
+        "unida": "Jeudi, Lue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "LIT",
+        "unida": "Jeudi, lie.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "L'Ice",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Le",
+        "unida": "Jeudi, le.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Lee",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Lui",
+        "unida": "Jeudi, Lü.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Li",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Le",
+        "unida": "Jeudi, le.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Li",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Lui",
+        "unida": "Judi, le.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "B",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "LIT",
+        "unida": "Judi, lui.",
+        "nota": 0
+      }
+    ]
+  },
+  "lue": {
+    "pareja": ["rue"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Le",
+        "unida": "Je dis \"le\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Li",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Le...",
+        "unida": "Jeudi, lui.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Y",
+        "unida": "Jeudi, lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "L'I",
+        "unida": "Judi, lu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Loup",
+        "unida": "Judi, lui.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "LIS",
+        "unida": "J'ai dit lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "...",
+        "unida": "Judi, nu.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Leave.",
+        "unida": "Judi, lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "LIT",
+        "unida": "Judi, lui.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "...",
+        "unida": "Jeudi, L.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Lick",
+        "unida": "Jeudi, Lue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Lui",
+        "unida": "Judi, lui.",
+        "nota": 0
+      }
+    ]
+  },
+  "mai": {
+    "pareja": ["moi"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Me...",
+        "unida": "Jeudi, mai,",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "mais",
+        "unida": "jeudi mai",
+        "nota": 2
+      }
+    ]
+  },
+  "marche": {
+    "pareja": ["marché"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Marche.",
+        "unida": "Jeudi, marche.",
+        "nota": 2
+      }
+    ]
+  },
+  "marché": {
+    "pareja": ["marche"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Marcher",
+        "unida": "Jeudi, marché.",
+        "nota": 2
+      }
+    ]
+  },
+  "mauvais": {
+    "pareja": ["mauvaise"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Move it.",
+        "unida": "Jeudi, mauvais.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "mauvais",
+        "unida": "Jeudi, mauvais.",
+        "nota": 2
+      }
+    ]
+  },
+  "mauvaise": {
+    "pareja": ["mauvais"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "mauvaises",
+        "unida": "Judy, mauvaise.",
+        "nota": 2
+      }
+    ]
+  },
+  "moi": {
+    "pareja": ["mai"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "moi",
+        "unida": "Jeudi, moi...",
+        "nota": 2
+      }
+    ]
+  },
+  "montagne": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Montaine.",
+        "unida": "Jeudi, Montaigne",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "T'as-n'est.",
+        "unida": "J'ai dit taigne.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Montagne",
+        "unida": "Jeudi, montagne.",
+        "nota": 2
+      }
+    ]
+  },
+  "nous": {
+    "pareja": ["nu"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Noop.",
+        "unida": "Judi, noob.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Nu.",
+        "unida": "Judi, nous.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Nope.",
+        "unida": "Judi, noob.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Nous.",
+        "unida": "Je dis \"nous\".",
+        "nota": 2
+      }
+    ]
+  },
+  "nous avons": {
+    "pareja": ["nous savons"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Nous avons.",
+        "unida": "Judi, nous avons.",
+        "nota": 2
+      }
+    ]
+  },
+  "nous savons": {
+    "pareja": ["nous avons"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Nous savons.",
+        "unida": "Jeudi, nous savons.",
+        "nota": 2
+      }
+    ]
+  },
+  "nu": {
+    "pareja": ["nous"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "N...",
+        "unida": "Judi nu",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Ni",
+        "unida": "J'ai dit nu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Nu...",
+        "unida": "Judi nuque.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Nuit.",
+        "unida": "J'ai dit nu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "...",
+        "unida": "Judi, nuque.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "N'est-ce que tu",
+        "unida": "Jeudi nu",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Nique",
+        "unida": "Jeudi nu...",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Nuit",
+        "unida": "Jeudi, nu...",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Nuit",
+        "unida": "J'ai dit nu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "N...",
+        "unida": "Jeudi nu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Nuit.",
+        "unida": "Judi Nuk.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Ni",
+        "unida": "J'ai dit nu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "...",
+        "unida": "Jeudi, nu...",
+        "nota": 1
+      }
+    ]
+  },
+  "oiseau": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Oiseau",
+        "unida": "Judi, oiseaux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Oso",
+        "unida": "Judi, oiseau.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Oiseaux",
+        "unida": "Judy Oiseaux",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Oiseaux",
+        "unida": "Jeudi, oiseaux.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Oiseaux",
+        "unida": "Jeudi, oiseau.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Poison",
+        "unida": "Judi, oiseaux.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Oézo",
+        "unida": "Jeudi, oiseau.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Oiseaux",
+        "unida": "Judi, oiseau.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Oiseaux",
+        "unida": "Jeudi, oiseaux.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Oiseaux",
+        "unida": "Judi, oiseaux.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Oiseaux",
+        "unida": "Jeudi, oiseau.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Oiseaux",
+        "unida": "Judy, oiseau.",
+        "nota": 1
+      }
+    ]
+  },
+  "pain": {
+    "pareja": ["pont"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "bas",
+        "unida": "Je dis pas.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "bas",
+        "unida": "Je dis pas.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Bon.",
+        "unida": "Je dis \"pain\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "...",
+        "unida": "Je dis, ta?",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Bon.",
+        "unida": "Jeudi, pa.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "bas",
+        "unida": "Je dis pas.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Bon.",
+        "unida": "Jeudi, Pint.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "-Ben?",
+        "unida": "Je dis, pas.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Bon.",
+        "unida": "Jeudi, ban.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "bas",
+        "unida": "Je dis pas.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Bon !",
+        "unida": "Jeudi, pa.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "D'en",
+        "unida": "Je dis \"Tain\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "B",
+        "unida": "Je dis pas.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Bon.",
+        "unida": "Je dis \"pain\".",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Ben ?",
+        "unida": "Je dis, pain ?",
+        "nota": 1
+      }
+    ]
+  },
+  "petit": {
+    "pareja": ["petite"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Eti.",
+        "unida": "Jeudi et T.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "petit",
+        "unida": "Judy Petit",
+        "nota": 2
+      }
+    ]
+  },
+  "petite": {
+    "pareja": ["petit"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Petite",
+        "unida": "Jeudi, petite.",
+        "nota": 2
+      }
+    ]
+  },
+  "peu": {
+    "pareja": ["peur"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "... ... ...",
+        "unida": "Je dis \"P\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "\"b\"",
+        "unida": "Je dis peu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "...",
+        "unida": "Je dis, de",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "P",
+        "unida": "Je dis peu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "...",
+        "unida": "Je dis \"P\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "- - - - - -",
+        "unida": "Je dis peu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "...",
+        "unida": "Je dis peu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "B",
+        "unida": "Je dis peu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "...",
+        "unida": "Je dis peu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "P.",
+        "unida": "Jeudi, peu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "... tu?",
+        "unida": "Je dis, tu ?",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "-peu",
+        "unida": "Je dis peu.",
+        "nota": 2
+      }
+    ]
+  },
+  "peur": {
+    "pareja": ["peu"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Beur",
+        "unida": "Je dis peur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Beur",
+        "unida": "Jeudi, peur.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Père",
+        "unida": "Je dis peur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Beur",
+        "unida": "Jeudi, peur.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Père.",
+        "unida": "Je dis peur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Beur",
+        "unida": "Jeudi, peur.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Père.",
+        "unida": "Je dis peur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Beurre",
+        "unida": "Je dis peur.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Beurre",
+        "unida": "Je dis peur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "peur",
+        "unida": "Jeudi, peur.",
+        "nota": 2
+      }
+    ]
+  },
+  "photo": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "photo",
+        "unida": "Jeudi, photo.",
+        "nota": 2
+      }
+    ]
+  },
+  "plein": {
+    "pareja": ["pleine"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Bla",
+        "unida": "Je dis plein.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "plan",
+        "unida": "Jeudi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "plan",
+        "unida": "Je dis plein.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "plein",
+        "unida": "Jeudi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "plein",
+        "unida": "Je dis plein.",
+        "nota": 2
+      }
+    ]
+  },
+  "pleine": {
+    "pareja": ["plein"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Plaine",
+        "unida": "Judi, plein.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Plaine.",
+        "unida": "Judit plein.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Plaine",
+        "unida": "Judi, plan.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Pleine",
+        "unida": "Judi, plein.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Plaine",
+        "unida": "Judi, pleine.",
+        "nota": 2
+      }
+    ]
+  },
+  "poison": {
+    "pareja": ["poisson"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Poison",
+        "unida": "Jeudi, poison.",
+        "nota": 2
+      }
+    ]
+  },
+  "poisson": {
+    "pareja": ["poison"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Poisson",
+        "unida": "Jeudi, poisson.",
+        "nota": 2
+      }
+    ]
+  },
+  "pont": {
+    "pareja": ["pain"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Bon",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Bon",
+        "unida": "Jeudi, pont !",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Bon",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Pomp !",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Bon",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Pong !",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Bon",
+        "unida": "Je dis, pont.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Bon.",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Pong",
+        "unida": "Jeudi, POM",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Bon",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Pong !",
+        "unida": "Judi, POM",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Bon",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Pong !",
+        "unida": "Judi, POM !",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Bon",
+        "unida": "Je dis bon.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Pong",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Bon",
+        "unida": "Jeudi, pont.",
+        "nota": 1
+      }
+    ]
+  },
+  "pour": {
+    "pareja": ["pur"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "pour",
+        "unida": "Je dis pour",
+        "nota": 2
+      }
+    ]
+  },
+  "pur": {
+    "pareja": ["pour"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Pierre",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Pierre",
+        "unida": "Jeudi, pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Pire",
+        "unida": "Je dis, pur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "4",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Pire.",
+        "unida": "Je dis pur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Pire.",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Pire.",
+        "unida": "Je dis, pur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "4",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Et...",
+        "unida": "Je dis \"pure\".",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "4",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "...",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Pire",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Pire",
+        "unida": "Je dis pur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Pire",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Pire",
+        "unida": "Je dis pur.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Pire.",
+        "unida": "Je dis pure.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Pire.",
+        "unida": "Je dis, pur ?",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "pure",
+        "unida": "Je dis pure.",
+        "nota": 2
+      }
+    ]
+  },
+  "rit": {
+    "pareja": ["roue", "rue"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Arrête.",
+        "unida": "Jeudi, RAI.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Ok.",
+        "unida": "Judy Rhee",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Ari.",
+        "unida": "Jeudi, Harry.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "Oui.",
+        "unida": "Jeudi, riz.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Arrête.",
+        "unida": "Jeudi, Arrêl.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Arrêtez.",
+        "unida": "Jeudi, Array.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Arrêtez.",
+        "unida": "Jeudi, Harry.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "A Rai.",
+        "unida": "Jeudi, Araï.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Rie",
+        "unida": "Jeudi, Rye",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "A Rai.",
+        "unida": "Jeudi, à Rye.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Arrête.",
+        "unida": "Jeudi, rite.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "A reït.",
+        "unida": "Jeudi, Harry.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "A l'aie",
+        "unida": "Jeudi, à Rai.",
+        "nota": 0
+      }
+    ]
+  },
+  "riz": {
+    "pareja": ["lit"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "A ré",
+        "unida": "Jeudi, Arrêt.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Ari.",
+        "unida": "Jeudi, Harry.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "ARI",
+        "unida": "Jeudi, Harry.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Arrête.",
+        "unida": "Jeudi, Arrêle.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Marie.",
+        "unida": "Jeudi, Paris.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Arrête.",
+        "unida": "Jeudi, Arrêt",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "-Oui.",
+        "unida": "Jeudi, Rye.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "A ré",
+        "unida": "Jeudi, Ari.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Rie",
+        "unida": "Jeudi, riz.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Arrête.",
+        "unida": "Jeudi, Harry.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Rie",
+        "unida": "Jeudi, Rye.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Rait",
+        "unida": "Judy Ray.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "Oui.",
+        "unida": "Jeudi, riz.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "A l'aide.",
+        "unida": "Jeudi, Arrêle.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Arie.",
+        "unida": "Jeudi, riz.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "A-rai.",
+        "unida": "Jeudi, Rai",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "Rie",
+        "unida": "Jeudi, Paris.",
+        "nota": 0
+      }
+    ]
+  },
+  "roi": {
+    "pareja": ["rue"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Rouen.",
+        "unida": "Jeudi, Roi",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "C'est quoi?",
+        "unida": "Jeudi, Roi",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Roi",
+        "unida": "Je dis, roi.",
+        "nota": 2
+      }
+    ]
+  },
+  "roue": {
+    "pareja": ["rit", "rue"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Au roux.",
+        "unida": "Jeudi, roue.",
+        "nota": 2
+      }
+    ]
+  },
+  "rue": {
+    "pareja": ["lue", "rit", "roi", "roue"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Ré...",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "...",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Oui.",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "A l'heure de la fin",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Arrête.",
+        "unida": "Jeudi, rues.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "A l'aérosse",
+        "unida": "Jeudi, Rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "D'accord ?",
+        "unida": "Jeudi, ru...",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "Bari.",
+        "unida": "Jeudi, Rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Oui?",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "Ok",
+        "unida": "Jeudi, Rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Oui.",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Oui.",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "Oui.",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Oui.",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "Ok",
+        "unida": "Jeudi, rue.",
+        "nota": 1
+      }
+    ]
+  },
+  "sac": {
+    "pareja": [],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Suck",
+        "unida": "Je dis \"ça\"",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "SAC",
+        "unida": "Jeudi, sac.",
+        "nota": 2
+      }
+    ]
+  },
+  "sans": {
+    "pareja": ["son"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "100",
+        "unida": "Jeudi 100.",
+        "nota": 2
+      }
+    ]
+  },
+  "si": {
+    "pareja": ["su"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Si",
+        "unida": "Je dis si.",
+        "nota": 2
+      }
+    ]
+  },
+  "son": {
+    "pareja": ["sans"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "son",
+        "unida": "Jeudi, son.",
+        "nota": 2
+      }
+    ]
+  },
+  "sont": {
+    "pareja": ["cent"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "son",
+        "unida": "Jeudi, son.",
+        "nota": 2
+      }
+    ]
+  },
+  "su": {
+    "pareja": ["si"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "suit",
+        "unida": "Je dis, su.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Super !",
+        "unida": "Jeudi, su.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "C",
+        "unida": "Je dis su.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Soup",
+        "unida": "Je dis su.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Si",
+        "unida": "Je dis su.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "Si",
+        "unida": "Je dis su.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "Si",
+        "unida": "Je dis su.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "Tout",
+        "unida": "Je dis, tu...",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Suits",
+        "unida": "Je dis su.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Suc...",
+        "unida": "Jeudi, su.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "C",
+        "unida": "Je dis su.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Si",
+        "unida": "Jeudi, su.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "C",
+        "unida": "Je dis su.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Soup",
+        "unida": "Je dis su.",
+        "nota": 1
+      }
+    ]
+  },
+  "tout": {
+    "pareja": ["tu"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "2",
+        "unida": "je dis \"tu\"",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "2",
+        "unida": "Je dis \"tu\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "2",
+        "unida": "Je dis \"tu\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "Tu.",
+        "unida": "Je dis tout.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "2",
+        "unida": "Je dis \"tu\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "2",
+        "unida": "Je dis tout.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "2",
+        "unida": "Je dis \"treu\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "2",
+        "unida": "Je dis \"tu\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "2",
+        "unida": "Je dis tout.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "F",
+        "unida": "Jeudi. Feu.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "2",
+        "unida": "Je dis \"tu\".",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "2",
+        "unida": "Je dis \"tu\".",
+        "nota": 0
+      }
+    ]
+  },
+  "trois": {
+    "pareja": ["très"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "tour",
+        "unida": "Je dis \"toi\".",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "3",
+        "unida": "Je dis trois.",
+        "nota": 2
+      }
+    ]
+  },
+  "très": {
+    "pareja": ["trois"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Très.",
+        "unida": "Jeudi, très.",
+        "nota": 2
+      }
+    ]
+  },
+  "tu": {
+    "pareja": ["tout"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Si",
+        "unida": "Je dis, si.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Tu...",
+        "unida": "Je dis, tu...",
+        "nota": 2
+      }
+    ]
+  },
+  "vent": {
+    "pareja": ["vin", "vont"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Vents",
+        "unida": "Jeudi, vent.",
+        "nota": 2
+      }
+    ]
+  },
+  "vert": {
+    "pareja": ["verte"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Vert",
+        "unida": "Jeudi, vert.",
+        "nota": 2
+      }
+    ]
+  },
+  "verte": {
+    "pareja": ["vert"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Vert",
+        "unida": "Jeudi, vert",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Verte",
+        "unida": "Judi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "Vert",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "vert",
+        "unida": "Jeudi, verte.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "verre",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "verre",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "...",
+        "unida": "Je dis \"T\"",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "Vert",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "...te.",
+        "unida": "Je dis \"T\"",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Vert",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Vert",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.8",
+        "sola": "de",
+        "unida": "je dis de",
+        "nota": 0
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Vert",
+        "unida": "Jeudi, vert.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 1.0 0.333",
+        "sola": "verte",
+        "unida": "Jeudi, verte.",
+        "nota": 2
+      }
+    ]
+  },
+  "vie": {
+    "pareja": ["vue"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "vie",
+        "unida": "Jeudi, vie.",
+        "nota": 2
+      }
+    ]
+  },
+  "vin": {
+    "pareja": ["vent", "vont"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "20",
+        "unida": "Jeudi 20",
+        "nota": 2
+      }
+    ]
+  },
+  "vol": {
+    "pareja": ["bol"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Val",
+        "unida": "Jeudi, Val.",
+        "nota": 0
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "Vole",
+        "unida": "Jeudi, vol.",
+        "nota": 2
+      }
+    ]
+  },
+  "vont": {
+    "pareja": ["vent", "vin"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Vons.",
+        "unida": "Jeudi, vont.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Vont.",
+        "unida": "Jeudi, vont.",
+        "nota": 2
+      }
+    ]
+  },
+  "vous": {
+    "pareja": ["bout", "vu"],
+    "pasa": true,
+    "dudosa": false,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "vous",
+        "unida": "Je dis vous",
+        "nota": 2
+      }
+    ]
+  },
+  "vu": {
+    "pareja": ["vous"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "Vi",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "Vi",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Vi...",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "V...",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "Vi",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      }
+    ]
+  },
+  "vue": {
+    "pareja": ["vie"],
+    "pasa": true,
+    "dudosa": true,
+    "intentos": [
+      {
+        "como": "sola 0.9 0.667",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.667",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.8",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.8",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.9 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.9 0.333",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.667",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.667",
+        "sola": "V",
+        "unida": "Je dis vie.",
+        "nota": 0
+      },
+      {
+        "como": "sola 0.8 0.8",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.8",
+        "sola": "V",
+        "unida": "Je dis vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 0.8 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 0.8 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.667",
+        "sola": "Vi",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "recortada 1.0 0.667",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.8",
+        "sola": "Vi",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      },
+      {
+        "como": "sola 1.0 0.333",
+        "sola": "V",
+        "unida": "Jeudi, vu.",
+        "nota": 1
+      }
+    ]
+  }
+}

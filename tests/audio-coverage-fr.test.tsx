@@ -54,7 +54,7 @@ function exerciseTexts(d: Data): string[] {
       out.push(str(d.reveal));
       break;
     case 'translate-write':
-      out.push(d.direction === 'to-target' ? answers[0] : str(d.prompt));
+      out.push(d.direction === 'to-target' ? answers[0] : str(d.prompt), str(d.audioText));
       break;
     case 'compose':
       out.push(str(d.model));
@@ -63,6 +63,9 @@ function exerciseTexts(d: Data): string[] {
       for (const p of (d.pairs as [string, string][]) ?? []) out.push(p[0]);
       break;
     case 'listen-choose':
+      // pares mínimos: cualquiera de las opciones puede sonar, y al comprobar suenan todas
+      out.push(str(d.audioText), ...((d.compare as { text: string }[]) ?? []).map((w) => w.text));
+      break;
     case 'word-order':
       out.push(str(d.audioText));
       break;

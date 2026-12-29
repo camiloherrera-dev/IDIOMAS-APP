@@ -421,12 +421,15 @@ def main():
     mpath = f'{out}/manifest.json'
     manifest = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {}
     failed = json.load(open(failed_path, encoding='utf-8')) if os.path.exists(failed_path) else {}
-    # las palabras de la unidad de pronunciación las hace gen_pares.py: se copian tal cual, también al regenerar todo
-    ppath = f'{ROOT}/scripts/audio/pares-{lang}.json'
-    for k, mid in (json.load(open(ppath, encoding='utf-8')) if os.path.exists(ppath) else {}).items():
-        have = f'{ROOT}/public/audio/{lang}/{mid}.mp3'
-        if k in keys and os.path.exists(have):
-            if not os.path.exists(f'{out}/{mid}.mp3'): shutil.copy(have, out)
+    # las palabras de la unidad de pronunciación las hace gen_pares_<idioma>.py (distinguen «avó» de «avô»): se copian tal
+    # cual, también al regenerar todo. pares-<idioma>.json las lista; cuál es su audio lo dice el manifest publicado
+    ppath, pub = f'{ROOT}/scripts/audio/pares-{lang}.json', f'{ROOT}/public/audio/{lang}'
+    if os.path.exists(ppath):
+        published = json.load(open(f'{pub}/manifest.json', encoding='utf-8'))
+        for k in {norm(w) for w in json.load(open(ppath, encoding='utf-8'))} & keys:
+            mid = published.get(k)
+            if not mid or not os.path.exists(f'{pub}/{mid}.mp3'): continue
+            if not os.path.exists(f'{out}/{mid}.mp3'): shutil.copy(f'{pub}/{mid}.mp3', out)
             manifest[k] = mid
             keys.discard(k)
     todo = sorted(keys)

@@ -155,6 +155,8 @@ export const translateWriteSchema = z.object({
   reveal: z.string().optional(),
   /** una letra de más o de menos cuenta como error: se evalúa la forma («fiz», no «fez») */
   exact: z.boolean().optional(),
+  /** dictado: en lugar de leer `prompt` se oye este texto; `prompt` (el significado) se muestra al comprobar */
+  audioText: z.string().optional(),
 });
 
 export const wordOrderSchema = z.object({

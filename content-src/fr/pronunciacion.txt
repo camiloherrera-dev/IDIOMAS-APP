@@ -1,0 +1,168 @@
+# Unidad 0 de A1: pronunciación (sonidos y letras). La lee read_pronunciation() de build.py.
+#
+# == clave | título | guía        abre una lección (sin guía es un repaso de oído)
+# par: rue / roue | calle / rueda  «¿Cuál oyes?»: en cada sesión se sortea cuál suena (admite 3 palabras)
+# mc: pregunta | enunciado | correcta | otra | otra   regla de lectura
+# dic: rue | calle                 se oye y se escribe; solo palabras con una única escritura (nunca homófonos)
+#
+# Todos los pares deben pasar scripts/audio/gen_pares_fr.py (la voz tiene que distinguirlos). Lo que tiene liaison
+# lo oye Camilo antes de publicar: Whisper no detecta una liaison mal hecha.
+
+@ titulo: Pronunciación: sonidos y letras
+@ descripcion: Antes de las palabras: las letras finales que no suenan, la u y la ou, las vocales e, é, è y eu, las nasales, las consonantes que el español no tiene, cómo se unen las palabras y cómo se leen las combinaciones de letras.
+
+== p1 | Las letras finales que no suenan | pron-muettes
+par: petit / petite | pequeño / pequeña
+par: grand / grande | grande (m.) / grande (f.)
+par: vert / verte | verde (m.) / verde (f.)
+par: français / française | francés / francesa
+par: froid / froide | frío / fría
+par: gros / grosse | gordo / gorda
+par: long / longue | largo / larga
+par: gris / grise | gris (m.) / gris (f.)
+par: mauvais / mauvaise | malo / mala
+par: blanc / blanche | blanco / blanca
+mc: ¿Cuál de las tres suena distinto? | parle · parles · parlent | Ninguna: las tres suenan igual | parlent, por la -nt | parles, por la -s
+mc: ¿Suena la letra final? | sac | Sí: la c final suena | No: es muda | Solo en plural
+mc: ¿Suena la letra final? | parler | No: la r de -er no suena | Sí, como en español | Solo antes de una pausa
+mc: ¿Suena la letra final? | neuf | Sí: la f final suena | No: es muda | Suena como v
+mc: ¿Suena la letra final? | trop | No: la p final es muda | Sí: se dice la p | Suena como b
+mc: ¿Por qué en «petite» sí se oye la t? | petite | Porque la e final, aunque no suena, hace sonar la consonante de antes | Porque la t final siempre suena | Porque se dice la e final
+dic: sac | bolso
+dic: grande | grande (f.)
+dic: verte | verde (f.)
+
+== p2 | u y ou | pron-u-ou
+par: rue / roue | calle / rueda
+par: tu / tout | tú / todo
+par: vu / vous | visto / ustedes
+par: dessus / dessous | encima / debajo
+par: pur / pour | puro / para
+par: bu / bout | bebido / punta
+par: lu / loup | leído / lobo
+par: nu / nous | desnudo / nosotros
+par: vie / vue | vida / vista
+par: si / su | si / sabido
+mc: ¿Cómo se escribe la «u» del español? | la u de «luna» | ou | u | eu
+mc: ¿Cómo se pone la boca para la u francesa? | rue · tu · vu | Lengua como para decir «i» y labios redondos como para «u» | Igual que la u del español | Lengua como para «a» y boca abierta
+mc: ¿Cuál tiene la u francesa? | rue · roue · route | rue | roue | route
+dic: roue | rueda
+dic: dessous | debajo
+dic: loup | lobo
+dic: nous | nosotros
+
+== p3 | e, é, è y eu | pron-e
+par: le / les | el / los
+par: de / des | de / unos
+par: ce / ces | este / estos
+par: je / j'ai | yo / tengo
+par: deux / des | dos / unos
+par: peu / peur | poco / miedo
+par: feu / fou | fuego / loco
+par: deux / doux | dos / suave
+par: bleu / blé | azul / trigo
+par: marche / marché | camina / mercado
+mc: ¿En cuál suena la é cerrada? | café · mère · le | La é de café | La è de mère | La e de le
+mc: ¿Cómo suena la e sin tilde? | le · je · de | Débil y corta, con los labios algo redondos | Como la é de café | Nunca suena
+mc: ¿Qué cambia al oído? | le livre · les livres | La vocal: le suena débil y les suena como «lé» | Que en les se oye la s | Nada: suenan igual
+mc: ¿Cómo se pone la boca para eu? | peu · deux | Lengua como para «e» y labios redondos como para «o» | Como la u del español | Como «eu» del español, en dos golpes
+dic: peur | miedo
+dic: doux | suave
+dic: café | café
+
+== p4 | Las nasales | pron-nasales
+par: vin / vent / vont | vino / viento / van
+par: sans / son | sin / sonido
+par: dent / don | diente / regalo
+par: lent / long | lento / largo
+par: blanc / blond | blanco / rubio
+par: cent / sont | cien / son
+par: pain / pont | pan / puente
+par: beau / bon | bonito / bueno
+par: bon / bonne | bueno / buena
+par: plein / pleine | lleno / llena
+mc: ¿Se dice la n de «bon»? | bon | No: la o suena por la nariz y la n no se dice | Sí, como en español | Solo si sigue una vocal
+mc: ¿Y la de «bonne»? | bonne | Sí: con nn y e la n suena y la o deja de ser nasal | No: es igual que bon | No: la e la vuelve muda
+mc: ¿Cómo suenan «an» y «en»? | blanc · vent | Igual | Distinto: en suena como «in» | Las dos con la n del español
+mc: ¿Cuál no tiene vocal nasal? | bonne · bon · banc | bonne | bon | banc
+dic: pont | puente
+dic: blond | rubio
+dic: plein | lleno
+
+== p5 | Consonantes: s y z, ch y j, v y b, r | pron-consonnes
+par: poisson / poison | pescado / veneno
+par: dessert / désert | postre / desierto
+par: basse / base | baja / base
+par: chou / joue | repollo / mejilla
+par: bouche / bouge | boca / se mueve
+par: cache / cage | esconde / jaula
+par: vous / bout | ustedes / punta
+par: vol / bol | vuelo / tazón
+par: rue / lue | calle / leída
+par: riz / lit | arroz / cama
+mc: ¿Cómo suena la s de «maison»? | maison | Como z: zumba | Como la s del español | No suena
+mc: ¿Cómo suena la ch de «chat»? | chat | Como «sh» | Como la ch del español | Como k
+mc: ¿Cómo se dice la v francesa? | vin · vol | Con los dientes de arriba sobre el labio de abajo | Igual que la b | Con los dos labios juntos
+mc: ¿Dónde se hace la r francesa? | rue · riz | Atrás, en la garganta | Con la punta de la lengua, como la rr | No se pronuncia
+dic: poison | veneno
+dic: désert | desierto
+dic: cousin | primo
+dic: bouche | boca
+
+== p6 | Unir palabras: liaison, elisión y h | pron-liaison
+par: ils ont / ils sont | tienen / son
+par: nous avons / nous savons | tenemos / sabemos
+par: il aime / ils aiment | él quiere / ellos quieren
+par: deux heures / deux sœurs | dos horas / dos hermanas
+par: deux ans / deux cents | dos años / doscientos
+par: les héros / les zéros | los héroes / los ceros
+par: elle a / elles ont | ella tiene / ellas tienen
+mc: ¿Se une? | les amis | Sí: les‿amis, con sonido z | No: se dice «le… ami»
+mc: ¿Se une? | un hôtel | Sí: un‿hôtel; la h es muda | No: la h la corta
+mc: ¿Se une? | et il | No: después de et nunca se une | Sí: et‿il, con t
+mc: ¿Se une? | les haricots | No: la h es aspirada y corta la unión | Sí: les‿haricots, con z
+mc: ¿Se une? | deux ans | Sí: deux‿ans, con sonido z | No: la x es muda
+mc: ¿Se une? | nous avons | Sí: nous‿avons, con sonido z | No: nous termina en s muda
+mc: ¿Cómo se escribe? | le + hôtel | l'hôtel | le hôtel | la hôtel
+mc: ¿Cómo se escribe? | je + aime | j'aime | je aime | jaime
+dic: l'hôtel | el hotel
+
+== p7 | Leer combinaciones de letras | pron-lettres
+par: moi / mai | yo / mayo
+par: trois / très | tres / muy
+par: fille / file | hija / fila
+par: roi / rue | rey / calle
+mc: ¿Cómo suena «oi»? | moi · trois · roi | Como «ua» | Como el «oi» del español | Como «o»
+mc: ¿Cómo suenan «au» y «eau»? | haut · beau | Como «o» | Como el «au» del español | Como «a»
+mc: ¿Cómo suena «ai»? | lait · mai | Como «e» abierta | Como el «ai» del español | Como «a»
+mc: ¿Cómo suena «gn»? | montagne | Como ñ | Como g y n por separado | Como n
+mc: ¿Cómo suena «ill» en «famille»? | famille · fille | Como «y» | Como «l» | Como «il»
+mc: ¿Cuál tiene «ill» con sonido de l? | ville · fille · famille | ville | fille | famille
+mc: ¿Cómo suena la ç de «garçon»? | garçon | Como s | Como k | Como z
+mc: ¿Cómo suena «ph»? | photo | Como f | Como p | Como p y luego h
+dic: montagne | montaña
+dic: famille | familia
+dic: garçon | niño
+dic: chapeau | sombrero
+dic: oiseau | pájaro
+dic: photo | foto
+
+== p8 | Repaso de oído
+par: vin / vent / vont | vino / viento / van
+par: rue / roue / rit | calle / rueda / ríe
+par: dessus / dessous | encima / debajo
+par: le / les | el / los
+par: poisson / poison | pescado / veneno
+par: bon / bonne | bueno / buena
+par: petit / petite | pequeño / pequeña
+par: ils ont / ils sont | tienen / son
+par: deux / doux | dos / suave
+par: peu / peur | poco / miedo
+par: pain / pont | pan / puente
+par: cache / cage | esconde / jaula
+par: moi / mai | yo / mayo
+par: feu / fou | fuego / loco
+par: tu / tout | tú / todo
+par: blanc / blond | blanco / rubio
+dic: dessous | debajo
+dic: poison | veneno
