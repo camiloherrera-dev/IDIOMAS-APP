@@ -1,0 +1,2274 @@
+{
+ "id": "de-a1-u00",
+ "title": "Pronunciación: sonidos y letras",
+ "boss": false,
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "de-a1-u00-p1",
+   "unit": "de-a1-u00",
+   "title": "Vocales largas y cortas",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué cambia entre estas dos palabras?",
+     "prompt": "Staat · Stadt",
+     "options": [
+      "Lo que dura la vocal",
+      "La consonante inicial",
+      "Dónde va la fuerza"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Staat",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Staat",
+       "tr": "estado"
+      },
+      {
+       "text": "Stadt",
+       "tr": "ciudad"
+      }
+     ],
+     "options": [
+      "Staat",
+      "Stadt"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Miete",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Miete",
+       "tr": "alquiler"
+      },
+      {
+       "text": "Mitte",
+       "tr": "centro"
+      }
+     ],
+     "options": [
+      "Miete",
+      "Mitte"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "raten",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "raten",
+       "tr": "adivinar"
+      },
+      {
+       "text": "Ratten",
+       "tr": "ratas"
+      }
+     ],
+     "options": [
+      "raten",
+      "Ratten"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se lee la vocal?",
+     "prompt": "Bett",
+     "options": [
+      "Corta: sigue una consonante doble",
+      "Larga: va antes de una consonante",
+      "Larga: lleva fuerza"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "beten",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "beten",
+       "tr": "rezar"
+      },
+      {
+       "text": "Betten",
+       "tr": "camas"
+      }
+     ],
+     "options": [
+      "beten",
+      "Betten"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Haken",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Haken",
+       "tr": "gancho"
+      },
+      {
+       "text": "hacken",
+       "tr": "picar"
+      }
+     ],
+     "options": [
+      "Haken",
+      "hacken"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "stehlen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "stehlen",
+       "tr": "robar"
+      },
+      {
+       "text": "stellen",
+       "tr": "poner"
+      }
+     ],
+     "options": [
+      "stehlen",
+      "stellen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "wen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "wen",
+       "tr": "a quién"
+      },
+      {
+       "text": "wenn",
+       "tr": "si, cuando"
+      }
+     ],
+     "options": [
+      "wen",
+      "wenn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Riese",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Riese",
+       "tr": "gigante"
+      },
+      {
+       "text": "Risse",
+       "tr": "grietas"
+      }
+     ],
+     "options": [
+      "Riese",
+      "Risse"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué hace la h?",
+     "prompt": "stehlen",
+     "options": [
+      "No suena: alarga la vocal",
+      "Suena como una «j» suave",
+      "Suena con aire"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "offen",
+     "answers": [
+      "offen"
+     ],
+     "strict": true,
+     "solution": "offen · abierto"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Miete",
+     "answers": [
+      "Miete"
+     ],
+     "strict": true,
+     "solution": "Miete · alquiler"
+    }
+   ],
+   "optional": true,
+   "intro": "pron-vocales",
+   "skill": "pron-vocales"
+  },
+  {
+   "id": "de-a1-u00-p2",
+   "unit": "de-a1-u00",
+   "title": "ä, ö, ü",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se forma este sonido?",
+     "prompt": "ü",
+     "options": [
+      "Lengua de «i» y labios de «u»",
+      "Lengua de «u» y labios de «i»",
+      "Una «u» más larga"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "schon",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "schon",
+       "tr": "ya"
+      },
+      {
+       "text": "schön",
+       "tr": "bonito"
+      }
+     ],
+     "options": [
+      "schon",
+      "schön"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "vier",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "vier",
+       "tr": "cuatro"
+      },
+      {
+       "text": "für",
+       "tr": "para"
+      }
+     ],
+     "options": [
+      "vier",
+      "für"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Mutter",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Mutter",
+       "tr": "madre"
+      },
+      {
+       "text": "Mütter",
+       "tr": "madres"
+      }
+     ],
+     "options": [
+      "Mutter",
+      "Mütter"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Bruder",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Bruder",
+       "tr": "hermano"
+      },
+      {
+       "text": "Brüder",
+       "tr": "hermanos"
+      }
+     ],
+     "options": [
+      "Bruder",
+      "Brüder"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Vogel",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Vogel",
+       "tr": "pájaro"
+      },
+      {
+       "text": "Vögel",
+       "tr": "pájaros"
+      }
+     ],
+     "options": [
+      "Vogel",
+      "Vögel"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se forma este sonido?",
+     "prompt": "ö",
+     "options": [
+      "Lengua de «e» y labios de «o»",
+      "Lengua de «o» y labios de «e»",
+      "Una «o» más corta"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Tier",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Tier",
+       "tr": "animal"
+      },
+      {
+       "text": "Tür",
+       "tr": "puerta"
+      }
+     ],
+     "options": [
+      "Tier",
+      "Tür"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "lesen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "lesen",
+       "tr": "leer"
+      },
+      {
+       "text": "lösen",
+       "tr": "resolver"
+      }
+     ],
+     "options": [
+      "lesen",
+      "lösen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "kennen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "kennen",
+       "tr": "conocer"
+      },
+      {
+       "text": "können",
+       "tr": "poder"
+      }
+     ],
+     "options": [
+      "kennen",
+      "können"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Kissen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Kissen",
+       "tr": "cojín"
+      },
+      {
+       "text": "küssen",
+       "tr": "besar"
+      }
+     ],
+     "options": [
+      "Kissen",
+      "küssen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Ofen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Ofen",
+       "tr": "horno"
+      },
+      {
+       "text": "Öfen",
+       "tr": "hornos"
+      }
+     ],
+     "options": [
+      "Ofen",
+      "Öfen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "spielen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "spielen",
+       "tr": "jugar"
+      },
+      {
+       "text": "spülen",
+       "tr": "lavar los platos"
+      }
+     ],
+     "options": [
+      "spielen",
+      "spülen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Apfel",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Apfel",
+       "tr": "manzana"
+      },
+      {
+       "text": "Äpfel",
+       "tr": "manzanas"
+      }
+     ],
+     "options": [
+      "Apfel",
+      "Äpfel"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "zahlen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "zahlen",
+       "tr": "pagar"
+      },
+      {
+       "text": "zählen",
+       "tr": "contar"
+      }
+     ],
+     "options": [
+      "zahlen",
+      "zählen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "schön",
+     "answers": [
+      "schön"
+     ],
+     "strict": true,
+     "solution": "schön · bonito"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Brüder",
+     "answers": [
+      "Brüder"
+     ],
+     "strict": true,
+     "solution": "Brüder · hermanos"
+    }
+   ],
+   "optional": true,
+   "intro": "pron-umlaute",
+   "skill": "pron-umlaute"
+  },
+  {
+   "id": "de-a1-u00-p3",
+   "unit": "de-a1-u00",
+   "title": "ei, ie, eu, au",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena?",
+     "prompt": "ie, como en Wien",
+     "options": [
+      "«i» larga",
+      "«ai»",
+      "«ie»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Wein",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Wein",
+       "tr": "vino"
+      },
+      {
+       "text": "Wien",
+       "tr": "Viena"
+      }
+     ],
+     "options": [
+      "Wein",
+      "Wien"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Reise",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Reise",
+       "tr": "viaje"
+      },
+      {
+       "text": "Riese",
+       "tr": "gigante"
+      }
+     ],
+     "options": [
+      "Reise",
+      "Riese"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "schreiben",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "schreiben",
+       "tr": "escribir"
+      },
+      {
+       "text": "schrieben",
+       "tr": "escribieron"
+      }
+     ],
+     "options": [
+      "schreiben",
+      "schrieben"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "bleiben",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "bleiben",
+       "tr": "quedarse"
+      },
+      {
+       "text": "blieben",
+       "tr": "se quedaron"
+      }
+     ],
+     "options": [
+      "bleiben",
+      "blieben"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena?",
+     "prompt": "eu, como en neun",
+     "options": [
+      "«oi»",
+      "«eu»",
+      "«ai»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "neun",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "neun",
+       "tr": "nueve"
+      },
+      {
+       "text": "nein",
+       "tr": "no"
+      }
+     ],
+     "options": [
+      "neun",
+      "nein"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Feuer",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Feuer",
+       "tr": "fuego"
+      },
+      {
+       "text": "Feier",
+       "tr": "fiesta"
+      }
+     ],
+     "options": [
+      "Feuer",
+      "Feier"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Leute",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Leute",
+       "tr": "gente"
+      },
+      {
+       "text": "Laute",
+       "tr": "sonidos"
+      }
+     ],
+     "options": [
+      "Leute",
+      "Laute"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Eule",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Eule",
+       "tr": "búho"
+      },
+      {
+       "text": "Eile",
+       "tr": "prisa"
+      }
+     ],
+     "options": [
+      "Eule",
+      "Eile"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Maus",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Maus",
+       "tr": "ratón"
+      },
+      {
+       "text": "Mais",
+       "tr": "maíz"
+      }
+     ],
+     "options": [
+      "Maus",
+      "Mais"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Frau",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Frau",
+       "tr": "mujer"
+      },
+      {
+       "text": "frei",
+       "tr": "libre"
+      }
+     ],
+     "options": [
+      "Frau",
+      "frei"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "aus",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "aus",
+       "tr": "de, desde"
+      },
+      {
+       "text": "Eis",
+       "tr": "helado"
+      }
+     ],
+     "options": [
+      "aus",
+      "Eis"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena?",
+     "prompt": "äu, como en Häuser",
+     "options": [
+      "«oi»",
+      "«au»",
+      "«eu»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "nein",
+     "answers": [
+      "nein"
+     ],
+     "strict": true,
+     "solution": "nein · no"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Wien",
+     "answers": [
+      "Wien"
+     ],
+     "strict": true,
+     "solution": "Wien · Viena"
+    }
+   ],
+   "optional": true,
+   "intro": "pron-diptongos",
+   "skill": "pron-diptongos"
+  },
+  {
+   "id": "de-a1-u00-p4",
+   "unit": "de-a1-u00",
+   "title": "ch y sch",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la ch?",
+     "prompt": "ich",
+     "options": [
+      "Suave, con los labios en sonrisa",
+      "Como la «j», atrás",
+      "Como la «ch» de «chico»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Fichte",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Fichte",
+       "tr": "abeto"
+      },
+      {
+       "text": "fischte",
+       "tr": "pescó"
+      }
+     ],
+     "options": [
+      "Fichte",
+      "fischte"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "dich",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "dich",
+       "tr": "a ti"
+      },
+      {
+       "text": "Tisch",
+       "tr": "mesa"
+      }
+     ],
+     "options": [
+      "dich",
+      "Tisch"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "mich",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "mich",
+       "tr": "a mí"
+      },
+      {
+       "text": "misch",
+       "tr": "¡mezcla!"
+      }
+     ],
+     "options": [
+      "mich",
+      "misch"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la ch?",
+     "prompt": "Nacht",
+     "options": [
+      "Como la «j», atrás",
+      "Suave, con los labios en sonrisa",
+      "Como «sh»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Nacht",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Nacht",
+       "tr": "noche"
+      },
+      {
+       "text": "nackt",
+       "tr": "desnudo"
+      }
+     ],
+     "options": [
+      "Nacht",
+      "nackt"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "acht",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "acht",
+       "tr": "ocho"
+      },
+      {
+       "text": "Akt",
+       "tr": "acto"
+      }
+     ],
+     "options": [
+      "acht",
+      "Akt"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "doch",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "doch",
+       "tr": "sí, claro que sí"
+      },
+      {
+       "text": "Dock",
+       "tr": "muelle"
+      }
+     ],
+     "options": [
+      "doch",
+      "Dock"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "lachen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "lachen",
+       "tr": "reír"
+      },
+      {
+       "text": "Laken",
+       "tr": "sábana"
+      }
+     ],
+     "options": [
+      "lachen",
+      "Laken"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "machen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "machen",
+       "tr": "hacer"
+      },
+      {
+       "text": "Macken",
+       "tr": "manías"
+      }
+     ],
+     "options": [
+      "machen",
+      "Macken"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cuál lleva la ch suave?",
+     "prompt": "Fíjate en la vocal de antes",
+     "options": [
+      "Bücher",
+      "Buch",
+      "Nacht"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "acht",
+     "answers": [
+      "acht"
+     ],
+     "strict": true,
+     "solution": "acht · ocho"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Kirche",
+     "answers": [
+      "Kirche"
+     ],
+     "strict": true,
+     "solution": "Kirche · iglesia"
+    }
+   ],
+   "optional": true,
+   "intro": "pron-ch-sch",
+   "skill": "pron-ch-sch"
+  },
+  {
+   "id": "de-a1-u00-p5",
+   "unit": "de-a1-u00",
+   "title": "w, v, z, s, h",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la primera letra?",
+     "prompt": "Zeit",
+     "options": [
+      "«ts»",
+      "«s»",
+      "Como una abeja"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Wein",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Wein",
+       "tr": "vino"
+      },
+      {
+       "text": "fein",
+       "tr": "fino"
+      }
+     ],
+     "options": [
+      "Wein",
+      "fein"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "wir",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "wir",
+       "tr": "nosotros"
+      },
+      {
+       "text": "vier",
+       "tr": "cuatro"
+      }
+     ],
+     "options": [
+      "wir",
+      "vier"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Wald",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Wald",
+       "tr": "bosque"
+      },
+      {
+       "text": "bald",
+       "tr": "pronto"
+      }
+     ],
+     "options": [
+      "Wald",
+      "bald"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Wein",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Wein",
+       "tr": "vino"
+      },
+      {
+       "text": "Bein",
+       "tr": "pierna"
+      }
+     ],
+     "options": [
+      "Wein",
+      "Bein"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Welle",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Welle",
+       "tr": "ola"
+      },
+      {
+       "text": "Felle",
+       "tr": "pieles"
+      }
+     ],
+     "options": [
+      "Welle",
+      "Felle"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la primera letra?",
+     "prompt": "Vater",
+     "options": [
+      "«f»",
+      "«b»",
+      "«v», con vibración"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Saal",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Saal",
+       "tr": "salón"
+      },
+      {
+       "text": "Zahl",
+       "tr": "número"
+      }
+     ],
+     "options": [
+      "Saal",
+      "Zahl"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "sehen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "sehen",
+       "tr": "ver"
+      },
+      {
+       "text": "zehn",
+       "tr": "diez"
+      }
+     ],
+     "options": [
+      "sehen",
+      "zehn"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Kasse",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Kasse",
+       "tr": "caja"
+      },
+      {
+       "text": "Katze",
+       "tr": "gato"
+      }
+     ],
+     "options": [
+      "Kasse",
+      "Katze"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "heißen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "heißen",
+       "tr": "llamarse"
+      },
+      {
+       "text": "heizen",
+       "tr": "calentar"
+      }
+     ],
+     "options": [
+      "heißen",
+      "heizen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Haus",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Haus",
+       "tr": "casa"
+      },
+      {
+       "text": "aus",
+       "tr": "de, desde"
+      }
+     ],
+     "options": [
+      "Haus",
+      "aus"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Hund",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Hund",
+       "tr": "perro"
+      },
+      {
+       "text": "und",
+       "tr": "y"
+      }
+     ],
+     "options": [
+      "Hund",
+      "und"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Hände",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Hände",
+       "tr": "manos"
+      },
+      {
+       "text": "Ende",
+       "tr": "final"
+      }
+     ],
+     "options": [
+      "Hände",
+      "Ende"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Halle",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Halle",
+       "tr": "pabellón"
+      },
+      {
+       "text": "alle",
+       "tr": "todos"
+      }
+     ],
+     "options": [
+      "Halle",
+      "alle"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "zehn",
+     "answers": [
+      "zehn"
+     ],
+     "strict": true,
+     "solution": "zehn · diez"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Wein",
+     "answers": [
+      "Wein"
+     ],
+     "strict": true,
+     "solution": "Wein · vino"
+    }
+   ],
+   "optional": true,
+   "intro": "pron-consonantes",
+   "skill": "pron-consonantes"
+  },
+  {
+   "id": "de-a1-u00-p6",
+   "unit": "de-a1-u00",
+   "title": "La r y los finales",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena el final?",
+     "prompt": "Lehrer",
+     "options": [
+      "Una «a» corta, sin r",
+      "Una «r» vibrada",
+      "Una «e» clara"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "bitte",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "bitte",
+       "tr": "por favor"
+      },
+      {
+       "text": "bitter",
+       "tr": "amargo"
+      }
+     ],
+     "options": [
+      "bitte",
+      "bitter"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "eine",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "eine",
+       "tr": "una"
+      },
+      {
+       "text": "einer",
+       "tr": "uno"
+      }
+     ],
+     "options": [
+      "eine",
+      "einer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Liebe",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Liebe",
+       "tr": "amor"
+      },
+      {
+       "text": "lieber",
+       "tr": "mejor, de preferencia"
+      }
+     ],
+     "options": [
+      "Liebe",
+      "lieber"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Lehre",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Lehre",
+       "tr": "enseñanza"
+      },
+      {
+       "text": "Lehrer",
+       "tr": "profesor"
+      }
+     ],
+     "options": [
+      "Lehre",
+      "Lehrer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Fische",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Fische",
+       "tr": "peces"
+      },
+      {
+       "text": "Fischer",
+       "tr": "pescador"
+      }
+     ],
+     "options": [
+      "Fische",
+      "Fischer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Reise",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Reise",
+       "tr": "viaje"
+      },
+      {
+       "text": "leise",
+       "tr": "en voz baja"
+      }
+     ],
+     "options": [
+      "Reise",
+      "leise"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Rose",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Rose",
+       "tr": "rosa"
+      },
+      {
+       "text": "lose",
+       "tr": "suelto"
+      }
+     ],
+     "options": [
+      "Rose",
+      "lose"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Rand",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Rand",
+       "tr": "borde"
+      },
+      {
+       "text": "Land",
+       "tr": "país"
+      }
+     ],
+     "options": [
+      "Rand",
+      "Land"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la última letra?",
+     "prompt": "Hund",
+     "options": [
+      "«t»",
+      "«d»",
+      "No suena"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Tag",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Tag",
+       "tr": "día"
+      },
+      {
+       "text": "Tage",
+       "tr": "días"
+      }
+     ],
+     "options": [
+      "Tag",
+      "Tage"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Hund",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Hund",
+       "tr": "perro"
+      },
+      {
+       "text": "Hunde",
+       "tr": "perros"
+      }
+     ],
+     "options": [
+      "Hund",
+      "Hunde"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suenan estas dos?",
+     "prompt": "Rad (rueda) · Rat (consejo)",
+     "options": [
+      "Exactamente igual",
+      "La primera es más larga",
+      "La primera termina en «d»"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "singen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "singen",
+       "tr": "cantar"
+      },
+      {
+       "text": "sinken",
+       "tr": "hundirse"
+      }
+     ],
+     "options": [
+      "singen",
+      "sinken"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "bitte",
+     "answers": [
+      "bitte"
+     ],
+     "strict": true,
+     "solution": "bitte · por favor"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Lehrer",
+     "answers": [
+      "Lehrer"
+     ],
+     "strict": true,
+     "solution": "Lehrer · profesor"
+    }
+   ],
+   "optional": true,
+   "intro": "pron-finales",
+   "skill": "pron-finales"
+  },
+  {
+   "id": "de-a1-u00-p7",
+   "unit": "de-a1-u00",
+   "title": "Dónde va la fuerza",
+   "level": "A1",
+   "kind": "grammar",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "En las palabras alemanas, la fuerza va casi siempre…",
+     "prompt": "Arbeit · Zeitung · Mädchen",
+     "options": [
+      "En la primera sílaba",
+      "En la última sílaba",
+      "En la penúltima sílaba"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (trabajo)",
+     "audioText": "Arbeit",
+     "targetOptions": true,
+     "options": [
+      "AR·beit",
+      "ar·BEIT"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (estudiante)",
+     "audioText": "Student",
+     "targetOptions": true,
+     "options": [
+      "Stu·DENT",
+      "STU·dent"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (levantarse)",
+     "audioText": "aufstehen",
+     "targetOptions": true,
+     "options": [
+      "AUF·ste·hen",
+      "auf·STE·hen",
+      "auf·ste·HEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (entender)",
+     "audioText": "verstehen",
+     "targetOptions": true,
+     "options": [
+      "ver·STE·hen",
+      "VER·ste·hen",
+      "ver·ste·HEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (música)",
+     "audioText": "Musik",
+     "targetOptions": true,
+     "options": [
+      "Mu·SIK",
+      "MU·sik"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué prefijo se lleva la fuerza?",
+     "prompt": "Piensa en cuál se separa del verbo",
+     "options": [
+      "ein-",
+      "be-",
+      "ver-"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (hacer las compras)",
+     "audioText": "einkaufen",
+     "targetOptions": true,
+     "options": [
+      "EIN·kau·fen",
+      "ein·KAU·fen",
+      "ein·kau·FEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (visitar)",
+     "audioText": "besuchen",
+     "targetOptions": true,
+     "options": [
+      "be·SU·chen",
+      "BE·su·chen",
+      "be·su·CHEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (información)",
+     "audioText": "Information",
+     "targetOptions": true,
+     "options": [
+      "In·for·ma·TION",
+      "In·FOR·ma·tion",
+      "IN·for·ma·tion"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (universidad)",
+     "audioText": "Universität",
+     "targetOptions": true,
+     "options": [
+      "U·ni·ver·si·TÄT",
+      "U·ni·VER·si·tät",
+      "U·ni·ver·SI·tät"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (llamar por teléfono)",
+     "audioText": "anrufen",
+     "targetOptions": true,
+     "options": [
+      "AN·ru·fen",
+      "an·RU·fen",
+      "an·ru·FEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (pagar)",
+     "audioText": "bezahlen",
+     "targetOptions": true,
+     "options": [
+      "be·ZAH·len",
+      "BE·zah·len",
+      "be·zah·LEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (hospital)",
+     "audioText": "Krankenhaus",
+     "targetOptions": true,
+     "options": [
+      "KRAN·ken·haus",
+      "kran·KEN·haus",
+      "kran·ken·HAUS"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (familia)",
+     "audioText": "Familie",
+     "targetOptions": true,
+     "options": [
+      "Fa·MI·lie",
+      "FA·mi·lie",
+      "fa·mi·LIE"
+     ],
+     "answer": 0
+    }
+   ],
+   "optional": true,
+   "intro": "pron-acento",
+   "skill": "pron-acento"
+  },
+  {
+   "id": "de-a1-u00-p8",
+   "unit": "de-a1-u00",
+   "title": "Repaso de oído",
+   "level": "A1",
+   "kind": "vocab",
+   "exercises": [
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Wein",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Wein",
+       "tr": "vino"
+      },
+      {
+       "text": "Wien",
+       "tr": "Viena"
+      },
+      {
+       "text": "Bein",
+       "tr": "pierna"
+      }
+     ],
+     "options": [
+      "Wein",
+      "Wien",
+      "Bein"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Miete",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Miete",
+       "tr": "alquiler"
+      },
+      {
+       "text": "Mitte",
+       "tr": "centro"
+      }
+     ],
+     "options": [
+      "Miete",
+      "Mitte"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "dich",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "dich",
+       "tr": "a ti"
+      },
+      {
+       "text": "Tisch",
+       "tr": "mesa"
+      }
+     ],
+     "options": [
+      "dich",
+      "Tisch"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "vier",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "vier",
+       "tr": "cuatro"
+      },
+      {
+       "text": "für",
+       "tr": "para"
+      },
+      {
+       "text": "wir",
+       "tr": "nosotros"
+      }
+     ],
+     "options": [
+      "vier",
+      "für",
+      "wir"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "schon",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "schon",
+       "tr": "ya"
+      },
+      {
+       "text": "schön",
+       "tr": "bonito"
+      }
+     ],
+     "options": [
+      "schon",
+      "schön"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "eine",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "eine",
+       "tr": "una"
+      },
+      {
+       "text": "einer",
+       "tr": "uno"
+      }
+     ],
+     "options": [
+      "eine",
+      "einer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Reise",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Reise",
+       "tr": "viaje"
+      },
+      {
+       "text": "Riese",
+       "tr": "gigante"
+      },
+      {
+       "text": "leise",
+       "tr": "en voz baja"
+      }
+     ],
+     "options": [
+      "Reise",
+      "Riese",
+      "leise"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "zehn",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "zehn",
+       "tr": "diez"
+      },
+      {
+       "text": "sehen",
+       "tr": "ver"
+      }
+     ],
+     "options": [
+      "zehn",
+      "sehen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Haus",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Haus",
+       "tr": "casa"
+      },
+      {
+       "text": "aus",
+       "tr": "de, desde"
+      },
+      {
+       "text": "Eis",
+       "tr": "helado"
+      }
+     ],
+     "options": [
+      "Haus",
+      "aus",
+      "Eis"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Nacht",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Nacht",
+       "tr": "noche"
+      },
+      {
+       "text": "nackt",
+       "tr": "desnudo"
+      }
+     ],
+     "options": [
+      "Nacht",
+      "nackt"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Leute",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Leute",
+       "tr": "gente"
+      },
+      {
+       "text": "Laute",
+       "tr": "sonidos"
+      }
+     ],
+     "options": [
+      "Leute",
+      "Laute"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Tür",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Tür",
+       "tr": "puerta"
+      },
+      {
+       "text": "Tier",
+       "tr": "animal"
+      }
+     ],
+     "options": [
+      "Tür",
+      "Tier"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "heißen",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "heißen",
+       "tr": "llamarse"
+      },
+      {
+       "text": "heizen",
+       "tr": "calentar"
+      }
+     ],
+     "options": [
+      "heißen",
+      "heizen"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Cuál oyes?",
+     "audioText": "Tag",
+     "targetOptions": true,
+     "compare": [
+      {
+       "text": "Tag",
+       "tr": "día"
+      },
+      {
+       "text": "Tage",
+       "tr": "días"
+      }
+     ],
+     "options": [
+      "Tag",
+      "Tage"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza? (entender)",
+     "audioText": "verstehen",
+     "targetOptions": true,
+     "options": [
+      "ver·STE·hen",
+      "VER·ste·hen",
+      "ver·ste·HEN"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Zeit",
+     "answers": [
+      "Zeit"
+     ],
+     "strict": true,
+     "solution": "Zeit · tiempo"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Mütter",
+     "answers": [
+      "Mütter"
+     ],
+     "strict": true,
+     "solution": "Mütter · madres"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe la palabra que oyes",
+     "audioText": "Buch",
+     "answers": [
+      "Buch"
+     ],
+     "strict": true,
+     "solution": "Buch · libro"
+    }
+   ],
+   "optional": true
+  }
+ ],
+ "description": "Antes de las palabras: vocales largas y cortas, ä ö ü, ei e ie, ch y sch, las consonantes que engañan, los finales y dónde va la fuerza. Se hace de oído y no bloquea nada."
+}

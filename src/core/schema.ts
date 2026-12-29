@@ -127,6 +127,15 @@ export const listenChooseSchema = z.object({
   audioText: z.string().min(1),
   /** si true, las opciones están en el idioma meta (escuchar y elegir lo que se dijo) */
   targetOptions: z.boolean().optional(),
+  /**
+   * pronunciación: palabras que se distinguen por un solo sonido, en el mismo orden que `options`. En cada sesión se
+   * sortea cuál suena (`shuffleChoices`) y, al comprobar, se pueden oír todas seguidas con su significado.
+   */
+  compare: z
+    .array(z.object({ text: z.string().min(1), tr: z.string().min(1) }))
+    .min(2)
+    .max(4)
+    .optional(),
   options: z.array(z.string().min(1)).min(2).max(6),
   answer: z.number().int().nonnegative(),
 });

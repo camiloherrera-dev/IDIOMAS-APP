@@ -94,6 +94,13 @@ export function shuffleChoices(data: ExerciseData, rand: Rand = Math.random): Ex
   if (!['multiple-choice', 'listen-choose', 'dialogue', 'reading'].includes(data.type) || !Array.isArray(data.options))
     return data;
   const options = data.options as string[];
+  const compare = data.compare as { text: string }[] | undefined;
+  // pares de pronunciación: cualquiera de las palabras puede ser la que suena
+  if (compare?.length === options.length) {
+    const pick = Math.floor(rand() * options.length);
+    const mixed = shuffleArray(options, rand);
+    return { ...data, audioText: compare[pick].text, options: mixed, answer: mixed.indexOf(options[pick]) };
+  }
   const correct = options[data.answer as number];
   const shuffled = shuffleArray(options, rand);
   return { ...data, options: shuffled, answer: shuffled.indexOf(correct) };

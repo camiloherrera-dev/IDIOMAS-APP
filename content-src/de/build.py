@@ -8,6 +8,7 @@ Construye el curso de alemán a partir de las fuentes de esta carpeta:
   gramatica/{nivel}.txt     puntos gramaticales con explicación y frases
   escucha/{nivel}.txt       diálogos de escucha
   lecturas/{nivel}.txt      lecturas con preguntas
+  pronunciacion.txt         unidad 0 de A1: pares de palabras, dictados y fuerza de la sílaba
   base.txt                  palabras gramaticales y sus formas (no son tarjetas, pero se pueden usar)
   nombres.txt               nombres propios
   legacy-terms.json         ids antiguos de términos → id actual
@@ -522,6 +523,41 @@ for li, lv in enumerate(LEVELS):
     if lessons:
         dump(os.path.join(OUT, 'units', f'{lv.lower()}-u00.json'), {'id': uid, 'title': 'Repaso de gramática', 'boss': False, 'level': lv, 'lessons': lessons,
              'description': 'Dos preguntas por cada punto de gramática de los niveles anteriores, distintas cada vez. No bloquea nada: sirve para ver qué está firme y qué conviene reforzar.'})
+
+# Unidad 0 de A1: pronunciación. Como la del chino, va antes de las palabras, sin jefe y con lecciones opcionales.
+def read_pronunciation():
+    lessons = []
+    for where, line in ((f'pronunciacion.txt:{i}', l.strip()) for i, l in enumerate(open(src('pronunciacion.txt'), encoding='utf-8'), 1)):
+        if not line or line.startswith('#'): continue
+        if line.startswith('=='):
+            p = [x.strip() for x in line[2:].split('|')]
+            les = {'id': f'de-a1-u00-{p[0]}', 'unit': 'de-a1-u00', 'title': p[1], 'level': 'A1', 'kind': 'grammar' if len(p) > 2 else 'vocab', 'exercises': [], 'optional': True}
+            if len(p) > 2:
+                if p[2] not in guide_title: errors.append(f'{where}: la guía {p[2]} no existe')
+                les.update(intro=p[2], skill=p[2])
+            lessons.append(les); all_ids.add(les['id'])
+            continue
+        kind, _, rest = line.partition(':')
+        p = [x.strip() for x in rest.split('|')]
+        if kind == 'par' and len(p) == 2:
+            ws, trs = [x.strip() for x in p[0].split(' / ')], [x.strip() for x in p[1].split(' / ')]
+            if len(ws) != len(trs) or len(set(ws)) != len(ws) or len(ws) < 2: errors.append(f'{where}: palabras y significados no cuadran'); continue
+            ex = {'type': 'listen-choose', 'question': '¿Cuál oyes?', 'audioText': ws[0], 'targetOptions': True,
+                  'compare': [{'text': w, 'tr': t} for w, t in zip(ws, trs)], 'options': ws, 'answer': 0}
+        elif kind == 'mc' and len(p) >= 4: ex = {'type': 'multiple-choice', 'question': p[0], 'prompt': p[1], 'options': p[2:], 'answer': 0}
+        elif kind == 'dic' and len(p) == 2:
+            ex = {'type': 'gap-write', 'instruction': 'Escribe la palabra que oyes', 'audioText': p[0], 'answers': [p[0]], 'strict': True, 'solution': f'{p[0]} · {p[1]}'}
+        elif kind == 'fuerza' and len(p) >= 4:
+            if any(o.replace('·', '').lower() != p[0].lower() for o in p[2:]): errors.append(f'{where}: las sílabas no forman «{p[0]}»')
+            ex = {'type': 'listen-choose', 'question': f'¿Dónde va la fuerza? ({p[1]})', 'audioText': p[0], 'targetOptions': True, 'options': p[2:], 'answer': 0}
+        else: errors.append(f'{where}: línea no reconocida: {line}'); continue
+        les['exercises'].append(ex)
+    return lessons
+
+pron = read_pronunciation()
+n_lessons['A1 pronunciacion'] += len(pron)
+dump(os.path.join(OUT, 'units', 'a1-u00.json'), {'id': 'de-a1-u00', 'title': 'Pronunciación: sonidos y letras', 'boss': False, 'level': 'A1', 'lessons': pron,
+     'description': 'Antes de las palabras: vocales largas y cortas, ä ö ü, ei e ie, ch y sch, las consonantes que engañan, los finales y dónde va la fuerza. Se hace de oído y no bloquea nada.'})
 
 # ids del curso anterior → ids actuales (las tarjetas y el progreso guardados siguen valiendo)
 def load_map(name, exists, what):
