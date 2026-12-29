@@ -510,6 +510,9 @@ export function shuffled<T>(items: T[], random: () => number = Math.random): T[]
   return a;
 }
 
+/** baraja una cola ya elegida (para no repasarla siempre en el mismo orden) */
+export const shuffleQueue = (cards: CardRow[]): CardRow[] => shuffled(cards, Math.random);
+
 /**
  * Repaso libre: todas las tarjetas (no apartadas) de los términos elegidos, mezcladas,
  * estén o no vencidas.

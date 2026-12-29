@@ -84,7 +84,7 @@ export default defineConfig({
         ],
         globIgnores: ['**/noto-sans-sc*'],
         navigateFallback: `${base}index.html`,
-        navigateFallbackDenylist: [/\/api\//],
+        navigateFallbackDenylist: [/\/api\//, /\/licencias\.txt$/],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         runtimeCaching: [
           {

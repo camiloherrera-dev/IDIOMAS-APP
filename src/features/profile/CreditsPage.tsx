@@ -80,6 +80,27 @@ const OTHERS: Credit[] = [
     license: 'MIT',
     url: 'https://github.com/open-spaced-repetition/ts-fsrs',
   },
+  {
+    name: 'CMU Pronouncing Dictionary',
+    use: 'Pronunciación (AFI) de las palabras del inglés',
+    author: 'Carnegie Mellon University',
+    license: 'BSD de 2 cláusulas',
+    url: 'https://github.com/cmusphinx/cmudict',
+  },
+  {
+    name: 'NGSL 1.2 y NAWL 1.2',
+    use: 'Guía para elegir el vocabulario del inglés',
+    author: 'C. Browne, B. Culligan y J. Phillips',
+    license: 'CC BY-SA 4.0',
+    url: 'https://www.newgeneralservicelist.com',
+  },
+  {
+    name: 'FrequencyWords',
+    use: 'Consulta de frecuencia para elegir el vocabulario del portugués y del francés',
+    author: 'Hermit Dave, a partir de OpenSubtitles',
+    license: 'CC BY-SA 4.0',
+    url: 'https://github.com/hermitdave/FrequencyWords',
+  },
   { name: 'Plus Jakarta Sans', use: 'Tipografía de la app', author: 'Tokotype', license: 'SIL Open Font License 1.1' },
   { name: 'Source Serif 4', use: 'Títulos', author: 'Adobe', license: 'SIL Open Font License 1.1' },
   { name: 'Noto Sans SC', use: 'Caracteres chinos', author: 'Google', license: 'SIL Open Font License 1.1' },
@@ -139,12 +160,12 @@ export function CreditsPage() {
         <Section title="Voces grabadas">
           <CreditList items={VOICES} />
           <p className="mt-2 px-1 text-sm text-ink-3">
-            Los textos sin audio grabado se leen con la voz de tu navegador o de tu teléfono. El francés todavía no tiene audio
-            grabado: por ahora suena así en todo el curso.
+            Son voces sintéticas. Los pocos textos sin audio grabado se leen con la voz de tu navegador o de tu teléfono. Los
+            audios de las voces con licencia CC BY se recortaron y se ajustó su volumen.
           </p>
         </Section>
 
-        <Section title="Caracteres, repaso, tipografías e iconos">
+        <Section title="Caracteres, diccionarios, repaso, tipografías e iconos">
           <CreditList items={OTHERS} />
         </Section>
 
@@ -174,15 +195,29 @@ export function CreditsPage() {
                 .
               </p>
             </div>
+            <div>
+              <p className="font-semibold text-ink">CMU Pronouncing Dictionary (pronunciación del inglés)</p>
+              <p className="mt-1.5 text-ink-3" lang="en">
+                Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+              </p>
+            </div>
+            <a
+              href={`${import.meta.env.BASE_URL}licencias.txt`}
+              target="_blank"
+              rel="noreferrer"
+              className="block font-semibold text-accent underline underline-offset-2"
+            >
+              Ver el texto completo de todas las licencias
+            </a>
           </div>
         </Section>
 
         <Section title="Sobre los exámenes">
           <div className="card px-4 py-4 text-sm leading-relaxed text-ink-2">
             Seki no está afiliada, patrocinada ni respaldada por los organizadores de ningún examen. HSK, Goethe-Zertifikat,
-            Cambridge English, TOEFL, IELTS y DELE son marcas de sus respectivos dueños. Los nombres se usan solo para indicar el
-            nivel al que apunta cada parte del curso, que sigue el Marco Común Europeo de Referencia (MCER) y las listas públicas
-            de cada examen. Los simulacros son preparación propia, no exámenes oficiales.
+            Cambridge English, TOEFL, IELTS, DELE, DELF y Celpe-Bras son marcas de sus respectivos dueños. Los nombres se usan
+            solo para indicar el nivel al que apunta cada parte del curso, que sigue el Marco Común Europeo de Referencia (MCER) y
+            las listas públicas de cada examen. Los simulacros son preparación propia, no exámenes oficiales.
           </div>
         </Section>
 

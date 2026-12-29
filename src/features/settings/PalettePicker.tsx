@@ -2,7 +2,7 @@ import { CaretRight, Check } from '@phosphor-icons/react';
 import { useState, type CSSProperties } from 'react';
 import { cn } from '@/components/ui/cn';
 import { Sheet } from '@/components/ui/Sheet';
-import { AUTO_PALETTE, BASE_TONES, getPalette, PALETTE_GROUPS, PALETTES, type Palette } from '@/core/palettes';
+import { AUTO_PALETTE, BASE_TONES, DEFAULT_PALETTE, getPalette, PALETTE_GROUPS, PALETTES, type Palette } from '@/core/palettes';
 import type { LanguagePack } from '@/core/types';
 import { updateProfile } from '@/db';
 
@@ -117,7 +117,14 @@ export function PaletteGrid({
     <div role="radiogroup" aria-label="Paleta de colores" className="flex flex-col gap-5">
       <div className="grid grid-cols-2 gap-2.5">
         {PALETTES.filter((p) => p.group === null).map((p) => (
-          <Option key={p.id} id={p.id} p={p} title={p.name} subtitle="La de Seki" glyph={GLYPH[lang.id] ?? 'Aa'} />
+          <Option
+            key={p.id}
+            id={p.id}
+            p={p}
+            title={p.name}
+            subtitle={p.id === DEFAULT_PALETTE ? 'La de Seki' : 'Verde de bosque'}
+            glyph={GLYPH[lang.id] ?? 'Aa'}
+          />
         ))}
         <Option
           id={AUTO_PALETTE}

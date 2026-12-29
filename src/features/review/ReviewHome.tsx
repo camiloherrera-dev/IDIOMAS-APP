@@ -1,5 +1,5 @@
 import { Tx, useT } from '@/i18n/Tx';
-import { BookBookmark, BookOpenText, CaretRight, Cards, CheckCircle, Shuffle } from '@phosphor-icons/react';
+import { BookBookmark, BookOpenText, CaretRight, Cards, CheckCircle, Shuffle, Target } from '@phosphor-icons/react';
 import { useMemo, useState } from 'react';
 import { CoverageCard } from '@/components/CoverageCard';
 import { TermText } from '@/components/TermText';
@@ -22,6 +22,7 @@ import {
   State,
   DEFAULT_EXTRA_PER_DAY,
 } from '@/core/srs';
+import { mostFailed } from '@/core/srs/failed';
 import { db } from '@/db';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { HandwritingCard } from '@/features/handwriting/HandwritingCard';
@@ -52,6 +53,8 @@ export function ReviewHome() {
       apart: everything.filter((c) => c.suspended && !c.retired).sort((a, b) => b.lapses - a.lapses),
     };
   }, [lang?.id, profile?.nextDayNew]);
+
+  const failed = useLiveQuery(() => (lang ? mostFailed(lang.id) : undefined), [lang?.id]);
 
   // tu ritmo real: mediana de lo que tardas por tarjeta en los últimos repasos
   const pace = useLiveQuery(() => (lang ? reviewPace(lang.id) : undefined), [lang?.id, state?.dueCount]);
@@ -159,6 +162,38 @@ export function ReviewHome() {
           {lang.id === 'zh' && content && <HandwritingCard langId={lang.id} content={content} profile={profile} />}
         </div>
         <div>
+          {content && failed && failed.length > 0 && (
+            <section className="card mt-4 p-5" aria-labelledby="failed-h">
+              <h2 id="failed-h" className="font-bold tracking-tight">
+                <Tx k="Las que más fallas" />
+              </h2>
+              <p className="text-sm text-ink-3">
+                Salen de tus propios repasos. Una tarjeta deja esta lista cuando la aciertas varias veces seguidas.
+              </p>
+              <ul className="mt-3 divide-y divide-line">
+                {failed.slice(0, 4).map(({ card, fails }) => {
+                  const term = termMap(content).get(card.termId);
+                  if (!term) return null;
+                  return (
+                    <li key={card.id} className="flex items-center gap-3 py-2.5">
+                      <span className="min-w-0 flex-1">
+                        <TermText lang={lang} term={term} size="sm" />
+                        <span className="block truncate text-sm text-ink-2">{term.meaning.es}</span>
+                      </span>
+                      <span className="shrink-0 rounded-full bg-bad-soft px-2.5 py-1 text-xs font-semibold text-bad tabular-nums">
+                        {tr('{n} fallos', { n: fails })}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+              <Button className="mt-3" variant="secondary" onClick={() => navigate('/repasar/fallos')}>
+                <Target size={18} weight="bold" />
+                <Tx k={failed.length === 1 ? 'Repasar 1 tarjeta' : 'Repasar {n} tarjetas'} vars={{ n: failed.length }} />
+              </Button>
+            </section>
+          )}
+
           {byLevel.length > 0 && (
             <section className="card mt-4 p-5" aria-labelledby="free-h">
               <h2 id="free-h" className="font-bold tracking-tight">

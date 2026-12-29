@@ -36,6 +36,8 @@ import {
 import { db } from '@/db';
 import { normalizeSyncCode } from '@/db/sync';
 import { countPending, syncAccount, useAccountSync } from '@/db/sync/account';
+import { LEGAL_READY } from '@/core/legal';
+import { ConsentCheckbox, ConsentText } from '@/features/legal/LegalConsent';
 import { useProfile } from '@/hooks/useProfile';
 import { Field, FormError, PasswordField } from './fields';
 
@@ -72,6 +74,7 @@ function AuthForms() {
   const [name, setName] = useState(profile?.name ?? '');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [accepted, setAccepted] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(
     params.get('error') ? 'No se pudo entrar con Google. Inténtalo de nuevo.' : null,
@@ -80,8 +83,10 @@ function AuthForms() {
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setError(null);
+    if (mode === 'signup' && LEGAL_READY && !accepted)
+      return setError('Marca la casilla para aceptar los términos y autorizar el uso de tus datos.');
     setBusy(true);
-    const r = mode === 'signin' ? await signIn(email, password) : await signUp(name, email, password);
+    const r = mode === 'signin' ? await signIn(email, password) : await signUp(name, email, password, accepted);
     if (r.ok) {
       toast.success(mode === 'signin' ? 'Sesión iniciada' : 'Cuenta creada');
       await afterAuth();
@@ -145,6 +150,15 @@ function AuthForms() {
             ¿Olvidaste tu contraseña?
           </button>
         )}
+        {mode === 'signup' && LEGAL_READY && (
+          <ConsentCheckbox
+            checked={accepted}
+            onChange={(on) => {
+              setAccepted(on);
+              setError(null);
+            }}
+          />
+        )}
         <FormError>{error}</FormError>
         <Button size="lg" type="submit" disabled={busy}>
           {busy ? 'Un momento…' : mode === 'signin' ? 'Iniciar sesión' : 'Crear cuenta'}
@@ -169,6 +183,11 @@ function AuthForms() {
           >
             <GoogleLogo size={20} weight="bold" /> Continuar con Google
           </Button>
+          {LEGAL_READY && (
+            <p className="-mt-3 text-xs leading-relaxed text-ink-3">
+              Si es tu primera vez, al continuar con Google: <ConsentText />
+            </p>
+          )}
         </>
       )}
 

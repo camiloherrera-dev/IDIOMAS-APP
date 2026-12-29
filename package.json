@@ -19,6 +19,7 @@
     "test:e2e:cuentas": "playwright test -c playwright.cuentas.config.ts",
     "test:e2e:permisos": "playwright test -c playwright.permisos.config.ts",
     "unlock-code": "tsx scripts/unlock-code.ts",
+    "licencias": "node scripts/licencias.mjs",
     "audio:subir": "node scripts/audio/subir-r2.mjs"
   },
   "dependencies": {

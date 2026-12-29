@@ -21,6 +21,10 @@ export default defineConfig({
       env: {
         PORT: '4176',
         VITE_LOCKED: '1',
+        VITE_LEGAL_NAME: 'Persona de Prueba',
+        VITE_LEGAL_ADDRESS: 'Calle 1 # 2-3, Bucaramanga',
+        VITE_LEGAL_PHONE: '300 000 0000',
+        VITE_LEGAL_EMAIL: 'prueba@example.com',
         DIST: 'dist-permisos',
         CODIGOS_PRUEBA: 'PRUE-BA22-WEBK-IT22,PRUE-BA22-CHRO-MIUM',
       },

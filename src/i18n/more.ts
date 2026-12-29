@@ -1147,6 +1147,16 @@ export const MORE: Row[] = [
 
   // ---- más textos
   [
+    'Las que más fallas',
+    '最常答错的词',
+    'zuì cháng dá cuò de cí',
+    'Deine schwierigsten Karten',
+    'As que você mais erra',
+    'The ones you miss most',
+    'Celles que tu rates le plus',
+  ],
+  ['{n} fallos', '错{n}次', 'cuò {n} cì', '{n} Fehler', '{n} erros', '{n} misses', '{n} erreurs'],
+  [
     'Aprobaste la prueba de {n} con {p} %',
     '你以{p}%的成绩通过了{n}考试',
     'nǐ yǐ {p}% de chéngjì tōngguòle {n} kǎoshì',

@@ -1,4 +1,5 @@
-import { CaretRight, GearSix, Info, type Icon } from '@phosphor-icons/react';
+import { LEGAL_READY } from '@/core/legal';
+import { CaretRight, GearSix, Info, Scales, type Icon } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
@@ -110,6 +111,7 @@ export function ProfilePage() {
     <ul className="card mb-2 divide-y divide-line overflow-hidden">
       <LinkRow to="/ajustes" icon={GearSix} label="Ajustes y datos" />
       <LinkRow to="/creditos" icon={Info} label="Créditos y licencias" />
+      {LEGAL_READY && <LinkRow to="/legal" icon={Scales} label="Términos, privacidad y reembolsos" />}
     </ul>
   );
 
