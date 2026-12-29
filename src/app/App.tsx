@@ -1,7 +1,7 @@
 import { ImmersionProvider } from '@/i18n/Tx';
 import { IconContext } from '@phosphor-icons/react';
 import { MotionConfig } from 'motion/react';
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-router';
 import { Toaster } from 'sonner';
 import { ScreenSkeleton } from '@/components/ui/Skeleton';
@@ -9,6 +9,7 @@ import { TodayPage } from '@/features/today/TodayPage';
 import { TrialGate } from '@/features/trial/TrialGate';
 import { useLegal } from '@/core/account/legal';
 import { useAccount } from '@/core/account/store';
+import { screenChanged } from '@/core/refresh';
 import { useActiveLanguage } from '@/hooks/useLanguage';
 import { useApplyTheme } from '@/hooks/useTheme';
 import { ClassUpOverlay } from '@/features/classup/ClassUpOverlay';
@@ -123,6 +124,7 @@ export function App() {
   const accountStatus = useAccount((s) => s.status);
   const legalPending = useLegal((s) => s.pending);
   const location = useLocation();
+  useEffect(() => screenChanged(location.pathname), [location.pathname]);
   useApplyTheme(profile?.theme, lang, profile ? (profile.palette ?? 'auto') : undefined);
 
   return (

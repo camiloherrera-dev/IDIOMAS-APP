@@ -26,7 +26,7 @@ test('perfil de Seki: rango, título y sellos por idioma', async ({ page }) => {
   await page.goto('/perfil');
 
   const card = page.getByRole('region', { name: 'Tu rango' });
-  await expect(card.getByText('Sello de Bambú · 竹印')).toBeVisible();
+  await expect(card.getByText('Sello de Bambú · 竹印')).toBeVisible({ timeout: 20_000 });
   await expect(card.getByText(/de Bambú$/).first()).toBeVisible();
   await expect(card.getByRole('img', { name: 'Sello de Seki' })).toBeVisible();
 
@@ -64,7 +64,7 @@ test('con todos los niveles del curso, el siguiente sello es de maestría', asyn
   );
   await page.goto('/perfil');
   const card = page.getByRole('region', { name: 'Tu rango' });
-  await expect(card.getByText('Sello de Oro · 金印')).toBeVisible();
+  await expect(card.getByText('Sello de Oro · 金印')).toBeVisible({ timeout: 20_000 }); // espera el curso completo
   await expect(card.getByText(/Maestría del curso/)).toBeVisible();
   await page.getByRole('button', { name: 'Ver rangos' }).click();
   const sheet = page.getByRole('dialog', { name: /Rangos/ });

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { isChunkError, loadLatest, triedRecently } from './refresh';
+import { isChunkError, loadLatest, reloadWhenQuiet, screenChanged, triedRecently } from './refresh';
 
 const deleted: string[] = [];
 const unregister = vi.fn(async () => true);
@@ -45,5 +45,30 @@ describe('salir de una versión vieja', () => {
     expect(deleted).toEqual([]);
     expect(reload).not.toHaveBeenCalled();
     expect(triedRecently()).toBe(false);
+  });
+});
+
+describe('versión nueva instalada mientras se usa la app', () => {
+  it('no recarga en una lección ni en la cuenta; lo hace al volver a una pantalla principal, una sola vez', () => {
+    const reload = vi.fn();
+    screenChanged('/leccion/zh-h1-u01-l1', reload);
+    reloadWhenQuiet(reload);
+    screenChanged('/cuenta', reload);
+    expect(reload).not.toHaveBeenCalled();
+    screenChanged('/', reload);
+    screenChanged('/ruta', reload);
+    expect(reload).toHaveBeenCalledOnce();
+  });
+
+  it('espera si hay un diálogo abierto', () => {
+    const reload = vi.fn();
+    const dialog = document.body.appendChild(document.createElement('div'));
+    dialog.setAttribute('role', 'dialog');
+    screenChanged('/perfil', reload);
+    reloadWhenQuiet(reload);
+    expect(reload).not.toHaveBeenCalled();
+    dialog.remove();
+    screenChanged('/ruta', reload);
+    expect(reload).toHaveBeenCalledOnce();
   });
 });

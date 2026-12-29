@@ -11,7 +11,7 @@ import { App } from './app/App';
 import { restoreAccess } from './core/access';
 import { initDemoFlag } from './core/plan';
 import { unlockSpeechOnFirstGesture } from './core/audio';
-import { checkForUpdatesOnReturn, loadLatest, triedRecently } from './core/refresh';
+import { checkForUpdatesOnReturn, loadLatest, reloadWhenQuiet, triedRecently } from './core/refresh';
 import { startAutoSync } from './db/sync';
 
 // la CSP no permite eval: zod valida sin compilar funciones (si no, deja avisos en la consola)
@@ -19,7 +19,11 @@ z.config({ jitless: true });
 
 initDemoFlag();
 void restoreAccess();
-registerSW({ immediate: true, onRegisteredSW: (_url, reg) => reg && checkForUpdatesOnReturn(reg) });
+registerSW({
+  immediate: true,
+  onNeedReload: () => reloadWhenQuiet(),
+  onRegisteredSW: (_url, reg) => reg && checkForUpdatesOnReturn(reg),
+});
 
 // tras un despliegue nuevo, una versión vieja puede pedir trozos que ya no existen: se carga la nueva, una sola vez.
 // Si el error llega porque la página se está yendo (el navegador corta sus cargas), no se hace nada.

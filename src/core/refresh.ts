@@ -63,3 +63,29 @@ export function checkForUpdatesOnReturn(registration: ServiceWorkerRegistration)
     registration.update().catch(() => {});
   });
 }
+
+/** pantallas principales: aquí recargar no corta nada (una lección, una prueba o un cierre de sesión sí) */
+const QUIET = new Set(['/', '/ruta', '/repasar', '/palabras', '/perfil']);
+let waiting = false;
+let path = '';
+
+/**
+ * La versión nueva ya se instaló. Por defecto el registro recarga en ese instante, sin importar lo que se esté haciendo:
+ * cortaba el cierre de sesión a la mitad. Se espera a estar en una pantalla principal y sin nada abierto encima.
+ */
+export function reloadWhenQuiet(reload: () => void = () => window.location.reload()) {
+  waiting = true;
+  tryReload(reload);
+}
+
+/** la llama App en cada cambio de pantalla (ruta sin el prefijo de la publicación) */
+export function screenChanged(pathname: string, reload: () => void = () => window.location.reload()) {
+  path = pathname;
+  tryReload(reload);
+}
+
+function tryReload(reload: () => void) {
+  if (!waiting || !QUIET.has(path) || document.querySelector('[role="dialog"]')) return;
+  waiting = false;
+  reload();
+}
