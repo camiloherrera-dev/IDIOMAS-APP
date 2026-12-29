@@ -5,7 +5,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { PGLiteSocketServer } from '@electric-sql/pglite-socket';
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import * as webpush from 'web-push';
-import { OPCIONES } from '../src/core/opciones';
+import { OPCIONES } from '../../src/core/opciones';
 import {
   GoneError,
   localParts,
@@ -15,9 +15,9 @@ import {
   reminderFor,
   saveReminder,
   sendDue,
-} from './_lib/reminders';
-import { pgliteDb } from './_lib/pglite';
-import { pushRows, ROWS_DDL, type Db } from './_lib/rowstore';
+} from './reminders';
+import { pgliteDb } from './pglite';
+import { pushRows, ROWS_DDL, type Db } from './rowstore';
 
 const device = (id: string) => {
   const ecdh = createECDH('prime256v1');
@@ -171,8 +171,8 @@ describe('la función completa', () => {
   const ORIGIN = 'http://localhost:4998';
   let pg: PGlite;
   let socket: PGLiteSocketServer;
-  let api: typeof import('./reminders');
-  let auth: typeof import('./auth');
+  let api: typeof import('../reminders');
+  let auth: typeof import('../auth');
   beforeAll(async () => {
     pg = await PGlite.create();
     socket = new PGLiteSocketServer({ db: pg, port: 54_898, host: '127.0.0.1' });
@@ -188,11 +188,11 @@ describe('la función completa', () => {
       CRON_SECRET: 'secreto-del-cron',
     }))
       vi.stubEnv(k, v);
-    api = await import('./reminders');
-    auth = await import('./auth');
+    api = await import('../reminders');
+    auth = await import('../auth');
   }, 60_000);
   afterAll(async () => {
-    await (await import('./_lib/db')).getPool().end();
+    await (await import('./db')).getPool().end();
     await socket.stop();
     await pg.close();
     vi.unstubAllEnvs();

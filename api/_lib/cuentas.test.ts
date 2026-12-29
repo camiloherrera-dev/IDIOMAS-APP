@@ -12,11 +12,11 @@ const dir = mkdtempSync(join(tmpdir(), 'cuentas-'));
 const OUTBOX = join(dir, 'correos.jsonl');
 let pg: PGlite;
 let socket: PGLiteSocketServer;
-let auth: typeof import('./auth');
-let rows: typeof import('./rows');
-let content: typeof import('./content');
-let entitlement: typeof import('./entitlement');
-let legal: typeof import('./legal');
+let auth: typeof import('../auth');
+let rows: typeof import('../rows');
+let content: typeof import('../content');
+let entitlement: typeof import('../entitlement');
+let legal: typeof import('../legal');
 
 beforeAll(async () => {
   pg = await PGlite.create();
@@ -27,15 +27,15 @@ beforeAll(async () => {
   vi.stubEnv('BETTER_AUTH_SECRET', 'solo-para-pruebas-0123456789abcdefghij');
   vi.stubEnv('BETTER_AUTH_URL', ORIGIN);
   vi.stubEnv('MAIL_OUTBOX', OUTBOX);
-  auth = await import('./auth');
-  rows = await import('./rows');
-  content = await import('./content');
-  entitlement = await import('./entitlement');
-  legal = await import('./legal');
+  auth = await import('../auth');
+  rows = await import('../rows');
+  content = await import('../content');
+  entitlement = await import('../entitlement');
+  legal = await import('../legal');
 }, 60_000);
 
 afterAll(async () => {
-  await (await import('./_lib/db')).getPool().end();
+  await (await import('./db')).getPool().end();
   await socket.stop();
   await pg.close();
   rmSync(dir, { recursive: true, force: true });
@@ -148,7 +148,7 @@ describe('cuentas', () => {
     expect((await get('lang=de&part=B1')).status).toBe(403);
     expect((await get('lang=de&part=extra')).status).toBe(403);
 
-    const { hashCode } = await import('./_lib/entitlements');
+    const { hashCode } = await import('./entitlements');
     await pg.query(`INSERT INTO unlock_codes (hash) VALUES ($1)`, [hashCode('ABCD-EFGH-JKLM-NPQR')]);
     expect((await entitlement.POST(post('/api/entitlement', { code: 'ABCD-EFGH-JKLM-NPQX' }, cookie))).status).toBe(404);
     const ok = await entitlement.POST(post('/api/entitlement', { code: 'abcd-efgh-jklm-npqr' }, cookie));

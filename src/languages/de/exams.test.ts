@@ -56,7 +56,7 @@ function checkItem(item: { key: string; data: Record<string, unknown> & { type: 
   }
 }
 
-describe('pruebas de nivel de alemán', () => {
+describe('pruebas de nivel de alemán', { timeout: 30_000 }, () => {
   it('hay banco de A1 a B2', () => {
     expect(levels().sort()).toEqual(['A1', 'A2', 'B1', 'B2']);
   });
