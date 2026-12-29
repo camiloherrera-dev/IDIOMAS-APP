@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { BookBookmark, CaretRight, MagnifyingGlass, Plus, Shuffle, Trash } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Suspense, useEffect, useMemo, useState } from 'react';
@@ -39,6 +40,7 @@ const STATUS_DOT: Record<WordStatus, string> = { new: 'bg-line', learning: 'bg-w
  * aprendiendo, sabida), ficha, búsqueda, palabras propias y botones para practicar.
  */
 export function DictionaryPage() {
+  const tr = useT();
   const { lang, profile, content } = useActiveLanguage();
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
@@ -178,7 +180,7 @@ export function DictionaryPage() {
 
   return (
     <div>
-      <PageHeader title="Biblioteca" right={<LanguageSwitcher lang={lang} profile={profile} />} />
+      <PageHeader title={tr('Biblioteca')} right={<LanguageSwitcher lang={lang} profile={profile} />} />
       <LibraryTabs />
       {/* en escritorio: lista a la izquierda y la ficha de la palabra elegida a la derecha */}
       <div className="px-5 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,25rem)] lg:items-start lg:gap-6">

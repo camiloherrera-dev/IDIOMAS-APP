@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { SpeakerHigh, SpeakerSimpleSlash } from '@phosphor-icons/react';
 import { useState } from 'react';
 import { hasClip, speak, ttsSupported } from '@/core/audio';
@@ -20,7 +21,9 @@ interface Props {
 const SIZES = { sm: "size-9 relative after:absolute after:-inset-1 after:content-['']", md: 'size-11', lg: 'size-16' } as const;
 const ICON = { sm: 18, md: 22, lg: 30 } as const;
 
-export function SpeakButton({ text, locale, size = 'md', className, label = 'Escuchar', slow, reading }: Props) {
+export function SpeakButton({ text, locale, size = 'md', className, label: given, slow, reading }: Props) {
+  const tr = useT();
+  const label = given ?? tr('Escuchar');
   const profile = useProfile();
   const [playing, setPlaying] = useState(false);
   // con audio pregrabado suena aunque el navegador no tenga voz

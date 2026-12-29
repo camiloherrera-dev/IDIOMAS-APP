@@ -109,10 +109,37 @@ export async function finishSweep(langId: string, level: string, database: Lingo
   await database.meta.put({ key: key(langId, level), value: { ...cur, pending: false, done: true } });
 }
 
-/** nivel con repaso rápido pendiente (para avisarlo en la ruta) */
-export async function sweepPendingLevels(langId: string, database: LingoDB = db): Promise<string[]> {
+/**
+ * Niveles con repaso rápido pendiente (para avisarlo en la ruta). El registro del repaso solo vive en el dispositivo
+ * donde se saltó el nivel; en los demás se deduce: lecciones dadas por hechas con la prueba (nota 0) cuyas palabras
+ * todavía no están en el mazo.
+ */
+export async function sweepPendingLevels(langId: string, content?: LanguageContent, database: LingoDB = db): Promise<string[]> {
   const rows = await database.meta.where('key').startsWith(`sweep:${langId}:`).toArray();
-  return rows.filter((r) => (r.value as SweepRecord).pending).map((r) => r.key.split(':')[2]);
+  const known = new Set(rows.map((r) => r.key.split(':')[2]));
+  const out = rows.filter((r) => (r.value as SweepRecord).pending).map((r) => r.key.split(':')[2]);
+  if (!content) return out;
+  const skipped = new Set(
+    (await database.lessonProgress.where('langId').equals(langId).toArray())
+      .filter((p) => p.bestScore === 0)
+      .map((p) => p.lessonId),
+  );
+  if (!skipped.size) return out;
+  const map = termMap(content);
+  const inDeck = await termsInDeck(langId, content.legacy, database);
+  for (const u of content.units) {
+    if (known.has(u.level) || out.includes(u.level)) continue;
+    const missing = u.lessons.some(
+      (l) =>
+        skipped.has(l.id) &&
+        l.vocab.some((id) => {
+          const t = map.get(id);
+          return t && !isCognate(t) && !inDeck.has(t.id);
+        }),
+    );
+    if (missing) out.push(u.level);
+  }
+  return out;
 }
 
 export interface GroupResult {

@@ -1,3 +1,4 @@
+import { Tx, useImmersionLang, useT } from '@/i18n/Tx';
 import { motion, MotionConfig } from 'motion/react';
 import { useEffect, useId, useRef, useState, type ComponentProps } from 'react';
 import { ACCESSORY_NAMES, Mascot, MascotAccessory, mascotBody, mascotFeet } from '@/components/hanko/Mascot';
@@ -5,11 +6,11 @@ import { imagesReady, preloadImages } from '@/core/preload';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { useEscapeOnTop } from '@/components/ui/dialogStack';
-import { CLASSES, RANKS, title } from '@/core/gamification/ranks';
+import { CLASSES, RANKS, rankName, title } from '@/core/gamification/ranks';
 import { ShareButton } from '@/features/share/ShareButton';
 import { getLanguage } from '@/languages';
 
-const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR', en: 'en-US' };
+const LOCALE: Record<string, string> = { zh: 'zh-CN', de: 'de', pt: 'pt-BR', en: 'en-US', fr: 'fr-FR' };
 const EASE_OUT = [0.23, 1, 0.32, 1] as const;
 
 /**
@@ -68,6 +69,8 @@ function ClassUpCard({
   from: number;
   onClose: () => void;
 }) {
+  const tr = useT();
+  const immersion = useImmersionLang();
   const [done, setDone] = useState(false);
   const lang = getLanguage(langId);
   const [today] = useState(() => new Date());
@@ -76,6 +79,10 @@ function ClassUpCard({
   const r = Math.min(rank, RANKS.length - 1);
   const t = title(r, cls, langId);
   const next = CLASSES[cls + 1];
+  /* con la inmersión, el título va en el idioma y el español queda de ayuda */ const say = (x: {
+    es: string;
+    target?: string;
+  }) => (immersion && x.target) || x.es;
   const gift = ACCESSORY_NAMES[cls];
 
   useEffect(() => {
@@ -112,7 +119,9 @@ function ClassUpCard({
         animate={{ opacity: 1, transform: 'scale(1)', transitionEnd: { transform: 'none' } }}
         transition={{ duration: 0.3, ease: EASE_OUT }}
       >
-        <p className="text-sm font-semibold tracking-[0.2em] text-accent uppercase">Nueva clase</p>
+        <p className="text-sm font-semibold tracking-[0.2em] text-accent uppercase">
+          <Tx k="Nueva clase" />
+        </p>
 
         <div className="relative mx-auto mt-6 w-fit" data-testid="class-up-mascot">
           {/* destello al quedar puesto el accesorio */}
@@ -170,32 +179,32 @@ function ClassUpCard({
             {...show(0)}
             className="font-hk-serif mt-4 text-[1.6rem] leading-tight font-bold tracking-tight text-ink"
           >
-            Ahora eres {t.es}
+            {tr('Ahora eres {t}', { t: say(t) })}
           </motion.h2>
           {t.target && (
             <motion.p
               {...show(0.05)}
-              lang={LOCALE[langId]}
-              className={cn('mt-1 text-lg text-ink-3', langId === 'zh' && 'font-hk-cjk')}
+              lang={immersion ? 'es' : LOCALE[langId]}
+              className={cn('mt-1 text-lg text-ink-3', !immersion && langId === 'zh' && 'font-hk-cjk')}
             >
-              {t.target}
+              {immersion ? t.es : t.target}
             </motion.p>
           )}
           <motion.p {...show(0.1)} className="mx-auto mt-3 max-w-[30ch] text-sm text-ink-2">
-            {gift ? <>Tu mascota estrena {gift}. </> : null}
+            {gift && !immersion ? <>Tu mascota estrena {gift}. </> : null}
             {next ? (
-              <>
-                Sigue sumando XP en este rango para llegar a <strong className="text-ink">{next.es}</strong>.
-              </>
+              tr('Sigue sumando XP en este rango para llegar a {n}.', { n: rankName(next, langId, Boolean(immersion)) })
             ) : (
-              <>Es la clase más alta de este rango.</>
+              <>
+                <Tx k="Es la clase más alta de este rango." />
+              </>
             )}
           </motion.p>
         </div>
 
         <div className={cn('mt-6 transition-opacity duration-300', done ? 'opacity-100' : 'pointer-events-none opacity-0')}>
           <Button ref={btn} size="lg" className="w-full" onClick={onClose} disabled={!done}>
-            Seguir
+            <Tx k="Seguir" />
           </Button>
           {lang && (
             <ShareButton

@@ -3,6 +3,8 @@
  * La clave es el texto en español; `{n}` se reemplaza por un número.
  * Chino: [caracteres, pinyin].
  */
+import { MORE } from './more';
+
 export interface Translation {
   zh?: [string, string];
   de?: string;
@@ -405,6 +407,8 @@ export const STRINGS: Record<string, Translation> = {
   },
   'Tus sellos': { zh: ['我的印章', 'wǒ de yìnzhāng'], de: 'Deine Siegel', pt: 'Seus selos', en: 'Your seals', fr: 'Tes sceaux' },
 };
+
+for (const [es, zh, pinyin, de, pt, en, fr] of MORE) STRINGS[es] ??= { zh: [zh, pinyin], de, pt, en, fr };
 
 const fill = (s: string, vars?: Record<string, string | number>) =>
   vars ? s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? '')) : s;

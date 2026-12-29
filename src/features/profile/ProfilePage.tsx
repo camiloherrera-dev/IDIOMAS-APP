@@ -15,7 +15,7 @@ import { forecast } from '@/core/srs';
 import { db } from '@/db';
 import { AccountCard } from '@/features/settings/AccountRow';
 import { useDesktop } from '@/hooks/useMediaQuery';
-import { Tx } from '@/i18n/Tx';
+import { Tx, useT } from '@/i18n/Tx';
 import { Showcase } from './Showcase';
 import { useRank } from '@/hooks/useRank';
 import { HankoHero } from './HankoHero';
@@ -41,6 +41,7 @@ const LEVEL_BG = [
 ];
 
 export function ProfilePage() {
+  const tr = useT();
   const desk = useDesktop();
   const navigate = useNavigate();
   const { lang, profile, content } = useActiveLanguage();
@@ -77,13 +78,17 @@ export function ProfilePage() {
   const stats = (
     <dl className="grid grid-cols-2 gap-2.5">
       <Stat
-        label="Racha"
-        value={`${data.streak.current} ${data.streak.current === 1 ? 'día' : 'días'}`}
-        detail={`Mejor: ${data.streak.best}`}
+        label={tr('Racha')}
+        value={tr(data.streak.current === 1 ? '1 día' : '{n} días', { n: data.streak.current })}
+        detail={tr('Mejor: {n}', { n: data.streak.best })}
       />
-      <Stat label="XP total" value={data.totals.xp.toLocaleString('es')} detail="Todos los idiomas" />
-      <Stat label="Palabras en el mazo" value={String(data.cards)} detail="Todos los idiomas" />
-      <Stat label="Precisión" value={accuracy === null ? 'Sin datos' : `${accuracy}%`} detail="Al primer intento" />
+      <Stat label={tr('XP total')} value={data.totals.xp.toLocaleString('es')} detail={tr('Todos los idiomas')} />
+      <Stat label={tr('Palabras en el mazo')} value={String(data.cards)} detail={tr('Todos los idiomas')} />
+      <Stat
+        label={tr('Precisión')}
+        value={accuracy === null ? tr('Sin datos') : `${accuracy}%`}
+        detail={tr('Al primer intento')}
+      />
     </dl>
   );
   const showcase = (
@@ -177,6 +182,7 @@ function LinkRow({ to, icon: RowIcon, label }: { to: string; icon: Icon; label: 
 }
 
 function Heatmap({ byDate, goal }: { byDate: Map<string, number>; goal: number }) {
+  const tr = useT();
   const today = new Date();
   // empezar en el lunes de hace WEEKS-1 semanas
   const start = addDays(today, -((today.getDay() + 6) % 7) - (WEEKS - 1) * 7);
@@ -199,7 +205,9 @@ function Heatmap({ byDate, goal }: { byDate: Map<string, number>; goal: number }
           <Tx k="Actividad" />
         </h2>
         <p className="text-sm text-ink-3 tabular-nums" aria-live="polite">
-          {hover ? `${fmt(hover.date)}: ${hover.xp} XP` : `${activeDays} ${activeDays === 1 ? 'día' : 'días'} con estudio`}
+          {hover
+            ? `${fmt(hover.date)}: ${hover.xp} XP`
+            : tr(activeDays === 1 ? '1 día con estudio' : '{n} días con estudio', { n: activeDays })}
         </p>
       </div>
       <div className="mt-4 flex gap-[3px]" onMouseLeave={() => setHover(null)}>
@@ -234,30 +242,31 @@ function Heatmap({ byDate, goal }: { byDate: Map<string, number>; goal: number }
         ))}
       </div>
       <div className="mt-3 flex items-center justify-end gap-1.5 text-xs text-ink-3" aria-hidden>
-        Menos
+        <Tx k="Menos" />
         {LEVEL_BG.map((bg, i) => (
           <span key={i} className="size-3 rounded-[3px]" style={{ background: bg }} />
         ))}
-        Más
+        <Tx k="Más" />
       </div>
     </section>
   );
 }
 
 function Forecast({ buckets }: { buckets: { day: number; count: number }[] }) {
+  const tr = useT();
   const max = Math.max(1, ...buckets.map((b) => b.count));
   const total = buckets.reduce((s, b) => s + b.count, 0);
   const [hover, setHover] = useState<number | null>(null);
-  const label = (day: number) => (day === 0 ? 'Hoy' : day === 1 ? 'Mañana' : `En ${day} días`);
+  const label = (day: number) => (day === 0 ? tr('Hoy') : day === 1 ? tr('Mañana') : tr('En {n} días', { n: day }));
 
   return (
     <section className="card p-5" aria-labelledby="prevision-h">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="prevision-h" className="font-bold tracking-tight">
-          Repasos próximos
+          <Tx k="Repasos próximos" />
         </h2>
         <p className="text-sm text-ink-3 tabular-nums" aria-live="polite">
-          {hover !== null ? `${label(hover)}: ${buckets[hover].count}` : `${total} en 14 días`}
+          {hover !== null ? `${label(hover)}: ${buckets[hover].count}` : tr('{n} en 14 días', { n: total })}
         </p>
       </div>
       {total === 0 ? (
@@ -283,7 +292,7 @@ function Forecast({ buckets }: { buckets: { day: number; count: number }[] }) {
             ))}
           </div>
           <div className="mt-1.5 flex justify-between text-xs text-ink-3" aria-hidden>
-            <span>Hoy</span>
+            <span>{tr('Hoy')}</span>
             <span>+7</span>
             <span>+13</span>
           </div>

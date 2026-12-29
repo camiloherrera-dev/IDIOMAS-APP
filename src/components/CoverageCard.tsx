@@ -1,14 +1,17 @@
+import { useT } from '@/i18n/Tx';
 import { CaretRight } from '@phosphor-icons/react';
 import { Link } from 'react-router';
 import type { LevelCoverage } from '@/hooks/useCoverage';
 
 /** barras de cobertura del vocabulario oficial por nivel: sabidas (color pleno) y en el mazo (color suave) */
-export function CoverageCard({ rows, title = 'Vocabulario por nivel' }: { rows: LevelCoverage[]; title?: string }) {
+export function CoverageCard({ rows, title }: { rows: LevelCoverage[]; title?: string }) {
+  const tr = useT();
+  const heading = title ?? tr('Vocabulario por nivel');
   if (!rows.length) return null;
   return (
     <section className="card p-5" aria-labelledby="cov-h">
       <h2 id="cov-h" className="font-bold tracking-tight">
-        {title}
+        {heading}
       </h2>
       <p className="text-sm text-ink-3">
         Sabidas son las que tu memoria ya sostiene tres semanas o más. Toca un nivel para ver sus palabras.

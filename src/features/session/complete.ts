@@ -118,8 +118,7 @@ export async function afterReviewSession(clearedLang?: string, langId = clearedL
 }
 
 /**
- * Prueba de nivel aprobada: marca completas todas las lecciones del nivel y mete sus
- * palabras al mazo como ya sabidas (se comprueban poco a poco en las semanas siguientes).
+ * Prueba de nivel aprobada: marca completas todas las lecciones del nivel. Sus palabras no entran solas al mazo: * con `addWords = false` se deciden una por una en el repaso rápido (`/barrido/:nivel`), en todos los idiomas.
  */
 export async function completeLevelTest(
   langId: string,

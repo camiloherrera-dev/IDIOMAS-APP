@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { SpeakButton } from '@/components/SpeakButton';
 import { TermText } from '@/components/TermText';
 import { multipleChoiceSchema, type MultipleChoiceData } from '../schema';
@@ -17,12 +18,13 @@ function choiceState(
 }
 
 function MultipleChoice({ data, ctx, answer, setAnswer, status }: ExerciseProps<MultipleChoiceData>) {
+  const tr = useT();
   const { lang } = ctx;
   const promptIsTarget = Boolean(data.speakPrompt);
   const cloze = Boolean(data.targetPrompt);
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>{data.question ?? (promptIsTarget ? '¿Qué significa?' : '¿Cómo se dice?')}</ExerciseHeading>
+      <ExerciseHeading>{data.question ?? (promptIsTarget ? tr('¿Qué significa?') : tr('¿Cómo se dice?'))}</ExerciseHeading>
 
       <div className="flex items-center gap-4 py-2">
         {promptIsTarget && <SpeakButton text={data.prompt} locale={lang.locale} />}

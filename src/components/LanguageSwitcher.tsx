@@ -1,3 +1,4 @@
+import { Tx, useImmersionLang } from '@/i18n/Tx';
 import { CaretDown, Check, Plus } from '@phosphor-icons/react';
 import { useState } from 'react';
 import type { LanguagePack } from '@/core/types';
@@ -19,6 +20,7 @@ export function LanguageSwitcher({
   /** chip: píldora de los encabezados; row: fila a todo el ancho del menú lateral */
   variant?: 'chip' | 'row';
 }) {
+  const immersion = useImmersionLang();
   const [open, setOpen] = useState(false);
 
   const choose = async (id: string) => {
@@ -44,7 +46,9 @@ export function LanguageSwitcher({
         )}
       >
         <LangBadge lang={lang} size="sm" className={variant === 'chip' ? 'rounded-full' : 'size-7 rounded-[0.45rem]'} />
-        <span className={cn('text-sm font-semibold', variant === 'row' && 'min-w-0 flex-1 truncate')}>{lang.name}</span>
+        <span className={cn('text-sm font-semibold', variant === 'row' && 'min-w-0 flex-1 truncate')}>
+          {immersion ? lang.nativeName : lang.name}
+        </span>
         <CaretDown size={14} weight="bold" className="text-ink-3" />
       </button>
 
@@ -77,7 +81,9 @@ export function LanguageSwitcher({
         </ul>
         {others.length > 0 && (
           <>
-            <h3 className="px-3 pt-3 pb-2 text-sm font-semibold text-ink-3">Añadir idioma</h3>
+            <h3 className="px-3 pt-3 pb-2 text-sm font-semibold text-ink-3">
+              <Tx k="Añadir idioma" />
+            </h3>
             <ul className="grid gap-1.5 pb-2">
               {others.map((l) => (
                 <li key={l.id}>

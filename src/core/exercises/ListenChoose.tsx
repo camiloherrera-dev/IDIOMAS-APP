@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { SpeakButton } from '@/components/SpeakButton';
 import { listenChooseSchema, type ListenChooseData } from '../schema';
 import type { ExercisePlugin, ExerciseProps } from '../types';
@@ -6,13 +7,14 @@ import { choiceState } from './MultipleChoice';
 import { ChoiceButton, ExerciseHeading } from './shared';
 
 function ListenChoose({ data, ctx, answer, setAnswer, status }: ExerciseProps<ListenChooseData>) {
+  const tr = useT();
   const { lang } = ctx;
 
   const rate = ctx.prefs.voiceRate;
 
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>{data.question ?? 'Escucha y elige'}</ExerciseHeading>
+      <ExerciseHeading>{data.question ?? tr('Escucha y elige')}</ExerciseHeading>
 
       <ListenControls
         text={data.audioText}
@@ -44,7 +46,7 @@ function ListenChoose({ data, ctx, answer, setAnswer, status }: ExerciseProps<Li
       </div>
 
       {data.compare && status === 'checked' && (
-        <section aria-label="Compáralas" className="card divide-y divide-line px-4">
+        <section aria-label={tr('Compáralas')} className="card divide-y divide-line px-4">
           <h3 className="py-3 text-sm font-semibold text-ink-2">Óyelas seguidas</h3>
           {data.compare.map((w) => (
             <div key={w.text} className="flex items-center gap-3 py-2.5">

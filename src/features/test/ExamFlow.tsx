@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Exam, HourglassMedium } from '@phosphor-icons/react';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router';
@@ -49,6 +50,7 @@ function hoursLeft(ms: number) {
 
 /** prueba de nivel o simulacro con banco de ítems: portada, examen con tiempo por parte y resultado por partes */
 export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }: Props) {
+  const tr = useT();
   const navigate = useNavigate();
   const [attempts, setAttempts] = useState<ExamAttempts | undefined | null>(null);
   const [plan, setPlan] = useState<ExamPlan | null>(null);
@@ -114,10 +116,10 @@ export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }
           action={
             <div className="grid gap-2.5">
               <Button size="lg" onClick={() => navigate(`/prueba/${level}?simulacro=1`)}>
-                Hacer un simulacro
+                <Tx k="Hacer un simulacro" />
               </Button>
               <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
-                Volver
+                <Tx k="Volver" />
               </Button>
             </div>
           }
@@ -193,10 +195,10 @@ export function ExamFlow({ lang, content, level, mode, heading, reward, onDone }
             })()
           }
         >
-          {mode === 'test' ? 'Empezar la prueba' : 'Empezar el simulacro'}
+          {mode === 'test' ? tr('Empezar la prueba') : tr('Empezar el simulacro')}
         </Button>
         <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>
-          Volver
+          <Tx k="Volver" />
         </Button>
       </div>
     </div>

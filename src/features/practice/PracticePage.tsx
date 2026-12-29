@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Barbell } from '@phosphor-icons/react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
@@ -14,6 +15,7 @@ import { SessionPlayer, type SessionSummary } from '../session/SessionPlayer';
 import { SessionSummaryView } from '../session/SessionSummaryView';
 
 export function PracticePage() {
+  const tr = useT();
   const { lang, content } = useActiveLanguage();
   const navigate = useNavigate();
   const [items, setItems] = useState<SessionItem[] | null>(null);
@@ -65,7 +67,11 @@ export function PracticePage() {
           icon={<Barbell size={28} weight="fill" />}
           title="Aún no hay qué practicar"
           body="Completa una lección para tener al menos 4 palabras y generar práctica con ellas."
-          action={<Button onClick={() => navigate('/ruta')}>Ir a la ruta</Button>}
+          action={
+            <Button onClick={() => navigate('/ruta')}>
+              <Tx k="Ir a la ruta" />
+            </Button>
+          }
         />
       </div>
     );
@@ -74,17 +80,17 @@ export function PracticePage() {
   if (summary) {
     return (
       <SessionSummaryView
-        title="Práctica terminada"
+        title={tr('Práctica terminada')}
         summary={summary}
         primary={{
-          label: 'Otra ronda',
+          label: tr('Otra ronda'),
           onClick: () => {
             setSummary(null);
             setItems(null);
             setRound((r) => r + 1);
           },
         }}
-        secondary={{ label: 'Ir a Hoy', onClick: () => navigate('/') }}
+        secondary={{ label: tr('Ir a Hoy'), onClick: () => navigate('/') }}
       />
     );
   }

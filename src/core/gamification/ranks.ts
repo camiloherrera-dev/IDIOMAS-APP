@@ -267,6 +267,10 @@ export function rankName(rank: Named, langId: string, immersion = false): string
   return (immersion && rank[langId as keyof Named]) || rank.es;
 }
 
+/** «Sello de Bambú», o en el idioma que se estudia si la inmersión está encendida */
+export const sealName = (rank: number, langId: string, immersion = false): string =>
+  (immersion && materialTarget(rank, langId)) || `Sello de ${RANKS[Math.min(rank, RANKS.length - 1)].es}`;
+
 /** «Sello de Bambú» (+ «· 竹印» en chino) */
 export function materialLabel(rank: number, langId: string) {
   const r = RANKS[Math.min(rank, RANKS.length - 1)];

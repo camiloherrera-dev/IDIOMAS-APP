@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { useCallback, useEffect, useRef } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
 import { speak } from '../audio';
@@ -11,6 +12,7 @@ const answerOf = (data: SoundPairData) => data.answer ?? 0;
 
 /** «¿Cuál oyes?»: palabras que solo cambian en un sonido; al comprobar suenan todas, una tras otra */
 function SoundPair({ data, ctx, answer, setAnswer, status }: ExerciseProps<SoundPairData>) {
+  const tr = useT();
   const { lang } = ctx;
   const rate = ctx.prefs.voiceRate;
   const correct = answerOf(data);
@@ -37,7 +39,7 @@ function SoundPair({ data, ctx, answer, setAnswer, status }: ExerciseProps<Sound
 
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>{data.question ?? '¿Cuál oyes?'}</ExerciseHeading>
+      <ExerciseHeading>{data.question ?? tr('¿Cuál oyes?')}</ExerciseHeading>
 
       <div onClickCapture={stop}>
         {/* sin subtítulo antes de responder: diría la respuesta */}

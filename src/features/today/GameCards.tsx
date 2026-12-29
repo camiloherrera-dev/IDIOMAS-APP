@@ -6,7 +6,7 @@ import { cn } from '@/components/ui/cn';
 import { claimMission, claimWeekly } from '@/core/gamification/actions';
 import { MISSION_FULL_BONUS, MISSION_XP, WEEKLY_XP, examScale, type Readiness } from '@/core/gamification/missions';
 import type { useGame } from '@/hooks/useGame';
-import { Tx } from '@/i18n/Tx';
+import { Tx, useT } from '@/i18n/Tx';
 import { announceAchievements } from '../session/complete';
 
 type Game = NonNullable<ReturnType<typeof useGame>>;
@@ -138,6 +138,7 @@ export function ExamCard({
   date: string;
   ready: Readiness;
 }) {
+  const tr = useT();
   const days = Math.ceil((new Date(`${date}T23:59:59`).getTime() - Date.now()) / DAY);
   const when = new Date(`${date}T12:00:00`).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' });
   const scale = examScale(langId, level);
@@ -153,7 +154,11 @@ export function ExamCard({
             <Tx k="Examen" /> {name} · {when}
           </p>
           <h2 id="examen-h" className="text-2xl font-bold tracking-tight tabular-nums">
-            {days > 0 ? `Faltan ${days} días` : days === 0 ? 'Es hoy' : 'Ya pasó la fecha'}
+            {days > 0
+              ? tr(days === 1 ? 'Falta 1 día' : 'Faltan {n} días', { n: days })
+              : days === 0
+                ? tr('Es hoy')
+                : 'Ya pasó la fecha'}
           </h2>
         </div>
         <Exam size={28} weight="fill" className="text-accent" />
@@ -167,19 +172,25 @@ export function ExamCard({
       <Bar value={ready.value} className="mt-1.5 h-2.5" />
       <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
         <div className="rounded-[0.8rem] bg-sunken px-2 py-2">
-          <dt className="text-xs text-ink-3">Lecciones</dt>
+          <dt className="text-xs text-ink-3">
+            <Tx k="Lecciones" />
+          </dt>
           <dd className="text-sm font-bold tabular-nums">
             {ready.lessons.done}/{ready.lessons.total}
           </dd>
         </div>
         <div className="rounded-[0.8rem] bg-sunken px-2 py-2">
-          <dt className="text-xs text-ink-3">Palabras sabidas</dt>
+          <dt className="text-xs text-ink-3">
+            <Tx k="Palabras sabidas" />
+          </dt>
           <dd className="text-sm font-bold tabular-nums">
             {ready.words.known}/{ready.words.total}
           </dd>
         </div>
         <div className="rounded-[0.8rem] bg-sunken px-2 py-2">
-          <dt className="text-xs text-ink-3">Simulacro</dt>
+          <dt className="text-xs text-ink-3">
+            <Tx k="Simulacro" />
+          </dt>
           <dd className="text-sm font-bold tabular-nums">
             {sim ? (scale ? `${Math.round(sim.best * scale.max)}/${scale.max}` : `${Math.round(sim.best * 100)} %`) : '—'}
           </dd>

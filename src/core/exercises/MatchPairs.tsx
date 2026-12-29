@@ -1,3 +1,4 @@
+import { Tx } from '@/i18n/Tx';
 import { motion, useReducedMotion } from 'motion/react';
 import { useMemo, useRef, useState } from 'react';
 import { cn } from '@/components/ui/cn';
@@ -65,7 +66,9 @@ function MatchPairs({ data, ctx, status, submit }: ExerciseProps<MatchPairsData>
 
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>Une las parejas</ExerciseHeading>
+      <ExerciseHeading>
+        <Tx k="Une las parejas" />
+      </ExerciseHeading>
       <div className="grid grid-cols-2 gap-2.5">
         <div className="grid gap-2.5" role="group" aria-label={lang.name}>
           {left.map(({ i, text }) => (

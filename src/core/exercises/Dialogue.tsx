@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { Play } from '@phosphor-icons/react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { cn } from '@/components/ui/cn';
@@ -14,6 +15,7 @@ const WHO = { F: 'Ella', M: 'Él', N: '' } as const;
 
 /** diálogo solo de escucha: dos voces y una pregunta al final; el texto aparece al comprobar */
 function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<DialogueData>) {
+  const tr = useT();
   const { lang } = ctx;
   const [playing, setPlaying] = useState(false);
   const [plays, setPlays] = useState(0);
@@ -54,7 +56,9 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
   const exhausted = Boolean(limit && plays >= limit);
   return (
     <div className="flex flex-col gap-5">
-      <ExerciseHeading>Escucha el diálogo</ExerciseHeading>
+      <ExerciseHeading>
+        <Tx k="Escucha el diálogo" />
+      </ExerciseHeading>
 
       <div className="flex items-center gap-4">
         <button
@@ -81,8 +85,8 @@ function Dialogue({ data, ctx, answer, setAnswer, status }: ExerciseProps<Dialog
                 : plays > 1
                   ? 'En el examen real suena una sola vez. A la tercera escucha aparece el texto.'
                   : silentQuestion
-                    ? 'Escucha y responde la pregunta.'
-                    : 'La pregunta se oye al final.'}
+                    ? tr('Escucha y responde la pregunta.')
+                    : tr('La pregunta se oye al final.')}
         </p>
       </div>
 

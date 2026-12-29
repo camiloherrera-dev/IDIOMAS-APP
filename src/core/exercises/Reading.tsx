@@ -1,3 +1,4 @@
+import { Tx } from '@/i18n/Tx';
 import { Timer } from '@phosphor-icons/react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { SpeakButton } from '@/components/SpeakButton';
@@ -74,7 +75,8 @@ function Reading({ data, ctx, answer, setAnswer, status, submit }: ExerciseProps
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="text-sm font-semibold text-accent">
-            Lectura{data.part && data.part[1] > 1 ? ` · pregunta ${data.part[0]} de ${data.part[1]}` : ''}
+            <Tx k="Lectura" />
+            {data.part && data.part[1] > 1 ? ` · pregunta ${data.part[0]} de ${data.part[1]}` : ''}
           </p>
           <ExerciseHeading>{data.title}</ExerciseHeading>
         </div>
@@ -142,7 +144,9 @@ function Reading({ data, ctx, answer, setAnswer, status, submit }: ExerciseProps
             </span>
           ) : (
             <span className="flex flex-wrap items-center justify-between gap-2 text-ink-3">
-              <span>Toca una palabra para ver qué significa.</span>
+              <span>
+                <Tx k="Toca una palabra para ver qué significa." />
+              </span>
               {Boolean(data.py) && !ctx.prefs.showPinyin && (
                 <button type="button" className="font-semibold text-accent" onClick={() => setPeek((v) => !v)}>
                   {peek ? 'Ocultar pinyin' : 'Ver pinyin'}
@@ -154,7 +158,11 @@ function Reading({ data, ctx, answer, setAnswer, status, submit }: ExerciseProps
         {checked && <p className="mt-3 border-t border-line pt-3 text-sm text-ink-2">{data.tr}</p>}
       </div>
 
-      {timedOut && <p className="-mb-2 text-sm font-semibold text-bad">Se acabó el tiempo.</p>}
+      {timedOut && (
+        <p className="-mb-2 text-sm font-semibold text-bad">
+          <Tx k="Se acabó el tiempo." />
+        </p>
+      )}
       <p
         lang={hasHan(data.question) ? lang.locale : 'es'}
         className={cn('font-semibold', hasHan(data.question) ? 'font-han text-xl' : 'text-lg')}

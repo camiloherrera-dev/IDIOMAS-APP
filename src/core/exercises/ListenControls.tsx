@@ -1,3 +1,4 @@
+import { Tx, useT } from '@/i18n/Tx';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SpeakerHigh, SpeakerSimpleSlash, Timer } from '@phosphor-icons/react';
 import { cn } from '@/components/ui/cn';
@@ -27,6 +28,7 @@ interface Props {
  * vuelve a oír va un poco más lento, y a la tercera escucha aparece el texto como subtítulo.
  */
 export function ListenControls({ text, locale, rate, subtitleClassName, reveal, noSubtitle }: Props) {
+  const tr = useT();
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
   const count = useRef(0);
@@ -59,7 +61,7 @@ export function ListenControls({ text, locale, rate, subtitleClassName, reveal, 
           type="button"
           onClick={() => play()}
           disabled={!supported}
-          aria-label="Escuchar de nuevo"
+          aria-label={tr('Escuchar de nuevo')}
           className={cn(
             'pressable inline-flex size-16 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent disabled:bg-sunken disabled:text-ink-3',
             playing && 'ring-2 ring-accent/40',
@@ -71,7 +73,7 @@ export function ListenControls({ text, locale, rate, subtitleClassName, reveal, 
           type="button"
           onClick={() => play(true)}
           disabled={!supported}
-          aria-label="Escuchar despacio"
+          aria-label={tr('Escuchar despacio')}
           className="pressable inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-sunken text-ink-2 disabled:text-ink-3"
         >
           <Timer size={22} weight="fill" />
@@ -87,7 +89,11 @@ export function ListenControls({ text, locale, rate, subtitleClassName, reveal, 
         </p>
       ) : (
         !noSubtitle &&
-        plays >= 2 && <p className="text-center text-sm text-ink-3">Si lo escuchas una vez más, aparece el texto.</p>
+        plays >= 2 && (
+          <p className="text-center text-sm text-ink-3">
+            <Tx k="Si lo escuchas una vez más, aparece el texto." />
+          </p>
+        )
       )}
     </div>
   );

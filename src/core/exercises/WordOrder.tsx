@@ -1,3 +1,4 @@
+import { useT } from '@/i18n/Tx';
 import { LayoutGroup, motion, useReducedMotion } from 'motion/react';
 import { useMemo } from 'react';
 import { ListenControls } from './ListenControls';
@@ -19,6 +20,7 @@ function joinWords(words: string[], lang: LanguagePack) {
 }
 
 function WordOrder({ data, ctx, answer, setAnswer, status }: ExerciseProps<WordOrderData>) {
+  const tr = useT();
   const { lang } = ctx;
   const reduce = useReducedMotion();
   const tokens = useMemo(() => tokensOf(data), [data]);
@@ -47,7 +49,7 @@ function WordOrder({ data, ctx, answer, setAnswer, status }: ExerciseProps<WordO
 
   return (
     <div className="flex flex-col gap-6">
-      <ExerciseHeading>{data.audioText ? 'Escucha y ordena' : 'Ordena la frase'}</ExerciseHeading>
+      <ExerciseHeading>{data.audioText ? tr('Escucha y ordena') : tr('Ordena la frase')}</ExerciseHeading>
       {data.audioText ? (
         <div>
           <ListenControls
