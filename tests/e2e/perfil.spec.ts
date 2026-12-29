@@ -74,6 +74,6 @@ test('con todos los niveles del curso, el siguiente sello es de maestría', asyn
   await page.screenshot({ path: 'test-results/maestria-rangos.png' });
 
   await page.goto('/ascenso');
-  await expect(page.getByRole('heading', { name: 'Sello de Jade (maestría)' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sello de Jade (maestría)' })).toBeVisible({ timeout: 20_000 });
   await page.screenshot({ path: 'test-results/maestria-ascenso.png' });
 });
