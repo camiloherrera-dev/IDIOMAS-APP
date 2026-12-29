@@ -1,0 +1,165 @@
+# Unidad 0 de A1: pronunciación (sonidos y letras). La lee read_pronunciation() en build.py.
+#   == p1 | título | guía            abre una lección (sin guía es un repaso)
+#   par: ship / sheep | barco / oveja   «¿Cuál oyes?»: 2 o 3 palabras; en cada sesión se sortea cuál suena
+#   mc: pregunta | enunciado | correcta | otra | otra    regla de lectura; con * al final del enunciado, se oye al comprobar
+#   dic: sheep | oveja               se oye y se escribe (solo palabras con una única escritura posible: nada de write/right)
+#   fuerza: hotel | hotel | ho·TEL | HO·tel    se oye y se elige la sílaba fuerte (la primera es la correcta)
+# El audio de todas las palabras lo hace scripts/audio/gen_pares_en.py: una pareja solo entra si se distingue.
+# Voz: inglés estadounidense (la del curso). Las parejas del inglés británico que cambian (bath, hot) no se usan.
+
+== p1 | Vocales largas y cortas | pron-largas-cortas
+par: ship / sheep | barco / oveja
+mc: ¿Cómo es la vocal de «sheep»? | sheep* | Larga: se alarga la «i» | Corta, como la «i» de «sí» | Como una «e» española
+par: sit / seat | siéntate / asiento
+par: bit / beat | un poco / ritmo
+par: live / leave | vivir / irse
+mc: ¿Cómo suena la «i» de «it»? | it* | Corta y floja, entre «i» y «e» | Larga, como «ii» | Como «ai»
+par: fill / feel | llenar / sentir
+par: hit / heat | golpear / calor
+par: still / steal | todavía / robar
+dic: seat | asiento
+par: full / fool | lleno / tonto
+par: pull / pool | jalar / piscina
+par: foot / food | pie / comida
+mc: ¿Se dice igual la vocal de estas dos? | ship / sheep | No: una es corta y la otra larga | Sí, las dos son iguales
+dic: feel | sentir
+mc: ¿Cuál tiene la vocal larga? | Busca la combinación «ee» o «ea» | bit | beat | sit
+dic: pool | piscina
+dic: food | comida
+
+== p2 | a, u, o, e: gato, corte, caliente | pron-a-u-o
+par: cat / cut / cot | gato / cortar / catre
+mc: ¿Cómo suena la «u» de «cut»? | cut* | Como una «a» corta y floja | Como la «u» de «uno» | Como la «o» de «no»
+par: bad / bed | malo / cama
+par: man / men | hombre / hombres
+par: hat / hut / hot | sombrero / cabaña / caliente
+mc: ¿Cómo suena la «a» de «cat»? | cat* | Entre «a» y «e», con la boca bien abierta | Como la «a» de «casa» | Como la «e» de «eso»
+par: cap / cup | gorra / taza
+par: pen / pan | pluma / sartén
+par: but / bat / bet | pero / bate / apuesta
+par: sung / song | cantado / canción
+mc: ¿Cómo suena la «o» de «hot»? | hot* | Como una «a» abierta, sin redondear los labios | Como la «o» de «no» | Como la «u» de «uno»
+par: luck / lock | suerte / cerradura
+mc: ¿Se lee «bed» como «bad»? | bed* | No: la «e» es la de «mesa» | Sí, igual
+dic: cup | taza
+dic: hot | caliente
+dic: bed | cama
+dic: bus | autobús
+
+== p3 | La th | pron-th
+mc: ¿Qué hace la lengua en la «th»? | think* | Sale entre los dientes y deja pasar aire | Toca detrás de los dientes de arriba | Se queda atrás, sin tocar
+par: thin / tin | delgado / lata
+par: three / tree / free | tres / árbol / gratis
+par: thank / tank | dar gracias / tanque
+mc: ¿Vibra la garganta en «this»? | this* | Sí: es la «th» con voz | No: es sorda, como en «think»
+par: mouth / mouse | boca / ratón
+par: they / day | ellos / día
+par: then / den | entonces / guarida
+par: path / pass | sendero / pasar
+mc: ¿En cuál suena la «th» con voz? | Las palabras pequeñas: the, this, that | think | this | thing
+mc: ¿Cómo suena la «th» al final de «mouth»? | mouth* | Aire entre los dientes, sin voz | Como una «t» | Como una «s»
+par: there / dare | allí / atreverse
+dic: think | pensar
+dic: three | tres
+dic: thin | delgado
+dic: mouth | boca
+dic: thank | dar gracias
+
+== p4 | b/v, sh/ch, j/y, h | pron-consonantes
+par: very / berry | muy / baya
+par: curve / curb | curva / bordillo
+par: vote / boat | votar / bote
+mc: ¿Qué hace la boca en la «v»? | very* | Los dientes de arriba tocan el labio de abajo | Los dos labios se juntan | La lengua toca los dientes
+par: ship / chip | barco / papa frita
+par: sheep / cheap | oveja / barato
+par: shoes / choose | zapatos / elegir
+par: wash / watch | lavar / mirar
+mc: ¿Cómo suena «sh»? | ship* | Como cuando pides silencio: «shhh» | Como la «ch» de «chico» | Como la «s» de «sopa»
+par: jet / yet | avión / todavía
+mc: ¿Cómo suena la «j» de «jam»? | jam* | Como una «y» fuerte con aire | Como la «j» de «jamón» | Como la «ll» de «llave» suave
+par: hair / air | pelo / aire
+par: heat / eat | calor / comer
+mc: ¿Suena la «h» en «hello»? | hello* | Sí: es un soplo muy suave, más que la «j» española | No, no suena | Sí: igual que la «j» de «jamón»
+mc: ¿Suena la «h» en «hour»? | hour* | No suena | Sí suena | Suena como una «j» fuerte
+mc: ¿Cuál tiene «ch» como «chico»? | Busca la ch | machine | chair | chef
+dic: chair | silla
+dic: yellow | amarillo
+
+== p5 | r, l y ng | pron-r-l-ng
+par: right / light | derecha / luz
+mc: ¿Cómo se hace la «r» inglesa? | red* | La lengua se curva hacia atrás sin tocar nada | Vibra como la «rr» de «perro» | Un golpecito como la «r» de «pero»
+par: road / load | camino / carga
+par: rock / lock | roca / candado
+par: red / led | rojo / guió
+mc: ¿Dónde toca la lengua en la «l»? | light* | Detrás de los dientes de arriba | Entre los dientes | En ninguna parte
+par: rice / lice | arroz / piojos
+par: fly / fry | volar / freír
+par: grass / glass | pasto / vaso
+par: sing / sin | cantar / pecado
+par: thing / thin | cosa / delgado
+par: wing / win | ala / ganar
+par: king / kin | rey / parientes
+mc: ¿Suena la «g» en «sing»? | sing* | No: la «ng» es un solo sonido nasal | Sí: suena «sin-g» | Suena como una «j»
+mc: ¿Suena la «g» en «singer»? | singer* | No: suena «sin-er» | Sí: suena «sin-ger» | Suena como una «j»
+dic: light | luz
+dic: sing | cantar
+dic: glass | vaso
+
+== p6 | Terminaciones -ed y -s, y consonantes finales | pron-finales
+mc: ¿Cómo suena la terminación -ed? | walked* | Como una «t», sin sílaba nueva | Como una sílaba «ed» | Como una «d»
+mc: ¿Cómo suena la terminación -ed? | played* | Como una «d», sin sílaba nueva | Como una sílaba «ed» | Como una «t»
+mc: ¿Cómo suena la terminación -ed? | wanted* | Como una sílaba nueva: «uán-tid» | Como una «t» | Como una «d»
+mc: ¿Cómo suena la terminación -ed? | needed* | Como una sílaba nueva: «ní-did» | Como una «t» | Como una «d»
+mc: ¿Cómo suena la -s? | cats* | Como una «s» | Como una «z» | Como una sílaba «is»
+mc: ¿Cómo suena la -s? | dogs* | Como una «z» | Como una «s» | Como una sílaba «is»
+mc: ¿Cómo suena la terminación -es? | buses* | Como una sílaba nueva «iz» | Como una «s» | No suena
+par: cap / cab | gorra / taxi
+par: back / bag | atrás / bolsa
+par: bet / bed | apuesta / cama
+par: rope / robe | cuerda / bata
+par: price / prize | precio / premio
+par: bus / buzz | autobús / zumbido
+par: peace / peas | paz / chícharos
+par: ice / eyes | hielo / ojos
+dic: walked | caminó
+dic: played | jugó
+dic: wanted | quería
+
+== p7 | Dónde va la fuerza y letras que no suenan | pron-acento
+fuerza: hotel | hotel | ho·TEL | HO·tel
+fuerza: police | policía | po·LICE | PO·lice
+fuerza: banana | banana | ba·NA·na | BA·na·na | ba·na·NA
+fuerza: important | importante | im·POR·tant | IM·por·tant | im·por·TANT
+fuerza: photographer | fotógrafo | pho·TOG·ra·pher | PHO·to·gra·pher | pho·to·GRA·pher
+fuerza: economy | economía | e·CON·o·my | E·co·no·my | e·co·NO·my
+fuerza: education | educación | ed·u·CA·tion | ED·u·ca·tion
+fuerza: together | juntos | to·GETH·er | TO·geth·er
+par: cap / cape | gorra / capa
+par: hat / hate | sombrero / odiar
+par: not / note | no / nota
+par: kit / kite | equipo / cometa
+mc: ¿Qué hace la «e» final en «cake»? | cake* | No suena, pero alarga la vocal anterior | Suena como una «e» | Cambia la «a» por una «o»
+mc: ¿Suena la «k» en «knife»? | knife* | No suena | Sí suena | Suena como una «n»
+mc: ¿Qué letra no suena en «island»? | island* | La s | La l | La d
+dic: note | nota
+dic: knife | cuchillo
+
+== p8 | Repaso de oído
+par: ship / sheep | barco / oveja
+par: live / leave | vivir / irse
+par: cat / cut / cot | gato / cortar / catre
+par: bad / bed | malo / cama
+par: thin / tin | delgado / lata
+par: three / tree / free | tres / árbol / gratis
+par: very / berry | muy / baya
+par: sheep / cheap | oveja / barato
+par: right / light | derecha / luz
+par: sing / sin | cantar / pecado
+par: cap / cab | gorra / taxi
+par: price / prize | precio / premio
+par: hat / hate | sombrero / odiar
+fuerza: hotel | hotel | ho·TEL | HO·tel
+fuerza: banana | banana | ba·NA·na | BA·na·na | ba·na·NA
+fuerza: important | importante | im·POR·tant | IM·por·tant | im·por·TANT
+mc: ¿Cómo suena la terminación -ed? | walked* | Como una «t», sin sílaba nueva | Como una sílaba «ed» | Como una «d»
+dic: thank | dar gracias

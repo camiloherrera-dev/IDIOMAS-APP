@@ -516,6 +516,54 @@ for lv in LEVELS:
         dump(os.path.join(OUT, 'units', f"{lv.lower()}-u{unit_index[u['id']] + 1:02d}.json"),
              {'id': u['id'], 'title': u['title'], 'description': u['description'], 'level': lv, 'lessons': out})
 
+# ---------------------------------------------------------------- pronunciación (unidad 0 de A1)
+def read_pronunciation():
+    """pronunciacion.txt → lecciones de la unidad 0 (formato explicado al inicio de ese archivo)"""
+    lessons, cur, where = [], None, ''
+    bad = lambda why: errors.append(f'{where}: {why}')
+    if not os.path.exists(src('pronunciacion.txt')): return lessons
+    for ln, line in enumerate(open(src('pronunciacion.txt'), encoding='utf-8'), 1):
+        line, where = line.strip(), f'pronunciacion.txt:{ln}'
+        if not line or line.startswith('#'): continue
+        if line.startswith('== '):
+            p = [x.strip() for x in line[3:].split('|')]
+            guide = p[2] if len(p) > 2 else None
+            if len(p) < 2: bad('se espera «== id | título | guía»'); continue
+            if guide and guide not in guide_title: bad(f'la guía {guide} no existe')
+            cur = {'id': f'en-a1-u00-{p[0]}', 'unit': 'en-a1-u00', 'title': p[1], 'level': 'A1', 'kind': 'grammar' if guide else 'listening',
+                   'optional': True, **({'intro': guide, 'skill': guide} if guide else {}), 'exercises': []}
+            if cur['id'] in all_ids: bad(f"id de lección repetido: {cur['id']}")
+            all_ids.add(cur['id']); lessons.append(cur)
+            continue
+        tag, _, rest = line.partition(':')
+        p = [x.strip() for x in rest.split('|')]
+        if cur is None or not all(p): bad('línea fuera de una lección o con un campo vacío'); continue
+        if tag == 'par' and len(p) == 2:
+            ws, trs = [[x.strip() for x in f.split(' / ')] for f in p]
+            if len(ws) not in (2, 3) or len(ws) != len(trs) or len(set(ws)) != len(ws): bad('par: 2 o 3 palabras distintas, cada una con su significado'); continue
+            ex = {'type': 'sound-pair', 'words': [{'text': w, 'tr': t} for w, t in zip(ws, trs)]}
+        elif tag == 'mc' and len(p) >= 4:
+            if len(set(p[2:])) != len(p) - 2: bad('mc: opciones repetidas')
+            ex = {'type': 'multiple-choice', 'question': p[0], 'prompt': p[1].rstrip('*'), 'options': p[2:], 'answer': 0,
+                  **({'reveal': p[1].rstrip('*')} if p[1].endswith('*') else {})}
+        elif tag == 'dic' and len(p) == 2:
+            ex = {'type': 'gap-write', 'instruction': 'Escribe lo que oyes', 'audioText': p[0], 'answers': [p[0]], 'strict': True, 'solution': f'{p[0]} = {p[1]}'}
+        elif tag == 'fuerza' and len(p) >= 4:
+            for o in p[2:]:
+                if o.replace('·', '').lower() != p[0] and o.replace('·', '').lower() != p[0]: bad(f'fuerza: «{o}» no es «{p[0]}» en sílabas')
+                if sum(any(c.isupper() for c in s) for s in o.split('·')) != 1: bad(f'fuerza: «{o}» necesita una sola sílaba en mayúsculas')
+            ex = {'type': 'listen-choose', 'question': '¿Dónde va la fuerza?', 'audioText': p[0], 'tr': p[1], 'targetOptions': True, 'options': p[2:], 'answer': 0}
+        else: bad(f'línea no reconocida: {line}'); continue
+        cur['exercises'].append(ex)
+    return lessons
+
+
+pron = read_pronunciation()
+if pron:
+    dump(os.path.join(OUT, 'units', 'a1-u00.json'),
+         {'id': 'en-a1-u00', 'title': 'Pronunciación: sonidos y letras', 'boss': False, 'level': 'A1', 'lessons': pron,
+          'description': 'El inglés no se lee como se escribe, y tiene sonidos que el español no usa. Aquí entrenas el oído con parejas de palabras que solo cambian en un sonido, y aprendes las reglas de lectura más útiles. Es opcional y puedes volver cuando quieras.'})
+
 # Unidad 0 de cada nivel (desde A2): repaso de la gramática de los niveles anteriores, una frase por punto y
 # distinta cada vez (cada punto aporta todas sus frases; la app elige una por sesión). No bloquea nada, no tiene
 # jefe y lo fallado queda como punto débil en «Refuerza». Los niveles largos se parten en lecciones de ~12 puntos.

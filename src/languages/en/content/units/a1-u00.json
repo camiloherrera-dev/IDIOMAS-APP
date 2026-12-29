@@ -1,0 +1,1843 @@
+{
+ "id": "en-a1-u00",
+ "title": "Pronunciación: sonidos y letras",
+ "boss": false,
+ "level": "A1",
+ "lessons": [
+  {
+   "id": "en-a1-u00-p1",
+   "unit": "en-a1-u00",
+   "title": "Vocales largas y cortas",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-largas-cortas",
+   "skill": "pron-largas-cortas",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "ship",
+       "tr": "barco"
+      },
+      {
+       "text": "sheep",
+       "tr": "oveja"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo es la vocal de «sheep»?",
+     "prompt": "sheep",
+     "options": [
+      "Larga: se alarga la «i»",
+      "Corta, como la «i» de «sí»",
+      "Como una «e» española"
+     ],
+     "answer": 0,
+     "reveal": "sheep"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sit",
+       "tr": "siéntate"
+      },
+      {
+       "text": "seat",
+       "tr": "asiento"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "bit",
+       "tr": "un poco"
+      },
+      {
+       "text": "beat",
+       "tr": "ritmo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "live",
+       "tr": "vivir"
+      },
+      {
+       "text": "leave",
+       "tr": "irse"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «i» de «it»?",
+     "prompt": "it",
+     "options": [
+      "Corta y floja, entre «i» y «e»",
+      "Larga, como «ii»",
+      "Como «ai»"
+     ],
+     "answer": 0,
+     "reveal": "it"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "fill",
+       "tr": "llenar"
+      },
+      {
+       "text": "feel",
+       "tr": "sentir"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "hit",
+       "tr": "golpear"
+      },
+      {
+       "text": "heat",
+       "tr": "calor"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "still",
+       "tr": "todavía"
+      },
+      {
+       "text": "steal",
+       "tr": "robar"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "seat",
+     "answers": [
+      "seat"
+     ],
+     "strict": true,
+     "solution": "seat = asiento"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "full",
+       "tr": "lleno"
+      },
+      {
+       "text": "fool",
+       "tr": "tonto"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pull",
+       "tr": "jalar"
+      },
+      {
+       "text": "pool",
+       "tr": "piscina"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "foot",
+       "tr": "pie"
+      },
+      {
+       "text": "food",
+       "tr": "comida"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Se dice igual la vocal de estas dos?",
+     "prompt": "ship / sheep",
+     "options": [
+      "No: una es corta y la otra larga",
+      "Sí, las dos son iguales"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "feel",
+     "answers": [
+      "feel"
+     ],
+     "strict": true,
+     "solution": "feel = sentir"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cuál tiene la vocal larga?",
+     "prompt": "Busca la combinación «ee» o «ea»",
+     "options": [
+      "bit",
+      "beat",
+      "sit"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "pool",
+     "answers": [
+      "pool"
+     ],
+     "strict": true,
+     "solution": "pool = piscina"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "food",
+     "answers": [
+      "food"
+     ],
+     "strict": true,
+     "solution": "food = comida"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p2",
+   "unit": "en-a1-u00",
+   "title": "a, u, o, e: gato, corte, caliente",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-a-u-o",
+   "skill": "pron-a-u-o",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "cat",
+       "tr": "gato"
+      },
+      {
+       "text": "cut",
+       "tr": "cortar"
+      },
+      {
+       "text": "cot",
+       "tr": "catre"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «u» de «cut»?",
+     "prompt": "cut",
+     "options": [
+      "Como una «a» corta y floja",
+      "Como la «u» de «uno»",
+      "Como la «o» de «no»"
+     ],
+     "answer": 0,
+     "reveal": "cut"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "bad",
+       "tr": "malo"
+      },
+      {
+       "text": "bed",
+       "tr": "cama"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "man",
+       "tr": "hombre"
+      },
+      {
+       "text": "men",
+       "tr": "hombres"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "hat",
+       "tr": "sombrero"
+      },
+      {
+       "text": "hut",
+       "tr": "cabaña"
+      },
+      {
+       "text": "hot",
+       "tr": "caliente"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «a» de «cat»?",
+     "prompt": "cat",
+     "options": [
+      "Entre «a» y «e», con la boca bien abierta",
+      "Como la «a» de «casa»",
+      "Como la «e» de «eso»"
+     ],
+     "answer": 0,
+     "reveal": "cat"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "cap",
+       "tr": "gorra"
+      },
+      {
+       "text": "cup",
+       "tr": "taza"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "pen",
+       "tr": "pluma"
+      },
+      {
+       "text": "pan",
+       "tr": "sartén"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "but",
+       "tr": "pero"
+      },
+      {
+       "text": "bat",
+       "tr": "bate"
+      },
+      {
+       "text": "bet",
+       "tr": "apuesta"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sung",
+       "tr": "cantado"
+      },
+      {
+       "text": "song",
+       "tr": "canción"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «o» de «hot»?",
+     "prompt": "hot",
+     "options": [
+      "Como una «a» abierta, sin redondear los labios",
+      "Como la «o» de «no»",
+      "Como la «u» de «uno»"
+     ],
+     "answer": 0,
+     "reveal": "hot"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "luck",
+       "tr": "suerte"
+      },
+      {
+       "text": "lock",
+       "tr": "cerradura"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Se lee «bed» como «bad»?",
+     "prompt": "bed",
+     "options": [
+      "No: la «e» es la de «mesa»",
+      "Sí, igual"
+     ],
+     "answer": 0,
+     "reveal": "bed"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "cup",
+     "answers": [
+      "cup"
+     ],
+     "strict": true,
+     "solution": "cup = taza"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "hot",
+     "answers": [
+      "hot"
+     ],
+     "strict": true,
+     "solution": "hot = caliente"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "bed",
+     "answers": [
+      "bed"
+     ],
+     "strict": true,
+     "solution": "bed = cama"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "bus",
+     "answers": [
+      "bus"
+     ],
+     "strict": true,
+     "solution": "bus = autobús"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p3",
+   "unit": "en-a1-u00",
+   "title": "La th",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-th",
+   "skill": "pron-th",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué hace la lengua en la «th»?",
+     "prompt": "think",
+     "options": [
+      "Sale entre los dientes y deja pasar aire",
+      "Toca detrás de los dientes de arriba",
+      "Se queda atrás, sin tocar"
+     ],
+     "answer": 0,
+     "reveal": "think"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "thin",
+       "tr": "delgado"
+      },
+      {
+       "text": "tin",
+       "tr": "lata"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "three",
+       "tr": "tres"
+      },
+      {
+       "text": "tree",
+       "tr": "árbol"
+      },
+      {
+       "text": "free",
+       "tr": "gratis"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "thank",
+       "tr": "dar gracias"
+      },
+      {
+       "text": "tank",
+       "tr": "tanque"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Vibra la garganta en «this»?",
+     "prompt": "this",
+     "options": [
+      "Sí: es la «th» con voz",
+      "No: es sorda, como en «think»"
+     ],
+     "answer": 0,
+     "reveal": "this"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "mouth",
+       "tr": "boca"
+      },
+      {
+       "text": "mouse",
+       "tr": "ratón"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "they",
+       "tr": "ellos"
+      },
+      {
+       "text": "day",
+       "tr": "día"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "then",
+       "tr": "entonces"
+      },
+      {
+       "text": "den",
+       "tr": "guarida"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "path",
+       "tr": "sendero"
+      },
+      {
+       "text": "pass",
+       "tr": "pasar"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿En cuál suena la «th» con voz?",
+     "prompt": "Las palabras pequeñas: the, this, that",
+     "options": [
+      "think",
+      "this",
+      "thing"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «th» al final de «mouth»?",
+     "prompt": "mouth",
+     "options": [
+      "Aire entre los dientes, sin voz",
+      "Como una «t»",
+      "Como una «s»"
+     ],
+     "answer": 0,
+     "reveal": "mouth"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "there",
+       "tr": "allí"
+      },
+      {
+       "text": "dare",
+       "tr": "atreverse"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "think",
+     "answers": [
+      "think"
+     ],
+     "strict": true,
+     "solution": "think = pensar"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "three",
+     "answers": [
+      "three"
+     ],
+     "strict": true,
+     "solution": "three = tres"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "thin",
+     "answers": [
+      "thin"
+     ],
+     "strict": true,
+     "solution": "thin = delgado"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "mouth",
+     "answers": [
+      "mouth"
+     ],
+     "strict": true,
+     "solution": "mouth = boca"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "thank",
+     "answers": [
+      "thank"
+     ],
+     "strict": true,
+     "solution": "thank = dar gracias"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p4",
+   "unit": "en-a1-u00",
+   "title": "b/v, sh/ch, j/y, h",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-consonantes",
+   "skill": "pron-consonantes",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "very",
+       "tr": "muy"
+      },
+      {
+       "text": "berry",
+       "tr": "baya"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "curve",
+       "tr": "curva"
+      },
+      {
+       "text": "curb",
+       "tr": "bordillo"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "vote",
+       "tr": "votar"
+      },
+      {
+       "text": "boat",
+       "tr": "bote"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué hace la boca en la «v»?",
+     "prompt": "very",
+     "options": [
+      "Los dientes de arriba tocan el labio de abajo",
+      "Los dos labios se juntan",
+      "La lengua toca los dientes"
+     ],
+     "answer": 0,
+     "reveal": "very"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "ship",
+       "tr": "barco"
+      },
+      {
+       "text": "chip",
+       "tr": "papa frita"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sheep",
+       "tr": "oveja"
+      },
+      {
+       "text": "cheap",
+       "tr": "barato"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "shoes",
+       "tr": "zapatos"
+      },
+      {
+       "text": "choose",
+       "tr": "elegir"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "wash",
+       "tr": "lavar"
+      },
+      {
+       "text": "watch",
+       "tr": "mirar"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena «sh»?",
+     "prompt": "ship",
+     "options": [
+      "Como cuando pides silencio: «shhh»",
+      "Como la «ch» de «chico»",
+      "Como la «s» de «sopa»"
+     ],
+     "answer": 0,
+     "reveal": "ship"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "jet",
+       "tr": "avión"
+      },
+      {
+       "text": "yet",
+       "tr": "todavía"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la «j» de «jam»?",
+     "prompt": "jam",
+     "options": [
+      "Como una «y» fuerte con aire",
+      "Como la «j» de «jamón»",
+      "Como la «ll» de «llave» suave"
+     ],
+     "answer": 0,
+     "reveal": "jam"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "hair",
+       "tr": "pelo"
+      },
+      {
+       "text": "air",
+       "tr": "aire"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "heat",
+       "tr": "calor"
+      },
+      {
+       "text": "eat",
+       "tr": "comer"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suena la «h» en «hello»?",
+     "prompt": "hello",
+     "options": [
+      "Sí: es un soplo muy suave, más que la «j» española",
+      "No, no suena",
+      "Sí: igual que la «j» de «jamón»"
+     ],
+     "answer": 0,
+     "reveal": "hello"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suena la «h» en «hour»?",
+     "prompt": "hour",
+     "options": [
+      "No suena",
+      "Sí suena",
+      "Suena como una «j» fuerte"
+     ],
+     "answer": 0,
+     "reveal": "hour"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cuál tiene «ch» como «chico»?",
+     "prompt": "Busca la ch",
+     "options": [
+      "machine",
+      "chair",
+      "chef"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "chair",
+     "answers": [
+      "chair"
+     ],
+     "strict": true,
+     "solution": "chair = silla"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "yellow",
+     "answers": [
+      "yellow"
+     ],
+     "strict": true,
+     "solution": "yellow = amarillo"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p5",
+   "unit": "en-a1-u00",
+   "title": "r, l y ng",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-r-l-ng",
+   "skill": "pron-r-l-ng",
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "right",
+       "tr": "derecha"
+      },
+      {
+       "text": "light",
+       "tr": "luz"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo se hace la «r» inglesa?",
+     "prompt": "red",
+     "options": [
+      "La lengua se curva hacia atrás sin tocar nada",
+      "Vibra como la «rr» de «perro»",
+      "Un golpecito como la «r» de «pero»"
+     ],
+     "answer": 0,
+     "reveal": "red"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "road",
+       "tr": "camino"
+      },
+      {
+       "text": "load",
+       "tr": "carga"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "rock",
+       "tr": "roca"
+      },
+      {
+       "text": "lock",
+       "tr": "candado"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "red",
+       "tr": "rojo"
+      },
+      {
+       "text": "led",
+       "tr": "guió"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Dónde toca la lengua en la «l»?",
+     "prompt": "light",
+     "options": [
+      "Detrás de los dientes de arriba",
+      "Entre los dientes",
+      "En ninguna parte"
+     ],
+     "answer": 0,
+     "reveal": "light"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "rice",
+       "tr": "arroz"
+      },
+      {
+       "text": "lice",
+       "tr": "piojos"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "fly",
+       "tr": "volar"
+      },
+      {
+       "text": "fry",
+       "tr": "freír"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "grass",
+       "tr": "pasto"
+      },
+      {
+       "text": "glass",
+       "tr": "vaso"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sing",
+       "tr": "cantar"
+      },
+      {
+       "text": "sin",
+       "tr": "pecado"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "thing",
+       "tr": "cosa"
+      },
+      {
+       "text": "thin",
+       "tr": "delgado"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "wing",
+       "tr": "ala"
+      },
+      {
+       "text": "win",
+       "tr": "ganar"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "king",
+       "tr": "rey"
+      },
+      {
+       "text": "kin",
+       "tr": "parientes"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suena la «g» en «sing»?",
+     "prompt": "sing",
+     "options": [
+      "No: la «ng» es un solo sonido nasal",
+      "Sí: suena «sin-g»",
+      "Suena como una «j»"
+     ],
+     "answer": 0,
+     "reveal": "sing"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suena la «g» en «singer»?",
+     "prompt": "singer",
+     "options": [
+      "No: suena «sin-er»",
+      "Sí: suena «sin-ger»",
+      "Suena como una «j»"
+     ],
+     "answer": 0,
+     "reveal": "singer"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "light",
+     "answers": [
+      "light"
+     ],
+     "strict": true,
+     "solution": "light = luz"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "sing",
+     "answers": [
+      "sing"
+     ],
+     "strict": true,
+     "solution": "sing = cantar"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "glass",
+     "answers": [
+      "glass"
+     ],
+     "strict": true,
+     "solution": "glass = vaso"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p6",
+   "unit": "en-a1-u00",
+   "title": "Terminaciones -ed y -s, y consonantes finales",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-finales",
+   "skill": "pron-finales",
+   "exercises": [
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la terminación -ed?",
+     "prompt": "walked",
+     "options": [
+      "Como una «t», sin sílaba nueva",
+      "Como una sílaba «ed»",
+      "Como una «d»"
+     ],
+     "answer": 0,
+     "reveal": "walked"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la terminación -ed?",
+     "prompt": "played",
+     "options": [
+      "Como una «d», sin sílaba nueva",
+      "Como una sílaba «ed»",
+      "Como una «t»"
+     ],
+     "answer": 0,
+     "reveal": "played"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la terminación -ed?",
+     "prompt": "wanted",
+     "options": [
+      "Como una sílaba nueva: «uán-tid»",
+      "Como una «t»",
+      "Como una «d»"
+     ],
+     "answer": 0,
+     "reveal": "wanted"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la terminación -ed?",
+     "prompt": "needed",
+     "options": [
+      "Como una sílaba nueva: «ní-did»",
+      "Como una «t»",
+      "Como una «d»"
+     ],
+     "answer": 0,
+     "reveal": "needed"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la -s?",
+     "prompt": "cats",
+     "options": [
+      "Como una «s»",
+      "Como una «z»",
+      "Como una sílaba «is»"
+     ],
+     "answer": 0,
+     "reveal": "cats"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la -s?",
+     "prompt": "dogs",
+     "options": [
+      "Como una «z»",
+      "Como una «s»",
+      "Como una sílaba «is»"
+     ],
+     "answer": 0,
+     "reveal": "dogs"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la terminación -es?",
+     "prompt": "buses",
+     "options": [
+      "Como una sílaba nueva «iz»",
+      "Como una «s»",
+      "No suena"
+     ],
+     "answer": 0,
+     "reveal": "buses"
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "cap",
+       "tr": "gorra"
+      },
+      {
+       "text": "cab",
+       "tr": "taxi"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "back",
+       "tr": "atrás"
+      },
+      {
+       "text": "bag",
+       "tr": "bolsa"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "bet",
+       "tr": "apuesta"
+      },
+      {
+       "text": "bed",
+       "tr": "cama"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "rope",
+       "tr": "cuerda"
+      },
+      {
+       "text": "robe",
+       "tr": "bata"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "price",
+       "tr": "precio"
+      },
+      {
+       "text": "prize",
+       "tr": "premio"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "bus",
+       "tr": "autobús"
+      },
+      {
+       "text": "buzz",
+       "tr": "zumbido"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "peace",
+       "tr": "paz"
+      },
+      {
+       "text": "peas",
+       "tr": "chícharos"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "ice",
+       "tr": "hielo"
+      },
+      {
+       "text": "eyes",
+       "tr": "ojos"
+      }
+     ]
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "walked",
+     "answers": [
+      "walked"
+     ],
+     "strict": true,
+     "solution": "walked = caminó"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "played",
+     "answers": [
+      "played"
+     ],
+     "strict": true,
+     "solution": "played = jugó"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "wanted",
+     "answers": [
+      "wanted"
+     ],
+     "strict": true,
+     "solution": "wanted = quería"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p7",
+   "unit": "en-a1-u00",
+   "title": "Dónde va la fuerza y letras que no suenan",
+   "level": "A1",
+   "kind": "grammar",
+   "optional": true,
+   "intro": "pron-acento",
+   "skill": "pron-acento",
+   "exercises": [
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "hotel",
+     "tr": "hotel",
+     "targetOptions": true,
+     "options": [
+      "ho·TEL",
+      "HO·tel"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "police",
+     "tr": "policía",
+     "targetOptions": true,
+     "options": [
+      "po·LICE",
+      "PO·lice"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "banana",
+     "tr": "banana",
+     "targetOptions": true,
+     "options": [
+      "ba·NA·na",
+      "BA·na·na",
+      "ba·na·NA"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "important",
+     "tr": "importante",
+     "targetOptions": true,
+     "options": [
+      "im·POR·tant",
+      "IM·por·tant",
+      "im·por·TANT"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "photographer",
+     "tr": "fotógrafo",
+     "targetOptions": true,
+     "options": [
+      "pho·TOG·ra·pher",
+      "PHO·to·gra·pher",
+      "pho·to·GRA·pher"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "economy",
+     "tr": "economía",
+     "targetOptions": true,
+     "options": [
+      "e·CON·o·my",
+      "E·co·no·my",
+      "e·co·NO·my"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "education",
+     "tr": "educación",
+     "targetOptions": true,
+     "options": [
+      "ed·u·CA·tion",
+      "ED·u·ca·tion"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "together",
+     "tr": "juntos",
+     "targetOptions": true,
+     "options": [
+      "to·GETH·er",
+      "TO·geth·er"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "cap",
+       "tr": "gorra"
+      },
+      {
+       "text": "cape",
+       "tr": "capa"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "hat",
+       "tr": "sombrero"
+      },
+      {
+       "text": "hate",
+       "tr": "odiar"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "not",
+       "tr": "no"
+      },
+      {
+       "text": "note",
+       "tr": "nota"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "kit",
+       "tr": "equipo"
+      },
+      {
+       "text": "kite",
+       "tr": "cometa"
+      }
+     ]
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué hace la «e» final en «cake»?",
+     "prompt": "cake",
+     "options": [
+      "No suena, pero alarga la vocal anterior",
+      "Suena como una «e»",
+      "Cambia la «a» por una «o»"
+     ],
+     "answer": 0,
+     "reveal": "cake"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Suena la «k» en «knife»?",
+     "prompt": "knife",
+     "options": [
+      "No suena",
+      "Sí suena",
+      "Suena como una «n»"
+     ],
+     "answer": 0,
+     "reveal": "knife"
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Qué letra no suena en «island»?",
+     "prompt": "island",
+     "options": [
+      "La s",
+      "La l",
+      "La d"
+     ],
+     "answer": 0,
+     "reveal": "island"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "note",
+     "answers": [
+      "note"
+     ],
+     "strict": true,
+     "solution": "note = nota"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "knife",
+     "answers": [
+      "knife"
+     ],
+     "strict": true,
+     "solution": "knife = cuchillo"
+    }
+   ]
+  },
+  {
+   "id": "en-a1-u00-p8",
+   "unit": "en-a1-u00",
+   "title": "Repaso de oído",
+   "level": "A1",
+   "kind": "listening",
+   "optional": true,
+   "exercises": [
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "ship",
+       "tr": "barco"
+      },
+      {
+       "text": "sheep",
+       "tr": "oveja"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "live",
+       "tr": "vivir"
+      },
+      {
+       "text": "leave",
+       "tr": "irse"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "cat",
+       "tr": "gato"
+      },
+      {
+       "text": "cut",
+       "tr": "cortar"
+      },
+      {
+       "text": "cot",
+       "tr": "catre"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "bad",
+       "tr": "malo"
+      },
+      {
+       "text": "bed",
+       "tr": "cama"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "thin",
+       "tr": "delgado"
+      },
+      {
+       "text": "tin",
+       "tr": "lata"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "three",
+       "tr": "tres"
+      },
+      {
+       "text": "tree",
+       "tr": "árbol"
+      },
+      {
+       "text": "free",
+       "tr": "gratis"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "very",
+       "tr": "muy"
+      },
+      {
+       "text": "berry",
+       "tr": "baya"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sheep",
+       "tr": "oveja"
+      },
+      {
+       "text": "cheap",
+       "tr": "barato"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "right",
+       "tr": "derecha"
+      },
+      {
+       "text": "light",
+       "tr": "luz"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "sing",
+       "tr": "cantar"
+      },
+      {
+       "text": "sin",
+       "tr": "pecado"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "cap",
+       "tr": "gorra"
+      },
+      {
+       "text": "cab",
+       "tr": "taxi"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "price",
+       "tr": "precio"
+      },
+      {
+       "text": "prize",
+       "tr": "premio"
+      }
+     ]
+    },
+    {
+     "type": "sound-pair",
+     "words": [
+      {
+       "text": "hat",
+       "tr": "sombrero"
+      },
+      {
+       "text": "hate",
+       "tr": "odiar"
+      }
+     ]
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "hotel",
+     "tr": "hotel",
+     "targetOptions": true,
+     "options": [
+      "ho·TEL",
+      "HO·tel"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "banana",
+     "tr": "banana",
+     "targetOptions": true,
+     "options": [
+      "ba·NA·na",
+      "BA·na·na",
+      "ba·na·NA"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen-choose",
+     "question": "¿Dónde va la fuerza?",
+     "audioText": "important",
+     "tr": "importante",
+     "targetOptions": true,
+     "options": [
+      "im·POR·tant",
+      "IM·por·tant",
+      "im·por·TANT"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la terminación -ed?",
+     "prompt": "walked",
+     "options": [
+      "Como una «t», sin sílaba nueva",
+      "Como una sílaba «ed»",
+      "Como una «d»"
+     ],
+     "answer": 0,
+     "reveal": "walked"
+    },
+    {
+     "type": "gap-write",
+     "instruction": "Escribe lo que oyes",
+     "audioText": "thank",
+     "answers": [
+      "thank"
+     ],
+     "strict": true,
+     "solution": "thank = dar gracias"
+    }
+   ]
+  }
+ ],
+ "description": "El inglés no se lee como se escribe, y tiene sonidos que el español no usa. Aquí entrenas el oído con parejas de palabras que solo cambian en un sonido, y aprendes las reglas de lectura más útiles. Es opcional y puedes volver cuando quieras."
+}
