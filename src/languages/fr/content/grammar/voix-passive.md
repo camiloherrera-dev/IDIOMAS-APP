@@ -15,11 +15,11 @@ order: 320
 | futur | on publiera la photo | la photo **sera publiée** |
 
 ## Quién lo hace
-- **par**: casi siempre. *Le compte a été bloqué **par** le site.*
-- **de**: con sentimientos o estados (*aimé, connu, respecté*). *Il est aimé **de** tout le monde.*
+- **par**: casi siempre. _Le compte a été bloqué **par** le site._
+- **de**: con sentimientos o estados (*aimé, connu, respecté*). _Il est aimé **de** tout le monde._
 
 ## Ojo
-*été* no cambia nunca: *elles ont **été** invitées*.
+*été* no cambia nunca: _elles ont **été** invitées_.
 
 ## Pronunciación
 *vendu, vendue, vendus, vendues* suenan igual.

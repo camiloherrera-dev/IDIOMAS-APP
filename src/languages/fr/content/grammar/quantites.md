@@ -15,7 +15,7 @@ Después de una cantidad va **de** (o **d'**) solo, sin artículo:
 | **assez de** | suficiente |
 | **un peu de** | un poco de |
 
-*Il y a beaucoup **de** bruit* (nunca «beaucoup du bruit»). *Trop **d'**eau.*
+_Il y a beaucoup **de** bruit_ (nunca «beaucoup du bruit»). _Trop **d**'eau._
 
 ## Plusieurs y quelques
 Van directo con el sustantivo en plural, **sin de**:
@@ -26,7 +26,7 @@ Van directo con el sustantivo en plural, **sin de**:
 - **quelqu'un** = alguien · **quelque chose** = algo
 - **chaque** + sustantivo = cada · **chacun** = cada uno
 - **certains, certaines** = algunos, ciertos
-- **aucun, aucune** = ningún; va con *ne* y sin *pas*: *Je n'ai **aucun** problème.*
+- **aucun, aucune** = ningún; va con *ne* y sin *pas*: _Je n'ai **aucun** problème._
 
 ## Un peu de o quelques
 *un peu de* para lo que no se cuenta (*un peu de temps*); *quelques* para lo que se cuenta (*quelques minutes*).

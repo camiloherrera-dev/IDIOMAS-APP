@@ -8,8 +8,8 @@ order: 329
 ## Dos caminos
 | Afirmas | Dudas o niegas |
 |---|---|
-| *Je pense que c'**est** bien.* | *Je **ne** pense **pas** que ce **soit** bien.* |
-| *Je crois qu'il **vient**.* | *Je **ne** crois **pas** qu'il **vienne**.* |
+| _Je pense que c'**est** bien._ | _Je **ne** pense **pas** que ce **soit** bien._ |
+| _Je crois qu'il **vient**._ | _Je **ne** crois **pas** qu'il **vienne**._ |
 
 ## Cómo se forma
 Toma la forma de **ils** en presente, quita **-ent** y añade **-e, -es, -e, -ent**. *Nous* y *vous* son como el imparfait: *que nous venions, que vous veniez*.

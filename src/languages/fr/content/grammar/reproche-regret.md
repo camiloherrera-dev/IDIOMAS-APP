@@ -9,17 +9,17 @@ order: 420
 
 | forma + infinitivo | sentido |
 |---|---|
-| *j'**aurais dû*** | debí haber (arrepentimiento) |
-| *tu **aurais dû*** | debiste (reproche) |
-| *tu **aurais pu*** | habrías podido, al menos (reproche) |
-| *il **aurait fallu*** | habría sido necesario |
-| *j'**aurais aimé*** | me habría gustado |
+| _j'**aurais dû**_ | debí haber (arrepentimiento) |
+| _tu **aurais dû**_ | debiste (reproche) |
+| _tu **aurais pu**_ | habrías podido, al menos (reproche) |
+| _il **aurait fallu**_ | habría sido necesario |
+| _j'**aurais aimé**_ | me habría gustado |
 
 ## En negativo
-*Je **n'aurais pas dû** parler si vite.* = No debí hablar tan rápido.
+_Je **n'aurais pas dû** parler si vite._ = No debí hablar tan rápido.
 
 ## Ojo
-El modal lleva el condicional pasado y el segundo verbo va en **infinitivo**: *tu aurais pu **appeler***.
+El modal lleva el condicional pasado y el segundo verbo va en **infinitivo**: _tu aurais pu **appeler**_.
 
 ## Pronunciación
 *dû* suena como *du*. En *tu aurais pu* se oye «tü-oré-pü».

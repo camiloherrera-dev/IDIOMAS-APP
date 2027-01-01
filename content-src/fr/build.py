@@ -240,6 +240,17 @@ def glue_elision(text):
     return ELIDED_SPACE.sub(r"'\1", text)
 
 
+def tidy_markdown(md):
+    """Negritas pegadas a letras, que markdown no cierra: «**d'**écrire» → «**d**'écrire» y, dentro de cursiva,
+    «*pris**e**.*» → «_pris**e**._» (si no, en la app se ven los asteriscos)"""
+    def bold(m):     # se recorren por parejas, para no confundir una negrita que abre con una que cierra
+        inner, after = m.group(1), m.string[m.end():m.end() + 1]
+        return f'**{inner[:-1]}**{inner[-1]}' if inner[-1] in "'’" and after.isalpha() else m.group(0)
+    md = re.sub(r'\*\*([^*\n]+)\*\*', bold, md)
+    return re.sub(r'(?<![*\w])\*((?:[^*\n]|\*\*[^*\n]+\*\*)+)\*(?![*\w])',
+                  lambda m: f'_{m.group(1)}_' if '**' in m.group(1) else m.group(0), md)
+
+
 def parse_sentence(line, where, resolve=True):
     """→ (texto con [foco], texto llano, traducción, términos foco) o None"""
     if '|' not in line: errors.append(f'{where}: falta la traducción: {line}'); return None
@@ -336,7 +347,7 @@ for lv in LEVELS:
         if not keep:
             if not summary or not body: errors.append(f'{where}: falta el resumen o la explicación')
             md = f'---\ntitle: {title}\nsummary: {summary}\nlevel: {lv}\norder: {order or (LEVELS.index(lv) + 1) * 100 + gi + 10}\n---\n\n'
-            md += '\n'.join(body).strip() + '\n\n## Ejemplos\n\n```ejemplos\n' + '\n'.join(f"{plain} | {s['tr']}" for s, plain in sents) + '\n```\n'
+            md += tidy_markdown('\n'.join(body).strip()) + '\n\n## Ejemplos\n\n```ejemplos\n' + '\n'.join(f"{plain} | {s['tr']}" for s, plain in sents) + '\n```\n'
             guides_out[gid] = md
         grammar[lv].append({'id': gid, 'title': lesson_title or (None if keep else title), 'sentences': [s for s, _ in sents],
                             'choices': list(dict.fromkeys(choices)), 'at': anchor(b, where)})

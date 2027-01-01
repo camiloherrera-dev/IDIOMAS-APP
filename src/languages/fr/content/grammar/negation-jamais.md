@@ -13,14 +13,14 @@ order: 211
 | ne… **personne** | nadie |
 | ne… **plus** | ya no |
 
-No se añade *pas*: *Je ne vois **rien**.*
+No se añade *pas*: _Je ne vois **rien**._
 
 ## En el passé composé
-*Jamais, rien* y *plus* van **antes del participio**: *Je n'ai **rien** vu.*
-**Personne** va **después**: *Je n'ai vu **personne**.*
+*Jamais, rien* y *plus* van **antes del participio**: _Je n'ai **rien** vu._
+**Personne** va **después**: _Je n'ai vu **personne**._
 
 ## Como sujeto
-*Personne **ne** vient. Rien **ne** change.*
+_Personne **ne** vient. Rien **ne** change._
 
 ## En la calle
 Al hablar se suele omitir *ne* (*j'ai rien vu*), pero al escribir va siempre.

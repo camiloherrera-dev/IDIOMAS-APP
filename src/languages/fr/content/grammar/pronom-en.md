@@ -7,18 +7,18 @@ order: 226
 
 ## En = de eso
 **En** reemplaza algo que empieza con **du, de la, de l', des, de**:
-*Tu veux **du** pain ? Oui, j'**en** veux.* En español muchas veces no se dice nada: «sí, quiero».
+_Tu veux **du** pain ? Oui, j'**en** veux._ En español muchas veces no se dice nada: «sí, quiero».
 
 ## Con cantidades
 La cantidad se queda al final:
-- *Tu as des œufs ? J'**en** ai **six**.* (tengo seis)
-- *Il y **en** a **beaucoup**.* (hay muchos)
-- *J'**en** veux **deux**.* (quiero dos)
+- _Tu as des œufs ? J'**en** ai **six**._ (tengo seis)
+- _Il y **en** a **beaucoup**._ (hay muchos)
+- _J'**en** veux **deux**._ (quiero dos)
 
 No se puede decir «j'ai six» sin **en**.
 
 ## Negación
-*Je n'**en** veux pas.* · *Il n'y **en** a plus.* (ya no queda)
+_Je n'**en** veux pas._ · _Il n'y **en** a plus._ (ya no queda)
 
 ## Pronunciación
 *en* es una vocal nasal. Delante de vocal se une: *j'en ai* («jã-ne»), *il y en a* («il-iã-na»).

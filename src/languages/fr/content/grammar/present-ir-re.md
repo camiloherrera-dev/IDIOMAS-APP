@@ -29,9 +29,9 @@ En singular pierden la última consonante de la raíz; en plural la recuperan.
 *sortir* (salir) va igual: *je sors, nous sortons*.
 
 ## Verbos en -re
-*attendre* (esperar), *répondre* (responder): *j'attend**s**, tu attend**s**, il atten**d**, nous attend**ons**, vous attend**ez**, ils attend**ent***.
+*attendre* (esperar), *répondre* (responder): _j'attend**s**, tu attend**s**, il atten**d**, nous attend**ons**, vous attend**ez**, ils attend**ent**_.
 
-*prendre* (tomar) es irregular: *je prends, tu prends, il prend, nous **prenons**, vous **prenez**, ils **prennent***.
+*prendre* (tomar) es irregular: _je prends, tu prends, il prend, nous **prenons**, vous **prenez**, ils **prennent**_.
 
 ## Pronunciación
 La **s**, la **t** y la **d** del final no suenan. En plural sí se oye la consonante: *il part* «par», *ils partent* «part».

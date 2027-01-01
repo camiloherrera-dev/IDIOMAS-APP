@@ -10,7 +10,7 @@ Del presente de *tu, nous, vous*:
 - **Tourne** à droite ! (tú) · **Tournons** ! (nosotros) · **Tournez** à droite ! (usted, ustedes)
 
 ## Verbos en -er: sin s en tu
-*Tu tournes → **Tourne** !* · *Tu vas → **Va** !*
+_Tu tournes → **Tourne** !_ · _Tu vas → **Va** !_
 
 ## Otros verbos: igual que el presente
 *Prends le bus ! Descends ici !*

@@ -18,10 +18,10 @@ order: 412
 ## Piden indicativo
 **espérer que**, *penser que* (en afirmativo), *il est certain que*, *parce que*, *après que*.
 
-*J'espère que tu **viendras**.* / *Je souhaite que tu **viennes**.*
+_J'espère que tu **viendras**._ / _Je souhaite que tu **viennes**._
 
 ## Un solo sujeto
-Se usa infinitivo: *Je veux **réussir**.*
+Se usa infinitivo: _Je veux **réussir**._
 
 ## Ejemplos
 

@@ -8,9 +8,9 @@ order: 317
 ## Tres tiempos, tres trabajos
 | tiempo | para qué | ejemplo |
 |---|---|---|
-| imparfait | el escenario y lo que estaba pasando | *il **pleuvait*** |
-| passé composé | lo que pasó, paso a paso | *la voiture **s'est arrêtée*** |
-| plus-que-parfait | lo que había pasado antes | *j'**avais oublié** l'essence* |
+| imparfait | el escenario y lo que estaba pasando | _il **pleuvait**_ |
+| passé composé | lo que pasó, paso a paso | _la voiture **s'est arrêtée**_ |
+| plus-que-parfait | lo que había pasado antes | _j'**avais oublié** l'essence_ |
 
 ## Marcadores útiles
 - **soudain, tout à coup**: un hecho rompe la escena.

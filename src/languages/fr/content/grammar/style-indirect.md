@@ -9,7 +9,7 @@ order: 234
 
 | dice | cuentas |
 |---|---|
-| « Je suis occupé. » | Il dit **qu'**il est occupé. |
+| « Je suis occupé. » | Il dit **qu**'il est occupé. |
 | « Tu viens ? » | Elle demande **si** je viens. |
 | « Où es-tu ? » | Il veut savoir **où** je suis. |
 | « Qu'est-ce que tu fais ? » | Il demande **ce que** je fais. |

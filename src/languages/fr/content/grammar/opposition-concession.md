@@ -19,7 +19,7 @@ order: 332
 **au lieu de** + infinitivo o sustantivo: *Au lieu d'écrire, appelle-le.*
 
 ## Même si
-Va con **indicativo**, casi nunca con futuro: *Même s'il **pleut**, j'irai.*
+Va con **indicativo**, casi nunca con futuro: _Même s'il **pleut**, j'irai._
 
 ## Pronunciación
 En *cependant* la **t** final no suena.

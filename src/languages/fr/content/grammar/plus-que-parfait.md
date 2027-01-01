@@ -20,7 +20,7 @@ order: 312
 ## Para qué sirve
 Es «había hecho»: una acción **anterior** a otra del pasado.
 
-*Quand je suis arrivé, l'entretien **avait commencé**.*
+_Quand je suis arrivé, l'entretien **avait commencé**._
 
 ## Pistas
 *déjà, pas encore, avant*.

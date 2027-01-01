@@ -6,7 +6,7 @@ order: 337
 ---
 
 ## Para qué sirven
-Reemplazan **posesivo + sustantivo** para no repetir: *Ce n'est pas **mon sac**, c'est **le tien**.* = no es mi bolso, es el tuyo.
+Reemplazan **posesivo + sustantivo** para no repetir: _Ce n'est pas **mon sac**, c'est **le tien**._ = no es mi bolso, es el tuyo.
 
 ## Las formas
 | | masculino | femenino | plural |
@@ -19,8 +19,8 @@ Reemplazan **posesivo + sustantivo** para no repetir: *Ce n'est pas **mon sac**,
 | suyo (ellos, ellas) | **le leur** | **la leur** | les leurs |
 
 ## Ojo
-- El género es el de **la cosa**, no el del dueño: *Paul a **la sienne*** (sa valise).
-- El artículo va siempre, y se contrae: *à + le mien → **au mien**; de + les miens → **des miens***.
+- El género es el de **la cosa**, no el del dueño: _Paul a **la sienne**_ (sa valise).
+- El artículo va siempre, y se contrae: _à + le mien → **au mien**; de + les miens → **des miens**_.
 
 ## Pronunciación
 *mien* suena «miẽ»; *mienne* suena «mièn», con la n. *nôtre* lleva una o larga y cerrada; *notre*, una o abierta.

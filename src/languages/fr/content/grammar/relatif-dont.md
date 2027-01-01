@@ -8,7 +8,7 @@ order: 323
 ## Cuándo se usa
 **Dont** une dos frases cuando en la segunda hay **de** + algo.
 
-*C'est une association. Je t'ai parlé **de cette association**.* → *C'est l'association **dont** je t'ai parlé.*
+_C'est une association. Je t'ai parlé **de cette association**._ → _C'est l'association **dont** je t'ai parlé._
 
 | Expresión con de | Ejemplo |
 |---|---|
@@ -18,8 +18,8 @@ order: 323
 | se souvenir de | le jour **dont** je me souviens |
 
 ## Cuyo
-*J'ai un voisin **dont le** fils est bénévole.* = Tengo un vecino cuyo hijo es voluntario.
-Después de *dont* se deja el artículo: *dont **le** fils*, no *dont son fils*.
+_J'ai un voisin **dont le** fils est bénévole._ = Tengo un vecino cuyo hijo es voluntario.
+Después de *dont* se deja el artículo: _dont **le** fils_, no *dont son fils*.
 
 ## Ojo
 No repitas la idea con *en* ni con un posesivo.

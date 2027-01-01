@@ -6,13 +6,13 @@ order: 130
 ---
 
 ## Il fait + adjetivo
-*Il fait **beau** · Il fait **chaud** · Il fait **froid** · Il fait **mauvais** · Il fait 20 degrés.*
+_Il fait **beau** · Il fait **chaud** · Il fait **froid** · Il fait **mauvais** · Il fait 20 degrés._
 
 ## Verbos del clima
-*Il **pleut** (llueve) · Il **neige** (nieva)*
+_Il **pleut** (llueve) · Il **neige** (nieva)_
 
 ## Il y a + sustantivo
-*Il y a du **soleil**, du **vent**, des **nuages**.* También se oye *il fait du soleil, il fait du vent*: las dos formas son correctas.
+_Il y a du **soleil**, du **vent**, des **nuages**._ También se oye *il fait du soleil, il fait du vent*: las dos formas son correctas.
 
 ## En las estaciones
 **en** été, **en** automne, **en** hiver, pero **au** printemps.

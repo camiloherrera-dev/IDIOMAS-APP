@@ -15,12 +15,12 @@ Se reconoce un hecho, pero eso no cambia la conclusión.
 | **malgré** | sustantivo |
 | **pourtant** | una oración nueva |
 
-***Bien qu'**il **soit** tard, je reste.* / ***Même s'**il **est** tard, je reste.*
-***Malgré** l'heure, je reste.* / *Il est tard ; **pourtant**, je reste.*
+_**Bien qu**'il **soit** tard, je reste._ / _**Même s**'il **est** tard, je reste._
+_**Malgré** l'heure, je reste._ / _Il est tard ; **pourtant**, je reste._
 
 ## Ojo
 - No digas *malgré que*: usa **bien que**.
-- **Quoique** (aunque) no es **quoi que** (cualquier cosa que): ***quoi que** tu dises* = digas lo que digas.
+- **Quoique** (aunque) no es **quoi que** (cualquier cosa que): _**quoi que** tu dises_ = digas lo que digas.
 
 ## Pronunciación
 *bien qu'il* se oye «biẽ-kil», todo seguido: *bien* lleva la nasal de *vin*, no la de *an*.

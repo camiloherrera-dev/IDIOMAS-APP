@@ -9,9 +9,9 @@ order: 223
 
 | | se usa | ejemplo |
 |---|---|---|
-| **depuis** | empezó antes y **sigue** | *Je travaille ici **depuis** deux ans.* |
-| **il y a** | pasó **hace** un tiempo y terminó | *J'ai signé **il y a** une semaine.* |
-| **pendant** | **duración** | *J'ai étudié **pendant** trois heures.* |
+| **depuis** | empezó antes y **sigue** | _Je travaille ici **depuis** deux ans._ |
+| **il y a** | pasó **hace** un tiempo y terminó | _J'ai signé **il y a** une semaine._ |
+| **pendant** | **duración** | _J'ai étudié **pendant** trois heures._ |
 
 ## Ojo con depuis
 Con *depuis* el verbo va en **presente**: *J'habite à Lyon depuis mars* (vivo desde marzo, llevo viviendo).

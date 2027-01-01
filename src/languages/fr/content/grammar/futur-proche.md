@@ -6,10 +6,10 @@ order: 131
 ---
 
 ## Igual que «voy a + infinitivo»
-*Je **vais** partir. On **va** manger à la plage. Il **va** pleuvoir.*
+_Je **vais** partir. On **va** manger à la plage. Il **va** pleuvoir._
 
 ## Negativo
-El *ne… pas* rodea a *aller*: *Je **ne** vais **pas** sortir.*
+El *ne… pas* rodea a *aller*: _Je **ne** vais **pas** sortir._
 
 ## Palabras que lo acompañan
 *demain, ce soir, ce week-end, la semaine prochaine, l'été prochain*

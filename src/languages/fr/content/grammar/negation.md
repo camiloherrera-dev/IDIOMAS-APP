@@ -6,12 +6,12 @@ order: 115
 ---
 
 ## Dos piezas alrededor del verbo
-**ne** + verbo + **pas**: *Je **ne** suis **pas** médecin.*
+**ne** + verbo + **pas**: _Je **ne** suis **pas** médecin._
 
-Delante de vocal, *ne* se vuelve **n'**: *Je **n'**ai **pas** de voiture. Il **n'**habite **pas** ici.*
+Delante de vocal, *ne* se vuelve **n'**: _Je **n**'ai **pas** de voiture. Il **n**'habite **pas** ici._
 
 ## Pas de
-Después de la negación, *un, une, des* se vuelven **de** (o **d'**): *J'ai un frère → Je n'ai pas **de** frère.*
+Después de la negación, *un, une, des* se vuelven **de** (o **d'**): _J'ai un frère → Je n'ai pas **de** frère._
 
 ## Al hablar
 En la calle muchos dejan caer el *ne*: *Je sais pas.* Al escribir, siempre va.

@@ -11,21 +11,21 @@ order: 315
 |---|---|---|
 | me, te, nous, vous | le, la, les | lui, leur |
 
-- *Il **me le** donne.*
-- *Je **le lui** donne.*
-- *Je **la leur** envoie.*
+- _Il **me le** donne._
+- _Je **le lui** donne._
+- _Je **la leur** envoie._
 
-Con auxiliar: *Il **me l'**a dit.* Con infinitivo: *Je vais **te le** prêter.*
+Con auxiliar: _Il **me l**'a dit._ Con infinitivo: _Je vais **te le** prêter._
 
 ## Y y en con verbos de preposición
-- verbo + **à** + cosa → **y**: *Je pense **à mon examen**. → J'**y** pense.*
-- verbo + **de** + cosa → **en**: *J'ai besoin **de ce document**. → J'**en** ai besoin.*
+- verbo + **à** + cosa → **y**: _Je pense **à mon examen**. → J'**y** pense._
+- verbo + **de** + cosa → **en**: _J'ai besoin **de ce document**. → J'**en** ai besoin._
 
 ## En imperativo afirmativo
-Van después, con guion, primero la cosa: *Donne-**le-moi**. Envoie-**la-lui**.*
+Van después, con guion, primero la cosa: _Donne-**le-moi**. Envoie-**la-lui**._
 
 ## En imperativo negativo
-Vuelven al orden normal: *Ne **me le** donne pas.*
+Vuelven al orden normal: _Ne **me le** donne pas._
 
 ## Pronunciación
 Al hablar, *je le* suele sonar «jel».

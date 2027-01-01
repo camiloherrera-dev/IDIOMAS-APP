@@ -14,9 +14,9 @@ Estos pronombres reemplazan un sustantivo y toman su género y número.
 | femenino | **celle** | **celles** |
 
 ## Nunca van solos
-- **-ci / -là** (este / aquel): *Quel film ? **Celui-ci** ou **celui-là** ?*
-- **qui** (el que): *Mon actrice préférée est **celle qui** joue Emma.*
-- **de** (el de): *Ce n'est pas mon portable, c'est **celui de** Paul.*
+- **-ci / -là** (este / aquel): _Quel film ? **Celui-ci** ou **celui-là** ?_
+- **qui** (el que): _Mon actrice préférée est **celle qui** joue Emma._
+- **de** (el de): _Ce n'est pas mon portable, c'est **celui de** Paul._
 
 ## Pronunciación
 *celui* suena «selüí»; *celle* suena «sel»; *ceux* suena «sö».

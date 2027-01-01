@@ -6,7 +6,7 @@ order: 221
 ---
 
 ## Más que «tener que»
-Ya conoces *devoir* en presente para la obligación: *Je **dois** partir.* Tiene otros tres usos.
+Ya conoces *devoir* en presente para la obligación: _Je **dois** partir._ Tiene otros tres usos.
 
 ## Consejo suave: el condicional
 
@@ -16,13 +16,13 @@ Ya conoces *devoir* en presente para la obligación: *Je **dois** partir.* Tiene
 | tu **devrais** | vous **devriez** |
 | il / elle / on **devrait** | ils / elles **devraient** |
 
-*Tu **devrais** voir un médecin* = deberías ver a un médico.
+_Tu **devrais** voir un médecin_ = deberías ver a un médico.
 
 ## En pasado
-*J'ai **dû*** + infinitivo = tuve que: *J'ai **dû** attendre.*
+_J'ai **dû**_ + infinitivo = tuve que: _J'ai **dû** attendre._
 
 ## Suposición
-*Devoir* también dice que algo es probable, como «debe de»: *Il **doit** être malade* (debe de estar enfermo).
+*Devoir* también dice que algo es probable, como «debe de»: _Il **doit** être malade_ (debe de estar enfermo).
 
 ## Pronunciación
 *dû* suena «dü». *devrais, devrait, devraient* suenan igual («dö-vre»).

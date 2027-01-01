@@ -8,13 +8,13 @@ order: 411
 ## Cómo se arma
 **avoir** conjugado + **beau** + infinitivo, y luego el resultado que no cambia.
 
-*J'**ai beau** expliquer, il ne comprend pas.* = Por más que explico, no entiende.
+_J'**ai beau** expliquer, il ne comprend pas._ = Por más que explico, no entiende.
 
 ## Reglas
 - **beau** no cambia: *elle a beau*, *ils ont beau*.
 - Va casi siempre al comienzo y la segunda parte no lleva *mais*.
-- En pasado: *j'**ai eu beau** chercher, je n'ai rien trouvé*.
-- Con *être*: ***il a beau être** riche…* (por muy rico que sea).
+- En pasado: _j'**ai eu beau** chercher, je n'ai rien trouvé_.
+- Con *être*: _**il a beau être** riche…_ (por muy rico que sea).
 
 Es muy usado al hablar y queda bien en un texto argumentado.
 

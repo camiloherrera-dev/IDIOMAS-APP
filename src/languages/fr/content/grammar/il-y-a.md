@@ -6,10 +6,10 @@ order: 123
 ---
 
 ## Il y a = hay
-No cambia en plural: *Il y a **une** chambre. Il y a **deux** chambres.*
+No cambia en plural: _Il y a **une** chambre. Il y a **deux** chambres._
 
 ## Negativo
-*Il **n'**y a **pas de** jardin.* (después de la negación, *de*)
+_Il **n**'y a **pas de** jardin._ (después de la negación, *de*)
 
 ## Pregunta
 *Est-ce qu'il y a une piscine ?* · *Qu'est-ce qu'il y a dans le salon ?*

@@ -24,7 +24,7 @@ order: 322
 | **si bien que** | de modo que |
 
 ## Ojo
-*à + le = **au**: grâce **au** tri. de + le = **du**: à cause **du** vent.*
+_à + le = **au**: grâce **au** tri. de + le = **du**: à cause **du** vent._
 
 ## Pronunciación
 La **c** final de *donc* suena cuando anuncia la consecuencia: «donk».

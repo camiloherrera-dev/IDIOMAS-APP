@@ -12,7 +12,7 @@ El francés no dice «me duele»: dice «tengo dolor en».
 |---|---|
 | à + le = **au** | J'ai mal **au** dos. |
 | à + la = **à la** | J'ai mal **à la** tête. |
-| à + l' = **à l'** | J'ai mal **à l'**oreille. |
+| à + l' = **à l'** | J'ai mal **à l**'oreille. |
 | à + les = **aux** | J'ai mal **aux** pieds. |
 
 ## Preguntar

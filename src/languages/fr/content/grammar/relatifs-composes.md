@@ -13,11 +13,11 @@ order: 423
 | plural | **lesquels** | **lesquelles** |
 
 ## Cuándo se usan
-Después de una **preposición** y hablando de cosas: *la ville **dans laquelle** j'habite*, *la raison **pour laquelle** je pars*.
-Para personas se prefiere **qui**: *l'ami **avec qui** je vis*.
+Después de una **preposición** y hablando de cosas: _la ville **dans laquelle** j'habite_, _la raison **pour laquelle** je pars_.
+Para personas se prefiere **qui**: _l'ami **avec qui** je vis_.
 
 ## Repaso de dont
-**de** + cosa o persona: *le quartier **dont** je parle*, *une rue **dont** les loyers flambent* (cuyos).
+**de** + cosa o persona: _le quartier **dont** je parle_, _une rue **dont** les loyers flambent_ (cuyos).
 
 ## Ojo
 El relativo concuerda con el sustantivo que reemplaza, no con el que sigue.

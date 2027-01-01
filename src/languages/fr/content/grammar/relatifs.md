@@ -9,9 +9,9 @@ order: 222
 
 | | función | ejemplo |
 |---|---|---|
-| **qui** | sujeto (le sigue un verbo) | *le collègue **qui** arrive* |
-| **que / qu'** | objeto (le sigue un sujeto) | *le travail **que** je fais* |
-| **où** | lugar o momento | *le bureau **où** je travaille* |
+| **qui** | sujeto (le sigue un verbo) | _le collègue **qui** arrive_ |
+| **que / qu'** | objeto (le sigue un sujeto) | _le travail **que** je fais_ |
+| **où** | lugar o momento | _le bureau **où** je travaille_ |
 
 *qui* sirve para personas y cosas, y nunca se apostrofa. *que* se vuelve **qu'** delante de vocal: *le stage qu'il fait*.
 

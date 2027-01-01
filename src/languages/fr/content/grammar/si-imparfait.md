@@ -9,19 +9,19 @@ order: 319
 | condición | resultado |
 |---|---|
 | **si** + imparfait | conditionnel |
-| *Si je **dormais** plus,* | *je **serais** moins fatigué.* |
+| _Si je **dormais** plus,_ | _je **serais** moins fatigué._ |
 
 En español usamos «si durmiera»; en francés va el **imparfait**. Después del *si* de condición **nunca** va el condicional (sí puede ir tras el *si* de pregunta indirecta: *Il a demandé si je viendrais*).
 
 ## Compara
-- Posible: *Si j'**ai** le temps, je **ferai** du sport.*
-- Imaginado: *Si j'**avais** le temps, je **ferais** du sport.*
+- Posible: _Si j'**ai** le temps, je **ferai** du sport._
+- Imaginado: _Si j'**avais** le temps, je **ferais** du sport._
 
 ## Dar consejos
-- *Tu **devrais** te reposer.*
-- ***À ta place**, je **dormirais** plus.*
-- ***Si j'étais toi**, j'**irais** chez le médecin.*
-- ***Il vaudrait mieux** arrêter.*
+- _Tu **devrais** te reposer._
+- _**À ta place**, je **dormirais** plus._
+- _**Si j'étais toi**, j'**irais** chez le médecin._
+- _**Il vaudrait mieux** arrêter._
 
 ## Pronunciación
 *si il* se escribe y se dice **s'il**. Con *elle* no cambia: *si elle*.

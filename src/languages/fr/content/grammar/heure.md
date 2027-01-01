@@ -6,7 +6,7 @@ order: 119
 ---
 
 ## Preguntar y decir la hora
-*Quelle heure est-il ?* → *Il est trois **heures**.* (siempre «il est» y la palabra *heure(s)*)
+*Quelle heure est-il ?* → _Il est trois **heures**._ (siempre «il est» y la palabra *heure(s)*)
 
 - **et quart**: y cuarto · **et demie**: y media · **moins le quart**: un cuarto para
 - **midi** y **minuit**: *Il est midi.*

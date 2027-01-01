@@ -8,7 +8,7 @@ order: 432
 ## Qué es
 En el francés cuidado aparece un **ne** solo, sin *pas*, que **no niega nada**. No se traduce.
 
-*Partons avant qu'il **ne** pleuve.* = Vámonos antes de que llueva.
+_Partons avant qu'il **ne** pleuve._ = Vámonos antes de que llueva.
 
 ## Dónde aparece
 | después de | ejemplo |
@@ -20,7 +20,7 @@ En el francés cuidado aparece un **ne** solo, sin *pas*, que **no niega nada**.
 
 ## Cómo distinguirlo
 - **ne** solo después de estas palabras: afirmativo.
-- **ne… pas**: negación de verdad. *J'ai peur qu'il **ne** vienne **pas**.* = Temo que no venga.
+- **ne… pas**: negación de verdad. _J'ai peur qu'il **ne** vienne **pas**._ = Temo que no venga.
 
 ## Para producir
 Basta con **reconocerlo**: al hablar casi siempre se omite y la frase sigue siendo correcta.

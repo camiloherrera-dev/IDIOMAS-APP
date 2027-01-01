@@ -27,7 +27,7 @@ Con **avoir**, el participio no cambia según el sujeto: *elle a travaillé*.
 *Sortir, monter, descendre, rentrer* y *retourner* usan **avoir** si tienen complemento directo: *j'ai sorti mon portable*.
 
 ## Negación
-*Je **ne** suis **pas** allé.* El *ne… pas* rodea al auxiliar.
+_Je **ne** suis **pas** allé._ El *ne… pas* rodea al auxiliar.
 
 ## Pronunciación
 *né, née, nés, nées* suenan igual. La concordancia se ve al escribir.

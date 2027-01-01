@@ -6,7 +6,7 @@ order: 414
 ---
 
 ## Para qué sirve
-Prensa, informes y cartas formales prefieren el sustantivo: *Les prix augmentent* → ***L'augmentation** des prix*.
+Prensa, informes y cartas formales prefieren el sustantivo: *Les prix augmentent* → _**L'augmentation** des prix_.
 
 ## Terminaciones
 
@@ -19,7 +19,7 @@ Prensa, informes y cartas formales prefieren el sustantivo: *Les prix augmentent
 | sin terminación | varía | baisser → la baisse; choisir → le choix |
 
 ## El complemento
-Va con **de**: *On ferme l'usine* → *la fermeture **de** l'usine*.
+Va con **de**: *On ferme l'usine* → _la fermeture **de** l'usine_.
 
 ## Pronunciación
 *-tion* suena «siõ», con vocal nasal y sin pronunciar la n; *-ment* suena «mã», sin la t.

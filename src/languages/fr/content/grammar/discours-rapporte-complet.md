@@ -9,10 +9,10 @@ order: 415
 
 | lo que se dijo | al repetirlo |
 |---|---|
-| présent: *je pars* | imparfait: *il a dit qu'il **partait*** |
-| passé composé: *je suis parti* | plus-que-parfait: *qu'il **était parti*** |
-| futur: *je partirai* | conditionnel: *qu'il **partirait*** |
-| impératif: *partez* | **de** + infinitivo: *de **partir*** |
+| présent: *je pars* | imparfait: _il a dit qu'il **partait**_ |
+| passé composé: *je suis parti* | plus-que-parfait: _qu'il **était parti**_ |
+| futur: *je partirai* | conditionnel: _qu'il **partirait**_ |
+| impératif: *partez* | **de** + infinitivo: _de **partir**_ |
 
 Preguntas: **si** (sí o no), **ce que**, **ce qui**, **où**, **pourquoi**.
 Tiempo: *hier* → *la veille*; *demain* → *le lendemain*.

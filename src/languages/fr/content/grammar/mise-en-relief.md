@@ -11,11 +11,11 @@ Para **destacar** una parte de la frase. En español cambiamos la entonación o 
 ## Con c'est… qui / c'est… que
 | Destacas | Estructura | Ejemplo |
 |---|---|---|
-| el sujeto | c'est… **qui** | *C'est ma mère **qui** est partie.* |
-| el complemento | c'est… **que** | *C'est le français **que** j'apprends.* |
-| el lugar o el momento | c'est… **que** | *C'est à Dakar **que** je suis né.* |
+| el sujeto | c'est… **qui** | _C'est ma mère **qui** est partie._ |
+| el complemento | c'est… **que** | _C'est le français **que** j'apprends._ |
+| el lugar o el momento | c'est… **que** | _C'est à Dakar **que** je suis né._ |
 
-El verbo después de *qui* concuerda con la persona destacada: *C'est **moi qui ai** appelé.*
+El verbo después de *qui* concuerda con la persona destacada: _C'est **moi qui ai** appelé._
 
 ## Con ce qui, ce que, ce dont
 | Función | Inicio | Ejemplo |
@@ -24,7 +24,7 @@ El verbo después de *qui* concuerda con la persona destacada: *C'est **moi qui 
 | objeto directo | **ce que**…, c'est… | *Ce que j'aime, c'est la diversité.* |
 | complemento con **de** | **ce dont**…, c'est… | *Ce dont j'ai besoin, c'est de temps.* (avoir besoin **de**) |
 
-Antes de infinitivo se repite *de*: *Ce dont j'ai peur, c'est **d'**oublier.*
+Antes de infinitivo se repite *de*: _Ce dont j'ai peur, c'est **d**'oublier._
 
 ## Pronunciación
 La voz sube en la parte destacada y baja al final. En *c'est elle* se hace el enlace: «se-tel».

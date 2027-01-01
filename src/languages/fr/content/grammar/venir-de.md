@@ -6,7 +6,7 @@ order: 231
 ---
 
 ## El pasado reciente
-**venir** en presente + **de** + infinitivo = «acabar de»: *Je **viens de** manger* (acabo de comer).
+**venir** en presente + **de** + infinitivo = «acabar de»: _Je **viens de** manger_ (acabo de comer).
 
 | | |
 |---|---|
@@ -14,10 +14,10 @@ order: 231
 | tu **viens de** | vous **venez de** |
 | il / elle / on **vient de** | ils / elles **viennent de** |
 
-Delante de vocal, *de* se vuelve **d'**: *Il vient **d'**arriver.*
+Delante de vocal, *de* se vuelve **d'**: _Il vient **d**'arriver._
 
 ## Pronominales
-El pronombre va antes del infinitivo y cambia con el sujeto: *Je viens de **me** lever.*
+El pronombre va antes del infinitivo y cambia con el sujeto: _Je viens de **me** lever._
 
 ## Otros verbos con de o à + infinitivo
 | con **de** | con **à** |
@@ -28,7 +28,7 @@ El pronombre va antes del infinitivo y cambia con el sujeto: *Je viens de **me**
 | oublier de (olvidar) | aider à (ayudar a) |
 | décider de (decidir) | réussir à (lograr) |
 
-*J'ai oublié **de** fermer. Elle apprend **à** conduire.*
+_J'ai oublié **de** fermer. Elle apprend **à** conduire._
 
 ## No confundir
 *Je viens de Cali* (vengo de Cali) lleva un lugar; *Je viens de voir un chat* lleva un verbo.

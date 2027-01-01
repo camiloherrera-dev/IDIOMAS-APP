@@ -19,9 +19,9 @@ Es un pasado de la **lengua escrita**: novelas, cuentos, biografías y libros de
 | il **mourut** | il est mort | mourir |
 
 ## Cómo reconocerlo
-- Verbos en **-er**: *il publi**a**, ils publi**èrent***.
-- Muchos otros: *il part**it**, ils part**irent**; il voul**ut**, ils voul**urent***.
-- **venir** y **tenir**: *il v**int**, ils v**inrent**; il t**int***.
+- Verbos en **-er**: _il publi**a**, ils publi**èrent**_.
+- Muchos otros: _il part**it**, ils part**irent**; il voul**ut**, ils voul**urent**_.
+- **venir** y **tenir**: _il v**int**, ils v**inrent**; il t**int**_.
 
 ## Ojo
 *il fit* es de **faire**; *il fut* es de **être**; *il vit* puede ser **voir** (pasado) o **vivre** (presente): decide el contexto.

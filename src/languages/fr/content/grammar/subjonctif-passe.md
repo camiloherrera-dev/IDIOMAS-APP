@@ -20,7 +20,7 @@ order: 413
 ## Cuándo se usa
 Después de lo mismo que pide subjuntivo, cuando la acción **ya ocurrió** (o habrá ocurrido antes).
 
-*Je suis content que tu **viennes**.* (ahora) / *Je suis content que tu **sois venu**.* (ya viniste)
+_Je suis content que tu **viennes**._ (ahora) / _Je suis content que tu **sois venu**._ (ya viniste)
 
 ## Pronunciación
 *aie, aies, ait, aient* suenan «e».

@@ -27,7 +27,7 @@ Raíz de **ils** en presente + **-e, -es, -e, -ent**. *Nous* y *vous* son iguale
 ## Cuándo va
 Después de **que** con: *il faut que, je veux que, il est important que, avant que, pour que*.
 
-Si el sujeto no cambia, se usa el infinitivo: *Je veux **partir**.*
+Si el sujeto no cambia, se usa el infinitivo: _Je veux **partir**._
 
 ## Pronunciación
 *aie* y *aies* suenan «e»; *sois* suena «sua».

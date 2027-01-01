@@ -14,7 +14,7 @@ order: 328
 | **Selon moi,** | según yo, para mí |
 | **Pour moi,** | para mí |
 
-Con *que* la frase sigue en **indicativo**: *Je trouve que la fin **est** réussie.*
+Con *que* la frase sigue en **indicativo**: _Je trouve que la fin **est** réussie._
 
 *À mon avis* y *selon moi* van sin *que*: *À mon avis, c'est raté.*
 
@@ -22,7 +22,7 @@ Con *que* la frase sigue en **indicativo**: *Je trouve que la fin **est** réuss
 *J'ai trouvé ce film bouleversant.* = La película me pareció impactante.
 
 ## Matizar
-*plutôt, un peu, vraiment, pas du tout*: *Je l'ai trouvé **plutôt** décevant.*
+*plutôt, un peu, vraiment, pas du tout*: _Je l'ai trouvé **plutôt** décevant._
 
 ## Ejemplos
 

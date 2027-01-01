@@ -20,12 +20,12 @@ El modal se conjuga y **être** queda en infinitivo: *modal + être + participio
 
 | | |
 |---|---|
-| devoir | *Les données **doivent être protégées**.* |
-| pouvoir | *La faille **peut être réparée**.* |
-| condicional pasado | *Le problème **aurait pu être évité**.* |
+| devoir | _Les données **doivent être protégées**._ |
+| pouvoir | _La faille **peut être réparée**._ |
+| condicional pasado | _Le problème **aurait pu être évité**._ |
 
 ## Ojo
-El participio concuerda con el sujeto, aunque haya un modal en medio: *ces règles doivent être respecté**es***. **Été** nunca cambia.
+El participio concuerda con el sujeto, aunque haya un modal en medio: _ces règles doivent être respecté**es**_. **Été** nunca cambia.
 
 ## Pronunciación
 Delante de vocal se enlaza la **t** de *doivent* y *peut*: *peut être* suena «pö-tetr».

@@ -10,17 +10,17 @@ order: 419
 
 | | |
 |---|---|
-| *j'**aurais** fait* | habría hecho |
-| *je **serais** venu(e)* | habría venido |
-| *il **se serait** levé* | se habría levantado |
+| _j'**aurais** fait_ | habría hecho |
+| _je **serais** venu(e)_ | habría venido |
+| _il **se serait** levé_ | se habría levantado |
 
 ## La hipótesis irreal en pasado
 **si + plus-que-parfait**, **conditionnel passé**. Habla de algo que ya no puede cambiar.
 
-*Si j'**avais su**, je **serais venu**.* = Si hubiera sabido, habría venido.
+_Si j'**avais su**, je **serais venu**._ = Si hubiera sabido, habría venido.
 
 ## Mezcla de tiempos
-Causa en el pasado y consecuencia hoy: *Si j'avais dormi, je **serais** en forme.*
+Causa en el pasado y consecuencia hoy: _Si j'avais dormi, je **serais** en forme._
 
 ## Ojo
 Después de **si** nunca va condicional: ~~si j'aurais su~~.

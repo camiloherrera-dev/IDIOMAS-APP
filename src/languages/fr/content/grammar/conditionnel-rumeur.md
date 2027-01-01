@@ -10,10 +10,10 @@ La prensa usa el condicional cuando **no ha confirmado** algo. En español: «al
 
 | | hecho confirmado | sin confirmar |
 |---|---|---|
-| ahora o futuro | *il **est** malade* | *il **serait** malade* |
-| pasado | *il **a démissionné*** | *il **aurait démissionné*** |
+| ahora o futuro | _il **est** malade_ | _il **serait** malade_ |
+| pasado | _il **a démissionné**_ | _il **aurait démissionné**_ |
 
-El pasado se forma con **avoir** o **être** en condicional + participio: *elle **serait partie***.
+El pasado se forma con **avoir** o **être** en condicional + participio: _elle **serait partie**_.
 
 ## Suele ir con
 **selon**, **d'après**, *de source officieuse*.

@@ -17,7 +17,7 @@ En B1 basta con **reconocerlo** al leer y al escuchar; producirlo se practica a 
 | je me **serai** installé(e) | me habré instalado |
 
 ## Para qué sirve
-Para la acción que termina **antes** de otra futura: *Quand j'**aurai fini**, je **partirai**.*
+Para la acción que termina **antes** de otra futura: _Quand j'**aurai fini**, je **partirai**._
 
 Aparece mucho después de **quand, dès que, une fois que**.
 

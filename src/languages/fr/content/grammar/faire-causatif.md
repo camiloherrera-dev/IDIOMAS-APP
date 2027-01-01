@@ -10,16 +10,16 @@ order: 433
 
 | frase | sentido |
 |---|---|
-| *Je **répare** le toit.* | lo arreglo yo |
-| *Je **fais réparer** le toit.* | mando arreglarlo |
-| *Ce film me **fait rire**.* | me hace reír |
+| _Je **répare** le toit._ | lo arreglo yo |
+| _Je **fais réparer** le toit._ | mando arreglarlo |
+| _Ce film me **fait rire**._ | me hace reír |
 
 ## Orden
 Los dos verbos van **juntos**: *Il fait travailler son équipe.*
-El pronombre va delante de **faire**: *Il **la** fait travailler.*
+El pronombre va delante de **faire**: _Il **la** fait travailler._
 
 ## En pasado
-El participio **fait** no cambia delante de un infinitivo: *la maison qu'il a **fait** construire*.
+El participio **fait** no cambia delante de un infinitivo: _la maison qu'il a **fait** construire_.
 
 ## Se faire + infinitivo
 Algo que uno manda hacer para sí, o que le pasa: *Je me fais couper les cheveux.* / *Il s'est fait voler son téléphone.*

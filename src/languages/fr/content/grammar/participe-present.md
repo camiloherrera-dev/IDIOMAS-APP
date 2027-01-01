@@ -6,15 +6,15 @@ order: 421
 ---
 
 ## Cómo se forma
-La forma de **nous** sin **-ons** + **-ant**: *habitant, finissant, prenant*. Irregulares: ***étant, ayant, sachant***.
+La forma de **nous** sin **-ons** + **-ant**: *habitant, finissant, prenant*. Irregulares: _**étant, ayant, sachant**_.
 
 ## Para qué sirve
 
 | uso | ejemplo |
 |---|---|
-| en vez de *qui* | *les personnes **habitant** ici* = qui habitent ici |
-| causa | ***Étant** malade, il est resté chez lui.* |
-| compuesto (antes) | ***Ayant compris** le problème, elle a agi.* |
+| en vez de *qui* | _les personnes **habitant** ici_ = qui habitent ici |
+| causa | _**Étant** malade, il est resté chez lui._ |
+| compuesto (antes) | _**Ayant compris** le problème, elle a agi._ |
 
 ## Ojo
 Es **invariable**: *des femmes parlant français*. Es más de la lengua escrita.

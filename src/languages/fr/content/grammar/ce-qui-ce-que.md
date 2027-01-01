@@ -15,10 +15,10 @@ order: 327
 - **Ce que** es objeto: detrás va el sujeto.
 
 ## En pasado
-*Elle a demandé **ce qui** s'était passé et **ce que** j'avais fait.*
+_Elle a demandé **ce qui** s'était passé et **ce que** j'avais fait._
 
 ## Lo que
-***Ce qui** m'étonne, c'est le prix.* = Lo que me sorprende es el precio.
+_**Ce qui** m'étonne, c'est le prix._ = Lo que me sorprende es el precio.
 
 ## Ojo
 No digas *il demande qu'est-ce que*: en la indirecta solo queda **ce qui** o **ce que**.

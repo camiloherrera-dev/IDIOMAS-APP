@@ -6,7 +6,7 @@ order: 113
 ---
 
 ## Ciudades: à
-*J'habite **à** Bogota. Je suis **à** Paris.*
+_J'habite **à** Bogota. Je suis **à** Paris._
 
 ## Países: depende del género
 - Femeninos (casi todos los que terminan en *-e*) y masculinos que empiezan por vocal: **en** → *en France, en Colombie, en Espagne, en Équateur* (ojo: *le Mexique* es masculino)
@@ -14,7 +14,7 @@ order: 113
 - Plural: **aux** → *aux États-Unis*
 
 ## Venir de
-*Je viens **de** Colombie, **d'**Espagne. Il vient **du** Mexique, **des** États-Unis.* (de + le = **du**; de + les = **des**)
+_Je viens **de** Colombie, **d**'Espagne. Il vient **du** Mexique, **des** États-Unis._ (de + le = **du**; de + les = **des**)
 
 ## Nacionalidades
 El adjetivo cambia en femenino: *colombien → colombienne, français → française, mexicain → mexicaine*. Van en minúscula.

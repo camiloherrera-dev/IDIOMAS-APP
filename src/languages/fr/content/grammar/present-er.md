@@ -17,8 +17,8 @@ order: 121
 *parle, parles, parlent* suenan **igual** («parl»). Solo *nous* y *vous* se oyen distintos. Al escribir, la terminación depende del sujeto: hay que mirarlo.
 
 ## Detalles de ortografía
-- *manger → nous mang**e**ons*; *commencer → nous commen**ç**ons* (para mantener el sonido).
-- *se lever → je me l**è**ve*, *acheter → j'ach**è**te*, *appeler → j'appe**ll**e*.
+- _manger → nous mang**e**ons_; _commencer → nous commen**ç**ons_ (para mantener el sonido).
+- _se lever → je me l**è**ve_, _acheter → j'ach**è**te_, _appeler → j'appe**ll**e_.
 
 ## Ejemplos
 

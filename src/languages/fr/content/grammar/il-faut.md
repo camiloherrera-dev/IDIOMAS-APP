@@ -6,14 +6,14 @@ order: 134
 ---
 
 ## Il faut + infinitivo
-Impersonal (no cambia): *Il **faut** dormir. Il **faut** boire de l'eau.* = hay que…
+Impersonal (no cambia): _Il **faut** dormir. Il **faut** boire de l'eau._ = hay que…
 
 ## Devoir + infinitivo
 Personal: je **dois**, tu **dois**, il **doit**, nous **devons**, vous **devez**, ils **doivent**.
-*Tu **dois** prendre ce médicament.*
+_Tu **dois** prendre ce médicament._
 
 ## Negativo
-*Il **ne faut pas** fumer* = no se debe fumar (prohibido). *Tu **ne dois pas** sortir.*
+_Il **ne faut pas** fumer_ = no se debe fumar (prohibido). _Tu **ne dois pas** sortir._
 
 ## Ejemplos
 

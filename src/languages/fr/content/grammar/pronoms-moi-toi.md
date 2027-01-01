@@ -16,9 +16,9 @@ order: 112
 
 ## Cuándo se usan
 - Solos o para preguntar de vuelta: *Et toi ?* · *Moi aussi.*
-- Para marcar contraste, junto al sujeto: ***Moi**, je suis étudiant.*
-- Después de una preposición: *avec **lui**, pour **toi**, chez **moi*** (en mi casa).
-- Después de *c'est*: *C'est **moi**.*
+- Para marcar contraste, junto al sujeto: _**Moi**, je suis étudiant._
+- Después de una preposición: _avec **lui**, pour **toi**, chez **moi**_ (en mi casa).
+- Después de *c'est*: _C'est **moi**._
 
 ## Pronunciación
 *moi* «mua», *toi* «tua», *lui* «lüi», *eux* «ö».

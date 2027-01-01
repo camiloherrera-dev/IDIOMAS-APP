@@ -17,9 +17,9 @@ La raíz del **futur simple** + las terminaciones del **imparfait**.
 Irregulares (los mismos del futuro): *être → je serais, avoir → j'aurais, aller → j'irais, faire → je ferais, pouvoir → je pourrais, devoir → je devrais, vouloir → je voudrais*.
 
 ## Usos
-- Consejo: *Tu **devrais** dormir.*
-- Deseo: *J'**aimerais** manger mieux.*
-- Sugerencia: *On **pourrait** marcher.*
+- Consejo: _Tu **devrais** dormir._
+- Deseo: _J'**aimerais** manger mieux._
+- Sugerencia: _On **pourrait** marcher._
 - **Il faudrait** = habría que.
 
 ## Pronunciación

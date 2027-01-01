@@ -8,7 +8,7 @@ order: 314
 ## Sentimientos
 *je suis content que, je suis triste que, j'ai peur que, c'est dommage que* + **subjuntivo**.
 
-*Je suis content que tu **sois** là.*
+_Je suis content que tu **sois** là._
 
 ## Duda
 *je doute que, je ne crois pas que, je ne pense pas que* + **subjuntivo**.
@@ -16,8 +16,8 @@ order: 314
 ## Ojo: en afirmativo, indicativo
 | Indicativo | Subjuntivo |
 |---|---|
-| *Je crois qu'il **vient**.* | *Je ne crois pas qu'il **vienne**.* |
-| *J'espère que tu **vas** bien.* | *J'ai peur que tu **ailles** trop vite.* |
+| _Je crois qu'il **vient**._ | _Je ne crois pas qu'il **vienne**._ |
+| _J'espère que tu **vas** bien._ | _J'ai peur que tu **ailles** trop vite._ |
 
 *Espérer que* lleva indicativo.
 

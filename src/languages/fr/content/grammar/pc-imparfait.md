@@ -12,7 +12,7 @@ order: 213
 | una acción en curso | una acción puntual |
 | un hábito | una vez concreta |
 
-*Je **dormais** quand tu **as appelé**.* (Yo estaba durmiendo cuando llamaste.)
+_Je **dormais** quand tu **as appelé**._ (Yo estaba durmiendo cuando llamaste.)
 
 ## Pistas
 - Imparfait: *d'habitude, tous les jours, autrefois*.

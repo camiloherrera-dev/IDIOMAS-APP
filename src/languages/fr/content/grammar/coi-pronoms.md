@@ -6,7 +6,7 @@ order: 220
 ---
 
 ## A quién
-Reemplazan a **à + persona**: *Je parle à Paul → Je **lui** parle.*
+Reemplazan a **à + persona**: _Je parle à Paul → Je **lui** parle._
 
 | | |
 |---|---|

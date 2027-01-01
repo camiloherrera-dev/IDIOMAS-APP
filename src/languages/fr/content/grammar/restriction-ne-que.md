@@ -8,18 +8,18 @@ order: 338
 ## Ne… que = solo
 No es una negación: significa **solo, no más que**. **ne** va antes del verbo y **que** justo antes de lo que se limita.
 
-*Je **n'**ai **que** dix euros.* = Solo tengo diez euros.
+_Je **n**'ai **que** dix euros._ = Solo tengo diez euros.
 
-Es lo mismo que *J'ai **seulement** dix euros.*
+Es lo mismo que _J'ai **seulement** dix euros._
 
-Con *que* los artículos **no** cambian: *Il ne boit que **de l'**eau.*
+Con *que* los artículos **no** cambian: _Il ne boit que **de l**'eau._
 
 ## Ni… ni
 Niega dos cosas. El verbo lleva **ne** y no se pone *pas*.
 
-*Je **n'**aime **ni** le bus **ni** le métro.*
+_Je **n**'aime **ni** le bus **ni** le métro._
 
-Con *un, une, du, de la* el artículo desaparece: *Il n'a **ni** voiture **ni** vélo.*
+Con *un, une, du, de la* el artículo desaparece: _Il n'a **ni** voiture **ni** vélo._
 
 ## Al hablar
 Muchas veces se pierde el *ne*: *J'ai que dix euros.* Al escribir, ponlo.

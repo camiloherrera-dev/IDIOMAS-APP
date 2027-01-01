@@ -14,11 +14,11 @@ je **vais**, tu **vas**, il **va**, nous **allons**, vous **allez**, ils **vont*
 |---|---|
 | à + le = **au** | Je vais **au** cinéma. |
 | à + la = **à la** | Je vais **à la** gare. |
-| à + l' = **à l'** | Je vais **à l'**église. |
+| à + l' = **à l'** | Je vais **à l**'église. |
 | à + les = **aux** | Je vais **aux** toilettes. |
 
 ## Chez: a casa de
-*Je vais **chez** Marie.* (a casa de Marie) · *Je rentre **chez moi**.*
+_Je vais **chez** Marie._ (a casa de Marie) · _Je rentre **chez moi**._
 
 ## Ejemplos
 

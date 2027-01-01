@@ -9,15 +9,15 @@ order: 311
 
 | **c'est** + | **il / elle est** + |
 |---|---|
-| artículo o posesivo + sustantivo: *c'est **un** ami* | adjetivo solo: *il est **généreux*** |
-| nombre propio: *c'est **Paul*** | profesión sin artículo: *elle est **médecin*** |
-| pronombre tónico: *c'est **moi*** | lugar: *il est **à Lyon*** |
+| artículo o posesivo + sustantivo: _c'est **un** ami_ | adjetivo solo: _il est **généreux**_ |
+| nombre propio: _c'est **Paul**_ | profesión sin artículo: _elle est **médecin**_ |
+| pronombre tónico: _c'est **moi**_ | lugar: _il est **à Lyon**_ |
 
 ## Profesiones
-*Elle est avocate.* / *C'est **une** bonne avocate.*
+*Elle est avocate.* / _C'est **une** bonne avocate._
 
 ## Para comentar una idea
-***C'est** difficile. **C'est** vrai.* (no se habla de una persona concreta)
+_**C'est** difficile. **C'est** vrai._ (no se habla de una persona concreta)
 
 ## En plural
 *Ce sont mes amis* (al hablar también se oye *c'est mes amis*).

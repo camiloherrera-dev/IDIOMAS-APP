@@ -6,16 +6,16 @@ order: 219
 ---
 
 ## Antes del auxiliar
-En el passé composé el pronombre va delante de **avoir**: *Je **l'**ai vu. Je ne **les** ai pas pris.*
+En el passé composé el pronombre va delante de **avoir**: _Je **l**'ai vu. Je ne **les** ai pas pris._
 
 ## El participio concuerda
 Si el pronombre va antes, el participio toma su género y número:
 
 | | |
 |---|---|
-| *la valise* | *Je l'ai pris**e**.* |
+| *la valise* | _Je l'ai pris**e**._ |
 | *les billets* | *Je les ai pris.* |
-| *les clés* | *Je les ai pris**es**.* |
+| *les clés* | _Je les ai pris**es**._ |
 
 ## Pronunciación
 La mayoría de las veces la concordancia no se oye (*vu, vue*). Sí se oye en *pris → prise*, *mis → mise*.

@@ -7,19 +7,19 @@ order: 227
 
 ## En afirmativo: después, con guion
 El pronombre va **detrás del verbo**, unido con un guion:
-- *Mets le sel → Mets-**le**.* (ponlo)
-- *Coupe la carotte → Coupe-**la**.* (córtala)
-- *Épluche les oignons → Épluche-**les**.* (pélalos)
-- *Prends du pain → Prends-**en**.* (coge)
+- _Mets le sel → Mets-**le**._ (ponlo)
+- _Coupe la carotte → Coupe-**la**._ (córtala)
+- _Épluche les oignons → Épluche-**les**._ (pélalos)
+- _Prends du pain → Prends-**en**._ (coge)
 
 ## En negativo: antes, sin guion
-*Ne **le** mets pas.* · *Ne **la** coupe pas.* · *N'**en** prends pas.*
+_Ne **le** mets pas._ · _Ne **la** coupe pas._ · _N'**en** prends pas._
 
 ## La s de los verbos en -er
-El imperativo de *tu* pierde la s (*coupe, mange*), pero la recupera delante de **en**: *mange**s**-en*.
+El imperativo de *tu* pierde la s (*coupe, mange*), pero la recupera delante de **en**: _mange**s**-en_.
 
 ## Me y te
-Después del verbo se vuelven **moi** y **toi**: *Aide-**moi** !*
+Después del verbo se vuelven **moi** y **toi**: _Aide-**moi** !_
 
 ## Pronunciación
 La unión se oye: *prends-en* («prã-zã»), *manges-en* («mãj-zã»).

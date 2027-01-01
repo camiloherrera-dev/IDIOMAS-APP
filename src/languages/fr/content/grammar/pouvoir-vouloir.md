@@ -17,7 +17,7 @@ order: 129
 | ils **peuvent** | ils **veulent** | ils **savent** |
 
 ## + infinitivo
-*Je **peux** venir. Tu **veux** sortir ? Elle **sait** nager.*
+_Je **peux** venir. Tu **veux** sortir ? Elle **sait** nager._
 
 ## Cortesía
 *Je voudrais…* (quisiera) es más amable que *je veux*.

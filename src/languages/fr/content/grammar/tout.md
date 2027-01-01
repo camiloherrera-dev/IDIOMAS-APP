@@ -12,10 +12,10 @@ order: 230
 | masculino | **tout** le film | **tous** les films |
 | femenino | **toute** la salle | **toutes** les séries |
 
-Después de *tout* va el artículo (o un posesivo, o *ce*): ***tous mes** amis*, ***toute cette** histoire*.
+Después de *tout* va el artículo (o un posesivo, o *ce*): _**tous mes** amis_, _**toute cette** histoire_.
 
 ## Expresiones útiles
-- **tout le monde** = todo el mundo (verbo en singular: *tout le monde **aime***)
+- **tout le monde** = todo el mundo (verbo en singular: _tout le monde **aime**_)
 - **tous les jours** = todos los días
 - **tout** solo = todo: *Tout va bien.*
 

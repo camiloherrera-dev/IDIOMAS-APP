@@ -1,3 +1,4 @@
+import { marked } from 'marked';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { buildContent } from '@/core/content/build';
 import { CORE_PLUGINS } from '@/core/exercises';
@@ -147,6 +148,17 @@ describe('curso de francés', () => {
     const phrase = parseSentence({ text: 'Je suis arrivé [il y a] trois jours.' });
     expect(phrase.find((t) => t.focus)?.word).toBe('il y a');
     expect(sentenceWords(phrase)).toEqual(['Je', 'suis', 'arrivé', 'il', 'y', 'a', 'trois', 'jours']);
+  });
+
+  it('las guías no dejan asteriscos sueltos en pantalla', () => {
+    const loose = content.guides.flatMap((g) =>
+      String(marked.parse(g.body.replace(/```[\s\S]*?```/g, ''), { async: false }))
+        .replace(/<[^>]+>/g, '')
+        .split('\n')
+        .filter((l) => l.includes('*') || /(^|\s)_|_(\s|$)/.test(l))
+        .map((l) => `${g.id}: ${l}`),
+    );
+    expect(loose).toEqual([]);
   });
 
   it('las guías enlazadas existen', () => {

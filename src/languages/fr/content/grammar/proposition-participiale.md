@@ -10,12 +10,12 @@ Un participio con **su propio sujeto** reemplaza una frase con *quand* o *parce 
 
 | cláusula | equivale a |
 |---|---|
-| ***Une fois le projet terminé**, nous partirons.* | quand le projet sera terminé |
-| ***La décision prise**, tout a changé.* | après que la décision a été prise |
-| ***La pluie tombant**, nous sommes rentrés.* | comme la pluie tombait |
+| _**Une fois le projet terminé**, nous partirons._ | quand le projet sera terminé |
+| _**La décision prise**, tout a changé._ | après que la décision a été prise |
+| _**La pluie tombant**, nous sommes rentrés._ | comme la pluie tombait |
 
 ## Concordancia
-El participio pasado concuerda con su sujeto: *une fois **les lois votées***.
+El participio pasado concuerda con su sujeto: _une fois **les lois votées**_.
 El participio presente no cambia.
 
 ## Ojo

@@ -15,7 +15,7 @@ En registro formal el verbo va **antes** del sujeto, unido con guion.
 | il y a… ? | **y a-t-il** … ? |
 
 - Con *il, elle, on* se añade **-t-** si el verbo termina en vocal: *a-t-il*, *propose-t-elle*.
-- Con sustantivo, se repite el pronombre: *Le dossier **est-il** complet ?*
+- Con sustantivo, se repite el pronombre: _Le dossier **est-il** complet ?_
 - Con *je* casi solo se usa **puis-je**.
 
 ## Pedir con cortesía

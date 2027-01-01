@@ -8,12 +8,12 @@ order: 217
 ## El más, el menos
 Se pone el artículo delante de **plus** o **moins**: **le / la / les** + **plus / moins** + adjetivo.
 
-*C'est le modèle **le plus** léger. C'est la marque **la moins** chère.*
+_C'est le modèle **le plus** léger. C'est la marque **la moins** chère._
 
 El artículo concuerda con el sustantivo. Si el adjetivo va antes del sustantivo, se dice una sola vez: *le plus grand magasin*.
 
 ## «De» y no «en»
-*le plus beau magasin **de** la ville* = la tienda más bonita de la ciudad.
+_le plus beau magasin **de** la ville_ = la tienda más bonita de la ciudad.
 
 ## Mejor y peor
 **le meilleur, la meilleure** (el mejor) · **le mieux** (con verbos) · **le pire** (el peor).

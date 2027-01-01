@@ -7,7 +7,7 @@ order: 224
 
 ## Y = allí, ahí
 **Y** reemplaza un lugar del que ya se habló, para no repetirlo:
-*Tu vas à la cave ? Oui, j'**y** vais.* (= al sótano)
+_Tu vas à la cave ? Oui, j'**y** vais._ (= al sótano)
 
 Suele reemplazar lo que empieza con **à, chez, dans, en, sur**: *à Lyon, chez Paul, dans le salon, en France*.
 
@@ -21,7 +21,7 @@ Suele reemplazar lo que empieza con **à, chez, dans, en, sur**: *à Lyon, chez 
 | passé composé | J'**y** suis allé. |
 
 ## Ojo
-*Je vais à Paris → J'**y** vais.* No se puede decir solo «je vais»: el francés necesita el lugar o **y**.
+_Je vais à Paris → J'**y** vais._ No se puede decir solo «je vais»: el francés necesita el lugar o **y**.
 
 ## Pronunciación
 *y* suena «i». Se une con lo anterior: *j'y vais* («ji ve»), *on y va* («õ-ni-va», «¡vamos!»).

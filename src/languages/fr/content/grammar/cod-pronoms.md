@@ -15,11 +15,11 @@ order: 218
 | **les** | los / las |
 
 ## Dónde van
-Antes del verbo conjugado: *Ma valise ? Je **la** laisse ici.*
+Antes del verbo conjugado: _Ma valise ? Je **la** laisse ici._
 
-En la negación, dentro de **ne… pas**: *Je ne **le** vois pas.*
+En la negación, dentro de **ne… pas**: _Je ne **le** vois pas._
 
-Con **verbo + infinitivo**, delante del infinitivo: *Je vais **le** prendre. Vous pouvez **la** garder ?*
+Con **verbo + infinitivo**, delante del infinitivo: _Je vais **le** prendre. Vous pouvez **la** garder ?_
 
 ## Pronunciación
 *je le* suele sonar «jöl» al hablar. *les* se une con z delante de vocal: *je les ai* («jö lez-e»).

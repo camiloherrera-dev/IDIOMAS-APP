@@ -6,10 +6,10 @@ order: 333
 ---
 
 ## Mismo sujeto: infinitivo
-**pour** o **afin de** + infinitivo: *Je marche **pour** rester en forme.*
+**pour** o **afin de** + infinitivo: _Je marche **pour** rester en forme._
 
 ## Sujeto distinto: subjuntivo
-**pour que** o **afin que** + subjuntivo: *Je parle lentement **pour que** tu **comprennes**.*
+**pour que** o **afin que** + subjuntivo: _Je parle lentement **pour que** tu **comprennes**._
 
 | | indicativo | subjuntivo |
 |---|---|---|

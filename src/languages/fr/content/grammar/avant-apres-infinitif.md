@@ -6,21 +6,21 @@ order: 331
 ---
 
 ## Antes
-**avant de** + infinitivo: *Lave-toi les mains **avant de** manger.*
+**avant de** + infinitivo: _Lave-toi les mains **avant de** manger._
 
 ## Después
 **après** + **avoir** o **être** (en infinitivo) + participio. En español se suele decir «después de comer»; en francés lo normal es decir «después de haber comido».
 
 | | |
 |---|---|
-| *après **avoir** mangé* | después de comer |
-| *après **être** parti(e)* | después de irse |
-| *après **s'être** levé(e)* | después de levantarse |
+| _après **avoir** mangé_ | después de comer |
+| _après **être** parti(e)_ | después de irse |
+| _après **s'être** levé(e)_ | después de levantarse |
 
 Se usa **être** con los mismos verbos que en el passé composé, y el participio concuerda: *Après être arrivée, elle a appelé.*
 
 ## Condición
-Las dos acciones son de **la misma persona**. Lo normal es el infinitivo pasado: *après **avoir mangé*** (*après manger* solo se oye como expresión fija, coloquial).
+Las dos acciones son de **la misma persona**. Lo normal es el infinitivo pasado: _après **avoir mangé**_ (*après manger* solo se oye como expresión fija, coloquial).
 
 ## Ejemplos
 

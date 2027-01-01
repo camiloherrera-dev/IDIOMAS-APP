@@ -25,7 +25,7 @@ order: 431
 **Sans doute** es «seguramente, probablemente», no «sin duda». «Sin ninguna duda» es *sans aucun doute*.
 
 ## El condicional de la noticia sin confirmar
-*La mairie **aurait** renoncé au projet.* = Al parecer, la alcaldía habría desistido.
+_La mairie **aurait** renoncé au projet._ = Al parecer, la alcaldía habría desistido.
 
 ## Ejemplos
 

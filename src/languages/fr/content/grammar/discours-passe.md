@@ -19,8 +19,8 @@ El **plus-que-parfait** es *avoir* o *être* en imparfait + participio: *j'avais
 El imparfait no cambia: « J'**étais** malade. » → qu'il **était** malade. También cambian las palabras de tiempo: *demain* → *le lendemain*, *hier* → *la veille*, *aujourd'hui* → *ce jour-là*.
 
 ## Preguntas
-- Sí o no: **si**. *Elle a demandé **si** j'avais fini.*
-- Con interrogativo: *Il a demandé **où** j'habitais.*
+- Sí o no: **si**. _Elle a demandé **si** j'avais fini._
+- Con interrogativo: _Il a demandé **où** j'habitais._
 
 El orden es el de una frase normal, sin *est-ce que*.
 

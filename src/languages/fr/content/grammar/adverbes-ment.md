@@ -15,12 +15,12 @@ Femenino del adjetivo + **-ment** (como «-mente»):
 | heureux | heureuse | **heureusement** |
 
 ## Casos especiales
-- Si el masculino termina en vocal: *vrai → **vraiment**, poli → **poliment***
-- **-ant → -amment**: *courant → **couramment***
-- **-ent → -emment**: *évident → **évidemment***
+- Si el masculino termina en vocal: _vrai → **vraiment**, poli → **poliment**_
+- **-ant → -amment**: _courant → **couramment**_
+- **-ent → -emment**: _évident → **évidemment**_
 
 ## Dónde va
-Con un verbo, después de él: *Il parle **lentement**.*
+Con un verbo, después de él: _Il parle **lentement**._
 
 ## Pronunciación
 *-ment* es nasal («mã»). *-emment* y *-amment* suenan igual: «amã».

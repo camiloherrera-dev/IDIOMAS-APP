@@ -14,7 +14,7 @@ order: 118
 Casi todos van **después**: *une femme drôle*. Unos pocos, cortos y muy usados, van **antes**: *beau, joli, grand, petit, jeune, vieux, bon, mauvais, nouveau*: *un petit appartement*.
 
 ## Irregulares
-*beau → belle, vieux → vieille*. Delante de vocal: *un **bel** enfant, un **vieil** ami*.
+*beau → belle, vieux → vieille*. Delante de vocal: _un **bel** enfant, un **vieil** ami_.
 
 ## Pronunciación
 La e del femenino hace sonar la consonante: *petit* («petí») / *petite* («petit»).

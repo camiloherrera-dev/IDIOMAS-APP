@@ -14,17 +14,17 @@ Toma la forma de **nous** en presente, quita **-ons** y añade **-ant**. Delante
 | nous faisons | **en faisant** |
 | nous voyageons | **en voyageant** |
 
-Irregulares: *être → **étant**, avoir → **ayant**, savoir → **sachant***.
+Irregulares: _être → **étant**, avoir → **ayant**, savoir → **sachant**_.
 
 ## Para qué sirve
 | Uso | Ejemplo |
 |---|---|
-| al mismo tiempo | *Il chante **en cuisinant**.* |
-| manera | *J'apprends **en écoutant** la radio.* |
-| condición | ***En partant** tôt, tu arriveras à l'heure.* |
+| al mismo tiempo | _Il chante **en cuisinant**._ |
+| manera | _J'apprends **en écoutant** la radio._ |
+| condición | _**En partant** tôt, tu arriveras à l'heure._ |
 
 ## Ojo
-El sujeto de las dos acciones es **el mismo**. Con pronominales el pronombre cambia: *en **me** promenant*.
+El sujeto de las dos acciones es **el mismo**. Con pronominales el pronombre cambia: _en **me** promenant_.
 
 ## Pronunciación
 *-ant* es nasal y la **t** no suena. Antes de vocal, *en* se enlaza: *en arrivant* suena «ã-narivã».

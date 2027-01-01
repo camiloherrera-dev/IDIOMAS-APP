@@ -15,13 +15,13 @@ order: 427
 | **en cas de** | sustantivo (sin artículo) | en caso de |
 
 ## Ojo con el español
-*Au cas où* **no** lleva subjuntivo: *Prends ta carte au cas où on te la **demanderait**.* (por si te la piden)
+*Au cas où* **no** lleva subjuntivo: _Prends ta carte au cas où on te la **demanderait**._ (por si te la piden)
 
 ## Mismo sujeto
-Si el sujeto no cambia, se prefiere **à condition de** o **à moins de** + infinitivo: *Tu peux voter à condition **d'**avoir dix-huit ans.*
+Si el sujeto no cambia, se prefiere **à condition de** o **à moins de** + infinitivo: _Tu peux voter à condition **d**'avoir dix-huit ans._
 
 ## El «ne» de adorno
-En registro cuidado se oye *à moins qu'il **ne** pleuve*: ese *ne* no niega nada.
+En registro cuidado se oye _à moins qu'il **ne** pleuve_: ese *ne* no niega nada.
 
 ## Pronunciación
 *au cas où* se dice seguido, «o-ka-u»; *pourvu que* suena «pur-vü ke».

@@ -6,18 +6,18 @@ order: 124
 ---
 
 ## Una cantidad que no se cuenta
-El español dice «como pan»; el francés necesita un artículo: *Je mange **du** pain.*
+El español dice «como pan»; el francés necesita un artículo: _Je mange **du** pain._
 
 | masculino | femenino | delante de vocal | plural |
 |---|---|---|---|
-| **du** pain | **de la** viande | **de l'**eau | **des** légumes |
+| **du** pain | **de la** viande | **de l**'eau | **des** légumes |
 
 ## Negativo y cantidades: de
-- *Je ne mange pas **de** viande.*
-- *beaucoup **de** sucre, un peu **de** lait, une bouteille **d'**eau*
+- _Je ne mange pas **de** viande._
+- _beaucoup **de** sucre, un peu **de** lait, une bouteille **d**'eau_
 
 ## Con aimer, adorer, détester: el definido
-*J'aime **le** fromage* (el queso en general), pero *Je mange **du** fromage* (una parte).
+_J'aime **le** fromage_ (el queso en general), pero _Je mange **du** fromage_ (una parte).
 
 ## Ejemplos
 

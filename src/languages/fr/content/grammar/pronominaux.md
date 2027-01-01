@@ -11,7 +11,7 @@ order: 120
 Delante de vocal: **m', t', s'** → *je m'habille, il s'appelle*.
 
 ## Negativo
-*Je **ne** me lève **pas** tôt.* (*ne* va antes del pronombre)
+_Je **ne** me lève **pas** tôt._ (*ne* va antes del pronombre)
 
 ## No siempre coinciden con el español
 *se promener* = pasear; *se reposer* = descansar; *se réveiller* = despertarse.

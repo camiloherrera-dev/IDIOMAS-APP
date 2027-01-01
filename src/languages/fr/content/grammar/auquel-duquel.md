@@ -15,12 +15,12 @@ order: 424
 | lesquelles | **auxquelles** | **desquelles** |
 
 ## Cuándo se usan
-- Verbos con **à**: *le problème **auquel** je pense*.
-- Locuciones con **de**: *la place **à côté de laquelle** se trouve la gare*; *le parc **au milieu duquel** il y a un lac*.
-- **grâce auquel**: *un bus **grâce auquel** je gagne du temps*.
+- Verbos con **à**: _le problème **auquel** je pense_.
+- Locuciones con **de**: _la place **à côté de laquelle** se trouve la gare_; _le parc **au milieu duquel** il y a un lac_.
+- **grâce auquel**: _un bus **grâce auquel** je gagne du temps_.
 
 ## Ojo
-Con **de** a secas (sin otra preposición delante) se usa **dont**: *le projet **dont** je parle*, no *duquel*. Con *à côté de, au milieu de, près de* no vale *dont*: va **duquel** o **de laquelle**.
+Con **de** a secas (sin otra preposición delante) se usa **dont**: _le projet **dont** je parle_, no *duquel*. Con *à côté de, au milieu de, près de* no vale *dont*: va **duquel** o **de laquelle**.
 
 ## Pronunciación
 *auquel* suena «o-kel»; en *auxquels* la **x** no suena.

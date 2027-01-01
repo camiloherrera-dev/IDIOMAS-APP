@@ -15,17 +15,17 @@ order: 310
 | elle | **elle** | elles | **elles** |
 
 ## Cuándo se usan
-- **Después de preposición**: *avec **moi**, pour **toi**, chez **eux***.
-- **Para insistir**: ***Moi**, je préfère rester.*
-- **Después de c'est**: *C'est **lui**.*
-- **Solos o en comparaciones**: *Qui ? **Moi**. / plus grand que **toi**.*
+- **Después de preposición**: _avec **moi**, pour **toi**, chez **eux**_.
+- **Para insistir**: _**Moi**, je préfère rester._
+- **Después de c'est**: _C'est **lui**._
+- **Solos o en comparaciones**: _Qui ? **Moi**. / plus grand que **toi**._
 
 ## Yo mismo y es mío
-- **-même** = mismo: ***moi-même**, **toi-même**, **lui-même**, **elle-même**.* *Je l'ai fait **moi-même**.*
-- **être à** + tónico = ser de alguien: *Ce sac est **à moi**. / C'est **à toi** ?*
+- **-même** = mismo: _**moi-même**, **toi-même**, **lui-même**, **elle-même**._ _Je l'ai fait **moi-même**._
+- **être à** + tónico = ser de alguien: _Ce sac est **à moi**. / C'est **à toi** ?_
 
 ## También y tampoco
-Frase afirmativa: ***moi aussi***. Frase negativa: ***moi non plus***.
+Frase afirmativa: _**moi aussi**_. Frase negativa: _**moi non plus**_.
 
 ## Pronunciación
 En *chez eux* se hace el enlace: «shé-zö».

@@ -17,14 +17,14 @@ order: 324
 
 ## Trucos
 - Después de **qui** viene casi siempre el verbo.
-- Después de **que** viene el sujeto: *que **je** prends*.
+- Después de **que** viene el sujeto: _que **je** prends_.
 - *Qui* nunca se apostrofa; *que* sí: *qu'il*.
 
 ## ¿Lequel? (¿cuál?)
-Para preguntar cuál de varios: **lequel, laquelle, lesquels, lesquelles**. *J'ai deux vélos. **Lequel** tu veux ?*
+Para preguntar cuál de varios: **lequel, laquelle, lesquels, lesquelles**. _J'ai deux vélos. **Lequel** tu veux ?_
 
 ## Où también para el tiempo
-*Le jour **où** les travaux ont commencé.* En español decimos «el día en que».
+_Le jour **où** les travaux ont commencé._ En español decimos «el día en que».
 
 ## Ejemplos
 

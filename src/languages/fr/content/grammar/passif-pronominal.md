@@ -10,21 +10,21 @@ Un verbo **pronominal** con un sujeto que es cosa puede tener sentido pasivo. No
 
 | frase | sentido |
 |---|---|
-| *Ce livre **se vend** bien.* | se vende bien |
-| *Ça ne **se fait** pas.* | eso no se hace (está mal visto) |
-| *Ce mot **se prononce** comment ?* | cómo se pronuncia |
+| _Ce livre **se vend** bien._ | se vende bien |
+| _Ça ne **se fait** pas._ | eso no se hace (está mal visto) |
+| _Ce mot **se prononce** comment ?_ | cómo se pronuncia |
 
 ## Cuándo se usa
 Para costumbres, reglas generales y características: *Ce vin se boit frais.*
 
 ## En pasado
-Con **être**, y concuerda con el sujeto: *Les billets **se sont vendus** vite.*
+Con **être**, y concuerda con el sujeto: _Les billets **se sont vendus** vite._
 
 ## Ojo
 No se usa con **par**. Si quieres decir quién lo hace, usa la pasiva: *Il est vendu par la société.*
 
 ## Concordancia
-En el pasado, si el pronombre es el objeto directo, el participio concuerda: *elle s'est **levée***; si el objeto va después, no: *elle s'est **lavé** les mains*.
+En el pasado, si el pronombre es el objeto directo, el participio concuerda: _elle s'est **levée**_; si el objeto va después, no: _elle s'est **lavé** les mains_.
 
 ## Pronunciación
 Al hablar, *ça ne se fait pas* suele sonar «sa s' fé pa».

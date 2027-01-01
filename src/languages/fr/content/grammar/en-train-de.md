@@ -14,13 +14,13 @@ El francés no tiene «estoy comiendo»: el presente basta (*je mange*). Para in
 | tu **es en train de** | vous **êtes en train de** |
 | il / elle / on **est en train de** | ils / elles **sont en train de** |
 
-Delante de vocal, *de* se vuelve **d'**: *Il est en train **d'**écrire.*
+Delante de vocal, *de* se vuelve **d'**: _Il est en train **d**'écrire._
 
 ## En pasado
-Se usa en imparfait: *J'**étais** en train de dormir* (estaba durmiendo).
+Se usa en imparfait: _J'**étais** en train de dormir_ (estaba durmiendo).
 
 ## Ojo
-No tiene nada que ver con el tren, aunque se escriba igual. El pronombre va delante del infinitivo: *je suis en train de **le** faire*.
+No tiene nada que ver con el tren, aunque se escriba igual. El pronombre va delante del infinitivo: _je suis en train de **le** faire_.
 
 ## Pronunciación
 *en train de* suena «ã trẽ dö».

@@ -6,7 +6,7 @@ order: 316
 ---
 
 ## Para qué sirve
-Cuenta algo que ya **había pasado** antes de otro momento del pasado: *Quand je suis arrivé, le train **était parti**.*
+Cuenta algo que ya **había pasado** antes de otro momento del pasado: _Quand je suis arrivé, le train **était parti**._
 
 ## Cómo se forma
 Auxiliar **avoir** o **être** en imparfait + participio.
