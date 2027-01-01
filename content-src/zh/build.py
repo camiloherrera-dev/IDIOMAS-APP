@@ -570,8 +570,22 @@ for lv in LEVELS:
         allow = max(3, round(len(r['words']) * 0.08))
         need = len(units) // 3
         while need < len(units) - 1 and sum(1 for o in own if o > need) > allow: need += 1
-        r_at[need].append(r)
-        if REPORT: print(f"  lectura h{lv} «{r['title']}» → unidad {need + 1}/{len(units)}")
+        r['need'] = need
+    order = list(readings[lv])
+    if lv >= 5:
+        # HSK 5 tiene decenas de lecturas y casi todas «caben» en la primera unidad posible: se amontonaban 20
+        # seguidas. Se ordenan de corta a larga y se reparten hasta el final, sin adelantar ninguna a su vocabulario
+        order.sort(key=lambda r: (r['chars'], r['n']))
+        first = len(units) // 3
+        slots = [first + int((i + 0.5) * (len(units) - first) / len(order)) for i in range(len(order))]
+        for i in range(len(order)):
+            # si a esta posición no le toca todavía la lectura que sigue, pasa antes la primera que sí
+            j = next((k for k in range(i, len(order)) if order[k]['need'] <= slots[i]), i)
+            order.insert(i, order.pop(j))
+            order[i]['need'] = max(order[i]['need'], slots[i])
+    for r in order:
+        r_at[r['need']].append(r)
+        if REPORT: print(f"  lectura h{lv} «{r['title']}» → unidad {r['need'] + 1}/{len(units)} ({r['chars']} caracteres)")
     for ui, u in enumerate(units):
         lessons = []
         # ids estables: solo las de vocabulario se numeran dentro de la unidad; las demás llevan

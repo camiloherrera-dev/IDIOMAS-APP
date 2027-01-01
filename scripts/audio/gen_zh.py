@@ -321,6 +321,40 @@ def main():
                 return Audio(np.concatenate(joined), 24000)
         return None
 
+    CARRIERS = ['我说“{}”。', '这个字读“{}”。', '他写了一个“{}”。']
+
+    def carrier(key, text):
+        """
+        Último recurso para sílabas y palabras cortas (1 a 4 caracteres) que ninguna voz dice limpias sueltas: el
+        modelo pronuncia mal el tono de una sílaba aislada (鞋 se oye 写 o 谢), pero dentro de una frase lo dice
+        bien. Se genera «我说“鞋”。», se comprueba la frase entera CON tonos y se recorta la palabra del final.
+        """
+        from pypinyin import Style
+        han = re.sub(r'[^\u4e00-\u9fff]', '', text)
+        if '|' in key or not 1 <= len(han) <= 4 or han != text: return None
+        t3 = lambda t: lazy_pinyin(t, style=Style.TONE3, neutral_tone_with_five=True)
+        sids = []
+        for sid, _, _ in voice_order(key) + rescue_order(key):
+            if sid not in sids: sids.append(sid)
+        for sid in sids:
+            for car in CARRIERS:
+                for speed in (BASE_SPEED, 0.8):
+                    full = re.sub(r'[^\u4e00-\u9fff]', '', car.format(han))
+                    a = tts.generate(car.format(han), sid=sid, speed=speed)
+                    sr = a.sample_rate
+                    x = np.concatenate([np.zeros(int(0.4 * sr), np.float32), np.array(a.samples, np.float32), np.zeros(int(0.5 * sr), np.float32)])
+                    st = rec.create_stream(); st.accept_waveform(sr, x); rec.decode_stream(st)
+                    tk = [(t, ts) for t, ts in zip(st.result.tokens, st.result.timestamps) if re.fullmatch(r'[\u4e00-\u9fff]', t)]
+                    if len(tk) != len(full) or t3(''.join(t for t, _ in tk)) != t3(full): continue
+                    cut = x[max(0, int((tk[-len(han)][1] - 0.03) * sr)):].copy()
+                    nz = np.nonzero(np.abs(cut) > 0.02 * np.abs(cut).max())[0]
+                    if len(nz) == 0: continue
+                    cut = cut[max(0, nz[0] - int(0.015 * sr)): nz[-1] + int(0.08 * sr)]
+                    f = int(0.012 * sr); cut[:f] *= np.linspace(0, 1, f, dtype=np.float32)
+                    if len(cut) < int(0.18 * sr) * len(han): continue  # recorte demasiado corto: se comió la palabra
+                    return Audio(cut, sr)
+        return None
+
     keys = set()
     for lv in levels:
         t, v = keys_for(lv); keys |= t | v
@@ -359,6 +393,8 @@ def main():
         else:
             # el recorte de sílabas sueltas es caro: solo en la pasada de rescate
             chosen = mono(text, reading or None) if rec and rescue and len(text) == 1 else None
+            if chosen is None and rescue and rec and not is_long:
+                chosen = carrier(key, text)
             if chosen is None:
                 failed[key] = True
                 json.dump(failed, open(fpath, 'w', encoding='utf-8'), ensure_ascii=False)
