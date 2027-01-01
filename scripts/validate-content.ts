@@ -116,11 +116,13 @@ async function validateLanguage(id: string) {
         warn(where, 'menos de 4 palabras: los ejercicios generados tendrán pocas opciones');
       lesson.sentences.forEach((sn, i) => {
         const at = `${where} › frase ${i + 1}`;
-        const tokens = sn.text.split(' ').filter(Boolean);
+        // un hueco de varias palabras («[il y a]») cuenta como una sola ficha
+        const tokens = sn.text.match(/(?:\[[^\]]*\]|[^ [\]]|[[\]])+/g) ?? [];
         if (tokens.length < 2) err(at, 'la frase debe venir separada en palabras');
-        const focus = tokens.filter((t) => t.startsWith('['));
+        const focus = tokens.filter((t) => t.includes('['));
         if (focus.length === 0) err(at, 'falta marcar la palabra foco con [corchetes]');
-        for (const t of focus) if (!/^\[[^\[\]]+\][^\[\]]*$/.test(t)) err(at, `corchetes mal cerrados en "${t}"`);
+        for (const t of focus)
+          if (!/^(?:\p{L}*['’])?(?:\[[^\[\]]+\][^\[\]]*)+$/u.test(t)) err(at, `corchetes mal cerrados en "${t}"`);
         if (sn.reading && sn.reading.split(' ').length < 2) warn(at, 'la lectura parece incompleta');
       });
 

@@ -126,7 +126,7 @@ for lv in LEVELS:
             elif k == 'ff': term['extra']['falseFriend'] = v in YES
             elif k == 'pos': term['pos'] = v
             elif k == 'tags': term['tags'] = [x.strip() for x in v.split(',') if x.strip()]
-            elif k == 'n': term['notes'] = v
+            elif k == 'n': term['notes'] = f"{term['notes']} {v}" if term.get('notes') else v
             elif k == 'ej':
                 de, sep, es = v.partition(' = ')
                 if not sep: errors.append(f'{where}: el ejemplo necesita «francés = español»'); continue
@@ -205,6 +205,8 @@ def level_of_order(i): return lessons_flat[i][0]['level']
 
 # ---------------------------------------------------------------- frases en contexto
 FOCUS = re.compile(r'\[([^\]=]+)(?:=([^\]]+))?\]')
+ELIDED_SPACE = re.compile(r"'(\]?)\s+(?=[\w\[])")     # «[n'] habite», «de l' eau» → pegado
+TOKEN = re.compile(r'(?:\[[^\]]*\]|[^\s\[\]]|[\[\]])+')   # un hueco de varias palabras es una sola ficha
 
 
 def find_term(surface, hint, where):
@@ -224,25 +226,31 @@ def find_term(surface, hint, where):
     return None
 
 
+def glue_elision(text):
+    return ELIDED_SPACE.sub(r"'\1", text)
+
+
 def parse_sentence(line, where, resolve=True):
     """→ (texto con [foco], texto llano, traducción, términos foco) o None"""
     if '|' not in line: errors.append(f'{where}: falta la traducción: {line}'); return None
     de, es = [x.strip() for x in line.split('|', 1)]
-    de = norm(de)
+    de = glue_elision(norm(de))
     focus = []
     def mark(m):
         if resolve:
             t = find_term(m.group(1).strip(), (m.group(2) or '').strip(), where)
             if t: focus.append(t)
-        return ' '.join(f'[{w}]' for w in m.group(1).split())
+        # en las frases de vocabulario cada palabra es un hueco; en gramática el tramo entero es uno solo
+        return ' '.join(f'[{w}]' for w in m.group(1).split()) if resolve else f"[{' '.join(m.group(1).split())}]"
     text = FOCUS.sub(mark, de)
-    # elisión: «m'[appelle]» → «[m'appelle]» (la app trata la palabra con su partícula como una sola)
-    text = re.sub(r"(?<![\w\]])([A-Za-zÀ-ÿ]+')\[([^\]]+)\]", r"[\1\2]", text)
+    # elisión: «m'[appelle]» → «[m'appelle]» (la app trata la palabra con su partícula como una sola). En gramática
+    # no: «J'[ai]» deja la partícula fuera del hueco, para que no delate la respuesta entre las opciones
+    if resolve: text = re.sub(r"(?<![\w\]])([A-Za-zÀ-ÿ]+')\[([^\]]+)\]", r"[\1\2]", text)
     # guion: «Mets-[le]» → «[Mets-le]», «vas-[tu]» → «[vas-tu]»
     text = re.sub(r"(?<![\w\]])([A-Za-zÀ-ÿ'-]+-)\[([^\]]+)\]", r"[\1\2]", text)
     if '[' not in text: errors.append(f'{where}: sin palabra foco: {de}'); return None
-    for tok in text.split():
-        if '[' in tok and not re.fullmatch(r'[^\[\]]*\[[^\[\]]+\][^\[\]]*', tok): errors.append(f'{where}: corchetes mal puestos en «{tok}»')
+    for tok in TOKEN.findall(text):
+        if '[' in tok and not re.fullmatch(r"[^\[\]]*(?:\[[^\[\]]+'\])?[^\[\]]*\[[^\[\]]+\][^\[\]]*", tok): errors.append(f'{where}: corchetes mal puestos en «{tok}»')
     return text, re.sub(r'[\[\]]', '', text), es, focus
 
 
@@ -304,7 +312,8 @@ for lv in LEVELS:
         body, sents, choices, lesson_title, order = [], [], [], None, None
         for line in b['lines']:
             if line.startswith('>'): body.append(line[2:] if line[1:2] == ' ' else line[1:])
-            elif line.startswith('c:'): choices += line[2:].split()
+            elif line.startswith('c:'):     # con « | » las opciones pueden tener varias palabras
+                choices += [c.strip() for c in line[2:].split('|') if c.strip()] if ' | ' in line else line[2:].split()
             elif line.startswith('t:'): lesson_title = line[2:].strip()
             elif line.startswith('o:'): order = int(line[2:])
             elif line.strip() and not line.startswith('#'):
@@ -498,8 +507,11 @@ FREE_ORDER = re.compile(r"\b(hier|demain|aujourd'hui|maintenant|souvent|toujours
                         r"avant|en (été|avril|\d+)|très|trop|déjà|week-end|ensemble)\b", re.I)
 _spec = importlib.util.spec_from_file_location('banco', os.path.join(HERE, '..', 'en', 'banco.py'))
 banco = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(banco)
-bank = {lv: banco.load(((w, norm(l)) for w, l in read_lines('repaso', lv)), {g['id'] for g in grammar[lv]},
+bank = {lv: banco.load(((w, glue_elision(norm(l))) for w, l in read_lines('repaso', lv)), {g['id'] for g in grammar[lv]},
                        lambda t, where, lv=lv: lx.check(t, lv, where, warnings, cognates_used), FREE_ORDER, warnings.append) for lv in LEVELS[:3]}
+# el banco (común con el inglés) parte el hueco por palabras; en francés es uno solo
+for items in (i for lv in LEVELS[:3] for i in bank[lv].values()):
+    for item in items: item['text'] = item['text'].replace('] [', ' ')
 for lv in LEVELS[:3]:
     for g in grammar[lv]:
         if bank[lv] and g['id'] not in bank[lv]: warnings.append(f"repaso/{lv.lower()}.txt: falta el punto «{g['id']}»")

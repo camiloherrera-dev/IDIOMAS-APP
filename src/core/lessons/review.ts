@@ -1,5 +1,5 @@
 import type { ExerciseData, LanguagePack, Sentence } from '../types';
-import { parseSentence, plainSentence } from './sentences';
+import { parseSentence, plainSentence, sentenceWords } from './sentences';
 import { shuffleArray } from './random';
 import type { SessionItem } from './index';
 
@@ -16,6 +16,13 @@ type Rand = () => number;
  */
 export const REVIEW_KINDS = ['gap', 'write', 'correct', 'order'] as const;
 export type ReviewKind = (typeof REVIEW_KINDS)[number];
+
+/** una opción mala en el sitio de la respuesta: tras un apóstrofo no va espacio y, sin él, sí */
+function fill(wrong: string, answer: string, after: string): string {
+  const elided = (w: string) => /['’]$/.test(w);
+  if (elided(wrong)) return wrong + after.trimStart();
+  return elided(answer) && /^\p{L}/u.test(after) ? `${wrong} ${after}` : wrong + after;
+}
 
 export function reviewExercise(kind: ReviewKind, s: Sentence, lang: LanguagePack, rand: Rand): ExerciseData | undefined {
   const m = /^([^[]*)\[(.+)\]([^\]]*)$/.exec(s.text.trim());
@@ -61,14 +68,12 @@ export function reviewExercise(kind: ReviewKind, s: Sentence, lang: LanguagePack
       reveal: plain,
       ...pick(
         plain,
-        s.wrong.map((w) => `${before}${w}${after}`),
+        s.wrong.map((w) => `${before}${fill(w, answer, after)}`),
       ),
     };
 
   if (s.freeOrder) return undefined;
-  const words = parseSentence(s)
-    .map((t) => t.word)
-    .filter(Boolean);
+  const words = sentenceWords(parseSentence(s));
   // con comas o muy corta hay más de un orden posible, o ninguno que pensar
   if (words.length < 4 || words.length > 9 || /[,;:]|[.?!]\s*\S/.test(plain)) return undefined;
   const has = new Set(words.map((w) => w.toLowerCase()));

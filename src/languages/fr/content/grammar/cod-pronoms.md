@@ -30,7 +30,7 @@ Con **verbo + infinitivo**, delante del infinitivo: *Je vais **le** prendre. Vou
 Ma valise ? Je la laisse à l'accueil. | ¿Mi maleta? La dejo en la recepción.
 Ton billet ? Tu le vérifies ? | ¿Tu tiquete? ¿Lo revisas?
 Les bagages ? Je les garde. | ¿El equipaje? Yo lo cuido.
-Cette auberge, je l' adore. | Este hostal me encanta.
+Cette auberge, je l'adore. | Este hostal me encanta.
 Le château ? On va le visiter demain. | ¿El castillo? Lo vamos a visitar mañana.
 Tes draps, je ne les trouve pas. | No encuentro tus sábanas.
 La clé ? Vous pouvez la garder. | ¿La llave? Puede quedarse con ella.

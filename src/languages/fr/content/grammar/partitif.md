@@ -24,7 +24,7 @@ El español dice «como pan»; el francés necesita un artículo: *Je mange **du
 ```ejemplos
 Je mange du pain. | Como pan.
 Tu veux de la confiture ? | ¿Quieres mermelada?
-Il boit de l' eau. | Él toma agua.
+Il boit de l'eau. | Él toma agua.
 Nous mangeons des légumes. | Comemos verduras.
 Elle ne mange pas de viande. | Ella no come carne.
 J'aime le fromage. | Me gusta el queso.

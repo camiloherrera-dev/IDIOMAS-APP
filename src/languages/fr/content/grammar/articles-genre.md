@@ -25,7 +25,7 @@ Casi siempre **-s**, que no suena. Lo que se oye es el artículo: *le livre* («
 ```ejemplos
 Le père de Marie est médecin. | El papá de Marie es médico.
 La sœur de Paul est jeune. | La hermana de Paul es joven.
-L' enfant est petit. | El niño es pequeño.
+L'enfant est petit. | El niño es pequeño.
 Les parents de Léa sont à Lyon. | Los papás de Léa están en Lyon.
 J'ai un frère et une sœur. | Tengo un hermano y una hermana.
 Ils ont des enfants. | Tienen hijos.
