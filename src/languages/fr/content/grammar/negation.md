@@ -20,9 +20,9 @@ En la calle muchos dejan caer el *ne*: *Je sais pas.* Al escribir, siempre va.
 
 ```ejemplos
 Je ne suis pas avocat. | No soy abogado.
-Elle n' habite pas à Paris. | Ella no vive en París.
+Elle n'habite pas à Paris. | Ella no vive en París.
 Nous ne travaillons pas ici. | No trabajamos aquí.
 Je n'ai pas de travail. | No tengo trabajo.
 Il ne parle pas anglais. | Él no habla inglés.
-Ils n'ont pas d' entreprise. | No tienen empresa.
+Ils n'ont pas d'entreprise. | No tienen empresa.
 ```

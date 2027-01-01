@@ -18,7 +18,7 @@ Delante de vocal: **m', t', s'** → *je m'habille, il s'appelle*.
 ```ejemplos
 Je me lève tôt. | Me levanto temprano.
 Tu te réveilles à sept heures ? | ¿Te despiertas a las siete?
-Il s' habille vite. | Él se viste rápido.
+Il s'habille vite. | Él se viste rápido.
 Nous nous levons tard. | Nos levantamos tarde.
 Vous vous appelez comment ? | ¿Cómo se llama usted?
 Elles se lavent le matin. | Ellas se bañan por la mañana.

@@ -1,6 +1,6 @@
 import { reviewItems } from './review';
 import { shuffleArray } from './random';
-import { gapSentence, parseSentence, plainSentence } from './sentences';
+import { gapSentence, parseSentence, plainSentence, sentenceWords } from './sentences';
 import {
   confusability,
   formSimilarity,
@@ -335,19 +335,10 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
         // en pruebas no vale una traducción que diga casi lo mismo
         (!ctx.hard || (!sameMeaning(s.tr, o.tr) && plainSentence(o, lang) !== plain)),
     );
-    const own = tokens.map((t) => t.word);
+    const own = sentenceWords(tokens);
     // en pruebas: traducciones de frases que comparten palabras con esta, y una opción más
     const wrong = ctx.hard
-      ? hardest(
-          others,
-          (o) =>
-            sharedWords(
-              own,
-              parseSentence(o).map((t) => t.word),
-            ) * 2,
-          3,
-          rand,
-        ).map((o) => o.tr)
+      ? hardest(others, (o) => sharedWords(own, sentenceWords(parseSentence(o))) * 2, 3, rand).map((o) => o.tr)
       : shuffleArray(
           others.map((o) => o.tr),
           rand,
@@ -366,7 +357,7 @@ export function sentenceExercise(kind: SentenceKind, s: Sentence, ctx: SentenceC
       : { type: 'listen-choose', question: 'Escucha y elige el significado', audioText: plain, ...choice };
   }
 
-  const words = tokens.map((t) => t.word).filter(Boolean);
+  const words = sentenceWords(tokens);
   if (words.length < 3 || words.length > 9) return undefined;
   // en pruebas, dos palabras de sobra parecidas a las de la frase (nunca la misma con otra mayúscula)
   const lower = new Set(words.map((w) => w.toLowerCase()));

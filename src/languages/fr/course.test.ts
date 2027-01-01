@@ -2,8 +2,8 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { buildContent } from '@/core/content/build';
 import { CORE_PLUGINS } from '@/core/exercises';
 import { buildLessonSession, flattenLessons, isUnlocked } from '@/core/lessons';
+import { gapSentence, parseSentence, plainSentence, sentenceWords } from '@/core/lessons/sentences';
 import { seeded } from '@/core/lessons/random';
-import { parseSentence } from '@/core/lessons/sentences';
 import type { LanguageContent } from '@/core/types';
 import fr from './language.config';
 
@@ -128,6 +128,25 @@ describe('curso de francés', () => {
     expect(kinds.size).toBe(4);
     const orders = sessions.flat().filter((i) => i.kind === 'exercise' && i.data.type === 'word-order');
     expect(orders.every((i) => i.kind === 'exercise' && (i.data as { distractors?: string[] }).distractors?.length)).toBe(true);
+  });
+
+  it('los huecos de gramática salen bien escritos: apóstrofo pegado y expresiones enteras en un solo hueco', () => {
+    const grammar = flattenLessons(content).filter((r) => r.lesson.kind === 'grammar');
+    const all = grammar.flatMap((r) => r.lesson.sentences);
+    for (const s of all) {
+      const plain = plainSentence(s, fr);
+      expect(plain, s.text).not.toMatch(/['’]\s/);
+      expect(s.text).not.toContain('[il] [y] [a]');
+    }
+    const elided = parseSentence({ text: "Elle [n']habite [pas] à Paris." });
+    expect(plainSentence({ text: "Elle [n']habite [pas] à Paris." }, fr)).toBe("Elle n'habite pas à Paris.");
+    expect(gapSentence(elided, 1, fr)).toBe('Elle ____habite pas à Paris.');
+    const before = parseSentence({ text: "J'[ai] vingt ans." });
+    expect(before[1].word).toBe('ai');
+    expect(gapSentence(before, 1, fr)).toBe("J'____ vingt ans.");
+    const phrase = parseSentence({ text: 'Je suis arrivé [il y a] trois jours.' });
+    expect(phrase.find((t) => t.focus)?.word).toBe('il y a');
+    expect(sentenceWords(phrase)).toEqual(['Je', 'suis', 'arrivé', 'il', 'y', 'a', 'trois', 'jours']);
   });
 
   it('las guías enlazadas existen', () => {

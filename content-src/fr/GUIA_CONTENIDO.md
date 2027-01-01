@@ -131,6 +131,8 @@ décider*) no lleva tarjeta: va en `cognados.txt` y se puede usar en frases y le
 
 - Encabezado: `== id | título | resumen | @lección o unidad`. Las líneas `>` son la explicación (markdown,
   en español, con tablas cortas y una sección «Pronunciación» cuando ayude).
+- Un corchete con varias palabras (`[il y a]`) es un solo hueco; `[n'] habite` y `[n']habite` dan «n'habite». Si alguna
+  opción de `c:` tiene varias palabras, se separan todas con ` | ` (`c: depuis | pendant | il y a`).
 - Entre 6 y 8 frases con la forma practicada entre corchetes; `c:` son las opciones del hueco.
 
 ## 8. Calidad

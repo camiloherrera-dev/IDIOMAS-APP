@@ -27,6 +27,6 @@ Je vais à la gare. | Voy a la estación.
 Tu vas au cinéma ? | ¿Vas al cine?
 Nous allons à la piscine. | Vamos a la piscina.
 Ils vont au cinéma. | Ellos van al cine.
-Elle va à l' église. | Ella va a la iglesia.
+Elle va à l'église. | Ella va a la iglesia.
 Je vais chez Paul. | Voy a la casa de Paul.
 ```
