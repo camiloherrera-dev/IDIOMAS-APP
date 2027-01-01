@@ -2,7 +2,7 @@
 title: El verbo avoir
 summary: J'ai, tu as, il a: tener y la edad
 level: A1
-order: 113
+order: 114
 ---
 
 ## Avoir = tener
@@ -20,7 +20,7 @@ En francés la edad se **tiene**, igual que en español: *J'ai vingt ans.* Nunca
 *Je* se vuelve **j'** delante de vocal: *j'ai, j'habite, j'aime*.
 
 ## Pronunciación
-*ils ont* («ilzon») y *ils sont* («ilson») se distinguen por la z de la unión: escúchalos bien.
+*ils ont* («ilzõ») y *ils sont* («ilsõ») se distinguen por la z de la unión: escúchalos bien.
 
 ## Ejemplos
 

@@ -28,7 +28,7 @@
     },
     {
      "text": "Mon [fil] [d'actualité] est plein de publicités.",
-     "tr": "Mi página de inicio está llena de publicidad."
+     "tr": "El muro de mi red social está lleno de publicidad."
     },
     {
      "text": "Sa dernière [publication] a reçu beaucoup de commentaires.",
@@ -53,6 +53,10 @@
     {
      "text": "Il utilise un [pseudo] pour jouer en ligne.",
      "tr": "Él usa un apodo para jugar en línea."
+    },
+    {
+     "text": "Il a [menti] sur son [profil] : il n'est pas médecin.",
+     "tr": "Él mintió en su perfil: no es médico."
     }
    ],
    "choices": [
@@ -65,6 +69,7 @@
     "bloqué",
     "effacé",
     "pseudo",
+    "menti",
     "À",
     "ta",
     "place",
@@ -78,6 +83,8 @@
     "attention",
     "limiter",
     "changement",
+    "limite",
+    "limites",
     "augmenté"
    ]
   },
@@ -143,6 +150,7 @@
     "bloqué",
     "effacé",
     "pseudo",
+    "menti",
     "vie",
     "privée",
     "données",
@@ -269,6 +277,7 @@
     "bloqué",
     "effacé",
     "pseudo",
+    "menti",
     "vie",
     "privée",
     "données",
@@ -324,7 +333,7 @@
      "tr": "Ese sitio no es nada confiable."
     },
     {
-     "text": "Quelques photos sont faites pour [tromper] les gens.",
+     "text": "Certaines photos sont faites pour [tromper] les gens.",
      "tr": "Algunas fotos están hechas para engañar a la gente."
     },
     {
@@ -340,8 +349,8 @@
      "tr": "El canal va a transmitir el partido esta noche."
     },
     {
-     "text": "C'est seulement une [rumeur], ne la crois pas.",
-     "tr": "Es solo un rumor, no lo creas."
+     "text": "Cette [rumeur] a vite circulé dans la ville.",
+     "tr": "Ese rumor circuló rápido por la ciudad."
     }
    ],
    "choices": [
@@ -354,6 +363,7 @@
     "bloqué",
     "effacé",
     "pseudo",
+    "menti",
     "vie",
     "privée",
     "données",
@@ -447,7 +457,8 @@
     "fr-w-trajet",
     "fr-w-se-deplacer",
     "fr-w-joignable",
-    "fr-w-brancher"
+    "fr-w-brancher",
+    "fr-w-teletravail"
    ],
    "drill": true,
    "sentences": [
@@ -465,11 +476,11 @@
     },
     {
      "text": "Depuis l'année dernière, nous travaillons [à] [distance].",
-     "tr": "Desde el año pasado trabajamos en remoto."
+     "tr": "Desde el año pasado trabajamos en modalidad remota."
     },
     {
-     "text": "Avec le télétravail, je n'ai plus de [trajet] le matin.",
-     "tr": "Con el trabajo en casa ya no tengo recorrido por la mañana."
+     "text": "Avec le [télétravail], je n'ai plus de [trajet] le matin.",
+     "tr": "Con el teletrabajo ya no tengo que hacer el trayecto por la mañana."
     },
     {
      "text": "Je dois [me] [déplacer] au bureau une fois par semaine.",
@@ -502,6 +513,7 @@
     "bloqué",
     "effacé",
     "pseudo",
+    "menti",
     "vie",
     "privée",
     "données",
@@ -536,6 +548,7 @@
     "micro",
     "casque",
     "distance",
+    "télétravail",
     "trajet",
     "déplacer",
     "joignable",
@@ -678,8 +691,8 @@
     {
      "type": "reading",
      "title": "Une fausse alerte",
-     "text": "La semaine dernière, une vidéo a été partagée par beaucoup de personnes dans ma ville. On y voyait une inondation dans une rue et un titre disait : « Le centre-ville est fermé ! » Beaucoup de gens ont eu peur. Moi aussi, je voulais l'envoyer à ma famille. Puis je me suis méfié : je n'avais vu aucune pluie ce jour-là. J'ai cherché la source et j'ai découvert que la vidéo venait d'un autre pays, trois ans avant. La vidéo a finalement été supprimée, mais la rumeur a continué. Depuis, je vérifie toujours qui publie une information, et quand, avant de la partager. Cela prend deux minutes et ça évite de tromper les autres.",
-     "tr": "La semana pasada, muchas personas de mi ciudad compartieron un video. Se veía una inundación en una calle y un título decía: «¡El centro está cerrado!». Mucha gente se asustó. Yo también quería enviárselo a mi familia. Luego desconfié: ese día no había visto nada de lluvia. Busqué la fuente y descubrí que el video venía de otro país, tres años antes. El video finalmente fue eliminado, pero el rumor siguió. Desde entonces siempre reviso quién publica una información, y cuándo, antes de compartirla. Toma dos minutos y evita engañar a los demás.",
+     "text": "La semaine dernière, une vidéo a été partagée par beaucoup de personnes dans ma ville. On y voyait une inondation dans une rue et un titre disait : « Le centre-ville est fermé ! » Beaucoup de gens ont eu peur. Moi aussi, je voulais l'envoyer à ma famille. Puis je me suis méfié : il n'avait pas plu ce jour-là. J'ai cherché la source et j'ai découvert que la vidéo venait d'un autre pays et qu'elle avait déjà trois ans. La vidéo a finalement été supprimée, mais la rumeur a continué. Depuis, je vérifie toujours qui publie une information, et quand, avant de la partager. Cela prend deux minutes et ça évite de tromper les autres.",
+     "tr": "La semana pasada, muchas personas de mi ciudad compartieron un video. Se veía una inundación en una calle y un título decía: «¡El centro está cerrado!». Mucha gente se asustó. Yo también quería enviárselo a mi familia. Luego desconfié: ese día no había llovido. Busqué la fuente y descubrí que el video venía de otro país y ya tenía tres años. El video finalmente fue eliminado, pero el rumor siguió. Desde entonces siempre reviso quién publica una información, y cuándo, antes de compartirla. Toma dos minutos y evita engañar a los demás.",
      "question": "Qu'est-ce qu'on voyait dans la vidéo ?",
      "options": [
       "une inondation",
@@ -691,16 +704,16 @@
       1,
       3
      ],
-     "seconds": 110
+     "seconds": 115
     },
     {
      "type": "reading",
      "title": "Une fausse alerte",
-     "text": "La semaine dernière, une vidéo a été partagée par beaucoup de personnes dans ma ville. On y voyait une inondation dans une rue et un titre disait : « Le centre-ville est fermé ! » Beaucoup de gens ont eu peur. Moi aussi, je voulais l'envoyer à ma famille. Puis je me suis méfié : je n'avais vu aucune pluie ce jour-là. J'ai cherché la source et j'ai découvert que la vidéo venait d'un autre pays, trois ans avant. La vidéo a finalement été supprimée, mais la rumeur a continué. Depuis, je vérifie toujours qui publie une information, et quand, avant de la partager. Cela prend deux minutes et ça évite de tromper les autres.",
-     "tr": "La semana pasada, muchas personas de mi ciudad compartieron un video. Se veía una inundación en una calle y un título decía: «¡El centro está cerrado!». Mucha gente se asustó. Yo también quería enviárselo a mi familia. Luego desconfié: ese día no había visto nada de lluvia. Busqué la fuente y descubrí que el video venía de otro país, tres años antes. El video finalmente fue eliminado, pero el rumor siguió. Desde entonces siempre reviso quién publica una información, y cuándo, antes de compartirla. Toma dos minutos y evita engañar a los demás.",
+     "text": "La semaine dernière, une vidéo a été partagée par beaucoup de personnes dans ma ville. On y voyait une inondation dans une rue et un titre disait : « Le centre-ville est fermé ! » Beaucoup de gens ont eu peur. Moi aussi, je voulais l'envoyer à ma famille. Puis je me suis méfié : il n'avait pas plu ce jour-là. J'ai cherché la source et j'ai découvert que la vidéo venait d'un autre pays et qu'elle avait déjà trois ans. La vidéo a finalement été supprimée, mais la rumeur a continué. Depuis, je vérifie toujours qui publie une information, et quand, avant de la partager. Cela prend deux minutes et ça évite de tromper les autres.",
+     "tr": "La semana pasada, muchas personas de mi ciudad compartieron un video. Se veía una inundación en una calle y un título decía: «¡El centro está cerrado!». Mucha gente se asustó. Yo también quería enviárselo a mi familia. Luego desconfié: ese día no había llovido. Busqué la fuente y descubrí que el video venía de otro país y ya tenía tres años. El video finalmente fue eliminado, pero el rumor siguió. Desde entonces siempre reviso quién publica una información, y cuándo, antes de compartirla. Toma dos minutos y evita engañar a los demás.",
      "question": "Pourquoi est-ce que la personne qui raconte s'est méfiée ?",
      "options": [
-      "Il n'avait pas vu de pluie ce jour-là.",
+      "Il n'avait pas plu ce jour-là.",
       "Il connaissait la personne qui l'avait publiée.",
       "La vidéo avait été supprimée."
      ],
@@ -714,8 +727,8 @@
     {
      "type": "reading",
      "title": "Une fausse alerte",
-     "text": "La semaine dernière, une vidéo a été partagée par beaucoup de personnes dans ma ville. On y voyait une inondation dans une rue et un titre disait : « Le centre-ville est fermé ! » Beaucoup de gens ont eu peur. Moi aussi, je voulais l'envoyer à ma famille. Puis je me suis méfié : je n'avais vu aucune pluie ce jour-là. J'ai cherché la source et j'ai découvert que la vidéo venait d'un autre pays, trois ans avant. La vidéo a finalement été supprimée, mais la rumeur a continué. Depuis, je vérifie toujours qui publie une information, et quand, avant de la partager. Cela prend deux minutes et ça évite de tromper les autres.",
-     "tr": "La semana pasada, muchas personas de mi ciudad compartieron un video. Se veía una inundación en una calle y un título decía: «¡El centro está cerrado!». Mucha gente se asustó. Yo también quería enviárselo a mi familia. Luego desconfié: ese día no había visto nada de lluvia. Busqué la fuente y descubrí que el video venía de otro país, tres años antes. El video finalmente fue eliminado, pero el rumor siguió. Desde entonces siempre reviso quién publica una información, y cuándo, antes de compartirla. Toma dos minutos y evita engañar a los demás.",
+     "text": "La semaine dernière, une vidéo a été partagée par beaucoup de personnes dans ma ville. On y voyait une inondation dans une rue et un titre disait : « Le centre-ville est fermé ! » Beaucoup de gens ont eu peur. Moi aussi, je voulais l'envoyer à ma famille. Puis je me suis méfié : il n'avait pas plu ce jour-là. J'ai cherché la source et j'ai découvert que la vidéo venait d'un autre pays et qu'elle avait déjà trois ans. La vidéo a finalement été supprimée, mais la rumeur a continué. Depuis, je vérifie toujours qui publie une information, et quand, avant de la partager. Cela prend deux minutes et ça évite de tromper les autres.",
+     "tr": "La semana pasada, muchas personas de mi ciudad compartieron un video. Se veía una inundación en una calle y un título decía: «¡El centro está cerrado!». Mucha gente se asustó. Yo también quería enviárselo a mi familia. Luego desconfié: ese día no había llovido. Busqué la fuente y descubrí que el video venía de otro país y ya tenía tres años. El video finalmente fue eliminado, pero el rumor siguió. Desde entonces siempre reviso quién publica una información, y cuándo, antes de compartirla. Toma dos minutos y evita engañar a los demás.",
      "question": "Qu'est-ce qu'il fait maintenant avant de partager ?",
      "options": [
       "Il vérifie qui publie et quand.",

@@ -27,7 +27,7 @@ Si después viene un verbo, **qui**; si viene un sujeto (*je, tu, il, Paul*), **
 J'ai un collègue qui parle espagnol. | Tengo un compañero que habla español.
 Le stage que je fais est intéressant. | La pasantía que hago es interesante.
 C'est le bureau où je travaille. | Es la oficina donde trabajo.
-La femme qui signe le dossier est la cheffe. | La mujer que firma la carpeta es la jefa.
+La femme qui signe le dossier est la cheffe. | La mujer que firma el expediente es la jefa.
 Le rapport qu'il prépare est long. | El informe que prepara es largo.
 Lyon est la ville où j'habite. | Lyon es la ciudad donde vivo.
 L'emploi que je cherche est à Paris. | El empleo que busco está en París.

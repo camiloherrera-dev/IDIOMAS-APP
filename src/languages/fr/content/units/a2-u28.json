@@ -1,7 +1,7 @@
 {
  "id": "fr-a2-messages",
  "title": "Correos, mensajes y llamadas",
- "description": "Escribe un correo informal, habla por teléfono, deja un mensaje y pide o ofrece ayuda.",
+ "description": "Escribe un correo informal, habla por teléfono, deja un mensaje y pide u ofrece ayuda.",
  "level": "A2",
  "lessons": [
   {
@@ -38,8 +38,8 @@
      "tr": "Un saludo, Julie."
     },
     {
-     "text": "[Cordialement], monsieur Martin.",
-     "tr": "Atentamente, el señor Martin."
+     "text": "[Cordialement], Paul Martin.",
+     "tr": "Atentamente, Paul Martin."
     }
    ],
    "choices": [
@@ -52,13 +52,12 @@
     "Évidemment",
     "couramment",
     "doucement",
-    "poubelle",
-    "déchets",
-    "jetez",
-    "trions",
-    "protéger",
-    "papier",
-    "gaspiller"
+    "facilement",
+    "rapidement",
+    "complètement",
+    "sérieusement",
+    "gentiment",
+    "poliment"
    ]
   },
   {
@@ -98,7 +97,7 @@
    "choices": [
     "tu",
     "vous",
-    "te",
+    "t'",
     "ton",
     "votre"
    ]
@@ -122,8 +121,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "J'ai un [appel] de ma mère.",
-     "tr": "Tengo una llamada de mi mamá."
+     "text": "J'ai reçu un [appel] de ma mère.",
+     "tr": "Recibí una llamada de mi mamá."
     },
     {
      "text": "Envoie-moi un [texto] ce soir.",
@@ -146,8 +145,8 @@
      "tr": "Te vuelvo a llamar en cinco minutos."
     },
     {
-     "text": "J'entends toujours son [répondeur].",
-     "tr": "Siempre oigo su contestador."
+     "text": "C'est toujours son [répondeur].",
+     "tr": "Siempre me sale su contestador."
     }
    ],
    "choices": [
@@ -177,7 +176,11 @@
     "fr-w-joindre",
     "fr-w-de-la-part-de",
     "fr-w-tout-a-l-heure",
-    "fr-w-noter"
+    "fr-w-noter",
+    "fr-w-patienter",
+    "fr-w-ne-quittez-pas",
+    "fr-w-messagerie",
+    "fr-w-bip"
    ],
    "drill": true,
    "sentences": [
@@ -196,57 +199,38 @@
     {
      "text": "Je vais [noter] votre numéro.",
      "tr": "Voy a anotar su número."
-    }
-   ],
-   "choices": [
-    "l'objet",
-    "pièce",
-    "jointe",
-    "Bisous",
-    "Amicalement",
-    "Cordialement",
-    "appel",
-    "texto",
-    "sonne",
-    "décroche",
-    "Allô",
-    "raccroche",
-    "rappelle",
-    "répondeur",
-    "joindre",
-    "de",
-    "la",
-    "part",
-    "tout",
-    "à",
-    "l'heure",
-    "noter"
-   ]
-  },
-  {
-   "id": "fr-a2-messages-l4",
-   "unit": "fr-a2-messages",
-   "title": "Pedir y ofrecer ayuda",
-   "level": "A2",
-   "kind": "vocab",
-   "vocab": [
-    "fr-w-aide",
-    "fr-w-coup-de-main",
-    "fr-w-avec-plaisir"
-   ],
-   "drill": true,
-   "sentences": [
-    {
-     "text": "Merci beaucoup pour ton [aide] !",
-     "tr": "¡Muchas gracias por tu ayuda!"
     },
     {
-     "text": "Vous avez besoin d'un [coup] [de] [main] ?",
-     "tr": "¿Necesita una mano?"
+     "text": "Merci de [patienter].",
+     "tr": "Gracias por esperar."
     },
     {
-     "text": "Tu peux m'aider ? [Avec] [plaisir] !",
-     "tr": "¿Me puedes ayudar? ¡Con mucho gusto!"
+     "text": "Vous pouvez [patienter] une minute ?",
+     "tr": "¿Puede esperar un minuto?"
+    },
+    {
+     "text": "[Ne] [quittez] [pas], je cherche monsieur Martin.",
+     "tr": "No cuelgue, busco al señor Martin."
+    },
+    {
+     "text": "[Ne] [quittez] [pas], je vous passe madame Petit.",
+     "tr": "Un momento, le paso a la señora Petit."
+    },
+    {
+     "text": "J'ai un message sur ma [messagerie].",
+     "tr": "Tengo un mensaje en el buzón de voz."
+    },
+    {
+     "text": "Sa [messagerie] est pleine.",
+     "tr": "Su buzón de voz está lleno."
+    },
+    {
+     "text": "Parlez après le [bip].",
+     "tr": "Hable después del tono."
+    },
+    {
+     "text": "Laissez un message après le [bip].",
+     "tr": "Deje un mensaje después del tono."
     }
    ],
    "choices": [
@@ -272,11 +256,131 @@
     "à",
     "l'heure",
     "noter",
+    "patienter",
+    "Ne",
+    "quittez",
+    "pas",
+    "messagerie",
+    "bip"
+   ]
+  },
+  {
+   "id": "fr-a2-messages-l4",
+   "unit": "fr-a2-messages",
+   "title": "Pedir y ofrecer ayuda",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-aide",
+    "fr-w-coup-de-main",
+    "fr-w-avec-plaisir",
+    "fr-w-service",
+    "fr-w-je-t-en-prie",
+    "fr-w-pas-de-probleme",
+    "fr-w-ca-ne-fait-rien",
+    "fr-w-embeter"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Merci beaucoup pour ton [aide] !",
+     "tr": "¡Muchas gracias por tu ayuda!"
+    },
+    {
+     "text": "Vous avez besoin d'un [coup] [de] [main] ?",
+     "tr": "¿Necesita una mano?"
+    },
+    {
+     "text": "Tu peux m'aider ? [Avec] [plaisir] !",
+     "tr": "¿Me puedes ayudar? ¡Con mucho gusto!"
+    },
+    {
+     "text": "Je peux te demander un [service] ?",
+     "tr": "¿Te puedo pedir un favor?"
+    },
+    {
+     "text": "Merci pour le [service] !",
+     "tr": "¡Gracias por el favor!"
+    },
+    {
+     "text": "Merci beaucoup ! [Je] [t'en] [prie].",
+     "tr": "¡Muchas gracias! Con gusto."
+    },
+    {
+     "text": "Merci pour ton aide. [Je] [t'en] [prie].",
+     "tr": "Gracias por tu ayuda. No hay de qué."
+    },
+    {
+     "text": "Tu peux m'aider ? [Pas] [de] [problème] !",
+     "tr": "¿Me puedes ayudar? ¡No hay problema!"
+    },
+    {
+     "text": "[Pas] [de] [problème], je viens tout de suite.",
+     "tr": "Tranquilo, voy enseguida."
+    },
+    {
+     "text": "Désolé, je suis en retard. [Ça] [ne] [fait] [rien].",
+     "tr": "Perdón, llego tarde. No importa."
+    },
+    {
+     "text": "Tu as oublié le livre ? [Ça] [ne] [fait] [rien].",
+     "tr": "¿Olvidaste el libro? No importa."
+    },
+    {
+     "text": "Je ne veux pas [t'embêter].",
+     "tr": "No quiero molestarte."
+    },
+    {
+     "text": "Mon petit frère [m'embête].",
+     "tr": "Mi hermanito me fastidia."
+    }
+   ],
+   "choices": [
+    "l'objet",
+    "pièce",
+    "jointe",
+    "Bisous",
+    "Amicalement",
+    "Cordialement",
+    "appel",
+    "texto",
+    "sonne",
+    "décroche",
+    "Allô",
+    "raccroche",
+    "rappelle",
+    "répondeur",
+    "joindre",
+    "de",
+    "la",
+    "part",
+    "tout",
+    "à",
+    "l'heure",
+    "noter",
+    "patienter",
+    "Ne",
+    "quittez",
+    "pas",
+    "messagerie",
+    "bip",
     "aide",
     "coup",
     "main",
     "Avec",
-    "plaisir"
+    "plaisir",
+    "service",
+    "Je",
+    "t'en",
+    "prie",
+    "Pas",
+    "problème",
+    "Ça",
+    "ne",
+    "fait",
+    "rien",
+    "t'embêter",
+    "m'embête"
    ]
   },
   {
@@ -290,7 +394,10 @@
     "fr-w-vouloir-dire",
     "fr-w-s-inquieter",
     "fr-w-rassurer",
-    "fr-w-sur"
+    "fr-w-sur",
+    "fr-w-il-parait-que",
+    "fr-w-en-fait",
+    "fr-w-au-fait"
    ],
    "drill": true,
    "sentences": [
@@ -309,6 +416,30 @@
     {
      "text": "Tu es [sûr] qu'il vient demain ?",
      "tr": "¿Estás seguro de que viene mañana?"
+    },
+    {
+     "text": "[Il] [paraît] [que] Paul va se marier.",
+     "tr": "Dicen que Paul se va a casar."
+    },
+    {
+     "text": "[Il] [paraît] [que] ce film est nul.",
+     "tr": "Parece que esa película es malísima."
+    },
+    {
+     "text": "Je voulais venir, mais [en] [fait] je travaille.",
+     "tr": "Quería ir, pero en realidad trabajo."
+    },
+    {
+     "text": "[En] [fait], il n'est pas malade.",
+     "tr": "En realidad no está enfermo."
+    },
+    {
+     "text": "[Au] [fait], tu as appelé ta mère ?",
+     "tr": "Por cierto, ¿llamaste a tu mamá?"
+    },
+    {
+     "text": "[Au] [fait], à quelle heure on mange ?",
+     "tr": "A propósito, ¿a qué hora comemos?"
     }
    ],
    "choices": [
@@ -334,16 +465,40 @@
     "à",
     "l'heure",
     "noter",
+    "patienter",
+    "Ne",
+    "quittez",
+    "pas",
+    "messagerie",
+    "bip",
     "aide",
     "coup",
     "main",
     "Avec",
     "plaisir",
+    "service",
+    "Je",
+    "t'en",
+    "prie",
+    "Pas",
+    "problème",
+    "Ça",
+    "ne",
+    "fait",
+    "rien",
+    "t'embêter",
+    "m'embête",
     "veut",
     "dire",
     "t'inquiète",
     "rassurer",
-    "sûr"
+    "sûr",
+    "Il",
+    "paraît",
+    "que",
+    "en",
+    "En",
+    "Au"
    ]
   },
   {

@@ -66,7 +66,8 @@
     "L'arrêt",
     "changez",
     "vélo",
-    "voiture"
+    "voiture",
+    "station"
    ]
   },
   {
@@ -165,6 +166,10 @@
     {
      "text": "Je lis un [roman].",
      "tr": "Estoy leyendo una novela."
+    },
+    {
+     "text": "Cette [chanson] est très belle.",
+     "tr": "Esta canción es muy bonita."
     }
    ],
    "choices": [
@@ -201,7 +206,8 @@
     "fr-w-loisirs",
     "fr-w-promenade",
     "fr-w-randonnee",
-    "fr-w-aimer"
+    "fr-w-aimer",
+    "fr-w-film"
    ],
    "drill": true,
    "sentences": [
@@ -231,7 +237,15 @@
     },
     {
      "text": "J'aime la [randonnée].",
-     "tr": "Me gusta caminar por el monte."
+     "tr": "Me gustan las caminatas."
+    },
+    {
+     "text": "J'aime ce [film].",
+     "tr": "Me gusta esta película."
+    },
+    {
+     "text": "On regarde un [film] ce soir ?",
+     "tr": "¿Vemos una película esta noche?"
     }
    ],
    "choices": [
@@ -258,7 +272,8 @@
     "géniale",
     "loisirs",
     "promenade",
-    "randonnée"
+    "randonnée",
+    "film"
    ]
   },
   {
@@ -343,6 +358,7 @@
     "loisirs",
     "promenade",
     "randonnée",
+    "film",
     "peux",
     "veux",
     "sait",

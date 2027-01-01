@@ -2,7 +2,7 @@
 title: Il faut y devoir
 summary: Hay que, tener que
 level: A1
-order: 132
+order: 134
 ---
 
 ## Il faut + infinitivo

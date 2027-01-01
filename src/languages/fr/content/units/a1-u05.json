@@ -65,16 +65,15 @@
     "petit-déjeuner",
     "matin",
     "pris",
-    "juillet",
-    "août",
-    "septembre",
-    "octobre",
-    "novembre",
-    "décembre",
-    "anniversaire",
-    "aujourd'hui",
-    "demain",
-    "Demain"
+    "un",
+    "dix-sept",
+    "dix-huit",
+    "dix-neuf",
+    "vingt",
+    "et",
+    "soixante-dix",
+    "quatre-vingt-dix",
+    "Quatre-vingt-dix"
    ]
   },
   {
@@ -256,7 +255,8 @@
     "fr-w-regarder",
     "fr-w-tele",
     "fr-w-midi",
-    "fr-w-ecouter"
+    "fr-w-ecouter",
+    "fr-w-diner-v"
    ],
    "drill": true,
    "sentences": [
@@ -283,6 +283,14 @@
     {
      "text": "[J'écoute] de la musique.",
      "tr": "Escucho música."
+    },
+    {
+     "text": "Je [dîne] à huit heures.",
+     "tr": "Como a las ocho de la noche."
+    },
+    {
+     "text": "Nous [dînons] tard.",
+     "tr": "Cenamos tarde."
     }
    ],
    "choices": [
@@ -311,7 +319,9 @@
     "rentre",
     "regarde",
     "télé",
-    "J'écoute"
+    "J'écoute",
+    "dîne",
+    "dînons"
    ]
   },
   {
@@ -328,7 +338,8 @@
     "fr-w-devoirs",
     "fr-w-se-reposer",
     "fr-w-lit",
-    "fr-w-maison"
+    "fr-w-maison",
+    "fr-w-bonne-nuit"
    ],
    "drill": true,
    "sentences": [
@@ -363,6 +374,14 @@
     {
      "text": "Ma [maison] est petite.",
      "tr": "Mi casa es pequeña."
+    },
+    {
+     "text": "[Bonne] [nuit], maman !",
+     "tr": "¡Buenas noches, mamá!"
+    },
+    {
+     "text": "[Bonne] [nuit] et à demain !",
+     "tr": "¡Buenas noches y hasta mañana!"
     }
    ],
    "choices": [
@@ -392,6 +411,8 @@
     "regarde",
     "télé",
     "J'écoute",
+    "dîne",
+    "dînons",
     "couche",
     "dors",
     "nuit",
@@ -399,7 +420,63 @@
     "devoirs",
     "repose",
     "lit",
-    "maison"
+    "maison",
+    "Bonne"
+   ]
+  },
+  {
+   "id": "fr-g-present-ir-re",
+   "unit": "fr-a1-journee",
+   "title": "Presente de los verbos en -ir y -re",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "present-ir-re",
+   "skill": "present-ir-re",
+   "sentences": [
+    {
+     "text": "Je [finis] à cinq heures.",
+     "tr": "Termino a las cinco."
+    },
+    {
+     "text": "Nous [finissons] tard.",
+     "tr": "Terminamos tarde."
+    },
+    {
+     "text": "Tu [pars] tôt ?",
+     "tr": "¿Te vas temprano?"
+    },
+    {
+     "text": "Ils [partent] à huit heures.",
+     "tr": "Ellos salen a las ocho."
+    },
+    {
+     "text": "Je [prends] une douche.",
+     "tr": "Me ducho."
+    },
+    {
+     "text": "Vous [prenez] le petit-déjeuner ?",
+     "tr": "¿Usted desayuna?"
+    },
+    {
+     "text": "Tu [dors] bien ?",
+     "tr": "¿Duermes bien?"
+    },
+    {
+     "text": "Les enfants [dorment] à la maison.",
+     "tr": "Los niños duermen en la casa."
+    }
+   ],
+   "choices": [
+    "finis",
+    "finit",
+    "finissons",
+    "pars",
+    "part",
+    "partent",
+    "prends",
+    "prenez",
+    "dors",
+    "dorment"
    ]
   },
   {
@@ -417,7 +494,8 @@
     "fr-w-week-end",
     "fr-w-ensuite",
     "fr-w-vite",
-    "fr-w-maintenant"
+    "fr-w-maintenant",
+    "fr-w-jamais"
    ],
    "drill": true,
    "sentences": [
@@ -458,6 +536,14 @@
      "tr": "Ahora me ducho."
     },
     {
+     "text": "Je ne travaille [jamais] le dimanche.",
+     "tr": "Nunca trabajo los domingos."
+    },
+    {
+     "text": "Il n'arrive [jamais] tard.",
+     "tr": "Él nunca llega tarde."
+    },
+    {
      "text": "Ce [week-end], il va faire beau.",
      "tr": "Este fin de semana va a hacer buen tiempo."
     }
@@ -489,6 +575,8 @@
     "regarde",
     "télé",
     "J'écoute",
+    "dîne",
+    "dînons",
     "couche",
     "dors",
     "nuit",
@@ -497,6 +585,7 @@
     "repose",
     "lit",
     "maison",
+    "Bonne",
     "toujours",
     "souvent",
     "Parfois",
@@ -507,7 +596,8 @@
     "week-end",
     "ensuite",
     "vite",
-    "Maintenant"
+    "Maintenant",
+    "jamais"
    ]
   },
   {

@@ -14,9 +14,14 @@ order: 330
 | **jusqu'à ce que** | hasta que | *Reste ici jusqu'à ce que je revienne.* |
 
 ## Indicativo o subjuntivo
-*Pendant que, depuis que* y *dès que* van con **indicativo**. Si la acción es futura, va en futuro: *Dès que j'**arriverai**, je t'appellerai.*
+*Pendant que, depuis que* y *dès que* van con **indicativo**. Si la acción es futura y la principal va en futuro, las dos van en futuro: *Dès que j'**arriverai**, je t'appellerai.* Con imperativo se usa el presente: *Appelle-moi dès que tu arrives.*
 
 **Jusqu'à ce que** pide **subjuntivo**: *jusqu'à ce que l'eau **soit** chaude, jusqu'à ce que tu **comprennes**.*
+
+## Duración: dans, en, ça fait… que
+- **dans** + tiempo = dentro de: *Je pars **dans** une heure.*
+- **en** + tiempo = lo que se tarda: *J'ai fini **en** une heure.*
+- **ça fait** + tiempo + **que** = hace… que: ***Ça fait** un an **que** j'habite ici.*
 
 ## Pronunciación
 Ante vocal, *que* se vuelve *qu'*: *depuis qu'il*, *jusqu'à ce qu'elle*.

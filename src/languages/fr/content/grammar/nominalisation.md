@@ -22,7 +22,7 @@ Prensa, informes y cartas formales prefieren el sustantivo: *Les prix augmentent
 Va con **de**: *On ferme l'usine* → *la fermeture **de** l'usine*.
 
 ## Pronunciación
-*-tion* suena «sión»; *-ment* suena «mã», sin la t.
+*-tion* suena «siõ», con vocal nasal y sin pronunciar la n; *-ment* suena «mã», sin la t.
 
 ## Ejemplos
 

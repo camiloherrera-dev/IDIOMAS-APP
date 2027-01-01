@@ -19,6 +19,17 @@ Delante de vocal, *de* se vuelve **d'**: *Il vient **d'**arriver.*
 ## Pronominales
 El pronombre va antes del infinitivo y cambia con el sujeto: *Je viens de **me** lever.*
 
+## Otros verbos con de o à + infinitivo
+| con **de** | con **à** |
+|---|---|
+| arrêter de (dejar de) | commencer à (empezar a) |
+| finir de (terminar de) | apprendre à (aprender a) |
+| essayer de (tratar de) | continuer à (seguir) |
+| oublier de (olvidar) | aider à (ayudar a) |
+| décider de (decidir) | réussir à (lograr) |
+
+*J'ai oublié **de** fermer. Elle apprend **à** conduire.*
+
 ## No confundir
 *Je viens de Cali* (vengo de Cali) lleva un lugar; *Je viens de voir un chat* lleva un verbo.
 

@@ -1,6 +1,6 @@
 ---
-title: Los pronombres tónicos
-summary: Moi, toi, lui, elle, eux: después de preposición y para insistir
+title: Los pronombres tónicos: repaso
+summary: Moi, toi, lui, eux, y además lui-même y c'est à moi
 level: B1
 order: 310
 ---
@@ -20,6 +20,10 @@ order: 310
 - **Después de c'est**: *C'est **lui**.*
 - **Solos o en comparaciones**: *Qui ? **Moi**. / plus grand que **toi**.*
 
+## Yo mismo y es mío
+- **-même** = mismo: ***moi-même**, **toi-même**, **lui-même**, **elle-même**.* *Je l'ai fait **moi-même**.*
+- **être à** + tónico = ser de alguien: *Ce sac est **à moi**. / C'est **à toi** ?*
+
 ## También y tampoco
 Frase afirmativa: ***moi aussi***. Frase negativa: ***moi non plus***.
 
@@ -36,4 +40,6 @@ Toi, tu es très généreux. | Tú sí que eres muy generoso.
 J'aime beaucoup cette ville. Moi aussi. | Me gusta mucho esta ciudad. A mí también.
 Je ne suis pas jaloux. Elle non plus. | No soy celoso. Ella tampoco.
 C'est pour vous, un petit cadeau. | Es para ustedes, un regalito.
+Ce sac est à moi. | Este bolso es mío.
+Mon père a réparé le toit lui-même. | Mi papá arregló el techo él mismo.
 ```

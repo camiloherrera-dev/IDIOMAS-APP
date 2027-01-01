@@ -105,13 +105,14 @@
     "fr-w-projet-de-loi",
     "fr-w-amender",
     "fr-w-abroger",
-    "fr-w-prefet"
+    "fr-w-prefet",
+    "fr-w-pourvu-que"
    ],
    "drill": true,
    "sentences": [
     {
-     "text": "La [députée] de notre région reçoit les habitants le vendredi.",
-     "tr": "La representante de nuestra región atiende a los habitantes los viernes."
+     "text": "Notre [députée] reçoit les habitants le vendredi dans son bureau.",
+     "tr": "Nuestra diputada atiende a los habitantes los viernes en su oficina."
     },
     {
      "text": "La [commune] est chargée de l'école primaire et de l'éclairage des rues.",
@@ -119,7 +120,7 @@
     },
     {
      "text": "Un [élu] devrait expliquer ses décisions à ceux qui ont voté pour lui.",
-     "tr": "Un funcionario elegido debería explicar sus decisiones a quienes votaron por él."
+     "tr": "Un político elegido debería explicar sus decisiones a quienes votaron por él."
     },
     {
      "text": "L'Assemblée [siège] à Paris, alors que le Parlement européen se réunit à Strasbourg.",
@@ -140,6 +141,14 @@
     {
      "text": "Le [préfet] peut interdire une réunion s'il existe un vrai risque.",
      "tr": "El prefecto puede prohibir una reunión si existe un riesgo real."
+    },
+    {
+     "text": "La loi sera adoptée, [pourvu] [que] les députés se mettent d'accord.",
+     "tr": "La ley se aprobará, siempre y cuando los diputados se pongan de acuerdo."
+    },
+    {
+     "text": "[Pourvu] [qu'il] n'y ait pas de second tour !",
+     "tr": "¡Ojalá no haya segunda vuelta!"
     }
    ],
    "choices": [
@@ -162,7 +171,11 @@
     "loi",
     "amender",
     "l'abroger",
-    "préfet"
+    "préfet",
+    "pourvu",
+    "que",
+    "Pourvu",
+    "qu'il"
    ]
   },
   {
@@ -204,7 +217,7 @@
     },
     {
      "text": "Le député viendra, à [moins] qu'il soit retenu à Paris.",
-     "tr": "El representante vendrá, a menos que tenga que quedarse en París."
+     "tr": "El diputado vendrá, a menos que tenga que quedarse en París."
     }
    ],
    "choices": [
@@ -245,8 +258,8 @@
      "tr": "Los miembros de esta asamblea fueron elegidos por sorteo."
     },
     {
-     "text": "Nous avons réussi à [recueillir] deux mille noms en une semaine.",
-     "tr": "Logramos recoger dos mil nombres en una semana."
+     "text": "Nous avons réussi à [recueillir] l'avis de deux mille habitants en une semaine.",
+     "tr": "Logramos recoger la opinión de dos mil habitantes en una semana."
     },
     {
      "text": "Les riverains comptent [interpeller] le maire parce que les trottoirs sont abîmés.",
@@ -282,6 +295,10 @@
     "amender",
     "l'abroger",
     "préfet",
+    "pourvu",
+    "que",
+    "Pourvu",
+    "qu'il",
     "manifestation",
     "concertation",
     "tirage",
@@ -332,8 +349,8 @@
      "tr": "La laicidad garantiza la libertad de creer o no creer."
     },
     {
-     "text": "On ne peut pas accepter qu'on [bafoue] les libertés les plus simples.",
-     "tr": "No se puede aceptar que se pisoteen las libertades más básicas."
+     "text": "On ne peut pas accepter qu'on [bafoue] les libertés essentielles.",
+     "tr": "No se puede aceptar que se pisoteen las libertades esenciales."
     },
     {
      "text": "Ma tante a été [jurée] au tribunal, une expérience qui l'a marquée.",
@@ -369,6 +386,10 @@
     "amender",
     "l'abroger",
     "préfet",
+    "pourvu",
+    "que",
+    "Pourvu",
+    "qu'il",
     "manifestation",
     "concertation",
     "tirage",
@@ -455,6 +476,10 @@
     "amender",
     "l'abroger",
     "préfet",
+    "pourvu",
+    "que",
+    "Pourvu",
+    "qu'il",
     "manifestation",
     "concertation",
     "tirage",
@@ -551,6 +576,10 @@
     "amender",
     "l'abroger",
     "préfet",
+    "pourvu",
+    "que",
+    "Pourvu",
+    "qu'il",
     "manifestation",
     "concertation",
     "tirage",
@@ -597,6 +626,179 @@
    ]
   },
   {
+   "id": "fr-b2-citoyennete-l7",
+   "unit": "fr-b2-citoyennete",
+   "title": "Justicia e igualdad",
+   "level": "B2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-proces",
+    "fr-w-juge",
+    "fr-w-delit",
+    "fr-w-coupable",
+    "fr-w-condamnation",
+    "fr-w-harcelement",
+    "fr-w-parite",
+    "fr-w-militer",
+    "fr-w-interdiction"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Le [procès] commencera au mois de mars.",
+     "tr": "El juicio empezará en marzo."
+    },
+    {
+     "text": "Après un long [procès], il a enfin obtenu de l'argent.",
+     "tr": "Después de un largo juicio, por fin recibió plata."
+    },
+    {
+     "text": "Le [juge] a écouté tous les témoins avant de prendre sa décision.",
+     "tr": "El juez escuchó a todos los testigos antes de tomar su decisión."
+    },
+    {
+     "text": "Elle rêve de devenir [juge].",
+     "tr": "Sueña con ser jueza."
+    },
+    {
+     "text": "Voler un téléphone est un [délit].",
+     "tr": "Robar un celular es un delito."
+    },
+    {
+     "text": "Ce [délit] peut être puni d'une amende.",
+     "tr": "Este delito puede castigarse con una multa."
+    },
+    {
+     "text": "Personne n'est [coupable] avant que le juge décide.",
+     "tr": "Nadie es culpable antes de que el juez decida."
+    },
+    {
+     "text": "Le juré doit décider si l'homme est [coupable].",
+     "tr": "El jurado debe decidir si el hombre es culpable."
+    },
+    {
+     "text": "La [condamnation] a surpris toute sa famille.",
+     "tr": "La condena sorprendió a toda su familia."
+    },
+    {
+     "text": "Il risque une [condamnation] s'il ne respecte pas la loi.",
+     "tr": "Se arriesga a una condena si no respeta la ley."
+    },
+    {
+     "text": "Le [harcèlement] au travail est puni par la loi.",
+     "tr": "El acoso laboral está castigado por la ley."
+    },
+    {
+     "text": "Les personnes qui subissent un [harcèlement] n'osent pas toujours porter plainte.",
+     "tr": "Quienes sufren acoso no siempre se atreven a denunciar."
+    },
+    {
+     "text": "La [parité] entre les femmes et les hommes n'est pas encore une réalité partout.",
+     "tr": "La paridad entre mujeres y hombres todavía no es una realidad en todas partes."
+    },
+    {
+     "text": "La loi demande la [parité] sur les listes électorales.",
+     "tr": "La ley exige paridad en las listas electorales."
+    },
+    {
+     "text": "Elle [milite] pour l'égalité des salaires.",
+     "tr": "Ella hace activismo por la igualdad salarial."
+    },
+    {
+     "text": "Mon oncle a commencé à [militer] dans une association quand il était étudiant.",
+     "tr": "Mi tío empezó a militar en una asociación cuando era estudiante."
+    },
+    {
+     "text": "[L'interdiction] de fumer est respectée dans les tribunaux.",
+     "tr": "La prohibición de fumar se respeta en los tribunales."
+    },
+    {
+     "text": "Les commerçants protestent contre [l'interdiction] de circuler dans le centre.",
+     "tr": "Los comerciantes protestan contra la prohibición de circular en el centro."
+    }
+   ],
+   "choices": [
+    "scrutin",
+    "électeur",
+    "bulletins",
+    "de",
+    "vote",
+    "l'isoloir",
+    "dépouillement",
+    "s'abstiennent",
+    "mandat",
+    "second",
+    "tour",
+    "députée",
+    "commune",
+    "élu",
+    "siège",
+    "projet",
+    "loi",
+    "amender",
+    "l'abroger",
+    "préfet",
+    "pourvu",
+    "que",
+    "Pourvu",
+    "qu'il",
+    "manifestation",
+    "concertation",
+    "tirage",
+    "au",
+    "sort",
+    "recueillir",
+    "interpeller",
+    "peser",
+    "revendication",
+    "droit",
+    "citoyen",
+    "citoyenneté",
+    "majeur",
+    "laïcité",
+    "bafoue",
+    "jurée",
+    "recensement",
+    "adhérent",
+    "cotisation",
+    "trésorière",
+    "permanence",
+    "œuvrent",
+    "fédérer",
+    "avoir",
+    "leur",
+    "mot",
+    "à",
+    "dire",
+    "prendre",
+    "la",
+    "parole",
+    "faire",
+    "entendre",
+    "voix",
+    "met",
+    "main",
+    "pâte",
+    "valoir",
+    "vos",
+    "droits",
+    "levée",
+    "d'intérêt",
+    "général",
+    "procès",
+    "juge",
+    "délit",
+    "coupable",
+    "condamnation",
+    "harcèlement",
+    "parité",
+    "milite",
+    "militer",
+    "L'interdiction",
+    "l'interdiction"
+   ]
+  },
+  {
    "id": "fr-b2-e-escucha-la-vie-citoyenne",
    "unit": "fr-b2-citoyennete",
    "title": "Escucha: la vie citoyenne",
@@ -616,7 +818,7 @@
       },
       {
        "s": "F",
-       "text": "Pourtant, pour les élections de la commune, quelques voix peuvent suffire."
+       "text": "Pourtant, aux élections municipales, quelques voix peuvent suffire."
       },
       {
        "s": "M",
@@ -624,7 +826,7 @@
       },
       {
        "s": "F",
-       "text": "Alors viens avec moi. Le bureau ferme à dix-huit heures."
+       "text": "Alors viens avec moi. Le bureau de vote ferme à dix-huit heures."
       }
      ],
      "question": "Quel argument la femme utilise-t-elle ?",
@@ -725,7 +927,7 @@
       "Il veut déjà être député."
      ],
      "answer": 0,
-     "tr": "Dos adultes hablan de un joven que va a votar por primera vez."
+     "tr": "Dos adultos hablan de un joven que va a votar por primera vez."
     }
    ]
   },
@@ -739,8 +941,8 @@
     {
      "type": "reading",
      "title": "Des habitants tirés au sort",
-     "text": "Et si des habitants ordinaires participaient aux décisions de leur commune ? C'est l'expérience que tente la petite ville de Valmont. Cette année, trente personnes ont été choisies par tirage au sort pour réfléchir à l'avenir du centre-ville. Parmi elles, on trouve une infirmière, un homme à la retraite, un étudiant et une commerçante. Pendant six mois, ce groupe a écouté des spécialistes, visité les rues et débattu le samedi matin. À la fin, il a remis ses propositions au conseil municipal. Tous les élus ne sont pas convaincus. Certains ont peur que ce système rende le vote moins important, puisque personne n'a choisi ces citoyens. D'autres répondent que l'assemblée ne remplace pas les élus, à qui revient toujours la décision finale. Les participants, eux, disent souvent qu'ils n'avaient jamais osé prendre la parole en public. « Ce que j'ai découvert, explique l'infirmière, c'est qu'on peut ne pas être d'accord sans se fâcher. » La mairie le fera encore l'an prochain, pourvu que le budget le permette.",
-     "tr": "¿Y si habitantes corrientes participaran en las decisiones de su municipio? Es la experiencia que intenta el pueblo de Valmont. Este año treinta personas fueron elegidas por sorteo para pensar en el futuro del centro. Entre ellas hay una enfermera, un jubilado, un estudiante y una comerciante. Durante seis meses el grupo escuchó a especialistas, recorrió las calles y debatió los sábados en la mañana. Al final entregó sus propuestas al concejo municipal. No todos los funcionarios elegidos están convencidos. Algunos temen que este sistema debilite el voto, ya que nadie eligió a esos ciudadanos. Otros responden que la asamblea no reemplaza a los elegidos, que siempre tienen la decisión final. Los participantes, por su parte, suelen decir que nunca se habían atrevido a hablar en público. «Lo que descubrí», explica la enfermera, «es que se puede no estar de acuerdo sin pelearse». La alcaldía repetirá el año que viene, siempre que el presupuesto lo permita.",
+     "text": "Et si des habitants ordinaires participaient aux décisions de leur commune ? C'est l'expérience que tente la petite ville de Valmont. Cette année, trente personnes ont été choisies par tirage au sort pour réfléchir à l'avenir du centre-ville. Parmi elles, on trouve une infirmière, un homme à la retraite, un étudiant et une commerçante. Pendant six mois, ce groupe a écouté des spécialistes, visité les rues et débattu le samedi matin. À la fin, il a remis ses propositions au conseil municipal. Tous les élus ne sont pas convaincus. Certains ont peur que ce système rende le vote moins important, puisque personne n'a choisi ces citoyens. D'autres répondent que l'assemblée ne remplace pas les élus, à qui revient toujours la décision finale. Les participants, eux, disent souvent qu'ils n'avaient jamais osé prendre la parole en public. « Ce que j'ai découvert, explique l'infirmière, c'est qu'on peut ne pas être d'accord sans se fâcher. » La mairie organisera la même chose l'an prochain, pourvu que le budget le permette.",
+     "tr": "¿Y si habitantes corrientes participaran en las decisiones de su municipio? Es la experiencia que intenta el pueblo de Valmont. Este año treinta personas fueron elegidas por sorteo para pensar en el futuro del centro. Entre ellas hay una enfermera, un jubilado, un estudiante y una comerciante. Durante seis meses el grupo escuchó a especialistas, recorrió las calles y debatió los sábados en la mañana. Al final entregó sus propuestas al concejo municipal. No todos los funcionarios elegidos están convencidos. Algunos temen que este sistema debilite el voto, ya que nadie eligió a esos ciudadanos. Otros responden que la asamblea no reemplaza a los elegidos, que siempre tienen la decisión final. Los participantes, por su parte, suelen decir que nunca se habían atrevido a hablar en público. «Lo que descubrí», explica la enfermera, «es que se puede no estar de acuerdo sin pelearse». La alcaldía organizará lo mismo el año que viene, siempre que el presupuesto lo permita.",
      "question": "Comment les trente personnes ont-elles été choisies ?",
      "options": [
       "au hasard",
@@ -757,8 +959,8 @@
     {
      "type": "reading",
      "title": "Des habitants tirés au sort",
-     "text": "Et si des habitants ordinaires participaient aux décisions de leur commune ? C'est l'expérience que tente la petite ville de Valmont. Cette année, trente personnes ont été choisies par tirage au sort pour réfléchir à l'avenir du centre-ville. Parmi elles, on trouve une infirmière, un homme à la retraite, un étudiant et une commerçante. Pendant six mois, ce groupe a écouté des spécialistes, visité les rues et débattu le samedi matin. À la fin, il a remis ses propositions au conseil municipal. Tous les élus ne sont pas convaincus. Certains ont peur que ce système rende le vote moins important, puisque personne n'a choisi ces citoyens. D'autres répondent que l'assemblée ne remplace pas les élus, à qui revient toujours la décision finale. Les participants, eux, disent souvent qu'ils n'avaient jamais osé prendre la parole en public. « Ce que j'ai découvert, explique l'infirmière, c'est qu'on peut ne pas être d'accord sans se fâcher. » La mairie le fera encore l'an prochain, pourvu que le budget le permette.",
-     "tr": "¿Y si habitantes corrientes participaran en las decisiones de su municipio? Es la experiencia que intenta el pueblo de Valmont. Este año treinta personas fueron elegidas por sorteo para pensar en el futuro del centro. Entre ellas hay una enfermera, un jubilado, un estudiante y una comerciante. Durante seis meses el grupo escuchó a especialistas, recorrió las calles y debatió los sábados en la mañana. Al final entregó sus propuestas al concejo municipal. No todos los funcionarios elegidos están convencidos. Algunos temen que este sistema debilite el voto, ya que nadie eligió a esos ciudadanos. Otros responden que la asamblea no reemplaza a los elegidos, que siempre tienen la decisión final. Los participantes, por su parte, suelen decir que nunca se habían atrevido a hablar en público. «Lo que descubrí», explica la enfermera, «es que se puede no estar de acuerdo sin pelearse». La alcaldía repetirá el año que viene, siempre que el presupuesto lo permita.",
+     "text": "Et si des habitants ordinaires participaient aux décisions de leur commune ? C'est l'expérience que tente la petite ville de Valmont. Cette année, trente personnes ont été choisies par tirage au sort pour réfléchir à l'avenir du centre-ville. Parmi elles, on trouve une infirmière, un homme à la retraite, un étudiant et une commerçante. Pendant six mois, ce groupe a écouté des spécialistes, visité les rues et débattu le samedi matin. À la fin, il a remis ses propositions au conseil municipal. Tous les élus ne sont pas convaincus. Certains ont peur que ce système rende le vote moins important, puisque personne n'a choisi ces citoyens. D'autres répondent que l'assemblée ne remplace pas les élus, à qui revient toujours la décision finale. Les participants, eux, disent souvent qu'ils n'avaient jamais osé prendre la parole en public. « Ce que j'ai découvert, explique l'infirmière, c'est qu'on peut ne pas être d'accord sans se fâcher. » La mairie organisera la même chose l'an prochain, pourvu que le budget le permette.",
+     "tr": "¿Y si habitantes corrientes participaran en las decisiones de su municipio? Es la experiencia que intenta el pueblo de Valmont. Este año treinta personas fueron elegidas por sorteo para pensar en el futuro del centro. Entre ellas hay una enfermera, un jubilado, un estudiante y una comerciante. Durante seis meses el grupo escuchó a especialistas, recorrió las calles y debatió los sábados en la mañana. Al final entregó sus propuestas al concejo municipal. No todos los funcionarios elegidos están convencidos. Algunos temen que este sistema debilite el voto, ya que nadie eligió a esos ciudadanos. Otros responden que la asamblea no reemplaza a los elegidos, que siempre tienen la decisión final. Los participantes, por su parte, suelen decir que nunca se habían atrevido a hablar en público. «Lo que descubrí», explica la enfermera, «es que se puede no estar de acuerdo sin pelearse». La alcaldía organizará lo mismo el año que viene, siempre que el presupuesto lo permita.",
      "question": "Qu'est-ce qui inquiète certains élus ?",
      "options": [
       "que cette assemblée fasse perdre de l'importance au vote",
@@ -775,8 +977,8 @@
     {
      "type": "reading",
      "title": "Des habitants tirés au sort",
-     "text": "Et si des habitants ordinaires participaient aux décisions de leur commune ? C'est l'expérience que tente la petite ville de Valmont. Cette année, trente personnes ont été choisies par tirage au sort pour réfléchir à l'avenir du centre-ville. Parmi elles, on trouve une infirmière, un homme à la retraite, un étudiant et une commerçante. Pendant six mois, ce groupe a écouté des spécialistes, visité les rues et débattu le samedi matin. À la fin, il a remis ses propositions au conseil municipal. Tous les élus ne sont pas convaincus. Certains ont peur que ce système rende le vote moins important, puisque personne n'a choisi ces citoyens. D'autres répondent que l'assemblée ne remplace pas les élus, à qui revient toujours la décision finale. Les participants, eux, disent souvent qu'ils n'avaient jamais osé prendre la parole en public. « Ce que j'ai découvert, explique l'infirmière, c'est qu'on peut ne pas être d'accord sans se fâcher. » La mairie le fera encore l'an prochain, pourvu que le budget le permette.",
-     "tr": "¿Y si habitantes corrientes participaran en las decisiones de su municipio? Es la experiencia que intenta el pueblo de Valmont. Este año treinta personas fueron elegidas por sorteo para pensar en el futuro del centro. Entre ellas hay una enfermera, un jubilado, un estudiante y una comerciante. Durante seis meses el grupo escuchó a especialistas, recorrió las calles y debatió los sábados en la mañana. Al final entregó sus propuestas al concejo municipal. No todos los funcionarios elegidos están convencidos. Algunos temen que este sistema debilite el voto, ya que nadie eligió a esos ciudadanos. Otros responden que la asamblea no reemplaza a los elegidos, que siempre tienen la decisión final. Los participantes, por su parte, suelen decir que nunca se habían atrevido a hablar en público. «Lo que descubrí», explica la enfermera, «es que se puede no estar de acuerdo sin pelearse». La alcaldía repetirá el año que viene, siempre que el presupuesto lo permita.",
+     "text": "Et si des habitants ordinaires participaient aux décisions de leur commune ? C'est l'expérience que tente la petite ville de Valmont. Cette année, trente personnes ont été choisies par tirage au sort pour réfléchir à l'avenir du centre-ville. Parmi elles, on trouve une infirmière, un homme à la retraite, un étudiant et une commerçante. Pendant six mois, ce groupe a écouté des spécialistes, visité les rues et débattu le samedi matin. À la fin, il a remis ses propositions au conseil municipal. Tous les élus ne sont pas convaincus. Certains ont peur que ce système rende le vote moins important, puisque personne n'a choisi ces citoyens. D'autres répondent que l'assemblée ne remplace pas les élus, à qui revient toujours la décision finale. Les participants, eux, disent souvent qu'ils n'avaient jamais osé prendre la parole en public. « Ce que j'ai découvert, explique l'infirmière, c'est qu'on peut ne pas être d'accord sans se fâcher. » La mairie organisera la même chose l'an prochain, pourvu que le budget le permette.",
+     "tr": "¿Y si habitantes corrientes participaran en las decisiones de su municipio? Es la experiencia que intenta el pueblo de Valmont. Este año treinta personas fueron elegidas por sorteo para pensar en el futuro del centro. Entre ellas hay una enfermera, un jubilado, un estudiante y una comerciante. Durante seis meses el grupo escuchó a especialistas, recorrió las calles y debatió los sábados en la mañana. Al final entregó sus propuestas al concejo municipal. No todos los funcionarios elegidos están convencidos. Algunos temen que este sistema debilite el voto, ya que nadie eligió a esos ciudadanos. Otros responden que la asamblea no reemplaza a los elegidos, que siempre tienen la decisión final. Los participantes, por su parte, suelen decir que nunca se habían atrevido a hablar en público. «Lo que descubrí», explica la enfermera, «es que se puede no estar de acuerdo sin pelearse». La alcaldía organizará lo mismo el año que viene, siempre que el presupuesto lo permita.",
      "question": "Qui prend la décision à la fin ?",
      "options": [
       "les élus",
@@ -817,7 +1019,7 @@
       ]
      ],
      "minWords": 100,
-     "model": "À mon avis, chaque citoyen devrait avoir son mot à dire sur les projets de sa commune. Bien sûr, nous votons tous les six ans, mais beaucoup de choses changent entre deux élections. Une concertation permet d'entendre ceux qui connaissent le mieux un quartier : ses habitants. Par exemple, les habitants les plus vieux savent où il manque des bancs. Cependant, ces réunions ne doivent pas remplacer le conseil municipal. C'est à l'élu de prendre la décision finale et de l'expliquer. Je propose donc une réunion publique avant chaque grand projet, à condition que les horaires permettent à tout le monde de venir.",
+     "model": "À mon avis, chaque citoyen devrait avoir son mot à dire sur les projets de sa commune. Bien sûr, nous votons tous les six ans, mais beaucoup de choses changent entre deux élections. Une concertation permet d'entendre ceux qui connaissent le mieux un quartier : ses habitants. Par exemple, les personnes âgées savent où il manque des bancs. Cependant, ces réunions ne doivent pas remplacer le conseil municipal. C'est à l'élu de prendre la décision finale et de l'expliquer. Je propose donc une réunion publique avant chaque grand projet, à condition que les horaires permettent à tout le monde de venir.",
      "modelTr": "En mi opinión, cada ciudadano debería tener voz y voto sobre los proyectos de su municipio. Claro, votamos cada seis años, pero muchas cosas cambian entre dos elecciones. Una consulta permite escuchar a quienes mejor conocen un barrio: sus habitantes. Por ejemplo, los adultos mayores saben dónde faltan bancas. Sin embargo, estas reuniones no deben reemplazar al concejo municipal. Le corresponde al funcionario elegido tomar la decisión final y explicarla. Propongo, entonces, una reunión pública antes de cada proyecto grande, con la condición de que los horarios permitan que todos asistan."
     }
    ]

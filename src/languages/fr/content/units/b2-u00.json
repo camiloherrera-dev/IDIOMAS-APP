@@ -118,6 +118,66 @@
      "hint": "être"
     },
     {
+     "text": "Je vais bien, et [toi] ?",
+     "tr": "Estoy bien, ¿y tú?",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "tu",
+      "te",
+      "ta"
+     ]
+    },
+    {
+     "text": "[Moi], je suis colombien.",
+     "tr": "Yo soy colombiano.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "Je",
+      "Me",
+      "Mon"
+     ]
+    },
+    {
+     "text": "C'est pour [lui].",
+     "tr": "Es para él.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "il",
+      "le",
+      "son"
+     ]
+    },
+    {
+     "text": "Tu viens avec [moi] ?",
+     "tr": "¿Vienes conmigo?",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "je",
+      "me",
+      "mon"
+     ]
+    },
+    {
+     "text": "[Lui], il est médecin.",
+     "tr": "Él es médico.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "Il",
+      "Le",
+      "Son"
+     ]
+    },
+    {
+     "text": "Ana et Paul ? Je vais chez [eux].",
+     "tr": "¿Ana y Paul? Voy donde ellos.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "ils",
+      "les",
+      "leur"
+     ]
+    },
+    {
      "text": "Ma sœur habite [au] Mexique.",
      "tr": "Mi hermana vive en México.",
      "skill": "pays-prepositions",
@@ -144,7 +204,7 @@
      "wrong": [
       "en",
       "au",
-      "dans"
+      "à la"
      ]
     },
     {
@@ -468,7 +528,7 @@
     },
     {
      "text": "Il est trois heures [moins le quart].",
-     "tr": "Son las tres menos cuarto.",
+     "tr": "Es un cuarto para las tres.",
      "skill": "heure",
      "wrong": [
       "moins quart",
@@ -582,6 +642,74 @@
       "lui aime"
      ],
      "hint": "aimer"
+    },
+    {
+     "text": "Nous [finissons] à six heures.",
+     "tr": "Terminamos a las seis.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "finons",
+      "finissez",
+      "finit"
+     ],
+     "hint": "finir"
+    },
+    {
+     "text": "Je [pars] demain.",
+     "tr": "Me voy mañana.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "part",
+      "parts",
+      "partis"
+     ],
+     "hint": "partir",
+     "freeOrder": true
+    },
+    {
+     "text": "Ils [dorment] beaucoup.",
+     "tr": "Ellos duermen mucho.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "dormissent",
+      "dort",
+      "dormons"
+     ],
+     "hint": "dormir"
+    },
+    {
+     "text": "Vous [prenez] le métro ?",
+     "tr": "¿Usted toma el metro?",
+     "skill": "present-ir-re",
+     "wrong": [
+      "prendez",
+      "prennez",
+      "prenons"
+     ],
+     "hint": "prendre"
+    },
+    {
+     "text": "Elle [finit] tard.",
+     "tr": "Ella termina tarde.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "finis",
+      "fine",
+      "finissent"
+     ],
+     "hint": "finir",
+     "freeOrder": true
+    },
+    {
+     "text": "Ils [prennent] un café.",
+     "tr": "Ellos se toman un café.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "prendent",
+      "prenent",
+      "prenons"
+     ],
+     "hint": "prendre"
     },
     {
      "text": "[Il y a] trois chambres.",
@@ -958,8 +1086,8 @@
      "freeOrder": true
     },
     {
-     "text": "[Il y a] du vent.",
-     "tr": "Hace viento.",
+     "text": "[Il y a] des nuages.",
+     "tr": "Hay nubes.",
      "skill": "il-fait",
      "wrong": [
       "Il fait",
@@ -983,7 +1111,7 @@
      "skill": "il-fait",
      "wrong": [
       "Il est",
-      "Il y a",
+      "Il a",
       "Ils font"
      ]
     },
@@ -1100,6 +1228,16 @@
      ]
     },
     {
+     "text": "[Qui] est là ?",
+     "tr": "¿Quién está ahí?",
+     "skill": "questions",
+     "wrong": [
+      "Que",
+      "Quel",
+      "Quoi"
+     ]
+    },
+    {
      "text": "Elle a mal [aux] dents.",
      "tr": "A ella le duelen los dientes.",
      "skill": "avoir-mal",
@@ -1136,7 +1274,7 @@
      "wrong": [
       "au",
       "à la",
-      "l'"
+      "à les"
      ]
     },
     {
@@ -1259,7 +1397,7 @@
    ],
    "sampleBySkill": true,
    "optional": true,
-   "questions": 24
+   "questions": 26
   },
   {
    "id": "fr-b2-u00-ga2",
@@ -1304,7 +1442,7 @@
      "skill": "pc-etre",
      "wrong": [
       "s'a levé",
-      "est levé",
+      "se est levé",
       "s'est lever"
      ],
      "freeOrder": true
@@ -1442,8 +1580,8 @@
      "skill": "pc-imparfait",
      "wrong": [
       "a fait",
-      "était",
-      "fait"
+      "fait",
+      "faisais"
      ]
     },
     {
@@ -1531,9 +1669,9 @@
      "wrong": [
       "allera",
       "irai",
-      "va aller"
+      "irat"
      ],
-     "hint": "aller, en una sola palabra"
+     "hint": "aller"
     },
     {
      "text": "Si tu travailles bien, tu [réussiras].",
@@ -1618,7 +1756,7 @@
      "wrong": [
       "plus bon",
       "mieux",
-      "le meilleur"
+      "plus bien"
      ],
      "freeOrder": true
     },
@@ -1724,7 +1862,7 @@
     },
     {
      "text": "Les billets ? Tu peux [les acheter] ici.",
-     "tr": "¿Los boletos? Puedes comprarlos aquí.",
+     "tr": "¿Los tiquetes? Puedes comprarlos aquí.",
      "skill": "cod-pronoms",
      "wrong": [
       "acheter les",
@@ -1891,6 +2029,17 @@
      "hint": "devoir"
     },
     {
+     "text": "Hier, [j'ai dû] partir tôt.",
+     "tr": "Ayer tuve que salir temprano.",
+     "skill": "devoir-conseil",
+     "wrong": [
+      "j'ai devoir",
+      "je suis dû",
+      "j'ai devu"
+     ],
+     "freeOrder": true
+    },
+    {
      "text": "Si tu as mal, [prends] un comprimé.",
      "tr": "Si te duele, tómate una pastilla.",
      "skill": "devoir-conseil",
@@ -1967,7 +2116,7 @@
      "tr": "Llegué hace tres días.",
      "skill": "depuis-il-y-a",
      "wrong": [
-      "depuis",
+      "dans",
       "pendant",
       "ça fait que"
      ],
@@ -2165,7 +2314,7 @@
      "tr": "La puerta está abierta. ¡Ciérrala!",
      "skill": "imperatif-pronoms",
      "wrong": [
-      "La ferme",
+      "Ferme-le",
       "Ferme-lui",
       "Fermes-la"
      ]
@@ -2531,13 +2680,13 @@
      ]
     },
     {
-     "text": "Il me dit [de fermer] la porte.",
-     "tr": "Me dice que cierre la puerta.",
+     "text": "Il veut savoir [quand] tu arrives.",
+     "tr": "Él quiere saber cuándo llegas.",
      "skill": "style-indirect",
      "wrong": [
-      "que fermer",
-      "fermer",
-      "à fermer"
+      "quand est-ce que",
+      "que",
+      "si quand"
      ]
     },
     {
@@ -2569,11 +2718,111 @@
       "qu'est-ce que",
       "quoi"
      ]
+    },
+    {
+     "text": "Je [suis en train de] cuisiner.",
+     "tr": "Estoy cocinando.",
+     "skill": "en-train-de",
+     "wrong": [
+      "suis en train à",
+      "suis en train",
+      "ai en train de"
+     ]
+    },
+    {
+     "text": "Elle [est en train d']écrire.",
+     "tr": "Ella está escribiendo.",
+     "skill": "en-train-de",
+     "wrong": [
+      "est en train de",
+      "a en train d'",
+      "est en train à"
+     ]
+    },
+    {
+     "text": "Nous [sommes en train de] travailler.",
+     "tr": "Estamos trabajando.",
+     "skill": "en-train-de",
+     "wrong": [
+      "avons en train de",
+      "sommes en train",
+      "sommes dans le train de"
+     ]
+    },
+    {
+     "text": "Ils [sont en train de] manger.",
+     "tr": "Ellos están comiendo.",
+     "skill": "en-train-de",
+     "wrong": [
+      "ont en train de",
+      "sont en train à",
+      "est en train de"
+     ]
+    },
+    {
+     "text": "[J'étais en train de] dormir.",
+     "tr": "Yo estaba durmiendo.",
+     "skill": "en-train-de",
+     "wrong": [
+      "J'avais en train de",
+      "J'étais en train",
+      "J'étais train de"
+     ]
+    },
+    {
+     "text": "[Avez-vous] une chambre libre ?",
+     "tr": "¿Tiene usted una habitación libre?",
+     "skill": "question-inversion",
+     "wrong": [
+      "Vous avez-vous",
+      "Avez vous-tu",
+      "As-vous"
+     ]
+    },
+    {
+     "text": "Où [vas-tu] ?",
+     "tr": "¿Adónde vas?",
+     "skill": "question-inversion",
+     "wrong": [
+      "tu vas-tu",
+      "va-tu",
+      "vas-toi"
+     ]
+    },
+    {
+     "text": "[Parle-t-elle] français ?",
+     "tr": "¿Ella habla francés?",
+     "skill": "question-inversion",
+     "wrong": [
+      "Parle-elle",
+      "Parle-t-il",
+      "Parles-elle"
+     ]
+    },
+    {
+     "text": "[Y a-t-il] un problème ?",
+     "tr": "¿Hay un problema?",
+     "skill": "question-inversion",
+     "wrong": [
+      "Y a-il",
+      "Il y a-t",
+      "Y at-il"
+     ]
+    },
+    {
+     "text": "Comment [vous appelez-vous] ?",
+     "tr": "¿Cómo se llama usted?",
+     "skill": "question-inversion",
+     "wrong": [
+      "vous appelez-tu",
+      "appelez-vous vous",
+      "vous appelles-vous"
+     ]
     }
    ],
    "sampleBySkill": true,
    "optional": true,
-   "questions": 25
+   "questions": 27
   },
   {
    "id": "fr-b2-u00-gb1",
@@ -2588,7 +2837,7 @@
      "skill": "pronoms-toniques",
      "wrong": [
       "la",
-      "lui",
+      "leur",
       "sa"
      ],
      "freeOrder": true
@@ -2635,14 +2884,15 @@
      ]
     },
     {
-     "text": "[C'est] mon meilleur ami.",
-     "tr": "Es mi mejor amigo.",
+     "text": "[C'est] un ami très proche.",
+     "tr": "Es un amigo muy cercano.",
      "skill": "cest-ou-il-est",
      "wrong": [
       "Il est",
       "Est",
       "Ce sont"
-     ]
+     ],
+     "freeOrder": true
     },
     {
      "text": "[Il est] avocat à Paris.",
@@ -2660,7 +2910,7 @@
      "skill": "cest-ou-il-est",
      "wrong": [
       "Ils sont",
-      "C'est",
+      "Ce est",
       "Elles sont"
      ]
     },
@@ -2724,7 +2974,7 @@
      "skill": "plus-que-parfait",
      "wrong": [
       "s'avaient",
-      "étaient",
+      "s'étions",
       "s'ont"
      ],
      "freeOrder": true
@@ -2862,11 +3112,11 @@
     },
     {
      "text": "Les documents ? Je [les lui] donne demain.",
-     "tr": "¿Los documentos? Se los doy mañana.",
+     "tr": "¿Los documentos? Se los doy a él mañana.",
      "skill": "double-pronom",
      "wrong": [
       "lui les",
-      "les leur",
+      "le lui",
       "se les"
      ],
      "freeOrder": true
@@ -2893,11 +3143,11 @@
     },
     {
      "text": "La vérité ? Nous [la leur] dirons.",
-     "tr": "¿La verdad? Se la diremos.",
+     "tr": "¿La verdad? Se la diremos a ellos.",
      "skill": "double-pronom",
      "wrong": [
       "leur la",
-      "la lui",
+      "lui la",
       "les la"
      ]
     },
@@ -2946,8 +3196,8 @@
      "tr": "La tienda ya había cerrado.",
      "skill": "plus-que-parfait-recit",
      "wrong": [
-      "était",
-      "a",
+      "avaient",
+      "ont",
       "avais"
      ],
      "hint": "avoir",
@@ -3138,7 +3388,7 @@
     },
     {
      "text": "Les billets [seront envoyés] par mail.",
-     "tr": "Los boletos serán enviados por correo.",
+     "tr": "Los tiquetes serán enviados por correo.",
      "skill": "voix-passive",
      "wrong": [
       "seront envoyé",
@@ -3424,7 +3674,7 @@
      "tr": "Dijo que vendría mañana.",
      "skill": "discours-passe",
      "wrong": [
-      "viendra",
+      "viendrais",
       "viendrai",
       "vient"
      ],
@@ -3884,7 +4134,7 @@
      "skill": "organiser-texte",
      "wrong": [
       "À fin",
-      "D'abord",
+      "En fin",
       "Afin"
      ]
     },
@@ -3996,11 +4246,112 @@
       "soit"
      ],
      "hint": "être"
+    },
+    {
+     "text": "Ce n'est pas mon sac, c'est [le tien].",
+     "tr": "No es mi bolso, es el tuyo.",
+     "skill": "pronoms-possessifs",
+     "wrong": [
+      "le ton",
+      "le toi",
+      "ton"
+     ]
+    },
+    {
+     "text": "Ma valise est noire et [la sienne] est bleue.",
+     "tr": "Mi maleta es negra y la suya (de él) es azul.",
+     "skill": "pronoms-possessifs",
+     "wrong": [
+      "le sien",
+      "la sa",
+      "sa"
+     ]
+    },
+    {
+     "text": "Leur maison est grande, mais [la nôtre] est petite.",
+     "tr": "La casa de ellos es grande, pero la nuestra es pequeña.",
+     "skill": "pronoms-possessifs",
+     "wrong": [
+      "la notre",
+      "le nôtre",
+      "notre"
+     ]
+    },
+    {
+     "text": "Voici mes clés. Où sont [les vôtres] ?",
+     "tr": "Aquí están mis llaves. ¿Dónde están las suyas (de ustedes)?",
+     "skill": "pronoms-possessifs",
+     "wrong": [
+      "les votre",
+      "le vôtre",
+      "vos"
+     ]
+    },
+    {
+     "text": "Tes parents sont à Cali ; [les miens] habitent à Lima.",
+     "tr": "Tus papás están en Cali; los míos viven en Lima.",
+     "skill": "pronoms-possessifs",
+     "wrong": [
+      "les mes",
+      "les moi",
+      "le mien"
+     ]
+    },
+    {
+     "text": "Je [n'ai que] dix euros.",
+     "tr": "Solo tengo diez euros.",
+     "skill": "restriction-ne-que",
+     "wrong": [
+      "n'ai pas que",
+      "ai ne que",
+      "n'ai seulement que"
+     ]
+    },
+    {
+     "text": "Il ne mange [que des] légumes.",
+     "tr": "Él solo come verduras.",
+     "skill": "restriction-ne-que",
+     "wrong": [
+      "que de",
+      "pas que de",
+      "seulement que"
+     ]
+    },
+    {
+     "text": "Elle n'aime [ni] le bus ni le métro.",
+     "tr": "A ella no le gusta ni el bus ni el metro.",
+     "skill": "restriction-ne-que",
+     "wrong": [
+      "non",
+      "pas ou",
+      "ne"
+     ]
+    },
+    {
+     "text": "Je n'ai [ni] frère ni sœur.",
+     "tr": "No tengo ni hermano ni hermana.",
+     "skill": "restriction-ne-que",
+     "wrong": [
+      "pas un",
+      "non",
+      "ne"
+     ]
+    },
+    {
+     "text": "Nous ne partons [que] demain.",
+     "tr": "Nos vamos apenas mañana (no antes).",
+     "skill": "restriction-ne-que",
+     "wrong": [
+      "pas",
+      "seul",
+      "seulement que"
+     ],
+     "freeOrder": true
     }
    ],
    "sampleBySkill": true,
    "optional": true,
-   "questions": 27
+   "questions": 29
   }
  ],
  "description": "Una pregunta por cada punto de gramática de los niveles anteriores, distinta en cada intento. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar."

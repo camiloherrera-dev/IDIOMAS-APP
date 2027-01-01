@@ -17,15 +17,16 @@ order: 110
 - **Bonjour** sirve todo el día. **Bonsoir**, desde las 6 de la tarde más o menos.
 
 ## Pronunciación
-La última consonante casi nunca suena: *salut* es «salü», *vous* es «vu», *merci* es «mersí».
+La consonante final muchas veces no suena: *salut* es «salü», *vous* es «vu», *bientôt* es «biẽto».
 
 ## Ejemplos
 
 ```ejemplos
-Salut, Paul ! | ¡Hola, Paul!
+Salut, Paul ! | ¡Hola, Paul! (entre amigos)
 Bonjour, madame ! | ¡Buenos días, señora!
 Merci, monsieur ! | ¡Gracias, señor!
-Un café, s'il vous plaît. | Un café, por favor.
+Un café, s'il vous plaît, madame. | Un café, por favor, señora.
+Un café, s'il te plaît, Léa. | Un café, por favor, Léa.
 Merci, Léa ! À demain ! | ¡Gracias, Léa! ¡Hasta mañana!
 Bonsoir, monsieur Dupont. | Buenas noches, señor Dupont.
 ```

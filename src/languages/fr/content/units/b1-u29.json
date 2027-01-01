@@ -79,13 +79,20 @@
     "dire",
     "t'inquiète",
     "rassurer",
-    "sûr"
+    "sûr",
+    "Il",
+    "paraît",
+    "que",
+    "en",
+    "fait",
+    "En",
+    "Au"
    ]
   },
   {
    "id": "fr-g-cest-ou-il-est",
    "unit": "fr-b1-relations",
-   "title": "C'est o il est",
+   "title": "C'est o il est: repaso",
    "level": "B1",
    "kind": "grammar",
    "intro": "cest-ou-il-est",
@@ -108,8 +115,8 @@
      "tr": "Es mi mejor amiga."
     },
     {
-     "text": "[C'est] difficile de pardonner.",
-     "tr": "Es difícil perdonar."
+     "text": "Pardonner ? [C'est] difficile.",
+     "tr": "¿Perdonar? Es difícil."
     },
     {
      "text": "[Ce] sont des voisins très généreux.",
@@ -216,7 +223,7 @@
   {
    "id": "fr-g-pronoms-toniques",
    "unit": "fr-b1-relations",
-   "title": "Los pronombres tónicos",
+   "title": "Los pronombres tónicos: repaso",
    "level": "B1",
    "kind": "grammar",
    "intro": "pronoms-toniques",
@@ -249,6 +256,14 @@
     {
      "text": "C'est pour [vous], un petit cadeau.",
      "tr": "Es para ustedes, un regalito."
+    },
+    {
+     "text": "Ce sac est à [moi].",
+     "tr": "Este bolso es mío."
+    },
+    {
+     "text": "Mon père a réparé le toit [lui-même].",
+     "tr": "Mi papá arregló el techo él mismo."
     }
    ],
    "choices": [
@@ -259,7 +274,8 @@
     "nous",
     "vous",
     "eux",
-    "elles"
+    "elles",
+    "lui-même"
    ]
   },
   {
@@ -281,8 +297,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Ils sont un [couple] heureux depuis dix ans.",
-     "tr": "Son una pareja feliz desde hace diez años."
+     "text": "Ils sont en [couple] depuis dix ans.",
+     "tr": "Son pareja desde hace diez años."
     },
     {
      "text": "Je n'aime pas parler de mes [sentiments].",
@@ -398,10 +414,6 @@
     {
      "text": "Cette histoire de médicament miracle est un [mensonge].",
      "tr": "Esa historia del remedio milagroso es una mentira."
-    },
-    {
-     "text": "Il a [menti] sur son profil : il n'est pas médecin.",
-     "tr": "Él mintió en su perfil: no es médico."
     },
     {
      "text": "Tu [as] [raison], c'est plus pratique.",
@@ -625,7 +637,7 @@
      "options": [
       "Elle n'est pas ponctuelle.",
       "Elle n'est pas gentille.",
-      "Elle ne s'excuse jamais pour le bruit."
+      "Elle fait trop de bruit."
      ],
      "answer": 0,
      "tr": "Se habla del carácter de una compañera de apartamento."

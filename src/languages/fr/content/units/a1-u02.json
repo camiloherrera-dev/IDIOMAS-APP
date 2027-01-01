@@ -66,14 +66,15 @@
     "colombien",
     "française",
     "habites",
-    "professeur",
-    "étudiant",
-    "amie",
-    "copain",
-    "classe",
-    "Oui",
-    "cours",
-    "Non"
+    "et",
+    "ou",
+    "mais",
+    "très",
+    "beaucoup",
+    "aussi",
+    "Voici",
+    "Voilà",
+    "voilà"
    ]
   },
   {
@@ -201,7 +202,9 @@
     "fr-w-canadien",
     "fr-w-canada",
     "fr-w-espagne",
-    "fr-w-mexique"
+    "fr-w-mexique",
+    "fr-w-etats-unis",
+    "fr-w-allemagne"
    ],
    "drill": true,
    "sentences": [
@@ -236,74 +239,22 @@
     {
      "text": "Vous habitez au [Mexique] ?",
      "tr": "¿Usted vive en México?"
-    }
-   ],
-   "choices": [
-    "J'habite",
-    "viens",
-    "Colombie",
-    "ville",
-    "France",
-    "pays",
-    "colombien",
-    "française",
-    "habites",
-    "langue",
-    "anglais",
-    "espagnol",
-    "J'apprends",
-    "un",
-    "peu",
-    "mot",
-    "facile",
-    "difficile",
-    "apprennent",
-    "allemand",
-    "italienne",
-    "américain",
-    "mexicaine",
-    "canadien",
-    "Canada",
-    "d'Espagne",
-    "Mexique"
-   ]
-  },
-  {
-   "id": "fr-a1-pays-l4",
-   "unit": "fr-a1-pays",
-   "title": "Datos personales",
-   "level": "A1",
-   "kind": "vocab",
-   "intro": "avoir",
-   "vocab": [
-    "fr-w-avoir",
-    "fr-w-telephone",
-    "fr-w-mail",
-    "fr-w-marie",
-    "fr-w-celibataire",
-    "fr-w-habiter"
-   ],
-   "drill": true,
-   "sentences": [
-    {
-     "text": "Tu [as] un mail ?",
-     "tr": "¿Tienes correo?"
     },
     {
-     "text": "Vous [avez] un [téléphone] ?",
-     "tr": "¿Usted tiene teléfono?"
+     "text": "Elle vient des [États-Unis].",
+     "tr": "Ella viene de Estados Unidos."
     },
     {
-     "text": "C'est mon [mail].",
-     "tr": "Es mi correo."
+     "text": "Il habite aux [États-Unis].",
+     "tr": "Él vive en Estados Unidos."
     },
     {
-     "text": "Vous êtes [mariée] ?",
-     "tr": "¿Usted es casada?"
+     "text": "J'habite en [Allemagne].",
+     "tr": "Vivo en Alemania."
     },
     {
-     "text": "Non, je suis [célibataire].",
-     "tr": "No, soy soltera."
+     "text": "Mon ami vient [d'Allemagne].",
+     "tr": "Mi amigo viene de Alemania."
     }
    ],
    "choices": [
@@ -334,12 +285,96 @@
     "Canada",
     "d'Espagne",
     "Mexique",
+    "États-Unis",
+    "Allemagne",
+    "d'Allemagne"
+   ]
+  },
+  {
+   "id": "fr-a1-pays-l4",
+   "unit": "fr-a1-pays",
+   "title": "Datos personales",
+   "level": "A1",
+   "kind": "vocab",
+   "intro": "avoir",
+   "vocab": [
+    "fr-w-avoir",
+    "fr-w-telephone",
+    "fr-w-mail",
+    "fr-w-marie",
+    "fr-w-celibataire",
+    "fr-w-habiter",
+    "fr-w-adresse"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Tu [as] un mail ?",
+     "tr": "¿Tienes correo?"
+    },
+    {
+     "text": "Vous [avez] un [téléphone] ?",
+     "tr": "¿Usted tiene teléfono?"
+    },
+    {
+     "text": "C'est mon [mail].",
+     "tr": "Es mi correo."
+    },
+    {
+     "text": "Vous êtes [mariée] ?",
+     "tr": "¿Usted es casada?"
+    },
+    {
+     "text": "Non, je suis [célibataire].",
+     "tr": "No, soy soltera."
+    },
+    {
+     "text": "Quelle est ton [adresse] ?",
+     "tr": "¿Cuál es tu dirección?"
+    },
+    {
+     "text": "Tu as mon [adresse] ?",
+     "tr": "¿Tienes mi dirección?"
+    }
+   ],
+   "choices": [
+    "J'habite",
+    "viens",
+    "Colombie",
+    "ville",
+    "France",
+    "pays",
+    "colombien",
+    "française",
+    "habites",
+    "langue",
+    "anglais",
+    "espagnol",
+    "J'apprends",
+    "un",
+    "peu",
+    "mot",
+    "facile",
+    "difficile",
+    "apprennent",
+    "allemand",
+    "italienne",
+    "américain",
+    "mexicaine",
+    "canadien",
+    "Canada",
+    "d'Espagne",
+    "Mexique",
+    "États-Unis",
+    "Allemagne",
+    "d'Allemagne",
     "as",
     "avez",
     "téléphone",
     "mail",
     "mariée",
-    "célibataire"
+    "célibataire",
+    "adresse"
    ]
   },
   {
@@ -405,8 +440,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Qu'est-ce que tu [fais] ?",
-     "tr": "¿A qué te dedicas?"
+     "text": "Qu'est-ce que tu [fais] comme travail ?",
+     "tr": "¿En qué trabajas?"
     },
     {
      "text": "Je [travaille] à Lyon.",
@@ -469,12 +504,16 @@
     "Canada",
     "d'Espagne",
     "Mexique",
+    "États-Unis",
+    "Allemagne",
+    "d'Allemagne",
     "as",
     "avez",
     "téléphone",
     "mail",
     "mariée",
     "célibataire",
+    "adresse",
     "fais",
     "travaille",
     "travail",
@@ -525,6 +564,166 @@
     "pas",
     "de",
     "d'"
+   ]
+  },
+  {
+   "id": "fr-a1-pays-l6",
+   "unit": "fr-a1-pays",
+   "title": "Palabras pequeñas: con, para, aquí",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-avec",
+    "fr-w-sans",
+    "fr-w-pour",
+    "fr-w-parce-que",
+    "fr-w-donc",
+    "fr-w-alors",
+    "fr-w-ici",
+    "fr-w-la-ahi",
+    "fr-w-la-bas",
+    "fr-w-on"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je parle [avec] Ana.",
+     "tr": "Hablo con Ana."
+    },
+    {
+     "text": "J'habite [avec] un ami à Paris.",
+     "tr": "Vivo con un amigo en París."
+    },
+    {
+     "text": "Je suis à Paris [sans] mon ami.",
+     "tr": "Estoy en París sin mi amigo."
+    },
+    {
+     "text": "C'est un mail [sans] nom.",
+     "tr": "Es un correo sin nombre."
+    },
+    {
+     "text": "C'est [pour] toi.",
+     "tr": "Es para ti."
+    },
+    {
+     "text": "Merci [pour] le mail !",
+     "tr": "¡Gracias por el correo!"
+    },
+    {
+     "text": "J'apprends le français [parce] [que] j'habite en France.",
+     "tr": "Aprendo francés porque vivo en Francia."
+    },
+    {
+     "text": "Je suis content [parce] [que] c'est facile.",
+     "tr": "Estoy contento porque es fácil."
+    },
+    {
+     "text": "Je suis colombien, [donc] je parle espagnol.",
+     "tr": "Soy colombiano, así que hablo español."
+    },
+    {
+     "text": "Tu habites en France, [donc] tu parles français ?",
+     "tr": "Vives en Francia, ¿así que hablas francés?"
+    },
+    {
+     "text": "[Alors], ça va ?",
+     "tr": "Entonces, ¿qué tal?"
+    },
+    {
+     "text": "Tu es fatigué ? [Alors] à demain !",
+     "tr": "¿Estás cansado? ¡Pues hasta mañana!"
+    },
+    {
+     "text": "J'habite [ici].",
+     "tr": "Vivo aquí."
+    },
+    {
+     "text": "Vous travaillez [ici] ?",
+     "tr": "¿Usted trabaja aquí?"
+    },
+    {
+     "text": "Le professeur n'est pas [là].",
+     "tr": "El profesor no está ahí."
+    },
+    {
+     "text": "Mon ami est [là].",
+     "tr": "Mi amigo está ahí."
+    },
+    {
+     "text": "Mon ami travaille [là-bas], au Canada.",
+     "tr": "Mi amigo trabaja allá, en Canadá."
+    },
+    {
+     "text": "J'habite au Mexique. On parle espagnol [là-bas].",
+     "tr": "Vivo en México. Allá se habla español."
+    },
+    {
+     "text": "[On] parle français ici.",
+     "tr": "Aquí se habla francés."
+    },
+    {
+     "text": "[On] est à Paris !",
+     "tr": "¡Estamos en París!"
+    }
+   ],
+   "choices": [
+    "J'habite",
+    "viens",
+    "Colombie",
+    "ville",
+    "France",
+    "pays",
+    "colombien",
+    "française",
+    "habites",
+    "langue",
+    "anglais",
+    "espagnol",
+    "J'apprends",
+    "un",
+    "peu",
+    "mot",
+    "facile",
+    "difficile",
+    "apprennent",
+    "allemand",
+    "italienne",
+    "américain",
+    "mexicaine",
+    "canadien",
+    "Canada",
+    "d'Espagne",
+    "Mexique",
+    "États-Unis",
+    "Allemagne",
+    "d'Allemagne",
+    "as",
+    "avez",
+    "téléphone",
+    "mail",
+    "mariée",
+    "célibataire",
+    "adresse",
+    "fais",
+    "travaille",
+    "travail",
+    "médecin",
+    "ingénieur",
+    "avocate",
+    "métier",
+    "entreprise",
+    "avec",
+    "sans",
+    "pour",
+    "parce",
+    "que",
+    "donc",
+    "Alors",
+    "ici",
+    "là",
+    "là-bas",
+    "On"
    ]
   },
   {
@@ -581,7 +780,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "Qu'est-ce que vous faites ?"
+       "text": "Qu'est-ce que vous faites comme travail ?"
       },
       {
        "s": "F",

@@ -29,8 +29,8 @@ Se usa infinitivo: *Je veux **réussir**.*
 Il faut que chaque élève puisse apprendre à son rythme. | Es necesario que cada alumno pueda aprender a su ritmo.
 Je doute que cette réforme soit suffisante. | Dudo que esta reforma sea suficiente.
 Les parents souhaitent que leurs enfants aient un bon niveau. | Los papás desean que sus hijos tengan un buen nivel.
-C'est dommage qu'on ne fasse rien contre le décrochage. | Es una lástima que no se haga nada contra la deserción.
+C'est dommage qu'on ne fasse pas plus d'efforts contre le décrochage. | Es una lástima que no se hagan más esfuerzos contra la deserción.
 Elle propose que chacun apprenne une deuxième langue. | Ella propone que cada uno aprenda un segundo idioma.
 J'espère que tu viendras à la réunion des parents. | Espero que vengas a la reunión de padres.
-On aide les élèves pour qu'ils réussissent leurs examens. | Se ayuda a los alumnos para que pasen sus exámenes.
+On aide les élèves pour qu'ils réussissent à l'école. | Se ayuda a los alumnos para que les vaya bien en el colegio.
 ```

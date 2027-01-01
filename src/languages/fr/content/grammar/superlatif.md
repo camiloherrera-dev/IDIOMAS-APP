@@ -25,7 +25,7 @@ C'est le modèle le plus léger. | Es el modelo más liviano.
 C'est la marque la moins chère. | Es la marca menos cara.
 Ce sont les écouteurs les plus chers. | Son los audífonos más caros.
 C'est l'appareil le plus rapide du magasin. | Es el aparato más rápido de la tienda.
-Voici la livraison la moins chère. | Este es el domicilio más barato.
+Voici la livraison la moins chère. | Este es el domicilio menos caro.
 C'est le meilleur site pour comparer les prix. | Es el mejor sitio para comparar precios.
 C'est la meilleure boulangerie de la ville. | Es la mejor panadería de la ciudad.
 ```

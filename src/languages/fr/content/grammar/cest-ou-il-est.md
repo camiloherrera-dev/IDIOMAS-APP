@@ -1,5 +1,5 @@
 ---
-title: C'est o il est
+title: C'est o il est: repaso
 summary: Cómo presentar y describir sin confundirlos
 level: B1
 order: 311
@@ -29,7 +29,7 @@ C'est un garçon très honnête. | Es un muchacho muy honrado.
 Il est vraiment fidèle. | Él de verdad es fiel.
 Elle est ingénieure dans une grande société. | Ella es ingeniera en una empresa grande.
 C'est ma meilleure amie. | Es mi mejor amiga.
-C'est difficile de pardonner. | Es difícil perdonar.
+Pardonner ? C'est difficile. | ¿Perdonar? Es difícil.
 Ce sont des voisins très généreux. | Son unos vecinos muy generosos.
 Elle est un peu égoïste, mais drôle. | Ella es un poco egoísta, pero chistosa.
 ```

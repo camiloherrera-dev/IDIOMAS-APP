@@ -21,10 +21,6 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Je ne peux pas me [permettre] ce voyage.",
-     "tr": "No puedo darme el lujo de este viaje."
-    },
-    {
      "text": "Cette [découverte] a changé la vie de beaucoup de gens.",
      "tr": "Ese descubrimiento les cambió la vida a muchas personas."
     },
@@ -37,7 +33,7 @@
      "tr": "El teléfono se volvió una herramienta de trabajo."
     },
     {
-     "text": "Au dernier [siècle], la vie a beaucoup changé.",
+     "text": "Au [siècle] dernier, la vie a beaucoup changé.",
      "tr": "En el siglo pasado la vida cambió mucho."
     },
     {
@@ -54,7 +50,6 @@
     }
    ],
    "choices": [
-    "permettre",
     "découverte",
     "chercheuse",
     "outil",
@@ -122,7 +117,6 @@
     }
    ],
    "choices": [
-    "permettre",
     "découverte",
     "chercheuse",
     "outil",
@@ -231,7 +225,6 @@
     }
    ],
    "choices": [
-    "permettre",
     "découverte",
     "chercheuse",
     "outil",
@@ -302,7 +295,6 @@
     }
    ],
    "choices": [
-    "permettre",
     "découverte",
     "chercheuse",
     "outil",
@@ -356,8 +348,8 @@
      "tr": "No hay tomacorriente cerca de la cama."
     },
     {
-     "text": "Attention, ce [fil] est cassé, ne le prends pas.",
-     "tr": "Cuidado, ese cable está dañado, no lo agarres."
+     "text": "Attention, ce [fil] est abîmé, ne le touche pas.",
+     "tr": "Cuidado, ese cable está dañado, no lo toques."
     },
     {
      "text": "Il faut changer la [pile] de la lampe.",
@@ -381,7 +373,6 @@
     }
    ],
    "choices": [
-    "permettre",
     "découverte",
     "chercheuse",
     "outil",
@@ -423,9 +414,10 @@
   {
    "id": "fr-b1-sciences-l6",
    "unit": "fr-b1-sciences",
-   "title": "Mientras tanto",
+   "title": "Mientras, desde que, hasta que",
    "level": "B1",
    "kind": "vocab",
+   "intro": "temps-conjonctions",
    "vocab": [
     "fr-w-pendant-que",
     "fr-w-depuis-que",
@@ -461,7 +453,6 @@
     }
    ],
    "choices": [
-    "permettre",
     "découverte",
     "chercheuse",
     "outil",
@@ -681,7 +672,7 @@
     {
      "type": "reading",
      "title": "Pourquoi bien dormir ?",
-     "text": "On pense souvent que le corps et l'esprit se reposent complètement pendant la nuit. En réalité, le cerveau continue à travailler pendant que nous dormons. Il classe les informations de la journée et il garde les plus utiles. C'est pourquoi un élève qui dort bien retient mieux ses leçons. Des chercheurs l'ont montré avec une expérience simple : deux groupes ont appris la même liste de mots. Après avoir dormi, le premier groupe se souvenait de plus de mots que le deuxième, qui n'avait pas dormi. Le sommeil est aussi important pour l'humeur. Alors, au lieu de réviser toute la nuit avant un examen, il est mieux d'éteindre son portable et se coucher tôt.",
+     "text": "On pense souvent que le corps et l'esprit se reposent complètement pendant la nuit. En réalité, le cerveau continue à travailler pendant que nous dormons. Il classe les informations de la journée et il garde les plus utiles. C'est pourquoi un élève qui dort bien retient mieux ses leçons. Des chercheurs l'ont montré avec une expérience simple : deux groupes ont appris la même liste de mots. Après avoir dormi, le premier groupe se souvenait de plus de mots que le deuxième, qui n'avait pas dormi. Le sommeil est aussi important pour l'humeur. Alors, au lieu de réviser toute la nuit avant un examen, il vaut mieux éteindre son portable et se coucher tôt.",
      "tr": "Muchas veces se piensa que el cuerpo y la mente descansan por completo durante la noche. En realidad, el cerebro sigue trabajando mientras dormimos. Clasifica la información del día y guarda la más útil. Por eso un estudiante que duerme bien memoriza mejor sus lecciones. Unos investigadores lo demostraron con un experimento sencillo: dos grupos aprendieron la misma lista de palabras. Después de dormir, el primer grupo recordaba más palabras que el segundo, que no había dormido. El sueño también es importante para el estado de ánimo. Así que, en vez de repasar toda la noche antes de un examen, es mejor apagar el celular y acostarse temprano.",
      "question": "Que fait le cerveau pendant la nuit ?",
      "options": [
@@ -699,7 +690,7 @@
     {
      "type": "reading",
      "title": "Pourquoi bien dormir ?",
-     "text": "On pense souvent que le corps et l'esprit se reposent complètement pendant la nuit. En réalité, le cerveau continue à travailler pendant que nous dormons. Il classe les informations de la journée et il garde les plus utiles. C'est pourquoi un élève qui dort bien retient mieux ses leçons. Des chercheurs l'ont montré avec une expérience simple : deux groupes ont appris la même liste de mots. Après avoir dormi, le premier groupe se souvenait de plus de mots que le deuxième, qui n'avait pas dormi. Le sommeil est aussi important pour l'humeur. Alors, au lieu de réviser toute la nuit avant un examen, il est mieux d'éteindre son portable et se coucher tôt.",
+     "text": "On pense souvent que le corps et l'esprit se reposent complètement pendant la nuit. En réalité, le cerveau continue à travailler pendant que nous dormons. Il classe les informations de la journée et il garde les plus utiles. C'est pourquoi un élève qui dort bien retient mieux ses leçons. Des chercheurs l'ont montré avec une expérience simple : deux groupes ont appris la même liste de mots. Après avoir dormi, le premier groupe se souvenait de plus de mots que le deuxième, qui n'avait pas dormi. Le sommeil est aussi important pour l'humeur. Alors, au lieu de réviser toute la nuit avant un examen, il vaut mieux éteindre son portable et se coucher tôt.",
      "tr": "Muchas veces se piensa que el cuerpo y la mente descansan por completo durante la noche. En realidad, el cerebro sigue trabajando mientras dormimos. Clasifica la información del día y guarda la más útil. Por eso un estudiante que duerme bien memoriza mejor sus lecciones. Unos investigadores lo demostraron con un experimento sencillo: dos grupos aprendieron la misma lista de palabras. Después de dormir, el primer grupo recordaba más palabras que el segundo, que no había dormido. El sueño también es importante para el estado de ánimo. Así que, en vez de repasar toda la noche antes de un examen, es mejor apagar el celular y acostarse temprano.",
      "question": "Dans l'expérience, quel groupe a retenu le plus de mots ?",
      "options": [
@@ -717,7 +708,7 @@
     {
      "type": "reading",
      "title": "Pourquoi bien dormir ?",
-     "text": "On pense souvent que le corps et l'esprit se reposent complètement pendant la nuit. En réalité, le cerveau continue à travailler pendant que nous dormons. Il classe les informations de la journée et il garde les plus utiles. C'est pourquoi un élève qui dort bien retient mieux ses leçons. Des chercheurs l'ont montré avec une expérience simple : deux groupes ont appris la même liste de mots. Après avoir dormi, le premier groupe se souvenait de plus de mots que le deuxième, qui n'avait pas dormi. Le sommeil est aussi important pour l'humeur. Alors, au lieu de réviser toute la nuit avant un examen, il est mieux d'éteindre son portable et se coucher tôt.",
+     "text": "On pense souvent que le corps et l'esprit se reposent complètement pendant la nuit. En réalité, le cerveau continue à travailler pendant que nous dormons. Il classe les informations de la journée et il garde les plus utiles. C'est pourquoi un élève qui dort bien retient mieux ses leçons. Des chercheurs l'ont montré avec une expérience simple : deux groupes ont appris la même liste de mots. Après avoir dormi, le premier groupe se souvenait de plus de mots que le deuxième, qui n'avait pas dormi. Le sommeil est aussi important pour l'humeur. Alors, au lieu de réviser toute la nuit avant un examen, il vaut mieux éteindre son portable et se coucher tôt.",
      "tr": "Muchas veces se piensa que el cuerpo y la mente descansan por completo durante la noche. En realidad, el cerebro sigue trabajando mientras dormimos. Clasifica la información del día y guarda la más útil. Por eso un estudiante que duerme bien memoriza mejor sus lecciones. Unos investigadores lo demostraron con un experimento sencillo: dos grupos aprendieron la misma lista de palabras. Después de dormir, el primer grupo recordaba más palabras que el segundo, que no había dormido. El sueño también es importante para el estado de ánimo. Así que, en vez de repasar toda la noche antes de un examen, es mejor apagar el celular y acostarse temprano.",
      "question": "Qu'est-ce que le texte conseille avant un examen ?",
      "options": [

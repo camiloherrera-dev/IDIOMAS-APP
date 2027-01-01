@@ -12,7 +12,7 @@ order: 329
 | *Je crois qu'il **vient**.* | *Je **ne** crois **pas** qu'il **vienne**.* |
 
 ## Cómo se forma
-Toma la forma de **ils** en presente, quita **-ent** y añade **-e, -es, -e, -ions, -iez, -ent**.
+Toma la forma de **ils** en presente, quita **-ent** y añade **-e, -es, -e, -ent**. *Nous* y *vous* son como el imparfait: *que nous venions, que vous veniez*.
 
 ## Irregulares frecuentes
 | | |

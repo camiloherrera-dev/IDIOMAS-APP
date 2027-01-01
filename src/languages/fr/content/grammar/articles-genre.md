@@ -2,7 +2,7 @@
 title: Artículos y género
 summary: le, la, l', les, un, une, des
 level: A1
-order: 115
+order: 116
 ---
 
 ## Definidos e indefinidos
@@ -19,6 +19,12 @@ Casi siempre **-s**, que no suena. Lo que se oye es el artículo: *le livre* («
 
 ## Género distinto al español
 *la mer* (el mar), *le lait* (la leche), *la dent* (el diente), *le nez* (la nariz). Apréndelos siempre con su artículo.
+
+Cuidado también con palabras casi iguales al español que cambian de género:
+
+| femenino en francés | masculino en francés |
+|---|---|
+| **la** minute (el minuto), **la** seconde (el segundo), **la** tomate (el tomate), **la** banane (el banano), **la** voiture, **la** couleur | **le** lait, **le** nez |
 
 ## Ejemplos
 

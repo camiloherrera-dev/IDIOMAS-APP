@@ -22,11 +22,17 @@ Van directo con el sustantivo en plural, **sin de**:
 - **quelques** = algunos, unos cuantos: *quelques cartons*
 - **plusieurs** = varios: *plusieurs voisins*
 
+## Palabras indefinidas
+- **quelqu'un** = alguien · **quelque chose** = algo
+- **chaque** + sustantivo = cada · **chacun** = cada uno
+- **certains, certaines** = algunos, ciertos
+- **aucun, aucune** = ningún; va con *ne* y sin *pas*: *Je n'ai **aucun** problème.*
+
 ## Un peu de o quelques
 *un peu de* para lo que no se cuenta (*un peu de temps*); *quelques* para lo que se cuenta (*quelques minutes*).
 
 ## Pronunciación
-En *beaucoup* la p no suena («bocú»). En *plusieurs* la s final no suena delante de consonante.
+En *beaucoup* la p no suena («bo-ku»). En *plusieurs* la s final no suena delante de consonante.
 
 ## Ejemplos
 

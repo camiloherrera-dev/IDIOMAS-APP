@@ -149,7 +149,8 @@
     "fr-w-maitriser",
     "fr-w-atout",
     "fr-w-correspondre",
-    "fr-w-convenir"
+    "fr-w-convenir",
+    "fr-w-creer"
    ],
    "drill": true,
    "sentences": [
@@ -178,16 +179,24 @@
      "tr": "Mi inglés es un punto a favor para este trabajo."
     },
     {
-     "text": "Mon profil [correspond] à votre offre.",
-     "tr": "Mi perfil coincide con su oferta."
+     "text": "Mon expérience [correspond] à votre offre.",
+     "tr": "Mi experiencia coincide con su oferta."
     },
     {
      "text": "Est-ce que lundi matin vous [convient] ?",
      "tr": "¿Le sirve el lunes por la mañana?"
     },
     {
-     "text": "Est-ce que jeudi matin vous [convient] ?",
-     "tr": "¿Le sirve el jueves por la mañana?"
+     "text": "Elle veut [créer] une association.",
+     "tr": "Ella quiere crear una asociación."
+    },
+    {
+     "text": "Ils ont [créé] une application pour les étudiants.",
+     "tr": "Crearon una aplicación para los estudiantes."
+    },
+    {
+     "text": "Cette date ne me [convient] pas, je suis en voyage.",
+     "tr": "Esa fecha no me sirve, estoy de viaje."
     }
    ],
    "choices": [
@@ -210,7 +219,9 @@
     "maîtrise",
     "atout",
     "correspond",
-    "convient"
+    "convient",
+    "créer",
+    "créé"
    ]
   },
   {
@@ -232,8 +243,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Le [recruteur] m'a demandé beaucoup de choses.",
-     "tr": "El reclutador me preguntó muchas cosas."
+     "text": "Le [recruteur] m'a demandé beaucoup d'informations.",
+     "tr": "El reclutador me pidió mucha información."
     },
     {
      "text": "La [directrice] avait déjà lu mon CV.",
@@ -293,6 +304,8 @@
     "atout",
     "correspond",
     "convient",
+    "créer",
+    "créé",
     "recruteur",
     "directrice",
     "responsable",
@@ -376,6 +389,8 @@
     "atout",
     "correspond",
     "convient",
+    "créer",
+    "créé",
     "recruteur",
     "directrice",
     "responsable",
@@ -407,6 +422,7 @@
     "fr-w-stagiaire",
     "fr-w-convention-de-stage",
     "fr-w-brut",
+    "fr-w-net",
     "fr-w-toucher",
     "fr-w-prime",
     "fr-w-augmentation",
@@ -448,6 +464,14 @@
      "tr": "Mi abuelo está jubilado desde mayo."
     },
     {
+     "text": "Le salaire [net] est de mille six cents euros.",
+     "tr": "El sueldo neto es de mil seiscientos euros."
+    },
+    {
+     "text": "Quel est le salaire [net] de ce poste ?",
+     "tr": "¿Cuál es el sueldo neto de este puesto?"
+    },
+    {
      "text": "À la [retraite], mon père voudrait ouvrir une librairie.",
      "tr": "Cuando se jubile, mi papá quisiera abrir una librería."
     }
@@ -473,6 +497,8 @@
     "atout",
     "correspond",
     "convient",
+    "créer",
+    "créé",
     "recruteur",
     "directrice",
     "responsable",
@@ -501,7 +527,8 @@
     "augmentation",
     "fiche",
     "paie",
-    "retraite"
+    "retraite",
+    "net"
    ]
   },
   {
@@ -524,14 +551,14 @@
       },
       {
        "s": "F",
-       "text": "Qu'est-ce que vous aviez fait pendant ce stage ?"
+       "text": "Qu'est-ce que vous avez fait pendant ce stage ?"
       },
       {
        "s": "M",
-       "text": "J'avais fait une application pour les clients."
+       "text": "J'ai créé une application pour les clients. Avant, j'avais travaillé un été dans un magasin."
       }
      ],
-     "question": "Qu'est-ce que l'homme avait fait pendant son stage ?",
+     "question": "Qu'est-ce que l'homme a fait pendant son stage ?",
      "options": [
       "une application",
       "un site pour une école",
@@ -639,8 +666,8 @@
     {
      "type": "reading",
      "title": "Mon premier entretien",
-     "text": "Bonjour à tous ! Je voudrais raconter mon premier entretien. J'avais postulé à un poste de stagiaire dans une société de Nantes. Une semaine après, la directrice m'a convoquée. J'avais préparé mes réponses et j'avais regardé mon CV encore une fois, mais j'étais quand même très inquiète. Quand je suis arrivée, j'ai compris que j'avais oublié la convention de stage à la maison ! La directrice a souri : « Envoyez-la demain. » Ensuite, elle m'a demandé des informations sur mon parcours et mes compétences. Deux jours plus tard, j'ai obtenu le poste. Je commence lundi et je suis très contente. Mon conseil : soyez ponctuels, restez vous-mêmes et demandez aussi des informations.",
-     "tr": "¡Hola a todos! Quisiera contar mi primera entrevista. Me había postulado a un puesto de practicante en una empresa de Nantes. Una semana después, la directora me citó. Había preparado mis respuestas y había revisado mi hoja de vida otra vez, pero aun así estaba muy nerviosa. Cuando llegué, me di cuenta de que había olvidado el convenio de prácticas en la casa. La directora sonrió: «Mándelo mañana». Luego me pidió información sobre mi trayectoria y mis habilidades. Dos días después conseguí el puesto. Empiezo el lunes y estoy muy contenta. Mi consejo: sean puntuales, sean ustedes mismos y pidan información también.",
+     "text": "Bonjour à tous ! Je voudrais raconter mon premier entretien. J'avais postulé à un poste de stagiaire dans une société de Nantes. Une semaine après, la directrice m'a convoquée. J'avais préparé mes réponses et j'avais regardé mon CV encore une fois, mais j'étais quand même très inquiète. Quand je suis arrivée, j'ai compris que j'avais oublié la convention de stage à la maison ! La directrice a souri : « Envoyez-la demain. » Ensuite, elle m'a demandé des informations sur mon parcours et mes compétences. Deux jours plus tard, j'ai obtenu le poste. Je commence lundi et je suis très contente. Mon conseil : soyez ponctuels, restez vous-mêmes et montrez que vous êtes motivés.",
+     "tr": "¡Hola a todos! Quisiera contar mi primera entrevista. Me había postulado a un puesto de practicante en una empresa de Nantes. Una semana después, la directora me citó. Había preparado mis respuestas y había revisado mi hoja de vida otra vez, pero aun así estaba muy nerviosa. Cuando llegué, me di cuenta de que había olvidado el convenio de prácticas en la casa. La directora sonrió: «Mándelo mañana». Luego me pidió información sobre mi trayectoria y mis habilidades. Dos días después conseguí el puesto. Empiezo el lunes y estoy muy contenta. Mi consejo: sean puntuales, sean ustedes mismos y demuestren que están motivados.",
      "question": "Pour quel poste est-ce qu'elle avait postulé ?",
      "options": [
       "un poste de stagiaire",
@@ -652,13 +679,13 @@
       1,
       3
      ],
-     "seconds": 110
+     "seconds": 115
     },
     {
      "type": "reading",
      "title": "Mon premier entretien",
-     "text": "Bonjour à tous ! Je voudrais raconter mon premier entretien. J'avais postulé à un poste de stagiaire dans une société de Nantes. Une semaine après, la directrice m'a convoquée. J'avais préparé mes réponses et j'avais regardé mon CV encore une fois, mais j'étais quand même très inquiète. Quand je suis arrivée, j'ai compris que j'avais oublié la convention de stage à la maison ! La directrice a souri : « Envoyez-la demain. » Ensuite, elle m'a demandé des informations sur mon parcours et mes compétences. Deux jours plus tard, j'ai obtenu le poste. Je commence lundi et je suis très contente. Mon conseil : soyez ponctuels, restez vous-mêmes et demandez aussi des informations.",
-     "tr": "¡Hola a todos! Quisiera contar mi primera entrevista. Me había postulado a un puesto de practicante en una empresa de Nantes. Una semana después, la directora me citó. Había preparado mis respuestas y había revisado mi hoja de vida otra vez, pero aun así estaba muy nerviosa. Cuando llegué, me di cuenta de que había olvidado el convenio de prácticas en la casa. La directora sonrió: «Mándelo mañana». Luego me pidió información sobre mi trayectoria y mis habilidades. Dos días después conseguí el puesto. Empiezo el lunes y estoy muy contenta. Mi consejo: sean puntuales, sean ustedes mismos y pidan información también.",
+     "text": "Bonjour à tous ! Je voudrais raconter mon premier entretien. J'avais postulé à un poste de stagiaire dans une société de Nantes. Une semaine après, la directrice m'a convoquée. J'avais préparé mes réponses et j'avais regardé mon CV encore une fois, mais j'étais quand même très inquiète. Quand je suis arrivée, j'ai compris que j'avais oublié la convention de stage à la maison ! La directrice a souri : « Envoyez-la demain. » Ensuite, elle m'a demandé des informations sur mon parcours et mes compétences. Deux jours plus tard, j'ai obtenu le poste. Je commence lundi et je suis très contente. Mon conseil : soyez ponctuels, restez vous-mêmes et montrez que vous êtes motivés.",
+     "tr": "¡Hola a todos! Quisiera contar mi primera entrevista. Me había postulado a un puesto de practicante en una empresa de Nantes. Una semana después, la directora me citó. Había preparado mis respuestas y había revisado mi hoja de vida otra vez, pero aun así estaba muy nerviosa. Cuando llegué, me di cuenta de que había olvidado el convenio de prácticas en la casa. La directora sonrió: «Mándelo mañana». Luego me pidió información sobre mi trayectoria y mis habilidades. Dos días después conseguí el puesto. Empiezo el lunes y estoy muy contenta. Mi consejo: sean puntuales, sean ustedes mismos y demuestren que están motivados.",
      "question": "Qu'est-ce qu'elle avait oublié ?",
      "options": [
       "la convention de stage",
@@ -675,8 +702,8 @@
     {
      "type": "reading",
      "title": "Mon premier entretien",
-     "text": "Bonjour à tous ! Je voudrais raconter mon premier entretien. J'avais postulé à un poste de stagiaire dans une société de Nantes. Une semaine après, la directrice m'a convoquée. J'avais préparé mes réponses et j'avais regardé mon CV encore une fois, mais j'étais quand même très inquiète. Quand je suis arrivée, j'ai compris que j'avais oublié la convention de stage à la maison ! La directrice a souri : « Envoyez-la demain. » Ensuite, elle m'a demandé des informations sur mon parcours et mes compétences. Deux jours plus tard, j'ai obtenu le poste. Je commence lundi et je suis très contente. Mon conseil : soyez ponctuels, restez vous-mêmes et demandez aussi des informations.",
-     "tr": "¡Hola a todos! Quisiera contar mi primera entrevista. Me había postulado a un puesto de practicante en una empresa de Nantes. Una semana después, la directora me citó. Había preparado mis respuestas y había revisado mi hoja de vida otra vez, pero aun así estaba muy nerviosa. Cuando llegué, me di cuenta de que había olvidado el convenio de prácticas en la casa. La directora sonrió: «Mándelo mañana». Luego me pidió información sobre mi trayectoria y mis habilidades. Dos días después conseguí el puesto. Empiezo el lunes y estoy muy contenta. Mi consejo: sean puntuales, sean ustedes mismos y pidan información también.",
+     "text": "Bonjour à tous ! Je voudrais raconter mon premier entretien. J'avais postulé à un poste de stagiaire dans une société de Nantes. Une semaine après, la directrice m'a convoquée. J'avais préparé mes réponses et j'avais regardé mon CV encore une fois, mais j'étais quand même très inquiète. Quand je suis arrivée, j'ai compris que j'avais oublié la convention de stage à la maison ! La directrice a souri : « Envoyez-la demain. » Ensuite, elle m'a demandé des informations sur mon parcours et mes compétences. Deux jours plus tard, j'ai obtenu le poste. Je commence lundi et je suis très contente. Mon conseil : soyez ponctuels, restez vous-mêmes et montrez que vous êtes motivés.",
+     "tr": "¡Hola a todos! Quisiera contar mi primera entrevista. Me había postulado a un puesto de practicante en una empresa de Nantes. Una semana después, la directora me citó. Había preparado mis respuestas y había revisado mi hoja de vida otra vez, pero aun así estaba muy nerviosa. Cuando llegué, me di cuenta de que había olvidado el convenio de prácticas en la casa. La directora sonrió: «Mándelo mañana». Luego me pidió información sobre mi trayectoria y mis habilidades. Dos días después conseguí el puesto. Empiezo el lunes y estoy muy contenta. Mi consejo: sean puntuales, sean ustedes mismos y demuestren que están motivados.",
      "question": "Comment est-ce que l'histoire finit ?",
      "options": [
       "Elle obtient le poste.",

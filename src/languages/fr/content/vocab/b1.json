@@ -213,7 +213,7 @@
   ],
   "tags": [],
   "level": "B1",
-  "notes": "Compter sur quelqu'un = contar con alguien. Para contar una historia se usa raconter."
+  "notes": "Compter sur quelqu'un = contar con alguien. Compter + infinitivo = pensar, tener previsto. Para contar una historia se usa raconter."
  },
  {
   "id": "fr-w-soutenir",
@@ -308,8 +308,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Ils sont un couple heureux depuis dix ans.",
-    "translation": "Son una pareja feliz desde hace diez años."
+    "text": "Ils sont en couple depuis dix ans.",
+    "translation": "Son pareja desde hace diez años."
    }
   ],
   "tags": [],
@@ -341,7 +341,7 @@
   "id": "fr-w-coup-de-foudre",
   "term": "le coup de foudre",
   "meaning": {
-   "es": "el amor a primera vista"
+   "es": "el amor a primera vista; el flechazo"
   },
   "pos": "sustantivo",
   "examples": [
@@ -355,7 +355,8 @@
   "extra": {
    "gender": "m",
    "plural": "coups de foudre"
-  }
+  },
+  "notes": "Literalmente «golpe de rayo»."
  },
  {
   "id": "fr-w-tenir",
@@ -423,7 +424,8 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Rompre avec quelqu'un. Romper un objeto es casser."
  },
  {
   "id": "fr-w-se-separer",
@@ -851,7 +853,7 @@
   "id": "fr-w-experience",
   "term": "l'expérience",
   "meaning": {
-   "es": "la experiencia"
+   "es": "la experiencia; el experimento"
   },
   "pos": "sustantivo",
   "examples": [
@@ -870,7 +872,7 @@
   "id": "fr-w-competence",
   "term": "la compétence",
   "meaning": {
-   "es": "la competencia; la habilidad"
+   "es": "la habilidad; la competencia (profesional)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -1019,8 +1021,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Mon profil correspond à votre offre.",
-    "translation": "Mi perfil coincide con su oferta."
+    "text": "Mon expérience correspond à votre offre.",
+    "translation": "Mi experiencia coincide con su oferta."
    }
   ],
   "tags": [],
@@ -1043,6 +1045,23 @@
   "level": "B1"
  },
  {
+  "id": "fr-w-creer",
+  "term": "créer",
+  "meaning": {
+   "es": "crear"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Elle veut créer une association.",
+    "translation": "Ella quiere crear una asociación."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "notes": "No es «creer», que es croire."
+ },
+ {
   "id": "fr-w-recruteur",
   "term": "le recruteur",
   "meaning": {
@@ -1051,8 +1070,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Le recruteur m'a demandé beaucoup de choses.",
-    "translation": "El reclutador me preguntó muchas cosas."
+    "text": "Le recruteur m'a demandé beaucoup d'informations.",
+    "translation": "El reclutador me pidió mucha información."
    }
   ],
   "tags": [],
@@ -1330,7 +1349,11 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "extra": {
+   "falseFriend": true
+  },
+  "notes": "No es «licenciarse» (graduarse): es echar a alguien del trabajo."
  },
  {
   "id": "fr-w-stagiaire",
@@ -1387,6 +1410,26 @@
   ],
   "tags": [],
   "level": "B1"
+ },
+ {
+  "id": "fr-w-net",
+  "term": "net",
+  "meaning": {
+   "es": "neto (después de descuentos)"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Le salaire net est de mille six cents euros.",
+    "translation": "El sueldo neto es de mil seiscientos euros."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "nette nets nettes"
+  },
+  "notes": "Suena la t final."
  },
  {
   "id": "fr-w-toucher",
@@ -1527,7 +1570,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Les frais de scolarité ne sont pas très chers ici.",
+    "text": "Les frais de scolarité ne sont pas très élevés ici.",
     "translation": "Los derechos de matrícula no son muy altos aquí."
    }
   ],
@@ -1537,7 +1580,8 @@
    "gender": "m",
    "plural": "solo plural",
    "formas": "frais de scolarité"
-  }
+  },
+  "notes": "Les frais son los gastos o costos."
  },
  {
   "id": "fr-w-formulaire",
@@ -1567,8 +1611,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "La démarche dure presque deux mois.",
-    "translation": "El trámite dura casi dos meses."
+    "text": "Cette démarche prend presque deux mois.",
+    "translation": "Este trámite se demora casi dos meses."
    }
   ],
   "tags": [],
@@ -1790,7 +1834,7 @@
   "examples": [
    {
     "text": "Sans assurance, on ne peut pas s'inscrire.",
-    "translation": "Sin seguro no se puede matricular."
+    "translation": "Sin seguro no es posible matricularse."
    }
   ],
   "tags": [],
@@ -1836,7 +1880,7 @@
   "extra": {
    "gender": "f"
   },
-  "notes": "En la universidad, une licence es un pregrado de tres años."
+  "notes": "En la universidad, une licence es un pregrado de tres años. La licencia de conducción es le permis de conduire."
  },
  {
   "id": "fr-w-partiel",
@@ -1874,7 +1918,8 @@
   "level": "B1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Forma corta de l'amphithéâtre."
  },
  {
   "id": "fr-w-enseignant",
@@ -1952,7 +1997,7 @@
   "id": "fr-w-residence-universitaire",
   "term": "la résidence universitaire",
   "meaning": {
-   "es": "las residencias universitarias"
+   "es": "la residencia universitaria"
   },
   "pos": "sustantivo",
   "examples": [
@@ -1972,7 +2017,7 @@
   "id": "fr-w-colocation",
   "term": "la colocation",
   "meaning": {
-   "es": "el apartamento compartido"
+   "es": "el apartamento compartido; compartir vivienda"
   },
   "pos": "sustantivo",
   "examples": [
@@ -1984,8 +2029,10 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "f"
-  }
+   "gender": "f",
+   "falseFriend": true
+  },
+  "notes": "No es «colocación». Vivre en colocation = vivir en apartamento compartido."
  },
  {
   "id": "fr-w-colocataire",
@@ -2241,10 +2288,29 @@
   "level": "B1"
  },
  {
+  "id": "fr-w-partie",
+  "term": "la partie",
+  "meaning": {
+   "es": "la parte"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Je passe une partie de la journée à la préfecture.",
+    "translation": "Paso parte del día en la prefectura."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
   "id": "fr-w-pret-n",
   "term": "le prêt",
   "meaning": {
-   "es": "el préstamo"
+   "es": "el préstamo (que da el banco)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -2393,7 +2459,7 @@
    "gender": "f",
    "falseFriend": true
   },
-  "notes": "Avoir de la monnaie = tener sencillo."
+  "notes": "Avoir de la monnaie = tener sencillo. Una moneda es une pièce."
  },
  {
   "id": "fr-w-cheque",
@@ -2442,7 +2508,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Mettre un peu d'argent chaque mois, c'est de l'épargne.",
+    "text": "Mettre un peu d'argent de côté chaque mois, c'est de l'épargne.",
     "translation": "Guardar un poco de plata cada mes es ahorro."
    }
   ],
@@ -2584,6 +2650,25 @@
   }
  },
  {
+  "id": "fr-w-budget",
+  "term": "le budget",
+  "meaning": {
+   "es": "el presupuesto"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Nous faisons un budget au début du mois.",
+    "translation": "Hacemos un presupuesto a comienzos de mes."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m"
+  }
+ },
+ {
   "id": "fr-w-publicite",
   "term": "la publicité",
   "meaning": {
@@ -2631,7 +2716,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Ne paie rien avant, c'est une arnaque.",
+    "text": "Ne paie rien à l'avance, c'est une arnaque.",
     "translation": "No pagues nada por adelantado, es una estafa."
    }
   ],
@@ -2645,7 +2730,7 @@
   "id": "fr-w-profiter",
   "term": "profiter",
   "meaning": {
-   "es": "aprovechar (profiter de)"
+   "es": "aprovechar; disfrutar (profiter de)"
   },
   "pos": "verbo",
   "examples": [
@@ -2664,9 +2749,15 @@
    "es": "darse el lujo de; permitirse"
   },
   "pos": "verbo",
-  "examples": [],
+  "examples": [
+   {
+    "text": "Je ne peux pas me permettre ce voyage.",
+    "translation": "No puedo darme el lujo de este viaje."
+   }
+  ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Viene de permettre (permitir)."
  },
  {
   "id": "fr-w-depensier",
@@ -2678,7 +2769,7 @@
   "examples": [
    {
     "text": "Mon copain est un peu trop dépensier.",
-    "translation": "Mi novio es un poco demasiado gastador."
+    "translation": "Mi novio es demasiado gastador."
    }
   ],
   "tags": [],
@@ -2691,7 +2782,7 @@
   "id": "fr-w-radin",
   "term": "radin",
   "meaning": {
-   "es": "tacaño"
+   "es": "tacaño (informal)"
   },
   "pos": "adjetivo",
   "examples": [
@@ -2717,7 +2808,25 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Lo contrario de utile (útil)."
+ },
+ {
+  "id": "fr-w-juste",
+  "term": "juste",
+  "meaning": {
+   "es": "justo; solo, apenas"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "J'ai juste dix euros dans mon sac.",
+    "translation": "Solo tengo diez euros en el bolso."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "notes": "Como adverbio: j'ai juste dix euros = solo tengo diez euros."
  },
  {
   "id": "fr-w-reclamation",
@@ -2805,7 +2914,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "plural": "services après-vente"
   }
  },
  {
@@ -2938,7 +3048,8 @@
   "extra": {
    "gender": "m",
    "formas": "taux"
-  }
+  },
+  "notes": "En francés es masculino: le taux d'intérêt."
  },
  {
   "id": "fr-w-interets",
@@ -3331,8 +3442,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Nous avons changé le pneu à côté de la route.",
-    "translation": "Cambiamos la llanta al lado de la carretera."
+    "text": "Nous avons changé le pneu sur la route.",
+    "translation": "Cambiamos la llanta en plena carretera."
    }
   ],
   "tags": [],
@@ -3490,6 +3601,26 @@
   }
  },
  {
+  "id": "fr-w-bizarre",
+  "term": "bizarre",
+  "meaning": {
+   "es": "raro; extraño"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Le moteur fait un bruit bizarre.",
+    "translation": "El motor hace un ruido raro."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "falseFriend": true
+  },
+  "notes": "No es «bizarro» en el sentido de valiente."
+ },
+ {
   "id": "fr-w-insupportable",
   "term": "insupportable",
   "meaning": {
@@ -3559,6 +3690,38 @@
   "extra": {
    "gender": "f"
   }
+ },
+ {
+  "id": "fr-w-reclamer",
+  "term": "réclamer",
+  "meaning": {
+   "es": "reclamar; exigir"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Je vais réclamer mon argent à la compagnie.",
+    "translation": "Le voy a reclamar mi plata a la aerolínea."
+   }
+  ],
+  "tags": [],
+  "level": "B1"
+ },
+ {
+  "id": "fr-w-inadmissible",
+  "term": "inadmissible",
+  "meaning": {
+   "es": "inadmisible; inaceptable"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Ce retard est inadmissible.",
+    "translation": "Este retraso es inadmisible."
+   }
+  ],
+  "tags": [],
+  "level": "B1"
  },
  {
   "id": "fr-w-assurer",
@@ -3635,7 +3798,7 @@
   "id": "fr-w-preuve",
   "term": "la preuve",
   "meaning": {
-   "es": "la prueba"
+   "es": "la prueba (evidencia)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -3691,8 +3854,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "J'ai vu la fumée et j'ai aussitôt appelé les secours.",
-    "translation": "Vi el humo y de inmediato llamé a emergencias."
+    "text": "J'ai vu le feu et j'ai aussitôt appelé les secours.",
+    "translation": "Vi el fuego y de inmediato llamé a emergencias."
    }
   ],
   "tags": [],
@@ -3716,9 +3879,9 @@
  },
  {
   "id": "fr-w-s-apercevoir",
-  "term": "s'apercevoir",
+  "term": "s'apercevoir (de)",
   "meaning": {
-   "es": "darse cuenta"
+   "es": "notar; darse cuenta (de)"
   },
   "pos": "verbo",
   "examples": [
@@ -3750,7 +3913,7 @@
   "id": "fr-w-s-enerver",
   "term": "s'énerver",
   "meaning": {
-   "es": "enojarse; ponerse bravo"
+   "es": "alterarse; perder la paciencia"
   },
   "pos": "verbo",
   "examples": [
@@ -3780,6 +3943,117 @@
   "extra": {
    "gender": "f"
   }
+ },
+ {
+  "id": "fr-w-mien",
+  "term": "le mien",
+  "meaning": {
+   "es": "el mío"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "Ce sac n'est pas le mien.",
+    "translation": "Este bolso no es el mío."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "mien mienne miens miennes"
+  }
+ },
+ {
+  "id": "fr-w-tien",
+  "term": "le tien",
+  "meaning": {
+   "es": "el tuyo"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "J'ai mon billet, mais où est le tien ?",
+    "translation": "Tengo mi tiquete, pero ¿dónde está el tuyo?"
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "tien tienne tiens tiennes"
+  }
+ },
+ {
+  "id": "fr-w-sien",
+  "term": "le sien",
+  "meaning": {
+   "es": "el suyo (de él o de ella)"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "Ce passeport est à Paul, c'est le sien.",
+    "translation": "Este pasaporte es de Paul, es el suyo."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "sien sienne siens siennes"
+  }
+ },
+ {
+  "id": "fr-w-notre",
+  "term": "le nôtre",
+  "meaning": {
+   "es": "el nuestro"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "Leur vol est parti, mais le nôtre est annulé.",
+    "translation": "El vuelo de ellos salió, pero el nuestro está cancelado."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "nôtre nôtres"
+  }
+ },
+ {
+  "id": "fr-w-votre",
+  "term": "le vôtre",
+  "meaning": {
+   "es": "el de ustedes; el suyo (de usted)"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "Madame, est-ce que ce sac est le vôtre ?",
+    "translation": "Señora, ¿este bolso es el suyo?"
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "vôtre vôtres"
+  }
+ },
+ {
+  "id": "fr-w-a-qui",
+  "term": "à qui",
+  "meaning": {
+   "es": "de quién; a quién"
+  },
+  "pos": "expresión",
+  "examples": [
+   {
+    "text": "À qui est cette valise ?",
+    "translation": "¿De quién es esta maleta?"
+   }
+  ],
+  "tags": [],
+  "level": "B1"
  },
  {
   "id": "fr-w-alimentation",
@@ -4141,10 +4415,7 @@
   ],
   "tags": [],
   "level": "B1",
-  "extra": {
-   "falseFriend": true
-  },
-  "notes": "No es «apoyar» a un equipo: es aguantar algo."
+  "notes": "Je ne supporte pas le bruit = no aguanto el ruido. Apoyar a alguien es soutenir."
  },
  {
   "id": "fr-w-craquer",
@@ -4309,7 +4580,7 @@
   "id": "fr-w-renoncer",
   "term": "renoncer",
   "meaning": {
-   "es": "renunciar; desistir"
+   "es": "desistir; renunciar (a una idea)"
   },
   "pos": "verbo",
   "examples": [
@@ -4319,19 +4590,20 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Renoncer à. Renunciar a un trabajo es démissionner."
  },
  {
   "id": "fr-w-s-y-mettre",
   "term": "s'y mettre",
   "meaning": {
-   "es": "ponerse a ello; empezar de una vez"
+   "es": "ponerse a hacerlo; empezar de una vez"
   },
   "pos": "expresión",
   "examples": [
    {
     "text": "Si j'avais plus de temps, je pourrais m'y mettre.",
-    "translation": "Si tuviera más tiempo, podría ponerme a ello."
+    "translation": "Si tuviera más tiempo, podría ponerme a hacerlo."
    }
   ],
   "tags": [],
@@ -4601,6 +4873,26 @@
   }
  },
  {
+  "id": "fr-w-limite",
+  "term": "la limite",
+  "meaning": {
+   "es": "el límite"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Il y a une limite de temps pour chaque appel.",
+    "translation": "Hay un límite de tiempo para cada llamada."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  },
+  "notes": "En francés es femenino."
+ },
+ {
   "id": "fr-w-profil",
   "term": "le profil",
   "meaning": {
@@ -4623,13 +4915,13 @@
   "id": "fr-w-fil-d-actualite",
   "term": "le fil d'actualité",
   "meaning": {
-   "es": "el inicio (de una red social)"
+   "es": "el feed; el muro de novedades (de una red social)"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "Mon fil d'actualité est plein de publicités.",
-    "translation": "Mi página de inicio está llena de publicidad."
+    "translation": "El muro de mi red social está lleno de publicidad."
    }
   ],
   "tags": [],
@@ -4761,7 +5053,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "f"
+   "gender": "f",
+   "plural": "vies privées"
   }
  },
  {
@@ -5046,7 +5339,8 @@
   "level": "B1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "En francés es femenino."
  },
  {
   "id": "fr-w-source",
@@ -5092,12 +5386,13 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Quelques photos sont faites pour tromper les gens.",
+    "text": "Certaines photos sont faites pour tromper les gens.",
     "translation": "Algunas fotos están hechas para engañar a la gente."
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Se tromper = equivocarse: je me suis trompé de bus."
  },
  {
   "id": "fr-w-se-mefier",
@@ -5119,7 +5414,7 @@
   "id": "fr-w-diffuser",
   "term": "diffuser",
   "meaning": {
-   "es": "difundir"
+   "es": "difundir; transmitir (por radio o tele)"
   },
   "pos": "verbo",
   "examples": [
@@ -5192,13 +5487,13 @@
   "id": "fr-w-a-distance",
   "term": "à distance",
   "meaning": {
-   "es": "a distancia; en remoto"
+   "es": "a distancia; remoto"
   },
   "pos": "expresión",
   "examples": [
    {
     "text": "Depuis l'année dernière, nous travaillons à distance.",
-    "translation": "Desde el año pasado trabajamos en remoto."
+    "translation": "Desde el año pasado trabajamos en modalidad remota."
    }
   ],
   "tags": [],
@@ -5214,7 +5509,7 @@
   "examples": [
    {
     "text": "Avec le télétravail, je n'ai plus de trajet le matin.",
-    "translation": "Con el trabajo en casa ya no tengo recorrido por la mañana."
+    "translation": "Con el teletrabajo ya no tengo que hacer el trayecto por la mañana."
    }
   ],
   "tags": [],
@@ -5367,7 +5662,7 @@
   "id": "fr-w-dechetterie",
   "term": "la déchetterie",
   "meaning": {
-   "es": "el punto limpio; el centro de reciclaje"
+   "es": "el centro de acopio de residuos; el punto limpio"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5423,8 +5718,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Avec les restes de légumes, mon voisin fait du compost.",
-    "translation": "Con las sobras de verduras mi vecino hace abono."
+    "text": "Avec les déchets de légumes, mon voisin fait du compost.",
+    "translation": "Con los residuos de verduras mi vecino hace abono."
    }
   ],
   "tags": [],
@@ -5805,7 +6100,7 @@
   "id": "fr-w-trottinette",
   "term": "la trottinette",
   "meaning": {
-   "es": "la patineta"
+   "es": "la patineta (de manubrio, eléctrica o no)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5954,8 +6249,8 @@
   "pos": "expresión",
   "examples": [
    {
-    "text": "Dans ce magasin, on peut acheter le riz en vrac.",
-    "translation": "En esta tienda se puede comprar el arroz a granel."
+    "text": "Dans ce magasin, on peut acheter du riz en vrac.",
+    "translation": "En esta tienda se puede comprar arroz a granel."
    }
   ],
   "tags": [],
@@ -6010,7 +6305,8 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Le développement durable = el desarrollo sostenible."
  },
  {
   "id": "fr-w-sac-en-tissu",
@@ -6030,6 +6326,25 @@
   "extra": {
    "gender": "m",
    "plural": "sacs en tissu"
+  }
+ },
+ {
+  "id": "fr-w-tissu",
+  "term": "le tissu",
+  "meaning": {
+   "es": "la tela"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ce sac est fait avec un tissu recyclé.",
+    "translation": "Este bolso está hecho con una tela reciclada."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m"
   }
  },
  {
@@ -6084,13 +6399,13 @@
   "id": "fr-w-si-bien-que",
   "term": "si bien que",
   "meaning": {
-   "es": "de modo que; así que"
+   "es": "de modo que; tanto que"
   },
   "pos": "expresión",
   "examples": [
    {
-    "text": "Il y a beaucoup de voitures, si bien que l'air est très sale.",
-    "translation": "Hay muchos carros, así que el aire está muy sucio."
+    "text": "Il y a beaucoup de voitures, si bien que l'air est très pollué.",
+    "translation": "Hay muchos carros, tanto que el aire está muy contaminado."
    }
   ],
   "tags": [],
@@ -6202,7 +6517,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "feminine": "habitante"
   }
  },
  {
@@ -6234,8 +6550,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Tout le voisinage est resté dehors à cause de la fête.",
-    "translation": "Todo el vecindario se quedó afuera por la fiesta."
+    "text": "Tout le voisinage a mal dormi à cause de la fête.",
+    "translation": "Todo el vecindario durmió mal por culpa de la fiesta."
    }
   ],
   "tags": [],
@@ -6555,7 +6871,7 @@
   "examples": [
    {
     "text": "L'entraide entre voisins change la vie de tout le monde.",
-    "translation": "La ayuda entre vecinos le cambia la vida a todos."
+    "translation": "La ayuda entre vecinos les cambia la vida a todos."
    }
   ],
   "tags": [],
@@ -6580,7 +6896,9 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "feminine": "sans-abri",
+   "formas": "sans-abri"
   }
  },
  {
@@ -6600,14 +6918,14 @@
   "level": "B1",
   "extra": {
    "gender": "f",
-   "formas": "âgées âgés"
+   "plural": "personnes âgées"
   }
  },
  {
   "id": "fr-w-isole",
   "term": "isolé",
   "meaning": {
-   "es": "aislado"
+   "es": "aislado; solo (una persona)"
   },
   "pos": "adjetivo",
   "examples": [
@@ -6617,7 +6935,8 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Es el participio de isoler (aislar)."
  },
  {
   "id": "fr-w-consacrer",
@@ -6668,6 +6987,25 @@
   "level": "B1",
   "extra": {
    "gender": "m"
+  }
+ },
+ {
+  "id": "fr-w-solitude",
+  "term": "la solitude",
+  "meaning": {
+   "es": "la soledad"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "La solitude des personnes âgées est un vrai problème.",
+    "translation": "La soledad de los adultos mayores es un problema serio."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
   }
  },
  {
@@ -6749,6 +7087,44 @@
   }
  },
  {
+  "id": "fr-w-insecurite",
+  "term": "l'insécurité",
+  "meaning": {
+   "es": "la inseguridad"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "L'insécurité inquiète les habitants du quartier.",
+    "translation": "La inseguridad preocupa a los habitantes del barrio."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
+  "id": "fr-w-nuisance",
+  "term": "la nuisance",
+  "meaning": {
+   "es": "la molestia (ruido, olores)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Le bruit et la circulation sont une vraie nuisance.",
+    "translation": "El ruido y el tráfico son una verdadera molestia."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
   "id": "fr-w-empecher",
   "term": "empêcher",
   "meaning": {
@@ -6816,6 +7192,44 @@
   "level": "B1",
   "extra": {
    "gender": "m"
+  }
+ },
+ {
+  "id": "fr-w-petition",
+  "term": "la pétition",
+  "meaning": {
+   "es": "la petición (con firmas)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Les riverains ont lancé une pétition.",
+    "translation": "Los residentes lanzaron una petición."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
+  "id": "fr-w-signature",
+  "term": "la signature",
+  "meaning": {
+   "es": "la firma"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Il nous manque une signature.",
+    "translation": "Nos falta una firma."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
   }
  },
  {
@@ -6942,7 +7356,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "plural": "jours fériés"
   }
  },
  {
@@ -6983,21 +7398,22 @@
  },
  {
   "id": "fr-w-galette",
-  "term": "la galette",
+  "term": "la galette des rois",
   "meaning": {
-   "es": "la torta de hojaldre (de Reyes)"
+   "es": "la torta de Reyes (de hojaldre)"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "En janvier, on partage la galette en famille.",
+    "text": "En janvier, on partage la galette des rois en famille.",
     "translation": "En enero se comparte la torta de Reyes en familia."
    }
   ],
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "f"
+   "gender": "f",
+   "plural": "galettes des rois"
   }
  },
  {
@@ -7068,7 +7484,7 @@
   "examples": [
    {
     "text": "Le premier mai, on offre du muguet à ses proches.",
-    "translation": "El primero de mayo se regalan lirios a los seres cercanos."
+    "translation": "El primero de mayo se regalan lirios de los valles a los seres queridos."
    }
   ],
   "tags": [],
@@ -7148,7 +7564,8 @@
   "level": "B1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "En francés es femenino, como la couleur y la douleur."
  },
  {
   "id": "fr-w-epice",
@@ -7341,7 +7758,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Mon collègue vient de l'outre-mer : il est né sur une île.",
+    "text": "Mon collègue vient d'outre-mer : il est né sur une île.",
     "translation": "Mi colega viene de ultramar: nació en una isla."
    }
   ],
@@ -7349,7 +7766,8 @@
   "level": "B1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Para decir «de ultramar» va sin artículo: il vient d'outre-mer."
  },
  {
   "id": "fr-w-repandu",
@@ -7522,7 +7940,7 @@
   "id": "fr-w-journal",
   "term": "le journal",
   "meaning": {
-   "es": "el periódico; el diario"
+   "es": "el periódico; el noticiero"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7536,7 +7954,8 @@
   "extra": {
    "gender": "m",
    "plural": "journaux"
-  }
+  },
+  "notes": "Le journal télévisé (le JT) es el noticiero."
  },
  {
   "id": "fr-w-actualite",
@@ -7686,13 +8105,13 @@
    "gender": "f",
    "falseFriend": true
   },
-  "notes": "Regarder une émission = ver un programa."
+  "notes": "No es solo «emisión»: une émission es un programa de radio o televisión."
  },
  {
   "id": "fr-w-antenne",
   "term": "l'antenne",
   "meaning": {
-   "es": "la antena; el aire (de una emisora)"
+   "es": "la antena"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7705,7 +8124,8 @@
   "level": "B1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "À l'antenne = al aire (en radio o televisión)."
  },
  {
   "id": "fr-w-auditeur",
@@ -7778,7 +8198,8 @@
   "level": "B1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "No es «un sujeto» (un tipo): eso es un type o un individu."
  },
  {
   "id": "fr-w-temoignage",
@@ -7803,13 +8224,13 @@
   "id": "fr-w-fait-divers",
   "term": "le fait divers",
   "meaning": {
-   "es": "la noticia de sucesos"
+   "es": "la noticia judicial (accidentes, robos); la crónica roja"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "J'ai lu un fait divers incroyable dans le journal.",
-    "translation": "Leí en el periódico una noticia de sucesos sorprendente."
+    "translation": "Leí en el periódico una noticia judicial sorprendente."
    }
   ],
   "tags": [],
@@ -7913,7 +8334,7 @@
   "id": "fr-w-tableau",
   "term": "le tableau",
   "meaning": {
-   "es": "el cuadro"
+   "es": "el cuadro; el tablero"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7930,6 +8351,25 @@
   }
  },
  {
+  "id": "fr-w-cambriolage",
+  "term": "le cambriolage",
+  "meaning": {
+   "es": "el robo (a una casa)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Il y a eu un cambriolage chez mes voisins.",
+    "translation": "Hubo un robo en la casa de mis vecinos."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m"
+  }
+ },
+ {
   "id": "fr-w-loi",
   "term": "la loi",
   "meaning": {
@@ -7938,8 +8378,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "La nouvelle loi commence au mois de janvier.",
-    "translation": "La nueva ley empieza en enero."
+    "text": "On aura une nouvelle loi à partir de janvier.",
+    "translation": "A partir de enero tendremos una nueva ley."
    }
   ],
   "tags": [],
@@ -8047,13 +8487,14 @@
   "examples": [
    {
     "text": "Le conseil municipal a lieu le premier lundi du mois.",
-    "translation": "El concejo municipal se hace el primer lunes del mes."
+    "translation": "El concejo municipal sesiona el primer lunes del mes."
    }
   ],
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "plural": "conseils municipaux"
   }
  },
  {
@@ -8097,7 +8538,7 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Quelques personnes prétendent que le marché va fermer.",
+    "text": "Certaines personnes prétendent que le marché va fermer.",
     "translation": "Algunos aseguran que el mercado va a cerrar."
    }
   ],
@@ -8123,6 +8564,42 @@
   ],
   "tags": [],
   "level": "B1"
+ },
+ {
+  "id": "fr-w-d-apres",
+  "term": "d'après",
+  "meaning": {
+   "es": "según"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "D'après un témoin, la voiture allait trop vite.",
+    "translation": "Según un testigo, el carro iba demasiado rápido."
+   }
+  ],
+  "tags": [],
+  "level": "B1"
+ },
+ {
+  "id": "fr-w-conference-de-presse",
+  "term": "la conférence de presse",
+  "meaning": {
+   "es": "la rueda de prensa"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Le maire a fait une conférence de presse ce matin.",
+    "translation": "El alcalde dio una rueda de prensa esta mañana."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f",
+   "plural": "conférences de presse"
+  }
  },
  {
   "id": "fr-w-ecrivain",
@@ -8180,10 +8657,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "f",
-   "falseFriend": true
-  },
-  "notes": "No es una conferencia: es el acto de leer."
+   "gender": "f"
+  }
  },
  {
   "id": "fr-w-recit",
@@ -8241,7 +8716,7 @@
   "extra": {
    "gender": "m"
   },
-  "notes": "La heroína es l'héroïne."
+  "notes": "La h es aspirada: le héros, sin elisión ni enlace (les héros). La heroína es l'héroïne."
  },
  {
   "id": "fr-w-polar",
@@ -8333,7 +8808,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "plural": "sous-titres"
   }
  },
  {
@@ -8436,6 +8912,27 @@
   }
  },
  {
+  "id": "fr-w-scenario",
+  "term": "le scénario",
+  "meaning": {
+   "es": "el guion"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Le scénario de ce film est très original.",
+    "translation": "El guion de esta película es muy original."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m",
+   "falseFriend": true
+  },
+  "notes": "No es «escenario»: el escenario de un teatro es la scène."
+ },
+ {
   "id": "fr-w-paroles",
   "term": "les paroles",
   "meaning": {
@@ -8480,7 +8977,7 @@
   "id": "fr-w-tube",
   "term": "le tube",
   "meaning": {
-   "es": "el éxito (una canción que pega)"
+   "es": "el hit; la canción de moda (informal)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8537,7 +9034,7 @@
   "id": "fr-w-enregistrer",
   "term": "enregistrer",
   "meaning": {
-   "es": "grabar"
+   "es": "grabar; guardar (un archivo)"
   },
   "pos": "verbo",
   "examples": [
@@ -8618,7 +9115,8 @@
   "extra": {
    "gender": "m",
    "plural": "chefs-d'œuvre"
-  }
+  },
+  "notes": "Aquí la f de chef no suena: «she-dövr»."
  },
  {
   "id": "fr-w-succes",
@@ -8639,7 +9137,7 @@
    "gender": "m",
    "falseFriend": true
   },
-  "notes": "No es un suceso (un fait): es un éxito."
+  "notes": "No es un suceso (un événement): es un éxito."
  },
  {
   "id": "fr-w-reussi",
@@ -8726,7 +9224,7 @@
   "id": "fr-w-peine",
   "term": "la peine",
   "meaning": {
-   "es": "la pena; el esfuerzo"
+   "es": "la pena (tristeza); el esfuerzo"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8739,13 +9237,14 @@
   "level": "B1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "«Me da pena» (vergüenza) se dice j'ai honte o je suis gêné."
  },
  {
   "id": "fr-w-coup-de-c-ur",
   "term": "le coup de cœur",
   "meaning": {
-   "es": "el favorito del momento; el flechazo"
+   "es": "el favorito del momento; algo que encanta de entrada"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8757,7 +9256,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "plural": "coups de cœur"
   }
  },
  {
@@ -8794,9 +9294,9 @@
  },
  {
   "id": "fr-w-avoir-hate",
-  "term": "avoir hâte",
+  "term": "avoir hâte (de)",
   "meaning": {
-   "es": "estar ansioso (por algo); tener muchas ganas"
+   "es": "no ver la hora de; tener muchas ganas de"
   },
   "pos": "expresión",
   "examples": [
@@ -8932,7 +9432,8 @@
   "level": "B1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "La l final no suena: «uti»."
  },
  {
   "id": "fr-w-siecle",
@@ -8943,7 +9444,7 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Au dernier siècle, la vie a beaucoup changé.",
+    "text": "Au siècle dernier, la vie a beaucoup changé.",
     "translation": "En el siglo pasado la vida cambió mucho."
    }
   ],
@@ -8962,8 +9463,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Je ne peux pas me permettre ce voyage.",
-    "translation": "No puedo darme el lujo de este viaje."
+    "text": "Internet permet de travailler à la maison.",
+    "translation": "Internet permite trabajar desde la casa."
    }
   ],
   "tags": [],
@@ -9163,7 +9664,8 @@
   "level": "B1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "En francés es femenino."
  },
  {
   "id": "fr-w-battement",
@@ -9292,7 +9794,7 @@
    "gender": "f",
    "falseFriend": true
   },
-  "notes": "No es «humor» de chiste (eso es l'humour). De bonne humeur = de buen genio."
+  "notes": "No es «humor» de chiste (eso es l'humour, masculino). Es femenino: de bonne humeur = de buen genio."
  },
  {
   "id": "fr-w-se-rendre-compte",
@@ -9354,15 +9856,16 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Attention, ce fil est cassé, ne le prends pas.",
-    "translation": "Cuidado, ese cable está dañado, no lo agarres."
+    "text": "Attention, ce fil est abîmé, ne le touche pas.",
+    "translation": "Cuidado, ese cable está dañado, no lo toques."
    }
   ],
   "tags": [],
   "level": "B1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Suena la l: «fil». Le fils (el hijo) suena «fis»."
  },
  {
   "id": "fr-w-pile",
@@ -9451,7 +9954,8 @@
   "level": "B1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "En francés es masculino: un aspirateur."
  },
  {
   "id": "fr-w-pendant-que",
@@ -9554,7 +10058,8 @@
   "level": "B1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "Con circunflejo. La tache, sin él, es la mancha."
  },
  {
   "id": "fr-w-etape",
@@ -9589,7 +10094,8 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "Con tilde. Repartir, sin tilde, es volver a irse."
  },
  {
   "id": "fr-w-s-occuper",
@@ -9659,10 +10165,30 @@
   }
  },
  {
+  "id": "fr-w-methode",
+  "term": "la méthode",
+  "meaning": {
+   "es": "el método"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Nous avons une nouvelle méthode de travail.",
+    "translation": "Tenemos un nuevo método de trabajo."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  },
+  "notes": "En francés es femenino."
+ },
+ {
   "id": "fr-w-echeance",
   "term": "l'échéance",
   "meaning": {
-   "es": "la fecha límite"
+   "es": "el vencimiento; el plazo (fecha en que algo vence)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -9829,7 +10355,7 @@
   "id": "fr-w-aborder",
   "term": "aborder",
   "meaning": {
-   "es": "tratar (un tema)"
+   "es": "tratar; abordar (un tema)"
   },
   "pos": "verbo",
   "examples": [
@@ -9840,10 +10366,7 @@
   ],
   "tags": [],
   "level": "B1",
-  "extra": {
-   "falseFriend": true
-  },
-  "notes": "En una reunión, aborder un sujet es tratar un tema."
+  "notes": "Aborder un sujet = tratar un tema. Abordar un avión es embarquer."
  },
  {
   "id": "fr-w-brouillon",
@@ -9889,8 +10412,8 @@
   "pos": "adjetivo",
   "examples": [
    {
-    "text": "Vos remarques ont été très utiles.",
-    "translation": "Sus observaciones fueron muy útiles."
+    "text": "Vos idées ont été très utiles.",
+    "translation": "Sus ideas fueron muy útiles."
    }
   ],
   "tags": [],
@@ -9914,6 +10437,26 @@
   "extra": {
    "gender": "m"
   }
+ },
+ {
+  "id": "fr-w-cas",
+  "term": "le cas",
+  "meaning": {
+   "es": "el caso"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Il faut prévoir une autre solution en cas de panne.",
+    "translation": "Hay que prever otra solución en caso de falla."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m"
+  },
+  "notes": "La s no suena: «ka». En tout cas = en todo caso."
  },
  {
   "id": "fr-w-se-mettre-d-accord",
@@ -9991,7 +10534,7 @@
   "id": "fr-w-trancher",
   "term": "trancher",
   "meaning": {
-   "es": "decidir (para cerrar una discusión)"
+   "es": "decidir (para cerrar una discusión); cortar (en tajadas)"
   },
   "pos": "verbo",
   "examples": [
@@ -10007,7 +10550,7 @@
   "id": "fr-w-regler",
   "term": "régler",
   "meaning": {
-   "es": "arreglar; resolver"
+   "es": "resolver; arreglar; pagar (una cuenta)"
   },
   "pos": "verbo",
   "examples": [
@@ -10119,7 +10662,8 @@
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "m"
+   "gender": "m",
+   "feminine": "destinataire"
   }
  },
  {
@@ -10141,22 +10685,24 @@
  },
  {
   "id": "fr-w-salutation",
-  "term": "la salutation",
+  "term": "les salutations",
   "meaning": {
-   "es": "el saludo (formal)"
+   "es": "los saludos (fórmula de despedida de una carta)"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "La salutation à la fin d'un mail professionnel est importante.",
-    "translation": "El saludo al final de un correo de trabajo es importante."
+    "text": "Les salutations à la fin d'un mail professionnel sont importantes.",
+    "translation": "Los saludos de despedida al final de un correo de trabajo son importantes."
    }
   ],
   "tags": [],
   "level": "B1",
   "extra": {
-   "gender": "f"
-  }
+   "gender": "f",
+   "plural": "solo plural"
+  },
+  "notes": "Meilleures salutations o Cordialement cierran un correo formal."
  },
  {
   "id": "fr-w-veuillez",
@@ -10178,7 +10724,7 @@
   "id": "fr-w-pourtant",
   "term": "pourtant",
   "meaning": {
-   "es": "y sin embargo"
+   "es": "sin embargo; aun así"
   },
   "pos": "adverbio",
   "examples": [
@@ -10226,7 +10772,7 @@
   "id": "fr-w-par-contre",
   "term": "par contre",
   "meaning": {
-   "es": "en cambio"
+   "es": "en cambio (más hablado)"
   },
   "pos": "expresión",
   "examples": [
@@ -10265,7 +10811,7 @@
   "examples": [
    {
     "text": "Au lieu de discuter par mail, faisons une réunion.",
-    "translation": "En vez de discutir por correo, hagamos una reunión."
+    "translation": "En vez de hablar de esto por correo, hagamos una reunión."
    }
   ],
   "tags": [],
@@ -10334,6 +10880,79 @@
    {
     "text": "Moi, je suis plutôt contre cette solution.",
     "translation": "Yo más bien estoy en contra de esa solución."
+   }
+  ],
+  "tags": [],
+  "level": "B1"
+ },
+ {
+  "id": "fr-w-sens",
+  "term": "le sens",
+  "meaning": {
+   "es": "el sentido"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Je ne comprends pas le sens de ce mot.",
+    "translation": "No entiendo el sentido de esta palabra."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m",
+   "formas": "sens"
+  },
+  "notes": "Suena la s final."
+ },
+ {
+  "id": "fr-w-raison",
+  "term": "la raison",
+  "meaning": {
+   "es": "la razón"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Quelle est la raison de ce changement ?",
+    "translation": "¿Cuál es la razón de este cambio?"
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  },
+  "notes": "Avoir raison = tener razón."
+ },
+ {
+  "id": "fr-w-a-propos-de",
+  "term": "à propos de",
+  "meaning": {
+   "es": "a propósito de; sobre"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Je voudrais vous parler à propos de ce débat.",
+    "translation": "Quisiera hablarles a propósito de este debate."
+   }
+  ],
+  "tags": [],
+  "level": "B1"
+ },
+ {
+  "id": "fr-w-se-demander",
+  "term": "se demander",
+  "meaning": {
+   "es": "preguntarse"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Je me demande qui a raison.",
+    "translation": "Me pregunto quién tiene razón."
    }
   ],
   "tags": [],
@@ -10468,6 +11087,23 @@
   "level": "B1"
  },
  {
+  "id": "fr-w-ni",
+  "term": "ni",
+  "meaning": {
+   "es": "ni"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "Je n'aime ni le bus ni le métro.",
+    "translation": "No me gusta ni el bus ni el metro."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "notes": "Se repite y pide ne: je n'aime ni le bus ni le métro."
+ },
+ {
   "id": "fr-w-amende",
   "term": "l'amende",
   "meaning": {
@@ -10535,6 +11171,26 @@
   "level": "B1"
  },
  {
+  "id": "fr-w-conducteur",
+  "term": "le conducteur",
+  "meaning": {
+   "es": "el conductor"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Ce conducteur aime trop la vitesse.",
+    "translation": "A ese conductor le gusta demasiado la velocidad."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m",
+   "feminine": "conductrice"
+  }
+ },
+ {
   "id": "fr-w-enseigner",
   "term": "enseigner",
   "meaning": {
@@ -10588,7 +11244,7 @@
    "gender": "m",
    "falseFriend": true
   },
-  "notes": "Es la etapa anterior al lycée."
+  "notes": "No es todo el colegio ni la universidad: son los cuatro años anteriores al lycée."
  },
  {
   "id": "fr-w-redoubler",
@@ -10775,7 +11431,43 @@
   "level": "B1",
   "extra": {
    "gender": "m"
+  },
+  "notes": "En francés es masculino: un grand avantage."
+ },
+ {
+  "id": "fr-w-inconvenient",
+  "term": "l'inconvénient",
+  "meaning": {
+   "es": "la desventaja; el inconveniente"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "L'inconvénient, c'est le prix.",
+    "translation": "La desventaja es el precio."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "m"
   }
+ },
+ {
+  "id": "fr-w-obligatoire",
+  "term": "obligatoire",
+  "meaning": {
+   "es": "obligatorio"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Le casque est obligatoire à vélo pour les enfants.",
+    "translation": "El casco es obligatorio en bicicleta para los niños."
+   }
+  ],
+  "tags": [],
+  "level": "B1"
  },
  {
   "id": "fr-w-regle",
@@ -11055,7 +11747,7 @@
   "id": "fr-w-tenter",
   "term": "tenter",
   "meaning": {
-   "es": "intentar"
+   "es": "intentar; tentar"
   },
   "pos": "verbo",
   "examples": [
@@ -11066,10 +11758,7 @@
   ],
   "tags": [],
   "level": "B1",
-  "extra": {
-   "falseFriend": true
-  },
-  "notes": "Significa intentar o tentar."
+  "notes": "Tenter de + infinitivo = intentar. Tenter sa chance = probar suerte."
  },
  {
   "id": "fr-w-engagement",
@@ -11125,6 +11814,44 @@
   ],
   "tags": [],
   "level": "B1"
+ },
+ {
+  "id": "fr-w-avoir-l-intention-de",
+  "term": "avoir l'intention de",
+  "meaning": {
+   "es": "tener la intención de"
+  },
+  "pos": "expresión",
+  "examples": [
+   {
+    "text": "J'ai l'intention de changer de métier.",
+    "translation": "Tengo la intención de cambiar de oficio."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "formas": "ai as a avons avez ont avais avait avaient aurais aurait"
+  }
+ },
+ {
+  "id": "fr-w-promesse",
+  "term": "la promesse",
+  "meaning": {
+   "es": "la promesa"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Pour moi, une promesse est une chose sérieuse.",
+    "translation": "Para mí una promesa es algo serio."
+   }
+  ],
+  "tags": [],
+  "level": "B1",
+  "extra": {
+   "gender": "f"
+  }
  },
  {
   "id": "fr-w-bilan",
@@ -11338,7 +12065,8 @@
    }
   ],
   "tags": [],
-  "level": "B1"
+  "level": "B1",
+  "notes": "No confundir con d'ailleurs (por cierto, además)."
  },
  {
   "id": "fr-w-sinon",

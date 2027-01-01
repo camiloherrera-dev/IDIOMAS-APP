@@ -66,11 +66,11 @@
     "fêtons",
     "naissance",
     "bonheur",
-    "brûler",
     "goût",
     "salée",
     "sucré",
     "pâtes",
+    "brûler",
     "sent"
    ]
   },
@@ -83,7 +83,13 @@
    "vocab": [
     "fr-w-bague",
     "fr-w-felicitations",
-    "fr-w-ravi"
+    "fr-w-ravi",
+    "fr-w-maries",
+    "fr-w-se-fiancer",
+    "fr-w-alliance",
+    "fr-w-enceinte",
+    "fr-w-emu",
+    "fr-w-bravo"
    ],
    "drill": true,
    "sentences": [
@@ -98,6 +104,54 @@
     {
      "text": "Je suis [ravie] de vous voir.",
      "tr": "Estoy encantada de verlos."
+    },
+    {
+     "text": "Les [mariés] sont très heureux.",
+     "tr": "Los novios están muy felices."
+    },
+    {
+     "text": "Les [mariés] arrivent à l'église.",
+     "tr": "Los novios llegan a la iglesia."
+    },
+    {
+     "text": "Ils vont [se] [fiancer] en mai.",
+     "tr": "Se van a comprometer en mayo."
+    },
+    {
+     "text": "Paul et Julie se sont [fiancés].",
+     "tr": "Paul y Julie se comprometieron."
+    },
+    {
+     "text": "Il porte une [alliance].",
+     "tr": "Él usa argolla."
+    },
+    {
+     "text": "J'ai perdu mon [alliance].",
+     "tr": "Perdí mi argolla."
+    },
+    {
+     "text": "Ma sœur est [enceinte].",
+     "tr": "Mi hermana está embarazada."
+    },
+    {
+     "text": "La femme [enceinte] est assise.",
+     "tr": "La mujer embarazada está sentada."
+    },
+    {
+     "text": "Mon père était très [ému].",
+     "tr": "Mi papá estaba muy conmovido."
+    },
+    {
+     "text": "Elle est [émue] et elle pleure.",
+     "tr": "Ella está emocionada y llora."
+    },
+    {
+     "text": "[Bravo] pour ton examen !",
+     "tr": "¡Muy bien por tu examen!"
+    },
+    {
+     "text": "Tu as réussi ? [Bravo] !",
+     "tr": "¿Pasaste? ¡Bravo!"
     }
    ],
    "choices": [
@@ -114,7 +168,16 @@
     "bonheur",
     "bague",
     "Félicitations",
-    "ravie"
+    "ravie",
+    "mariés",
+    "se",
+    "fiancer",
+    "fiancés",
+    "alliance",
+    "enceinte",
+    "ému",
+    "émue",
+    "Bravo"
    ]
   },
   {
@@ -179,6 +242,15 @@
     "bague",
     "Félicitations",
     "ravie",
+    "mariés",
+    "se",
+    "fiancer",
+    "fiancés",
+    "alliance",
+    "enceinte",
+    "ému",
+    "émue",
+    "Bravo",
     "invités",
     "envie",
     "plaisir",
@@ -301,6 +373,15 @@
     "bague",
     "Félicitations",
     "ravie",
+    "mariés",
+    "se",
+    "fiancer",
+    "fiancés",
+    "alliance",
+    "enceinte",
+    "ému",
+    "émue",
+    "Bravo",
     "invités",
     "envie",
     "plaisir",
@@ -328,7 +409,11 @@
     "fr-w-bisou",
     "fr-w-trinquer",
     "fr-w-ambiance",
-    "fr-w-feu-d-artifice"
+    "fr-w-feu-d-artifice",
+    "fr-w-a-votre-sante",
+    "fr-w-rigoler",
+    "fr-w-faire-la-fete",
+    "fr-w-discours"
    ],
    "drill": true,
    "sentences": [
@@ -342,7 +427,39 @@
     },
     {
      "text": "Il y a une bonne [ambiance] pendant le [feu] [d'artifice].",
-     "tr": "Hay buen ambiente durante los juegos artificiales."
+     "tr": "Hay buen ambiente durante los fuegos artificiales."
+    },
+    {
+     "text": "[À] [votre] [santé] ! Bonne année !",
+     "tr": "¡Salud! ¡Feliz año!"
+    },
+    {
+     "text": "On trinque : [à] [votre] [santé] !",
+     "tr": "Brindamos: ¡salud!"
+    },
+    {
+     "text": "On [rigole] bien avec mon cousin.",
+     "tr": "Uno recocha mucho con mi primo."
+    },
+    {
+     "text": "Tu [rigoles] ? C'est vrai ?",
+     "tr": "¿Estás bromeando? ¿En serio?"
+    },
+    {
+     "text": "Samedi, on va [faire] [la] [fête].",
+     "tr": "El sábado vamos a rumbear."
+    },
+    {
+     "text": "Mes voisins aiment [faire] [la] [fête].",
+     "tr": "A mis vecinos les gusta estar de fiesta."
+    },
+    {
+     "text": "Mon père va faire un [discours].",
+     "tr": "Mi papá va a dar un discurso."
+    },
+    {
+     "text": "Le [discours] était très court.",
+     "tr": "El discurso fue muy corto."
     }
    ],
    "choices": [
@@ -360,6 +477,15 @@
     "bague",
     "Félicitations",
     "ravie",
+    "mariés",
+    "se",
+    "fiancer",
+    "fiancés",
+    "alliance",
+    "enceinte",
+    "ému",
+    "émue",
+    "Bravo",
     "invités",
     "envie",
     "plaisir",
@@ -379,7 +505,17 @@
     "trinquer",
     "ambiance",
     "feu",
-    "d'artifice"
+    "d'artifice",
+    "À",
+    "votre",
+    "santé",
+    "à",
+    "rigole",
+    "rigoles",
+    "faire",
+    "la",
+    "fête",
+    "discours"
    ]
   },
   {
@@ -472,7 +608,7 @@
        "text": "Bonne année, Lucas ! Je te souhaite beaucoup de bonheur. Fais un bisou à ton grand-père."
       }
      ],
-     "question": "Quelle fête est-ce que la famille célèbre ?",
+     "question": "Qu'est-ce que la famille fête ?",
      "options": [
       "le Nouvel An",
       "un anniversaire",
@@ -493,8 +629,8 @@
     {
      "type": "reading",
      "title": "Une invitation",
-     "text": "Chère Léa, Paul et moi, nous allons nous marier le vingt juin ! Nous serions très heureux de fêter ce jour avec toi. La cérémonie commence à trois heures, à l'église de notre quartier. Ensuite, il y aura un dîner dans le jardin de mes parents, avec de la musique et un feu d'artifice. Tu peux venir avec un ami. Pourrais-tu répondre avant le premier mai ? Je t'embrasse. Julie",
-     "tr": "Querida Léa: ¡Paul y yo nos vamos a casar el veinte de junio! Nos haría muy felices celebrar ese día contigo. La ceremonia empieza a las tres, en la iglesia de nuestro barrio. Después habrá una cena en el jardín de mis papás, con música y juegos artificiales. Puedes venir con un amigo. ¿Podrías responder antes del primero de mayo? Un beso. Julie",
+     "text": "Chère Léa, Paul et moi, nous allons nous marier le vingt juin ! Nous serions très heureux de fêter ce jour avec toi. La cérémonie commence à trois heures, à l'église de notre quartier. Ensuite, il y aura un dîner dans le jardin de mes parents, avec de la musique et un feu d'artifice. Tu peux venir avec un ami. Pourrais-tu répondre avant le premier mai ? À très bientôt ! Je t'embrasse. Julie",
+     "tr": "Querida Léa: ¡Paul y yo nos vamos a casar el veinte de junio! Nos haría muy felices celebrar ese día contigo. La ceremonia empieza a las tres, en la iglesia de nuestro barrio. Después habrá una cena en el jardín de mis papás, con música y fuegos artificiales. Puedes venir con un amigo. ¿Podrías responder antes del primero de mayo? ¡Hasta muy pronto! Un beso. Julie",
      "question": "Pourquoi est-ce que Julie écrit à Léa ?",
      "options": [
       "pour l'inviter à son mariage",
@@ -510,8 +646,8 @@
     {
      "type": "reading",
      "title": "Une invitation",
-     "text": "Chère Léa, Paul et moi, nous allons nous marier le vingt juin ! Nous serions très heureux de fêter ce jour avec toi. La cérémonie commence à trois heures, à l'église de notre quartier. Ensuite, il y aura un dîner dans le jardin de mes parents, avec de la musique et un feu d'artifice. Tu peux venir avec un ami. Pourrais-tu répondre avant le premier mai ? Je t'embrasse. Julie",
-     "tr": "Querida Léa: ¡Paul y yo nos vamos a casar el veinte de junio! Nos haría muy felices celebrar ese día contigo. La ceremonia empieza a las tres, en la iglesia de nuestro barrio. Después habrá una cena en el jardín de mis papás, con música y juegos artificiales. Puedes venir con un amigo. ¿Podrías responder antes del primero de mayo? Un beso. Julie",
+     "text": "Chère Léa, Paul et moi, nous allons nous marier le vingt juin ! Nous serions très heureux de fêter ce jour avec toi. La cérémonie commence à trois heures, à l'église de notre quartier. Ensuite, il y aura un dîner dans le jardin de mes parents, avec de la musique et un feu d'artifice. Tu peux venir avec un ami. Pourrais-tu répondre avant le premier mai ? À très bientôt ! Je t'embrasse. Julie",
+     "tr": "Querida Léa: ¡Paul y yo nos vamos a casar el veinte de junio! Nos haría muy felices celebrar ese día contigo. La ceremonia empieza a las tres, en la iglesia de nuestro barrio. Después habrá una cena en el jardín de mis papás, con música y fuegos artificiales. Puedes venir con un amigo. ¿Podrías responder antes del primero de mayo? ¡Hasta muy pronto! Un beso. Julie",
      "question": "Où est le dîner ?",
      "options": [
       "dans le jardin des parents de Julie",
@@ -527,8 +663,8 @@
     {
      "type": "reading",
      "title": "Une invitation",
-     "text": "Chère Léa, Paul et moi, nous allons nous marier le vingt juin ! Nous serions très heureux de fêter ce jour avec toi. La cérémonie commence à trois heures, à l'église de notre quartier. Ensuite, il y aura un dîner dans le jardin de mes parents, avec de la musique et un feu d'artifice. Tu peux venir avec un ami. Pourrais-tu répondre avant le premier mai ? Je t'embrasse. Julie",
-     "tr": "Querida Léa: ¡Paul y yo nos vamos a casar el veinte de junio! Nos haría muy felices celebrar ese día contigo. La ceremonia empieza a las tres, en la iglesia de nuestro barrio. Después habrá una cena en el jardín de mis papás, con música y juegos artificiales. Puedes venir con un amigo. ¿Podrías responder antes del primero de mayo? Un beso. Julie",
+     "text": "Chère Léa, Paul et moi, nous allons nous marier le vingt juin ! Nous serions très heureux de fêter ce jour avec toi. La cérémonie commence à trois heures, à l'église de notre quartier. Ensuite, il y aura un dîner dans le jardin de mes parents, avec de la musique et un feu d'artifice. Tu peux venir avec un ami. Pourrais-tu répondre avant le premier mai ? À très bientôt ! Je t'embrasse. Julie",
+     "tr": "Querida Léa: ¡Paul y yo nos vamos a casar el veinte de junio! Nos haría muy felices celebrar ese día contigo. La ceremonia empieza a las tres, en la iglesia de nuestro barrio. Después habrá una cena en el jardín de mis papás, con música y fuegos artificiales. Puedes venir con un amigo. ¿Podrías responder antes del primero de mayo? ¡Hasta muy pronto! Un beso. Julie",
      "question": "Qu'est-ce que Léa doit faire avant le premier mai ?",
      "options": [
       "répondre à l'invitation",

@@ -29,8 +29,8 @@
      "tr": "Como pan con mantequilla."
     },
     {
-     "text": "Je prends de la [confiture].",
-     "tr": "Me como mermelada."
+     "text": "Je mange du pain avec de la [confiture].",
+     "tr": "Como pan con mermelada."
     },
     {
      "text": "Je prends un café avec du [lait].",
@@ -45,8 +45,8 @@
      "tr": "Él come dos huevos por la mañana."
     },
     {
-     "text": "Un [jus] d'orange, s'il vous plaît.",
-     "tr": "Un jugo de naranja, por favor."
+     "text": "Un [jus] de fruit, s'il vous plaît.",
+     "tr": "Un jugo de fruta, por favor."
     },
     {
      "text": "Un café ou un [thé] ?",
@@ -165,8 +165,8 @@
      "tr": "Me gusta el queso francés."
     },
     {
-     "text": "Un poulet avec des [frites] !",
-     "tr": "¡Un pollo con papas fritas!"
+     "text": "Les enfants aiment les [frites].",
+     "tr": "A los niños les gustan las papas fritas."
     },
     {
      "text": "Le soir, je prends une [soupe].",
@@ -209,7 +209,8 @@
     "fr-w-boire",
     "fr-w-verre",
     "fr-w-bouteille",
-    "fr-w-boisson"
+    "fr-w-boisson",
+    "fr-w-orange"
    ],
    "drill": true,
    "sentences": [
@@ -239,7 +240,7 @@
     },
     {
      "text": "Un [verre] de vin, merci.",
-     "tr": "Un vaso de vino, gracias."
+     "tr": "Una copa de vino, gracias."
     },
     {
      "text": "Une [bouteille] d'eau, s'il vous plaît.",
@@ -248,6 +249,14 @@
     {
      "text": "Quelle [boisson] tu prends ?",
      "tr": "¿Qué bebida vas a tomar?"
+    },
+    {
+     "text": "Je mange une [orange].",
+     "tr": "Me como una naranja."
+    },
+    {
+     "text": "Un jus [d'orange], s'il vous plaît.",
+     "tr": "Un jugo de naranja, por favor."
     }
    ],
    "choices": [
@@ -277,7 +286,9 @@
     "bois",
     "verre",
     "bouteille",
-    "boisson"
+    "boisson",
+    "orange",
+    "d'orange"
    ]
   },
   {
@@ -296,7 +307,8 @@
     "fr-w-menu",
     "fr-w-repas",
     "fr-w-choisir",
-    "fr-w-table"
+    "fr-w-table",
+    "fr-w-dessert"
    ],
    "drill": true,
    "sentences": [
@@ -317,8 +329,8 @@
      "tr": "El mesero es muy amable."
     },
     {
-     "text": "Le [plat] est petit.",
-     "tr": "El plato es pequeño."
+     "text": "Le [plat] du jour, c'est du poulet.",
+     "tr": "El plato del día es pollo."
     },
     {
      "text": "Comme [entrée], une soupe.",
@@ -335,6 +347,14 @@
     {
      "text": "Vous avez [choisi] ?",
      "tr": "¿Ya escogió?"
+    },
+    {
+     "text": "Comme [dessert], une pomme.",
+     "tr": "De postre, una manzana."
+    },
+    {
+     "text": "Vous prenez un [dessert] ?",
+     "tr": "¿Va a pedir postre?"
     },
     {
      "text": "Tu as ta [carte] de bus ?",
@@ -369,6 +389,8 @@
     "verre",
     "bouteille",
     "boisson",
+    "orange",
+    "d'orange",
     "carte",
     "commande",
     "L'addition",
@@ -377,7 +399,8 @@
     "entrée",
     "menu",
     "repas",
-    "choisi"
+    "choisi",
+    "dessert"
    ]
   },
   {
@@ -459,6 +482,8 @@
     "verre",
     "bouteille",
     "boisson",
+    "orange",
+    "d'orange",
     "carte",
     "commande",
     "L'addition",
@@ -468,6 +493,7 @@
     "menu",
     "repas",
     "choisi",
+    "dessert",
     "J'ai",
     "faim",
     "as",
@@ -585,7 +611,7 @@
     {
      "type": "reading",
      "title": "Au petit restaurant",
-     "text": "Le samedi, Marie et Paul déjeunent dans un petit restaurant près de chez eux. Le serveur est très gentil. Marie ne mange pas de viande : elle commande une soupe et du poisson avec du riz. Paul a très faim : il prend le menu, avec une entrée, un poulet avec des frites et un dessert. Ils boivent de l'eau et un verre de vin. Le repas est délicieux et l'addition n'est pas chère.",
+     "text": "Le samedi, Marie et Paul déjeunent dans un petit restaurant près de chez eux. Le serveur est très gentil. Marie ne mange pas de viande : elle commande une soupe et du poisson avec du riz. Paul a très faim : il prend le menu, avec une entrée, du poulet avec des frites et un dessert. Ils boivent de l'eau et un verre de vin. Le repas est délicieux et l'addition n'est pas chère.",
      "tr": "Los sábados, Marie y Paul almuerzan en un restaurante pequeño cerca de su casa. El mesero es muy amable. Marie no come carne: pide una sopa y pescado con arroz. Paul tiene mucha hambre: pide el menú del día, con entrada, pollo con papas fritas y postre. Toman agua y una copa de vino. La comida está deliciosa y la cuenta no es cara.",
      "question": "¿Por qué Marie no pide pollo?",
      "options": [
@@ -602,7 +628,7 @@
     {
      "type": "reading",
      "title": "Au petit restaurant",
-     "text": "Le samedi, Marie et Paul déjeunent dans un petit restaurant près de chez eux. Le serveur est très gentil. Marie ne mange pas de viande : elle commande une soupe et du poisson avec du riz. Paul a très faim : il prend le menu, avec une entrée, un poulet avec des frites et un dessert. Ils boivent de l'eau et un verre de vin. Le repas est délicieux et l'addition n'est pas chère.",
+     "text": "Le samedi, Marie et Paul déjeunent dans un petit restaurant près de chez eux. Le serveur est très gentil. Marie ne mange pas de viande : elle commande une soupe et du poisson avec du riz. Paul a très faim : il prend le menu, avec une entrée, du poulet avec des frites et un dessert. Ils boivent de l'eau et un verre de vin. Le repas est délicieux et l'addition n'est pas chère.",
      "tr": "Los sábados, Marie y Paul almuerzan en un restaurante pequeño cerca de su casa. El mesero es muy amable. Marie no come carne: pide una sopa y pescado con arroz. Paul tiene mucha hambre: pide el menú del día, con entrada, pollo con papas fritas y postre. Toman agua y una copa de vino. La comida está deliciosa y la cuenta no es cara.",
      "question": "¿Qué pide Paul?",
      "options": [
@@ -619,7 +645,7 @@
     {
      "type": "reading",
      "title": "Au petit restaurant",
-     "text": "Le samedi, Marie et Paul déjeunent dans un petit restaurant près de chez eux. Le serveur est très gentil. Marie ne mange pas de viande : elle commande une soupe et du poisson avec du riz. Paul a très faim : il prend le menu, avec une entrée, un poulet avec des frites et un dessert. Ils boivent de l'eau et un verre de vin. Le repas est délicieux et l'addition n'est pas chère.",
+     "text": "Le samedi, Marie et Paul déjeunent dans un petit restaurant près de chez eux. Le serveur est très gentil. Marie ne mange pas de viande : elle commande une soupe et du poisson avec du riz. Paul a très faim : il prend le menu, avec une entrée, du poulet avec des frites et un dessert. Ils boivent de l'eau et un verre de vin. Le repas est délicieux et l'addition n'est pas chère.",
      "tr": "Los sábados, Marie y Paul almuerzan en un restaurante pequeño cerca de su casa. El mesero es muy amable. Marie no come carne: pide una sopa y pescado con arroz. Paul tiene mucha hambre: pide el menú del día, con entrada, pollo con papas fritas y postre. Toman agua y una copa de vino. La comida está deliciosa y la cuenta no es cara.",
      "question": "¿Cómo es la cuenta?",
      "options": [

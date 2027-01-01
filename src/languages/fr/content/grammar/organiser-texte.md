@@ -27,6 +27,6 @@ D'abord, le vélo ne coûte pas cher. | Primero, la bicicleta no cuesta mucho.
 Ensuite, il ne pollue pas. | Después, no contamina.
 De plus, on fait du sport tous les jours. | Además, uno hace ejercicio todos los días.
 Enfin, on se gare très facilement. | Por último, se parquea muy fácil.
-D'autre part, la pluie peut gêner. | Por otra parte, la lluvia puede ser una molestia.
+D'une part, c'est bon pour la santé ; d'autre part, c'est bon pour la ville. | Por una parte, es bueno para la salud; por otra, es bueno para la ciudad.
 En conclusion, je suis pour le vélo en ville. | En conclusión, estoy a favor de la bicicleta en la ciudad.
 ```

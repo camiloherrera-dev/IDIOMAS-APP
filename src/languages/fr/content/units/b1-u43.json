@@ -14,7 +14,11 @@
     "fr-w-avoir-raison",
     "fr-w-avoir-tort",
     "fr-w-point-de-vue",
-    "fr-w-contre"
+    "fr-w-contre",
+    "fr-w-sens",
+    "fr-w-raison",
+    "fr-w-a-propos-de",
+    "fr-w-se-demander"
    ],
    "drill": true,
    "sentences": [
@@ -29,6 +33,38 @@
     {
      "text": "Moi, je suis plutôt [contre] cette solution.",
      "tr": "Yo más bien estoy en contra de esa solución."
+    },
+    {
+     "text": "Je ne comprends pas le [sens] de ce mot.",
+     "tr": "No entiendo el sentido de esta palabra."
+    },
+    {
+     "text": "Cette règle n'a pas de [sens].",
+     "tr": "Esa regla no tiene sentido."
+    },
+    {
+     "text": "Quelle est la [raison] de ce changement ?",
+     "tr": "¿Cuál es la razón de este cambio?"
+    },
+    {
+     "text": "Elle a de bonnes [raisons] de dire non.",
+     "tr": "Ella tiene buenas razones para decir que no."
+    },
+    {
+     "text": "Je voudrais vous parler [à] [propos] [de] ce débat.",
+     "tr": "Quisiera hablarles a propósito de este debate."
+    },
+    {
+     "text": "J'ai lu un article [à] [propos] [des] transports.",
+     "tr": "Leí un artículo sobre el transporte."
+    },
+    {
+     "text": "Je [me] [demande] qui a raison.",
+     "tr": "Me pregunto quién tiene razón."
+    },
+    {
+     "text": "On peut [se] [demander] si cette mesure est utile.",
+     "tr": "Uno puede preguntarse si esta medida es útil."
     }
    ],
    "choices": [
@@ -38,18 +74,16 @@
     "de",
     "vue",
     "contre",
-    "pourtant",
-    "cependant",
-    "alors",
-    "que",
-    "par",
-    "en",
-    "revanche",
-    "Au",
-    "lieu",
-    "même",
-    "si",
-    "quand"
+    "sens",
+    "raison",
+    "raisons",
+    "à",
+    "propos",
+    "des",
+    "me",
+    "demande",
+    "se",
+    "demander"
    ]
   },
   {
@@ -66,7 +100,8 @@
     "fr-w-ca-depend",
     "fr-w-sembler",
     "fr-w-n-importe-quoi",
-    "fr-w-justement"
+    "fr-w-justement",
+    "fr-w-ni"
    ],
    "drill": true,
    "sentences": [
@@ -101,6 +136,14 @@
     {
      "text": "C'est [justement] pour ça que je ne suis pas d'accord.",
      "tr": "Precisamente por eso no estoy de acuerdo."
+    },
+    {
+     "text": "Je n'aime [ni] le bus [ni] le métro.",
+     "tr": "No me gusta ni el bus ni el metro."
+    },
+    {
+     "text": "Ce n'est [ni] bon [ni] mauvais.",
+     "tr": "No es ni bueno ni malo."
     }
    ],
    "choices": [
@@ -110,8 +153,17 @@
     "de",
     "vue",
     "contre",
-    "tout",
+    "sens",
+    "raison",
+    "raisons",
     "à",
+    "propos",
+    "des",
+    "me",
+    "demande",
+    "se",
+    "demander",
+    "tout",
     "fait",
     "pas",
     "du",
@@ -123,7 +175,54 @@
     "semble",
     "n'importe",
     "quoi",
-    "justement"
+    "justement",
+    "ni"
+   ]
+  },
+  {
+   "id": "fr-g-restriction-ne-que",
+   "unit": "fr-b1-debattre",
+   "title": "Ne… que y ni… ni",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "restriction-ne-que",
+   "skill": "restriction-ne-que",
+   "sentences": [
+    {
+     "text": "Je n'ai [que] dix euros sur moi.",
+     "tr": "Solo tengo diez euros encima."
+    },
+    {
+     "text": "Il ne boit [que] de l'eau.",
+     "tr": "Él solo toma agua."
+    },
+    {
+     "text": "Nous n'avons [qu']une heure pour finir.",
+     "tr": "Solo tenemos una hora para terminar."
+    },
+    {
+     "text": "Elle ne travaille [que] le matin.",
+     "tr": "Ella solo trabaja por la mañana."
+    },
+    {
+     "text": "Je n'aime [ni] le café ni le thé.",
+     "tr": "No me gusta ni el café ni el té."
+    },
+    {
+     "text": "Il n'a ni voiture [ni] vélo.",
+     "tr": "No tiene ni carro ni bicicleta."
+    },
+    {
+     "text": "Ce film n'est ni drôle [ni] triste.",
+     "tr": "Esta película no es ni chistosa ni triste."
+    }
+   ],
+   "choices": [
+    "que",
+    "qu'",
+    "ni",
+    "seulement",
+    "pas"
    ]
   },
   {
@@ -136,7 +235,9 @@
     "fr-w-amende",
     "fr-w-rouler",
     "fr-w-gener",
-    "fr-w-sauf"
+    "fr-w-sauf",
+    "fr-w-vitesse",
+    "fr-w-conducteur"
    ],
    "drill": true,
    "sentences": [
@@ -155,6 +256,22 @@
     {
      "text": "Je prends le vélo tous les jours, [sauf] quand il pleut.",
      "tr": "Uso la bicicleta todos los días, excepto cuando llueve."
+    },
+    {
+     "text": "Ce [conducteur] aime trop la [vitesse].",
+     "tr": "A ese conductor le gusta demasiado la velocidad."
+    },
+    {
+     "text": "Il [roulait] à toute [vitesse].",
+     "tr": "Él iba a toda velocidad."
+    },
+    {
+     "text": "Le [conducteur] du bus est très patient.",
+     "tr": "El conductor del bus es muy paciente."
+    },
+    {
+     "text": "La [conductrice] n'a pas vu le feu rouge.",
+     "tr": "La conductora no vio el semáforo en rojo."
     }
    ],
    "choices": [
@@ -164,8 +281,17 @@
     "de",
     "vue",
     "contre",
-    "tout",
+    "sens",
+    "raison",
+    "raisons",
     "à",
+    "propos",
+    "des",
+    "me",
+    "demande",
+    "se",
+    "demander",
+    "tout",
     "fait",
     "pas",
     "du",
@@ -178,10 +304,15 @@
     "n'importe",
     "quoi",
     "justement",
+    "ni",
     "amende",
     "roulent",
     "gêne",
-    "sauf"
+    "sauf",
+    "conducteur",
+    "vitesse",
+    "roulait",
+    "conductrice"
    ]
   },
   {
@@ -232,8 +363,17 @@
     "de",
     "vue",
     "contre",
-    "tout",
+    "sens",
+    "raison",
+    "raisons",
     "à",
+    "propos",
+    "des",
+    "me",
+    "demande",
+    "se",
+    "demander",
+    "tout",
     "fait",
     "pas",
     "du",
@@ -246,10 +386,15 @@
     "n'importe",
     "quoi",
     "justement",
+    "ni",
     "amende",
     "roulent",
     "gêne",
     "sauf",
+    "conducteur",
+    "vitesse",
+    "roulait",
+    "conductrice",
     "enseigne",
     "L'enseignement",
     "collège",
@@ -311,8 +456,17 @@
     "de",
     "vue",
     "contre",
-    "tout",
+    "sens",
+    "raison",
+    "raisons",
     "à",
+    "propos",
+    "des",
+    "me",
+    "demande",
+    "se",
+    "demander",
+    "tout",
     "fait",
     "pas",
     "du",
@@ -325,10 +479,15 @@
     "n'importe",
     "quoi",
     "justement",
+    "ni",
     "amende",
     "roulent",
     "gêne",
     "sauf",
+    "conducteur",
+    "vitesse",
+    "roulait",
+    "conductrice",
     "enseigne",
     "L'enseignement",
     "collège",
@@ -399,6 +558,8 @@
    "kind": "vocab",
    "vocab": [
     "fr-w-avantage",
+    "fr-w-inconvenient",
+    "fr-w-obligatoire",
     "fr-w-regle",
     "fr-w-autoriser",
     "fr-w-en-conclusion",
@@ -429,6 +590,22 @@
     {
      "text": "On ne peut pas tout [interdire] aux jeunes.",
      "tr": "No se les puede prohibir todo a los jóvenes."
+    },
+    {
+     "text": "[L'inconvénient], c'est le prix.",
+     "tr": "La desventaja es el precio."
+    },
+    {
+     "text": "Chaque solution a des [inconvénients].",
+     "tr": "Toda solución tiene inconvenientes."
+    },
+    {
+     "text": "Le casque est [obligatoire] à vélo pour les enfants.",
+     "tr": "El casco es obligatorio en bicicleta para los niños."
+    },
+    {
+     "text": "Ce cours n'est pas [obligatoire].",
+     "tr": "Esta clase no es obligatoria."
     }
    ],
    "choices": [
@@ -438,8 +615,17 @@
     "de",
     "vue",
     "contre",
-    "tout",
+    "sens",
+    "raison",
+    "raisons",
     "à",
+    "propos",
+    "des",
+    "me",
+    "demande",
+    "se",
+    "demander",
+    "tout",
     "fait",
     "pas",
     "du",
@@ -452,10 +638,15 @@
     "n'importe",
     "quoi",
     "justement",
+    "ni",
     "amende",
     "roulent",
     "gêne",
     "sauf",
+    "conducteur",
+    "vitesse",
+    "roulait",
+    "conductrice",
     "enseigne",
     "L'enseignement",
     "collège",
@@ -477,7 +668,10 @@
     "d'interdire",
     "En",
     "conclusion",
-    "interdire"
+    "interdire",
+    "L'inconvénient",
+    "inconvénients",
+    "obligatoire"
    ]
   },
   {
@@ -506,8 +700,8 @@
      "tr": "Por último, se parquea muy fácil."
     },
     {
-     "text": "D'autre [part], la pluie peut gêner.",
-     "tr": "Por otra parte, la lluvia puede ser una molestia."
+     "text": "D'une part, c'est bon pour la santé ; d'autre [part], c'est bon pour la ville.",
+     "tr": "Por una parte, es bueno para la salud; por otra, es bueno para la ciudad."
     },
     {
      "text": "En [conclusion], je suis pour le vélo en ville.",
@@ -650,8 +844,8 @@
     {
      "type": "reading",
      "title": "Faut-il interdire le portable au collège ?",
-     "text": "Sur un forum de parents, Manon donne son point de vue. « Pour moi, le portable ne doit pas entrer en classe. D'abord, les élèves regardent leurs messages au lieu d'écouter le professeur. Ensuite, pendant la récré, ils ne jouent plus et ne bavardent plus. De plus, certaines photos circulent sans permission. Certes, le téléphone est utile pour appeler ses parents après les cours. C'est pourquoi je ne veux pas l'interdire complètement : les élèves pourraient le laisser dans leur sac, éteint, jusqu'à la sortie. En conclusion, il faut une règle claire et simple pour que tout le monde la respecte. Les adultes aussi devraient donner l'exemple. »",
-     "tr": "En un foro de padres, Manon da su punto de vista. «Para mí, el celular no debe entrar al salón. Primero, los estudiantes miran sus mensajes en vez de escuchar al profesor. Luego, en el recreo ya no juegan ni conversan. Además, algunas fotos circulan sin permiso. Es cierto que el teléfono es útil para llamar a los papás después de clase. Por eso no quiero prohibirlo del todo: los estudiantes podrían dejarlo en el bolso, apagado, hasta la salida. En conclusión, se necesita una regla clara y sencilla para que todo el mundo la cumpla. Los adultos también deberían dar ejemplo».",
+     "text": "En France, le portable est déjà interdit au collège, mais des parents en discutent encore. Sur un forum, Manon donne son point de vue. « Pour moi, le portable ne doit pas entrer en classe. D'abord, les élèves regardent leurs messages au lieu d'écouter le professeur. Ensuite, pendant la récré, ils ne jouent plus et ne bavardent plus. De plus, certaines photos circulent sans permission. Certes, le téléphone est utile pour appeler ses parents après les cours. C'est pourquoi je ne veux pas l'interdire complètement : les élèves pourraient le laisser dans leur sac, éteint, jusqu'à la sortie. En conclusion, il faut une règle claire et simple pour que tout le monde la respecte. Les adultes aussi devraient donner l'exemple. »",
+     "tr": "En Francia el celular ya está prohibido en el collège, pero algunos padres todavía lo discuten. En un foro, Manon da su punto de vista. «Para mí, el celular no debe entrar al salón. Primero, los estudiantes miran sus mensajes en vez de escuchar al profesor. Luego, en el recreo ya no juegan ni conversan. Además, algunas fotos circulan sin permiso. Es cierto que el teléfono es útil para llamar a los papás después de clase. Por eso no quiero prohibirlo del todo: los estudiantes podrían dejarlo en la maleta, apagado, hasta la salida. En conclusión, se necesita una regla clara y sencilla para que todo el mundo la cumpla. Los adultos también deberían dar ejemplo».",
      "question": "Que pense Manon du portable en classe ?",
      "options": [
       "Il ne doit pas entrer en classe.",
@@ -663,13 +857,13 @@
       1,
       3
      ],
-     "seconds": 110
+     "seconds": 120
     },
     {
      "type": "reading",
      "title": "Faut-il interdire le portable au collège ?",
-     "text": "Sur un forum de parents, Manon donne son point de vue. « Pour moi, le portable ne doit pas entrer en classe. D'abord, les élèves regardent leurs messages au lieu d'écouter le professeur. Ensuite, pendant la récré, ils ne jouent plus et ne bavardent plus. De plus, certaines photos circulent sans permission. Certes, le téléphone est utile pour appeler ses parents après les cours. C'est pourquoi je ne veux pas l'interdire complètement : les élèves pourraient le laisser dans leur sac, éteint, jusqu'à la sortie. En conclusion, il faut une règle claire et simple pour que tout le monde la respecte. Les adultes aussi devraient donner l'exemple. »",
-     "tr": "En un foro de padres, Manon da su punto de vista. «Para mí, el celular no debe entrar al salón. Primero, los estudiantes miran sus mensajes en vez de escuchar al profesor. Luego, en el recreo ya no juegan ni conversan. Además, algunas fotos circulan sin permiso. Es cierto que el teléfono es útil para llamar a los papás después de clase. Por eso no quiero prohibirlo del todo: los estudiantes podrían dejarlo en el bolso, apagado, hasta la salida. En conclusión, se necesita una regla clara y sencilla para que todo el mundo la cumpla. Los adultos también deberían dar ejemplo».",
+     "text": "En France, le portable est déjà interdit au collège, mais des parents en discutent encore. Sur un forum, Manon donne son point de vue. « Pour moi, le portable ne doit pas entrer en classe. D'abord, les élèves regardent leurs messages au lieu d'écouter le professeur. Ensuite, pendant la récré, ils ne jouent plus et ne bavardent plus. De plus, certaines photos circulent sans permission. Certes, le téléphone est utile pour appeler ses parents après les cours. C'est pourquoi je ne veux pas l'interdire complètement : les élèves pourraient le laisser dans leur sac, éteint, jusqu'à la sortie. En conclusion, il faut une règle claire et simple pour que tout le monde la respecte. Les adultes aussi devraient donner l'exemple. »",
+     "tr": "En Francia el celular ya está prohibido en el collège, pero algunos padres todavía lo discuten. En un foro, Manon da su punto de vista. «Para mí, el celular no debe entrar al salón. Primero, los estudiantes miran sus mensajes en vez de escuchar al profesor. Luego, en el recreo ya no juegan ni conversan. Además, algunas fotos circulan sin permiso. Es cierto que el teléfono es útil para llamar a los papás después de clase. Por eso no quiero prohibirlo del todo: los estudiantes podrían dejarlo en la maleta, apagado, hasta la salida. En conclusión, se necesita una regla clara y sencilla para que todo el mundo la cumpla. Los adultos también deberían dar ejemplo».",
      "question": "Quel avantage du téléphone est-ce qu'elle reconnaît ?",
      "options": [
       "appeler ses parents après les cours",
@@ -686,8 +880,8 @@
     {
      "type": "reading",
      "title": "Faut-il interdire le portable au collège ?",
-     "text": "Sur un forum de parents, Manon donne son point de vue. « Pour moi, le portable ne doit pas entrer en classe. D'abord, les élèves regardent leurs messages au lieu d'écouter le professeur. Ensuite, pendant la récré, ils ne jouent plus et ne bavardent plus. De plus, certaines photos circulent sans permission. Certes, le téléphone est utile pour appeler ses parents après les cours. C'est pourquoi je ne veux pas l'interdire complètement : les élèves pourraient le laisser dans leur sac, éteint, jusqu'à la sortie. En conclusion, il faut une règle claire et simple pour que tout le monde la respecte. Les adultes aussi devraient donner l'exemple. »",
-     "tr": "En un foro de padres, Manon da su punto de vista. «Para mí, el celular no debe entrar al salón. Primero, los estudiantes miran sus mensajes en vez de escuchar al profesor. Luego, en el recreo ya no juegan ni conversan. Además, algunas fotos circulan sin permiso. Es cierto que el teléfono es útil para llamar a los papás después de clase. Por eso no quiero prohibirlo del todo: los estudiantes podrían dejarlo en el bolso, apagado, hasta la salida. En conclusión, se necesita una regla clara y sencilla para que todo el mundo la cumpla. Los adultos también deberían dar ejemplo».",
+     "text": "En France, le portable est déjà interdit au collège, mais des parents en discutent encore. Sur un forum, Manon donne son point de vue. « Pour moi, le portable ne doit pas entrer en classe. D'abord, les élèves regardent leurs messages au lieu d'écouter le professeur. Ensuite, pendant la récré, ils ne jouent plus et ne bavardent plus. De plus, certaines photos circulent sans permission. Certes, le téléphone est utile pour appeler ses parents après les cours. C'est pourquoi je ne veux pas l'interdire complètement : les élèves pourraient le laisser dans leur sac, éteint, jusqu'à la sortie. En conclusion, il faut une règle claire et simple pour que tout le monde la respecte. Les adultes aussi devraient donner l'exemple. »",
+     "tr": "En Francia el celular ya está prohibido en el collège, pero algunos padres todavía lo discuten. En un foro, Manon da su punto de vista. «Para mí, el celular no debe entrar al salón. Primero, los estudiantes miran sus mensajes en vez de escuchar al profesor. Luego, en el recreo ya no juegan ni conversan. Además, algunas fotos circulan sin permiso. Es cierto que el teléfono es útil para llamar a los papás después de clase. Por eso no quiero prohibirlo del todo: los estudiantes podrían dejarlo en la maleta, apagado, hasta la salida. En conclusión, se necesita una regla clara y sencilla para que todo el mundo la cumpla. Los adultos también deberían dar ejemplo».",
      "question": "Qu'est-ce qu'elle propose ?",
      "options": [
       "le laisser éteint dans le sac",

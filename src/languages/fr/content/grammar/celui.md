@@ -30,5 +30,5 @@ Tu préfères ce film ou celui-là ? | ¿Prefieres esta película o aquella?
 J'aime ces chansons, surtout celles du début. | Me gustan estas canciones, sobre todo las del comienzo.
 Les acteurs français ? Je préfère ceux de cette série. | ¿Los actores franceses? Prefiero los de esta serie.
 Quelle scène ? Celle-ci ? | ¿Cuál escena? ¿Esta?
-Mon compte, c'est celui avec la photo du chat. | Mi cuenta es la de la foto del gato.
+Ce n'est pas mon compte, c'est celui de ma sœur. | No es mi cuenta, es la de mi hermana.
 ```

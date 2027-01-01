@@ -34,5 +34,5 @@ Voici les rues dans lesquelles on ne peut plus se garer. | Estas son las calles 
 Les associations avec lesquelles je travaille aident les locataires. | Las asociaciones con las que trabajo ayudan a los inquilinos.
 C'est un projet dont tout le monde parle en ce moment. | Es un proyecto del que todo el mundo habla en este momento.
 J'habite une rue dont les loyers ont beaucoup augmenté en cinq ans. | Vivo en una calle cuyos arriendos subieron mucho en cinco años.
-Le voisin avec qui je partage le jardin est très sympa. | El vecino con el que comparto el jardín es muy buena gente.
+C'est un ami à qui je raconte tout. | Es un amigo al que le cuento todo.
 ```

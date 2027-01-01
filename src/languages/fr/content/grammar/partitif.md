@@ -2,7 +2,7 @@
 title: El partitivo
 summary: du pain, de la viande, de l'eau
 level: A1
-order: 122
+order: 124
 ---
 
 ## Una cantidad que no se cuenta

@@ -5,7 +5,7 @@ level: B2
 order: 427
 ---
 
-## Cuatro maneras de poner una condición
+## Cinco maneras de poner una condición
 | Conector | Va con | Significa |
 |---|---|---|
 | **au cas où** | condicional | por si; en caso de que |
@@ -36,5 +36,5 @@ La réunion aura lieu samedi, à moins que le préfet l'interdise. | La reunión
 En cas de second tour, nous voterons dans deux semaines. | En caso de segunda vuelta, votaremos en dos semanas.
 Laissez votre adresse au cas où nous aurions besoin de vous joindre. | Dejen su dirección por si necesitamos comunicarnos con ustedes.
 Vous pouvez voter à condition d'être inscrit avant la date limite. | Puede votar con la condición de estar inscrito antes de la fecha límite.
-Le député viendra, à moins qu'il soit retenu à Paris. | El representante vendrá, a menos que tenga que quedarse en París.
+Le député viendra, à moins qu'il soit retenu à Paris. | El diputado vendrá, a menos que tenga que quedarse en París.
 ```

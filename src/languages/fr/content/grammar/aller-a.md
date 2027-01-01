@@ -2,7 +2,7 @@
 title: Aller y las contracciones
 summary: au, à la, à l', aux
 level: A1
-order: 124
+order: 126
 ---
 
 ## Aller = ir

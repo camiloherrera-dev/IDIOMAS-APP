@@ -126,8 +126,8 @@
      "tr": "Vivo en una calle cuyos arriendos subieron mucho en cinco años."
     },
     {
-     "text": "Le voisin avec [qui] je partage le jardin est très sympa.",
-     "tr": "El vecino con el que comparto el jardín es muy buena gente."
+     "text": "C'est un ami à [qui] je raconte tout.",
+     "tr": "Es un amigo al que le cuento todo."
     }
    ],
    "choices": [
@@ -226,7 +226,8 @@
     "fr-w-usager",
     "fr-w-bonde",
     "fr-w-rame",
-    "fr-w-baisser"
+    "fr-w-baisser",
+    "fr-w-tramway"
    ],
    "drill": true,
    "sentences": [
@@ -259,8 +260,16 @@
      "tr": "El tranvía va tan lleno que prefiero caminar."
     },
     {
-     "text": "La prochaine [rame] arrivera dans deux minutes.",
-     "tr": "El próximo tren llegará en dos minutos."
+     "text": "La [rame] était si pleine que j'ai préféré attendre une autre.",
+     "tr": "El tren iba tan lleno que preferí esperar otro."
+    },
+    {
+     "text": "Le [tramway] passe toutes les dix minutes devant chez moi.",
+     "tr": "El tranvía pasa cada diez minutos frente a mi casa."
+    },
+    {
+     "text": "La ville va construire une deuxième ligne de [tramway].",
+     "tr": "La ciudad va a construir una segunda línea de tranvía."
     },
     {
      "text": "Depuis la réforme, les [usagers] doivent prendre rendez-vous avant de venir à la mairie.",
@@ -296,7 +305,8 @@
     "véhicules",
     "usagers",
     "bondé",
-    "rame"
+    "rame",
+    "tramway"
    ]
   },
   {
@@ -428,6 +438,7 @@
     "usagers",
     "bondé",
     "rame",
+    "tramway",
     "gentrification",
     "attirer",
     "chasser",
@@ -517,6 +528,7 @@
     "usagers",
     "bondé",
     "rame",
+    "tramway",
     "gentrification",
     "attirer",
     "chasser",
@@ -590,8 +602,8 @@
      "tr": "Una ciudad no se cambia de la noche a la mañana."
     },
     {
-     "text": "Dans ce quartier, les loyers sont devenus [hors] [de] [prix] pour les étudiants.",
-     "tr": "En ese barrio los arriendos se pusieron por las nubes para los estudiantes."
+     "text": "Pendant les fêtes, les billets de train sont [hors] [de] [prix].",
+     "tr": "En las fiestas, los pasajes de tren son carísimos."
     }
    ],
    "choices": [
@@ -624,6 +636,7 @@
     "usagers",
     "bondé",
     "rame",
+    "tramway",
     "gentrification",
     "attirer",
     "chasser",
@@ -712,11 +725,11 @@
       },
       {
        "s": "N",
-       "text": "Une navette gratuite vous attend à la sortie pour vous emmener à la station d'après."
+       "text": "Une navette gratuite vous attend à la prochaine station."
       },
       {
        "s": "F",
-       "text": "Encore ! C'est la troisième fois ce mois."
+       "text": "Encore ! C'est déjà la troisième fois en un mois."
       },
       {
        "s": "M",
@@ -788,7 +801,7 @@
       "le prix élevé des maisons"
      ],
      "answer": 0,
-     "tr": "Una pareja cuenta cómo es vivir en un pueblo."
+     "tr": "Un hombre cuenta cómo es vivir en un pueblo."
     }
    ]
   },
@@ -802,8 +815,8 @@
     {
      "type": "reading",
      "title": "Rester ou partir ?",
-     "text": "Chère Manon, tu m'as demandé pourquoi nous avions quitté Lyon. La réponse est simple : notre deux-pièces, pour lequel nous payions déjà presque la moitié d'un salaire, allait augmenter encore. Autour de nous, les vieux commerces fermaient les uns après les autres, remplacés par des cafés où nous n'allions jamais.\nNous avons choisi un bourg à quarante kilomètres. Le premier mois, tout nous semblait magnifique : le silence, le jardin, les voisins qui nous saluaient. Puis l'hiver est arrivé. Il n'y a que trois trains par jour et, sans voiture, il faut faire un long voyage pour acheter la plus petite chose. Paul, qui continue à travailler en ville, se lève à cinq heures et demie.\nEst-ce que je regrette ? Pas vraiment. Nous avons une pièce de plus et notre fille dort mieux. Mais je ne conseillerais pas cette vie à n'importe qui. Avant de te décider, passe une semaine ici en janvier : tu verras la campagne sans ses fleurs. Je t'embrasse, Julie",
-     "tr": "Querida Manon: me preguntaste por qué nos fuimos de Lyon. La respuesta es sencilla: nuestro apartamento de dos ambientes, por el que ya pagábamos casi la mitad de un sueldo, iba a subir aún más. A nuestro alrededor, los comercios antiguos cerraban uno tras otro, reemplazados por cafés a los que nunca íbamos. Escogimos un pueblo a cuarenta kilómetros. El primer mes todo nos parecía maravilloso: el silencio, el jardín, los vecinos que nos saludaban. Después llegó el invierno. Solo hay tres trenes al día y, sin carro, hay que hacer un viaje largo para comprar la cosa más pequeña. Paul, que sigue trabajando en la ciudad, se levanta a las cinco y media. ¿Si me arrepiento? No mucho. Tenemos un cuarto más y nuestra hija duerme mejor. Pero no le recomendaría esta vida a cualquiera. Antes de decidirte, pasa una semana aquí en enero: verás el campo sin sus flores. Un abrazo, Julie",
+     "text": "Chère Manon, tu m'as demandé pourquoi nous avions quitté Lyon. La réponse est simple : notre deux-pièces, pour lequel nous payions déjà presque la moitié d'un salaire, allait nous coûter encore plus cher. Autour de nous, les vieux commerces fermaient les uns après les autres, remplacés par des cafés où nous n'allions jamais.\nNous avons choisi un bourg à quarante kilomètres. Le premier mois, tout nous semblait magnifique : le silence, le jardin, les voisins qui nous saluaient. Puis l'hiver est arrivé. Il n'y a que trois trains par jour et, sans voiture, il faut faire un long voyage pour acheter la plus petite chose. Paul, qui continue à travailler en ville, se lève à cinq heures et demie.\nEst-ce que je regrette ? Pas vraiment. Nous avons une pièce de plus et notre fille dort mieux. Mais je ne conseillerais pas cette vie à n'importe qui. Avant de te décider, passe une semaine ici en janvier : tu verras la campagne sans ses fleurs. Je t'embrasse, Julie",
+     "tr": "Querida Manon: me preguntaste por qué nos fuimos de Lyon. La respuesta es sencilla: nuestro apartamento de una alcoba, por el que ya pagábamos casi la mitad de un sueldo, iba a salirnos aún más caro. A nuestro alrededor, los comercios antiguos cerraban uno tras otro, reemplazados por cafés a los que nunca íbamos. Escogimos un pueblo a cuarenta kilómetros. El primer mes todo nos parecía maravilloso: el silencio, el jardín, los vecinos que nos saludaban. Después llegó el invierno. Solo hay tres trenes al día y, sin carro, hay que hacer un viaje largo para comprar la cosa más pequeña. Paul, que sigue trabajando en la ciudad, se levanta a las cinco y media. ¿Si me arrepiento? No mucho. Tenemos un cuarto más y nuestra hija duerme mejor. Pero no le recomendaría esta vida a cualquiera. Antes de decidirte, pasa una semana aquí en enero: verás el campo sin sus flores. Un abrazo, Julie",
      "question": "Qu'est-ce qui a surtout décidé Julie à quitter la ville ?",
      "options": [
       "le logement devenait trop cher",
@@ -815,13 +828,13 @@
       1,
       3
      ],
-     "seconds": 150
+     "seconds": 155
     },
     {
      "type": "reading",
      "title": "Rester ou partir ?",
-     "text": "Chère Manon, tu m'as demandé pourquoi nous avions quitté Lyon. La réponse est simple : notre deux-pièces, pour lequel nous payions déjà presque la moitié d'un salaire, allait augmenter encore. Autour de nous, les vieux commerces fermaient les uns après les autres, remplacés par des cafés où nous n'allions jamais.\nNous avons choisi un bourg à quarante kilomètres. Le premier mois, tout nous semblait magnifique : le silence, le jardin, les voisins qui nous saluaient. Puis l'hiver est arrivé. Il n'y a que trois trains par jour et, sans voiture, il faut faire un long voyage pour acheter la plus petite chose. Paul, qui continue à travailler en ville, se lève à cinq heures et demie.\nEst-ce que je regrette ? Pas vraiment. Nous avons une pièce de plus et notre fille dort mieux. Mais je ne conseillerais pas cette vie à n'importe qui. Avant de te décider, passe une semaine ici en janvier : tu verras la campagne sans ses fleurs. Je t'embrasse, Julie",
-     "tr": "Querida Manon: me preguntaste por qué nos fuimos de Lyon. La respuesta es sencilla: nuestro apartamento de dos ambientes, por el que ya pagábamos casi la mitad de un sueldo, iba a subir aún más. A nuestro alrededor, los comercios antiguos cerraban uno tras otro, reemplazados por cafés a los que nunca íbamos. Escogimos un pueblo a cuarenta kilómetros. El primer mes todo nos parecía maravilloso: el silencio, el jardín, los vecinos que nos saludaban. Después llegó el invierno. Solo hay tres trenes al día y, sin carro, hay que hacer un viaje largo para comprar la cosa más pequeña. Paul, que sigue trabajando en la ciudad, se levanta a las cinco y media. ¿Si me arrepiento? No mucho. Tenemos un cuarto más y nuestra hija duerme mejor. Pero no le recomendaría esta vida a cualquiera. Antes de decidirte, pasa una semana aquí en enero: verás el campo sin sus flores. Un abrazo, Julie",
+     "text": "Chère Manon, tu m'as demandé pourquoi nous avions quitté Lyon. La réponse est simple : notre deux-pièces, pour lequel nous payions déjà presque la moitié d'un salaire, allait nous coûter encore plus cher. Autour de nous, les vieux commerces fermaient les uns après les autres, remplacés par des cafés où nous n'allions jamais.\nNous avons choisi un bourg à quarante kilomètres. Le premier mois, tout nous semblait magnifique : le silence, le jardin, les voisins qui nous saluaient. Puis l'hiver est arrivé. Il n'y a que trois trains par jour et, sans voiture, il faut faire un long voyage pour acheter la plus petite chose. Paul, qui continue à travailler en ville, se lève à cinq heures et demie.\nEst-ce que je regrette ? Pas vraiment. Nous avons une pièce de plus et notre fille dort mieux. Mais je ne conseillerais pas cette vie à n'importe qui. Avant de te décider, passe une semaine ici en janvier : tu verras la campagne sans ses fleurs. Je t'embrasse, Julie",
+     "tr": "Querida Manon: me preguntaste por qué nos fuimos de Lyon. La respuesta es sencilla: nuestro apartamento de una alcoba, por el que ya pagábamos casi la mitad de un sueldo, iba a salirnos aún más caro. A nuestro alrededor, los comercios antiguos cerraban uno tras otro, reemplazados por cafés a los que nunca íbamos. Escogimos un pueblo a cuarenta kilómetros. El primer mes todo nos parecía maravilloso: el silencio, el jardín, los vecinos que nos saludaban. Después llegó el invierno. Solo hay tres trenes al día y, sin carro, hay que hacer un viaje largo para comprar la cosa más pequeña. Paul, que sigue trabajando en la ciudad, se levanta a las cinco y media. ¿Si me arrepiento? No mucho. Tenemos un cuarto más y nuestra hija duerme mejor. Pero no le recomendaría esta vida a cualquiera. Antes de decidirte, pasa una semana aquí en enero: verás el campo sin sus flores. Un abrazo, Julie",
      "question": "Comment l'avis de Julie a-t-il changé ?",
      "options": [
       "Après un début enthousiaste, elle a découvert des difficultés.",
@@ -838,8 +851,8 @@
     {
      "type": "reading",
      "title": "Rester ou partir ?",
-     "text": "Chère Manon, tu m'as demandé pourquoi nous avions quitté Lyon. La réponse est simple : notre deux-pièces, pour lequel nous payions déjà presque la moitié d'un salaire, allait augmenter encore. Autour de nous, les vieux commerces fermaient les uns après les autres, remplacés par des cafés où nous n'allions jamais.\nNous avons choisi un bourg à quarante kilomètres. Le premier mois, tout nous semblait magnifique : le silence, le jardin, les voisins qui nous saluaient. Puis l'hiver est arrivé. Il n'y a que trois trains par jour et, sans voiture, il faut faire un long voyage pour acheter la plus petite chose. Paul, qui continue à travailler en ville, se lève à cinq heures et demie.\nEst-ce que je regrette ? Pas vraiment. Nous avons une pièce de plus et notre fille dort mieux. Mais je ne conseillerais pas cette vie à n'importe qui. Avant de te décider, passe une semaine ici en janvier : tu verras la campagne sans ses fleurs. Je t'embrasse, Julie",
-     "tr": "Querida Manon: me preguntaste por qué nos fuimos de Lyon. La respuesta es sencilla: nuestro apartamento de dos ambientes, por el que ya pagábamos casi la mitad de un sueldo, iba a subir aún más. A nuestro alrededor, los comercios antiguos cerraban uno tras otro, reemplazados por cafés a los que nunca íbamos. Escogimos un pueblo a cuarenta kilómetros. El primer mes todo nos parecía maravilloso: el silencio, el jardín, los vecinos que nos saludaban. Después llegó el invierno. Solo hay tres trenes al día y, sin carro, hay que hacer un viaje largo para comprar la cosa más pequeña. Paul, que sigue trabajando en la ciudad, se levanta a las cinco y media. ¿Si me arrepiento? No mucho. Tenemos un cuarto más y nuestra hija duerme mejor. Pero no le recomendaría esta vida a cualquiera. Antes de decidirte, pasa una semana aquí en enero: verás el campo sin sus flores. Un abrazo, Julie",
+     "text": "Chère Manon, tu m'as demandé pourquoi nous avions quitté Lyon. La réponse est simple : notre deux-pièces, pour lequel nous payions déjà presque la moitié d'un salaire, allait nous coûter encore plus cher. Autour de nous, les vieux commerces fermaient les uns après les autres, remplacés par des cafés où nous n'allions jamais.\nNous avons choisi un bourg à quarante kilomètres. Le premier mois, tout nous semblait magnifique : le silence, le jardin, les voisins qui nous saluaient. Puis l'hiver est arrivé. Il n'y a que trois trains par jour et, sans voiture, il faut faire un long voyage pour acheter la plus petite chose. Paul, qui continue à travailler en ville, se lève à cinq heures et demie.\nEst-ce que je regrette ? Pas vraiment. Nous avons une pièce de plus et notre fille dort mieux. Mais je ne conseillerais pas cette vie à n'importe qui. Avant de te décider, passe une semaine ici en janvier : tu verras la campagne sans ses fleurs. Je t'embrasse, Julie",
+     "tr": "Querida Manon: me preguntaste por qué nos fuimos de Lyon. La respuesta es sencilla: nuestro apartamento de una alcoba, por el que ya pagábamos casi la mitad de un sueldo, iba a salirnos aún más caro. A nuestro alrededor, los comercios antiguos cerraban uno tras otro, reemplazados por cafés a los que nunca íbamos. Escogimos un pueblo a cuarenta kilómetros. El primer mes todo nos parecía maravilloso: el silencio, el jardín, los vecinos que nos saludaban. Después llegó el invierno. Solo hay tres trenes al día y, sin carro, hay que hacer un viaje largo para comprar la cosa más pequeña. Paul, que sigue trabajando en la ciudad, se levanta a las cinco y media. ¿Si me arrepiento? No mucho. Tenemos un cuarto más y nuestra hija duerme mejor. Pero no le recomendaría esta vida a cualquiera. Antes de decidirte, pasa una semana aquí en enero: verás el campo sin sus flores. Un abrazo, Julie",
      "question": "Pourquoi conseille-t-elle à Manon de venir en janvier ?",
      "options": [
       "pour voir les inconvénients avant de choisir",
@@ -908,8 +921,8 @@
       ]
      ],
      "minWords": 100,
-     "model": "Salut Hugo ! Tu ne sais pas si tu dois choisir le centre ou un village ? À ta place, je resterais en ville, au moins pour le moment. Certes, la campagne est plus paisible et le logement y coûte moins cher. Je comprends que cela puisse t'attirer. Cependant, tu n'as pas de voiture et tu aimes sortir le soir. Dans un bourg, les transports sont rares et tu risquerais de te sentir isolé. De plus, ton travail se trouve à deux pas de la gare de Lyon. Si tu veux dépenser moins, pourquoi ne pas chercher une colocation en banlieue ? Ce serait un bon compromis. Dis-moi ce que tu en penses. À bientôt !",
-     "modelTr": "¡Hola, Hugo! ¿Dudas entre el centro y un pueblo? Yo que tú me quedaría en la ciudad, al menos por ahora. Es cierto que el campo es más apacible y que allí la vivienda cuesta menos. Entiendo que eso te pueda atraer. Sin embargo, no tienes carro y te gusta salir de noche. En un pueblo, el transporte es escaso y podrías sentirte aislado. Además, tu trabajo queda a dos pasos de la estación de Lyon. Si quieres gastar menos, ¿por qué no buscas un apartamento compartido en las afueras? Sería un buen punto medio. Cuéntame qué piensas. ¡Hasta pronto!"
+     "model": "Salut Hugo ! Tu ne sais pas si tu dois choisir le centre ou un village ? À ta place, je resterais en ville, au moins pour le moment. Certes, la campagne est plus paisible et le logement y coûte moins cher. Je comprends que cela puisse t'attirer. Cependant, tu n'as pas de voiture et tu aimes sortir le soir. Dans un bourg, les transports sont rares et tu risquerais de te sentir isolé. De plus, ton travail se trouve à deux pas de la gare. Si tu veux dépenser moins, pourquoi ne pas chercher une colocation en banlieue ? Ce serait un bon compromis. Dis-moi ce que tu en penses. À bientôt !",
+     "modelTr": "¡Hola, Hugo! ¿Dudas entre el centro y un pueblo? Yo que tú me quedaría en la ciudad, al menos por ahora. Es cierto que el campo es más apacible y que allí la vivienda cuesta menos. Entiendo que eso te pueda atraer. Sin embargo, no tienes carro y te gusta salir de noche. En un pueblo, el transporte es escaso y podrías sentirte aislado. Además, tu trabajo queda a dos pasos de la estación. Si quieres gastar menos, ¿por qué no buscas un apartamento compartido en las afueras? Sería un buen punto medio. Cuéntame qué piensas. ¡Hasta pronto!"
     }
    ]
   },

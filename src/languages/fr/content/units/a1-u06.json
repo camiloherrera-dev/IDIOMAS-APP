@@ -18,7 +18,9 @@
     "fr-w-salle-de-bains",
     "fr-w-toilettes",
     "fr-w-jardin",
-    "fr-w-maison"
+    "fr-w-maison",
+    "fr-w-entre",
+    "fr-w-derriere"
    ],
    "drill": true,
    "sentences": [
@@ -44,7 +46,7 @@
     },
     {
      "text": "Où sont les [toilettes], s'il vous plaît ?",
-     "tr": "¿Dónde está el sanitario, por favor?"
+     "tr": "¿Dónde está el baño, por favor?"
     },
     {
      "text": "La maison a un [jardin].",
@@ -53,6 +55,22 @@
     {
      "text": "Ma [maison] a trois [chambres].",
      "tr": "Mi casa tiene tres habitaciones."
+    },
+    {
+     "text": "La cuisine est [derrière] le salon.",
+     "tr": "La cocina está detrás de la sala."
+    },
+    {
+     "text": "Le jardin est [derrière] la maison.",
+     "tr": "El jardín está detrás de la casa."
+    },
+    {
+     "text": "Ma chambre est [entre] la cuisine et le salon.",
+     "tr": "Mi habitación está entre la cocina y la sala."
+    },
+    {
+     "text": "Les toilettes sont [entre] deux chambres.",
+     "tr": "El baño está entre dos habitaciones."
     },
     {
      "text": "Il y a une [douche] dans la [chambre] ?",
@@ -71,6 +89,8 @@
     "jardin",
     "maison",
     "chambres",
+    "derrière",
+    "entre",
     "douche"
    ]
   },
@@ -89,7 +109,9 @@
     "fr-w-lampe",
     "fr-w-fenetre",
     "fr-w-porte",
-    "fr-w-il-y-a"
+    "fr-w-il-y-a",
+    "fr-w-sur-prep",
+    "fr-w-sous"
    ],
    "drill": true,
    "sentences": [
@@ -122,6 +144,22 @@
      "tr": "La puerta es pequeña."
     },
     {
+     "text": "Il y a une photo [sur] la table.",
+     "tr": "Hay una foto sobre la mesa."
+    },
+    {
+     "text": "Le téléphone est [sur] la chaise.",
+     "tr": "El teléfono está sobre la silla."
+    },
+    {
+     "text": "Il y a une chaise [sous] la fenêtre.",
+     "tr": "Hay una silla debajo de la ventana."
+    },
+    {
+     "text": "La lampe est [sous] la table.",
+     "tr": "La lámpara está debajo de la mesa."
+    },
+    {
      "text": "Une [table] pour deux, s'il vous plaît.",
      "tr": "Una mesa para dos, por favor."
     },
@@ -142,6 +180,8 @@
     "jardin",
     "maison",
     "chambres",
+    "derrière",
+    "entre",
     "douche",
     "Il",
     "y",
@@ -153,6 +193,8 @@
     "lampe",
     "fenêtre",
     "porte",
+    "sur",
+    "sous",
     "il"
    ]
   },
@@ -214,7 +256,9 @@
     "fr-w-mur",
     "fr-w-etage",
     "fr-w-en-haut",
-    "fr-w-en-bas"
+    "fr-w-en-bas",
+    "fr-w-dans",
+    "fr-w-devant"
    ],
    "drill": true,
    "sentences": [
@@ -249,6 +293,22 @@
     {
      "text": "La cuisine est [en] [bas].",
      "tr": "La cocina está abajo."
+    },
+    {
+     "text": "Je suis [dans] la cuisine.",
+     "tr": "Estoy en la cocina."
+    },
+    {
+     "text": "Les enfants sont [dans] le jardin.",
+     "tr": "Los niños están en el jardín."
+    },
+    {
+     "text": "Le jardin est [devant] la maison.",
+     "tr": "El jardín está delante de la casa."
+    },
+    {
+     "text": "La table est [devant] la fenêtre.",
+     "tr": "La mesa está delante de la ventana."
     }
    ],
    "choices": [
@@ -263,6 +323,8 @@
     "jardin",
     "maison",
     "chambres",
+    "derrière",
+    "entre",
     "douche",
     "Il",
     "y",
@@ -274,6 +336,8 @@
     "lampe",
     "fenêtre",
     "porte",
+    "sur",
+    "sous",
     "il",
     "à",
     "côté",
@@ -284,7 +348,9 @@
     "mur",
     "l'étage",
     "haut",
-    "bas"
+    "bas",
+    "dans",
+    "devant"
    ]
   },
   {
@@ -350,6 +416,8 @@
     "jardin",
     "maison",
     "chambres",
+    "derrière",
+    "entre",
     "douche",
     "Il",
     "y",
@@ -361,6 +429,8 @@
     "lampe",
     "fenêtre",
     "porte",
+    "sur",
+    "sous",
     "il",
     "à",
     "côté",
@@ -372,6 +442,8 @@
     "l'étage",
     "haut",
     "bas",
+    "dans",
+    "devant",
     "loue",
     "loyer",
     "quartier",
@@ -449,6 +521,8 @@
     "jardin",
     "maison",
     "chambres",
+    "derrière",
+    "entre",
     "douche",
     "Il",
     "y",
@@ -460,6 +534,8 @@
     "lampe",
     "fenêtre",
     "porte",
+    "sur",
+    "sous",
     "il",
     "à",
     "côté",
@@ -471,6 +547,8 @@
     "l'étage",
     "haut",
     "bas",
+    "dans",
+    "devant",
     "loue",
     "loyer",
     "quartier",
@@ -596,8 +674,8 @@
     {
      "type": "reading",
      "title": "Appartement à louer",
-     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face de la maison. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
-     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el tercer piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente de la casa. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
+     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
+     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el cuarto piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
      "question": "¿Cuántas habitaciones tiene el apartamento?",
      "options": [
       "Dos",
@@ -613,8 +691,8 @@
     {
      "type": "reading",
      "title": "Appartement à louer",
-     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face de la maison. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
-     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el tercer piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente de la casa. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
+     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
+     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el cuarto piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
      "question": "¿Qué hay enfrente?",
      "options": [
       "Un parque",
@@ -630,8 +708,8 @@
     {
      "type": "reading",
      "title": "Appartement à louer",
-     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face de la maison. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
-     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el tercer piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente de la casa. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
+     "text": "À louer : joli appartement dans le centre-ville de Nantes. Il y a deux chambres, un grand salon, une cuisine et une salle de bains. L'appartement est au troisième étage. Il est clair et très propre. Il n'y a pas de jardin, mais il y a un parc en face. Le quartier est calme. La gare est près de l'appartement. Loyer : six cents euros.",
+     "tr": "Se alquila: lindo apartamento en el centro de Nantes. Hay dos habitaciones, una sala grande, una cocina y un baño. El apartamento está en el cuarto piso. Es luminoso y muy limpio. No hay jardín, pero hay un parque enfrente. El barrio es tranquilo. La estación está cerca del apartamento. Arriendo: seiscientos euros.",
      "question": "¿Cómo es el barrio?",
      "options": [
       "Tranquilo",

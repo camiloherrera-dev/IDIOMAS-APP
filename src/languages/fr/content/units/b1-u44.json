@@ -53,7 +53,10 @@
     "d'interdire",
     "En",
     "conclusion",
-    "interdire"
+    "interdire",
+    "L'inconvénient",
+    "inconvénients",
+    "obligatoire"
    ]
   },
   {
@@ -181,7 +184,11 @@
     "fr-w-engagement",
     "fr-w-parole",
     "fr-w-se-consacrer",
-    "fr-w-avoir-hate"
+    "fr-w-avoir-hate",
+    "fr-w-avoir-l-intention-de",
+    "fr-w-promesse",
+    "fr-w-promettre",
+    "fr-w-s-engager"
    ],
    "drill": true,
    "sentences": [
@@ -200,6 +207,26 @@
     {
      "text": "Plus tard, je voudrais me [consacrer] à la recherche.",
      "tr": "Más adelante quisiera dedicarme a la investigación."
+    },
+    {
+     "text": "[J'ai] [l'intention] [de] changer de métier.",
+     "tr": "Tengo la intención de cambiar de oficio."
+    },
+    {
+     "text": "Nous [avons] [l'intention] [de] voyager l'année prochaine.",
+     "tr": "Tenemos la intención de viajar el año que viene."
+    },
+    {
+     "text": "Pour moi, une [promesse] est une chose sérieuse.",
+     "tr": "Para mí una promesa es algo serio."
+    },
+    {
+     "text": "Il n'a pas oublié sa [promesse].",
+     "tr": "No olvidó su promesa."
+    },
+    {
+     "text": "Il faut [promettre] moins et tenir chaque [promesse].",
+     "tr": "Hay que prometer menos y cumplir cada promesa."
     }
    ],
    "choices": [
@@ -219,7 +246,13 @@
     "engagements",
     "parole",
     "tenir",
-    "consacrer"
+    "consacrer",
+    "J'ai",
+    "l'intention",
+    "de",
+    "avons",
+    "promesse",
+    "promettre"
    ]
   },
   {
@@ -281,6 +314,12 @@
     "parole",
     "tenir",
     "consacrer",
+    "J'ai",
+    "l'intention",
+    "de",
+    "avons",
+    "promesse",
+    "promettre",
     "bilan",
     "accompli",
     "franchir",
@@ -358,6 +397,12 @@
     "parole",
     "tenir",
     "consacrer",
+    "J'ai",
+    "l'intention",
+    "de",
+    "avons",
+    "promesse",
+    "promettre",
     "bilan",
     "accompli",
     "franchir",

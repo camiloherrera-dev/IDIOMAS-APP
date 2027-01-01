@@ -2,12 +2,12 @@
 title: Los demostrativos
 summary: ce, cet, cette, ces
 level: A1
-order: 123
+order: 125
 ---
 
 ## Este, ese, aquel: una sola palabra
 
-| masculino | masc. delante de vocal | femenino | plural |
+| masculino | masc. delante de vocal o h muda | femenino | plural |
 |---|---|---|---|
 | **ce** pantalon | **cet** hôtel | **cette** robe | **ces** chaussures |
 

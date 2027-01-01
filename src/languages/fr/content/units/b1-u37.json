@@ -35,8 +35,8 @@
      "tr": "Los residentes de la zona ya no pueden dormir por el ruido."
     },
     {
-     "text": "Tout le [voisinage] est resté dehors [à] [cause] [de] la fête.",
-     "tr": "Todo el vecindario se quedó afuera por la fiesta."
+     "text": "Tout le [voisinage] a mal dormi [à] [cause] [de] la fête.",
+     "tr": "Todo el vecindario durmió mal por culpa de la fiesta."
     },
     {
      "text": "Le [commerçant] d'en face connaît le prénom de tous les enfants.",
@@ -299,13 +299,14 @@
     "fr-w-isole",
     "fr-w-consacrer",
     "fr-w-rendre-service",
-    "fr-w-besoin"
+    "fr-w-besoin",
+    "fr-w-solitude"
    ],
    "drill": true,
    "sentences": [
     {
      "text": "[L'entraide] entre voisins change la vie de tout le monde.",
-     "tr": "La ayuda entre vecinos le cambia la vida a todos."
+     "tr": "La ayuda entre vecinos les cambia la vida a todos."
     },
     {
      "text": "Cette association donne un repas chaud aux [sans-abri].",
@@ -330,6 +331,14 @@
     {
      "text": "Nous écoutons les [besoins] des familles du quartier.",
      "tr": "Escuchamos las necesidades de las familias del barrio."
+    },
+    {
+     "text": "La [solitude] des personnes âgées est un vrai problème.",
+     "tr": "La soledad de los adultos mayores es un problema serio."
+    },
+    {
+     "text": "Le bénévolat m'aide à sortir de la [solitude].",
+     "tr": "El voluntariado me ayuda a salir de la soledad."
     },
     {
      "text": "Avant de proposer une solution, il faut connaître le [besoin].",
@@ -376,6 +385,7 @@
     "rendre",
     "service",
     "besoins",
+    "solitude",
     "besoin"
    ]
   },
@@ -390,7 +400,12 @@
     "fr-w-stationnement",
     "fr-w-pieton",
     "fr-w-travaux",
-    "fr-w-dangereux"
+    "fr-w-dangereux",
+    "fr-w-insecurite",
+    "fr-w-nuisance",
+    "fr-w-bruit",
+    "fr-w-circulation",
+    "fr-w-trottoir"
    ],
    "drill": true,
    "sentences": [
@@ -409,6 +424,22 @@
     {
      "text": "Cette rue sans feu est vraiment [dangereuse].",
      "tr": "Esta calle sin semáforo es realmente peligrosa."
+    },
+    {
+     "text": "[L'insécurité] inquiète les habitants du quartier.",
+     "tr": "La inseguridad preocupa a los habitantes del barrio."
+    },
+    {
+     "text": "La mairie veut réduire [l'insécurité] la nuit.",
+     "tr": "La alcaldía quiere reducir la inseguridad por la noche."
+    },
+    {
+     "text": "Le [bruit] et la [circulation] sont une vraie [nuisance].",
+     "tr": "El ruido y el tráfico son una verdadera molestia."
+    },
+    {
+     "text": "Les travaux sur le [trottoir] sont une [nuisance] pour les commerçants.",
+     "tr": "Las obras en el andén son una molestia para los comerciantes."
     },
     {
      "text": "La [mairie] veut [supprimer] des places de [stationnement].",
@@ -459,11 +490,18 @@
     "rendre",
     "service",
     "besoins",
+    "solitude",
     "besoin",
     "stationnement",
     "piétons",
     "travaux",
     "dangereuse",
+    "L'insécurité",
+    "l'insécurité",
+    "bruit",
+    "circulation",
+    "nuisance",
+    "trottoir",
     "supprimer"
    ]
   },
@@ -523,7 +561,10 @@
     "fr-w-empecher",
     "fr-w-amenager",
     "fr-w-amelioration",
-    "fr-w-terrain"
+    "fr-w-terrain",
+    "fr-w-petition",
+    "fr-w-signature",
+    "fr-w-ameliorer"
    ],
    "drill": true,
    "sentences": [
@@ -538,6 +579,22 @@
     {
      "text": "Depuis les travaux, on voit une vraie [amélioration].",
      "tr": "Desde las obras se ve una verdadera mejora."
+    },
+    {
+     "text": "Les riverains ont lancé une [pétition].",
+     "tr": "Los residentes lanzaron una petición."
+    },
+    {
+     "text": "La [pétition] demande [d'améliorer] l'éclairage.",
+     "tr": "La petición pide mejorar el alumbrado."
+    },
+    {
+     "text": "Il nous manque une [signature].",
+     "tr": "Nos falta una firma."
+    },
+    {
+     "text": "Votre [signature] peut changer les choses.",
+     "tr": "Su firma puede cambiar las cosas."
     }
    ],
    "choices": [
@@ -580,16 +637,26 @@
     "rendre",
     "service",
     "besoins",
+    "solitude",
     "besoin",
     "stationnement",
     "piétons",
     "travaux",
     "dangereuse",
+    "L'insécurité",
+    "l'insécurité",
+    "bruit",
+    "circulation",
+    "nuisance",
+    "trottoir",
     "supprimer",
     "empêchent",
     "aménager",
     "terrain",
-    "amélioration"
+    "amélioration",
+    "pétition",
+    "d'améliorer",
+    "signature"
    ]
   },
   {
@@ -648,11 +715,11 @@
        "text": "D'accord. Quelqu'un va passer avant vendredi."
       }
      ],
-     "question": "Pourquoi est-ce que l'homme s'adresse à la mairie ?",
+     "question": "Quel problème est-ce que l'homme signale ?",
      "options": [
-      "parce que l'éclairage de sa rue ne marche plus",
-      "parce qu'il y a des déchets sur le trottoir",
-      "parce qu'il ne trouve pas de place pour se garer"
+      "l'éclairage de sa rue ne marche plus",
+      "il y a des déchets sur le trottoir",
+      "il ne trouve pas de place pour se garer"
      ],
      "answer": 0,
      "tr": "Un señor reporta un daño en la alcaldía."
@@ -724,7 +791,7 @@
      "type": "reading",
      "title": "Un jardin pour la rue Gambetta",
      "text": "Dans la rue Gambetta, il y avait un terrain vide que personne n'utilisait. Les gens y jetaient des déchets et les riverains se plaignaient souvent à la mairie. L'année dernière, quelques voisins ont décidé de s'engager. Ils ont lancé une association, puis ils ont demandé une subvention pour aménager un jardin. La mairie a accepté de fournir la terre et deux bancs. Aujourd'hui, des bénévoles y travaillent chaque samedi. Les enfants de la crèche viennent voir les fleurs, et une personne âgée qui se sentait isolée y passe maintenant tous ses après-midi. Le stationnement reste un problème, mais la rue est devenue un lieu beaucoup plus chaleureux. Les habitants se saluent et se connaissent enfin.",
-     "tr": "En la calle Gambetta había un lote vacío del que nadie se ocupaba. La gente botaba basura allí y los residentes se quejaban con frecuencia en la alcaldía. El año pasado, algunos vecinos decidieron comprometerse. Crearon una asociación y luego pidieron un subsidio para adecuar un jardín. La alcaldía aceptó suministrar la tierra y dos bancas. Hoy unos voluntarios trabajan allí cada sábado. Los niños de la guardería van a ver las flores, y un adulto mayor que se sentía aislado ahora pasa allí todas las tardes. El parqueo sigue siendo un problema, pero la calle se volvió un lugar mucho más acogedor. Por fin los habitantes se saludan y se conocen.",
+     "tr": "En la calle Gambetta había un lote vacío que nadie usaba. La gente botaba basura allí y los residentes se quejaban con frecuencia en la alcaldía. El año pasado, algunos vecinos decidieron comprometerse. Crearon una asociación y luego pidieron un subsidio para adecuar un jardín. La alcaldía aceptó suministrar la tierra y dos bancas. Hoy unos voluntarios trabajan allí cada sábado. Los niños de la guardería van a ver las flores, y un adulto mayor que se sentía aislado ahora pasa allí todas las tardes. El parqueo sigue siendo un problema, pero la calle se volvió un lugar mucho más acogedor. Por fin los habitantes se saludan y se conocen.",
      "question": "Quel était le problème au début ?",
      "options": [
       "Des gens jetaient des déchets sur un terrain vide.",
@@ -742,7 +809,7 @@
      "type": "reading",
      "title": "Un jardin pour la rue Gambetta",
      "text": "Dans la rue Gambetta, il y avait un terrain vide que personne n'utilisait. Les gens y jetaient des déchets et les riverains se plaignaient souvent à la mairie. L'année dernière, quelques voisins ont décidé de s'engager. Ils ont lancé une association, puis ils ont demandé une subvention pour aménager un jardin. La mairie a accepté de fournir la terre et deux bancs. Aujourd'hui, des bénévoles y travaillent chaque samedi. Les enfants de la crèche viennent voir les fleurs, et une personne âgée qui se sentait isolée y passe maintenant tous ses après-midi. Le stationnement reste un problème, mais la rue est devenue un lieu beaucoup plus chaleureux. Les habitants se saluent et se connaissent enfin.",
-     "tr": "En la calle Gambetta había un lote vacío del que nadie se ocupaba. La gente botaba basura allí y los residentes se quejaban con frecuencia en la alcaldía. El año pasado, algunos vecinos decidieron comprometerse. Crearon una asociación y luego pidieron un subsidio para adecuar un jardín. La alcaldía aceptó suministrar la tierra y dos bancas. Hoy unos voluntarios trabajan allí cada sábado. Los niños de la guardería van a ver las flores, y un adulto mayor que se sentía aislado ahora pasa allí todas las tardes. El parqueo sigue siendo un problema, pero la calle se volvió un lugar mucho más acogedor. Por fin los habitantes se saludan y se conocen.",
+     "tr": "En la calle Gambetta había un lote vacío que nadie usaba. La gente botaba basura allí y los residentes se quejaban con frecuencia en la alcaldía. El año pasado, algunos vecinos decidieron comprometerse. Crearon una asociación y luego pidieron un subsidio para adecuar un jardín. La alcaldía aceptó suministrar la tierra y dos bancas. Hoy unos voluntarios trabajan allí cada sábado. Los niños de la guardería van a ver las flores, y un adulto mayor que se sentía aislado ahora pasa allí todas las tardes. El parqueo sigue siendo un problema, pero la calle se volvió un lugar mucho más acogedor. Por fin los habitantes se saludan y se conocen.",
      "question": "Qu'est-ce que la mairie a fourni ?",
      "options": [
       "la terre et deux bancs",
@@ -760,7 +827,7 @@
      "type": "reading",
      "title": "Un jardin pour la rue Gambetta",
      "text": "Dans la rue Gambetta, il y avait un terrain vide que personne n'utilisait. Les gens y jetaient des déchets et les riverains se plaignaient souvent à la mairie. L'année dernière, quelques voisins ont décidé de s'engager. Ils ont lancé une association, puis ils ont demandé une subvention pour aménager un jardin. La mairie a accepté de fournir la terre et deux bancs. Aujourd'hui, des bénévoles y travaillent chaque samedi. Les enfants de la crèche viennent voir les fleurs, et une personne âgée qui se sentait isolée y passe maintenant tous ses après-midi. Le stationnement reste un problème, mais la rue est devenue un lieu beaucoup plus chaleureux. Les habitants se saluent et se connaissent enfin.",
-     "tr": "En la calle Gambetta había un lote vacío del que nadie se ocupaba. La gente botaba basura allí y los residentes se quejaban con frecuencia en la alcaldía. El año pasado, algunos vecinos decidieron comprometerse. Crearon una asociación y luego pidieron un subsidio para adecuar un jardín. La alcaldía aceptó suministrar la tierra y dos bancas. Hoy unos voluntarios trabajan allí cada sábado. Los niños de la guardería van a ver las flores, y un adulto mayor que se sentía aislado ahora pasa allí todas las tardes. El parqueo sigue siendo un problema, pero la calle se volvió un lugar mucho más acogedor. Por fin los habitantes se saludan y se conocen.",
+     "tr": "En la calle Gambetta había un lote vacío que nadie usaba. La gente botaba basura allí y los residentes se quejaban con frecuencia en la alcaldía. El año pasado, algunos vecinos decidieron comprometerse. Crearon una asociación y luego pidieron un subsidio para adecuar un jardín. La alcaldía aceptó suministrar la tierra y dos bancas. Hoy unos voluntarios trabajan allí cada sábado. Los niños de la guardería van a ver las flores, y un adulto mayor que se sentía aislado ahora pasa allí todas las tardes. El parqueo sigue siendo un problema, pero la calle se volvió un lugar mucho más acogedor. Por fin los habitantes se saludan y se conocen.",
      "question": "Qu'est-ce qui a changé dans la rue ?",
      "options": [
       "Les habitants se connaissent mieux.",

@@ -19,7 +19,8 @@
     "fr-w-pluie",
     "fr-w-pleuvoir",
     "fr-w-neige",
-    "fr-w-vent"
+    "fr-w-vent",
+    "fr-w-neiger"
    ],
    "drill": true,
    "sentences": [
@@ -54,6 +55,14 @@
     {
      "text": "Il y a du [vent].",
      "tr": "Hace viento."
+    },
+    {
+     "text": "Il [neige] en janvier.",
+     "tr": "Nieva en enero."
+    },
+    {
+     "text": "Il va [neiger] demain.",
+     "tr": "Mañana va a nevar."
     }
    ],
    "choices": [
@@ -67,6 +76,7 @@
     "pleut",
     "neige",
     "vent",
+    "neiger",
     "peux",
     "veux",
     "sait",
@@ -101,8 +111,8 @@
      "tr": "Nieva en invierno."
     },
     {
-     "text": "Il [y a] du vent.",
-     "tr": "Hace viento."
+     "text": "Il [y a] des nuages.",
+     "tr": "Hay nubes."
     },
     {
      "text": "[En] été, il fait chaud.",
@@ -189,6 +199,7 @@
     "pleut",
     "neige",
     "vent",
+    "neiger",
     "saison",
     "printemps",
     "été",
@@ -246,6 +257,10 @@
     {
      "text": "On fait un [pique-nique] ?",
      "tr": "¿Hacemos un pícnic?"
+    },
+    {
+     "text": "La [campagne] est plus calme que la ville.",
+     "tr": "El campo es más tranquilo que la ciudad."
     }
    ],
    "choices": [
@@ -259,6 +274,7 @@
     "pleut",
     "neige",
     "vent",
+    "neiger",
     "saison",
     "printemps",
     "été",

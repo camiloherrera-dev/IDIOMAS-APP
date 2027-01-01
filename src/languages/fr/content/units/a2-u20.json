@@ -76,8 +76,7 @@
     "boîte",
     "d'occasion",
     "J'ai",
-    "besoin",
-    "d'"
+    "besoin"
    ]
   },
   {
@@ -93,7 +92,8 @@
     "fr-w-couverture",
     "fr-w-draps",
     "fr-w-savon",
-    "fr-w-reparer"
+    "fr-w-reparer",
+    "fr-w-enlever"
    ],
    "drill": true,
    "sentences": [
@@ -130,8 +130,12 @@
      "tr": "Falta una toalla."
     },
     {
-     "text": "[L'ascenseur] ne marche pas.",
-     "tr": "El ascensor no funciona."
+     "text": "Vous pouvez [enlever] ces draps ?",
+     "tr": "¿Puede quitar estas sábanas?"
+    },
+    {
+     "text": "[J'enlève] mon manteau, il fait chaud.",
+     "tr": "Me quito el abrigo, hace calor."
     },
     {
      "text": "Les voisins sont [bruyants], il y a trop de [bruit].",
@@ -161,8 +165,58 @@
     "savon",
     "réparer",
     "manque",
+    "enlever",
+    "J'enlève",
     "bruyants",
     "bruit"
+   ]
+  },
+  {
+   "id": "fr-g-question-inversion",
+   "unit": "fr-a2-voyages",
+   "title": "La pregunta con inversión",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "question-inversion",
+   "skill": "question-inversion",
+   "sentences": [
+    {
+     "text": "[Parlez-vous] espagnol, madame ?",
+     "tr": "¿Habla usted español, señora?"
+    },
+    {
+     "text": "Où [habites-tu] ?",
+     "tr": "¿Dónde vives?"
+    },
+    {
+     "text": "[Avez-vous] des serviettes ?",
+     "tr": "¿Tienen toallas?"
+    },
+    {
+     "text": "Où [habite-t-il] ?",
+     "tr": "¿Dónde vive él?"
+    },
+    {
+     "text": "[Y a-t-il] un ascenseur ici ?",
+     "tr": "¿Hay ascensor aquí?"
+    },
+    {
+     "text": "À quelle heure [arrive-t-elle] ?",
+     "tr": "¿A qué hora llega ella?"
+    },
+    {
+     "text": "Comment [vas-tu] ?",
+     "tr": "¿Cómo estás?"
+    }
+   ],
+   "choices": [
+    "Parlez-vous",
+    "Habites-tu",
+    "Avez-vous",
+    "Habite-t-il",
+    "Y a-t-il",
+    "Arrive-t-elle",
+    "Vas-tu"
    ]
   },
   {
@@ -237,6 +291,8 @@
     "savon",
     "réparer",
     "manque",
+    "enlever",
+    "J'enlève",
     "bruyants",
     "bruit",
     "bagages",
@@ -306,7 +362,10 @@
     "fr-w-foret",
     "fr-w-endroit",
     "fr-w-chemin",
-    "fr-w-route"
+    "fr-w-route",
+    "fr-w-nord",
+    "fr-w-est",
+    "fr-w-ouest"
    ],
    "drill": true,
    "sentences": [
@@ -319,7 +378,7 @@
      "tr": "Hacemos una caminata por el bosque."
     },
     {
-     "text": "C'est un [endroit] très beau.",
+     "text": "C'est un très bel [endroit].",
      "tr": "Es un sitio muy bonito."
     },
     {
@@ -329,6 +388,30 @@
     {
      "text": "La [route] est fermée en hiver.",
      "tr": "La carretera está cerrada en invierno."
+    },
+    {
+     "text": "Lille est dans le [nord] de la France.",
+     "tr": "Lille queda en el norte de Francia."
+    },
+    {
+     "text": "Dans le [nord], il fait souvent froid.",
+     "tr": "En el norte suele hacer frío."
+    },
+    {
+     "text": "Strasbourg est dans [l'est].",
+     "tr": "Estrasburgo queda en el este."
+    },
+    {
+     "text": "Nous allons vers [l'est].",
+     "tr": "Vamos hacia el este."
+    },
+    {
+     "text": "Nantes est dans [l'ouest] de la France.",
+     "tr": "Nantes queda en el oeste de Francia."
+    },
+    {
+     "text": "La plage est à [l'ouest] de la ville.",
+     "tr": "La playa queda al oeste de la ciudad."
     },
     {
      "text": "C'est un [endroit] très calme.",
@@ -343,8 +426,8 @@
      "tr": "Viven cerca de un bosque."
     },
     {
-     "text": "C'est un [endroit] très calme.",
-     "tr": "Es un lugar muy tranquilo."
+     "text": "Je cherche un [endroit] calme pour vivre.",
+     "tr": "Busco un lugar tranquilo para vivir."
     }
    ],
    "choices": [
@@ -366,6 +449,8 @@
     "savon",
     "réparer",
     "manque",
+    "enlever",
+    "J'enlève",
     "bruyants",
     "bruit",
     "bagages",
@@ -382,6 +467,9 @@
     "endroit",
     "chemin",
     "route",
+    "nord",
+    "l'est",
+    "l'ouest",
     "vivent"
    ]
   },
@@ -394,7 +482,14 @@
    "vocab": [
     "fr-w-permis-de-conduire",
     "fr-w-essence",
-    "fr-w-tomber-en-panne"
+    "fr-w-tomber-en-panne",
+    "fr-w-autoroute",
+    "fr-w-station-service",
+    "fr-w-faire-le-plein",
+    "fr-w-ceinture",
+    "fr-w-vitesse",
+    "fr-w-coffre",
+    "fr-w-ralentir"
    ],
    "drill": true,
    "sentences": [
@@ -409,6 +504,62 @@
     {
      "text": "La voiture est [tombée] [en] [panne] sur la route.",
      "tr": "El carro se varó en la carretera."
+    },
+    {
+     "text": "Nous prenons [l'autoroute] pour aller à Lyon.",
+     "tr": "Cogemos la autopista para ir a Lyon."
+    },
+    {
+     "text": "Il y a trop de voitures sur [l'autoroute].",
+     "tr": "Hay demasiados carros en la autopista."
+    },
+    {
+     "text": "On achète de l'eau à la [station-service].",
+     "tr": "Compramos agua en la bomba de gasolina."
+    },
+    {
+     "text": "La [station-service] est fermée la nuit.",
+     "tr": "La estación de servicio está cerrada por la noche."
+    },
+    {
+     "text": "Il faut [faire] [le] [plein] avant de partir.",
+     "tr": "Hay que tanquear antes de salir."
+    },
+    {
+     "text": "Je vais [faire] [le] [plein] à la station-service.",
+     "tr": "Voy a tanquear en la estación de servicio."
+    },
+    {
+     "text": "Mets ta [ceinture] !",
+     "tr": "¡Ponte el cinturón!"
+    },
+    {
+     "text": "N'oublie pas ta [ceinture] en voiture.",
+     "tr": "No olvides el cinturón en el carro."
+    },
+    {
+     "text": "Quelle est la [vitesse] sur l'autoroute ?",
+     "tr": "¿Cuál es la velocidad en la autopista?"
+    },
+    {
+     "text": "À cette [vitesse], on arrive à midi.",
+     "tr": "A esta velocidad llegamos al mediodía."
+    },
+    {
+     "text": "Les valises sont dans le [coffre].",
+     "tr": "Las maletas están en el baúl."
+    },
+    {
+     "text": "Ferme le [coffre], s'il te plaît.",
+     "tr": "Cierra el baúl, por favor."
+    },
+    {
+     "text": "[Ralentis], il y a du monde !",
+     "tr": "¡Baja la velocidad, hay mucha gente!"
+    },
+    {
+     "text": "La voiture [ralentit] au feu.",
+     "tr": "El carro baja la velocidad en el semáforo."
     }
    ],
    "choices": [
@@ -430,6 +581,8 @@
     "savon",
     "réparer",
     "manque",
+    "enlever",
+    "J'enlève",
     "bruyants",
     "bruit",
     "bagages",
@@ -446,13 +599,26 @@
     "endroit",
     "chemin",
     "route",
+    "nord",
+    "l'est",
+    "l'ouest",
     "vivent",
     "permis",
     "conduire",
     "d'essence",
     "tombée",
     "en",
-    "panne"
+    "panne",
+    "l'autoroute",
+    "station-service",
+    "faire",
+    "le",
+    "plein",
+    "ceinture",
+    "vitesse",
+    "coffre",
+    "Ralentis",
+    "ralentit"
    ]
   },
   {
@@ -514,7 +680,7 @@
       },
       {
        "s": "F",
-       "text": "Je suis désolée. Je vous les donne maintenant."
+       "text": "Je suis désolée. Je vous donne des serviettes tout de suite."
       }
      ],
      "question": "Qu'est-ce qui manque dans la chambre ?",
@@ -605,8 +771,8 @@
     {
      "type": "reading",
      "title": "Un week-end difficile",
-     "text": "Marie et Paul passent le week-end dans une petite auberge, près d'un lac. La vue est très belle, mais la chambre est bruyante et il n'y a pas de savon. Ils le demandent à l'accueil. Le samedi, ils veulent découvrir un vieux château dans la forêt. Sur la route, leur voiture tombe en panne : il n'y a plus d'essence ! Ils laissent la voiture et ils continuent à pied. C'est long, mais ils gardent un bon souvenir de cette journée.",
-     "tr": "Marie y Paul pasan el fin de semana en un pequeño hostal, cerca de un lago. La vista es muy bonita, pero la habitación es ruidosa y no hay jabón. Lo piden en la recepción. El sábado quieren conocer un castillo antiguo en el bosque. En la carretera el carro se les vara: ¡ya no hay gasolina! Dejan el carro y siguen a pie. Es largo, pero guardan un buen recuerdo de ese día.",
+     "text": "Marie et Paul passent le week-end dans une petite auberge, près d'un lac. La vue est très belle, mais la chambre est bruyante et il n'y a pas de savon. Ils demandent du savon à l'accueil. Samedi, ils veulent découvrir un vieux château dans la forêt. Sur la route, leur voiture tombe en panne : il n'y a plus d'essence ! Ils laissent la voiture et ils continuent à pied. C'est long, mais ils gardent un bon souvenir de cette journée.",
+     "tr": "Marie y Paul pasan el fin de semana en un pequeño hostal, cerca de un lago. La vista es muy bonita, pero la habitación es ruidosa y no hay jabón. Piden jabón en la recepción. El sábado quieren conocer un castillo antiguo en el bosque. En la carretera el carro se les vara: ¡ya no hay gasolina! Dejan el carro y siguen a pie. Es largo, pero guardan un buen recuerdo de ese día.",
      "question": "Où est l'auberge ?",
      "options": [
       "près d'un lac",
@@ -622,8 +788,8 @@
     {
      "type": "reading",
      "title": "Un week-end difficile",
-     "text": "Marie et Paul passent le week-end dans une petite auberge, près d'un lac. La vue est très belle, mais la chambre est bruyante et il n'y a pas de savon. Ils le demandent à l'accueil. Le samedi, ils veulent découvrir un vieux château dans la forêt. Sur la route, leur voiture tombe en panne : il n'y a plus d'essence ! Ils laissent la voiture et ils continuent à pied. C'est long, mais ils gardent un bon souvenir de cette journée.",
-     "tr": "Marie y Paul pasan el fin de semana en un pequeño hostal, cerca de un lago. La vista es muy bonita, pero la habitación es ruidosa y no hay jabón. Lo piden en la recepción. El sábado quieren conocer un castillo antiguo en el bosque. En la carretera el carro se les vara: ¡ya no hay gasolina! Dejan el carro y siguen a pie. Es largo, pero guardan un buen recuerdo de ese día.",
+     "text": "Marie et Paul passent le week-end dans une petite auberge, près d'un lac. La vue est très belle, mais la chambre est bruyante et il n'y a pas de savon. Ils demandent du savon à l'accueil. Samedi, ils veulent découvrir un vieux château dans la forêt. Sur la route, leur voiture tombe en panne : il n'y a plus d'essence ! Ils laissent la voiture et ils continuent à pied. C'est long, mais ils gardent un bon souvenir de cette journée.",
+     "tr": "Marie y Paul pasan el fin de semana en un pequeño hostal, cerca de un lago. La vista es muy bonita, pero la habitación es ruidosa y no hay jabón. Piden jabón en la recepción. El sábado quieren conocer un castillo antiguo en el bosque. En la carretera el carro se les vara: ¡ya no hay gasolina! Dejan el carro y siguen a pie. Es largo, pero guardan un buen recuerdo de ese día.",
      "question": "Qu'est-ce qui manque dans la chambre ?",
      "options": [
       "le savon",
@@ -639,8 +805,8 @@
     {
      "type": "reading",
      "title": "Un week-end difficile",
-     "text": "Marie et Paul passent le week-end dans une petite auberge, près d'un lac. La vue est très belle, mais la chambre est bruyante et il n'y a pas de savon. Ils le demandent à l'accueil. Le samedi, ils veulent découvrir un vieux château dans la forêt. Sur la route, leur voiture tombe en panne : il n'y a plus d'essence ! Ils laissent la voiture et ils continuent à pied. C'est long, mais ils gardent un bon souvenir de cette journée.",
-     "tr": "Marie y Paul pasan el fin de semana en un pequeño hostal, cerca de un lago. La vista es muy bonita, pero la habitación es ruidosa y no hay jabón. Lo piden en la recepción. El sábado quieren conocer un castillo antiguo en el bosque. En la carretera el carro se les vara: ¡ya no hay gasolina! Dejan el carro y siguen a pie. Es largo, pero guardan un buen recuerdo de ese día.",
+     "text": "Marie et Paul passent le week-end dans une petite auberge, près d'un lac. La vue est très belle, mais la chambre est bruyante et il n'y a pas de savon. Ils demandent du savon à l'accueil. Samedi, ils veulent découvrir un vieux château dans la forêt. Sur la route, leur voiture tombe en panne : il n'y a plus d'essence ! Ils laissent la voiture et ils continuent à pied. C'est long, mais ils gardent un bon souvenir de cette journée.",
+     "tr": "Marie y Paul pasan el fin de semana en un pequeño hostal, cerca de un lago. La vista es muy bonita, pero la habitación es ruidosa y no hay jabón. Piden jabón en la recepción. El sábado quieren conocer un castillo antiguo en el bosque. En la carretera el carro se les vara: ¡ya no hay gasolina! Dejan el carro y siguen a pie. Es largo, pero guardan un buen recuerdo de ese día.",
      "question": "Pourquoi la voiture tombe en panne ?",
      "options": [
       "il n'y a plus d'essence",

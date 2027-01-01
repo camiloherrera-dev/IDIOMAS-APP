@@ -2,19 +2,19 @@
 title: Países y ciudades
 summary: à Paris, en France, au Canada: la preposición cambia
 level: A1
-order: 112
+order: 113
 ---
 
 ## Ciudades: à
 *J'habite **à** Bogota. Je suis **à** Paris.*
 
 ## Países: depende del género
-- Femeninos (casi todos los que terminan en *-e*): **en** → *en France, en Colombie, en Espagne*
+- Femeninos (casi todos los que terminan en *-e*) y masculinos que empiezan por vocal: **en** → *en France, en Colombie, en Espagne, en Équateur* (ojo: *le Mexique* es masculino)
 - Masculinos: **au** → *au Canada, au Mexique*
 - Plural: **aux** → *aux États-Unis*
 
 ## Venir de
-*Je viens **de** Colombie. Il vient **du** Mexique.* (de + le = **du**)
+*Je viens **de** Colombie, **d'**Espagne. Il vient **du** Mexique, **des** États-Unis.* (de + le = **du**; de + les = **des**)
 
 ## Nacionalidades
 El adjetivo cambia en femenino: *colombien → colombienne, français → française, mexicain → mexicaine*. Van en minúscula.

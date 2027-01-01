@@ -65,8 +65,8 @@
      "tr": "Voy a la universidad en metro."
     },
     {
-     "text": "Quelle est ta [matière] préférée ?",
-     "tr": "¿Cuál es tu materia favorita?"
+     "text": "Quelle [matière] tu étudies à la fac ?",
+     "tr": "¿Qué materia estudias en la universidad?"
     },
     {
      "text": "J'ai une [bourse] pour étudier en France.",
@@ -89,15 +89,20 @@
     "bourse",
     "m'inscrire",
     "Cher",
-    "honte",
-    "colère",
-    "fâchée",
-    "surpris",
-    "incroyable",
-    "Heureusement",
-    "Malheureusement",
-    "vraiment",
-    "l'air"
+    "car",
+    "Lorsque",
+    "lorsque",
+    "Puisque",
+    "puisque",
+    "Selon",
+    "Parmi",
+    "parmi",
+    "Malgré",
+    "Quelqu'un",
+    "quelqu'un",
+    "Chacun",
+    "aucun",
+    "aucune"
    ]
   },
   {
@@ -505,7 +510,7 @@
     },
     {
      "text": "Tu pourras [sans] [doute] travailler ici.",
-     "tr": "Seguramente podrás trabajar aquí."
+     "tr": "Probablemente podrás trabajar aquí."
     },
     {
      "text": "Je t'appellerai [dès] [que] j'arriverai.",
@@ -677,11 +682,11 @@
        "text": "J'irai à la fac. Si j'ai une bourse, je partirai en France."
       }
      ],
-     "question": "Quand est-ce que la femme partira en France ?",
+     "question": "Qu'est-ce que la femme fera si elle a une bourse ?",
      "options": [
-      "si elle a une bourse",
-      "après le mariage",
-      "cet après-midi"
+      "Elle partira en France.",
+      "Elle ira à la fac à Lyon.",
+      "Elle cherchera un travail."
      ],
      "answer": 0,
      "tr": "Planes de estudio."
@@ -761,8 +766,8 @@
     {
      "type": "reading",
      "title": "Les projets de Karim",
-     "text": "L'année prochaine, Karim finira ses études d'ingénieur. Son rêve est de travailler au Canada. D'abord, il améliorera son anglais et son français. Ensuite, il cherchera un travail à Montréal. S'il économise assez d'argent, il partira en août. Sa sœur viendra peut-être le voir à Noël. Karim sait que l'hiver sera très froid, alors il emportera un grand manteau. Il est prêt et il a beaucoup d'espoir.",
-     "tr": "El año que viene Karim terminará sus estudios de ingeniería. Su sueño es trabajar en Canadá. Primero mejorará su inglés y su francés. Luego buscará un empleo en Montreal. Si ahorra suficiente plata, se irá en agosto. Tal vez su hermana irá a verlo en Navidad. Karim sabe que el invierno será muy frío, así que llevará un abrigo grande. Está listo y tiene muchas esperanzas.",
+     "text": "L'année prochaine, Karim finira ses études d'ingénieur. Son rêve est de travailler au Canada. D'abord, il améliorera son anglais et son français. Ensuite, il cherchera un travail à Montréal. S'il économise assez d'argent, il partira en août. Sa sœur viendra peut-être le voir à Noël. Karim sait que l'hiver sera très froid, alors il emportera un grand manteau. Il est prêt et il a beaucoup d'espoir. Ses parents sont très fiers de lui.",
+     "tr": "El año que viene Karim terminará sus estudios de ingeniería. Su sueño es trabajar en Canadá. Primero mejorará su inglés y su francés. Luego buscará un empleo en Montreal. Si ahorra suficiente plata, se irá en agosto. Tal vez su hermana irá a verlo en Navidad. Karim sabe que el invierno será muy frío, así que llevará un abrigo grande. Está listo y tiene muchas esperanzas. Sus papás están muy orgullosos de él.",
      "question": "Où est-ce que Karim veut travailler ?",
      "options": [
       "au Canada",
@@ -778,8 +783,8 @@
     {
      "type": "reading",
      "title": "Les projets de Karim",
-     "text": "L'année prochaine, Karim finira ses études d'ingénieur. Son rêve est de travailler au Canada. D'abord, il améliorera son anglais et son français. Ensuite, il cherchera un travail à Montréal. S'il économise assez d'argent, il partira en août. Sa sœur viendra peut-être le voir à Noël. Karim sait que l'hiver sera très froid, alors il emportera un grand manteau. Il est prêt et il a beaucoup d'espoir.",
-     "tr": "El año que viene Karim terminará sus estudios de ingeniería. Su sueño es trabajar en Canadá. Primero mejorará su inglés y su francés. Luego buscará un empleo en Montreal. Si ahorra suficiente plata, se irá en agosto. Tal vez su hermana irá a verlo en Navidad. Karim sabe que el invierno será muy frío, así que llevará un abrigo grande. Está listo y tiene muchas esperanzas.",
+     "text": "L'année prochaine, Karim finira ses études d'ingénieur. Son rêve est de travailler au Canada. D'abord, il améliorera son anglais et son français. Ensuite, il cherchera un travail à Montréal. S'il économise assez d'argent, il partira en août. Sa sœur viendra peut-être le voir à Noël. Karim sait que l'hiver sera très froid, alors il emportera un grand manteau. Il est prêt et il a beaucoup d'espoir. Ses parents sont très fiers de lui.",
+     "tr": "El año que viene Karim terminará sus estudios de ingeniería. Su sueño es trabajar en Canadá. Primero mejorará su inglés y su francés. Luego buscará un empleo en Montreal. Si ahorra suficiente plata, se irá en agosto. Tal vez su hermana irá a verlo en Navidad. Karim sabe que el invierno será muy frío, así que llevará un abrigo grande. Está listo y tiene muchas esperanzas. Sus papás están muy orgullosos de él.",
      "question": "Quand est-ce qu'il partira ?",
      "options": [
       "en août, s'il a assez d'argent",
@@ -795,8 +800,8 @@
     {
      "type": "reading",
      "title": "Les projets de Karim",
-     "text": "L'année prochaine, Karim finira ses études d'ingénieur. Son rêve est de travailler au Canada. D'abord, il améliorera son anglais et son français. Ensuite, il cherchera un travail à Montréal. S'il économise assez d'argent, il partira en août. Sa sœur viendra peut-être le voir à Noël. Karim sait que l'hiver sera très froid, alors il emportera un grand manteau. Il est prêt et il a beaucoup d'espoir.",
-     "tr": "El año que viene Karim terminará sus estudios de ingeniería. Su sueño es trabajar en Canadá. Primero mejorará su inglés y su francés. Luego buscará un empleo en Montreal. Si ahorra suficiente plata, se irá en agosto. Tal vez su hermana irá a verlo en Navidad. Karim sabe que el invierno será muy frío, así que llevará un abrigo grande. Está listo y tiene muchas esperanzas.",
+     "text": "L'année prochaine, Karim finira ses études d'ingénieur. Son rêve est de travailler au Canada. D'abord, il améliorera son anglais et son français. Ensuite, il cherchera un travail à Montréal. S'il économise assez d'argent, il partira en août. Sa sœur viendra peut-être le voir à Noël. Karim sait que l'hiver sera très froid, alors il emportera un grand manteau. Il est prêt et il a beaucoup d'espoir. Ses parents sont très fiers de lui.",
+     "tr": "El año que viene Karim terminará sus estudios de ingeniería. Su sueño es trabajar en Canadá. Primero mejorará su inglés y su francés. Luego buscará un empleo en Montreal. Si ahorra suficiente plata, se irá en agosto. Tal vez su hermana irá a verlo en Navidad. Karim sabe que el invierno será muy frío, así que llevará un abrigo grande. Está listo y tiene muchas esperanzas. Sus papás están muy orgullosos de él.",
      "question": "Qu'est-ce qu'il emportera ?",
      "options": [
       "un grand manteau",

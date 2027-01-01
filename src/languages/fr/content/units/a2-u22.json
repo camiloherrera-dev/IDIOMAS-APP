@@ -35,7 +35,7 @@
     },
     {
      "text": "Le [dossier] est sur mon bureau.",
-     "tr": "La carpeta está en mi escritorio."
+     "tr": "El expediente está en mi escritorio."
     },
     {
      "text": "[L'imprimante] du bureau ne marche pas.",
@@ -43,7 +43,7 @@
     },
     {
      "text": "Tu peux [imprimer] ce dossier ?",
-     "tr": "¿Puedes imprimir esta carpeta?"
+     "tr": "¿Puedes imprimir este expediente?"
     }
    ],
    "choices": [
@@ -58,7 +58,9 @@
     "prêter",
     "guérir",
     "Attention",
-    "interdit"
+    "interdit",
+    "danger",
+    "visage"
    ]
   },
   {
@@ -74,7 +76,9 @@
     "fr-w-conge",
     "fr-w-teletravail",
     "fr-w-a-temps-partiel",
-    "fr-w-formation"
+    "fr-w-formation",
+    "fr-w-depuis",
+    "fr-w-pendant"
    ],
    "drill": true,
    "sentences": [
@@ -92,7 +96,7 @@
     },
     {
      "text": "Le vendredi, je suis en [télétravail].",
-     "tr": "Los viernes trabajo en casa."
+     "tr": "Los viernes hago teletrabajo."
     },
     {
      "text": "Ma sœur travaille [à] [temps] [partiel].",
@@ -101,6 +105,22 @@
     {
      "text": "Cette [formation] dure un mois.",
      "tr": "Esta capacitación dura un mes."
+    },
+    {
+     "text": "Je travaille ici [depuis] mars.",
+     "tr": "Trabajo aquí desde marzo."
+    },
+    {
+     "text": "[Depuis] un mois, je suis en télétravail.",
+     "tr": "Desde hace un mes estoy en teletrabajo."
+    },
+    {
+     "text": "Elle a travaillé là [pendant] deux ans.",
+     "tr": "Ella trabajó allí dos años."
+    },
+    {
+     "text": "Je ne téléphone pas [pendant] la réunion.",
+     "tr": "No llamo durante la reunión."
     }
    ],
    "choices": [
@@ -117,7 +137,10 @@
     "à",
     "temps",
     "partiel",
-    "formation"
+    "formation",
+    "depuis",
+    "Depuis",
+    "pendant"
    ]
   },
   {
@@ -143,7 +166,7 @@
     },
     {
      "text": "La femme [qui] signe le dossier est la cheffe.",
-     "tr": "La mujer que firma la carpeta es la jefa."
+     "tr": "La mujer que firma el expediente es la jefa."
     },
     {
      "text": "Le rapport [qu']il prépare est long.",
@@ -192,7 +215,7 @@
     },
     {
      "text": "Il faut [remplir] ce dossier.",
-     "tr": "Hay que llenar esta carpeta."
+     "tr": "Hay que diligenciar este expediente."
     },
     {
      "text": "Vous devez [signer] ici.",
@@ -238,6 +261,9 @@
     "temps",
     "partiel",
     "formation",
+    "depuis",
+    "Depuis",
+    "pendant",
     "rapport",
     "délai",
     "remplir",
@@ -302,7 +328,9 @@
     "fr-w-note",
     "fr-w-examen",
     "fr-w-diplome",
-    "fr-w-reviser"
+    "fr-w-reviser",
+    "fr-w-passer-un-examen",
+    "fr-w-se-tromper"
    ],
    "drill": true,
    "sentences": [
@@ -321,6 +349,22 @@
     {
      "text": "Je dois [réviser] ce soir.",
      "tr": "Tengo que repasar esta noche."
+    },
+    {
+     "text": "Je vais [passer] [un] [examen] lundi.",
+     "tr": "Voy a presentar un examen el lunes."
+    },
+    {
+     "text": "Demain, nous devons [passer] [un] [examen].",
+     "tr": "Mañana tenemos que presentar un examen."
+    },
+    {
+     "text": "Je me suis [trompé] à l'examen.",
+     "tr": "Me equivoqué en el examen."
+    },
+    {
+     "text": "Chacun peut se [tromper].",
+     "tr": "Cualquiera se puede equivocar."
     }
    ],
    "choices": [
@@ -338,6 +382,9 @@
     "temps",
     "partiel",
     "formation",
+    "depuis",
+    "Depuis",
+    "pendant",
     "rapport",
     "délai",
     "remplir",
@@ -349,7 +396,12 @@
     "note",
     "L'examen",
     "diplôme",
-    "réviser"
+    "réviser",
+    "passer",
+    "un",
+    "examen",
+    "trompé",
+    "tromper"
    ]
   },
   {
@@ -408,6 +460,9 @@
     "temps",
     "partiel",
     "formation",
+    "depuis",
+    "Depuis",
+    "pendant",
     "rapport",
     "délai",
     "remplir",
@@ -420,6 +475,11 @@
     "L'examen",
     "diplôme",
     "réviser",
+    "passer",
+    "un",
+    "examen",
+    "trompé",
+    "tromper",
     "l'informatique",
     "recherche",
     "élèves",

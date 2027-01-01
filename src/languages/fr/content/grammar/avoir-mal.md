@@ -2,7 +2,7 @@
 title: Avoir mal à
 summary: J'ai mal à la tête: decir qué duele
 level: A1
-order: 131
+order: 133
 ---
 
 ## Avoir mal à + parte del cuerpo

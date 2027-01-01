@@ -21,7 +21,10 @@ Para costumbres, reglas generales y características: *Ce vin se boit frais.*
 Con **être**, y concuerda con el sujeto: *Les billets **se sont vendus** vite.*
 
 ## Ojo
-No se usa con **par**. Si quiere decir quién lo hace, use la pasiva: *Il est vendu par la société.*
+No se usa con **par**. Si quieres decir quién lo hace, usa la pasiva: *Il est vendu par la société.*
+
+## Concordancia
+En el pasado, si el pronombre es el objeto directo, el participio concuerda: *elle s'est **levée***; si el objeto va después, no: *elle s'est **lavé** les mains*.
 
 ## Pronunciación
 Al hablar, *ça ne se fait pas* suele sonar «sa s' fé pa».

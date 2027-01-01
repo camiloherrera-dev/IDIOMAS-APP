@@ -18,7 +18,8 @@
     "fr-w-resoudre",
     "fr-w-brevet",
     "fr-w-recemment",
-    "fr-w-connaissances"
+    "fr-w-connaissances",
+    "fr-w-chimique"
    ],
    "drill": true,
    "sentences": [
@@ -49,6 +50,14 @@
     {
      "text": "Grâce aux [connaissances] que nous avons réunies en un siècle, on comprend mieux le cerveau.",
      "tr": "Gracias a los conocimientos acumulados durante un siglo, entendemos mejor el cerebro."
+    },
+    {
+     "text": "Ce produit [chimique] doit être testé avant d'être vendu.",
+     "tr": "Este producto químico se tiene que probar antes de venderse."
+    },
+    {
+     "text": "Les chercheurs font des essais avec des produits [chimiques].",
+     "tr": "Los investigadores hacen pruebas con productos químicos."
     }
    ],
    "choices": [
@@ -59,6 +68,8 @@
     "brevet",
     "récemment",
     "connaissances",
+    "chimique",
+    "chimiques",
     "tenir",
     "au",
     "courant",
@@ -177,8 +188,8 @@
      "tr": "Si los datos tienen un sesgo, la máquina lo repetirá sin darse cuenta."
     },
     {
-     "text": "La [puce] qui se trouve dans ton portable est plus rapide qu'un ancien ordinateur.",
-     "tr": "El chip que hay en tu celular es más rápido que un computador antiguo."
+     "text": "La [puce] qui se trouve dans ton portable est plus rapide qu'un vieil ordinateur.",
+     "tr": "El chip que hay en tu celular es más rápido que un computador viejo."
     },
     {
      "text": "Nous [traitons] les demandes dans l'ordre dans lequel nous les recevons.",
@@ -193,6 +204,8 @@
     "brevet",
     "récemment",
     "connaissances",
+    "chimique",
+    "chimiques",
     "numériques",
     "humain",
     "remplace",
@@ -256,7 +269,7 @@
     },
     {
      "text": "La mairie va [dévoiler] la sculpture samedi, en présence de la famille du sculpteur.",
-     "tr": "La alcaldía va a destapar la escultura el sábado, en presencia de la familia del escultor."
+     "tr": "La alcaldía va a develar la escultura el sábado, en presencia de la familia del escultor."
     }
    ],
    "choices": [
@@ -267,6 +280,8 @@
     "brevet",
     "récemment",
     "connaissances",
+    "chimique",
+    "chimiques",
     "numériques",
     "humain",
     "remplace",
@@ -301,7 +316,10 @@
     "fr-w-nuire",
     "fr-w-mefiance",
     "fr-w-garde-fou",
-    "fr-w-bouleverser"
+    "fr-w-bouleverser",
+    "fr-w-engendrer",
+    "fr-w-choquer",
+    "fr-w-encourager"
    ],
    "drill": true,
    "sentences": [
@@ -330,6 +348,30 @@
      "tr": "Internet revolucionó la manera en que nos informamos."
     },
     {
+     "text": "L'intelligence artificielle risque [d'engendrer] de nouvelles inégalités.",
+     "tr": "La inteligencia artificial puede generar nuevas desigualdades."
+    },
+    {
+     "text": "Ces dérives [engendrent] une grande méfiance chez les clients.",
+     "tr": "Estos abusos generan mucha desconfianza en los clientes."
+    },
+    {
+     "text": "Cette vidéo truquée a [choqué] beaucoup de gens.",
+     "tr": "Este video trucado escandalizó a mucha gente."
+    },
+    {
+     "text": "L'idée de surveiller les enfants à leur insu me [choque].",
+     "tr": "La idea de vigilar a los niños sin que se enteren me escandaliza."
+    },
+    {
+     "text": "L'État devrait [encourager] la recherche médicale.",
+     "tr": "El Estado debería fomentar la investigación médica."
+    },
+    {
+     "text": "Ses professeurs l'ont [encouragée] à continuer ses études.",
+     "tr": "Sus profesores la animaron a seguir estudiando."
+    },
+    {
      "text": "Au début, il sentait une certaine [méfiance] chez ses voisins.",
      "tr": "Al principio sentía cierta desconfianza en sus vecinos."
     }
@@ -342,137 +384,8 @@
     "brevet",
     "récemment",
     "connaissances",
-    "numériques",
-    "humain",
-    "remplace",
-    "traiter",
-    "milliers",
-    "capable",
-    "biais",
-    "puce",
-    "traitons",
-    "surveillance",
-    "surveiller",
-    "stocker",
-    "consentement",
-    "dévoiler",
-    "faux",
-    "faille",
-    "détiennent",
-    "à",
-    "l'insu",
-    "des",
-    "dérives",
-    "redoute",
-    "nuire",
-    "méfiance",
-    "garde-fous",
-    "bouleversé"
-   ]
-  },
-  {
-   "id": "fr-g-passif-pronominal",
-   "unit": "fr-b2-technologie",
-   "title": "La pasiva con se",
-   "level": "B2",
-   "kind": "grammar",
-   "intro": "passif-pronominal",
-   "skill": "passif-pronominal",
-   "sentences": [
-    {
-     "text": "Ce genre d'appareil [se] vend très bien depuis quelques années.",
-     "tr": "Este tipo de aparato se vende muy bien desde hace unos años."
-    },
-    {
-     "text": "Lire les messages des autres, ça ne [se] fait pas.",
-     "tr": "Leer los mensajes de los demás es algo que no se hace."
-    },
-    {
-     "text": "Ce problème ne [se] résout pas en une seule journée.",
-     "tr": "Este problema no se resuelve en un solo día."
-    },
-    {
-     "text": "Comment est-ce que ça [se] dit en français ?",
-     "tr": "¿Cómo se dice eso en francés?"
-    },
-    {
-     "text": "Les nouvelles technologies [se] sont répandues très vite.",
-     "tr": "Las nuevas tecnologías se difundieron muy rápido."
-    },
-    {
-     "text": "Cette langue [s'apprend] plus facilement quand on la parle tous les jours.",
-     "tr": "Este idioma se aprende más fácil cuando se habla todos los días."
-    },
-    {
-     "text": "Ce logiciel [s'installe] en quelques minutes.",
-     "tr": "Este programa se instala en unos minutos."
-    }
-   ],
-   "choices": [
-    "se",
-    "s'est",
-    "sont"
-   ]
-  },
-  {
-   "id": "fr-b2-technologie-l5",
-   "unit": "fr-b2-technologie",
-   "title": "Innovar",
-   "level": "B2",
-   "kind": "vocab",
-   "vocab": [
-    "fr-w-avancee",
-    "fr-w-percee",
-    "fr-w-concevoir",
-    "fr-w-essor",
-    "fr-w-prometteur",
-    "fr-w-se-repandre",
-    "fr-w-lancement",
-    "fr-w-veritable"
-   ],
-   "drill": true,
-   "sentences": [
-    {
-     "text": "Cette [avancée] permettra peut-être de soigner des problèmes de santé que l'on croyait impossibles à guérir.",
-     "tr": "Este avance quizá permita tratar problemas de salud que se creían imposibles de curar."
-    },
-    {
-     "text": "Les chercheurs parlent d'une [percée] majeure, même si le travail n'est pas terminé.",
-     "tr": "Los investigadores hablan de un gran hallazgo, aunque el trabajo no ha terminado."
-    },
-    {
-     "text": "Les ingénieurs ont [conçu] un appareil que même les enfants peuvent utiliser.",
-     "tr": "Los ingenieros diseñaron un aparato que incluso los niños pueden usar."
-    },
-    {
-     "text": "Avec [l'essor] du télétravail, beaucoup de métiers ont changé.",
-     "tr": "Con el auge del teletrabajo, muchos oficios cambiaron."
-    },
-    {
-     "text": "C'est une piste [prometteuse], mais il faudra encore la vérifier.",
-     "tr": "Es una pista prometedora, pero todavía habrá que verificarla."
-    },
-    {
-     "text": "Cette technologie s'est [répandue] bien plus vite que prévu.",
-     "tr": "Esta tecnología se difundió mucho más rápido de lo previsto."
-    },
-    {
-     "text": "Le [lancement] du nouveau logiciel a été repoussé à cause d'une faille.",
-     "tr": "El lanzamiento del nuevo programa se aplazó por una falla."
-    },
-    {
-     "text": "On assiste à une [véritable] révolution, dont personne ne connaît encore les conséquences.",
-     "tr": "Asistimos a una verdadera revolución, cuyas consecuencias nadie conoce todavía."
-    }
-   ],
-   "choices": [
-    "mène",
-    "d'essais",
-    "résultat",
-    "résoudre",
-    "brevet",
-    "récemment",
-    "connaissances",
+    "chimique",
+    "chimiques",
     "numériques",
     "humain",
     "remplace",
@@ -499,6 +412,164 @@
     "méfiance",
     "garde-fous",
     "bouleversé",
+    "d'engendrer",
+    "engendrent",
+    "choqué",
+    "choque",
+    "encourager",
+    "encouragée"
+   ]
+  },
+  {
+   "id": "fr-g-passif-pronominal",
+   "unit": "fr-b2-technologie",
+   "title": "La pasiva con se",
+   "level": "B2",
+   "kind": "grammar",
+   "intro": "passif-pronominal",
+   "skill": "passif-pronominal",
+   "sentences": [
+    {
+     "text": "Ce genre d'appareil [se vend] très bien depuis quelques années.",
+     "tr": "Este tipo de aparato se vende muy bien desde hace unos años."
+    },
+    {
+     "text": "Lire les messages des autres, ça ne [se fait] pas.",
+     "tr": "Leer los mensajes de los demás es algo que no se hace."
+    },
+    {
+     "text": "Ce problème ne [se résout] pas en une seule journée.",
+     "tr": "Este problema no se resuelve en un solo día."
+    },
+    {
+     "text": "Comment est-ce que ça [se dit] en français ?",
+     "tr": "¿Cómo se dice eso en francés?"
+    },
+    {
+     "text": "Les nouvelles technologies [se sont] répandues très vite.",
+     "tr": "Las nuevas tecnologías se difundieron muy rápido."
+    },
+    {
+     "text": "Cette langue [s'apprend] plus facilement quand on la parle tous les jours.",
+     "tr": "Este idioma se aprende más fácil cuando se habla todos los días."
+    },
+    {
+     "text": "Ce logiciel [s'installe] en quelques minutes.",
+     "tr": "Este programa se instala en unos minutos."
+    }
+   ],
+   "choices": [
+    "se vend",
+    "se fait",
+    "se résout",
+    "se dit",
+    "se sont",
+    "s'apprend",
+    "s'installe"
+   ]
+  },
+  {
+   "id": "fr-b2-technologie-l5",
+   "unit": "fr-b2-technologie",
+   "title": "Innovar",
+   "level": "B2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-avancee",
+    "fr-w-percee",
+    "fr-w-concevoir",
+    "fr-w-essor",
+    "fr-w-prometteur",
+    "fr-w-se-repandre",
+    "fr-w-lancement",
+    "fr-w-veritable",
+    "fr-w-accroitre"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Cette [avancée] permettra peut-être de soigner des problèmes de santé que l'on croyait impossibles à guérir.",
+     "tr": "Este avance quizá permita tratar problemas de salud que se creían imposibles de curar."
+    },
+    {
+     "text": "Les chercheurs parlent d'une [percée] très importante, même si le travail n'est pas terminé.",
+     "tr": "Los investigadores hablan de un hallazgo muy importante, aunque el trabajo no ha terminado."
+    },
+    {
+     "text": "Les ingénieurs ont [conçu] un appareil que même les enfants peuvent utiliser.",
+     "tr": "Los ingenieros diseñaron un aparato que incluso los niños pueden usar."
+    },
+    {
+     "text": "Avec [l'essor] du télétravail, beaucoup de métiers ont changé.",
+     "tr": "Con el auge del teletrabajo, muchos oficios cambiaron."
+    },
+    {
+     "text": "C'est une piste [prometteuse], mais il faudra encore la vérifier.",
+     "tr": "Es una pista prometedora, pero todavía habrá que verificarla."
+    },
+    {
+     "text": "Cette technologie s'est [répandue] bien plus vite que prévu.",
+     "tr": "Esta tecnología se difundió mucho más rápido de lo previsto."
+    },
+    {
+     "text": "Le [lancement] du nouveau logiciel a été repoussé à cause d'une faille.",
+     "tr": "El lanzamiento del nuevo programa se aplazó por una falla."
+    },
+    {
+     "text": "On assiste à une [véritable] révolution, dont personne ne connaît encore les conséquences.",
+     "tr": "Asistimos a una verdadera revolución, cuyas consecuencias nadie conoce todavía."
+    },
+    {
+     "text": "Les robots permettent [d'accroître] le rendement de l'usine.",
+     "tr": "Los robots permiten aumentar el rendimiento de la fábrica."
+    },
+    {
+     "text": "Cette percée va [accroître] l'essor du numérique.",
+     "tr": "Este hallazgo va a incrementar el auge de lo digital."
+    }
+   ],
+   "choices": [
+    "mène",
+    "d'essais",
+    "résultat",
+    "résoudre",
+    "brevet",
+    "récemment",
+    "connaissances",
+    "chimique",
+    "chimiques",
+    "numériques",
+    "humain",
+    "remplace",
+    "traiter",
+    "milliers",
+    "capable",
+    "biais",
+    "puce",
+    "traitons",
+    "surveillance",
+    "surveiller",
+    "stocker",
+    "consentement",
+    "dévoiler",
+    "faux",
+    "faille",
+    "détiennent",
+    "à",
+    "l'insu",
+    "des",
+    "dérives",
+    "redoute",
+    "nuire",
+    "méfiance",
+    "garde-fous",
+    "bouleversé",
+    "d'engendrer",
+    "engendrent",
+    "choqué",
+    "choque",
+    "encourager",
+    "encouragée",
     "avancée",
     "percée",
     "conçu",
@@ -506,7 +577,9 @@
     "prometteuse",
     "répandue",
     "lancement",
-    "véritable"
+    "véritable",
+    "d'accroître",
+    "accroître"
    ]
   },
   {
@@ -546,8 +619,8 @@
      "tr": "No se debe buscar ganar plata en detrimento de la vida privada."
     },
     {
-     "text": "Une découverte faite cette année vient [remettre] [en] [cause] ce que nous pensions savoir.",
-     "tr": "Un descubrimiento hecho este año pone en duda lo que creíamos saber."
+     "text": "Les résultats de cette année viennent [remettre] [en] [cause] une théorie que tout le monde acceptait.",
+     "tr": "Los resultados de este año ponen en duda una teoría que todo el mundo aceptaba."
     },
     {
      "text": "Cette décision a été [remise] [en] [cause] par plusieurs associations.",
@@ -570,6 +643,8 @@
     "brevet",
     "récemment",
     "connaissances",
+    "chimique",
+    "chimiques",
     "numériques",
     "humain",
     "remplace",
@@ -596,6 +671,12 @@
     "méfiance",
     "garde-fous",
     "bouleversé",
+    "d'engendrer",
+    "engendrent",
+    "choqué",
+    "choque",
+    "encourager",
+    "encouragée",
     "avancée",
     "percée",
     "conçu",
@@ -604,6 +685,8 @@
     "répandue",
     "lancement",
     "véritable",
+    "d'accroître",
+    "accroître",
     "est",
     "la",
     "pointe",
@@ -766,8 +849,8 @@
     {
      "type": "reading",
      "title": "Faut-il tout confier aux machines ?",
-     "text": "Depuis quelque temps, les programmes dits intelligents se sont installés dans notre quotidien. Ils corrigent nos textos, nous proposent des films et aident même certains médecins à lire des images. Ces outils sont rapides et ne sont jamais fatigués, mais faut-il pour autant leur laisser le dernier mot ? Je ne le crois pas.\nUne machine apprend à partir de données que des humains ont choisies. Si ces données contiennent des erreurs ou des préjugés, elle les répétera avec une grande assurance. Imaginons une entreprise qui utiliserait un algorithme pour recruter : après avoir observé les anciennes embauches, il pourrait refuser les femmes sans que personne s'en aperçoive.\nIl ne s'agit pas de refuser le progrès, qui peut sauver des vies. En revanche, toute décision importante devrait pouvoir être expliquée et contestée. C'est pourquoi je demande des règles claires : les gens ont le droit de savoir quand une machine prend une décision sur eux, et de demander qu'un être humain examine leur cas.",
-     "tr": "Desde hace un tiempo, los llamados programas inteligentes se instalaron en nuestra vida diaria. Corrigen nuestros mensajes, nos proponen películas e incluso ayudan a algunos médicos a leer imágenes. Estas herramientas son rápidas y nunca se cansan, pero ¿por eso hay que dejarles la última palabra? Yo no lo creo. Una máquina aprende a partir de datos que escogieron seres humanos. Si esos datos tienen errores o prejuicios, los repetirá con mucha seguridad. Imaginemos una empresa que usara un algoritmo para contratar: después de observar las contrataciones anteriores, podría rechazar a las mujeres sin que nadie se diera cuenta. No se trata de rechazar el progreso, que puede salvar vidas. En cambio, toda decisión importante debería poder explicarse y discutirse. Por eso pido reglas claras: la gente tiene derecho a saber cuándo una máquina toma una decisión sobre ella y a pedir que un ser humano examine su caso.",
+     "text": "Depuis quelque temps, les programmes dits intelligents se sont installés dans notre quotidien. Ils corrigent nos textos, nous proposent des films et aident même certains médecins à lire des images. Ces outils sont rapides et ne sont jamais fatigués, mais faut-il pour autant leur laisser le dernier mot ? Je ne le crois pas.\nUne machine apprend à partir de données que des humains ont choisies. Si ces données contiennent des erreurs ou des préjugés, elle les répétera avec une grande assurance. Imaginons une entreprise qui utiliserait un algorithme pour recruter : après avoir observé les anciennes embauches, il pourrait refuser les femmes sans que personne s'en aperçoive.\nIl ne s'agit pas de refuser le progrès, qui peut sauver des vies. En revanche, toute décision importante devrait pouvoir être expliquée et contestée. C'est pourquoi je demande des règles claires : les gens devraient avoir le droit de savoir quand une machine prend une décision qui les concerne, et de demander qu'un être humain examine leur cas.",
+     "tr": "Desde hace un tiempo, los llamados programas inteligentes se instalaron en nuestra vida diaria. Corrigen nuestros mensajes, nos proponen películas e incluso ayudan a algunos médicos a leer imágenes. Estas herramientas son rápidas y nunca se cansan, pero ¿por eso hay que dejarles la última palabra? Yo no lo creo. Una máquina aprende a partir de datos que escogieron seres humanos. Si esos datos tienen errores o prejuicios, los repetirá con mucha seguridad. Imaginemos una empresa que usara un algoritmo para contratar: después de observar las contrataciones anteriores, podría rechazar a las mujeres sin que nadie se diera cuenta. No se trata de rechazar el progreso, que puede salvar vidas. En cambio, toda decisión importante debería poder explicarse y discutirse. Por eso pido reglas claras: la gente debería tener derecho a saber cuándo una máquina toma una decisión que la afecta y a pedir que un ser humano examine su caso.",
      "question": "Quelle est l'opinion de l'auteur sur les machines intelligentes ?",
      "options": [
       "Elles sont utiles, mais elles ne doivent pas avoir le dernier mot.",
@@ -784,8 +867,8 @@
     {
      "type": "reading",
      "title": "Faut-il tout confier aux machines ?",
-     "text": "Depuis quelque temps, les programmes dits intelligents se sont installés dans notre quotidien. Ils corrigent nos textos, nous proposent des films et aident même certains médecins à lire des images. Ces outils sont rapides et ne sont jamais fatigués, mais faut-il pour autant leur laisser le dernier mot ? Je ne le crois pas.\nUne machine apprend à partir de données que des humains ont choisies. Si ces données contiennent des erreurs ou des préjugés, elle les répétera avec une grande assurance. Imaginons une entreprise qui utiliserait un algorithme pour recruter : après avoir observé les anciennes embauches, il pourrait refuser les femmes sans que personne s'en aperçoive.\nIl ne s'agit pas de refuser le progrès, qui peut sauver des vies. En revanche, toute décision importante devrait pouvoir être expliquée et contestée. C'est pourquoi je demande des règles claires : les gens ont le droit de savoir quand une machine prend une décision sur eux, et de demander qu'un être humain examine leur cas.",
-     "tr": "Desde hace un tiempo, los llamados programas inteligentes se instalaron en nuestra vida diaria. Corrigen nuestros mensajes, nos proponen películas e incluso ayudan a algunos médicos a leer imágenes. Estas herramientas son rápidas y nunca se cansan, pero ¿por eso hay que dejarles la última palabra? Yo no lo creo. Una máquina aprende a partir de datos que escogieron seres humanos. Si esos datos tienen errores o prejuicios, los repetirá con mucha seguridad. Imaginemos una empresa que usara un algoritmo para contratar: después de observar las contrataciones anteriores, podría rechazar a las mujeres sin que nadie se diera cuenta. No se trata de rechazar el progreso, que puede salvar vidas. En cambio, toda decisión importante debería poder explicarse y discutirse. Por eso pido reglas claras: la gente tiene derecho a saber cuándo una máquina toma una decisión sobre ella y a pedir que un ser humano examine su caso.",
+     "text": "Depuis quelque temps, les programmes dits intelligents se sont installés dans notre quotidien. Ils corrigent nos textos, nous proposent des films et aident même certains médecins à lire des images. Ces outils sont rapides et ne sont jamais fatigués, mais faut-il pour autant leur laisser le dernier mot ? Je ne le crois pas.\nUne machine apprend à partir de données que des humains ont choisies. Si ces données contiennent des erreurs ou des préjugés, elle les répétera avec une grande assurance. Imaginons une entreprise qui utiliserait un algorithme pour recruter : après avoir observé les anciennes embauches, il pourrait refuser les femmes sans que personne s'en aperçoive.\nIl ne s'agit pas de refuser le progrès, qui peut sauver des vies. En revanche, toute décision importante devrait pouvoir être expliquée et contestée. C'est pourquoi je demande des règles claires : les gens devraient avoir le droit de savoir quand une machine prend une décision qui les concerne, et de demander qu'un être humain examine leur cas.",
+     "tr": "Desde hace un tiempo, los llamados programas inteligentes se instalaron en nuestra vida diaria. Corrigen nuestros mensajes, nos proponen películas e incluso ayudan a algunos médicos a leer imágenes. Estas herramientas son rápidas y nunca se cansan, pero ¿por eso hay que dejarles la última palabra? Yo no lo creo. Una máquina aprende a partir de datos que escogieron seres humanos. Si esos datos tienen errores o prejuicios, los repetirá con mucha seguridad. Imaginemos una empresa que usara un algoritmo para contratar: después de observar las contrataciones anteriores, podría rechazar a las mujeres sin que nadie se diera cuenta. No se trata de rechazar el progreso, que puede salvar vidas. En cambio, toda decisión importante debería poder explicarse y discutirse. Por eso pido reglas claras: la gente debería tener derecho a saber cuándo una máquina toma una decisión que la afecta y a pedir que un ser humano examine su caso.",
      "question": "Pourquoi l'auteur parle-t-il d'une entreprise qui recrute ?",
      "options": [
       "pour montrer qu'un programme peut reproduire une injustice",
@@ -802,8 +885,8 @@
     {
      "type": "reading",
      "title": "Faut-il tout confier aux machines ?",
-     "text": "Depuis quelque temps, les programmes dits intelligents se sont installés dans notre quotidien. Ils corrigent nos textos, nous proposent des films et aident même certains médecins à lire des images. Ces outils sont rapides et ne sont jamais fatigués, mais faut-il pour autant leur laisser le dernier mot ? Je ne le crois pas.\nUne machine apprend à partir de données que des humains ont choisies. Si ces données contiennent des erreurs ou des préjugés, elle les répétera avec une grande assurance. Imaginons une entreprise qui utiliserait un algorithme pour recruter : après avoir observé les anciennes embauches, il pourrait refuser les femmes sans que personne s'en aperçoive.\nIl ne s'agit pas de refuser le progrès, qui peut sauver des vies. En revanche, toute décision importante devrait pouvoir être expliquée et contestée. C'est pourquoi je demande des règles claires : les gens ont le droit de savoir quand une machine prend une décision sur eux, et de demander qu'un être humain examine leur cas.",
-     "tr": "Desde hace un tiempo, los llamados programas inteligentes se instalaron en nuestra vida diaria. Corrigen nuestros mensajes, nos proponen películas e incluso ayudan a algunos médicos a leer imágenes. Estas herramientas son rápidas y nunca se cansan, pero ¿por eso hay que dejarles la última palabra? Yo no lo creo. Una máquina aprende a partir de datos que escogieron seres humanos. Si esos datos tienen errores o prejuicios, los repetirá con mucha seguridad. Imaginemos una empresa que usara un algoritmo para contratar: después de observar las contrataciones anteriores, podría rechazar a las mujeres sin que nadie se diera cuenta. No se trata de rechazar el progreso, que puede salvar vidas. En cambio, toda decisión importante debería poder explicarse y discutirse. Por eso pido reglas claras: la gente tiene derecho a saber cuándo una máquina toma una decisión sobre ella y a pedir que un ser humano examine su caso.",
+     "text": "Depuis quelque temps, les programmes dits intelligents se sont installés dans notre quotidien. Ils corrigent nos textos, nous proposent des films et aident même certains médecins à lire des images. Ces outils sont rapides et ne sont jamais fatigués, mais faut-il pour autant leur laisser le dernier mot ? Je ne le crois pas.\nUne machine apprend à partir de données que des humains ont choisies. Si ces données contiennent des erreurs ou des préjugés, elle les répétera avec une grande assurance. Imaginons une entreprise qui utiliserait un algorithme pour recruter : après avoir observé les anciennes embauches, il pourrait refuser les femmes sans que personne s'en aperçoive.\nIl ne s'agit pas de refuser le progrès, qui peut sauver des vies. En revanche, toute décision importante devrait pouvoir être expliquée et contestée. C'est pourquoi je demande des règles claires : les gens devraient avoir le droit de savoir quand une machine prend une décision qui les concerne, et de demander qu'un être humain examine leur cas.",
+     "tr": "Desde hace un tiempo, los llamados programas inteligentes se instalaron en nuestra vida diaria. Corrigen nuestros mensajes, nos proponen películas e incluso ayudan a algunos médicos a leer imágenes. Estas herramientas son rápidas y nunca se cansan, pero ¿por eso hay que dejarles la última palabra? Yo no lo creo. Una máquina aprende a partir de datos que escogieron seres humanos. Si esos datos tienen errores o prejuicios, los repetirá con mucha seguridad. Imaginemos una empresa que usara un algoritmo para contratar: después de observar las contrataciones anteriores, podría rechazar a las mujeres sin que nadie se diera cuenta. No se trata de rechazar el progreso, que puede salvar vidas. En cambio, toda decisión importante debería poder explicarse y discutirse. Por eso pido reglas claras: la gente debería tener derecho a saber cuándo una máquina toma una decisión que la afecta y a pedir que un ser humano examine su caso.",
      "question": "Qu'est-ce que l'auteur demande à la fin ?",
      "options": [
       "des règles qui permettent de contester une décision",

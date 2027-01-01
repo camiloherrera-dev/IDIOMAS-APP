@@ -118,6 +118,66 @@
      "hint": "être"
     },
     {
+     "text": "Je vais bien, et [toi] ?",
+     "tr": "Estoy bien, ¿y tú?",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "tu",
+      "te",
+      "ta"
+     ]
+    },
+    {
+     "text": "[Moi], je suis colombien.",
+     "tr": "Yo soy colombiano.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "Je",
+      "Me",
+      "Mon"
+     ]
+    },
+    {
+     "text": "C'est pour [lui].",
+     "tr": "Es para él.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "il",
+      "le",
+      "son"
+     ]
+    },
+    {
+     "text": "Tu viens avec [moi] ?",
+     "tr": "¿Vienes conmigo?",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "je",
+      "me",
+      "mon"
+     ]
+    },
+    {
+     "text": "[Lui], il est médecin.",
+     "tr": "Él es médico.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "Il",
+      "Le",
+      "Son"
+     ]
+    },
+    {
+     "text": "Ana et Paul ? Je vais chez [eux].",
+     "tr": "¿Ana y Paul? Voy donde ellos.",
+     "skill": "pronoms-moi-toi",
+     "wrong": [
+      "ils",
+      "les",
+      "leur"
+     ]
+    },
+    {
      "text": "Ma sœur habite [au] Mexique.",
      "tr": "Mi hermana vive en México.",
      "skill": "pays-prepositions",
@@ -144,7 +204,7 @@
      "wrong": [
       "en",
       "au",
-      "dans"
+      "à la"
      ]
     },
     {
@@ -468,7 +528,7 @@
     },
     {
      "text": "Il est trois heures [moins le quart].",
-     "tr": "Son las tres menos cuarto.",
+     "tr": "Es un cuarto para las tres.",
      "skill": "heure",
      "wrong": [
       "moins quart",
@@ -582,6 +642,74 @@
       "lui aime"
      ],
      "hint": "aimer"
+    },
+    {
+     "text": "Nous [finissons] à six heures.",
+     "tr": "Terminamos a las seis.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "finons",
+      "finissez",
+      "finit"
+     ],
+     "hint": "finir"
+    },
+    {
+     "text": "Je [pars] demain.",
+     "tr": "Me voy mañana.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "part",
+      "parts",
+      "partis"
+     ],
+     "hint": "partir",
+     "freeOrder": true
+    },
+    {
+     "text": "Ils [dorment] beaucoup.",
+     "tr": "Ellos duermen mucho.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "dormissent",
+      "dort",
+      "dormons"
+     ],
+     "hint": "dormir"
+    },
+    {
+     "text": "Vous [prenez] le métro ?",
+     "tr": "¿Usted toma el metro?",
+     "skill": "present-ir-re",
+     "wrong": [
+      "prendez",
+      "prennez",
+      "prenons"
+     ],
+     "hint": "prendre"
+    },
+    {
+     "text": "Elle [finit] tard.",
+     "tr": "Ella termina tarde.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "finis",
+      "fine",
+      "finissent"
+     ],
+     "hint": "finir",
+     "freeOrder": true
+    },
+    {
+     "text": "Ils [prennent] un café.",
+     "tr": "Ellos se toman un café.",
+     "skill": "present-ir-re",
+     "wrong": [
+      "prendent",
+      "prenent",
+      "prenons"
+     ],
+     "hint": "prendre"
     },
     {
      "text": "[Il y a] trois chambres.",
@@ -958,8 +1086,8 @@
      "freeOrder": true
     },
     {
-     "text": "[Il y a] du vent.",
-     "tr": "Hace viento.",
+     "text": "[Il y a] des nuages.",
+     "tr": "Hay nubes.",
      "skill": "il-fait",
      "wrong": [
       "Il fait",
@@ -983,7 +1111,7 @@
      "skill": "il-fait",
      "wrong": [
       "Il est",
-      "Il y a",
+      "Il a",
       "Ils font"
      ]
     },
@@ -1100,6 +1228,16 @@
      ]
     },
     {
+     "text": "[Qui] est là ?",
+     "tr": "¿Quién está ahí?",
+     "skill": "questions",
+     "wrong": [
+      "Que",
+      "Quel",
+      "Quoi"
+     ]
+    },
+    {
      "text": "Elle a mal [aux] dents.",
      "tr": "A ella le duelen los dientes.",
      "skill": "avoir-mal",
@@ -1136,7 +1274,7 @@
      "wrong": [
       "au",
       "à la",
-      "l'"
+      "à les"
      ]
     },
     {
@@ -1259,7 +1397,7 @@
    ],
    "sampleBySkill": true,
    "optional": true,
-   "questions": 24
+   "questions": 26
   }
  ],
  "description": "Una pregunta por cada punto de gramática de los niveles anteriores, distinta en cada intento. No cuenta para subir de nivel: sirve para ver qué está firme y qué conviene reforzar."

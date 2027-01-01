@@ -40,7 +40,7 @@
     },
     {
      "text": "On nous [vante] les qualités de cette crème comme si elle faisait des miracles.",
-     "tr": "Nos ponderan las cualidades de este crema como si hiciera milagros."
+     "tr": "Nos ponderan las cualidades de esta crema como si hiciera milagros."
     },
     {
      "text": "La publicité était [mensongère], si bien que l'entreprise a dû la supprimer.",
@@ -64,26 +64,64 @@
     "mensongère",
     "échantillon",
     "suscité",
-    "avoir",
-    "leur",
-    "mot",
-    "à",
-    "dire",
-    "prendre",
-    "la",
-    "parole",
-    "faire",
-    "entendre",
-    "voix",
-    "met",
-    "main",
-    "pâte",
-    "valoir",
-    "vos",
-    "droits",
-    "levée",
-    "d'intérêt",
-    "général"
+    "procès",
+    "juge",
+    "délit",
+    "coupable",
+    "condamnation",
+    "harcèlement",
+    "parité",
+    "milite",
+    "militer",
+    "L'interdiction",
+    "l'interdiction"
+   ]
+  },
+  {
+   "id": "fr-g-faire-causatif",
+   "unit": "fr-b2-consommation",
+   "title": "Faire + infinitivo",
+   "level": "B2",
+   "kind": "grammar",
+   "intro": "faire-causatif",
+   "skill": "faire-causatif",
+   "sentences": [
+    {
+     "text": "Nous [faisons] réparer le toit par une petite entreprise.",
+     "tr": "Mandamos arreglar el techo con una empresa pequeña."
+    },
+    {
+     "text": "La publicité nous [fait] acheter des choses inutiles.",
+     "tr": "La publicidad nos hace comprar cosas inútiles."
+    },
+    {
+     "text": "Les prix trop élevés [font] fuir les clients.",
+     "tr": "Los precios demasiado altos hacen que los clientes huyan."
+    },
+    {
+     "text": "Je me [fais] livrer les courses chaque samedi.",
+     "tr": "Me hago llevar el mercado todos los sábados."
+    },
+    {
+     "text": "Vous [faites] travailler vos employés le dimanche ?",
+     "tr": "¿Ustedes ponen a trabajar a sus empleados los domingos?"
+    },
+    {
+     "text": "Il veut [faire] construire une maison à la campagne.",
+     "tr": "Quiere mandar construir una casa en el campo."
+    },
+    {
+     "text": "Ce film m'a [fait] pleurer.",
+     "tr": "Esta película me hizo llorar."
+    }
+   ],
+   "choices": [
+    "fais",
+    "fait",
+    "faisons",
+    "faites",
+    "font",
+    "faire"
    ]
   },
   {
@@ -210,8 +248,8 @@
      "tr": "Gracias al número de seguimiento, sé que mi paquete está varado en Lyon desde el lunes."
     },
     {
-     "text": "Ils ont continué à [prélever] l'abonnement sur mon compte après que je l'avais annulé.",
-     "tr": "Siguieron debitando la suscripción de mi cuenta después de que la había cancelado."
+     "text": "Ils ont continué à [prélever] l'abonnement sur mon compte alors que je l'avais annulé.",
+     "tr": "Siguieron debitando la suscripción de mi cuenta aunque yo ya la había cancelado."
     }
    ],
    "choices": [
@@ -262,7 +300,10 @@
     "fr-w-creancier",
     "fr-w-joindre-les-deux-bouts",
     "fr-w-etant-donne-que",
-    "fr-w-vu-que"
+    "fr-w-vu-que",
+    "fr-w-faillite",
+    "fr-w-decouvert",
+    "fr-w-echeance"
    ],
    "drill": true,
    "sentences": [
@@ -279,12 +320,20 @@
      "tr": "Ya no se atreve a contestar el teléfono porque un acreedor lo llama todos los días."
     },
     {
-     "text": "[Étant] [donné] [que] mes revenus sont irréguliers, la banque refuse de m'accorder un prêt.",
-     "tr": "Dado que mis ingresos son irregulares, el banco se niega a darme un préstamo."
+     "text": "[Étant] [donné] [que] mes revenus sont irréguliers, aucun propriétaire ne veut me louer un appartement.",
+     "tr": "Dado que mis ingresos son irregulares, ningún propietario quiere arrendarme un apartamento."
     },
     {
      "text": "[Vu] [que] nous payons déjà une [mensualité], il vaudrait mieux ne pas emprunter encore.",
      "tr": "En vista de que ya pagamos una cuota, sería mejor no pedir otro préstamo."
+    },
+    {
+     "text": "La [faillite] du magasin a laissé dix personnes sans emploi.",
+     "tr": "La quiebra del almacén dejó a diez personas sin empleo."
+    },
+    {
+     "text": "Avec le surendettement, certains commerçants finissent par faire [faillite].",
+     "tr": "Con el sobreendeudamiento, algunos comerciantes terminan quebrando."
     }
    ],
    "choices": [
@@ -327,7 +376,8 @@
     "donné",
     "que",
     "Vu",
-    "mensualité"
+    "mensualité",
+    "faillite"
    ]
   },
   {
@@ -418,6 +468,7 @@
     "que",
     "Vu",
     "mensualité",
+    "faillite",
     "rétractation",
     "vice",
     "caché",
@@ -519,6 +570,7 @@
     "que",
     "Vu",
     "mensualité",
+    "faillite",
     "rétractation",
     "vice",
     "caché",
@@ -573,8 +625,8 @@
      "tr": "Esta oferta es tan tentadora que todo el mundo la aprovecha."
     },
     {
-     "text": "Il a [tant] de dettes qu'il ne dort plus.",
-     "tr": "Tiene tantas deudas que ya no duerme."
+     "text": "Il a beaucoup de dettes, si [bien] qu'il ne dort plus.",
+     "tr": "Tiene muchas deudas, de modo que ya no duerme."
     },
     {
      "text": "Le site était en panne, de [sorte] que je n'ai rien pu commander.",
@@ -594,7 +646,7 @@
     "Vu",
     "Faute",
     "tellement",
-    "tant",
+    "bien",
     "sorte",
     "entraîne",
     "provoqué"

@@ -32,7 +32,7 @@ Appelez-le avant qu'il ne parte. | Llámelo antes de que se vaya.
 Nous viendrons, à moins qu'il ne pleuve. | Vendremos, a menos que llueva.
 J'ai peur qu'il ne soit trop tard. | Me temo que sea demasiado tarde.
 Le débat a été plus calme qu'on ne le pensait. | El debate fue más tranquilo de lo que se pensaba.
-Intervenez avant que le temps ne soit fini. | Intervenga antes de que se acabe el tiempo.
-Il gagnera, à moins que vous n'ayez un meilleur argument. | Él ganará, a menos que usted tenga un mejor argumento.
+Intervenez avant que le débat ne soit terminé. | Intervenga antes de que se termine el debate.
+J'ai peur qu'il ne vienne pas. | Temo que no venga.
 C'est plus compliqué qu'on ne le croit. | Es más complicado de lo que se cree.
 ```

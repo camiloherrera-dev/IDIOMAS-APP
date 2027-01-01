@@ -5,6 +5,8 @@ level: B1
 order: 335
 ---
 
+En B1 basta con **reconocerlo** al leer y al escuchar; producirlo se practica a fondo más adelante.
+
 ## Cómo se forma
 **avoir** o **être** en futuro + participio.
 

@@ -25,7 +25,7 @@ El adjetivo concuerda con el primer elemento: *Ma valise est plus lourde que ton
 Nunca «plus bon» ni «plus bien».
 
 ## Pronunciación
-En *plus lourd*, la s de *plus* no suena («plü»). Delante de vocal se une con z: *plus ancien* («plüzansián»).
+En *plus lourd*, la s de *plus* no suena («plü»). Delante de vocal se une con z: *plus ancien* («plüz-ãsiẽ»).
 
 ## Ejemplos
 

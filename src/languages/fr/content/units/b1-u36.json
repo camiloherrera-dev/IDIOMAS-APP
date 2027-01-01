@@ -56,8 +56,8 @@
      "tr": "El comedor ya no usa platos desechables."
     },
     {
-     "text": "Avec les restes de légumes, mon voisin fait du [compost].",
-     "tr": "Con las sobras de verduras mi vecino hace abono."
+     "text": "Avec les déchets de légumes, mon voisin fait du [compost].",
+     "tr": "Con los residuos de verduras mi vecino hace abono."
     }
    ],
    "choices": [
@@ -75,6 +75,7 @@
     "casque",
     "à",
     "distance",
+    "télétravail",
     "trajet",
     "me",
     "déplacer",
@@ -212,7 +213,7 @@
     },
     {
      "text": "Un [incendie] a commencé près du marché cette nuit.",
-     "tr": "Esta noche se inició un incendio cerca del mercado."
+     "tr": "Anoche empezó un incendio cerca del mercado."
     },
     {
      "text": "La glace [fond] vite quand il fait chaud.",
@@ -301,16 +302,16 @@
      "tr": "Hay un punto de carga para carros eléctricos en el parqueadero."
     },
     {
-     "text": "Il est presque impossible de se [garer] au centre-ville.",
-     "tr": "Es casi imposible parquear en el centro."
+     "text": "Dans cette rue, on ne peut pas se [garer] le jour du marché.",
+     "tr": "En esta calle no se puede parquear el día de mercado."
     },
     {
      "text": "Depuis qu'il y a une [piste] [cyclable], je prends mon vélo.",
      "tr": "Desde que hay ciclorruta, uso la bicicleta."
     },
     {
-     "text": "Il est presque impossible de se [garer] au centre-ville.",
-     "tr": "Es casi imposible parquear en el centro."
+     "text": "Le samedi, je ne trouve jamais de place pour me [garer].",
+     "tr": "Los sábados nunca encuentro dónde parquear."
     }
    ],
    "choices": [
@@ -370,7 +371,8 @@
     "fr-w-gaspillage",
     "fr-w-fabriquer",
     "fr-w-durable",
-    "fr-w-sac-en-tissu"
+    "fr-w-sac-en-tissu",
+    "fr-w-tissu"
    ],
    "drill": true,
    "sentences": [
@@ -387,8 +389,8 @@
      "tr": "La fruta de temporada es mejor y más barata."
     },
     {
-     "text": "Dans ce magasin, on peut acheter le riz [en] [vrac].",
-     "tr": "En esta tienda se puede comprar el arroz a granel."
+     "text": "Dans ce magasin, on peut acheter du riz [en] [vrac].",
+     "tr": "En esta tienda se puede comprar arroz a granel."
     },
     {
      "text": "Pour éviter le [gaspillage], je prépare une liste.",
@@ -405,6 +407,14 @@
     {
      "text": "J'ai toujours un [sac] [en] [tissu] dans mon sac à dos.",
      "tr": "Siempre llevo una bolsa de tela en el morral."
+    },
+    {
+     "text": "Ce sac est fait avec un [tissu] recyclé.",
+     "tr": "Este bolso está hecho con una tela reciclada."
+    },
+    {
+     "text": "Je préfère les [tissus] naturels au plastique.",
+     "tr": "Prefiero las telas naturales al plástico."
     },
     {
      "text": "Dans cette entreprise, ils [fabriquent] des batteries.",
@@ -462,6 +472,7 @@
     "durables",
     "sac",
     "tissu",
+    "tissus",
     "fabriquent"
    ]
   },
@@ -497,8 +508,8 @@
      "tr": "No llovió, por eso el agua está cara."
     },
     {
-     "text": "Il y a beaucoup de voitures, [si] [bien] [que] l'air est très sale.",
-     "tr": "Hay muchos carros, así que el aire está muy sucio."
+     "text": "Il y a beaucoup de voitures, [si] [bien] [que] l'air est très pollué.",
+     "tr": "Hay muchos carros, tanto que el aire está muy contaminado."
     },
     {
      "text": "On connaît bien la [cause] de cette pollution.",
@@ -531,6 +542,10 @@
     {
      "text": "Je ne veux pas [m'engager] sans réfléchir.",
      "tr": "No quiero comprometerme sin pensarlo."
+    },
+    {
+     "text": "Je veux [m'engager] pour deux ans.",
+     "tr": "Quiero comprometerme por dos años."
     }
    ],
    "choices": [
@@ -584,6 +599,7 @@
     "durables",
     "sac",
     "tissu",
+    "tissus",
     "fabriquent",
     "Grâce",
     "à",
@@ -717,7 +733,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "Quelle canicule ! La rivière est presque vide."
+       "text": "Quelle canicule ! Il n'y a presque plus d'eau dans la rivière."
       },
       {
        "s": "M",
@@ -778,9 +794,9 @@
     {
      "type": "reading",
      "title": "Un quartier qui change",
-     "text": "Il y a cinq ans, notre quartier avait beaucoup de problèmes. Il y avait trop de voitures, si bien que l'air était sale, et les poubelles étaient toujours pleines. Puisque personne ne faisait rien, quelques voisins se sont engagés. D'abord, ils ont expliqué aux familles comment trier les déchets. Ensuite, la ville a construit une piste cyclable et une borne pour les voitures électriques. Aujourd'hui, grâce à ces changements, les enfants vont à l'école à vélo et un producteur de la région vend des légumes bio chaque samedi. Tout n'est pas parfait : à cause de la sécheresse, les arbres ont soif en été. C'est pourquoi les voisins veulent maintenant économiser l'eau.",
-     "tr": "Hace cinco años nuestro barrio tenía muchos problemas. Había demasiados carros, así que el aire estaba sucio, y las canecas siempre estaban llenas. Como nadie hacía nada, algunos vecinos se comprometieron. Primero les explicaron a las familias cómo separar las basuras. Luego la ciudad construyó una ciclorruta y un punto de carga para carros eléctricos. Hoy, gracias a esos cambios, los niños van al colegio en bicicleta y un productor de la región vende verduras orgánicas cada sábado. No todo es perfecto: por la sequía, los árboles pasan sed en verano. Por eso los vecinos ahora quieren ahorrar agua.",
-     "question": "Pourquoi est-ce que l'air était sale ?",
+     "text": "Il y a cinq ans, notre quartier avait beaucoup de problèmes. Il y avait trop de voitures, si bien que l'air était pollué, et les poubelles étaient toujours pleines. Comme personne ne faisait rien, quelques voisins se sont engagés. D'abord, ils ont expliqué aux familles comment trier les déchets. Ensuite, la ville a construit une piste cyclable et une borne pour les voitures électriques. Aujourd'hui, grâce à ces changements, les enfants vont à l'école à vélo et un producteur de la région vend des légumes bio chaque samedi. Tout n'est pas parfait : à cause de la sécheresse, les arbres ont soif en été. C'est pourquoi les voisins veulent maintenant économiser l'eau.",
+     "tr": "Hace cinco años nuestro barrio tenía muchos problemas. Había demasiados carros, así que el aire estaba contaminado, y las canecas siempre estaban llenas. Como nadie hacía nada, algunos vecinos se comprometieron. Primero les explicaron a las familias cómo separar las basuras. Luego la ciudad construyó una ciclorruta y un punto de carga para carros eléctricos. Hoy, gracias a esos cambios, los niños van al colegio en bicicleta y un productor de la región vende verduras orgánicas cada sábado. No todo es perfecto: por la sequía, los árboles pasan sed en verano. Por eso los vecinos ahora quieren ahorrar agua.",
+     "question": "Pourquoi est-ce que l'air était pollué ?",
      "options": [
       "parce qu'il y avait trop de voitures",
       "à cause des incendies",
@@ -796,8 +812,8 @@
     {
      "type": "reading",
      "title": "Un quartier qui change",
-     "text": "Il y a cinq ans, notre quartier avait beaucoup de problèmes. Il y avait trop de voitures, si bien que l'air était sale, et les poubelles étaient toujours pleines. Puisque personne ne faisait rien, quelques voisins se sont engagés. D'abord, ils ont expliqué aux familles comment trier les déchets. Ensuite, la ville a construit une piste cyclable et une borne pour les voitures électriques. Aujourd'hui, grâce à ces changements, les enfants vont à l'école à vélo et un producteur de la région vend des légumes bio chaque samedi. Tout n'est pas parfait : à cause de la sécheresse, les arbres ont soif en été. C'est pourquoi les voisins veulent maintenant économiser l'eau.",
-     "tr": "Hace cinco años nuestro barrio tenía muchos problemas. Había demasiados carros, así que el aire estaba sucio, y las canecas siempre estaban llenas. Como nadie hacía nada, algunos vecinos se comprometieron. Primero les explicaron a las familias cómo separar las basuras. Luego la ciudad construyó una ciclorruta y un punto de carga para carros eléctricos. Hoy, gracias a esos cambios, los niños van al colegio en bicicleta y un productor de la región vende verduras orgánicas cada sábado. No todo es perfecto: por la sequía, los árboles pasan sed en verano. Por eso los vecinos ahora quieren ahorrar agua.",
+     "text": "Il y a cinq ans, notre quartier avait beaucoup de problèmes. Il y avait trop de voitures, si bien que l'air était pollué, et les poubelles étaient toujours pleines. Comme personne ne faisait rien, quelques voisins se sont engagés. D'abord, ils ont expliqué aux familles comment trier les déchets. Ensuite, la ville a construit une piste cyclable et une borne pour les voitures électriques. Aujourd'hui, grâce à ces changements, les enfants vont à l'école à vélo et un producteur de la région vend des légumes bio chaque samedi. Tout n'est pas parfait : à cause de la sécheresse, les arbres ont soif en été. C'est pourquoi les voisins veulent maintenant économiser l'eau.",
+     "tr": "Hace cinco años nuestro barrio tenía muchos problemas. Había demasiados carros, así que el aire estaba contaminado, y las canecas siempre estaban llenas. Como nadie hacía nada, algunos vecinos se comprometieron. Primero les explicaron a las familias cómo separar las basuras. Luego la ciudad construyó una ciclorruta y un punto de carga para carros eléctricos. Hoy, gracias a esos cambios, los niños van al colegio en bicicleta y un productor de la región vende verduras orgánicas cada sábado. No todo es perfecto: por la sequía, los árboles pasan sed en verano. Por eso los vecinos ahora quieren ahorrar agua.",
      "question": "Qu'est-ce que les voisins ont fait d'abord ?",
      "options": [
       "Ils ont expliqué comment trier les déchets.",
@@ -814,8 +830,8 @@
     {
      "type": "reading",
      "title": "Un quartier qui change",
-     "text": "Il y a cinq ans, notre quartier avait beaucoup de problèmes. Il y avait trop de voitures, si bien que l'air était sale, et les poubelles étaient toujours pleines. Puisque personne ne faisait rien, quelques voisins se sont engagés. D'abord, ils ont expliqué aux familles comment trier les déchets. Ensuite, la ville a construit une piste cyclable et une borne pour les voitures électriques. Aujourd'hui, grâce à ces changements, les enfants vont à l'école à vélo et un producteur de la région vend des légumes bio chaque samedi. Tout n'est pas parfait : à cause de la sécheresse, les arbres ont soif en été. C'est pourquoi les voisins veulent maintenant économiser l'eau.",
-     "tr": "Hace cinco años nuestro barrio tenía muchos problemas. Había demasiados carros, así que el aire estaba sucio, y las canecas siempre estaban llenas. Como nadie hacía nada, algunos vecinos se comprometieron. Primero les explicaron a las familias cómo separar las basuras. Luego la ciudad construyó una ciclorruta y un punto de carga para carros eléctricos. Hoy, gracias a esos cambios, los niños van al colegio en bicicleta y un productor de la región vende verduras orgánicas cada sábado. No todo es perfecto: por la sequía, los árboles pasan sed en verano. Por eso los vecinos ahora quieren ahorrar agua.",
+     "text": "Il y a cinq ans, notre quartier avait beaucoup de problèmes. Il y avait trop de voitures, si bien que l'air était pollué, et les poubelles étaient toujours pleines. Comme personne ne faisait rien, quelques voisins se sont engagés. D'abord, ils ont expliqué aux familles comment trier les déchets. Ensuite, la ville a construit une piste cyclable et une borne pour les voitures électriques. Aujourd'hui, grâce à ces changements, les enfants vont à l'école à vélo et un producteur de la région vend des légumes bio chaque samedi. Tout n'est pas parfait : à cause de la sécheresse, les arbres ont soif en été. C'est pourquoi les voisins veulent maintenant économiser l'eau.",
+     "tr": "Hace cinco años nuestro barrio tenía muchos problemas. Había demasiados carros, así que el aire estaba contaminado, y las canecas siempre estaban llenas. Como nadie hacía nada, algunos vecinos se comprometieron. Primero les explicaron a las familias cómo separar las basuras. Luego la ciudad construyó una ciclorruta y un punto de carga para carros eléctricos. Hoy, gracias a esos cambios, los niños van al colegio en bicicleta y un productor de la región vende verduras orgánicas cada sábado. No todo es perfecto: por la sequía, los árboles pasan sed en verano. Por eso los vecinos ahora quieren ahorrar agua.",
      "question": "Quel problème reste en été ?",
      "options": [
       "Les arbres ont soif à cause de la sécheresse.",
@@ -883,7 +899,7 @@
       ]
      ],
      "minWords": 60,
-     "model": "Bonjour et bienvenue dans l'immeuble ! Je vous explique comment marche le tri ici. Le verre va dans la poubelle verte. Le carton, le papier et l'emballage en plastique vont dans la jaune. Les meubles, il faut les porter à la déchetterie. C'est important de recycler, car cela protège l'environnement et réduit les déchets. Si vous avez une question, je suis au deuxième étage. Bienvenue encore !",
+     "model": "Bonjour et bienvenue dans l'immeuble ! Je vous explique comment marche le tri ici. Le verre va dans la poubelle verte. Le carton, le papier et les emballages en plastique vont dans la jaune. Les meubles, il faut les porter à la déchetterie. C'est important de recycler, car cela protège l'environnement et réduit les déchets. Si vous avez une question, je suis au deuxième étage. Bienvenue encore !",
      "modelTr": "¡Hola y bienvenido al edificio! Le explico cómo funciona la separación de basuras aquí. El vidrio va en la caneca verde. El cartón, el papel y los empaques de plástico van en la amarilla. Los muebles hay que llevarlos al punto limpio. Es importante reciclar, pues eso protege el medio ambiente y reduce las basuras. Si tiene alguna pregunta, estoy en el segundo piso. ¡Bienvenido otra vez!"
     }
    ]

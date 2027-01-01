@@ -42,8 +42,8 @@
      "tr": "Apenas haya sacado el bachillerato, se irá a estudiar a Lyon."
     },
     {
-     "text": "Il doit choisir entre deux [filières], mais il aime les maths et les langues.",
-     "tr": "Tiene que escoger entre dos modalidades, pero le gustan las matemáticas y los idiomas."
+     "text": "Il doit choisir entre deux [filières], car il aime les maths et aussi les langues.",
+     "tr": "Tiene que escoger entre dos modalidades, porque le gustan las matemáticas y también los idiomas."
     },
     {
      "text": "Chaque année, beaucoup de [bacheliers] cherchent une place à l'université.",
@@ -172,8 +172,8 @@
      "tr": "La desigualdad suele empezar incluso antes de que los niños sepan leer."
     },
     {
-     "text": "Les élèves venant d'un [milieu] modeste ont moins accès aux livres.",
-     "tr": "Los alumnos que vienen de un medio modesto tienen menos acceso a los libros."
+     "text": "Les élèves venant d'un [milieu] modeste ont moins de livres à la maison.",
+     "tr": "Los alumnos que vienen de un medio modesto tienen menos libros en la casa."
     },
     {
      "text": "L'association aide les enfants des quartiers [défavorisés] à faire leurs devoirs.",
@@ -265,8 +265,8 @@
      "tr": "Los papás desean que sus hijos tengan un buen nivel."
     },
     {
-     "text": "C'est dommage qu'on ne [fasse] rien contre le décrochage.",
-     "tr": "Es una lástima que no se haga nada contra la deserción."
+     "text": "C'est dommage qu'on ne [fasse] pas plus d'efforts contre le décrochage.",
+     "tr": "Es una lástima que no se hagan más esfuerzos contra la deserción."
     },
     {
      "text": "Elle propose que chacun [apprenne] une deuxième langue.",
@@ -277,8 +277,8 @@
      "tr": "Espero que vengas a la reunión de padres."
     },
     {
-     "text": "On aide les élèves pour qu'ils [réussissent] leurs examens.",
-     "tr": "Se ayuda a los alumnos para que pasen sus exámenes."
+     "text": "On aide les élèves pour qu'ils [réussissent] à l'école.",
+     "tr": "Se ayuda a los alumnos para que les vaya bien en el colegio."
     }
    ],
    "choices": [
@@ -343,16 +343,16 @@
      "tr": "La alcaldía ofrece un taller gratuito para aprender a escribir una buena hoja de vida."
     },
     {
-     "text": "[L'apprentissage] d'une machine demande une énorme quantité de données.",
-     "tr": "El aprendizaje de una máquina exige una enorme cantidad de datos."
+     "text": "Pour les machines, [l'apprentissage] demande une énorme quantité de données.",
+     "tr": "Para las máquinas, el aprendizaje exige una enorme cantidad de datos."
     },
     {
      "text": "Dans son [atelier], on trouve des couleurs partout, y compris par terre.",
      "tr": "En su taller hay colores por todas partes, incluso en el piso."
     },
     {
-     "text": "[L'apprentissage] d'une langue demande de la patience, quel que soit l'âge.",
-     "tr": "El aprendizaje de un idioma exige paciencia, a cualquier edad."
+     "text": "[L'apprentissage] du français m'a ouvert des portes que je n'imaginais pas.",
+     "tr": "El aprendizaje del francés me abrió puertas que yo no imaginaba."
     }
    ],
    "choices": [
@@ -387,7 +387,8 @@
     "reconversion",
     "perfectionner",
     "s'initier",
-    "atelier"
+    "atelier",
+    "l'apprentissage"
    ]
   },
   {
@@ -483,7 +484,7 @@
      "tr": "La escasez de docentes obliga a algunos planteles a suprimir clases."
     },
     {
-     "text": "Un professeur [bienveillant] peut rendre la confiance à un élève qui échoue.",
+     "text": "Un professeur [bienveillant] peut rendre confiance à un élève qui échoue.",
      "tr": "Un profesor comprensivo puede devolverle la confianza a un alumno que fracasa."
     },
     {
@@ -491,8 +492,8 @@
      "tr": "Se puede tener un alto nivel de exigencia sin humillar a nadie."
     },
     {
-     "text": "[L'épanouissement] des enfants est aussi important que leurs résultats.",
-     "tr": "El desarrollo pleno de los niños es tan importante como sus resultados."
+     "text": "[L'épanouissement] des enfants est aussi important que leurs notes.",
+     "tr": "El desarrollo pleno de los niños es tan importante como sus notas."
     },
     {
      "text": "Le gouvernement prépare une loi pour [encadrer] l'usage de l'intelligence artificielle.",
@@ -536,6 +537,7 @@
     "perfectionner",
     "s'initier",
     "atelier",
+    "l'apprentissage",
     "l'institutrice",
     "effectifs",
     "surchargées",
@@ -599,8 +601,8 @@
      "tr": "Si te atrasas desde septiembre, después va a ser difícil."
     },
     {
-     "text": "Cette méthode a [fait] [ses] [preuves] dans plusieurs pays, c'est pourquoi on l'adopte ici.",
-     "tr": "Este método demostró su eficacia en varios países, por eso lo adoptan aquí."
+     "text": "Ce logiciel a [fait] [ses] [preuves] dans plusieurs hôpitaux, c'est pourquoi on l'adopte ici.",
+     "tr": "Este programa demostró su eficacia en varios hospitales, por eso lo adoptan aquí."
     }
    ],
    "choices": [
@@ -636,6 +638,7 @@
     "perfectionner",
     "s'initier",
     "atelier",
+    "l'apprentissage",
     "l'institutrice",
     "effectifs",
     "surchargées",
@@ -676,9 +679,9 @@
    ]
   },
   {
-   "id": "fr-b2-e-ecoute-parlons-de-l-ecole",
+   "id": "fr-b2-e-escucha-parlons-de-l-ecole",
    "unit": "fr-b2-education",
-   "title": "Écoute : parlons de l'école",
+   "title": "Escucha: parlons de l'école",
    "level": "B2",
    "kind": "listening",
    "exercises": [
@@ -810,8 +813,8 @@
     {
      "type": "reading",
      "title": "Les notes, un mal nécessaire ?",
-     "text": "Dans un collège de la région, des enseignants ont décidé de supprimer les notes pendant un an. À leur place, chaque élève reçoit un bulletin qui explique les connaissances acquises et celles qui restent à travailler. Certains parents ont protesté : comment savoir, sans chiffre, si leur enfant est à la hauteur ? D'autres sont ravis que leur fille ait retrouvé le plaisir d'apprendre. « Avant, je ne regardais que la note et je jetais la copie », raconte Lina, treize ans. « Maintenant, je lis les remarques. » La directrice reste prudente. Elle reconnaît que la méthode prend beaucoup de temps, surtout avec des classes surchargées. Elle souligne aussi que les élèves devront un jour passer des épreuves notées. Pourtant, les premiers résultats sont positifs : on compte moins d'absences, et des élèves qui n'osaient jamais lever la main participent plus. Il est trop tôt pour conclure que cette expérience a fait ses preuves. Il serait toutefois dommage qu'on l'abandonne avant de l'avoir sérieusement évaluée.",
-     "tr": "En un colegio de la región, unos docentes decidieron eliminar las notas durante un año. En su lugar, cada alumno recibe un boletín que describe los conocimientos adquiridos y los que falta trabajar. Algunos padres protestaron: ¿cómo saber, sin un número, si su hijo está a la altura? Otros están felices de que su hija haya recuperado el gusto de aprender. «Antes solo miraba la nota y botaba el examen», cuenta Lina, de trece años. «Ahora leo las observaciones». La directora se mantiene prudente. Reconoce que el método quita mucho tiempo, sobre todo con salones repletos. También recalca que los alumnos tendrán que presentar algún día pruebas con nota. Sin embargo, los primeros resultados son positivos: hay menos ausencias y alumnos que nunca se atrevían a levantar la mano participan más. Es muy pronto para concluir que la experiencia ha dado resultado. Pero sería una lástima abandonarla antes de haberla evaluado en serio.",
+     "text": "Dans un collège de la région, des enseignants ont décidé de supprimer les notes pendant un an. À leur place, chaque élève reçoit un bulletin qui explique les connaissances acquises et celles qui restent à travailler. Certains parents ont protesté : comment savoir, sans chiffre, si leur enfant est à la hauteur ? D'autres sont ravis que leur enfant ait retrouvé le plaisir d'apprendre. « Avant, je ne regardais que la note et je jetais la copie », raconte Lina, treize ans. « Maintenant, je lis les remarques. » La directrice reste prudente. Elle reconnaît que la méthode prend beaucoup de temps, surtout avec des classes surchargées. Elle souligne aussi que les élèves devront un jour passer des épreuves notées. Pourtant, les premiers résultats sont positifs : on compte moins d'absences, et des élèves qui n'osaient jamais lever la main participent plus. Il est trop tôt pour conclure que cette expérience a fait ses preuves. Il serait toutefois dommage qu'on l'abandonne avant de l'avoir sérieusement évaluée.",
+     "tr": "En un colegio de la región, unos docentes decidieron eliminar las notas durante un año. En su lugar, cada alumno recibe un boletín que describe los conocimientos adquiridos y los que falta trabajar. Algunos padres protestaron: ¿cómo saber, sin un número, si su hijo está a la altura? Otros están felices de que su hijo haya recuperado el gusto de aprender. «Antes solo miraba la nota y botaba el examen», cuenta Lina, de trece años. «Ahora leo las observaciones». La directora se mantiene prudente. Reconoce que el método quita mucho tiempo, sobre todo con salones repletos. También recalca que los alumnos tendrán que presentar algún día pruebas con nota. Sin embargo, los primeros resultados son positivos: hay menos ausencias y alumnos que nunca se atrevían a levantar la mano participan más. Es muy pronto para concluir que la experiencia ha dado resultado. Pero sería una lástima abandonarla antes de haberla evaluado en serio.",
      "question": "Qu'est-ce qui inquiète certains parents ?",
      "options": [
       "Ils ne savent plus comment mesurer le niveau de leur enfant.",
@@ -828,8 +831,8 @@
     {
      "type": "reading",
      "title": "Les notes, un mal nécessaire ?",
-     "text": "Dans un collège de la région, des enseignants ont décidé de supprimer les notes pendant un an. À leur place, chaque élève reçoit un bulletin qui explique les connaissances acquises et celles qui restent à travailler. Certains parents ont protesté : comment savoir, sans chiffre, si leur enfant est à la hauteur ? D'autres sont ravis que leur fille ait retrouvé le plaisir d'apprendre. « Avant, je ne regardais que la note et je jetais la copie », raconte Lina, treize ans. « Maintenant, je lis les remarques. » La directrice reste prudente. Elle reconnaît que la méthode prend beaucoup de temps, surtout avec des classes surchargées. Elle souligne aussi que les élèves devront un jour passer des épreuves notées. Pourtant, les premiers résultats sont positifs : on compte moins d'absences, et des élèves qui n'osaient jamais lever la main participent plus. Il est trop tôt pour conclure que cette expérience a fait ses preuves. Il serait toutefois dommage qu'on l'abandonne avant de l'avoir sérieusement évaluée.",
-     "tr": "En un colegio de la región, unos docentes decidieron eliminar las notas durante un año. En su lugar, cada alumno recibe un boletín que describe los conocimientos adquiridos y los que falta trabajar. Algunos padres protestaron: ¿cómo saber, sin un número, si su hijo está a la altura? Otros están felices de que su hija haya recuperado el gusto de aprender. «Antes solo miraba la nota y botaba el examen», cuenta Lina, de trece años. «Ahora leo las observaciones». La directora se mantiene prudente. Reconoce que el método quita mucho tiempo, sobre todo con salones repletos. También recalca que los alumnos tendrán que presentar algún día pruebas con nota. Sin embargo, los primeros resultados son positivos: hay menos ausencias y alumnos que nunca se atrevían a levantar la mano participan más. Es muy pronto para concluir que la experiencia ha dado resultado. Pero sería una lástima abandonarla antes de haberla evaluado en serio.",
+     "text": "Dans un collège de la région, des enseignants ont décidé de supprimer les notes pendant un an. À leur place, chaque élève reçoit un bulletin qui explique les connaissances acquises et celles qui restent à travailler. Certains parents ont protesté : comment savoir, sans chiffre, si leur enfant est à la hauteur ? D'autres sont ravis que leur enfant ait retrouvé le plaisir d'apprendre. « Avant, je ne regardais que la note et je jetais la copie », raconte Lina, treize ans. « Maintenant, je lis les remarques. » La directrice reste prudente. Elle reconnaît que la méthode prend beaucoup de temps, surtout avec des classes surchargées. Elle souligne aussi que les élèves devront un jour passer des épreuves notées. Pourtant, les premiers résultats sont positifs : on compte moins d'absences, et des élèves qui n'osaient jamais lever la main participent plus. Il est trop tôt pour conclure que cette expérience a fait ses preuves. Il serait toutefois dommage qu'on l'abandonne avant de l'avoir sérieusement évaluée.",
+     "tr": "En un colegio de la región, unos docentes decidieron eliminar las notas durante un año. En su lugar, cada alumno recibe un boletín que describe los conocimientos adquiridos y los que falta trabajar. Algunos padres protestaron: ¿cómo saber, sin un número, si su hijo está a la altura? Otros están felices de que su hijo haya recuperado el gusto de aprender. «Antes solo miraba la nota y botaba el examen», cuenta Lina, de trece años. «Ahora leo las observaciones». La directora se mantiene prudente. Reconoce que el método quita mucho tiempo, sobre todo con salones repletos. También recalca que los alumnos tendrán que presentar algún día pruebas con nota. Sin embargo, los primeros resultados son positivos: hay menos ausencias y alumnos que nunca se atrevían a levantar la mano participan más. Es muy pronto para concluir que la experiencia ha dado resultado. Pero sería una lástima abandonarla antes de haberla evaluado en serio.",
      "question": "Qu'est-ce que le témoignage de Lina suggère ?",
      "options": [
       "Sans note, elle s'intéresse plus à ses erreurs.",
@@ -846,8 +849,8 @@
     {
      "type": "reading",
      "title": "Les notes, un mal nécessaire ?",
-     "text": "Dans un collège de la région, des enseignants ont décidé de supprimer les notes pendant un an. À leur place, chaque élève reçoit un bulletin qui explique les connaissances acquises et celles qui restent à travailler. Certains parents ont protesté : comment savoir, sans chiffre, si leur enfant est à la hauteur ? D'autres sont ravis que leur fille ait retrouvé le plaisir d'apprendre. « Avant, je ne regardais que la note et je jetais la copie », raconte Lina, treize ans. « Maintenant, je lis les remarques. » La directrice reste prudente. Elle reconnaît que la méthode prend beaucoup de temps, surtout avec des classes surchargées. Elle souligne aussi que les élèves devront un jour passer des épreuves notées. Pourtant, les premiers résultats sont positifs : on compte moins d'absences, et des élèves qui n'osaient jamais lever la main participent plus. Il est trop tôt pour conclure que cette expérience a fait ses preuves. Il serait toutefois dommage qu'on l'abandonne avant de l'avoir sérieusement évaluée.",
-     "tr": "En un colegio de la región, unos docentes decidieron eliminar las notas durante un año. En su lugar, cada alumno recibe un boletín que describe los conocimientos adquiridos y los que falta trabajar. Algunos padres protestaron: ¿cómo saber, sin un número, si su hijo está a la altura? Otros están felices de que su hija haya recuperado el gusto de aprender. «Antes solo miraba la nota y botaba el examen», cuenta Lina, de trece años. «Ahora leo las observaciones». La directora se mantiene prudente. Reconoce que el método quita mucho tiempo, sobre todo con salones repletos. También recalca que los alumnos tendrán que presentar algún día pruebas con nota. Sin embargo, los primeros resultados son positivos: hay menos ausencias y alumnos que nunca se atrevían a levantar la mano participan más. Es muy pronto para concluir que la experiencia ha dado resultado. Pero sería una lástima abandonarla antes de haberla evaluado en serio.",
+     "text": "Dans un collège de la région, des enseignants ont décidé de supprimer les notes pendant un an. À leur place, chaque élève reçoit un bulletin qui explique les connaissances acquises et celles qui restent à travailler. Certains parents ont protesté : comment savoir, sans chiffre, si leur enfant est à la hauteur ? D'autres sont ravis que leur enfant ait retrouvé le plaisir d'apprendre. « Avant, je ne regardais que la note et je jetais la copie », raconte Lina, treize ans. « Maintenant, je lis les remarques. » La directrice reste prudente. Elle reconnaît que la méthode prend beaucoup de temps, surtout avec des classes surchargées. Elle souligne aussi que les élèves devront un jour passer des épreuves notées. Pourtant, les premiers résultats sont positifs : on compte moins d'absences, et des élèves qui n'osaient jamais lever la main participent plus. Il est trop tôt pour conclure que cette expérience a fait ses preuves. Il serait toutefois dommage qu'on l'abandonne avant de l'avoir sérieusement évaluée.",
+     "tr": "En un colegio de la región, unos docentes decidieron eliminar las notas durante un año. En su lugar, cada alumno recibe un boletín que describe los conocimientos adquiridos y los que falta trabajar. Algunos padres protestaron: ¿cómo saber, sin un número, si su hijo está a la altura? Otros están felices de que su hijo haya recuperado el gusto de aprender. «Antes solo miraba la nota y botaba el examen», cuenta Lina, de trece años. «Ahora leo las observaciones». La directora se mantiene prudente. Reconoce que el método quita mucho tiempo, sobre todo con salones repletos. También recalca que los alumnos tendrán que presentar algún día pruebas con nota. Sin embargo, los primeros resultados son positivos: hay menos ausencias y alumnos que nunca se atrevían a levantar la mano participan más. Es muy pronto para concluir que la experiencia ha dado resultado. Pero sería una lástima abandonarla antes de haberla evaluado en serio.",
      "question": "Quelle est l'attitude de l'auteur à la fin ?",
      "options": [
       "Il veut qu'on évalue l'expérience avant de décider.",
@@ -915,7 +918,7 @@
       ]
      ],
      "minWords": 100,
-     "model": "Madame la directrice, j'ai appris que votre établissement envisage de supprimer les notes, et je souhaiterais donner mon avis. À mon sens, c'est une idée intéressante, à condition que les familles puissent comprendre les progrès de leurs enfants. Un bulletin détaillé, qui explique chaque connaissance acquise, serait plus utile qu'un simple chiffre. Cependant, cette méthode demande du temps aux enseignants. Il faudrait donc qu'ils soient aidés et que les classes ne soient pas trop chargées, afin de bien encadrer les élèves. Je propose que l'on commence avec une seule classe, puis que l'on compare les résultats. Veuillez recevoir mes salutations respectueuses.",
+     "model": "Madame la directrice, j'ai appris que votre établissement envisage de supprimer les notes, et je souhaiterais donner mon avis. À mon sens, c'est une idée intéressante, à condition que les familles puissent comprendre les progrès de leurs enfants. Un bulletin détaillé, qui explique chaque connaissance acquise, serait plus utile qu'un simple chiffre. Cependant, cette méthode demande du temps aux enseignants. Il faudrait donc qu'ils soient aidés et que les classes ne soient pas trop chargées, afin de bien encadrer les élèves. Je propose que l'on commence avec une seule classe, puis que l'on compare les résultats. Veuillez agréer, Madame la directrice, mes salutations respectueuses.",
      "modelTr": "Señora directora: me enteré de que su plantel contempla eliminar las notas y quisiera dar mi opinión. A mi juicio es una idea interesante, siempre que las familias puedan entender el progreso de sus hijos. Un boletín detallado, que explique cada conocimiento adquirido, sería más útil que un simple número. Sin embargo, este método les exige tiempo a los docentes. Habría entonces que ayudarlos y que los salones no estén demasiado llenos, para acompañar bien a los alumnos. Propongo empezar con un solo grupo y luego comparar los resultados. Reciba un respetuoso saludo."
     }
    ]

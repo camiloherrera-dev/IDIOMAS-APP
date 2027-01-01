@@ -19,7 +19,7 @@ order: 213
 - Passé composé: *soudain, tout à coup, un jour, hier*.
 
 ## Pronunciación
-*j'ai mangé* y *je mangeais* se parecen: escucha si hay «jé» (passé composé) o «je» (imparfait).
+*j'ai mangé* y *je mangeais* se parecen: escucha si empieza con «je» (passé composé) o con «jö» (imparfait).
 
 ## Ejemplos
 

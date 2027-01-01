@@ -19,7 +19,9 @@
     "fr-w-grossir",
     "fr-w-maigrir",
     "fr-w-se-sentir",
-    "fr-w-eviter"
+    "fr-w-eviter",
+    "fr-w-gros",
+    "fr-w-mince"
    ],
    "drill": true,
    "sentences": [
@@ -54,6 +56,22 @@
     {
      "text": "Il faut [éviter] de fumer.",
      "tr": "Hay que evitar fumar."
+    },
+    {
+     "text": "Mon chat est trop [gros].",
+     "tr": "Mi gato está demasiado gordo."
+    },
+    {
+     "text": "Elle porte un [gros] sac.",
+     "tr": "Ella lleva un bolso grande."
+    },
+    {
+     "text": "Mon frère est grand et [mince].",
+     "tr": "Mi hermano es alto y delgado."
+    },
+    {
+     "text": "Je voudrais être plus [mince].",
+     "tr": "Quisiera ser más delgado."
     }
    ],
    "choices": [
@@ -65,13 +83,25 @@
     "maigrir",
     "sens",
     "éviter",
+    "gros",
+    "mince",
     "permis",
     "de",
     "conduire",
     "d'essence",
     "tombée",
     "en",
-    "panne"
+    "panne",
+    "l'autoroute",
+    "station-service",
+    "faire",
+    "le",
+    "plein",
+    "ceinture",
+    "vitesse",
+    "coffre",
+    "Ralentis",
+    "ralentit"
    ]
   },
   {
@@ -86,7 +116,11 @@
     "fr-w-abonnement",
     "fr-w-seance",
     "fr-w-montrer",
-    "fr-w-soulever"
+    "fr-w-soulever",
+    "fr-w-epaule",
+    "fr-w-debout",
+    "fr-w-s-asseoir",
+    "fr-w-bouger"
    ],
    "drill": true,
    "sentences": [
@@ -115,6 +149,38 @@
      "tr": "No levantes demasiado peso."
     },
     {
+     "text": "J'ai mal à [l'épaule].",
+     "tr": "Me duele el hombro."
+    },
+    {
+     "text": "Le professeur montre un exercice pour les [épaules].",
+     "tr": "El profesor muestra un ejercicio para los hombros."
+    },
+    {
+     "text": "Faites cet exercice [debout].",
+     "tr": "Hagan este ejercicio de pie."
+    },
+    {
+     "text": "Je reste [debout] pendant toute la séance.",
+     "tr": "Me quedo de pie toda la sesión."
+    },
+    {
+     "text": "Vous pouvez vous [asseoir] ici.",
+     "tr": "Puede sentarse aquí."
+    },
+    {
+     "text": "Je suis [assis] sur le ballon.",
+     "tr": "Estoy sentado en el balón."
+    },
+    {
+     "text": "Il faut [bouger] tous les jours.",
+     "tr": "Hay que moverse todos los días."
+    },
+    {
+     "text": "Ne [bougez] pas les jambes.",
+     "tr": "No mueva las piernas."
+    },
+    {
      "text": "La [séance] commence à vingt heures.",
      "tr": "La función empieza a las ocho de la noche."
     }
@@ -128,6 +194,8 @@
     "maigrir",
     "sens",
     "éviter",
+    "gros",
+    "mince",
     "salle",
     "de",
     "sport",
@@ -135,7 +203,14 @@
     "L'abonnement",
     "séance",
     "montrer",
-    "soulève"
+    "soulève",
+    "l'épaule",
+    "épaules",
+    "debout",
+    "asseoir",
+    "assis",
+    "bouger",
+    "bougez"
    ]
   },
   {
@@ -240,6 +315,8 @@
     "maigrir",
     "sens",
     "éviter",
+    "gros",
+    "mince",
     "salle",
     "de",
     "sport",
@@ -248,6 +325,13 @@
     "séance",
     "montrer",
     "soulève",
+    "l'épaule",
+    "épaules",
+    "debout",
+    "asseoir",
+    "assis",
+    "bouger",
+    "bougez",
     "ordonnance",
     "comprimé",
     "sirop",
@@ -268,7 +352,13 @@
     "fr-w-se-casser",
     "fr-w-sang",
     "fr-w-se-bruler",
-    "fr-w-coup-de-soleil"
+    "fr-w-coup-de-soleil",
+    "fr-w-se-couper",
+    "fr-w-saigner",
+    "fr-w-blessure",
+    "fr-w-bleu-n",
+    "fr-w-se-cogner",
+    "fr-w-enfle"
    ],
    "drill": true,
    "sentences": [
@@ -281,8 +371,60 @@
      "tr": "Tienes sangre en la rodilla."
     },
     {
+     "text": "Tu vas te [brûler] avec le thé.",
+     "tr": "Te vas a quemar con el té."
+    },
+    {
      "text": "J'ai pris un [coup] [de] [soleil] à la plage.",
      "tr": "Me quemé con el sol en la playa."
+    },
+    {
+     "text": "Je me suis [coupé] au doigt.",
+     "tr": "Me corté el dedo."
+    },
+    {
+     "text": "Ne joue pas avec ça, tu vas te [couper] !",
+     "tr": "No juegues con eso, ¡te vas a cortar!"
+    },
+    {
+     "text": "Mon genou [saigne].",
+     "tr": "Me sangra la rodilla."
+    },
+    {
+     "text": "Ça [saigne] beaucoup.",
+     "tr": "Sangra mucho."
+    },
+    {
+     "text": "La [blessure] n'est pas grave.",
+     "tr": "La herida no es grave."
+    },
+    {
+     "text": "Je mets un pansement sur la [blessure].",
+     "tr": "Pongo una curita en la herida."
+    },
+    {
+     "text": "J'ai un gros [bleu] sur la jambe.",
+     "tr": "Tengo un morado grande en la pierna."
+    },
+    {
+     "text": "Ce [bleu] ne fait pas mal.",
+     "tr": "Este morado no duele."
+    },
+    {
+     "text": "Il s'est [cogné] la tête contre la porte.",
+     "tr": "Se golpeó la cabeza contra la puerta."
+    },
+    {
+     "text": "Je me [cogne] toujours à la table.",
+     "tr": "Siempre me golpeo contra la mesa."
+    },
+    {
+     "text": "Ma cheville est [enflée].",
+     "tr": "Tengo el tobillo hinchado."
+    },
+    {
+     "text": "Son genou est très [enflé].",
+     "tr": "Tiene la rodilla muy hinchada."
     }
    ],
    "choices": [
@@ -294,6 +436,8 @@
     "maigrir",
     "sens",
     "éviter",
+    "gros",
+    "mince",
     "salle",
     "de",
     "sport",
@@ -302,6 +446,13 @@
     "séance",
     "montrer",
     "soulève",
+    "l'épaule",
+    "épaules",
+    "debout",
+    "asseoir",
+    "assis",
+    "bouger",
+    "bougez",
     "ordonnance",
     "comprimé",
     "sirop",
@@ -311,55 +462,65 @@
     "avaler",
     "cassé",
     "sang",
+    "brûler",
     "coup",
-    "soleil"
+    "soleil",
+    "coupé",
+    "couper",
+    "saigne",
+    "blessure",
+    "bleu",
+    "cogné",
+    "cogne",
+    "enflée",
+    "enflé"
    ]
   },
   {
    "id": "fr-g-devoir-conseil",
    "unit": "fr-a2-sante",
-   "title": "Devoir",
+   "title": "Devoir: consejo, pasado y suposición",
    "level": "A2",
    "kind": "grammar",
    "intro": "devoir-conseil",
    "skill": "devoir-conseil",
    "sentences": [
     {
-     "text": "Je [dois] prendre ce sirop.",
-     "tr": "Tengo que tomar este jarabe."
-    },
-    {
-     "text": "Tu [dois] te reposer.",
-     "tr": "Tienes que descansar."
-    },
-    {
-     "text": "Il [doit] éviter le sucre.",
-     "tr": "Él debe evitar el azúcar."
-    },
-    {
-     "text": "Nous [devons] attendre aux urgences.",
-     "tr": "Tenemos que esperar en urgencias."
-    },
-    {
-     "text": "Vous [devez] avaler ce comprimé avec de l'eau.",
-     "tr": "Debe tragar esta pastilla con agua."
-    },
-    {
-     "text": "Ils [doivent] dormir huit heures.",
-     "tr": "Ellos deben dormir ocho horas."
-    },
-    {
      "text": "Tu [devrais] voir un médecin.",
      "tr": "Deberías ver a un médico."
+    },
+    {
+     "text": "Vous [devriez] vous reposer.",
+     "tr": "Usted debería descansar."
+    },
+    {
+     "text": "On [devrait] faire du sport.",
+     "tr": "Deberíamos hacer deporte."
+    },
+    {
+     "text": "J'ai [dû] aller aux urgences.",
+     "tr": "Tuve que ir a urgencias."
+    },
+    {
+     "text": "Nous avons [dû] attendre une heure.",
+     "tr": "Tuvimos que esperar una hora."
+    },
+    {
+     "text": "Il [doit] être malade : il n'est pas là.",
+     "tr": "Debe de estar enfermo: no está aquí."
+    },
+    {
+     "text": "Tu [dois] avoir faim.",
+     "tr": "Debes de tener hambre."
     }
    ],
    "choices": [
+    "devrais",
+    "devriez",
+    "devrait",
+    "dû",
     "dois",
-    "doit",
-    "devons",
-    "devez",
-    "doivent",
-    "devrais"
+    "doit"
    ]
   },
   {
@@ -374,7 +535,9 @@
     "fr-w-preter",
     "fr-w-guerir",
     "fr-w-attention",
-    "fr-w-interdit"
+    "fr-w-interdit",
+    "fr-w-danger",
+    "fr-w-visage"
    ],
    "drill": true,
    "sentences": [
@@ -395,12 +558,28 @@
      "tr": "Te vas a curar rápido."
     },
     {
-     "text": "[Attention] à la marche !",
-     "tr": "¡Cuidado con el escalón!"
+     "text": "[Attention], c'est très chaud !",
+     "tr": "¡Cuidado, está muy caliente!"
     },
     {
      "text": "Il est [interdit] de fumer ici.",
      "tr": "Está prohibido fumar aquí."
+    },
+    {
+     "text": "Il n'y a pas de [danger].",
+     "tr": "No hay peligro."
+    },
+    {
+     "text": "Ta santé est en [danger].",
+     "tr": "Tu salud está en peligro."
+    },
+    {
+     "text": "Elle met de la crème sur son [visage].",
+     "tr": "Ella se pone crema en la cara."
+    },
+    {
+     "text": "Tu as le [visage] tout rouge.",
+     "tr": "Tienes la cara toda roja."
     },
     {
      "text": "Tu peux me [prêter] une chaise ?",
@@ -420,6 +599,8 @@
     "maigrir",
     "sens",
     "éviter",
+    "gros",
+    "mince",
     "salle",
     "de",
     "sport",
@@ -428,6 +609,13 @@
     "séance",
     "montrer",
     "soulève",
+    "l'épaule",
+    "épaules",
+    "debout",
+    "asseoir",
+    "assis",
+    "bouger",
+    "bougez",
     "ordonnance",
     "comprimé",
     "sirop",
@@ -437,14 +625,26 @@
     "avaler",
     "cassé",
     "sang",
+    "brûler",
     "coup",
     "soleil",
+    "coupé",
+    "couper",
+    "saigne",
+    "blessure",
+    "bleu",
+    "cogné",
+    "cogne",
+    "enflée",
+    "enflé",
     "L'infirmière",
     "urgences",
     "prêter",
     "guérir",
     "Attention",
-    "interdit"
+    "interdit",
+    "danger",
+    "visage"
    ]
   },
   {
@@ -686,8 +886,8 @@
       ]
      ],
      "minWords": 35,
-     "model": "Salut ! Pour te sentir bien, tu dois faire du sport deux ou trois fois par semaine. Tu dois aussi manger des repas sains et dormir huit heures. Il faut éviter les boissons avec beaucoup de sucre. À bientôt !",
-     "modelTr": "¡Hola! Para sentirte bien debes hacer deporte dos o tres veces por semana. También debes comer comidas saludables y dormir ocho horas. Hay que evitar las bebidas con mucha azúcar. ¡Hasta pronto!"
+     "model": "Salut ! Pour te sentir bien, tu dois faire du sport deux ou trois fois par semaine. Tu dois aussi manger des choses saines et dormir huit heures. Il faut éviter les boissons avec beaucoup de sucre. À bientôt !",
+     "modelTr": "¡Hola! Para sentirte bien debes hacer deporte dos o tres veces por semana. También debes comer cosas saludables y dormir ocho horas. Hay que evitar las bebidas con mucha azúcar. ¡Hasta pronto!"
     }
    ]
   },

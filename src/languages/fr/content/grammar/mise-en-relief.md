@@ -18,7 +18,7 @@ Para **destacar** una parte de la frase. En español cambiamos la entonación o 
 El verbo después de *qui* concuerda con la persona destacada: *C'est **moi qui ai** appelé.*
 
 ## Con ce qui, ce que, ce dont
-| Función | Inicio | Verbo que pide |
+| Función | Inicio | Ejemplo |
 |---|---|---|
 | sujeto | **ce qui**…, c'est… | *Ce qui me manque, c'est ma famille.* |
 | objeto directo | **ce que**…, c'est… | *Ce que j'aime, c'est la diversité.* |

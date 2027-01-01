@@ -1,6 +1,6 @@
 ---
-title: El plus-que-parfait
-summary: Lo que ya había pasado antes de otro hecho pasado
+title: El plus-que-parfait en el relato
+summary: Repaso: lo que ya había pasado antes de otro hecho pasado
 level: B1
 order: 316
 ---
@@ -23,7 +23,7 @@ Auxiliar **avoir** o **être** en imparfait + participio.
 La elección del auxiliar y la concordancia son las mismas del passé composé.
 
 ## Pronunciación
-Haz el enlace en *nous͜ avions* («nu-za-vión») y *vous͜ aviez*.
+Haz el enlace en *nous͜ avions* («nu-za-viõ», con vocal nasal final) y *vous͜ aviez* («vu-za-vié»).
 
 ## Ejemplos
 

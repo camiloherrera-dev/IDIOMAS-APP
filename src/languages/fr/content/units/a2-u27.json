@@ -1,7 +1,7 @@
 {
  "id": "fr-a2-nature",
  "title": "Naturaleza y ciudad",
- "description": "Habla de animales, del campo y del medio ambiente, y compara el campo con la ciudad.",
+ "description": "Habla de animales, del campo y del medio ambiente, compara el campo con la ciudad y di cómo se hacen las cosas.",
  "level": "A2",
  "lessons": [
   {
@@ -75,7 +75,8 @@
     "fr-w-champ",
     "fr-w-riviere",
     "fr-w-herbe",
-    "fr-w-colline"
+    "fr-w-colline",
+    "fr-w-paysan"
    ],
    "drill": true,
    "sentences": [
@@ -96,6 +97,14 @@
      "tr": "La finca está en una loma."
     },
     {
+     "text": "Le [paysan] travaille dans son champ.",
+     "tr": "El campesino trabaja en su potrero."
+    },
+    {
+     "text": "Cette [paysanne] a des vaches.",
+     "tr": "Esta campesina tiene vacas."
+    },
+    {
      "text": "[Malheureusement], la [rivière] est très sale.",
      "tr": "Por desgracia, el río está muy sucio."
     }
@@ -111,16 +120,9 @@
     "rivière",
     "l'herbe",
     "colline",
-    "Malheureusement",
-    "titre",
-    "connaissez",
-    "presque",
-    "vide",
-    "La",
-    "plupart",
-    "Tout",
-    "le",
-    "monde"
+    "paysan",
+    "paysanne",
+    "Malheureusement"
    ]
   },
   {
@@ -180,7 +182,8 @@
     "fr-w-terre",
     "fr-w-etoile",
     "fr-w-lune",
-    "fr-w-feuille"
+    "fr-w-feuille",
+    "fr-w-chaleur"
    ],
    "drill": true,
    "sentences": [
@@ -203,6 +206,14 @@
     {
      "text": "En automne, les [feuilles] sont jaunes.",
      "tr": "En otoño, las hojas son amarillas."
+    },
+    {
+     "text": "En été, la [chaleur] est très forte.",
+     "tr": "En verano el calor es muy fuerte."
+    },
+    {
+     "text": "Le chien n'aime pas la [chaleur].",
+     "tr": "Al perro no le gusta el calor."
     }
    ],
    "choices": [
@@ -216,13 +227,16 @@
     "rivière",
     "l'herbe",
     "colline",
+    "paysan",
+    "paysanne",
     "Malheureusement",
     "ciel",
     "terre",
     "d'étoiles",
     "Dehors",
     "lune",
-    "feuilles"
+    "feuilles",
+    "chaleur"
    ]
   },
   {
@@ -234,7 +248,14 @@
    "vocab": [
     "fr-w-trottoir",
     "fr-w-circulation",
-    "fr-w-gens"
+    "fr-w-gens",
+    "fr-w-pollue",
+    "fr-w-anime",
+    "fr-w-bois",
+    "fr-w-sauvage",
+    "fr-w-stressant",
+    "fr-w-campagne",
+    "fr-w-bruit"
    ],
    "drill": true,
    "sentences": [
@@ -249,6 +270,46 @@
     {
      "text": "Les [gens] sont très gentils ici.",
      "tr": "La gente es muy amable aquí."
+    },
+    {
+     "text": "L'air de la ville est [pollué].",
+     "tr": "El aire de la ciudad está contaminado."
+    },
+    {
+     "text": "La rivière est [polluée].",
+     "tr": "El río está contaminado."
+    },
+    {
+     "text": "Mon quartier est très [animé].",
+     "tr": "Mi barrio tiene mucho movimiento."
+    },
+    {
+     "text": "La rue est [animée] le samedi soir.",
+     "tr": "La calle está animada los sábados por la noche."
+    },
+    {
+     "text": "On se promène dans le [bois].",
+     "tr": "Paseamos por el bosque."
+    },
+    {
+     "text": "Cette table est en [bois].",
+     "tr": "Esta mesa es de madera."
+    },
+    {
+     "text": "Il y a des animaux [sauvages] dans la forêt.",
+     "tr": "Hay animales salvajes en el bosque."
+    },
+    {
+     "text": "J'aime les fraises [sauvages].",
+     "tr": "Me gustan las fresas silvestres."
+    },
+    {
+     "text": "La vie en ville est [stressante].",
+     "tr": "La vida en la ciudad es estresante."
+    },
+    {
+     "text": "Mon travail est très [stressant].",
+     "tr": "Mi trabajo es muy estresante."
     }
    ],
    "choices": [
@@ -262,6 +323,8 @@
     "rivière",
     "l'herbe",
     "colline",
+    "paysan",
+    "paysanne",
     "Malheureusement",
     "ciel",
     "terre",
@@ -269,10 +332,19 @@
     "Dehors",
     "lune",
     "feuilles",
+    "chaleur",
     "marche",
     "trottoir",
     "circulation",
-    "gens"
+    "gens",
+    "pollué",
+    "polluée",
+    "animé",
+    "animée",
+    "bois",
+    "sauvages",
+    "stressante",
+    "stressant"
    ]
   },
   {
@@ -288,7 +360,8 @@
     "fr-w-trier",
     "fr-w-proteger",
     "fr-w-papier",
-    "fr-w-gaspiller"
+    "fr-w-gaspiller",
+    "fr-w-planete"
    ],
    "drill": true,
    "sentences": [
@@ -319,6 +392,14 @@
     {
      "text": "Il ne faut pas [gaspiller] l'eau.",
      "tr": "No hay que desperdiciar el agua."
+    },
+    {
+     "text": "Il faut protéger la [planète].",
+     "tr": "Hay que proteger el planeta."
+    },
+    {
+     "text": "Notre [planète] est très belle.",
+     "tr": "Nuestro planeta es muy bonito."
     }
    ],
    "choices": [
@@ -332,6 +413,8 @@
     "rivière",
     "l'herbe",
     "colline",
+    "paysan",
+    "paysanne",
     "Malheureusement",
     "ciel",
     "terre",
@@ -339,17 +422,27 @@
     "Dehors",
     "lune",
     "feuilles",
+    "chaleur",
     "marche",
     "trottoir",
     "circulation",
     "gens",
+    "pollué",
+    "polluée",
+    "animé",
+    "animée",
+    "bois",
+    "sauvages",
+    "stressante",
+    "stressant",
     "poubelle",
     "déchets",
     "jetez",
     "trions",
     "protéger",
     "papier",
-    "gaspiller"
+    "gaspiller",
+    "planète"
    ]
   },
   {
@@ -362,7 +455,13 @@
    "vocab": [
     "fr-w-evidemment",
     "fr-w-couramment",
-    "fr-w-doucement"
+    "fr-w-doucement",
+    "fr-w-facilement",
+    "fr-w-rapidement",
+    "fr-w-completement",
+    "fr-w-serieusement",
+    "fr-w-gentiment",
+    "fr-w-poliment"
    ],
    "drill": true,
    "sentences": [
@@ -377,6 +476,54 @@
     {
      "text": "Parle [doucement], le bébé dort.",
      "tr": "Habla pasito, el bebé está durmiendo."
+    },
+    {
+     "text": "Je trouve [facilement] mon chemin.",
+     "tr": "Encuentro mi camino fácilmente."
+    },
+    {
+     "text": "On apprend [facilement] ces mots.",
+     "tr": "Uno aprende fácilmente estas palabras."
+    },
+    {
+     "text": "Le train va très [rapidement].",
+     "tr": "El tren va muy rápido."
+    },
+    {
+     "text": "Elle a répondu [rapidement].",
+     "tr": "Ella respondió rápidamente."
+    },
+    {
+     "text": "J'ai [complètement] oublié !",
+     "tr": "¡Se me olvidó por completo!"
+    },
+    {
+     "text": "La maison est [complètement] vide.",
+     "tr": "La casa está completamente vacía."
+    },
+    {
+     "text": "Il travaille [sérieusement].",
+     "tr": "Él trabaja en serio."
+    },
+    {
+     "text": "Tu penses [sérieusement] partir ?",
+     "tr": "¿En serio piensas irte?"
+    },
+    {
+     "text": "La dame m'a répondu [gentiment].",
+     "tr": "La señora me respondió amablemente."
+    },
+    {
+     "text": "Il a [gentiment] porté ma valise.",
+     "tr": "Él me llevó amablemente la maleta."
+    },
+    {
+     "text": "Il demande [poliment] un verre d'eau.",
+     "tr": "Él pide con educación un vaso de agua."
+    },
+    {
+     "text": "Réponds [poliment], s'il te plaît.",
+     "tr": "Responde con educación, por favor."
     }
    ],
    "choices": [
@@ -390,6 +537,8 @@
     "rivière",
     "l'herbe",
     "colline",
+    "paysan",
+    "paysanne",
     "Malheureusement",
     "ciel",
     "terre",
@@ -397,10 +546,19 @@
     "Dehors",
     "lune",
     "feuilles",
+    "chaleur",
     "marche",
     "trottoir",
     "circulation",
     "gens",
+    "pollué",
+    "polluée",
+    "animé",
+    "animée",
+    "bois",
+    "sauvages",
+    "stressante",
+    "stressant",
     "poubelle",
     "déchets",
     "jetez",
@@ -408,9 +566,16 @@
     "protéger",
     "papier",
     "gaspiller",
+    "planète",
     "Évidemment",
     "couramment",
-    "doucement"
+    "doucement",
+    "facilement",
+    "rapidement",
+    "complètement",
+    "sérieusement",
+    "gentiment",
+    "poliment"
    ]
   },
   {
@@ -423,8 +588,8 @@
    "skill": "adverbes-ment",
    "sentences": [
     {
-     "text": "Marche [lentement] sur le trottoir.",
-     "tr": "Camina despacio por el andén."
+     "text": "Parle plus [lentement], je ne comprends pas tout.",
+     "tr": "Habla más despacio, no entiendo todo."
     },
     {
      "text": "C'est [vraiment] un bel endroit.",

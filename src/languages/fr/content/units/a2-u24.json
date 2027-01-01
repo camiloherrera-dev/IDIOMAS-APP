@@ -90,7 +90,8 @@
     "fr-w-oignon",
     "fr-w-ail",
     "fr-w-pomme-de-terre",
-    "fr-w-carotte"
+    "fr-w-carotte",
+    "fr-w-sauce"
    ],
    "drill": true,
    "sentences": [
@@ -121,6 +122,14 @@
     {
      "text": "Les [carottes] sont bonnes pour la santé.",
      "tr": "Las zanahorias son buenas para la salud."
+    },
+    {
+     "text": "Je mets du sel dans la [sauce].",
+     "tr": "Le pongo sal a la salsa."
+    },
+    {
+     "text": "Cette [sauce] est très bonne.",
+     "tr": "Esta salsa está muy rica."
     }
    ],
    "choices": [
@@ -142,7 +151,8 @@
     "pommes",
     "de",
     "terre",
-    "carottes"
+    "carottes",
+    "sauce"
    ]
   },
   {
@@ -267,6 +277,7 @@
     "de",
     "terre",
     "carottes",
+    "sauce",
     "recette",
     "cuisiner",
     "Épluche",
@@ -301,12 +312,12 @@
      "tr": "¿Las zanahorias? Pélalas, por favor."
     },
     {
-     "text": "Il est bon, ce gâteau : [prends-en] !",
-     "tr": "Esta torta está rica: ¡come!"
+     "text": "Il reste du gâteau : [prends-en] !",
+     "tr": "Queda torta: ¡come!"
     },
     {
-     "text": "L'huile ? Ne [la] verse pas maintenant.",
-     "tr": "¿El aceite? No lo eches todavía."
+     "text": "La sauce ? Ne [la] verse pas maintenant.",
+     "tr": "¿La salsa? No la eches todavía."
     },
     {
      "text": "Ce couteau est sale, ne [le] prends pas.",
@@ -396,6 +407,7 @@
     "de",
     "terre",
     "carottes",
+    "sauce",
     "recette",
     "cuisiner",
     "Épluche",
@@ -432,10 +444,6 @@
    ],
    "drill": true,
    "sentences": [
-    {
-     "text": "Tu vas te [brûler] avec le thé.",
-     "tr": "Te vas a quemar con el té."
-    },
     {
      "text": "Ce fromage a un [goût] très fort.",
      "tr": "Este queso tiene un sabor muy fuerte."
@@ -477,6 +485,7 @@
     "de",
     "terre",
     "carottes",
+    "sauce",
     "recette",
     "cuisiner",
     "Épluche",
@@ -495,11 +504,11 @@
     "citron",
     "frais",
     "mûres",
-    "brûler",
     "goût",
     "salée",
     "sucré",
     "pâtes",
+    "brûler",
     "sent"
    ]
   },
@@ -610,8 +619,8 @@
     {
      "type": "reading",
      "title": "La soupe de ma grand-mère",
-     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut.",
-     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren.",
+     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut. C'est ma soupe préférée.",
+     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren. Es mi sopa favorita.",
      "question": "Qu'est-ce que la grand-mère fait d'abord ?",
      "options": [
       "elle épluche les légumes",
@@ -627,8 +636,8 @@
     {
      "type": "reading",
      "title": "La soupe de ma grand-mère",
-     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut.",
-     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren.",
+     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut. C'est ma soupe préférée.",
+     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren. Es mi sopa favorita.",
      "question": "Combien de temps est-ce que la soupe doit cuire ?",
      "options": [
       "trente minutes",
@@ -644,8 +653,8 @@
     {
      "type": "reading",
      "title": "La soupe de ma grand-mère",
-     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut.",
-     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren.",
+     "text": "Ma grand-mère adore cuisiner. Sa soupe est très simple. D'abord, elle épluche trois carottes, deux pommes de terre et un oignon. Elle les coupe en morceaux et elle les met dans une grande casserole avec de l'eau. Elle ajoute un peu de sel et de poivre. La soupe doit cuire trente minutes. Ensuite, elle y met un peu de crème. Quelle bonne odeur ! Tout le monde en veut. C'est ma soupe préférée.",
+     "tr": "A mi abuela le encanta cocinar. Su sopa es muy sencilla. Primero pela tres zanahorias, dos papas y una cebolla. Las corta en pedazos y las pone en una olla grande con agua. Agrega un poco de sal y pimienta. La sopa se debe cocinar treinta minutos. Al final le echa un poco de crema. ¡Qué buen olor! Todos quieren. Es mi sopa favorita.",
      "question": "Qu'est-ce qu'elle ajoute à la soupe après trente minutes ?",
      "options": [
       "un peu de crème",

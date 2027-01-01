@@ -11,7 +11,7 @@ order: 319
 | **si** + imparfait | conditionnel |
 | *Si je **dormais** plus,* | *je **serais** moins fatigué.* |
 
-En español usamos «si durmiera»; en francés va el **imparfait**. Después de *si* **nunca** va el condicional.
+En español usamos «si durmiera»; en francés va el **imparfait**. Después del *si* de condición **nunca** va el condicional (sí puede ir tras el *si* de pregunta indirecta: *Il a demandé si je viendrais*).
 
 ## Compara
 - Posible: *Si j'**ai** le temps, je **ferai** du sport.*

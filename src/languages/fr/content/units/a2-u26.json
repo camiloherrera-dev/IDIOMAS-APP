@@ -63,7 +63,17 @@
     "trinquer",
     "ambiance",
     "feu",
-    "d'artifice"
+    "d'artifice",
+    "À",
+    "votre",
+    "santé",
+    "à",
+    "rigole",
+    "rigoles",
+    "faire",
+    "la",
+    "fête",
+    "discours"
    ]
   },
   {
@@ -100,8 +110,8 @@
      "tr": "¿Cuál escena? ¿Esta?"
     },
     {
-     "text": "Mon compte, c'est [celui] avec la photo du chat.",
-     "tr": "Mi cuenta es la de la foto del gato."
+     "text": "Ce n'est pas mon compte, c'est [celui] de ma sœur.",
+     "tr": "No es mi cuenta, es la de mi hermana."
     }
    ],
    "choices": [
@@ -127,7 +137,8 @@
     "fr-w-spectacle",
     "fr-w-foule",
     "fr-w-entendre",
-    "fr-w-plein"
+    "fr-w-plein",
+    "fr-w-chanson"
    ],
    "drill": true,
    "sentences": [
@@ -192,7 +203,8 @@
     "fr-w-lien",
     "fr-w-abonne",
     "fr-w-telecharger",
-    "fr-w-chaine"
+    "fr-w-chaine",
+    "fr-w-video"
    ],
    "drill": true,
    "sentences": [
@@ -219,74 +231,14 @@
     {
      "text": "Il publie des vidéos sur sa [chaîne].",
      "tr": "Él publica videos en su canal."
-    }
-   ],
-   "choices": [
-    "personnage",
-    "acteur",
-    "L'actrice",
-    "réalisateur",
-    "scène",
-    "émouvante",
-    "fin",
-    "tellement",
-    "salle",
-    "pleine",
-    "chanteur",
-    "voix",
-    "chanteuse",
-    "spectacle",
-    "foule",
-    "n'entends",
-    "montre",
-    "réseaux",
-    "compte",
-    "lien",
-    "abonnés",
-    "télécharge",
-    "chaîne"
-   ]
-  },
-  {
-   "id": "fr-a2-medias-l4",
-   "unit": "fr-a2-medias",
-   "title": "¿Qué te pareció?",
-   "level": "A2",
-   "kind": "vocab",
-   "intro": "tout",
-   "vocab": [
-    "fr-w-a-mon-avis",
-    "fr-w-plutot",
-    "fr-w-passionnant",
-    "fr-w-nul",
-    "fr-w-genre",
-    "fr-w-surtout"
-   ],
-   "drill": true,
-   "sentences": [
-    {
-     "text": "[À] [mon] [avis], la fin est très belle.",
-     "tr": "En mi opinión, el final es muy bonito."
     },
     {
-     "text": "Ce personnage est [plutôt] drôle.",
-     "tr": "Ese personaje es más bien chistoso."
+     "text": "Je regarde une [vidéo] sur mon portable.",
+     "tr": "Veo un video en mi celular."
     },
     {
-     "text": "Le dernier épisode est [passionnant] !",
-     "tr": "¡El último episodio es apasionante!"
-    },
-    {
-     "text": "Ce film ? Il est [nul] !",
-     "tr": "¿Esa película? ¡Es malísima!"
-    },
-    {
-     "text": "Quel [genre] de musique tu préfères ?",
-     "tr": "¿Qué género de música prefieres?"
-    },
-    {
-     "text": "J'aime le cinéma, [surtout] les films français.",
-     "tr": "Me gusta el cine, sobre todo las películas francesas."
+     "text": "Cette [vidéo] est très drôle.",
+     "tr": "Este video es muy chistoso."
     }
    ],
    "choices": [
@@ -313,6 +265,85 @@
     "abonnés",
     "télécharge",
     "chaîne",
+    "vidéo"
+   ]
+  },
+  {
+   "id": "fr-a2-medias-l4",
+   "unit": "fr-a2-medias",
+   "title": "¿Qué te pareció?",
+   "level": "A2",
+   "kind": "vocab",
+   "intro": "tout",
+   "vocab": [
+    "fr-w-a-mon-avis",
+    "fr-w-plutot",
+    "fr-w-passionnant",
+    "fr-w-nul",
+    "fr-w-genre",
+    "fr-w-surtout",
+    "fr-w-decu"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[À] [mon] [avis], la fin est très belle.",
+     "tr": "En mi opinión, el final es muy bonito."
+    },
+    {
+     "text": "Ce personnage est [plutôt] drôle.",
+     "tr": "Ese personaje es más bien chistoso."
+    },
+    {
+     "text": "Le dernier épisode est [passionnant] !",
+     "tr": "¡El último episodio es apasionante!"
+    },
+    {
+     "text": "Ce film ? Il est [nul] !",
+     "tr": "¿Esa película? ¡Es malísima!"
+    },
+    {
+     "text": "Quel [genre] de musique tu préfères ?",
+     "tr": "¿Qué género de música prefieres?"
+    },
+    {
+     "text": "J'aime le cinéma, [surtout] les films français.",
+     "tr": "Me gusta el cine, sobre todo las películas francesas."
+    },
+    {
+     "text": "Je suis très [déçu] par ce film.",
+     "tr": "Quedé muy decepcionado con esta película."
+    },
+    {
+     "text": "Elle est [déçue] : la fin est nulle.",
+     "tr": "Ella está decepcionada: el final es malísimo."
+    }
+   ],
+   "choices": [
+    "personnage",
+    "acteur",
+    "L'actrice",
+    "réalisateur",
+    "scène",
+    "émouvante",
+    "fin",
+    "tellement",
+    "salle",
+    "pleine",
+    "chanteur",
+    "voix",
+    "chanteuse",
+    "spectacle",
+    "foule",
+    "n'entends",
+    "montre",
+    "réseaux",
+    "compte",
+    "lien",
+    "abonnés",
+    "télécharge",
+    "chaîne",
+    "vidéo",
     "À",
     "mon",
     "avis",
@@ -320,7 +351,9 @@
     "passionnant",
     "nul",
     "genre",
-    "surtout"
+    "surtout",
+    "déçu",
+    "déçue"
    ]
   },
   {
@@ -428,6 +461,7 @@
     "abonnés",
     "télécharge",
     "chaîne",
+    "vidéo",
     "À",
     "mon",
     "avis",
@@ -436,6 +470,8 @@
     "nul",
     "genre",
     "surtout",
+    "déçu",
+    "déçue",
     "titre",
     "connaissez",
     "presque",
@@ -463,7 +499,7 @@
       },
       {
        "s": "M",
-       "text": "Celle avec l'actrice canadienne. À mon avis, c'est passionnant."
+       "text": "Celle de l'actrice canadienne. À mon avis, elle est passionnante."
       }
      ],
      "question": "Qu'est-ce que l'homme pense de la série ?",

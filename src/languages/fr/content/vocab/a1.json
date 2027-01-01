@@ -37,7 +37,7 @@
   "id": "fr-w-bonsoir",
   "term": "bonsoir",
   "meaning": {
-   "es": "buenas noches (al saludar)"
+   "es": "buenas noches; buenas tardes (desde las 6 p. m.)"
   },
   "pos": "interjección",
   "examples": [
@@ -47,7 +47,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Para saludar al final de la tarde y de noche. Al irse a dormir se dice bonne nuit."
  },
  {
   "id": "fr-w-au-revoir",
@@ -111,7 +112,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "No cambia: bienvenue para un hombre, una mujer o un grupo."
  },
  {
   "id": "fr-w-merci",
@@ -269,7 +271,7 @@
   "extra": {
    "formas": "messieurs"
   },
-  "notes": "Se pronuncia «mesié». En plural: messieurs."
+  "notes": "Se pronuncia «mösiö» (la r no suena). En plural: messieurs («mesiö»)."
  },
  {
   "id": "fr-w-enchante",
@@ -287,6 +289,22 @@
   "tags": [],
   "level": "A1",
   "notes": "Lo dice un hombre; una mujer escribe enchantée (suena igual)."
+ },
+ {
+  "id": "fr-w-de-rien",
+  "term": "de rien",
+  "meaning": {
+   "es": "de nada"
+  },
+  "pos": "expresión",
+  "examples": [
+   {
+    "text": "Merci, madame ! De rien.",
+    "translation": "¡Gracias, señora! De nada."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
  },
  {
   "id": "fr-w-comment",
@@ -363,8 +381,8 @@
   "pos": "adverbio",
   "examples": [
    {
-    "text": "Ça va mal, merci.",
-    "translation": "Estoy mal, gracias."
+    "text": "Ça va ? Non, ça va mal.",
+    "translation": "¿Qué tal? No, estoy mal."
    }
   ],
   "tags": [],
@@ -635,8 +653,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Salut, c'est mon copain Hugo.",
-    "translation": "Hola, es mi amigo Hugo."
+    "text": "Hugo est un copain de classe.",
+    "translation": "Hugo es un amigo de clase."
    }
   ],
   "tags": [],
@@ -644,7 +662,8 @@
   "extra": {
    "gender": "m",
    "feminine": "copine"
-  }
+  },
+  "notes": "Un copain = un amigo. Mon copain / ma copine suele ser «mi novio / mi novia»."
  },
  {
   "id": "fr-w-classe",
@@ -712,6 +731,135 @@
    {
     "text": "Le cours est à Paris ? Non.",
     "translation": "¿El curso es en París? No."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-et",
+  "term": "et",
+  "meaning": {
+   "es": "y"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "Ana et Paul sont étudiants.",
+    "translation": "Ana y Paul son estudiantes."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "La t nunca suena: «é»."
+ },
+ {
+  "id": "fr-w-ou",
+  "term": "ou",
+  "meaning": {
+   "es": "o"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "Oui ou non ?",
+    "translation": "¿Sí o no?"
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-mais",
+  "term": "mais",
+  "meaning": {
+   "es": "pero"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "Je vais bien, mais je suis fatigué.",
+    "translation": "Estoy bien, pero estoy cansado."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-tres",
+  "term": "très",
+  "meaning": {
+   "es": "muy"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Elle est très contente.",
+    "translation": "Ella está muy contenta."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-beaucoup",
+  "term": "beaucoup",
+  "meaning": {
+   "es": "mucho"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Merci beaucoup !",
+    "translation": "¡Muchas gracias!"
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-aussi",
+  "term": "aussi",
+  "meaning": {
+   "es": "también"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Je suis aussi étudiant.",
+    "translation": "Yo también soy estudiante."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-voici",
+  "term": "voici",
+  "meaning": {
+   "es": "aquí está; este es"
+  },
+  "pos": "expresión",
+  "examples": [
+   {
+    "text": "Voici mon professeur.",
+    "translation": "Este es mi profesor."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-voila",
+  "term": "voilà",
+  "meaning": {
+   "es": "ahí está; listo, eso es"
+  },
+  "pos": "expresión",
+  "examples": [
+   {
+    "text": "Voilà le professeur !",
+    "translation": "¡Ahí está el profesor!"
    }
   ],
   "tags": [],
@@ -959,7 +1107,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "En francés es masculino: un mot."
  },
  {
   "id": "fr-w-facile",
@@ -1131,6 +1280,45 @@
   }
  },
  {
+  "id": "fr-w-etats-unis",
+  "term": "les États-Unis",
+  "meaning": {
+   "es": "Estados Unidos"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Elle vient des États-Unis.",
+    "translation": "Ella viene de Estados Unidos."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m",
+   "plural": "solo plural"
+  }
+ },
+ {
+  "id": "fr-w-allemagne",
+  "term": "l'Allemagne",
+  "meaning": {
+   "es": "Alemania"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "J'habite en Allemagne.",
+    "translation": "Vivo en Alemania."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
   "id": "fr-w-avoir",
   "term": "avoir",
   "meaning": {
@@ -1182,7 +1370,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "También se dice e-mail. Se pronuncia como en inglés: «mel»."
  },
  {
   "id": "fr-w-marie",
@@ -1217,6 +1406,25 @@
   "level": "A1"
  },
  {
+  "id": "fr-w-adresse",
+  "term": "l'adresse",
+  "meaning": {
+   "es": "la dirección (de una casa o de correo)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Quelle est ton adresse ?",
+    "translation": "¿Cuál es tu dirección?"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
   "id": "fr-w-travail",
   "term": "le travail",
   "meaning": {
@@ -1234,7 +1442,8 @@
   "extra": {
    "gender": "m",
    "plural": "travaux"
-  }
+  },
+  "notes": "En plural, les travaux son sobre todo «las obras» (de una calle o una casa)."
  },
  {
   "id": "fr-w-travailler",
@@ -1261,8 +1470,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Qu'est-ce que tu fais ?",
-    "translation": "¿A qué te dedicas?"
+    "text": "Qu'est-ce que tu fais comme travail ?",
+    "translation": "¿En qué trabajas?"
    }
   ],
   "tags": [],
@@ -1286,7 +1495,7 @@
   "extra": {
    "gender": "m"
   },
-  "notes": "Para hombre y para mujer: elle est médecin."
+  "notes": "Para hombre y para mujer: elle est médecin. Al hablarle se dice docteur."
  },
  {
   "id": "fr-w-ingenieur",
@@ -1326,7 +1535,8 @@
   "extra": {
    "gender": "m",
    "feminine": "avocate"
-  }
+  },
+  "notes": "La fruta es siempre masculina: un avocat. Avocate es solo la abogada."
  },
  {
   "id": "fr-w-metier",
@@ -1365,6 +1575,168 @@
   "extra": {
    "gender": "f"
   }
+ },
+ {
+  "id": "fr-w-avec",
+  "term": "avec",
+  "meaning": {
+   "es": "con"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Je parle avec Ana.",
+    "translation": "Hablo con Ana."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-sans",
+  "term": "sans",
+  "meaning": {
+   "es": "sin"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Je suis à Paris sans mon ami.",
+    "translation": "Estoy en París sin mi amigo."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-pour",
+  "term": "pour",
+  "meaning": {
+   "es": "para; por"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "C'est pour toi.",
+    "translation": "Es para ti."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-parce-que",
+  "term": "parce que",
+  "meaning": {
+   "es": "porque"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "J'apprends le français parce que j'habite en France.",
+    "translation": "Aprendo francés porque vivo en Francia."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-donc",
+  "term": "donc",
+  "meaning": {
+   "es": "así que; por eso"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "Je suis colombien, donc je parle espagnol.",
+    "translation": "Soy colombiano, así que hablo español."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-alors",
+  "term": "alors",
+  "meaning": {
+   "es": "entonces; pues"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Alors, ça va ?",
+    "translation": "Entonces, ¿qué tal?"
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-ici",
+  "term": "ici",
+  "meaning": {
+   "es": "aquí; acá"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "J'habite ici.",
+    "translation": "Vivo aquí."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-la-ahi",
+  "term": "là",
+  "meaning": {
+   "es": "ahí; allí"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Le professeur n'est pas là.",
+    "translation": "El profesor no está ahí."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Con tilde es «ahí»; la, sin tilde, es el artículo."
+ },
+ {
+  "id": "fr-w-la-bas",
+  "term": "là-bas",
+  "meaning": {
+   "es": "allá"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Mon ami travaille là-bas, au Canada.",
+    "translation": "Mi amigo trabaja allá, en Canadá."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-on",
+  "term": "on",
+  "meaning": {
+   "es": "nosotros (al hablar); uno, la gente"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "On parle français ici.",
+    "translation": "Aquí se habla francés."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Se conjuga como il: on parle = hablamos; se habla."
  },
  {
   "id": "fr-w-famille",
@@ -1478,9 +1850,10 @@
   "level": "A1",
   "extra": {
    "gender": "m",
-   "plural": "solo plural"
+   "plural": "solo plural",
+   "falseFriend": true
   },
-  "notes": "Mes parents = mis papás. También significa «parientes»."
+  "notes": "No son cualquier «pariente»: mes parents = mis papás. A veces sí significa «parientes»."
  },
  {
   "id": "fr-w-enfant",
@@ -1716,6 +2089,26 @@
   }
  },
  {
+  "id": "fr-w-grands-parents",
+  "term": "les grands-parents",
+  "meaning": {
+   "es": "los abuelos"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Mes grands-parents habitent à Lyon.",
+    "translation": "Mis abuelos viven en Lyon."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m",
+   "plural": "solo plural"
+  }
+ },
+ {
   "id": "fr-w-grand",
   "term": "grand",
   "meaning": {
@@ -1805,7 +2198,7 @@
   "id": "fr-w-joli",
   "term": "joli",
   "meaning": {
-   "es": "bonito; lindo"
+   "es": "lindo; bonito"
   },
   "pos": "adjetivo",
   "examples": [
@@ -1832,7 +2225,7 @@
   ],
   "tags": [],
   "level": "A1",
-  "notes": "Femenino gentille."
+  "notes": "Femenino gentille («jãtiy»). En masculino la l no suena: «jãti»."
  },
  {
   "id": "fr-w-sympa",
@@ -1845,6 +2238,22 @@
    {
     "text": "Ma tante est sympa.",
     "translation": "Mi tía es buena gente."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-pauvre",
+  "term": "pauvre",
+  "meaning": {
+   "es": "pobre"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Il n'est pas pauvre.",
+    "translation": "Él no es pobre."
    }
   ],
   "tags": [],
@@ -1890,7 +2299,7 @@
    "gender": "m",
    "plural": "yeux"
   },
-  "notes": "El plural es irregular: les yeux («lez-yé»)."
+  "notes": "El plural es irregular: les yeux («lez-iö»)."
  },
  {
   "id": "fr-w-brun",
@@ -2018,7 +2427,7 @@
   "id": "fr-w-aimer",
   "term": "aimer",
   "meaning": {
-   "es": "querer; gustar"
+   "es": "gustar; querer; amar"
   },
   "pos": "verbo",
   "examples": [
@@ -2104,8 +2513,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Elle a un caractère drôle.",
-    "translation": "Tiene un carácter chistoso."
+    "text": "Il a un caractère difficile.",
+    "translation": "Tiene un carácter difícil."
    }
   ],
   "tags": [],
@@ -2125,6 +2534,172 @@
    {
     "text": "Ma grand-mère est heureuse.",
     "translation": "Mi abuela es feliz."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-maman",
+  "term": "la maman",
+  "meaning": {
+   "es": "la mamá"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Maman, tu es là ?",
+    "translation": "Mamá, ¿estás ahí?"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
+  "id": "fr-w-papa",
+  "term": "le papa",
+  "meaning": {
+   "es": "el papá"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Papa, tu es fatigué ?",
+    "translation": "Papá, ¿estás cansado?"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m"
+  }
+ },
+ {
+  "id": "fr-w-chez",
+  "term": "chez",
+  "meaning": {
+   "es": "en la casa de; donde (alguien)"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Je suis chez moi.",
+    "translation": "Estoy en mi casa."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-comme",
+  "term": "comme",
+  "meaning": {
+   "es": "como"
+  },
+  "pos": "conjunción",
+  "examples": [
+   {
+    "text": "Je suis étudiant, comme toi.",
+    "translation": "Soy estudiante, como tú."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-puis",
+  "term": "puis",
+  "meaning": {
+   "es": "luego; y después"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Je vais chez Paul, puis chez Léa.",
+    "translation": "Voy donde Paul y luego donde Léa."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-chaque",
+  "term": "chaque",
+  "meaning": {
+   "es": "cada"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Chaque famille a un nom.",
+    "translation": "Cada familia tiene un apellido."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-autre",
+  "term": "autre",
+  "meaning": {
+   "es": "otro"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "J'ai un autre frère.",
+    "translation": "Tengo otro hermano."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-meme",
+  "term": "même",
+  "meaning": {
+   "es": "mismo; hasta"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "C'est le même nom.",
+    "translation": "Es el mismo apellido."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-quelque-chose",
+  "term": "quelque chose",
+  "meaning": {
+   "es": "algo"
+  },
+  "pos": "pronombre",
+  "examples": [
+   {
+    "text": "J'apprends quelque chose en classe.",
+    "translation": "Aprendo algo en clase."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-vers",
+  "term": "vers",
+  "meaning": {
+   "es": "hacia; a eso de"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Je vais vers Paul.",
+    "translation": "Voy hacia Paul."
    }
   ],
   "tags": [],
@@ -2209,7 +2784,7 @@
   ],
   "tags": [],
   "level": "A1",
-  "notes": "La q suena: «sank». Delante de consonante muchos la omiten."
+  "notes": "La q suena: «sẽk». Delante de consonante algunos la omiten."
  },
  {
   "id": "fr-w-six",
@@ -2254,12 +2829,13 @@
   "pos": "número",
   "examples": [
    {
-    "text": "Elle a huit cousins et son frère neuf.",
-    "translation": "Ella tiene ocho primos y su hermano nueve."
+    "text": "J'ai huit cousins et Paul neuf.",
+    "translation": "Tengo ocho primos y Paul nueve."
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "La h no suena y no hay elisión: le huit. La t suena («üit»), salvo delante de consonante."
  },
  {
   "id": "fr-w-neuf",
@@ -2270,12 +2846,13 @@
   "pos": "número",
   "examples": [
    {
-    "text": "Elle a huit cousins et son frère neuf.",
-    "translation": "Ella tiene ocho primos y su hermano nueve."
+    "text": "J'ai huit cousins et Paul neuf.",
+    "translation": "Tengo ocho primos y Paul nueve."
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "La f suena. En neuf ans y neuf heures suena «v»."
  },
  {
   "id": "fr-w-dix",
@@ -2291,7 +2868,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Como six: «dis» solo; «di» delante de consonante; «diz» delante de vocal (dix ans)."
  },
  {
   "id": "fr-w-onze",
@@ -2404,7 +2982,7 @@
   ],
   "tags": [],
   "level": "A1",
-  "notes": "«van». Dix-sept, dix-huit, dix-neuf se forman con guion."
+  "notes": "Se pronuncia «vẽ»: la g y la t no suenan. Dix-sept, dix-huit y dix-neuf se forman con guion."
  },
  {
   "id": "fr-w-age",
@@ -2434,8 +3012,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "J'ai vingt ans.",
-    "translation": "Tengo veinte años."
+    "text": "Mon fils a un an.",
+    "translation": "Mi hijo tiene un año."
    }
   ],
   "tags": [],
@@ -2502,8 +3080,8 @@
   "pos": "número",
   "examples": [
    {
-    "text": "Ma grand-mère a soixante-dix ans.",
-    "translation": "Mi abuela tiene setenta años."
+    "text": "Ma grand-mère a soixante ans.",
+    "translation": "Mi abuela tiene sesenta años."
    }
   ],
   "tags": [],
@@ -2539,8 +3117,8 @@
   "pos": "número",
   "examples": [
    {
-    "text": "J'ai cent amis ? Non !",
-    "translation": "¿Tengo cien amigos? ¡No!"
+    "text": "Il y a cent étudiants dans le cours.",
+    "translation": "Hay cien estudiantes en el curso."
    }
   ],
   "tags": [],
@@ -2718,7 +3296,7 @@
   "examples": [
    {
     "text": "Il est cinq heures moins le quart.",
-    "translation": "Son las cinco menos cuarto."
+    "translation": "Es un cuarto para las cinco."
    }
   ],
   "tags": [],
@@ -2766,7 +3344,7 @@
   "id": "fr-w-soir",
   "term": "le soir",
   "meaning": {
-   "es": "la noche (antes de dormir); la tarde-noche"
+   "es": "la noche (hasta acostarse); el final de la tarde"
   },
   "pos": "sustantivo",
   "examples": [
@@ -2779,7 +3357,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Le soir es cuando uno aún está despierto; la nuit, cuando se duerme."
  },
  {
   "id": "fr-w-jour",
@@ -2962,8 +3541,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Il y a douze mois.",
-    "translation": "Hay doce meses."
+    "text": "Mon bébé a six mois.",
+    "translation": "Mi bebé tiene seis meses."
    }
   ],
   "tags": [],
@@ -3047,7 +3626,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "La s final suena: «mars»."
  },
  {
   "id": "fr-w-avril",
@@ -3273,6 +3853,144 @@
   "level": "A1"
  },
  {
+  "id": "fr-w-date",
+  "term": "la date",
+  "meaning": {
+   "es": "la fecha"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Quelle est la date aujourd'hui ?",
+    "translation": "¿Qué fecha es hoy?"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
+  "id": "fr-w-un-num",
+  "term": "un",
+  "meaning": {
+   "es": "uno"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "Zéro, un, deux, trois !",
+    "translation": "¡Cero, uno, dos, tres!"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "formas": "une"
+  },
+  "notes": "Es también el artículo: un livre, une table."
+ },
+ {
+  "id": "fr-w-dix-sept",
+  "term": "dix-sept",
+  "meaning": {
+   "es": "diecisiete"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "J'ai dix-sept ans.",
+    "translation": "Tengo diecisiete años."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-dix-huit",
+  "term": "dix-huit",
+  "meaning": {
+   "es": "dieciocho"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "Mon cousin a dix-huit ans.",
+    "translation": "Mi primo tiene dieciocho años."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-dix-neuf",
+  "term": "dix-neuf",
+  "meaning": {
+   "es": "diecinueve"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "Nous sommes dix-neuf en classe.",
+    "translation": "Somos diecinueve en la clase."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-vingt-et-un",
+  "term": "vingt et un",
+  "meaning": {
+   "es": "veintiuno"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "Aujourd'hui, c'est le vingt et un juin.",
+    "translation": "Hoy es veintiuno de junio."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Con «et» en 21, 31, 41, 51 y 61; los demás van con guion: vingt-deux."
+ },
+ {
+  "id": "fr-w-soixante-dix",
+  "term": "soixante-dix",
+  "meaning": {
+   "es": "setenta"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "Ma grand-mère a soixante-dix ans.",
+    "translation": "Mi abuela tiene setenta años."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Sesenta y diez. Siguen soixante et onze (71), soixante-douze (72)…"
+ },
+ {
+  "id": "fr-w-quatre-vingt-dix",
+  "term": "quatre-vingt-dix",
+  "meaning": {
+   "es": "noventa"
+  },
+  "pos": "número",
+  "examples": [
+   {
+    "text": "Mon grand-père a quatre-vingt-dix ans.",
+    "translation": "Mi abuelo tiene noventa años."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Cuatro veintes y diez. En Bélgica y Suiza dicen nonante."
+ },
+ {
   "id": "fr-w-se-reveiller",
   "term": "se réveiller",
   "meaning": {
@@ -3359,7 +4077,7 @@
   "id": "fr-w-prendre",
   "term": "prendre",
   "meaning": {
-   "es": "tomar; coger"
+   "es": "tomar; coger (el bus)"
   },
   "pos": "verbo",
   "examples": [
@@ -3440,8 +4158,7 @@
   "level": "A1",
   "extra": {
    "gender": "m",
-   "plural": "bureaux",
-   "falseFriend": true
+   "plural": "bureaux"
   },
   "notes": "No es «buró» de noche: es la oficina o el escritorio."
  },
@@ -3462,7 +4179,8 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "En Francia l'école es la primaria; el bachillerato es le collège y le lycée."
  },
  {
   "id": "fr-w-commencer",
@@ -3583,7 +4301,7 @@
   "id": "fr-w-diner",
   "term": "le dîner",
   "meaning": {
-   "es": "la comida (de la noche)"
+   "es": "la comida (de la noche); la cena"
   },
   "pos": "sustantivo",
   "examples": [
@@ -3602,7 +4320,7 @@
   "id": "fr-w-rentrer",
   "term": "rentrer",
   "meaning": {
-   "es": "volver (a casa)"
+   "es": "volver a casa"
   },
   "pos": "verbo",
   "examples": [
@@ -3666,6 +4384,22 @@
   "level": "A1"
  },
  {
+  "id": "fr-w-diner-v",
+  "term": "dîner",
+  "meaning": {
+   "es": "comer (por la noche); cenar"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Je dîne à huit heures.",
+    "translation": "Como a las ocho de la noche."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
   "id": "fr-w-se-coucher",
   "term": "se coucher",
   "meaning": {
@@ -3701,7 +4435,7 @@
   "id": "fr-w-nuit",
   "term": "la nuit",
   "meaning": {
-   "es": "la noche"
+   "es": "la noche (para dormir)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -3805,6 +4539,22 @@
   "extra": {
    "gender": "f"
   }
+ },
+ {
+  "id": "fr-w-bonne-nuit",
+  "term": "bonne nuit",
+  "meaning": {
+   "es": "buenas noches (al irse a dormir)"
+  },
+  "pos": "expresión",
+  "examples": [
+   {
+    "text": "Bonne nuit, maman !",
+    "translation": "¡Buenas noches, mamá!"
+   }
+  ],
+  "tags": [],
+  "level": "A1"
  },
  {
   "id": "fr-w-toujours",
@@ -3954,6 +4704,23 @@
   "level": "A1"
  },
  {
+  "id": "fr-w-jamais",
+  "term": "jamais",
+  "meaning": {
+   "es": "nunca"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Je ne travaille jamais le dimanche.",
+    "translation": "Nunca trabajo los domingos."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Va con ne: je ne travaille jamais le dimanche."
+ },
+ {
   "id": "fr-w-appartement",
   "term": "l'appartement",
   "meaning": {
@@ -4055,13 +4822,13 @@
   "id": "fr-w-toilettes",
   "term": "les toilettes",
   "meaning": {
-   "es": "el sanitario"
+   "es": "el baño (el sanitario)"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "Où sont les toilettes, s'il vous plaît ?",
-    "translation": "¿Dónde está el sanitario, por favor?"
+    "translation": "¿Dónde está el baño, por favor?"
    }
   ],
   "tags": [],
@@ -4069,7 +4836,8 @@
   "extra": {
    "gender": "f",
    "plural": "solo plural"
-  }
+  },
+  "notes": "Para preguntar por el baño: Où sont les toilettes ? La salle de bains es donde está la ducha."
  },
  {
   "id": "fr-w-jardin",
@@ -4089,6 +4857,38 @@
   "extra": {
    "gender": "m"
   }
+ },
+ {
+  "id": "fr-w-entre",
+  "term": "entre",
+  "meaning": {
+   "es": "entre (dos cosas)"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Ma chambre est entre la cuisine et le salon.",
+    "translation": "Mi habitación está entre la cocina y la sala."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-derriere",
+  "term": "derrière",
+  "meaning": {
+   "es": "detrás de"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "La cuisine est derrière le salon.",
+    "translation": "La cocina está detrás de la sala."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
  },
  {
   "id": "fr-w-table",
@@ -4164,7 +4964,8 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "En francés es femenino: une armoire."
  },
  {
   "id": "fr-w-lampe",
@@ -4227,13 +5028,46 @@
   "id": "fr-w-il-y-a",
   "term": "il y a",
   "meaning": {
-   "es": "hay"
+   "es": "hay; hace (tiempo)"
   },
   "pos": "expresión",
   "examples": [
    {
     "text": "Il y a une table dans la cuisine.",
     "translation": "Hay una mesa en la cocina."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Il y a une table = hay una mesa. Il y a deux jours = hace dos días."
+ },
+ {
+  "id": "fr-w-sur-prep",
+  "term": "sur",
+  "meaning": {
+   "es": "sobre; encima de"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Il y a une photo sur la table.",
+    "translation": "Hay una foto sobre la mesa."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-sous",
+  "term": "sous",
+  "meaning": {
+   "es": "debajo de"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Il y a une chaise sous la fenêtre.",
+    "translation": "Hay una silla debajo de la ventana."
    }
   ],
   "tags": [],
@@ -4345,7 +5179,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Le premier étage es el segundo piso colombiano: la planta baja es le rez-de-chaussée."
  },
  {
   "id": "fr-w-en-haut",
@@ -4380,10 +5215,42 @@
   "level": "A1"
  },
  {
+  "id": "fr-w-dans",
+  "term": "dans",
+  "meaning": {
+   "es": "en; dentro de"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Je suis dans la cuisine.",
+    "translation": "Estoy en la cocina."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-devant",
+  "term": "devant",
+  "meaning": {
+   "es": "delante de"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Le jardin est devant la maison.",
+    "translation": "El jardín está delante de la casa."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
   "id": "fr-w-louer",
   "term": "louer",
   "meaning": {
-   "es": "alquilar"
+   "es": "arrendar; alquilar"
   },
   "pos": "verbo",
   "examples": [
@@ -4466,7 +5333,8 @@
   "level": "A1",
   "extra": {
    "falseFriend": true
-  }
+  },
+  "notes": "Después del sustantivo es «limpio» (une chambre propre); antes, «propio» (ma propre chambre)."
  },
  {
   "id": "fr-w-sale",
@@ -4581,7 +5449,7 @@
   "id": "fr-w-sac",
   "term": "le sac",
   "meaning": {
-   "es": "el bolso; la maleta de mano"
+   "es": "el bolso; la bolsa"
   },
   "pos": "sustantivo",
   "examples": [
@@ -4613,7 +5481,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "De téléphone portable. También puede ser el computador portátil (l'ordinateur portable)."
  },
  {
   "id": "fr-w-ranger",
@@ -4629,10 +5498,7 @@
    }
   ],
   "tags": [],
-  "level": "A1",
-  "extra": {
-   "falseFriend": true
-  }
+  "level": "A1"
  },
  {
   "id": "fr-w-trouver",
@@ -4654,7 +5520,7 @@
   "id": "fr-w-mettre",
   "term": "mettre",
   "meaning": {
-   "es": "poner"
+   "es": "poner; ponerse (ropa)"
   },
   "pos": "verbo",
   "examples": [
@@ -4729,8 +5595,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Je prends de la confiture.",
-    "translation": "Me como mermelada."
+    "text": "Je mange du pain avec de la confiture.",
+    "translation": "Como pan con mermelada."
    }
   ],
   "tags": [],
@@ -4797,7 +5663,7 @@
    "gender": "m",
    "plural": "œufs"
   },
-  "notes": "Œuf suena «euf»; en plural, œufs suena «eu»."
+  "notes": "Œuf suena «öf»; en plural, œufs suena «ö»."
  },
  {
   "id": "fr-w-jus",
@@ -4808,8 +5674,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Un jus d'orange, s'il vous plaît.",
-    "translation": "Un jugo de naranja, por favor."
+    "text": "Un jus de fruit, s'il vous plaît.",
+    "translation": "Un jugo de fruta, por favor."
    }
   ],
   "tags": [],
@@ -4961,8 +5827,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Un poulet avec des frites !",
-    "translation": "¡Un pollo con papas fritas!"
+    "text": "Les enfants aiment les frites.",
+    "translation": "A los niños les gustan las papas fritas."
    }
   ],
   "tags": [],
@@ -5048,7 +5914,7 @@
    "gender": "f",
    "plural": "eaux"
   },
-  "notes": "En francés es femenino: l'eau est froide."
+  "notes": "Femenino, como «agua» en español, pero con l' y no «le»: l'eau est froide."
  },
  {
   "id": "fr-w-vin",
@@ -5114,7 +5980,7 @@
   "examples": [
    {
     "text": "Un verre de vin, merci.",
-    "translation": "Un vaso de vino, gracias."
+    "translation": "Una copa de vino, gracias."
    }
   ],
   "tags": [],
@@ -5162,10 +6028,30 @@
   }
  },
  {
+  "id": "fr-w-orange",
+  "term": "l'orange",
+  "meaning": {
+   "es": "la naranja"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Je mange une orange.",
+    "translation": "Me como una naranja."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  },
+  "notes": "En francés es femenino: une orange."
+ },
+ {
   "id": "fr-w-carte",
   "term": "la carte",
   "meaning": {
-   "es": "la carta; el menú; la tarjeta"
+   "es": "la carta (del restaurante); la tarjeta; el mapa"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5177,8 +6063,10 @@
   "tags": [],
   "level": "A1",
   "extra": {
-   "gender": "f"
-  }
+   "gender": "f",
+   "falseFriend": true
+  },
+  "notes": "No es una carta de correo: esa es la lettre."
  },
  {
   "id": "fr-w-commander",
@@ -5239,26 +6127,27 @@
   "id": "fr-w-plat",
   "term": "le plat",
   "meaning": {
-   "es": "el plato"
+   "es": "el plato (la comida que se sirve)"
   },
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Le plat est petit.",
-    "translation": "El plato es pequeño."
+    "text": "Le plat du jour, c'est du poulet.",
+    "translation": "El plato del día es pollo."
    }
   ],
   "tags": [],
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "El plato donde se come es l'assiette."
  },
  {
   "id": "fr-w-entree",
   "term": "l'entrée",
   "meaning": {
-   "es": "la entrada"
+   "es": "la entrada (el primer plato; la puerta de acceso)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5277,7 +6166,7 @@
   "id": "fr-w-menu",
   "term": "le menu",
   "meaning": {
-   "es": "el menú del día"
+   "es": "el menú del día (a precio fijo)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -5290,7 +6179,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "La lista de todos los platos es la carte; le menu es entrada, plato y postre a precio fijo."
  },
  {
   "id": "fr-w-repas",
@@ -5327,6 +6217,26 @@
   ],
   "tags": [],
   "level": "A1"
+ },
+ {
+  "id": "fr-w-dessert",
+  "term": "le dessert",
+  "meaning": {
+   "es": "el postre"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Comme dessert, une pomme.",
+    "translation": "De postre, una manzana."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m"
+  },
+  "notes": "No es el desierto, que es le désert (con una sola s, que suena con zumbido)."
  },
  {
   "id": "fr-w-avoir-faim",
@@ -5425,7 +6335,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Encore un café = otro café. Pas encore = todavía no."
  },
  {
   "id": "fr-w-seulement",
@@ -5518,7 +6429,8 @@
   "extra": {
    "gender": "f",
    "falseFriend": true
-  }
+  },
+  "notes": "No es «ropa» (les vêtements): es el vestido de mujer."
  },
  {
   "id": "fr-w-jupe",
@@ -5556,7 +6468,8 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "No es «vestido» (la robe) ni «chaleco» (le gilet)."
  },
  {
   "id": "fr-w-chaussures",
@@ -5597,6 +6510,46 @@
    "gender": "m",
    "plural": "manteaux"
   }
+ },
+ {
+  "id": "fr-w-pull",
+  "term": "le pull",
+  "meaning": {
+   "es": "el saco; el suéter"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Je cherche un pull.",
+    "translation": "Busco un saco."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m"
+  },
+  "notes": "Se pronuncia «pül»."
+ },
+ {
+  "id": "fr-w-jean",
+  "term": "le jean",
+  "meaning": {
+   "es": "el jean"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Elle porte un jean.",
+    "translation": "Ella lleva un jean."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m"
+  },
+  "notes": "Se pronuncia como en inglés: «djin»."
  },
  {
   "id": "fr-w-couleur",
@@ -5735,6 +6688,39 @@
   ],
   "tags": [],
   "level": "A1"
+ },
+ {
+  "id": "fr-w-rose",
+  "term": "rose",
+  "meaning": {
+   "es": "rosado"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Elle porte une jupe rose.",
+    "translation": "Ella lleva una falda rosada."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-marron",
+  "term": "marron",
+  "meaning": {
+   "es": "café; marrón"
+  },
+  "pos": "adjetivo",
+  "examples": [
+   {
+    "text": "Il a les yeux marron.",
+    "translation": "Tiene los ojos cafés."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "No cambia en femenino ni en plural: des chaussures marron."
  },
  {
   "id": "fr-w-magasin",
@@ -5962,7 +6948,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "No cambia nunca: des chaussures bon marché. En la calle se oye más pas cher."
  },
  {
   "id": "fr-w-caisse",
@@ -5987,7 +6974,7 @@
   "id": "fr-w-ticket",
   "term": "le ticket",
   "meaning": {
-   "es": "el recibo; el tiquete"
+   "es": "el tiquete (de metro o bus); el recibo (de caja)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -6127,13 +7114,13 @@
   "id": "fr-w-courses",
   "term": "les courses",
   "meaning": {
-   "es": "las compras (del mercado)"
+   "es": "las compras de comida (el mercado)"
   },
   "pos": "sustantivo",
   "examples": [
    {
     "text": "Je fais les courses le samedi.",
-    "translation": "Hago las compras los sábados."
+    "translation": "Hago mercado los sábados."
    }
   ],
   "tags": [],
@@ -6141,7 +7128,8 @@
   "extra": {
    "gender": "f",
    "plural": "solo plural"
-  }
+  },
+  "notes": "Faire les courses = hacer mercado."
  },
  {
   "id": "fr-w-rue",
@@ -6166,7 +7154,7 @@
   "id": "fr-w-place",
   "term": "la place",
   "meaning": {
-   "es": "la plaza; el puesto"
+   "es": "la plaza; el puesto (en un bus, un cine)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -6204,7 +7192,7 @@
   "id": "fr-w-poste",
   "term": "la poste",
   "meaning": {
-   "es": "el correo"
+   "es": "la oficina de correos"
   },
   "pos": "sustantivo",
   "examples": [
@@ -6217,7 +7205,8 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "Es femenino. Le poste (masculino) es otra palabra: el puesto de trabajo."
  },
  {
   "id": "fr-w-eglise",
@@ -6533,7 +7522,11 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "extra": {
+   "falseFriend": true
+  },
+  "notes": "No es «demandar»: es preguntar algo o pedir algo a alguien."
  },
  {
   "id": "fr-w-librairie",
@@ -6551,8 +7544,7 @@
   "tags": [],
   "level": "A1",
   "extra": {
-   "gender": "f",
-   "falseFriend": true
+   "gender": "f"
   },
   "notes": "Una librairie vende libros; una bibliothèque los presta."
  },
@@ -6586,7 +7578,11 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "extra": {
+   "falseFriend": true
+  },
+  "notes": "No es «montar» (un caballo = monter à cheval): es subir o subirse."
  },
  {
   "id": "fr-w-arret",
@@ -6616,8 +7612,8 @@
   "pos": "verbo",
   "examples": [
    {
-    "text": "Vous changez à la station Montmartre.",
-    "translation": "Usted hace trasbordo en la estación Montmartre."
+    "text": "Vous changez à la station Gambetta.",
+    "translation": "Usted hace trasbordo en la estación Gambetta."
    }
   ],
   "tags": [],
@@ -6659,7 +7655,28 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "En francés es femenino: une voiture."
+ },
+ {
+  "id": "fr-w-station",
+  "term": "la station",
+  "meaning": {
+   "es": "la estación (de metro)"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Je descends à la station Gambetta.",
+    "translation": "Me bajo en la estación Gambetta."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  },
+  "notes": "La del tren es la gare; la del bus, l'arrêt."
  },
  {
   "id": "fr-w-jouer",
@@ -6675,7 +7692,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Jouer au foot (deporte, juego); jouer de la guitare (instrumento)."
  },
  {
   "id": "fr-w-nager",
@@ -6733,7 +7751,7 @@
   "id": "fr-w-gagner",
   "term": "gagner",
   "meaning": {
-   "es": "ganar"
+   "es": "ganar (un partido; plata)"
   },
   "pos": "verbo",
   "examples": [
@@ -6942,7 +7960,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "En francés es masculino. No es «romano» (romain)."
  },
  {
   "id": "fr-w-detester",
@@ -7057,7 +8076,7 @@
   "examples": [
    {
     "text": "J'aime la randonnée.",
-    "translation": "Me gusta caminar por el monte."
+    "translation": "Me gustan las caminatas."
    }
   ],
   "tags": [],
@@ -7065,6 +8084,26 @@
   "extra": {
    "gender": "f"
   }
+ },
+ {
+  "id": "fr-w-film",
+  "term": "le film",
+  "meaning": {
+   "es": "la película"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "J'aime ce film.",
+    "translation": "Me gusta esta película."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m"
+  },
+  "notes": "En francés es masculino."
  },
  {
   "id": "fr-w-pouvoir",
@@ -7166,7 +8205,7 @@
   "id": "fr-w-temps",
   "term": "le temps",
   "meaning": {
-   "es": "el tiempo"
+   "es": "el tiempo (las horas; el clima)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7179,7 +8218,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "La p y la s no suenan: «tã». No cambia en plural."
  },
  {
   "id": "fr-w-d-accord",
@@ -7243,7 +8283,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Il fait chaud = hace calor. J'ai chaud = tengo calor (con avoir, nunca être)."
  },
  {
   "id": "fr-w-froid",
@@ -7313,7 +8354,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Solo se usa con il: il pleut = llueve; il a plu = llovió."
  },
  {
   "id": "fr-w-neige",
@@ -7352,6 +8394,23 @@
   "extra": {
    "gender": "m"
   }
+ },
+ {
+  "id": "fr-w-neiger",
+  "term": "neiger",
+  "meaning": {
+   "es": "nevar"
+  },
+  "pos": "verbo",
+  "examples": [
+   {
+    "text": "Il neige en janvier.",
+    "translation": "Nieva en enero."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Solo se usa con il: il neige = nieva."
  },
  {
   "id": "fr-w-saison",
@@ -7631,7 +8690,8 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "À la campagne = en el campo. También significa «campaña»."
  },
  {
   "id": "fr-w-pique-nique",
@@ -7656,7 +8716,7 @@
   "id": "fr-w-billet",
   "term": "le billet",
   "meaning": {
-   "es": "el tiquete; el billete"
+   "es": "el tiquete (de tren, avión, cine); el billete (de plata)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7669,7 +8729,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Para metro y bus se dice le ticket."
  },
  {
   "id": "fr-w-train",
@@ -7726,7 +8787,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "También significa «el robo»; el contexto lo aclara."
  },
  {
   "id": "fr-w-aller-retour",
@@ -7802,10 +8864,43 @@
   "level": "A1"
  },
  {
+  "id": "fr-w-ou-donde",
+  "term": "où",
+  "meaning": {
+   "es": "dónde"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Où est le train ?",
+    "translation": "¿Dónde está el tren?"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Con tilde es «dónde»; ou, sin tilde, es «o»."
+ },
+ {
+  "id": "fr-w-quand",
+  "term": "quand",
+  "meaning": {
+   "es": "cuándo"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Quand est-ce que tu pars ?",
+    "translation": "¿Cuándo te vas?"
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
   "id": "fr-w-quai",
   "term": "le quai",
   "meaning": {
-   "es": "el andén"
+   "es": "el andén (de la estación)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -7944,14 +9039,51 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Où est l'horaire des trains ?",
-    "translation": "¿Dónde está el horario de los trenes?"
+    "text": "Où sont les horaires des trains ?",
+    "translation": "¿Dónde están los horarios de los trenes?"
    }
   ],
   "tags": [],
   "level": "A1",
   "extra": {
    "gender": "m"
+  }
+ },
+ {
+  "id": "fr-w-pourquoi",
+  "term": "pourquoi",
+  "meaning": {
+   "es": "por qué"
+  },
+  "pos": "adverbio",
+  "examples": [
+   {
+    "text": "Pourquoi est-ce que tu attends ?",
+    "translation": "¿Por qué estás esperando?"
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "notes": "Se responde con parce que (porque)."
+ },
+ {
+  "id": "fr-w-bateau",
+  "term": "le bateau",
+  "meaning": {
+   "es": "el barco"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Le bateau part à midi.",
+    "translation": "El barco sale a mediodía."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "m",
+   "plural": "bateaux"
   }
  },
  {
@@ -8030,10 +9162,29 @@
   }
  },
  {
+  "id": "fr-w-reception",
+  "term": "la réception",
+  "meaning": {
+   "es": "la recepción"
+  },
+  "pos": "sustantivo",
+  "examples": [
+   {
+    "text": "Je suis à la réception.",
+    "translation": "Estoy en la recepción."
+   }
+  ],
+  "tags": [],
+  "level": "A1",
+  "extra": {
+   "gender": "f"
+  }
+ },
+ {
   "id": "fr-w-revenir",
   "term": "revenir",
   "meaning": {
-   "es": "volver; regresar"
+   "es": "regresar (volver aquí)"
   },
   "pos": "verbo",
   "examples": [
@@ -8062,7 +9213,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Casi siempre en plural: demander des renseignements."
  },
  {
   "id": "fr-w-sortie",
@@ -8237,7 +9389,7 @@
   "id": "fr-w-ventre",
   "term": "le ventre",
   "meaning": {
-   "es": "la barriga"
+   "es": "la barriga; el estómago"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8358,8 +9510,8 @@
   "pos": "sustantivo",
   "examples": [
    {
-    "text": "Il a un cœur de vingt ans !",
-    "translation": "¡Tiene un corazón de veinte años!"
+    "text": "Le médecin écoute mon cœur.",
+    "translation": "El médico me escucha el corazón."
    }
   ],
   "tags": [],
@@ -8484,7 +9636,7 @@
   "id": "fr-w-avoir-mal",
   "term": "avoir mal",
   "meaning": {
-   "es": "tener dolor; doler"
+   "es": "doler; tener dolor (de)"
   },
   "pos": "expresión",
   "examples": [
@@ -8494,7 +9646,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Se usa con à: J'ai mal à la tête = me duele la cabeza."
  },
  {
   "id": "fr-w-rendez-vous",
@@ -8554,7 +9707,7 @@
   "id": "fr-w-falloir",
   "term": "falloir",
   "meaning": {
-   "es": "ser necesario (il faut)"
+   "es": "haber que; hacer falta"
   },
   "pos": "verbo",
   "examples": [
@@ -8564,7 +9717,8 @@
    }
   ],
   "tags": [],
-  "level": "A1"
+  "level": "A1",
+  "notes": "Solo existe con il: il faut dormir = hay que dormir."
  },
  {
   "id": "fr-w-devoir",
@@ -8646,7 +9800,7 @@
   "examples": [
    {
     "text": "Il ne faut pas fumer.",
-    "translation": "No hay que fumar."
+    "translation": "No se debe fumar."
    }
   ],
   "tags": [],
@@ -8656,7 +9810,7 @@
   "id": "fr-w-sommeil",
   "term": "le sommeil",
   "meaning": {
-   "es": "el sueño (dormir)"
+   "es": "el sueño (ganas de dormir)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8669,7 +9823,8 @@
   "level": "A1",
   "extra": {
    "gender": "m"
-  }
+  },
+  "notes": "Avoir sommeil = tener sueño. Lo que se sueña es le rêve."
  },
  {
   "id": "fr-w-fort",
@@ -8754,13 +9909,13 @@
   ],
   "tags": [],
   "level": "A1",
-  "notes": "La semaine dernière = la semana pasada."
+  "notes": "La semaine dernière = la semana pasada. Le dernier jour = el último día."
  },
  {
   "id": "fr-w-passer",
   "term": "passer",
   "meaning": {
-   "es": "pasar"
+   "es": "pasar (un día, las vacaciones; por un lugar)"
   },
   "pos": "verbo",
   "examples": [
@@ -8776,7 +9931,7 @@
   "id": "fr-w-journee",
   "term": "la journée",
   "meaning": {
-   "es": "el día (su duración)"
+   "es": "la jornada; el día (su duración)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -8827,7 +9982,7 @@
   "id": "fr-w-rencontrer",
   "term": "rencontrer",
   "meaning": {
-   "es": "encontrarse con; conocer (a alguien)"
+   "es": "conocer (a alguien por primera vez); encontrarse con"
   },
   "pos": "verbo",
   "examples": [
@@ -8919,8 +10074,10 @@
   "tags": [],
   "level": "A1",
   "extra": {
-   "gender": "f"
-  }
+   "gender": "f",
+   "falseFriend": true
+  },
+  "notes": "No es «novela» (le roman). Les nouvelles = las noticias."
  },
  {
   "id": "fr-w-ecrire",
@@ -8997,7 +10154,7 @@
   "id": "fr-w-soiree",
   "term": "la soirée",
   "meaning": {
-   "es": "la noche; la fiesta (de noche)"
+   "es": "la velada; la noche (su duración); la fiesta (de noche)"
   },
   "pos": "sustantivo",
   "examples": [
@@ -9010,7 +10167,8 @@
   "level": "A1",
   "extra": {
    "gender": "f"
-  }
+  },
+  "notes": "Como jour y journée: le soir es el momento; la soirée, lo que dura."
  },
  {
   "id": "fr-w-se-promener",
@@ -9039,6 +10197,38 @@
    {
     "text": "On s'est bien amusés !",
     "translation": "¡Nos divertimos mucho!"
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-apres",
+  "term": "après",
+  "meaning": {
+   "es": "después (de)"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Après la fête, je suis rentré.",
+    "translation": "Después de la fiesta, volví a la casa."
+   }
+  ],
+  "tags": [],
+  "level": "A1"
+ },
+ {
+  "id": "fr-w-avant",
+  "term": "avant",
+  "meaning": {
+   "es": "antes (de)"
+  },
+  "pos": "preposición",
+  "examples": [
+   {
+    "text": "Avant la fête, j'ai pris une douche.",
+    "translation": "Antes de la fiesta, me duché."
    }
   ],
   "tags": [],

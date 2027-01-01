@@ -27,7 +27,7 @@ Con *que* la frase sigue en **indicativo**: *Je trouve que la fin **est** réuss
 ## Ejemplos
 
 ```ejemplos
-Je trouve que l'intrigue est trop simple. | Me parece que la trama es demasiado simple.
+Je trouve cette intrigue trop simple. | Esta trama me parece demasiado simple.
 À mon avis, le doublage a beaucoup de défauts. | En mi opinión, el doblaje tiene muchos defectos.
 Selon moi, ce disque est un chef-d'œuvre. | Para mí, este disco es una obra maestra.
 Je pense que cette série aura beaucoup de succès. | Creo que esta serie tendrá mucho éxito.

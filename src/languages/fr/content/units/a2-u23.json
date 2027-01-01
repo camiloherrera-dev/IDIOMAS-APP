@@ -34,7 +34,7 @@
     },
     {
      "text": "L'appartement a trois [pièces].",
-     "tr": "El apartamento tiene tres cuartos."
+     "tr": "El apartamento tiene tres habitaciones."
     },
     {
      "text": "Je cherche une chambre [meublée].",
@@ -68,7 +68,15 @@
    "kind": "vocab",
    "vocab": [
     "fr-w-entrer",
-    "fr-w-bout"
+    "fr-w-bout",
+    "fr-w-lumiere",
+    "fr-w-sombre",
+    "fr-w-spacieux",
+    "fr-w-ensoleille",
+    "fr-w-placard",
+    "fr-w-donner-sur",
+    "fr-w-agence",
+    "fr-w-dedans"
    ],
    "drill": true,
    "sentences": [
@@ -79,6 +87,70 @@
     {
      "text": "La salle de bains est au [bout] à gauche.",
      "tr": "El baño está al final a la izquierda."
+    },
+    {
+     "text": "Il y a beaucoup de [lumière] dans le salon.",
+     "tr": "Hay mucha luz en la sala."
+    },
+    {
+     "text": "La [lumière] ne marche pas.",
+     "tr": "La luz no funciona."
+    },
+    {
+     "text": "La chambre est très [sombre].",
+     "tr": "El cuarto es muy oscuro."
+    },
+    {
+     "text": "C'est un appartement [sombre].",
+     "tr": "Es un apartamento oscuro."
+    },
+    {
+     "text": "Le salon est [spacieux].",
+     "tr": "La sala es amplia."
+    },
+    {
+     "text": "C'est une cuisine [spacieuse].",
+     "tr": "Es una cocina espaciosa."
+    },
+    {
+     "text": "J'ai une chambre [ensoleillée].",
+     "tr": "Tengo un cuarto soleado."
+    },
+    {
+     "text": "Le jardin est très [ensoleillé].",
+     "tr": "El jardín es muy soleado."
+    },
+    {
+     "text": "Il y a un grand [placard] dans la chambre.",
+     "tr": "Hay un clóset grande en la habitación."
+    },
+    {
+     "text": "Mes draps sont dans le [placard].",
+     "tr": "Mis sábanas están en el clóset."
+    },
+    {
+     "text": "La fenêtre [donne] [sur] la rue.",
+     "tr": "La ventana da a la calle."
+    },
+    {
+     "text": "Ma chambre [donne] [sur] le jardin.",
+     "tr": "Mi cuarto da al jardín."
+    },
+    {
+     "text": "J'ai trouvé l'appartement avec une [agence].",
+     "tr": "Encontré el apartamento con una inmobiliaria."
+    },
+    {
+     "text": "[L'agence] est fermée le lundi.",
+     "tr": "La inmobiliaria está cerrada los lunes."
+    },
+    {
+     "text": "J'ouvre le placard : il n'y a rien [dedans].",
+     "tr": "Abro el clóset: no hay nada adentro."
+    },
+    {
+     "text": "Prends la boîte, la clé est [dedans].",
+     "tr": "Coge la caja, la llave está adentro."
     }
    ],
    "choices": [
@@ -90,12 +162,18 @@
     "annonce",
     "Entrez",
     "bout",
-    "l'informatique",
-    "recherche",
-    "élèves",
-    "exposé",
-    "mémoire",
-    "stylo"
+    "lumière",
+    "sombre",
+    "spacieux",
+    "spacieuse",
+    "ensoleillée",
+    "ensoleillé",
+    "placard",
+    "donne",
+    "sur",
+    "agence",
+    "L'agence",
+    "dedans"
    ]
   },
   {
@@ -122,6 +200,10 @@
     {
      "text": "[L'escalier] est à droite.",
      "tr": "La escalera está a la derecha."
+    },
+    {
+     "text": "[L'ascenseur] est à côté de [l'escalier].",
+     "tr": "El ascensor está al lado de la escalera."
     },
     {
      "text": "Les toilettes sont au bout du [couloir].",
@@ -153,8 +235,22 @@
     "annonce",
     "Entrez",
     "bout",
+    "lumière",
+    "sombre",
+    "spacieux",
+    "spacieuse",
+    "ensoleillée",
+    "ensoleillé",
+    "placard",
+    "donne",
+    "sur",
+    "agence",
+    "L'agence",
+    "dedans",
     "rez-de-chaussée",
     "L'escalier",
+    "L'ascenseur",
+    "l'escalier",
     "couloir",
     "toit",
     "plafond",
@@ -174,7 +270,9 @@
     "fr-w-carton",
     "fr-w-camion",
     "fr-w-meuble",
-    "fr-w-s-installer"
+    "fr-w-s-installer",
+    "fr-w-dessus",
+    "fr-w-dessous"
    ],
    "drill": true,
    "sentences": [
@@ -195,8 +293,28 @@
      "tr": "Este mueble es demasiado grande para la sala."
     },
     {
+     "text": "Tu peux [m'aider] avec ce [carton] ?",
+     "tr": "¿Me puedes ayudar con esta caja?"
+    },
+    {
      "text": "Ils [s'installent] à Lyon.",
      "tr": "Se instalan en Lyon."
+    },
+    {
+     "text": "Voici la table : mets le carton [dessus].",
+     "tr": "Aquí está la mesa: pon la caja encima."
+    },
+    {
+     "text": "Ce carton est très lourd, ne mets rien [dessus].",
+     "tr": "Esta caja pesa mucho, no le pongas nada encima."
+    },
+    {
+     "text": "Voici le lit, mes chaussures sont [dessous].",
+     "tr": "Ahí está la cama, mis zapatos están debajo."
+    },
+    {
+     "text": "Soulève le meuble, il y a une clé [dessous].",
+     "tr": "Levanta el mueble, hay una llave debajo."
     }
    ],
    "choices": [
@@ -208,8 +326,22 @@
     "annonce",
     "Entrez",
     "bout",
+    "lumière",
+    "sombre",
+    "spacieux",
+    "spacieuse",
+    "ensoleillée",
+    "ensoleillé",
+    "placard",
+    "donne",
+    "sur",
+    "agence",
+    "L'agence",
+    "dedans",
     "rez-de-chaussée",
     "L'escalier",
+    "L'ascenseur",
+    "l'escalier",
     "couloir",
     "toit",
     "plafond",
@@ -219,7 +351,10 @@
     "carton",
     "camion",
     "meuble",
-    "s'installent"
+    "m'aider",
+    "s'installent",
+    "dessus",
+    "dessous"
    ]
   },
   {
@@ -277,7 +412,14 @@
    "vocab": [
     "fr-w-tranquille",
     "fr-w-deranger",
-    "fr-w-emprunter"
+    "fr-w-emprunter",
+    "fr-w-frapper",
+    "fr-w-au-dessus",
+    "fr-w-en-dessous",
+    "fr-w-rendre-visite",
+    "fr-w-aimable",
+    "fr-w-boite-aux-lettres",
+    "fr-w-plusieurs"
    ],
    "drill": true,
    "sentences": [
@@ -294,8 +436,64 @@
      "tr": "¿Me prestas tu bicicleta?"
     },
     {
-     "text": "Excusez-moi de vous [déranger].",
-     "tr": "Disculpe que lo moleste."
+     "text": "Quelqu'un [frappe] à la porte.",
+     "tr": "Alguien toca a la puerta."
+    },
+    {
+     "text": "[Frappez] avant d'entrer.",
+     "tr": "Toque antes de entrar."
+    },
+    {
+     "text": "La voisine habite [au-dessus].",
+     "tr": "La vecina vive arriba."
+    },
+    {
+     "text": "Il y a un appartement [au-dessus] de la boulangerie.",
+     "tr": "Hay un apartamento encima de la panadería."
+    },
+    {
+     "text": "Ma grand-mère habite [en] [dessous].",
+     "tr": "Mi abuela vive abajo."
+    },
+    {
+     "text": "La cave est [en] [dessous] de la cuisine.",
+     "tr": "El sótano está debajo de la cocina."
+    },
+    {
+     "text": "Je vais [rendre] [visite] à ma voisine.",
+     "tr": "Voy a visitar a mi vecina."
+    },
+    {
+     "text": "Nous [rendons] [visite] à mes grands-parents le dimanche.",
+     "tr": "Visitamos a mis abuelos los domingos."
+    },
+    {
+     "text": "Le propriétaire est très [aimable].",
+     "tr": "El dueño es muy amable."
+    },
+    {
+     "text": "Notre voisine est toujours [aimable].",
+     "tr": "Nuestra vecina siempre es amable."
+    },
+    {
+     "text": "La [boîte] [aux] [lettres] est en bas.",
+     "tr": "El buzón está abajo."
+    },
+    {
+     "text": "Il y a une lettre dans la [boîte] [aux] [lettres].",
+     "tr": "Hay una carta en el buzón."
+    },
+    {
+     "text": "J'ai [plusieurs] voisins très gentils.",
+     "tr": "Tengo varios vecinos muy amables."
+    },
+    {
+     "text": "Il y a [plusieurs] appartements dans l'immeuble.",
+     "tr": "Hay varios apartamentos en el edificio."
+    },
+    {
+     "text": "Je ne veux pas vous [déranger].",
+     "tr": "No quiero molestarlo."
     }
    ],
    "choices": [
@@ -307,8 +505,22 @@
     "annonce",
     "Entrez",
     "bout",
+    "lumière",
+    "sombre",
+    "spacieux",
+    "spacieuse",
+    "ensoleillée",
+    "ensoleillé",
+    "placard",
+    "donne",
+    "sur",
+    "agence",
+    "L'agence",
+    "dedans",
     "rez-de-chaussée",
     "L'escalier",
+    "L'ascenseur",
+    "l'escalier",
     "couloir",
     "toit",
     "plafond",
@@ -318,11 +530,26 @@
     "carton",
     "camion",
     "meuble",
+    "m'aider",
     "s'installent",
+    "dessus",
+    "dessous",
     "voisine",
     "tranquille",
     "déranger",
-    "emprunter"
+    "emprunter",
+    "frappe",
+    "Frappez",
+    "au-dessus",
+    "en",
+    "rendre",
+    "visite",
+    "rendons",
+    "aimable",
+    "boîte",
+    "aux",
+    "lettres",
+    "plusieurs"
    ]
   },
   {
@@ -423,8 +650,22 @@
     "annonce",
     "Entrez",
     "bout",
+    "lumière",
+    "sombre",
+    "spacieux",
+    "spacieuse",
+    "ensoleillée",
+    "ensoleillé",
+    "placard",
+    "donne",
+    "sur",
+    "agence",
+    "L'agence",
+    "dedans",
     "rez-de-chaussée",
     "L'escalier",
+    "L'ascenseur",
+    "l'escalier",
     "couloir",
     "toit",
     "plafond",
@@ -434,11 +675,26 @@
     "carton",
     "camion",
     "meuble",
+    "m'aider",
     "s'installent",
+    "dessus",
+    "dessous",
     "voisine",
     "tranquille",
     "déranger",
     "emprunter",
+    "frappe",
+    "Frappez",
+    "au-dessus",
+    "en",
+    "rendre",
+    "visite",
+    "rendons",
+    "aimable",
+    "boîte",
+    "aux",
+    "lettres",
+    "plusieurs",
     "fuite",
     "robinet",
     "chauffage",
@@ -555,8 +811,8 @@
     {
      "type": "reading",
      "title": "Un nouveau départ",
-     "text": "Sophie a quitté sa petite chambre samedi. Maintenant, elle habite dans un vieil immeuble près du parc. Son appartement est au troisième étage et il n'y a pas d'ascenseur. Le déménagement a été difficile : elle avait beaucoup de cartons et quelques meubles très grands. Heureusement, son voisin, Karim, l'a aidée. Il y a encore un problème : le chauffage est en panne. Le propriétaire va envoyer quelqu'un lundi.",
-     "tr": "Sophie dejó su pequeño cuarto el sábado. Ahora vive en un edificio viejo cerca del parque. Su apartamento está en el tercer piso y no hay ascensor. El trasteo fue difícil: tenía muchas cajas y unos cuantos muebles muy grandes. Por suerte su vecino, Karim, la ayudó. Todavía hay un problema: la calefacción está dañada. El dueño va a mandar a alguien el lunes.",
+     "text": "Sophie a quitté sa petite chambre samedi. Maintenant, elle habite dans un vieil immeuble près du parc. Son appartement est au troisième étage et il n'y a pas d'ascenseur. Le déménagement a été difficile : elle avait beaucoup de cartons et quelques meubles très grands. Heureusement, son voisin, Karim, l'a aidée. Il y a encore un problème : le chauffage est en panne. Le propriétaire va envoyer quelqu'un lundi. Mais Sophie est très contente.",
+     "tr": "Sophie dejó su pequeño cuarto el sábado. Ahora vive en un edificio viejo cerca del parque. Su apartamento está en el cuarto piso y no hay ascensor. El trasteo fue difícil: tenía muchas cajas y unos cuantos muebles muy grandes. Por suerte su vecino, Karim, la ayudó. Todavía hay un problema: la calefacción está dañada. El dueño va a mandar a alguien el lunes. Pero Sophie está muy contenta.",
      "question": "Où habite Sophie maintenant ?",
      "options": [
       "dans un vieil immeuble près du parc",
@@ -572,8 +828,8 @@
     {
      "type": "reading",
      "title": "Un nouveau départ",
-     "text": "Sophie a quitté sa petite chambre samedi. Maintenant, elle habite dans un vieil immeuble près du parc. Son appartement est au troisième étage et il n'y a pas d'ascenseur. Le déménagement a été difficile : elle avait beaucoup de cartons et quelques meubles très grands. Heureusement, son voisin, Karim, l'a aidée. Il y a encore un problème : le chauffage est en panne. Le propriétaire va envoyer quelqu'un lundi.",
-     "tr": "Sophie dejó su pequeño cuarto el sábado. Ahora vive en un edificio viejo cerca del parque. Su apartamento está en el tercer piso y no hay ascensor. El trasteo fue difícil: tenía muchas cajas y unos cuantos muebles muy grandes. Por suerte su vecino, Karim, la ayudó. Todavía hay un problema: la calefacción está dañada. El dueño va a mandar a alguien el lunes.",
+     "text": "Sophie a quitté sa petite chambre samedi. Maintenant, elle habite dans un vieil immeuble près du parc. Son appartement est au troisième étage et il n'y a pas d'ascenseur. Le déménagement a été difficile : elle avait beaucoup de cartons et quelques meubles très grands. Heureusement, son voisin, Karim, l'a aidée. Il y a encore un problème : le chauffage est en panne. Le propriétaire va envoyer quelqu'un lundi. Mais Sophie est très contente.",
+     "tr": "Sophie dejó su pequeño cuarto el sábado. Ahora vive en un edificio viejo cerca del parque. Su apartamento está en el cuarto piso y no hay ascensor. El trasteo fue difícil: tenía muchas cajas y unos cuantos muebles muy grandes. Por suerte su vecino, Karim, la ayudó. Todavía hay un problema: la calefacción está dañada. El dueño va a mandar a alguien el lunes. Pero Sophie está muy contenta.",
      "question": "Qui a aidé Sophie ?",
      "options": [
       "son voisin",
@@ -589,8 +845,8 @@
     {
      "type": "reading",
      "title": "Un nouveau départ",
-     "text": "Sophie a quitté sa petite chambre samedi. Maintenant, elle habite dans un vieil immeuble près du parc. Son appartement est au troisième étage et il n'y a pas d'ascenseur. Le déménagement a été difficile : elle avait beaucoup de cartons et quelques meubles très grands. Heureusement, son voisin, Karim, l'a aidée. Il y a encore un problème : le chauffage est en panne. Le propriétaire va envoyer quelqu'un lundi.",
-     "tr": "Sophie dejó su pequeño cuarto el sábado. Ahora vive en un edificio viejo cerca del parque. Su apartamento está en el tercer piso y no hay ascensor. El trasteo fue difícil: tenía muchas cajas y unos cuantos muebles muy grandes. Por suerte su vecino, Karim, la ayudó. Todavía hay un problema: la calefacción está dañada. El dueño va a mandar a alguien el lunes.",
+     "text": "Sophie a quitté sa petite chambre samedi. Maintenant, elle habite dans un vieil immeuble près du parc. Son appartement est au troisième étage et il n'y a pas d'ascenseur. Le déménagement a été difficile : elle avait beaucoup de cartons et quelques meubles très grands. Heureusement, son voisin, Karim, l'a aidée. Il y a encore un problème : le chauffage est en panne. Le propriétaire va envoyer quelqu'un lundi. Mais Sophie est très contente.",
+     "tr": "Sophie dejó su pequeño cuarto el sábado. Ahora vive en un edificio viejo cerca del parque. Su apartamento está en el cuarto piso y no hay ascensor. El trasteo fue difícil: tenía muchas cajas y unos cuantos muebles muy grandes. Por suerte su vecino, Karim, la ayudó. Todavía hay un problema: la calefacción está dañada. El dueño va a mandar a alguien el lunes. Pero Sophie está muy contenta.",
      "question": "Quel problème est-ce qu'il y a encore ?",
      "options": [
       "le chauffage ne marche pas",
@@ -659,8 +915,8 @@
       ]
      ],
      "minWords": 35,
-     "model": "Salut Hugo ! J'habite maintenant dans un appartement tranquille. Mon voisin est très sympa. J'ai encore beaucoup de choses dans des cartons. Tu pourrais venir m'aider samedi ? Ensuite, nous allons manger ensemble chez moi.",
-     "modelTr": "¡Hola, Hugo! Ahora vivo en un apartamento tranquilo. Mi vecino es muy buena gente. Todavía tengo muchas cosas en cajas. ¿Podrías venir a ayudarme el sábado? Después comemos juntos en mi casa."
+     "model": "Salut Hugo ! J'habite maintenant dans un appartement tranquille. Mon voisin est très sympa. J'ai encore beaucoup de choses dans des cartons. Tu peux venir m'aider samedi ? Ensuite, nous allons manger ensemble chez moi.",
+     "modelTr": "¡Hola, Hugo! Ahora vivo en un apartamento tranquilo. Mi vecino es muy buena gente. Todavía tengo muchas cosas en cajas. ¿Puedes venir a ayudarme el sábado? Después comemos juntos en mi casa."
     }
    ]
   },

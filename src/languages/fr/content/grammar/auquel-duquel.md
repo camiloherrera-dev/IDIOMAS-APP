@@ -20,7 +20,7 @@ order: 424
 - **grâce auquel**: *un bus **grâce auquel** je gagne du temps*.
 
 ## Ojo
-Con **de** solo se usa **dont**: *le projet **dont** je parle*, no *duquel*.
+Con **de** a secas (sin otra preposición delante) se usa **dont**: *le projet **dont** je parle*, no *duquel*. Con *à côté de, au milieu de, près de* no vale *dont*: va **duquel** o **de laquelle**.
 
 ## Pronunciación
 *auquel* suena «o-kel»; en *auxquels* la **x** no suena.

@@ -18,7 +18,8 @@
     "fr-w-debouche",
     "fr-w-precaire",
     "fr-w-smic",
-    "fr-w-interim"
+    "fr-w-interim",
+    "fr-w-tiers"
    ],
    "drill": true,
    "sentences": [
@@ -35,8 +36,8 @@
      "tr": "Esta formación le permite a un desempleado volver a encontrar trabajo más rápido."
     },
     {
-     "text": "Les agriculteurs se plaignent de manquer de [main-d'œuvre] pendant l'été.",
-     "tr": "Los agricultores se quejan de que les falta mano de obra en verano."
+     "text": "Les commerçants se plaignent de manquer de [main-d'œuvre] pendant l'été.",
+     "tr": "Los comerciantes se quejan de que les falta mano de obra en verano."
     },
     {
      "text": "C'est une filière intéressante, mais qui offre peu de [débouchés].",
@@ -55,6 +56,14 @@
      "tr": "Después de seis meses de trabajo temporal, por fin le ofrecieron un contrato indefinido."
     },
     {
+     "text": "Un [tiers] des salariés de l'entreprise travaillent le dimanche.",
+     "tr": "Un tercio de los empleados de la empresa trabaja los domingos."
+    },
+    {
+     "text": "Presque un [tiers] des jeunes ont un emploi précaire.",
+     "tr": "Casi la tercera parte de los jóvenes tiene un empleo precario."
+    },
+    {
      "text": "Avec un emploi [précaire], on n'ose pas s'arrêter même quand on est malade.",
      "tr": "Con un empleo precario, uno no se atreve a parar incluso cuando está enfermo."
     }
@@ -70,6 +79,7 @@
     "précaire",
     "SMIC",
     "d'intérim",
+    "tiers",
     "d'apprendre",
     "par",
     "cœur",
@@ -114,7 +124,8 @@
     "fr-w-cadre",
     "fr-w-pme",
     "fr-w-filiale",
-    "fr-w-usine"
+    "fr-w-usine",
+    "fr-w-profit"
    ],
    "drill": true,
    "sentences": [
@@ -149,6 +160,14 @@
     {
      "text": "L'entreprise va ouvrir une [usine] et une [filiale] en Belgique avant l'été prochain.",
      "tr": "La empresa va a abrir una fábrica y una filial en Bélgica antes del próximo verano."
+    },
+    {
+     "text": "La société a fait un [profit] important cette année.",
+     "tr": "La empresa tuvo una ganancia importante este año."
+    },
+    {
+     "text": "Cette association ne cherche pas le [profit].",
+     "tr": "Esta asociación no busca ganancias."
     }
    ],
    "choices": [
@@ -162,6 +181,7 @@
     "précaire",
     "SMIC",
     "d'intérim",
+    "tiers",
     "chiffre",
     "d'affaires",
     "bénéfice",
@@ -171,7 +191,8 @@
     "cadre",
     "PME",
     "usine",
-    "filiale"
+    "filiale",
+    "profit"
    ]
   },
   {
@@ -189,7 +210,8 @@
     "fr-w-domicile",
     "fr-w-chronophage",
     "fr-w-rendement",
-    "fr-w-souple"
+    "fr-w-souple",
+    "fr-w-favoriser"
    ],
    "drill": true,
    "sentences": [
@@ -198,8 +220,8 @@
      "tr": "Desde enero tenemos que estar de forma presencial al menos tres días por semana."
     },
     {
-     "text": "Ce que j'apprécie dans ce poste, c'est la [souplesse] des horaires et un chef très [souple].",
-     "tr": "Lo que valoro de este puesto es la flexibilidad del horario y un jefe muy flexible."
+     "text": "Ce que j'apprécie dans ce poste, c'est la [souplesse] des horaires ; mon chef aussi est très [souple].",
+     "tr": "Lo que valoro de este puesto es la flexibilidad del horario; mi jefe también es muy flexible."
     },
     {
      "text": "Certains télétravailleurs se plaignent de [l'isolement] et regrettent les pauses entre collègues.",
@@ -226,6 +248,14 @@
      "tr": "El rendimiento del equipo no ha bajado desde que trabajamos a distancia."
     },
     {
+     "text": "Le télétravail peut [favoriser] l'isolement de certains salariés.",
+     "tr": "El teletrabajo puede favorecer el aislamiento de algunos empleados."
+    },
+    {
+     "text": "Des horaires souples [favorisent] l'équilibre entre le travail et la famille.",
+     "tr": "Los horarios flexibles favorecen el equilibrio entre el trabajo y la familia."
+    },
+    {
      "text": "Les nouveaux panneaux ont un meilleur [rendement] que les anciens.",
      "tr": "Los paneles nuevos tienen un mejor rendimiento que los antiguos."
     },
@@ -245,6 +275,7 @@
     "précaire",
     "SMIC",
     "d'intérim",
+    "tiers",
     "chiffre",
     "d'affaires",
     "bénéfice",
@@ -255,6 +286,7 @@
     "PME",
     "usine",
     "filiale",
+    "profit",
     "présentiel",
     "souplesse",
     "souple",
@@ -265,6 +297,8 @@
     "domicile",
     "chronophage",
     "rendement",
+    "favoriser",
+    "favorisent",
     "L'isolement"
    ]
   },
@@ -282,7 +316,9 @@
     "fr-w-chuter",
     "fr-w-pouvoir-d-achat",
     "fr-w-investir",
-    "fr-w-investissement"
+    "fr-w-investissement",
+    "fr-w-mondialisation",
+    "fr-w-delocaliser"
    ],
    "drill": true,
    "sentences": [
@@ -307,8 +343,8 @@
      "tr": "Los precios de los apartamentos se desplomaron en los pueblos más aislados."
     },
     {
-     "text": "Avec un tel salaire, leur [pouvoir] [d'achat] diminue chaque année.",
-     "tr": "Con semejante sueldo, su poder adquisitivo disminuye cada año."
+     "text": "Les prix montent plus vite que les salaires, si bien que leur [pouvoir] [d'achat] diminue.",
+     "tr": "Los precios suben más rápido que los sueldos, así que su poder adquisitivo disminuye."
     },
     {
      "text": "La société préfère [investir] dans la formation plutôt que de recruter ailleurs.",
@@ -317,6 +353,22 @@
     {
      "text": "Cet [investissement] ne sera rentable que dans dix ans.",
      "tr": "Esta inversión solo será rentable dentro de diez años."
+    },
+    {
+     "text": "La [mondialisation] a transformé le marché du travail.",
+     "tr": "La globalización transformó el mercado laboral."
+    },
+    {
+     "text": "Certains accusent la [mondialisation] de détruire des emplois.",
+     "tr": "Algunos acusan a la globalización de destruir empleos."
+    },
+    {
+     "text": "L'entreprise veut [délocaliser] sa production pour payer des salaires plus bas.",
+     "tr": "La empresa quiere trasladar su producción al extranjero para pagar sueldos más bajos."
+    },
+    {
+     "text": "Depuis que l'usine a été [délocalisée], la région manque d'emplois.",
+     "tr": "Desde que trasladaron la fábrica al extranjero, a la región le faltan empleos."
     },
     {
      "text": "La [hausse] des températures, observée depuis des années, inquiète les scientifiques.",
@@ -338,6 +390,7 @@
     "précaire",
     "SMIC",
     "d'intérim",
+    "tiers",
     "chiffre",
     "d'affaires",
     "bénéfice",
@@ -348,6 +401,7 @@
     "PME",
     "usine",
     "filiale",
+    "profit",
     "présentiel",
     "souplesse",
     "souple",
@@ -358,6 +412,8 @@
     "domicile",
     "chronophage",
     "rendement",
+    "favoriser",
+    "favorisent",
     "L'isolement",
     "croissance",
     "hausse",
@@ -367,7 +423,10 @@
     "pouvoir",
     "d'achat",
     "investir",
-    "investissement"
+    "investissement",
+    "mondialisation",
+    "délocaliser",
+    "délocalisée"
    ]
   },
   {
@@ -385,7 +444,9 @@
     "fr-w-recrutement",
     "fr-w-developpement",
     "fr-w-mise-en-uvre",
-    "fr-w-poursuite"
+    "fr-w-poursuite",
+    "fr-w-pourcentage",
+    "fr-w-en-moyenne"
    ],
    "drill": true,
    "sentences": [
@@ -407,7 +468,7 @@
     },
     {
      "text": "Le [recrutement] de nouveaux ingénieurs commencera dès le mois de mars.",
-     "tr": "La contratación de nuevos ingenieros empezará desde marzo."
+     "tr": "La contratación de nuevos ingenieros empezará a partir de marzo."
     },
     {
      "text": "Le [développement] du télétravail a transformé la vie de nombreux salariés.",
@@ -418,8 +479,24 @@
      "tr": "La puesta en marcha de esta medida probablemente tardará varios meses."
     },
     {
-     "text": "La [poursuite] de la grève dépendra de la réponse de la direction.",
-     "tr": "La continuación de la huelga dependerá de la respuesta de la gerencia."
+     "text": "La [poursuite] de la grève sera décidée après la réponse de la direction.",
+     "tr": "La continuación de la huelga se decidirá después de la respuesta de la gerencia."
+    },
+    {
+     "text": "Le [pourcentage] de chômeurs est en baisse depuis l'an dernier.",
+     "tr": "El porcentaje de desempleados viene bajando desde el año pasado."
+    },
+    {
+     "text": "Quel [pourcentage] des salariés travaille à distance ?",
+     "tr": "¿Qué porcentaje de los empleados trabaja a distancia?"
+    },
+    {
+     "text": "[En] [moyenne], les salariés passent une heure par jour dans les transports.",
+     "tr": "En promedio, los empleados pasan una hora al día en el transporte."
+    },
+    {
+     "text": "Les loyers ont augmenté de cinq pour cent [en] [moyenne].",
+     "tr": "Los arriendos subieron en promedio un cinco por ciento."
     },
     {
      "text": "Il a envoyé sa lettre de [démission] sans avoir trouvé un autre poste.",
@@ -437,6 +514,7 @@
     "précaire",
     "SMIC",
     "d'intérim",
+    "tiers",
     "chiffre",
     "d'affaires",
     "bénéfice",
@@ -447,6 +525,7 @@
     "PME",
     "usine",
     "filiale",
+    "profit",
     "présentiel",
     "souplesse",
     "souple",
@@ -457,6 +536,8 @@
     "domicile",
     "chronophage",
     "rendement",
+    "favoriser",
+    "favorisent",
     "L'isolement",
     "croissance",
     "hausse",
@@ -467,6 +548,9 @@
     "d'achat",
     "investir",
     "investissement",
+    "mondialisation",
+    "délocaliser",
+    "délocalisée",
     "licenciement",
     "suppression",
     "fermeture",
@@ -476,7 +560,10 @@
     "mise",
     "en",
     "œuvre",
-    "poursuite"
+    "poursuite",
+    "pourcentage",
+    "En",
+    "moyenne"
    ]
   },
   {
@@ -587,8 +674,8 @@
      "tr": "Antes de fin de año se implementará un nuevo sistema de seguridad."
     },
     {
-     "text": "Certaines personnes à la retraite ont du mal à [joindre] [les] [deux] [bouts] et renoncent au dentiste.",
-     "tr": "A algunas personas pensionadas les cuesta llegar a fin de mes y dejan de ir al odontólogo."
+     "text": "Avec une petite retraite, certaines personnes n'arrivent plus à [joindre] [les] [deux] [bouts] et renoncent au dentiste.",
+     "tr": "Con una pensión pequeña, algunas personas ya no logran llegar a fin de mes y dejan de ir al odontólogo."
     },
     {
      "text": "Depuis qu'elle a perdu son emploi, elle a du mal à [joindre] [les] [deux] [bouts].",
@@ -606,6 +693,7 @@
     "précaire",
     "SMIC",
     "d'intérim",
+    "tiers",
     "chiffre",
     "d'affaires",
     "bénéfice",
@@ -616,6 +704,7 @@
     "PME",
     "usine",
     "filiale",
+    "profit",
     "présentiel",
     "souplesse",
     "souple",
@@ -626,6 +715,8 @@
     "domicile",
     "chronophage",
     "rendement",
+    "favoriser",
+    "favorisent",
     "L'isolement",
     "croissance",
     "hausse",
@@ -636,6 +727,9 @@
     "d'achat",
     "investir",
     "investissement",
+    "mondialisation",
+    "délocaliser",
+    "délocalisée",
     "licenciement",
     "suppression",
     "fermeture",
@@ -646,6 +740,9 @@
     "en",
     "œuvre",
     "poursuite",
+    "pourcentage",
+    "En",
+    "moyenne",
     "prendre",
     "une",
     "décision",
@@ -665,15 +762,14 @@
     "plein",
     "essor",
     "tirer",
-    "profit",
     "J'ai",
     "mal"
    ]
   },
   {
-   "id": "fr-b2-e-ecoute-au-travail-aujourd-hui",
+   "id": "fr-b2-e-escucha-au-travail-aujourd-hui",
    "unit": "fr-b2-economie",
-   "title": "Écoute : au travail aujourd'hui",
+   "title": "Escucha: au travail aujourd'hui",
    "level": "B2",
    "kind": "listening",
    "exercises": [
@@ -682,7 +778,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Les chiffres du chômage sont en baisse pour le troisième mois."
+       "text": "Les chiffres du chômage sont en baisse pour le troisième mois de suite."
       },
       {
        "s": "F",
@@ -723,7 +819,7 @@
       },
       {
        "s": "M",
-       "text": "Plus de souplesse, à condition que la charge de travail soit respectée."
+       "text": "Plus de souplesse, à condition que la charge de travail n'augmente pas."
       },
       {
        "s": "F",
@@ -809,8 +905,8 @@
     {
      "type": "reading",
      "title": "La semaine de quatre jours",
-     "text": "Et si l'on travaillait un jour de moins sans toucher moins d'argent ? La question, qui semblait impossible il y a quelques années, est aujourd'hui discutée dans de nombreuses entreprises. Une PME de trente salariés, à Nantes, l'a mise en place en janvier. Les employés travaillent les mêmes heures, réparties sur quatre jours. Six mois plus tard, le directeur fait un bilan plutôt positif : les absences sont en baisse et le recrutement est devenu plus facile. Le rendement, lui, n'a pas changé. Tout n'est pourtant pas simple. Les journées sont longues, et certains parents ont du mal à aller chercher leurs enfants à l'école. Une cadre avoue que sa charge de travail empiète parfois sur son jour libre. Le syndicat, lui, a peur que la mesure serve de prétexte à la suppression de postes. La semaine de quatre jours n'est donc pas un miracle. Elle peut jouer un rôle dans l'amélioration des conditions de travail, à condition qu'on en discute avec ceux qui la vivent.",
-     "tr": "¿Y si trabajáramos un día menos sin ganar menos plata? La pregunta, que parecía imposible hace unos años, hoy se discute en muchas empresas. Una pyme de treinta empleados, en Nantes, la implementó en enero. Los empleados trabajan las mismas horas, repartidas en cuatro días. Seis meses después, el director hace un balance más bien positivo: las ausencias han bajado y contratar se volvió más fácil. El rendimiento no cambió. Sin embargo, no todo es sencillo. Las jornadas son largas y a algunos padres les cuesta ir a recoger a sus hijos al colegio. Una ejecutiva confiesa que su carga de trabajo a veces invade su día libre. El sindicato, por su parte, teme que la medida sirva de pretexto para suprimir puestos. La semana de cuatro días no es, pues, un milagro. Puede desempeñar un papel en la mejora de las condiciones laborales, siempre que se discuta con quienes la viven.",
+     "text": "Et si l'on travaillait un jour de moins sans toucher moins d'argent ? L'idée, qui semblait impossible il y a quelques années, est aujourd'hui discutée dans de nombreuses entreprises. Une PME de trente salariés, à Nantes, a mis en place la semaine de quatre jours en janvier. Les employés travaillent les mêmes heures, réparties sur quatre jours. Six mois plus tard, le directeur fait un bilan plutôt positif : les absences sont en baisse et le recrutement est devenu plus facile. Le rendement, lui, n'a pas changé. Tout n'est pourtant pas simple. Les journées sont longues, et certains parents ont du mal à aller chercher leurs enfants à l'école. Une cadre avoue que sa charge de travail empiète parfois sur son jour libre. Le syndicat, lui, a peur que la mesure serve de prétexte à la suppression de postes. La semaine de quatre jours n'est donc pas un miracle. Elle peut jouer un rôle dans l'amélioration des conditions de travail, à condition qu'on en discute avec ceux qui la vivent.",
+     "tr": "¿Y si trabajáramos un día menos sin ganar menos plata? La idea, que parecía imposible hace unos años, hoy se discute en muchas empresas. Una pyme de treinta empleados, en Nantes, la implementó en enero. Los empleados trabajan las mismas horas, repartidas en cuatro días. Seis meses después, el director hace un balance más bien positivo: las ausencias han bajado y contratar se volvió más fácil. El rendimiento no cambió. Sin embargo, no todo es sencillo. Las jornadas son largas y a algunos padres les cuesta ir a recoger a sus hijos al colegio. Una ejecutiva confiesa que su carga de trabajo a veces invade su día libre. El sindicato, por su parte, teme que la medida sirva de pretexto para suprimir puestos. La semana de cuatro días no es, pues, un milagro. Puede desempeñar un papel en la mejora de las condiciones laborales, siempre que se discuta con quienes la viven.",
      "question": "Comment la mesure est-elle organisée dans cette entreprise ?",
      "options": [
       "Les mêmes heures sont réparties sur moins de jours.",
@@ -822,13 +918,13 @@
       1,
       3
      ],
-     "seconds": 155
+     "seconds": 160
     },
     {
      "type": "reading",
      "title": "La semaine de quatre jours",
-     "text": "Et si l'on travaillait un jour de moins sans toucher moins d'argent ? La question, qui semblait impossible il y a quelques années, est aujourd'hui discutée dans de nombreuses entreprises. Une PME de trente salariés, à Nantes, l'a mise en place en janvier. Les employés travaillent les mêmes heures, réparties sur quatre jours. Six mois plus tard, le directeur fait un bilan plutôt positif : les absences sont en baisse et le recrutement est devenu plus facile. Le rendement, lui, n'a pas changé. Tout n'est pourtant pas simple. Les journées sont longues, et certains parents ont du mal à aller chercher leurs enfants à l'école. Une cadre avoue que sa charge de travail empiète parfois sur son jour libre. Le syndicat, lui, a peur que la mesure serve de prétexte à la suppression de postes. La semaine de quatre jours n'est donc pas un miracle. Elle peut jouer un rôle dans l'amélioration des conditions de travail, à condition qu'on en discute avec ceux qui la vivent.",
-     "tr": "¿Y si trabajáramos un día menos sin ganar menos plata? La pregunta, que parecía imposible hace unos años, hoy se discute en muchas empresas. Una pyme de treinta empleados, en Nantes, la implementó en enero. Los empleados trabajan las mismas horas, repartidas en cuatro días. Seis meses después, el director hace un balance más bien positivo: las ausencias han bajado y contratar se volvió más fácil. El rendimiento no cambió. Sin embargo, no todo es sencillo. Las jornadas son largas y a algunos padres les cuesta ir a recoger a sus hijos al colegio. Una ejecutiva confiesa que su carga de trabajo a veces invade su día libre. El sindicato, por su parte, teme que la medida sirva de pretexto para suprimir puestos. La semana de cuatro días no es, pues, un milagro. Puede desempeñar un papel en la mejora de las condiciones laborales, siempre que se discuta con quienes la viven.",
+     "text": "Et si l'on travaillait un jour de moins sans toucher moins d'argent ? L'idée, qui semblait impossible il y a quelques années, est aujourd'hui discutée dans de nombreuses entreprises. Une PME de trente salariés, à Nantes, a mis en place la semaine de quatre jours en janvier. Les employés travaillent les mêmes heures, réparties sur quatre jours. Six mois plus tard, le directeur fait un bilan plutôt positif : les absences sont en baisse et le recrutement est devenu plus facile. Le rendement, lui, n'a pas changé. Tout n'est pourtant pas simple. Les journées sont longues, et certains parents ont du mal à aller chercher leurs enfants à l'école. Une cadre avoue que sa charge de travail empiète parfois sur son jour libre. Le syndicat, lui, a peur que la mesure serve de prétexte à la suppression de postes. La semaine de quatre jours n'est donc pas un miracle. Elle peut jouer un rôle dans l'amélioration des conditions de travail, à condition qu'on en discute avec ceux qui la vivent.",
+     "tr": "¿Y si trabajáramos un día menos sin ganar menos plata? La idea, que parecía imposible hace unos años, hoy se discute en muchas empresas. Una pyme de treinta empleados, en Nantes, la implementó en enero. Los empleados trabajan las mismas horas, repartidas en cuatro días. Seis meses después, el director hace un balance más bien positivo: las ausencias han bajado y contratar se volvió más fácil. El rendimiento no cambió. Sin embargo, no todo es sencillo. Las jornadas son largas y a algunos padres les cuesta ir a recoger a sus hijos al colegio. Una ejecutiva confiesa que su carga de trabajo a veces invade su día libre. El sindicato, por su parte, teme que la medida sirva de pretexto para suprimir puestos. La semana de cuatro días no es, pues, un milagro. Puede desempeñar un papel en la mejora de las condiciones laborales, siempre que se discuta con quienes la viven.",
      "question": "De quoi le syndicat a-t-il peur ?",
      "options": [
       "que des postes disparaissent sous ce prétexte",
@@ -845,8 +941,8 @@
     {
      "type": "reading",
      "title": "La semaine de quatre jours",
-     "text": "Et si l'on travaillait un jour de moins sans toucher moins d'argent ? La question, qui semblait impossible il y a quelques années, est aujourd'hui discutée dans de nombreuses entreprises. Une PME de trente salariés, à Nantes, l'a mise en place en janvier. Les employés travaillent les mêmes heures, réparties sur quatre jours. Six mois plus tard, le directeur fait un bilan plutôt positif : les absences sont en baisse et le recrutement est devenu plus facile. Le rendement, lui, n'a pas changé. Tout n'est pourtant pas simple. Les journées sont longues, et certains parents ont du mal à aller chercher leurs enfants à l'école. Une cadre avoue que sa charge de travail empiète parfois sur son jour libre. Le syndicat, lui, a peur que la mesure serve de prétexte à la suppression de postes. La semaine de quatre jours n'est donc pas un miracle. Elle peut jouer un rôle dans l'amélioration des conditions de travail, à condition qu'on en discute avec ceux qui la vivent.",
-     "tr": "¿Y si trabajáramos un día menos sin ganar menos plata? La pregunta, que parecía imposible hace unos años, hoy se discute en muchas empresas. Una pyme de treinta empleados, en Nantes, la implementó en enero. Los empleados trabajan las mismas horas, repartidas en cuatro días. Seis meses después, el director hace un balance más bien positivo: las ausencias han bajado y contratar se volvió más fácil. El rendimiento no cambió. Sin embargo, no todo es sencillo. Las jornadas son largas y a algunos padres les cuesta ir a recoger a sus hijos al colegio. Una ejecutiva confiesa que su carga de trabajo a veces invade su día libre. El sindicato, por su parte, teme que la medida sirva de pretexto para suprimir puestos. La semana de cuatro días no es, pues, un milagro. Puede desempeñar un papel en la mejora de las condiciones laborales, siempre que se discuta con quienes la viven.",
+     "text": "Et si l'on travaillait un jour de moins sans toucher moins d'argent ? L'idée, qui semblait impossible il y a quelques années, est aujourd'hui discutée dans de nombreuses entreprises. Une PME de trente salariés, à Nantes, a mis en place la semaine de quatre jours en janvier. Les employés travaillent les mêmes heures, réparties sur quatre jours. Six mois plus tard, le directeur fait un bilan plutôt positif : les absences sont en baisse et le recrutement est devenu plus facile. Le rendement, lui, n'a pas changé. Tout n'est pourtant pas simple. Les journées sont longues, et certains parents ont du mal à aller chercher leurs enfants à l'école. Une cadre avoue que sa charge de travail empiète parfois sur son jour libre. Le syndicat, lui, a peur que la mesure serve de prétexte à la suppression de postes. La semaine de quatre jours n'est donc pas un miracle. Elle peut jouer un rôle dans l'amélioration des conditions de travail, à condition qu'on en discute avec ceux qui la vivent.",
+     "tr": "¿Y si trabajáramos un día menos sin ganar menos plata? La idea, que parecía imposible hace unos años, hoy se discute en muchas empresas. Una pyme de treinta empleados, en Nantes, la implementó en enero. Los empleados trabajan las mismas horas, repartidas en cuatro días. Seis meses después, el director hace un balance más bien positivo: las ausencias han bajado y contratar se volvió más fácil. El rendimiento no cambió. Sin embargo, no todo es sencillo. Las jornadas son largas y a algunos padres les cuesta ir a recoger a sus hijos al colegio. Una ejecutiva confiesa que su carga de trabajo a veces invade su día libre. El sindicato, por su parte, teme que la medida sirva de pretexto para suprimir puestos. La semana de cuatro días no es, pues, un milagro. Puede desempeñar un papel en la mejora de las condiciones laborales, siempre que se discuta con quienes la viven.",
      "question": "Quelle est la conclusion de l'article ?",
      "options": [
       "La mesure peut être utile si l'on consulte les personnes concernées.",
@@ -885,8 +981,8 @@
       ]
      ],
      "minWords": 100,
-     "model": "Chers collègues, je suis plutôt favorable à la semaine de quatre jours, mais pas à n'importe quelles conditions. Son principal avantage est évident : chaque salarié aurait plus de temps pour sa famille et pour se reposer. On peut penser qu'une équipe reposée garderait un bon rendement. Cependant, des journées de dix heures risquent de fatiguer tout le monde, surtout les parents. C'est pourquoi je propose un essai de six mois, avec une certaine souplesse dans les horaires. Ceux qui préfèrent cinq jours pourraient les garder. Ensuite, nous ferions le bilan ensemble avant de prendre une décision définitive.",
-     "modelTr": "Queridos compañeros: estoy más bien a favor de la semana de cuatro días, pero no en cualquier condición. Su principal ventaja es evidente: cada empleado tendría más tiempo para su familia y para descansar. Se puede pensar que un equipo descansado mantendría un buen rendimiento. Sin embargo, jornadas de diez horas pueden cansar a todo el mundo, sobre todo a los padres. Por eso propongo una prueba de seis meses, con cierta flexibilidad en el horario. Quienes prefieran cinco días podrían conservarlos. Después haríamos juntos el balance antes de tomar una decisión definitiva."
+     "model": "Chers collègues, je suis plutôt favorable à la semaine de quatre jours, mais pas à n'importe quelles conditions. Son principal avantage est évident : chaque salarié aurait plus de temps pour sa famille et pour se reposer. On peut penser qu'une équipe reposée garderait un bon rendement. Cependant, des journées de dix heures risquent de fatiguer tout le monde, surtout les parents. C'est pourquoi je propose un essai de six mois, avec une certaine souplesse dans les horaires. Ceux qui préfèrent cinq jours pourraient les garder. Ensuite, nous ferions le bilan ensemble avant de prendre une décision définitive. Qu'en pensez-vous ?",
+     "modelTr": "Queridos compañeros: estoy más bien a favor de la semana de cuatro días, pero no en cualquier condición. Su principal ventaja es evidente: cada empleado tendría más tiempo para su familia y para descansar. Se puede pensar que un equipo descansado mantendría un buen rendimiento. Sin embargo, jornadas de diez horas pueden cansar a todo el mundo, sobre todo a los padres. Por eso propongo una prueba de seis meses, con cierta flexibilidad en el horario. Quienes prefieran cinco días podrían conservarlos. Después haríamos juntos el balance antes de tomar una decisión definitiva. ¿Qué opinan?"
     }
    ]
   },

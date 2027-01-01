@@ -82,7 +82,11 @@
     "cadeau",
     "soirée",
     "promené",
-    "amusés"
+    "amusés",
+    "Après",
+    "après",
+    "Avant",
+    "avant"
    ]
   },
   {
@@ -382,8 +386,8 @@
      "tr": "La muerte de mi tío fue difícil."
     },
     {
-     "text": "Au [retour], ma famille était très contente.",
-     "tr": "Al regreso, mi familia estaba muy contenta."
+     "text": "À mon [retour], ma famille était très contente.",
+     "tr": "A mi regreso, mi familia estaba muy contenta."
     },
     {
      "text": "J'ai un [nouveau] portable.",
@@ -470,7 +474,8 @@
     "fr-w-peur",
     "fr-w-regretter",
     "fr-w-manquer",
-    "fr-w-enfin"
+    "fr-w-enfin",
+    "fr-w-personne-pron"
    ],
    "drill": true,
    "sentences": [
@@ -505,6 +510,14 @@
     {
      "text": "Il a [enfin] trouvé un travail.",
      "tr": "Por fin encontró un trabajo."
+    },
+    {
+     "text": "Je n'ai vu [personne] à la gare.",
+     "tr": "No vi a nadie en la estación."
+    },
+    {
+     "text": "[Personne] ne m'a appelé hier.",
+     "tr": "Nadie me llamó ayer."
     },
     {
      "text": "Ce magasin a beaucoup de [choix].",
@@ -569,7 +582,9 @@
     "peur",
     "regrette",
     "manque",
-    "enfin"
+    "enfin",
+    "personne",
+    "Personne"
    ]
   },
   {
@@ -665,7 +680,7 @@
     },
     {
      "text": "J'ai [presque] fini le lycée.",
-     "tr": "Casi terminé el colegio."
+     "tr": "Ya casi termino el colegio."
     },
     {
      "text": "J'ai de beaux [souvenirs] de ce voyage.",
@@ -727,6 +742,8 @@
     "regrette",
     "manque",
     "enfin",
+    "personne",
+    "Personne",
     "raconte",
     "souviens",
     "souvenir",

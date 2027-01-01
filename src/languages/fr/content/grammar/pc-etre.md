@@ -24,7 +24,7 @@ La mayoría usa **avoir**. Usan **être** estos verbos de movimiento y cambio de
 Con **avoir**, el participio no cambia según el sujeto: *elle a travaillé*.
 
 ## Ojo
-*Sortir, monter, descendre, rentrer, retourner* y *passer* usan **avoir** si tienen complemento directo: *j'ai sorti mon portable*.
+*Sortir, monter, descendre, rentrer* y *retourner* usan **avoir** si tienen complemento directo: *j'ai sorti mon portable*.
 
 ## Negación
 *Je **ne** suis **pas** allé.* El *ne… pas* rodea al auxiliar.

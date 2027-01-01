@@ -6,7 +6,7 @@ order: 313
 ---
 
 ## Cómo se forma
-Raíz de **ils** en presente + **-e, -es, -e, -ions, -iez, -ent**.
+Raíz de **ils** en presente + **-e, -es, -e, -ent**. *Nous* y *vous* son iguales al imparfait (**-ions, -iez**): *que je prenne*, pero *que nous prenions*.
 
 | | parler | finir | partir |
 |---|---|---|---|

@@ -30,15 +30,15 @@
     },
     {
      "text": "[Tout] [à] [coup], le chien est parti.",
-     "tr": "De pronto el perro se fue."
+     "tr": "De golpe el perro se fue."
     },
     {
      "text": "[D'abord], j'ai pris un café.",
      "tr": "Primero me tomé un café."
     },
     {
-     "text": "La [veille], j'ai peu dormi, mais le [lendemain], tout allait bien.",
-     "tr": "El día anterior dormí poco, pero al día siguiente todo estuvo bien."
+     "text": "La [veille], j'étais fatigué, mais le [lendemain], tout allait bien.",
+     "tr": "El día anterior estaba cansado, pero al día siguiente todo estaba bien."
     },
     {
      "text": "Qu'est-ce qui s'est [passé] ?",
@@ -160,7 +160,8 @@
     "fr-w-par-terre",
     "fr-w-douleur",
     "fr-w-secours",
-    "fr-w-aider"
+    "fr-w-aider",
+    "fr-w-pousser"
    ],
    "drill": true,
    "sentences": [
@@ -197,6 +198,14 @@
      "tr": "Una mujer me ayudó."
     },
     {
+     "text": "Un garçon m'a [poussé] et je suis tombé.",
+     "tr": "Un muchacho me empujó y me caí."
+    },
+    {
+     "text": "[Pousse] la porte, elle est ouverte.",
+     "tr": "Empuja la puerta, está abierta."
+    },
+    {
      "text": "La [douleur] est moins forte ce matin.",
      "tr": "El dolor es menos fuerte esta mañana."
     },
@@ -211,10 +220,6 @@
     {
      "text": "J'ai mal à la [cheville].",
      "tr": "Me duele el tobillo."
-    },
-    {
-     "text": "Tu peux [m'aider], s'il te plaît ?",
-     "tr": "¿Me puedes ayudar, por favor?"
     },
     {
      "text": "Tu peux [m'aider], s'il te plaît ?",
@@ -256,6 +261,8 @@
     "douleur",
     "secours",
     "aidé",
+    "poussé",
+    "Pousse",
     "glisser",
     "blessé",
     "m'aider"
@@ -276,7 +283,8 @@
     "fr-w-sourire",
     "fr-w-bavarder",
     "fr-w-etonne",
-    "fr-w-dame"
+    "fr-w-dame",
+    "fr-w-etrange"
    ],
    "drill": true,
    "sentences": [
@@ -311,6 +319,14 @@
     {
      "text": "Il était très [étonné].",
      "tr": "Él estaba muy sorprendido."
+    },
+    {
+     "text": "Un homme [étrange] attendait devant la porte.",
+     "tr": "Un hombre extraño esperaba frente a la puerta."
+    },
+    {
+     "text": "C'est [étrange] : il ne répond pas.",
+     "tr": "Qué raro: no responde."
     }
    ],
    "choices": [
@@ -340,6 +356,8 @@
     "douleur",
     "secours",
     "aidé",
+    "poussé",
+    "Pousse",
     "glisser",
     "blessé",
     "m'aider",
@@ -351,7 +369,56 @@
     "dame",
     "souri",
     "bavardé",
-    "étonné"
+    "étonné",
+    "étrange"
+   ]
+  },
+  {
+   "id": "fr-g-en-train-de",
+   "unit": "fr-a2-anecdote",
+   "title": "Être en train de + infinitivo",
+   "level": "A2",
+   "kind": "grammar",
+   "intro": "en-train-de",
+   "skill": "en-train-de",
+   "sentences": [
+    {
+     "text": "Je [suis] en train de manger.",
+     "tr": "Estoy comiendo."
+    },
+    {
+     "text": "Tu [es] en train de travailler ?",
+     "tr": "¿Estás trabajando?"
+    },
+    {
+     "text": "Elle est [en train de] dormir.",
+     "tr": "Ella está durmiendo."
+    },
+    {
+     "text": "Nous [sommes] en train de chercher la clé.",
+     "tr": "Estamos buscando la llave."
+    },
+    {
+     "text": "Vous [êtes] en train de regarder un film ?",
+     "tr": "¿Están viendo una película?"
+    },
+    {
+     "text": "Les enfants [sont] en train de jouer dans le jardin.",
+     "tr": "Los niños están jugando en el jardín."
+    },
+    {
+     "text": "J'étais [en train de] lire quand tu as appelé.",
+     "tr": "Yo estaba leyendo cuando llamaste."
+    }
+   ],
+   "choices": [
+    "suis",
+    "es",
+    "est",
+    "sommes",
+    "êtes",
+    "sont",
+    "en train de"
    ]
   },
   {
@@ -403,7 +470,7 @@
     },
     {
      "text": "Quand je l'ai [retrouvé], j'étais [soulagé].",
-     "tr": "Cuando la encontré, quedé aliviado."
+     "tr": "Cuando lo encontré, quedé aliviado."
     },
     {
      "text": "Je voudrais [rendre] cette veste.",
@@ -414,8 +481,8 @@
      "tr": "Mi mamá está preocupada."
     },
     {
-     "text": "Ma mère est [inquiète].",
-     "tr": "Mi mamá está preocupada."
+     "text": "Elle est [inquiète] parce que Paul ne répond pas.",
+     "tr": "Ella está preocupada porque Paul no responde."
     }
    ],
    "choices": [
@@ -445,6 +512,8 @@
     "douleur",
     "secours",
     "aidé",
+    "poussé",
+    "Pousse",
     "glisser",
     "blessé",
     "m'aider",
@@ -457,6 +526,7 @@
     "souri",
     "bavardé",
     "étonné",
+    "étrange",
     "portefeuille",
     "voleur",
     "volé",
@@ -484,7 +554,8 @@
     "fr-w-malheureusement",
     "fr-w-incroyable",
     "fr-w-vraiment",
-    "fr-w-air"
+    "fr-w-air",
+    "fr-w-fou"
    ],
    "drill": true,
    "sentences": [
@@ -519,6 +590,14 @@
     {
      "text": "Tu as [l'air] fatigué.",
      "tr": "Te ves cansado."
+    },
+    {
+     "text": "Tu es [fou] ! Il fait trop froid.",
+     "tr": "¡Estás loco! Hace demasiado frío."
+    },
+    {
+     "text": "C'est une histoire [folle] !",
+     "tr": "¡Es una historia de locos!"
     },
     {
      "text": "J'aime [vraiment] ce quartier.",
@@ -564,6 +643,8 @@
     "douleur",
     "secours",
     "aidé",
+    "poussé",
+    "Pousse",
     "glisser",
     "blessé",
     "m'aider",
@@ -576,6 +657,7 @@
     "souri",
     "bavardé",
     "étonné",
+    "étrange",
     "portefeuille",
     "voleur",
     "volé",
@@ -594,7 +676,180 @@
     "Heureusement",
     "Malheureusement",
     "vraiment",
-    "l'air"
+    "l'air",
+    "fou",
+    "folle"
+   ]
+  },
+  {
+   "id": "fr-a2-anecdote-l6",
+   "unit": "fr-a2-anecdote",
+   "title": "Palabras para unir ideas",
+   "level": "A2",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-car",
+    "fr-w-lorsque",
+    "fr-w-puisque",
+    "fr-w-selon",
+    "fr-w-parmi",
+    "fr-w-malgre",
+    "fr-w-quelqu-un",
+    "fr-w-chacun",
+    "fr-w-aucun"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Je reste à la maison, [car] il pleut.",
+     "tr": "Me quedo en la casa, pues está lloviendo."
+    },
+    {
+     "text": "Elle était contente, [car] il faisait beau.",
+     "tr": "Ella estaba contenta porque hacía buen tiempo."
+    },
+    {
+     "text": "[Lorsque] j'étais petit, j'avais peur du chien.",
+     "tr": "Cuando era pequeño, le tenía miedo al perro."
+    },
+    {
+     "text": "Il pleuvait [lorsque] je suis sorti.",
+     "tr": "Llovía cuando salí."
+    },
+    {
+     "text": "[Puisque] tu es là, tu peux m'aider.",
+     "tr": "Ya que estás aquí, me puedes ayudar."
+    },
+    {
+     "text": "Reste ici, [puisque] tu es fatigué.",
+     "tr": "Quédate aquí, ya que estás cansado."
+    },
+    {
+     "text": "[Selon] ma mère, il va pleuvoir.",
+     "tr": "Según mi mamá, va a llover."
+    },
+    {
+     "text": "[Selon] la police, le voleur est parti.",
+     "tr": "Según la policía, el ladrón se fue."
+    },
+    {
+     "text": "[Parmi] mes jouets, j'aimais la poupée.",
+     "tr": "Entre mis juguetes, me gustaba la muñeca."
+    },
+    {
+     "text": "Elle est [parmi] les étudiants de la classe.",
+     "tr": "Ella está entre los estudiantes del salón."
+    },
+    {
+     "text": "[Malgré] la pluie, nous sommes sortis.",
+     "tr": "A pesar de la lluvia, salimos."
+    },
+    {
+     "text": "[Malgré] la douleur, il est resté au travail.",
+     "tr": "A pesar del dolor, se quedó en el trabajo."
+    },
+    {
+     "text": "[Quelqu'un] a volé mon vélo.",
+     "tr": "Alguien me robó la bicicleta."
+    },
+    {
+     "text": "Il y a [quelqu'un] à la porte ?",
+     "tr": "¿Hay alguien en la puerta?"
+    },
+    {
+     "text": "[Chacun] a son caractère.",
+     "tr": "Cada uno tiene su carácter."
+    },
+    {
+     "text": "[Chacun] raconte son histoire.",
+     "tr": "Cada uno cuenta su historia."
+    },
+    {
+     "text": "Je n'ai [aucun] souvenir de ce jour.",
+     "tr": "No tengo ningún recuerdo de ese día."
+    },
+    {
+     "text": "Je n'ai [aucune] douleur.",
+     "tr": "No tengo ningún dolor."
+    }
+   ],
+   "choices": [
+    "Soudain",
+    "Tout",
+    "à",
+    "coup",
+    "D'abord",
+    "veille",
+    "lendemain",
+    "passé",
+    "chose",
+    "hasard",
+    "tout",
+    "de",
+    "suite",
+    "choses",
+    "se",
+    "passe",
+    "glissé",
+    "blessée",
+    "cheville",
+    "par",
+    "terre",
+    "cassé",
+    "crié",
+    "douleur",
+    "secours",
+    "aidé",
+    "poussé",
+    "Pousse",
+    "glisser",
+    "blessé",
+    "m'aider",
+    "croisé",
+    "reconnu",
+    "rencontre",
+    "inconnu",
+    "voix",
+    "dame",
+    "souri",
+    "bavardé",
+    "étonné",
+    "étrange",
+    "portefeuille",
+    "voleur",
+    "volé",
+    "poche",
+    "rendu",
+    "remarqué",
+    "inquiète",
+    "retrouvé",
+    "soulagé",
+    "rendre",
+    "honte",
+    "colère",
+    "fâchée",
+    "surpris",
+    "incroyable",
+    "Heureusement",
+    "Malheureusement",
+    "vraiment",
+    "l'air",
+    "fou",
+    "folle",
+    "car",
+    "Lorsque",
+    "lorsque",
+    "Puisque",
+    "puisque",
+    "Selon",
+    "Parmi",
+    "parmi",
+    "Malgré",
+    "Quelqu'un",
+    "quelqu'un",
+    "Chacun",
+    "aucun",
+    "aucune"
    ]
   },
   {
@@ -655,7 +910,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "J'avais très peur : je n'avais plus mon portefeuille !"
+       "text": "J'ai eu très peur : je n'avais plus mon portefeuille !"
       },
       {
        "s": "M",
@@ -708,8 +963,8 @@
     {
      "type": "reading",
      "title": "Une matinée difficile",
-     "text": "Lundi dernier, je suis parti tard parce que je dormais encore à huit heures. Il pleuvait beaucoup. Dans la rue, j'ai glissé et je suis tombé par terre. Une dame très gentille m'a aidé. Ensuite, dans le bus, j'ai cherché mon portefeuille, mais il n'était plus dans ma poche. J'étais très inquiet. Heureusement, la dame m'a appelé le soir : elle avait mon portefeuille ! Quelle chance !",
-     "tr": "El lunes pasado salí tarde porque a las ocho todavía estaba durmiendo. Llovía mucho. En la calle me resbalé y me caí al piso. Una señora muy amable me ayudó. Luego, en el bus, busqué la billetera, pero ya no estaba en mi bolsillo. Yo estaba muy preocupado. Por suerte, la señora me llamó por la noche: ¡ella tenía mi billetera! ¡Qué suerte!",
+     "text": "Lundi dernier, je suis parti tard parce que je dormais encore à huit heures. Il pleuvait beaucoup. Dans la rue, j'ai glissé et je suis tombé par terre. Une dame très gentille m'a aidé. Ensuite, dans le bus, j'ai cherché mon portefeuille, mais il n'était plus dans ma poche. J'étais très inquiet. Heureusement, la dame m'a appelé le soir : elle avait mon portefeuille ! Quelle chance ! Je l'ai beaucoup remerciée.",
+     "tr": "El lunes pasado salí tarde porque a las ocho todavía estaba durmiendo. Llovía mucho. En la calle me resbalé y me caí al piso. Una señora muy amable me ayudó. Luego, en el bus, busqué la billetera, pero ya no estaba en mi bolsillo. Yo estaba muy preocupado. Por suerte, la señora me llamó por la noche: ¡ella tenía mi billetera! ¡Qué suerte! Le di muchas gracias.",
      "question": "Quel temps est-ce qu'il faisait ?",
      "options": [
       "Il pleuvait.",
@@ -725,8 +980,8 @@
     {
      "type": "reading",
      "title": "Une matinée difficile",
-     "text": "Lundi dernier, je suis parti tard parce que je dormais encore à huit heures. Il pleuvait beaucoup. Dans la rue, j'ai glissé et je suis tombé par terre. Une dame très gentille m'a aidé. Ensuite, dans le bus, j'ai cherché mon portefeuille, mais il n'était plus dans ma poche. J'étais très inquiet. Heureusement, la dame m'a appelé le soir : elle avait mon portefeuille ! Quelle chance !",
-     "tr": "El lunes pasado salí tarde porque a las ocho todavía estaba durmiendo. Llovía mucho. En la calle me resbalé y me caí al piso. Una señora muy amable me ayudó. Luego, en el bus, busqué la billetera, pero ya no estaba en mi bolsillo. Yo estaba muy preocupado. Por suerte, la señora me llamó por la noche: ¡ella tenía mi billetera! ¡Qué suerte!",
+     "text": "Lundi dernier, je suis parti tard parce que je dormais encore à huit heures. Il pleuvait beaucoup. Dans la rue, j'ai glissé et je suis tombé par terre. Une dame très gentille m'a aidé. Ensuite, dans le bus, j'ai cherché mon portefeuille, mais il n'était plus dans ma poche. J'étais très inquiet. Heureusement, la dame m'a appelé le soir : elle avait mon portefeuille ! Quelle chance ! Je l'ai beaucoup remerciée.",
+     "tr": "El lunes pasado salí tarde porque a las ocho todavía estaba durmiendo. Llovía mucho. En la calle me resbalé y me caí al piso. Una señora muy amable me ayudó. Luego, en el bus, busqué la billetera, pero ya no estaba en mi bolsillo. Yo estaba muy preocupado. Por suerte, la señora me llamó por la noche: ¡ella tenía mi billetera! ¡Qué suerte! Le di muchas gracias.",
      "question": "Qu'est-ce qui s'est passé dans la rue ?",
      "options": [
       "Il est tombé.",
@@ -742,8 +997,8 @@
     {
      "type": "reading",
      "title": "Une matinée difficile",
-     "text": "Lundi dernier, je suis parti tard parce que je dormais encore à huit heures. Il pleuvait beaucoup. Dans la rue, j'ai glissé et je suis tombé par terre. Une dame très gentille m'a aidé. Ensuite, dans le bus, j'ai cherché mon portefeuille, mais il n'était plus dans ma poche. J'étais très inquiet. Heureusement, la dame m'a appelé le soir : elle avait mon portefeuille ! Quelle chance !",
-     "tr": "El lunes pasado salí tarde porque a las ocho todavía estaba durmiendo. Llovía mucho. En la calle me resbalé y me caí al piso. Una señora muy amable me ayudó. Luego, en el bus, busqué la billetera, pero ya no estaba en mi bolsillo. Yo estaba muy preocupado. Por suerte, la señora me llamó por la noche: ¡ella tenía mi billetera! ¡Qué suerte!",
+     "text": "Lundi dernier, je suis parti tard parce que je dormais encore à huit heures. Il pleuvait beaucoup. Dans la rue, j'ai glissé et je suis tombé par terre. Une dame très gentille m'a aidé. Ensuite, dans le bus, j'ai cherché mon portefeuille, mais il n'était plus dans ma poche. J'étais très inquiet. Heureusement, la dame m'a appelé le soir : elle avait mon portefeuille ! Quelle chance ! Je l'ai beaucoup remerciée.",
+     "tr": "El lunes pasado salí tarde porque a las ocho todavía estaba durmiendo. Llovía mucho. En la calle me resbalé y me caí al piso. Una señora muy amable me ayudó. Luego, en el bus, busqué la billetera, pero ya no estaba en mi bolsillo. Yo estaba muy preocupado. Por suerte, la señora me llamó por la noche: ¡ella tenía mi billetera! ¡Qué suerte! Le di muchas gracias.",
      "question": "Qui avait le portefeuille ?",
      "options": [
       "la dame",

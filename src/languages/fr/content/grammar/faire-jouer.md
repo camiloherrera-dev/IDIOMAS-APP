@@ -2,7 +2,7 @@
 title: Faire, jouer y los deportes
 summary: faire du vélo, jouer au foot, jouer de la guitare
 level: A1
-order: 126
+order: 128
 ---
 
 ## Faire de + actividad

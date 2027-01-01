@@ -149,7 +149,7 @@
    "sentences": [
     {
      "text": "Mon [employeur] a accepté que je travaille à distance deux jours par semaine.",
-     "tr": "Mi empleador aceptó que yo trabaje en remoto dos días a la semana."
+     "tr": "Mi empleador aceptó que yo trabaje a distancia dos días a la semana."
     },
     {
      "text": "Avant d'écrire au directeur, parlez-en d'abord à votre [supérieur].",
@@ -216,15 +216,15 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Je souhaite [contester] cette amende, car je n'étais pas dans la ville ce jour-là.",
-     "tr": "Deseo impugnar esta multa, pues yo no estaba en la ciudad ese día."
+     "text": "Je souhaite [contester] cette amende, car je n'étais pas dans cette ville ce jour-là.",
+     "tr": "Deseo impugnar esta multa, pues yo no estaba en esa ciudad ese día."
     },
     {
      "text": "Vous pouvez [résilier] votre abonnement à tout moment par simple courrier.",
      "tr": "Puede cancelar su suscripción en cualquier momento con una simple carta."
     },
     {
-     "text": "Ce [manquement] à vos engagements a provoqué des frais importants.",
+     "text": "Ce [manquement] à vos engagements nous a causé des frais importants.",
      "tr": "Este incumplimiento de sus compromisos nos ocasionó gastos considerables."
     },
     {
@@ -318,8 +318,8 @@
      "tr": "Le daremos más detalles en una carta posterior."
     },
     {
-     "text": "En cas [d'éventuel] retard, merci de nous prévenir par téléphone.",
-     "tr": "En caso de un posible retraso, le agradecemos avisarnos por teléfono."
+     "text": "Merci de nous prévenir par téléphone de tout retard [éventuel].",
+     "tr": "Le agradecemos avisarnos por teléfono de cualquier posible retraso."
     },
     {
      "text": "Joignez à votre dossier une traduction de vos diplômes, [le] [cas] [échéant].",
@@ -361,7 +361,7 @@
     "devis",
     "préalable",
     "ultérieur",
-    "d'éventuel",
+    "éventuel",
     "le",
     "cas",
     "échéant"
@@ -454,8 +454,8 @@
      "tr": "Lamentamos mucho saber que su estadía no transcurrió bien."
     },
     {
-     "text": "Merci de me répondre [dans] [les] [meilleurs] [délais], car la rentrée est bientôt.",
-     "tr": "Le agradezco responderme lo antes posible, pues se acerca el inicio de clases."
+     "text": "Merci de me répondre [dans] [les] [meilleurs] [délais], car la rentrée est dans une semaine.",
+     "tr": "Le agradezco responderme lo antes posible, pues las clases empiezan en una semana."
     }
    ],
    "choices": [
@@ -493,7 +493,7 @@
     "devis",
     "préalable",
     "ultérieur",
-    "d'éventuel",
+    "éventuel",
     "le",
     "cas",
     "échéant",
@@ -537,7 +537,7 @@
      "tr": "Reciban, señora, señor, mi más cordial saludo."
     },
     {
-     "text": "Recevez, Monsieur le directeur, mes salutations [distinguées].",
+     "text": "Recevez, Monsieur le Directeur, mes salutations [distinguées].",
      "tr": "Reciba, señor director, un atento saludo."
     },
     {
@@ -596,7 +596,7 @@
     "devis",
     "préalable",
     "ultérieur",
-    "d'éventuel",
+    "éventuel",
     "le",
     "cas",
     "échéant",
@@ -638,11 +638,11 @@
      "turns": [
       {
        "s": "M",
-       "text": "Madame, je viens chercher l'attestation que j'ai sollicitée le mois dernier."
+       "text": "Madame, je viens chercher l'attestation que j'ai demandée le mois dernier."
       },
       {
        "s": "F",
-       "text": "Votre requête est en cours, monsieur. Il nous manque un justificatif."
+       "text": "Votre demande est en cours de traitement, monsieur. Il nous manque un justificatif."
       },
       {
        "s": "M",
@@ -675,7 +675,7 @@
       },
       {
        "s": "F",
-       "text": "Surtout pas ! Mets « Monsieur », et envoie-la en recommandé avec accusé de réception."
+       "text": "Surtout pas ! Mets « Monsieur », et envoie ta lettre en recommandé avec accusé de réception."
       },
       {
        "s": "M",
@@ -700,7 +700,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "Allô, je voudrais me renseigner sur les modalités pour résilier mon abonnement."
+       "text": "Allô, bonjour. Je voudrais me renseigner sur les modalités : je souhaite résilier mon abonnement."
       },
       {
        "s": "F",
@@ -729,7 +729,7 @@
      "turns": [
       {
        "s": "N",
-       "text": "Un appel au bureau de l'entreprise."
+       "text": "Un appel à l'employeur."
       },
       {
        "s": "F",
@@ -769,7 +769,7 @@
     {
      "type": "reading",
      "title": "Une lettre à la mairie",
-     "text": "Monsieur le maire, j'habite rue des Lilas depuis huit ans et je me permets de vous signaler un problème qui dure depuis le début de l'automne. L'éclairage de notre rue ne fonctionne plus, si bien que les enfants rentrent de l'école dans le noir et que plusieurs voisins isolés n'osent plus sortir le soir. En octobre, j'ai signalé cette panne au service responsable, qui m'a promis de réparer vite. Faute de nouvelles, j'ai rappelé en novembre : on m'a alors répondu que mon dossier avait disparu. Je ne doute pas que vos services soient très occupés. Il n'empêche que la sécurité des habitants ne peut pas attendre le printemps. C'est pourquoi je vous serais reconnaissante de bien vouloir nous indiquer à quelle date les travaux auront lieu. Vous trouverez ci-joint une pétition signée par quarante riverains. Dans l'attente de votre réponse, veuillez agréer, Monsieur le maire, mes salutations distinguées. Nadia Benali.",
+     "text": "Monsieur le Maire, j'habite rue des Lilas depuis huit ans et je me permets de vous signaler un problème qui dure depuis le début de l'automne. L'éclairage de notre rue ne fonctionne plus, si bien que les enfants rentrent de l'école dans le noir et que plusieurs voisins isolés n'osent plus sortir le soir. En octobre, j'ai signalé cette panne au service responsable, qui m'a promis de réparer vite. Faute de nouvelles, j'ai rappelé en novembre : on m'a alors répondu que mon dossier avait disparu. Je ne doute pas que vos services soient très occupés. Il n'empêche que la sécurité des habitants ne peut pas attendre le printemps. C'est pourquoi je vous serais reconnaissante de bien vouloir nous indiquer à quelle date les travaux auront lieu. Vous trouverez ci-joint une pétition signée par quarante riverains. Dans l'attente de votre réponse, veuillez agréer, Monsieur le Maire, mes salutations distinguées. Nadia Benali.",
      "tr": "Señor alcalde: vivo en la calle Des Lilas desde hace ocho años y me permito informarle de un problema que viene desde el comienzo del otoño. El alumbrado de nuestra calle ya no funciona, de modo que los niños vuelven del colegio a oscuras y varios vecinos que viven aislados ya no se atreven a salir por la noche. En octubre reporté la falla a la dependencia correspondiente, que me prometió un arreglo rápido. Como no tuve noticias, volví a llamar en noviembre: entonces me respondieron que mi expediente no aparecía. No dudo de que sus dependencias estén muy ocupadas. Eso no quita que la seguridad de los habitantes no pueda esperar hasta la primavera. Por eso le agradecería que tuviera a bien indicarnos en qué fecha se harán las obras. Adjunto encontrará una petición firmada por cuarenta vecinos. A la espera de su respuesta, reciba un atento saludo. Nadia Benali.",
      "question": "Pourquoi est-ce que Nadia s'adresse directement au maire ?",
      "options": [
@@ -787,7 +787,7 @@
     {
      "type": "reading",
      "title": "Une lettre à la mairie",
-     "text": "Monsieur le maire, j'habite rue des Lilas depuis huit ans et je me permets de vous signaler un problème qui dure depuis le début de l'automne. L'éclairage de notre rue ne fonctionne plus, si bien que les enfants rentrent de l'école dans le noir et que plusieurs voisins isolés n'osent plus sortir le soir. En octobre, j'ai signalé cette panne au service responsable, qui m'a promis de réparer vite. Faute de nouvelles, j'ai rappelé en novembre : on m'a alors répondu que mon dossier avait disparu. Je ne doute pas que vos services soient très occupés. Il n'empêche que la sécurité des habitants ne peut pas attendre le printemps. C'est pourquoi je vous serais reconnaissante de bien vouloir nous indiquer à quelle date les travaux auront lieu. Vous trouverez ci-joint une pétition signée par quarante riverains. Dans l'attente de votre réponse, veuillez agréer, Monsieur le maire, mes salutations distinguées. Nadia Benali.",
+     "text": "Monsieur le Maire, j'habite rue des Lilas depuis huit ans et je me permets de vous signaler un problème qui dure depuis le début de l'automne. L'éclairage de notre rue ne fonctionne plus, si bien que les enfants rentrent de l'école dans le noir et que plusieurs voisins isolés n'osent plus sortir le soir. En octobre, j'ai signalé cette panne au service responsable, qui m'a promis de réparer vite. Faute de nouvelles, j'ai rappelé en novembre : on m'a alors répondu que mon dossier avait disparu. Je ne doute pas que vos services soient très occupés. Il n'empêche que la sécurité des habitants ne peut pas attendre le printemps. C'est pourquoi je vous serais reconnaissante de bien vouloir nous indiquer à quelle date les travaux auront lieu. Vous trouverez ci-joint une pétition signée par quarante riverains. Dans l'attente de votre réponse, veuillez agréer, Monsieur le Maire, mes salutations distinguées. Nadia Benali.",
      "tr": "Señor alcalde: vivo en la calle Des Lilas desde hace ocho años y me permito informarle de un problema que viene desde el comienzo del otoño. El alumbrado de nuestra calle ya no funciona, de modo que los niños vuelven del colegio a oscuras y varios vecinos que viven aislados ya no se atreven a salir por la noche. En octubre reporté la falla a la dependencia correspondiente, que me prometió un arreglo rápido. Como no tuve noticias, volví a llamar en noviembre: entonces me respondieron que mi expediente no aparecía. No dudo de que sus dependencias estén muy ocupadas. Eso no quita que la seguridad de los habitantes no pueda esperar hasta la primavera. Por eso le agradecería que tuviera a bien indicarnos en qué fecha se harán las obras. Adjunto encontrará una petición firmada por cuarenta vecinos. A la espera de su respuesta, reciba un atento saludo. Nadia Benali.",
      "question": "Quel argument montre que le problème est urgent ?",
      "options": [
@@ -805,7 +805,7 @@
     {
      "type": "reading",
      "title": "Une lettre à la mairie",
-     "text": "Monsieur le maire, j'habite rue des Lilas depuis huit ans et je me permets de vous signaler un problème qui dure depuis le début de l'automne. L'éclairage de notre rue ne fonctionne plus, si bien que les enfants rentrent de l'école dans le noir et que plusieurs voisins isolés n'osent plus sortir le soir. En octobre, j'ai signalé cette panne au service responsable, qui m'a promis de réparer vite. Faute de nouvelles, j'ai rappelé en novembre : on m'a alors répondu que mon dossier avait disparu. Je ne doute pas que vos services soient très occupés. Il n'empêche que la sécurité des habitants ne peut pas attendre le printemps. C'est pourquoi je vous serais reconnaissante de bien vouloir nous indiquer à quelle date les travaux auront lieu. Vous trouverez ci-joint une pétition signée par quarante riverains. Dans l'attente de votre réponse, veuillez agréer, Monsieur le maire, mes salutations distinguées. Nadia Benali.",
+     "text": "Monsieur le Maire, j'habite rue des Lilas depuis huit ans et je me permets de vous signaler un problème qui dure depuis le début de l'automne. L'éclairage de notre rue ne fonctionne plus, si bien que les enfants rentrent de l'école dans le noir et que plusieurs voisins isolés n'osent plus sortir le soir. En octobre, j'ai signalé cette panne au service responsable, qui m'a promis de réparer vite. Faute de nouvelles, j'ai rappelé en novembre : on m'a alors répondu que mon dossier avait disparu. Je ne doute pas que vos services soient très occupés. Il n'empêche que la sécurité des habitants ne peut pas attendre le printemps. C'est pourquoi je vous serais reconnaissante de bien vouloir nous indiquer à quelle date les travaux auront lieu. Vous trouverez ci-joint une pétition signée par quarante riverains. Dans l'attente de votre réponse, veuillez agréer, Monsieur le Maire, mes salutations distinguées. Nadia Benali.",
      "tr": "Señor alcalde: vivo en la calle Des Lilas desde hace ocho años y me permito informarle de un problema que viene desde el comienzo del otoño. El alumbrado de nuestra calle ya no funciona, de modo que los niños vuelven del colegio a oscuras y varios vecinos que viven aislados ya no se atreven a salir por la noche. En octubre reporté la falla a la dependencia correspondiente, que me prometió un arreglo rápido. Como no tuve noticias, volví a llamar en noviembre: entonces me respondieron que mi expediente no aparecía. No dudo de que sus dependencias estén muy ocupadas. Eso no quita que la seguridad de los habitantes no pueda esperar hasta la primavera. Por eso le agradecería que tuviera a bien indicarnos en qué fecha se harán las obras. Adjunto encontrará una petición firmada por cuarenta vecinos. A la espera de su respuesta, reciba un atento saludo. Nadia Benali.",
      "question": "Quel est le rôle de la pétition ?",
      "options": [

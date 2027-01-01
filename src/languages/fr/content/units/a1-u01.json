@@ -91,7 +91,7 @@
    "sentences": [
     {
      "text": "[Salut], Paul !",
-     "tr": "¡Hola, Paul!"
+     "tr": "¡Hola, Paul! (entre amigos)"
     },
     {
      "text": "[Bonjour], madame !",
@@ -102,8 +102,12 @@
      "tr": "¡Gracias, señor!"
     },
     {
-     "text": "Un café, [s'il vous plaît].",
-     "tr": "Un café, por favor."
+     "text": "Un café, s'il [vous] plaît, madame.",
+     "tr": "Un café, por favor, señora."
+    },
+    {
+     "text": "Un café, s'il [te] plaît, Léa.",
+     "tr": "Un café, por favor, Léa."
     },
     {
      "text": "Merci, Léa ! [À demain] !",
@@ -115,7 +119,7 @@
     }
    ],
    "choices": [
-    "tu",
+    "te",
     "vous"
    ]
   },
@@ -133,7 +137,8 @@
     "fr-w-nom",
     "fr-w-madame",
     "fr-w-monsieur",
-    "fr-w-enchante"
+    "fr-w-enchante",
+    "fr-w-de-rien"
    ],
    "drill": true,
    "sentences": [
@@ -168,6 +173,14 @@
     {
      "text": "Il [s'appelle] Paul.",
      "tr": "Él se llama Paul."
+    },
+    {
+     "text": "Merci, madame ! [De] [rien].",
+     "tr": "¡Gracias, señora! De nada."
+    },
+    {
+     "text": "Merci, Paul. [De] [rien], Ana !",
+     "tr": "Gracias, Paul. ¡De nada, Ana!"
     }
    ],
    "choices": [
@@ -193,7 +206,9 @@
     "madame",
     "monsieur",
     "Enchanté",
-    "s'appelle"
+    "s'appelle",
+    "De",
+    "rien"
    ]
   },
   {
@@ -274,8 +289,8 @@
      "tr": "Bien, ¿y tú?"
     },
     {
-     "text": "Ça va [mal], merci.",
-     "tr": "Estoy mal, gracias."
+     "text": "Ça va ? Non, ça va [mal].",
+     "tr": "¿Qué tal? No, estoy mal."
     },
     {
      "text": "Ça va ? [Pas] [mal], merci.",
@@ -314,6 +329,8 @@
     "monsieur",
     "Enchanté",
     "s'appelle",
+    "De",
+    "rien",
     "Comment",
     "vais",
     "bien",
@@ -406,6 +423,8 @@
     "monsieur",
     "Enchanté",
     "s'appelle",
+    "De",
+    "rien",
     "Comment",
     "vais",
     "bien",
@@ -458,8 +477,8 @@
      "tr": "Léa es mi amiga."
     },
     {
-     "text": "Salut, c'est mon [copain] Hugo.",
-     "tr": "Hola, es mi amigo Hugo."
+     "text": "Hugo est un [copain] de classe.",
+     "tr": "Hugo es un amigo de clase."
     },
     {
      "text": "C'est ta [classe] ? [Oui].",
@@ -498,6 +517,8 @@
     "monsieur",
     "Enchanté",
     "s'appelle",
+    "De",
+    "rien",
     "Comment",
     "vais",
     "bien",
@@ -525,6 +546,201 @@
     "Oui",
     "cours",
     "Non"
+   ]
+  },
+  {
+   "id": "fr-a1-bonjour-l6",
+   "unit": "fr-a1-bonjour",
+   "title": "Palabras pequeñas: y, pero, muy",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-et",
+    "fr-w-ou",
+    "fr-w-mais",
+    "fr-w-tres",
+    "fr-w-beaucoup",
+    "fr-w-aussi",
+    "fr-w-voici",
+    "fr-w-voila"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Ana [et] Paul sont étudiants.",
+     "tr": "Ana y Paul son estudiantes."
+    },
+    {
+     "text": "Bonjour, monsieur [et] madame !",
+     "tr": "¡Buenos días, señor y señora!"
+    },
+    {
+     "text": "Oui [ou] non ?",
+     "tr": "¿Sí o no?"
+    },
+    {
+     "text": "Tu es étudiant [ou] professeur ?",
+     "tr": "¿Eres estudiante o profesor?"
+    },
+    {
+     "text": "Je vais bien, [mais] je suis fatigué.",
+     "tr": "Estoy bien, pero estoy cansado."
+    },
+    {
+     "text": "Je parle, [mais] je ne comprends pas.",
+     "tr": "Hablo, pero no entiendo."
+    },
+    {
+     "text": "Elle est [très] contente.",
+     "tr": "Ella está muy contenta."
+    },
+    {
+     "text": "Je vais [très] bien, merci.",
+     "tr": "Estoy muy bien, gracias."
+    },
+    {
+     "text": "Merci [beaucoup] !",
+     "tr": "¡Muchas gracias!"
+    },
+    {
+     "text": "Vous parlez [beaucoup] !",
+     "tr": "¡Usted habla mucho!"
+    },
+    {
+     "text": "Je suis [aussi] étudiant.",
+     "tr": "Yo también soy estudiante."
+    },
+    {
+     "text": "Toi [aussi], tu vas bien ?",
+     "tr": "¿Tú también estás bien?"
+    },
+    {
+     "text": "[Voici] mon professeur.",
+     "tr": "Este es mi profesor."
+    },
+    {
+     "text": "[Voici] mon amie Léa.",
+     "tr": "Esta es mi amiga Léa."
+    },
+    {
+     "text": "[Voilà] le professeur !",
+     "tr": "¡Ahí está el profesor!"
+    },
+    {
+     "text": "Salut, [voilà] Paul !",
+     "tr": "¡Hola, ahí está Paul!"
+    }
+   ],
+   "choices": [
+    "Bonjour",
+    "Salut",
+    "Bonsoir",
+    "Au",
+    "revoir",
+    "merci",
+    "À",
+    "bientôt",
+    "à",
+    "demain",
+    "s'il",
+    "vous",
+    "plaît",
+    "te",
+    "Bienvenue",
+    "m'appelle",
+    "suis",
+    "prénom",
+    "nom",
+    "madame",
+    "monsieur",
+    "Enchanté",
+    "s'appelle",
+    "De",
+    "rien",
+    "Comment",
+    "vais",
+    "bien",
+    "ça",
+    "va",
+    "Ça",
+    "mal",
+    "Pas",
+    "fatigué",
+    "contente",
+    "s'épelle",
+    "lettre",
+    "Répétez",
+    "comprends",
+    "parlez",
+    "lentement",
+    "Pardon",
+    "Excusez-moi",
+    "Désolé",
+    "professeur",
+    "étudiant",
+    "amie",
+    "copain",
+    "classe",
+    "Oui",
+    "cours",
+    "Non",
+    "et",
+    "ou",
+    "mais",
+    "très",
+    "beaucoup",
+    "aussi",
+    "Voici",
+    "Voilà",
+    "voilà"
+   ]
+  },
+  {
+   "id": "fr-g-pronoms-moi-toi",
+   "unit": "fr-a1-bonjour",
+   "title": "Moi, toi, lui, elle",
+   "level": "A1",
+   "kind": "grammar",
+   "intro": "pronoms-moi-toi",
+   "skill": "pronoms-moi-toi",
+   "sentences": [
+    {
+     "text": "[Moi], je suis Ana.",
+     "tr": "Yo soy Ana."
+    },
+    {
+     "text": "Je vais bien, et [toi] ?",
+     "tr": "Estoy bien, ¿y tú?"
+    },
+    {
+     "text": "[Moi] aussi !",
+     "tr": "¡Yo también!"
+    },
+    {
+     "text": "C'est pour [toi].",
+     "tr": "Es para ti."
+    },
+    {
+     "text": "Je parle avec [lui].",
+     "tr": "Hablo con él."
+    },
+    {
+     "text": "Je suis avec [elle].",
+     "tr": "Estoy con ella."
+    },
+    {
+     "text": "Tu viens chez [moi] ?",
+     "tr": "¿Vienes a mi casa?"
+    }
+   ],
+   "choices": [
+    "moi",
+    "toi",
+    "lui",
+    "elle",
+    "nous",
+    "vous",
+    "eux"
    ]
   },
   {
@@ -589,7 +805,7 @@
       },
       {
        "s": "M",
-       "text": "Pardon, vous pouvez répéter lentement ?"
+       "text": "Pardon, répétez lentement, s'il vous plaît."
       }
      ],
      "question": "Qu'est-ce que l'homme demande ?",
@@ -613,11 +829,11 @@
        "text": "Au revoir, Léa. À demain, en classe !"
       }
      ],
-     "question": "Quand est-ce qu'ils vont parler ?",
+     "question": "Quand est le cours ?",
      "options": [
-      "demain, en classe",
+      "demain",
       "ce soir",
-      "à bientôt, au café"
+      "aujourd'hui"
      ],
      "answer": 0,
      "tr": "Dos compañeros se despiden."
@@ -634,9 +850,9 @@
     {
      "type": "reading",
      "title": "Je m'appelle Camille",
-     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, vous pouvez répéter lentement, s'il vous plaît ? » Mon amie Léa est dans le cours aussi. Après la classe, on dit au revoir au professeur : « À demain, monsieur ! »",
-     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, ¿puede repetir despacio, por favor?». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
-     "question": "¿Qué estudia Camille?",
+     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, répétez lentement, s'il vous plaît. » Mon amie Léa est aussi dans mon cours. Après le cours, on dit au revoir au professeur : « À demain, monsieur ! »",
+     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, repita despacio, por favor». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
+     "question": "¿Qué hace Camille?",
      "options": [
       "Es estudiante en la universidad de Lyon",
       "Es profesora de francés en un colegio de París",
@@ -651,8 +867,8 @@
     {
      "type": "reading",
      "title": "Je m'appelle Camille",
-     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, vous pouvez répéter lentement, s'il vous plaît ? » Mon amie Léa est dans le cours aussi. Après la classe, on dit au revoir au professeur : « À demain, monsieur ! »",
-     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, ¿puede repetir despacio, por favor?». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
+     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, répétez lentement, s'il vous plaît. » Mon amie Léa est aussi dans mon cours. Après le cours, on dit au revoir au professeur : « À demain, monsieur ! »",
+     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, repita despacio, por favor». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
      "question": "¿Qué problema tiene el profesor?",
      "options": [
       "Habla rápido",
@@ -668,8 +884,8 @@
     {
      "type": "reading",
      "title": "Je m'appelle Camille",
-     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, vous pouvez répéter lentement, s'il vous plaît ? » Mon amie Léa est dans le cours aussi. Après la classe, on dit au revoir au professeur : « À demain, monsieur ! »",
-     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, ¿puede repetir despacio, por favor?». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
+     "text": "Bonjour ! Je m'appelle Camille Durand. Je suis étudiante à l'université de Lyon. Mon professeur de français s'appelle monsieur Moreau. Il est très sympa, mais il parle vite ! En classe, je dis souvent : « Pardon, répétez lentement, s'il vous plaît. » Mon amie Léa est aussi dans mon cours. Après le cours, on dit au revoir au professeur : « À demain, monsieur ! »",
+     "tr": "¡Hola! Me llamo Camille Durand. Soy estudiante en la universidad de Lyon. Mi profesor de francés se llama señor Moreau. Es muy buena gente, ¡pero habla rápido! En clase digo a menudo: «Perdón, repita despacio, por favor». Mi amiga Léa también está en el curso. Después de la clase le decimos adiós al profesor: «¡Hasta mañana, señor!».",
      "question": "¿Quién es Léa?",
      "options": [
       "Una amiga del curso",

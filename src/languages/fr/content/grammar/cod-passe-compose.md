@@ -14,7 +14,7 @@ Si el pronombre va antes, el participio toma su género y número:
 | | |
 |---|---|
 | *la valise* | *Je l'ai pris**e**.* |
-| *les billets* | *Je les ai pris**.* |
+| *les billets* | *Je les ai pris.* |
 | *les clés* | *Je les ai pris**es**.* |
 
 ## Pronunciación

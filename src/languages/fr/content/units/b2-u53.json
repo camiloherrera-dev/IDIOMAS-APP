@@ -99,7 +99,8 @@
     "fr-w-toile",
     "fr-w-esquisse",
     "fr-w-nature-morte",
-    "fr-w-vitrail"
+    "fr-w-vitrail",
+    "fr-w-rare"
    ],
    "drill": true,
    "sentences": [
@@ -126,6 +127,14 @@
     {
      "text": "Quand le soleil traverse le [vitrail], toute l'église devient bleue et rouge.",
      "tr": "Cuando el sol atraviesa el vitral, toda la iglesia se vuelve azul y roja."
+    },
+    {
+     "text": "Dans ce musée, on trouve des dessins très [rares].",
+     "tr": "En este museo hay dibujos muy poco comunes."
+    },
+    {
+     "text": "Il est [rare] de voir ses toiles dans une exposition.",
+     "tr": "Es poco frecuente ver sus cuadros en una exposición."
     }
    ],
    "choices": [
@@ -143,7 +152,9 @@
     "esquisses",
     "natures",
     "mortes",
-    "vitrail"
+    "vitrail",
+    "rares",
+    "rare"
    ]
   },
   {
@@ -185,8 +196,8 @@
      "tr": "Su estilo es sencillo, pero dice cosas muy profundas."
     },
     {
-     "text": "Il a fallu cinq ans à l'auteur pour [rédiger] ce long récit.",
-     "tr": "El autor necesitó cinco años para redactar este largo relato."
+     "text": "L'auteur a mis cinq ans à [rédiger] ce long récit.",
+     "tr": "El autor se demoró cinco años en redactar este largo relato."
     },
     {
      "text": "La [lauréate] a remercié les lecteurs qui l'avaient soutenue depuis le début.",
@@ -213,6 +224,8 @@
     "natures",
     "mortes",
     "vitrail",
+    "rares",
+    "rare",
     "romancière",
     "recueil",
     "maisons",
@@ -242,8 +255,8 @@
      "tr": "Su primera recopilación fue un fracaso, pero siguió escribiendo."
     },
     {
-     "text": "Elle [eut] enfin du succès quand elle avait quarante ans.",
-     "tr": "Por fin tuvo éxito cuando tenía cuarenta años."
+     "text": "Elle [eut] enfin du succès à l'âge de quarante ans.",
+     "tr": "Por fin tuvo éxito a los cuarenta años."
     },
     {
      "text": "Les critiques [firent] l'éloge de son roman pendant des mois.",
@@ -344,6 +357,8 @@
     "natures",
     "mortes",
     "vitrail",
+    "rares",
+    "rare",
     "romancière",
     "recueil",
     "maisons",
@@ -434,6 +449,8 @@
     "natures",
     "mortes",
     "vitrail",
+    "rares",
+    "rare",
     "romancière",
     "recueil",
     "maisons",
@@ -529,6 +546,8 @@
     "natures",
     "mortes",
     "vitrail",
+    "rares",
+    "rare",
     "romancière",
     "recueil",
     "maisons",
@@ -728,8 +747,8 @@
     {
      "type": "reading",
      "title": "Une femme sortie de l'oubli",
-     "text": "Dans la petite ville de Saint-Aubin, tout le monde connaît désormais le nom de Jeanne Vasseur, mais ça n'a pas toujours été le cas. Cette femme peignit plus de deux cents toiles sans jamais les exposer. Elle travaillait dans un magasin et peignait la nuit, dans un atelier installé en haut d'une épicerie. Après sa mort, ses tableaux restèrent dans une cave pendant quarante ans. C'est un jeune cousin qui les découvrit, alors qu'il cherchait de vieux meubles. Une conservatrice, d'abord peu convaincue, comprit vite que son œuvre était originale. La première exposition, l'année dernière, a fait l'unanimité. Certains critiques regrettent pourtant qu'on parle plus de la vie de l'artiste que de sa peinture. Ce qui impressionne, selon eux, ce n'est pas son histoire, mais sa maîtrise des couleurs. La mairie, elle, souhaite ouvrir un musée dans l'ancienne épicerie, à condition que la région participe aux frais. En attendant, les habitants font la queue pour découvrir celle qu'ils croisaient sans la voir.",
-     "tr": "En el pueblito de Saint-Aubin todo el mundo conoce ahora el nombre de Jeanne Vasseur, pero no siempre fue así. Esta mujer pintó más de doscientos cuadros sin exhibirlos nunca. Trabajaba en un almacén y pintaba de noche, en un taller instalado encima de una tienda. Después de su muerte, sus cuadros permanecieron cuarenta años en un sótano. Fue un primo joven quien los descubrió mientras buscaba muebles viejos. Una curadora, al principio poco convencida, comprendió pronto que su obra era original. La primera exposición, el año pasado, convenció a todo el mundo. Sin embargo, algunos críticos lamentan que se hable más de la vida de la artista que de su pintura. Según ellos, lo que impacta no es su historia sino su dominio del color. La alcaldía, por su parte, quiere abrir un museo en la antigua tienda, con la condición de que la región ayude con los gastos. Mientras tanto, los habitantes hacen fila para descubrir a la mujer con la que se cruzaban sin verla.",
+     "text": "Dans la petite ville de Saint-Aubin, tout le monde connaît désormais le nom de Jeanne Vasseur, mais ça n'a pas toujours été le cas. Cette femme peignit plus de deux cents toiles sans jamais les exposer. Elle travaillait dans un magasin et peignait la nuit, dans un atelier installé au premier étage d'une épicerie. Après sa mort, ses tableaux restèrent dans une cave pendant quarante ans. C'est un jeune cousin qui les découvrit, alors qu'il cherchait de vieux meubles. Une conservatrice, d'abord peu convaincue, comprit vite que cette œuvre était originale. La première exposition, l'année dernière, a fait l'unanimité. Certains critiques regrettent pourtant qu'on parle plus de la vie de l'artiste que de sa peinture. Ce qui impressionne, selon eux, ce n'est pas son histoire, mais sa maîtrise des couleurs. La mairie, elle, souhaite ouvrir un musée dans l'ancienne épicerie, à condition que la région participe aux frais. En attendant, les habitants font la queue pour découvrir celle qu'ils croisaient sans la voir.",
+     "tr": "En el pueblito de Saint-Aubin todo el mundo conoce ahora el nombre de Jeanne Vasseur, pero no siempre fue así. Esta mujer pintó más de doscientos cuadros sin exhibirlos nunca. Trabajaba en un almacén y pintaba de noche, en un taller instalado en el segundo piso de una tienda. Después de su muerte, sus cuadros permanecieron cuarenta años en un sótano. Fue un primo joven quien los descubrió mientras buscaba muebles viejos. Una curadora, al principio poco convencida, comprendió pronto que su obra era original. La primera exposición, el año pasado, convenció a todo el mundo. Sin embargo, algunos críticos lamentan que se hable más de la vida de la artista que de su pintura. Según ellos, lo que impacta no es su historia sino su dominio del color. La alcaldía, por su parte, quiere abrir un museo en la antigua tienda, con la condición de que la región ayude con los gastos. Mientras tanto, los habitantes hacen fila para descubrir a la mujer con la que se cruzaban sin verla.",
      "question": "Pourquoi est-ce que Jeanne Vasseur était inconnue ?",
      "options": [
       "Elle n'avait jamais montré ses tableaux au public.",
@@ -746,8 +765,8 @@
     {
      "type": "reading",
      "title": "Une femme sortie de l'oubli",
-     "text": "Dans la petite ville de Saint-Aubin, tout le monde connaît désormais le nom de Jeanne Vasseur, mais ça n'a pas toujours été le cas. Cette femme peignit plus de deux cents toiles sans jamais les exposer. Elle travaillait dans un magasin et peignait la nuit, dans un atelier installé en haut d'une épicerie. Après sa mort, ses tableaux restèrent dans une cave pendant quarante ans. C'est un jeune cousin qui les découvrit, alors qu'il cherchait de vieux meubles. Une conservatrice, d'abord peu convaincue, comprit vite que son œuvre était originale. La première exposition, l'année dernière, a fait l'unanimité. Certains critiques regrettent pourtant qu'on parle plus de la vie de l'artiste que de sa peinture. Ce qui impressionne, selon eux, ce n'est pas son histoire, mais sa maîtrise des couleurs. La mairie, elle, souhaite ouvrir un musée dans l'ancienne épicerie, à condition que la région participe aux frais. En attendant, les habitants font la queue pour découvrir celle qu'ils croisaient sans la voir.",
-     "tr": "En el pueblito de Saint-Aubin todo el mundo conoce ahora el nombre de Jeanne Vasseur, pero no siempre fue así. Esta mujer pintó más de doscientos cuadros sin exhibirlos nunca. Trabajaba en un almacén y pintaba de noche, en un taller instalado encima de una tienda. Después de su muerte, sus cuadros permanecieron cuarenta años en un sótano. Fue un primo joven quien los descubrió mientras buscaba muebles viejos. Una curadora, al principio poco convencida, comprendió pronto que su obra era original. La primera exposición, el año pasado, convenció a todo el mundo. Sin embargo, algunos críticos lamentan que se hable más de la vida de la artista que de su pintura. Según ellos, lo que impacta no es su historia sino su dominio del color. La alcaldía, por su parte, quiere abrir un museo en la antigua tienda, con la condición de que la región ayude con los gastos. Mientras tanto, los habitantes hacen fila para descubrir a la mujer con la que se cruzaban sin verla.",
+     "text": "Dans la petite ville de Saint-Aubin, tout le monde connaît désormais le nom de Jeanne Vasseur, mais ça n'a pas toujours été le cas. Cette femme peignit plus de deux cents toiles sans jamais les exposer. Elle travaillait dans un magasin et peignait la nuit, dans un atelier installé au premier étage d'une épicerie. Après sa mort, ses tableaux restèrent dans une cave pendant quarante ans. C'est un jeune cousin qui les découvrit, alors qu'il cherchait de vieux meubles. Une conservatrice, d'abord peu convaincue, comprit vite que cette œuvre était originale. La première exposition, l'année dernière, a fait l'unanimité. Certains critiques regrettent pourtant qu'on parle plus de la vie de l'artiste que de sa peinture. Ce qui impressionne, selon eux, ce n'est pas son histoire, mais sa maîtrise des couleurs. La mairie, elle, souhaite ouvrir un musée dans l'ancienne épicerie, à condition que la région participe aux frais. En attendant, les habitants font la queue pour découvrir celle qu'ils croisaient sans la voir.",
+     "tr": "En el pueblito de Saint-Aubin todo el mundo conoce ahora el nombre de Jeanne Vasseur, pero no siempre fue así. Esta mujer pintó más de doscientos cuadros sin exhibirlos nunca. Trabajaba en un almacén y pintaba de noche, en un taller instalado en el segundo piso de una tienda. Después de su muerte, sus cuadros permanecieron cuarenta años en un sótano. Fue un primo joven quien los descubrió mientras buscaba muebles viejos. Una curadora, al principio poco convencida, comprendió pronto que su obra era original. La primera exposición, el año pasado, convenció a todo el mundo. Sin embargo, algunos críticos lamentan que se hable más de la vida de la artista que de su pintura. Según ellos, lo que impacta no es su historia sino su dominio del color. La alcaldía, por su parte, quiere abrir un museo en la antigua tienda, con la condición de que la región ayude con los gastos. Mientras tanto, los habitantes hacen fila para descubrir a la mujer con la que se cruzaban sin verla.",
      "question": "Que reprochent certains critiques ?",
      "options": [
       "On s'intéresse trop à sa vie et pas assez à son art.",
@@ -764,8 +783,8 @@
     {
      "type": "reading",
      "title": "Une femme sortie de l'oubli",
-     "text": "Dans la petite ville de Saint-Aubin, tout le monde connaît désormais le nom de Jeanne Vasseur, mais ça n'a pas toujours été le cas. Cette femme peignit plus de deux cents toiles sans jamais les exposer. Elle travaillait dans un magasin et peignait la nuit, dans un atelier installé en haut d'une épicerie. Après sa mort, ses tableaux restèrent dans une cave pendant quarante ans. C'est un jeune cousin qui les découvrit, alors qu'il cherchait de vieux meubles. Une conservatrice, d'abord peu convaincue, comprit vite que son œuvre était originale. La première exposition, l'année dernière, a fait l'unanimité. Certains critiques regrettent pourtant qu'on parle plus de la vie de l'artiste que de sa peinture. Ce qui impressionne, selon eux, ce n'est pas son histoire, mais sa maîtrise des couleurs. La mairie, elle, souhaite ouvrir un musée dans l'ancienne épicerie, à condition que la région participe aux frais. En attendant, les habitants font la queue pour découvrir celle qu'ils croisaient sans la voir.",
-     "tr": "En el pueblito de Saint-Aubin todo el mundo conoce ahora el nombre de Jeanne Vasseur, pero no siempre fue así. Esta mujer pintó más de doscientos cuadros sin exhibirlos nunca. Trabajaba en un almacén y pintaba de noche, en un taller instalado encima de una tienda. Después de su muerte, sus cuadros permanecieron cuarenta años en un sótano. Fue un primo joven quien los descubrió mientras buscaba muebles viejos. Una curadora, al principio poco convencida, comprendió pronto que su obra era original. La primera exposición, el año pasado, convenció a todo el mundo. Sin embargo, algunos críticos lamentan que se hable más de la vida de la artista que de su pintura. Según ellos, lo que impacta no es su historia sino su dominio del color. La alcaldía, por su parte, quiere abrir un museo en la antigua tienda, con la condición de que la región ayude con los gastos. Mientras tanto, los habitantes hacen fila para descubrir a la mujer con la que se cruzaban sin verla.",
+     "text": "Dans la petite ville de Saint-Aubin, tout le monde connaît désormais le nom de Jeanne Vasseur, mais ça n'a pas toujours été le cas. Cette femme peignit plus de deux cents toiles sans jamais les exposer. Elle travaillait dans un magasin et peignait la nuit, dans un atelier installé au premier étage d'une épicerie. Après sa mort, ses tableaux restèrent dans une cave pendant quarante ans. C'est un jeune cousin qui les découvrit, alors qu'il cherchait de vieux meubles. Une conservatrice, d'abord peu convaincue, comprit vite que cette œuvre était originale. La première exposition, l'année dernière, a fait l'unanimité. Certains critiques regrettent pourtant qu'on parle plus de la vie de l'artiste que de sa peinture. Ce qui impressionne, selon eux, ce n'est pas son histoire, mais sa maîtrise des couleurs. La mairie, elle, souhaite ouvrir un musée dans l'ancienne épicerie, à condition que la région participe aux frais. En attendant, les habitants font la queue pour découvrir celle qu'ils croisaient sans la voir.",
+     "tr": "En el pueblito de Saint-Aubin todo el mundo conoce ahora el nombre de Jeanne Vasseur, pero no siempre fue así. Esta mujer pintó más de doscientos cuadros sin exhibirlos nunca. Trabajaba en un almacén y pintaba de noche, en un taller instalado en el segundo piso de una tienda. Después de su muerte, sus cuadros permanecieron cuarenta años en un sótano. Fue un primo joven quien los descubrió mientras buscaba muebles viejos. Una curadora, al principio poco convencida, comprendió pronto que su obra era original. La primera exposición, el año pasado, convenció a todo el mundo. Sin embargo, algunos críticos lamentan que se hable más de la vida de la artista que de su pintura. Según ellos, lo que impacta no es su historia sino su dominio del color. La alcaldía, por su parte, quiere abrir un museo en la antigua tienda, con la condición de que la región ayude con los gastos. Mientras tanto, los habitantes hacen fila para descubrir a la mujer con la que se cruzaban sin verla.",
      "question": "De quoi dépend le projet de musée ?",
      "options": [
       "d'une participation de la région aux frais",

@@ -2,7 +2,7 @@
 title: La negación ne… pas
 summary: Je ne suis pas, je n'ai pas
 level: A1
-order: 114
+order: 115
 ---
 
 ## Dos piezas alrededor del verbo

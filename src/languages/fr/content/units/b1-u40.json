@@ -67,7 +67,11 @@
     "interrogé",
     "précisé",
     "prétendent",
-    "démenti"
+    "démenti",
+    "D'après",
+    "conférence",
+    "de",
+    "presse"
    ]
   },
   {
@@ -84,7 +88,8 @@
     "fr-w-comedien",
     "fr-w-court-metrage",
     "fr-w-mise-en-scene",
-    "fr-w-denouement"
+    "fr-w-denouement",
+    "fr-w-scenario"
    ],
    "drill": true,
    "sentences": [
@@ -119,6 +124,14 @@
     {
      "text": "Je ne vais pas te raconter le [dénouement].",
      "tr": "No te voy a contar el desenlace."
+    },
+    {
+     "text": "Le [scénario] de ce film est très original.",
+     "tr": "El guion de esta película es muy original."
+    },
+    {
+     "text": "Elle écrit des [scénarios] pour la télé.",
+     "tr": "Ella escribe guiones para televisión."
     }
    ],
    "choices": [
@@ -140,7 +153,9 @@
     "mise",
     "en",
     "scène",
-    "dénouement"
+    "dénouement",
+    "scénario",
+    "scénarios"
    ]
   },
   {
@@ -214,6 +229,8 @@
     "en",
     "scène",
     "dénouement",
+    "scénario",
+    "scénarios",
     "paroles",
     "refrain",
     "tube",
@@ -291,6 +308,8 @@
     "en",
     "scène",
     "dénouement",
+    "scénario",
+    "scénarios",
     "paroles",
     "refrain",
     "tube",
@@ -318,8 +337,8 @@
    "skill": "donner-avis",
    "sentences": [
     {
-     "text": "Je [trouve] que l'intrigue est trop simple.",
-     "tr": "Me parece que la trama es demasiado simple."
+     "text": "Je [trouve] cette intrigue trop simple.",
+     "tr": "Esta trama me parece demasiado simple."
     },
     {
      "text": "À mon [avis], le doublage a beaucoup de défauts.",
@@ -437,6 +456,8 @@
     "en",
     "scène",
     "dénouement",
+    "scénario",
+    "scénarios",
     "paroles",
     "refrain",
     "tube",
@@ -529,7 +550,7 @@
      "turns": [
       {
        "s": "F",
-       "text": "Tu as vu le dernier film dont je t'ai parlé ?"
+       "text": "Tu as vu le film dont je t'ai parlé ?"
       },
       {
        "s": "M",
@@ -605,7 +626,7 @@
      "question": "Qu'est-ce que l'homme critique ?",
      "options": [
       "les paroles",
-      "le refrain seulement",
+      "le refrain",
       "la voix de la chanteuse"
      ],
      "answer": 0,

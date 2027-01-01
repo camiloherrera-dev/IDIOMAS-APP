@@ -19,13 +19,14 @@
     "fr-w-s-accentuer",
     "fr-w-ampleur",
     "fr-w-environ",
-    "fr-w-sud"
+    "fr-w-sud",
+    "fr-w-attenuer"
    ],
    "drill": true,
    "sentences": [
     {
-     "text": "Le [dérèglement] climatique, ayant des effets partout, ne touche pas seulement les pays chauds.",
-     "tr": "La alteración del clima, al tener efectos en todas partes, no afecta solo a los países cálidos."
+     "text": "Le [dérèglement] climatique a des effets partout : il ne touche pas seulement les pays chauds.",
+     "tr": "La alteración del clima tiene efectos en todas partes: no afecta solo a los países cálidos."
     },
     {
      "text": "[L'effet] [de] [serre] est un phénomène naturel que nos activités rendent plus fort.",
@@ -50,6 +51,14 @@
     {
      "text": "Le niveau de la mer a monté [d'environ] vingt centimètres en un siècle.",
      "tr": "El nivel del mar ha subido unos veinte centímetros en un siglo."
+    },
+    {
+     "text": "Planter des arbres permet [d'atténuer] le bruit en ville.",
+     "tr": "Sembrar árboles permite atenuar el ruido en la ciudad."
+    },
+    {
+     "text": "Ces mesures ne suffiront pas à [atténuer] le dérèglement climatique.",
+     "tr": "Estas medidas no bastarán para atenuar la alteración del clima."
     }
    ],
    "choices": [
@@ -63,24 +72,8 @@
     "sud",
     "l'ampleur",
     "d'environ",
-    "tiré",
-    "la",
-    "sonnette",
-    "d'alarme",
-    "prendre",
-    "soin",
-    "étaient",
-    "en",
-    "première",
-    "ligne",
-    "à",
-    "bout",
-    "souffle",
-    "Il",
-    "est",
-    "grand",
-    "temps",
-    "Faute"
+    "d'atténuer",
+    "atténuer"
    ]
   },
   {
@@ -123,11 +116,12 @@
    ],
    "choices": [
     "habitant",
-    "vivant",
     "ayant",
     "étant",
     "voulant",
-    "sachant"
+    "sachant",
+    "montrant",
+    "devenant"
    ]
   },
   {
@@ -172,8 +166,8 @@
      "tr": "¿De verdad podríamos prescindir del carro durante toda una semana?"
     },
     {
-     "text": "Une maison mal isolée dépense deux fois [autant] d'énergie pour rester chaude.",
-     "tr": "Una casa mal aislada gasta el doble de energía para mantenerse caliente."
+     "text": "Je ne pensais pas qu'une maison mal isolée dépensait [autant] d'énergie.",
+     "tr": "No pensaba que una casa mal aislada gastara tanta energía."
     }
    ],
    "choices": [
@@ -187,6 +181,8 @@
     "sud",
     "l'ampleur",
     "d'environ",
+    "d'atténuer",
+    "atténuer",
     "usines",
     "charbon",
     "pétrole",
@@ -228,8 +224,8 @@
      "tr": "Sin las abejas, muchas frutas serían difíciles de producir."
     },
     {
-     "text": "Des milliers de poissons vivant dans une eau très claire habitent ce [récif].",
-     "tr": "Miles de peces que viven en aguas muy claras habitan este arrecife."
+     "text": "Des milliers de poissons vivent autour de ce [récif], dans une eau très claire.",
+     "tr": "Miles de peces viven alrededor de este arrecife, en aguas muy claras."
     },
     {
      "text": "La [pêche] industrielle vide la mer plus vite qu'elle ne se remplit.",
@@ -255,6 +251,8 @@
     "sud",
     "l'ampleur",
     "d'environ",
+    "d'atténuer",
+    "atténuer",
     "usines",
     "charbon",
     "pétrole",
@@ -335,6 +333,8 @@
     "sud",
     "l'ampleur",
     "d'environ",
+    "d'atténuer",
+    "atténuer",
     "usines",
     "charbon",
     "pétrole",
@@ -381,8 +381,8 @@
      "tr": "Una vez aprobada la ley, las empresas tendrán que reducir sus vertimientos."
     },
     {
-     "text": "L'accord [signé], chaque pays est rentré chez lui.",
-     "tr": "Firmado el acuerdo, cada país regresó a casa."
+     "text": "L'accord [signé], les ministres sont rentrés dans leur pays.",
+     "tr": "Firmado el acuerdo, los ministros regresaron a su país."
     },
     {
      "text": "Une fois les mesures [prises], il faudra vérifier les résultats.",
@@ -393,8 +393,8 @@
      "tr": "Recogida la cosecha, los agricultores descansan unas semanas."
     },
     {
-     "text": "La situation [devenant] insupportable, les écoles ont fermé plus tôt.",
-     "tr": "Como la situación se volvía insoportable, las escuelas cerraron más temprano."
+     "text": "La température [montant] chaque jour, les écoles ont fermé plus tôt.",
+     "tr": "Como la temperatura subía cada día, las escuelas cerraron más temprano."
     },
     {
      "text": "La pêche [étant] interdite, le récif commence à aller mieux.",
@@ -408,6 +408,7 @@
     "signé",
     "faite",
     "prises",
+    "montant",
     "étant"
    ]
   },
@@ -431,7 +432,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Les [agriculteurs] ayant perdu leur eau demandent l'aide du gouvernement.",
+     "text": "Les [agriculteurs] n'ayant plus d'eau demandent l'aide du gouvernement.",
      "tr": "Los agricultores que se quedaron sin agua piden ayuda al gobierno."
     },
     {
@@ -440,7 +441,7 @@
     },
     {
      "text": "Il vaut mieux [arroser] le soir pour que l'eau ne disparaisse pas avec le soleil.",
-     "tr": "Es mejor regar por la tarde para que el agua no se pierda con el sol."
+     "tr": "Es mejor regar al anochecer para que el agua no se pierda con el sol."
     },
     {
      "text": "Un [engrais] utilisé en trop grande quantité finit par polluer la rivière.",
@@ -474,6 +475,8 @@
     "sud",
     "l'ampleur",
     "d'environ",
+    "d'atténuer",
+    "atténuer",
     "usines",
     "charbon",
     "pétrole",
@@ -579,6 +582,8 @@
     "sud",
     "l'ampleur",
     "d'environ",
+    "d'atténuer",
+    "atténuer",
     "usines",
     "charbon",
     "pétrole",
@@ -662,7 +667,7 @@
       },
       {
        "s": "F",
-       "text": "Complètement. Ayant perdu une grande partie de la récolte l'année dernière, j'arrose la nuit et je produis d'autres légumes."
+       "text": "Complètement. Comme j'ai perdu une grande partie de la récolte l'année dernière, j'arrose maintenant la nuit et je produis d'autres légumes."
       },
       {
        "s": "M",
@@ -708,7 +713,7 @@
      ],
      "question": "Que s'est-il passé dans la ville voisine ?",
      "options": [
-      "Les commerçants n'ont pas perdu de clients.",
+      "Les commerçants ont gagné des clients.",
       "La mesure a été annulée.",
       "Les habitants ont acheté des voitures."
      ],
@@ -724,7 +729,7 @@
       },
       {
        "s": "F",
-       "text": "Oui, et je ne le regrette pas. Je dépense moins et mon empreinte carbone est plus petite."
+       "text": "Oui, et je ne le regrette pas. Je dépense moins et mon empreinte carbone est plus faible."
       },
       {
        "s": "M",

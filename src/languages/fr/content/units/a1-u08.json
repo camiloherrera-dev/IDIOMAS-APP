@@ -19,7 +19,9 @@
     "fr-w-jupe",
     "fr-w-veste",
     "fr-w-chaussures",
-    "fr-w-manteau"
+    "fr-w-manteau",
+    "fr-w-pull",
+    "fr-w-jean"
    ],
    "drill": true,
    "sentences": [
@@ -56,6 +58,22 @@
      "tr": "Él lleva un abrigo."
     },
     {
+     "text": "Je cherche un [pull].",
+     "tr": "Busco un saco."
+    },
+    {
+     "text": "Il porte un [pull].",
+     "tr": "Él lleva un suéter."
+    },
+    {
+     "text": "Elle porte un [jean].",
+     "tr": "Ella lleva un jean."
+    },
+    {
+     "text": "J'aime ce [jean].",
+     "tr": "Me gusta este jean."
+    },
+    {
      "text": "Cette [veste] est très [chère].",
      "tr": "Esta chaqueta es muy cara."
     }
@@ -69,6 +87,8 @@
     "veste",
     "chaussures",
     "manteau",
+    "pull",
+    "jean",
     "chère",
     "J'ai",
     "faim",
@@ -140,7 +160,9 @@
     "fr-w-jaune",
     "fr-w-noir",
     "fr-w-blanc",
-    "fr-w-gris"
+    "fr-w-gris",
+    "fr-w-rose",
+    "fr-w-marron"
    ],
    "drill": true,
    "sentences": [
@@ -175,6 +197,22 @@
     {
      "text": "Le manteau est [gris].",
      "tr": "El abrigo es gris."
+    },
+    {
+     "text": "Elle porte une jupe [rose].",
+     "tr": "Ella lleva una falda rosada."
+    },
+    {
+     "text": "J'ai un pull [rose].",
+     "tr": "Tengo un saco rosado."
+    },
+    {
+     "text": "Il a les yeux [marron].",
+     "tr": "Tiene los ojos cafés."
+    },
+    {
+     "text": "Mes chaussures sont [marron].",
+     "tr": "Mis zapatos son cafés."
     }
    ],
    "choices": [
@@ -186,6 +224,8 @@
     "veste",
     "chaussures",
     "manteau",
+    "pull",
+    "jean",
     "chère",
     "couleur",
     "rouge",
@@ -194,7 +234,9 @@
     "jaune",
     "noir",
     "blanche",
-    "gris"
+    "gris",
+    "rose",
+    "marron"
    ]
   },
   {
@@ -253,6 +295,8 @@
     "veste",
     "chaussures",
     "manteau",
+    "pull",
+    "jean",
     "chère",
     "couleur",
     "rouge",
@@ -262,6 +306,8 @@
     "noir",
     "blanche",
     "gris",
+    "rose",
+    "marron",
     "magasin",
     "J'achète",
     "vendent",
@@ -335,6 +381,8 @@
     "veste",
     "chaussures",
     "manteau",
+    "pull",
+    "jean",
     "chère",
     "couleur",
     "rouge",
@@ -344,6 +392,8 @@
     "noir",
     "blanche",
     "gris",
+    "rose",
+    "marron",
     "magasin",
     "J'achète",
     "vendent",
@@ -412,7 +462,7 @@
     },
     {
      "text": "Je fais les [courses] le samedi.",
-     "tr": "Hago las compras los sábados."
+     "tr": "Hago mercado los sábados."
     }
    ],
    "choices": [
@@ -424,6 +474,8 @@
     "veste",
     "chaussures",
     "manteau",
+    "pull",
+    "jean",
     "chère",
     "couleur",
     "rouge",
@@ -433,6 +485,8 @@
     "noir",
     "blanche",
     "gris",
+    "rose",
+    "marron",
     "magasin",
     "J'achète",
     "vendent",
@@ -567,11 +621,11 @@
     {
      "type": "reading",
      "title": "Les soldes",
-     "text": "Aujourd'hui, Léa fait les courses en ville. Dans un magasin, elle essaie une robe rouge, mais la taille est petite. Elle achète une jupe noire et une chemise blanche. Ce n'est pas cher : la jupe coûte vingt euros et la chemise quinze euros. À la caisse, elle paie avec sa carte bancaire. Ensuite, elle va au marché et à la boulangerie. Le supermarché est fermé le dimanche.",
-     "tr": "Hoy Léa hace compras en el centro. En una tienda se prueba un vestido rojo, pero la talla es pequeña. Compra una falda negra y una camisa blanca. No es caro: la falda cuesta veinte euros y la camisa quince. En la caja paga con su tarjeta. Luego va al mercado y a la panadería. El supermercado está cerrado los domingos.",
+     "text": "Aujourd'hui, Léa fait les courses en ville. Dans un magasin, elle essaie une robe rouge, mais elle est trop petite. Elle achète une jupe noire et une chemise blanche. Ce n'est pas cher : la jupe coûte vingt euros et la chemise quinze euros. À la caisse, elle paie avec sa carte bancaire. Ensuite, elle va au marché et à la boulangerie. Le supermarché est fermé le dimanche.",
+     "tr": "Hoy Léa hace compras en el centro. En una tienda se prueba un vestido rojo, pero le queda muy pequeño. Compra una falda negra y una camisa blanca. No es caro: la falda cuesta veinte euros y la camisa quince. En la caja paga con su tarjeta. Luego va al mercado y a la panadería. El supermercado está cerrado los domingos.",
      "question": "¿Por qué Léa no compra el vestido rojo?",
      "options": [
-      "La talla es pequeña",
+      "Le queda pequeño",
       "Es muy caro",
       "No le gusta el color"
      ],
@@ -584,8 +638,8 @@
     {
      "type": "reading",
      "title": "Les soldes",
-     "text": "Aujourd'hui, Léa fait les courses en ville. Dans un magasin, elle essaie une robe rouge, mais la taille est petite. Elle achète une jupe noire et une chemise blanche. Ce n'est pas cher : la jupe coûte vingt euros et la chemise quinze euros. À la caisse, elle paie avec sa carte bancaire. Ensuite, elle va au marché et à la boulangerie. Le supermarché est fermé le dimanche.",
-     "tr": "Hoy Léa hace compras en el centro. En una tienda se prueba un vestido rojo, pero la talla es pequeña. Compra una falda negra y una camisa blanca. No es caro: la falda cuesta veinte euros y la camisa quince. En la caja paga con su tarjeta. Luego va al mercado y a la panadería. El supermercado está cerrado los domingos.",
+     "text": "Aujourd'hui, Léa fait les courses en ville. Dans un magasin, elle essaie une robe rouge, mais elle est trop petite. Elle achète une jupe noire et une chemise blanche. Ce n'est pas cher : la jupe coûte vingt euros et la chemise quinze euros. À la caisse, elle paie avec sa carte bancaire. Ensuite, elle va au marché et à la boulangerie. Le supermarché est fermé le dimanche.",
+     "tr": "Hoy Léa hace compras en el centro. En una tienda se prueba un vestido rojo, pero le queda muy pequeño. Compra una falda negra y una camisa blanca. No es caro: la falda cuesta veinte euros y la camisa quince. En la caja paga con su tarjeta. Luego va al mercado y a la panadería. El supermercado está cerrado los domingos.",
      "question": "¿Cuánto cuesta la falda?",
      "options": [
       "Veinte euros",
@@ -601,8 +655,8 @@
     {
      "type": "reading",
      "title": "Les soldes",
-     "text": "Aujourd'hui, Léa fait les courses en ville. Dans un magasin, elle essaie une robe rouge, mais la taille est petite. Elle achète une jupe noire et une chemise blanche. Ce n'est pas cher : la jupe coûte vingt euros et la chemise quinze euros. À la caisse, elle paie avec sa carte bancaire. Ensuite, elle va au marché et à la boulangerie. Le supermarché est fermé le dimanche.",
-     "tr": "Hoy Léa hace compras en el centro. En una tienda se prueba un vestido rojo, pero la talla es pequeña. Compra una falda negra y una camisa blanca. No es caro: la falda cuesta veinte euros y la camisa quince. En la caja paga con su tarjeta. Luego va al mercado y a la panadería. El supermercado está cerrado los domingos.",
+     "text": "Aujourd'hui, Léa fait les courses en ville. Dans un magasin, elle essaie une robe rouge, mais elle est trop petite. Elle achète une jupe noire et une chemise blanche. Ce n'est pas cher : la jupe coûte vingt euros et la chemise quinze euros. À la caisse, elle paie avec sa carte bancaire. Ensuite, elle va au marché et à la boulangerie. Le supermarché est fermé le dimanche.",
+     "tr": "Hoy Léa hace compras en el centro. En una tienda se prueba un vestido rojo, pero le queda muy pequeño. Compra una falda negra y una camisa blanca. No es caro: la falda cuesta veinte euros y la camisa quince. En la caja paga con su tarjeta. Luego va al mercado y a la panadería. El supermercado está cerrado los domingos.",
      "question": "¿Cómo paga Léa?",
      "options": [
       "Con tarjeta",

@@ -10,7 +10,7 @@
    "title": "Vuelo cancelado",
    "level": "B1",
    "kind": "vocab",
-   "intro": "plus-que-parfait",
+   "intro": "plus-que-parfait-recit",
    "vocab": [
     "fr-w-embarquement",
     "fr-w-correspondance",
@@ -67,10 +67,6 @@
     {
      "text": "Il n'y a pas de métro aujourd'hui à cause de la [grève].",
      "tr": "Hoy no hay metro por el paro."
-    },
-    {
-     "text": "Il faut [prévoir] une autre solution en cas de panne.",
-     "tr": "Hay que prever otra solución en caso de falla."
     }
    ],
    "choices": [
@@ -85,13 +81,20 @@
     "prévu",
     "retarder",
     "réclamation",
-    "prévoir"
+    "conseiller",
+    "montant",
+    "somme",
+    "taux",
+    "d'intérêts",
+    "économies",
+    "moyens",
+    "moitié"
    ]
   },
   {
    "id": "fr-g-plus-que-parfait-recit",
    "unit": "fr-b1-imprevus",
-   "title": "El plus-que-parfait",
+   "title": "El plus-que-parfait en el relato",
    "level": "B1",
    "kind": "grammar",
    "intro": "plus-que-parfait-recit",
@@ -202,7 +205,6 @@
     "prévu",
     "retarder",
     "réclamation",
-    "prévoir",
     "objets",
     "trouvés",
     "égaré",
@@ -231,13 +233,14 @@
     "fr-w-moteur",
     "fr-w-garagiste",
     "fr-w-depanneuse",
-    "fr-w-embouteillage"
+    "fr-w-embouteillage",
+    "fr-w-bizarre"
    ],
    "drill": true,
    "sentences": [
     {
-     "text": "Nous avons changé le [pneu] à côté de la route.",
-     "tr": "Cambiamos la llanta al lado de la carretera."
+     "text": "Nous avons changé le [pneu] sur la route.",
+     "tr": "Cambiamos la llanta en plena carretera."
     },
     {
      "text": "Mon frère a [crevé] à dix kilomètres du village.",
@@ -272,6 +275,14 @@
      "tr": "Había un trancón enorme a la salida de París."
     },
     {
+     "text": "Le moteur fait un bruit [bizarre].",
+     "tr": "El motor hace un ruido raro."
+    },
+    {
+     "text": "C'est [bizarre], la voiture ne marche plus.",
+     "tr": "Qué raro, el carro ya no funciona."
+    },
+    {
      "text": "Le [garagiste] m'a donné la [facture] pour l'assurance.",
      "tr": "El mecánico me dio la factura para el seguro."
     },
@@ -284,8 +295,8 @@
      "tr": "La rueda es un invento muy antiguo."
     },
     {
-     "text": "Avec les [embouteillages], j'arrive toujours en retard.",
-     "tr": "Con los trancones siempre llego tarde."
+     "text": "Le matin, il y a des [embouteillages] dans tout le centre.",
+     "tr": "Por la mañana hay trancones en todo el centro."
     }
    ],
    "choices": [
@@ -300,7 +311,6 @@
     "prévu",
     "retarder",
     "réclamation",
-    "prévoir",
     "objets",
     "trouvés",
     "égaré",
@@ -321,6 +331,7 @@
     "garagiste",
     "dépanneuse",
     "embouteillage",
+    "bizarre",
     "facture",
     "embouteillages"
    ]
@@ -335,7 +346,10 @@
     "fr-w-insupportable",
     "fr-w-excuses",
     "fr-w-mecontent",
-    "fr-w-indemnite"
+    "fr-w-indemnite",
+    "fr-w-reclamer",
+    "fr-w-inadmissible",
+    "fr-w-se-plaindre"
    ],
    "drill": true,
    "sentences": [
@@ -354,6 +368,22 @@
     {
      "text": "La compagnie doit nous payer une [indemnité] pour ce retard.",
      "tr": "La aerolínea debe pagarnos una indemnización por ese retraso."
+    },
+    {
+     "text": "Je vais [réclamer] mon argent à la compagnie.",
+     "tr": "Le voy a reclamar mi plata a la aerolínea."
+    },
+    {
+     "text": "Les clients [réclament] un remboursement.",
+     "tr": "Los clientes exigen un reembolso."
+    },
+    {
+     "text": "Ce retard est [inadmissible].",
+     "tr": "Este retraso es inadmisible."
+    },
+    {
+     "text": "Il est [inadmissible] de laisser les gens sans informations.",
+     "tr": "Es inaceptable dejar a la gente sin información."
     }
    ],
    "choices": [
@@ -368,7 +398,6 @@
     "prévu",
     "retarder",
     "réclamation",
-    "prévoir",
     "objets",
     "trouvés",
     "égaré",
@@ -389,12 +418,16 @@
     "garagiste",
     "dépanneuse",
     "embouteillage",
+    "bizarre",
     "facture",
     "embouteillages",
     "insupportable",
     "excuses",
     "mécontent",
-    "indemnité"
+    "indemnité",
+    "réclamer",
+    "réclament",
+    "inadmissible"
    ]
   },
   {
@@ -431,6 +464,10 @@
     {
      "text": "Prenez des photos, ce sera une bonne [preuve].",
      "tr": "Tome fotos, será una buena prueba."
+    },
+    {
+     "text": "Sa [déclaration] a surpris tout le monde.",
+     "tr": "Su declaración sorprendió a todo el mundo."
     }
    ],
    "choices": [
@@ -445,7 +482,6 @@
     "prévu",
     "retarder",
     "réclamation",
-    "prévoir",
     "objets",
     "trouvés",
     "égaré",
@@ -466,12 +502,16 @@
     "garagiste",
     "dépanneuse",
     "embouteillage",
+    "bizarre",
     "facture",
     "embouteillages",
     "insupportable",
     "excuses",
     "mécontent",
     "indemnité",
+    "réclamer",
+    "réclament",
+    "inadmissible",
     "assuré",
     "déclaration",
     "dégâts",
@@ -507,8 +547,8 @@
      "tr": "Al final llegamos con un día de retraso."
     },
     {
-     "text": "J'ai vu la fumée et j'ai [aussitôt] appelé les secours.",
-     "tr": "Vi el humo y de inmediato llamé a emergencias."
+     "text": "J'ai vu le feu et j'ai [aussitôt] appelé les secours.",
+     "tr": "Vi el fuego y de inmediato llamé a emergencias."
     },
     {
      "text": "[Au] [bout] [de] deux heures, le train est enfin parti.",
@@ -547,7 +587,6 @@
     "prévu",
     "retarder",
     "réclamation",
-    "prévoir",
     "objets",
     "trouvés",
     "égaré",
@@ -568,12 +607,16 @@
     "garagiste",
     "dépanneuse",
     "embouteillage",
+    "bizarre",
     "facture",
     "embouteillages",
     "insupportable",
     "excuses",
     "mécontent",
     "indemnité",
+    "réclamer",
+    "réclament",
+    "inadmissible",
     "assuré",
     "déclaration",
     "dégâts",
@@ -637,8 +680,196 @@
     "attendions",
     "a",
     "est",
-    "avait",
+    "avais",
     "était"
+   ]
+  },
+  {
+   "id": "fr-b1-imprevus-l7",
+   "unit": "fr-b1-imprevus",
+   "title": "¿De quién es?",
+   "level": "B1",
+   "kind": "vocab",
+   "intro": "pronoms-possessifs",
+   "vocab": [
+    "fr-w-mien",
+    "fr-w-tien",
+    "fr-w-sien",
+    "fr-w-notre",
+    "fr-w-votre",
+    "fr-w-a-qui"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Ce sac n'est pas le [mien].",
+     "tr": "Este bolso no es el mío."
+    },
+    {
+     "text": "Ta valise est noire, la [mienne] est rouge.",
+     "tr": "Tu maleta es negra, la mía es roja."
+    },
+    {
+     "text": "J'ai mon billet, mais où est le [tien] ?",
+     "tr": "Tengo mi tiquete, pero ¿dónde está el tuyo?"
+    },
+    {
+     "text": "Mes clés sont ici, les [tiennes] sont sur la table.",
+     "tr": "Mis llaves están aquí, las tuyas están sobre la mesa."
+    },
+    {
+     "text": "Ce passeport est à Paul, c'est le [sien].",
+     "tr": "Este pasaporte es de Paul, es el suyo."
+    },
+    {
+     "text": "Elle a pris ma chambre et j'ai pris la [sienne].",
+     "tr": "Ella tomó mi cuarto y yo tomé el suyo."
+    },
+    {
+     "text": "Leur vol est parti, mais le [nôtre] est annulé.",
+     "tr": "El vuelo de ellos salió, pero el nuestro está cancelado."
+    },
+    {
+     "text": "Ces places sont les [nôtres].",
+     "tr": "Esos puestos son los nuestros."
+    },
+    {
+     "text": "Madame, est-ce que ce sac est le [vôtre] ?",
+     "tr": "Señora, ¿este bolso es el suyo?"
+    },
+    {
+     "text": "Nos billets sont là, voici les [vôtres].",
+     "tr": "Nuestros tiquetes están ahí, aquí están los de ustedes."
+    },
+    {
+     "text": "[À] [qui] est cette valise ?",
+     "tr": "¿De quién es esta maleta?"
+    },
+    {
+     "text": "[À] [qui] sont ces clés ?",
+     "tr": "¿De quién son estas llaves?"
+    }
+   ],
+   "choices": [
+    "L'embarquement",
+    "correspondance",
+    "escale",
+    "compagnie",
+    "aérienne",
+    "décoller",
+    "atterri",
+    "grève",
+    "prévu",
+    "retarder",
+    "réclamation",
+    "objets",
+    "trouvés",
+    "égaré",
+    "disparu",
+    "ramassé",
+    "signaler",
+    "sac",
+    "à",
+    "main",
+    "appartient",
+    "reçu",
+    "pneu",
+    "crevé",
+    "roue",
+    "frein",
+    "freiner",
+    "moteur",
+    "garagiste",
+    "dépanneuse",
+    "embouteillage",
+    "bizarre",
+    "facture",
+    "embouteillages",
+    "insupportable",
+    "excuses",
+    "mécontent",
+    "indemnité",
+    "réclamer",
+    "réclament",
+    "inadmissible",
+    "assuré",
+    "déclaration",
+    "dégâts",
+    "couvre",
+    "preuve",
+    "À",
+    "ce",
+    "moment-là",
+    "Finalement",
+    "aussitôt",
+    "Au",
+    "bout",
+    "de",
+    "aperçu",
+    "débrouillée",
+    "énervé",
+    "mésaventure",
+    "débrouille",
+    "mien",
+    "mienne",
+    "tien",
+    "tiennes",
+    "sien",
+    "sienne",
+    "nôtre",
+    "nôtres",
+    "vôtre",
+    "vôtres",
+    "qui"
+   ]
+  },
+  {
+   "id": "fr-g-pronoms-possessifs",
+   "unit": "fr-b1-imprevus",
+   "title": "Los pronombres posesivos",
+   "level": "B1",
+   "kind": "grammar",
+   "intro": "pronoms-possessifs",
+   "skill": "pronoms-possessifs",
+   "sentences": [
+    {
+     "text": "Ta chambre est grande ; la [mienne] est toute petite.",
+     "tr": "Tu cuarto es grande; el mío es muy pequeño."
+    },
+    {
+     "text": "J'ai trouvé mon billet, mais pas le [tien].",
+     "tr": "Encontré mi tiquete, pero no el tuyo."
+    },
+    {
+     "text": "Ce n'est pas ma clé, c'est la [tienne].",
+     "tr": "No es mi llave, es la tuya."
+    },
+    {
+     "text": "Paul a pris mon sac et moi, j'ai pris le [sien].",
+     "tr": "Paul tomó mi bolso y yo tomé el suyo."
+    },
+    {
+     "text": "Leur train est à l'heure, mais le [nôtre] a du retard.",
+     "tr": "El tren de ellos está a tiempo, pero el nuestro viene retrasado."
+    },
+    {
+     "text": "Voici mon passeport. Où est le [vôtre], monsieur ?",
+     "tr": "Aquí está mi pasaporte. ¿Dónde está el suyo, señor?"
+    },
+    {
+     "text": "Nos voisins ont un chien ; le [leur] ne dort jamais.",
+     "tr": "Nuestros vecinos tienen un perro; el de ellos no duerme nunca."
+    }
+   ],
+   "choices": [
+    "mien",
+    "mienne",
+    "tien",
+    "tienne",
+    "sien",
+    "nôtre",
+    "vôtre",
+    "leur"
    ]
   },
   {
@@ -777,7 +1008,7 @@
      "type": "reading",
      "title": "Une nuit à l'aéroport",
      "text": "Samedi dernier, je devais rentrer à Bogota après des vacances magnifiques. Quand je suis arrivée à l'aéroport de Madrid, la compagnie avait annulé mon vol à cause d'une grève. Il y avait une foule énorme et personne ne savait rien. J'ai attendu trois heures au guichet. Finalement, on m'a proposé un vol pour le lendemain. Fatiguée, je me suis endormie sur une chaise. À mon réveil, je me suis aperçue que mon sac à main avait disparu ! J'ai aussitôt prévenu la police. Une heure plus tard, un jeune homme me l'a rendu : il l'avait trouvé près des toilettes. Heureusement, mon passeport était toujours là. Depuis cette mésaventure, je voyage avec une bonne assurance.",
-     "tr": "El sábado pasado yo debía volver a Bogotá después de unas vacaciones hermosas. Cuando llegué al aeropuerto de Madrid, la aerolínea había cancelado mi vuelo por un paro. Había un gentío enorme y nadie sabía nada. Esperé tres horas en la taquilla. Al final me ofrecieron un vuelo para el día siguiente. Cansada, me quedé dormida en una silla. Al despertar me di cuenta de que mi bolso había desaparecido. Avisé de inmediato a la policía. Una hora después, un joven me lo devolvió: lo había encontrado cerca de los baños. Por suerte, mi pasaporte seguía ahí. Desde ese percance viajo con un buen seguro.",
+     "tr": "El sábado pasado yo debía volver a Bogotá después de unas vacaciones hermosas. Cuando llegué al aeropuerto de Madrid, la aerolínea había cancelado mi vuelo por un paro. Había un gentío enorme y nadie sabía nada. Esperé tres horas en el mostrador. Al final me ofrecieron un vuelo para el día siguiente. Cansada, me quedé dormida en una silla. Al despertar me di cuenta de que mi bolso había desaparecido. Avisé de inmediato a la policía. Una hora después, un joven me lo devolvió: lo había encontrado cerca de los baños. Por suerte, mi pasaporte seguía ahí. Desde ese percance viajo con un buen seguro.",
      "question": "Pourquoi est-ce que le vol a été annulé ?",
      "options": [
       "à cause d'une grève",
@@ -795,7 +1026,7 @@
      "type": "reading",
      "title": "Une nuit à l'aéroport",
      "text": "Samedi dernier, je devais rentrer à Bogota après des vacances magnifiques. Quand je suis arrivée à l'aéroport de Madrid, la compagnie avait annulé mon vol à cause d'une grève. Il y avait une foule énorme et personne ne savait rien. J'ai attendu trois heures au guichet. Finalement, on m'a proposé un vol pour le lendemain. Fatiguée, je me suis endormie sur une chaise. À mon réveil, je me suis aperçue que mon sac à main avait disparu ! J'ai aussitôt prévenu la police. Une heure plus tard, un jeune homme me l'a rendu : il l'avait trouvé près des toilettes. Heureusement, mon passeport était toujours là. Depuis cette mésaventure, je voyage avec une bonne assurance.",
-     "tr": "El sábado pasado yo debía volver a Bogotá después de unas vacaciones hermosas. Cuando llegué al aeropuerto de Madrid, la aerolínea había cancelado mi vuelo por un paro. Había un gentío enorme y nadie sabía nada. Esperé tres horas en la taquilla. Al final me ofrecieron un vuelo para el día siguiente. Cansada, me quedé dormida en una silla. Al despertar me di cuenta de que mi bolso había desaparecido. Avisé de inmediato a la policía. Una hora después, un joven me lo devolvió: lo había encontrado cerca de los baños. Por suerte, mi pasaporte seguía ahí. Desde ese percance viajo con un buen seguro.",
+     "tr": "El sábado pasado yo debía volver a Bogotá después de unas vacaciones hermosas. Cuando llegué al aeropuerto de Madrid, la aerolínea había cancelado mi vuelo por un paro. Había un gentío enorme y nadie sabía nada. Esperé tres horas en el mostrador. Al final me ofrecieron un vuelo para el día siguiente. Cansada, me quedé dormida en una silla. Al despertar me di cuenta de que mi bolso había desaparecido. Avisé de inmediato a la policía. Una hora después, un joven me lo devolvió: lo había encontrado cerca de los baños. Por suerte, mi pasaporte seguía ahí. Desde ese percance viajo con un buen seguro.",
      "question": "Qu'est-ce que la femme a découvert à son réveil ?",
      "options": [
       "Son sac à main avait disparu.",
@@ -813,7 +1044,7 @@
      "type": "reading",
      "title": "Une nuit à l'aéroport",
      "text": "Samedi dernier, je devais rentrer à Bogota après des vacances magnifiques. Quand je suis arrivée à l'aéroport de Madrid, la compagnie avait annulé mon vol à cause d'une grève. Il y avait une foule énorme et personne ne savait rien. J'ai attendu trois heures au guichet. Finalement, on m'a proposé un vol pour le lendemain. Fatiguée, je me suis endormie sur une chaise. À mon réveil, je me suis aperçue que mon sac à main avait disparu ! J'ai aussitôt prévenu la police. Une heure plus tard, un jeune homme me l'a rendu : il l'avait trouvé près des toilettes. Heureusement, mon passeport était toujours là. Depuis cette mésaventure, je voyage avec une bonne assurance.",
-     "tr": "El sábado pasado yo debía volver a Bogotá después de unas vacaciones hermosas. Cuando llegué al aeropuerto de Madrid, la aerolínea había cancelado mi vuelo por un paro. Había un gentío enorme y nadie sabía nada. Esperé tres horas en la taquilla. Al final me ofrecieron un vuelo para el día siguiente. Cansada, me quedé dormida en una silla. Al despertar me di cuenta de que mi bolso había desaparecido. Avisé de inmediato a la policía. Una hora después, un joven me lo devolvió: lo había encontrado cerca de los baños. Por suerte, mi pasaporte seguía ahí. Desde ese percance viajo con un buen seguro.",
+     "tr": "El sábado pasado yo debía volver a Bogotá después de unas vacaciones hermosas. Cuando llegué al aeropuerto de Madrid, la aerolínea había cancelado mi vuelo por un paro. Había un gentío enorme y nadie sabía nada. Esperé tres horas en el mostrador. Al final me ofrecieron un vuelo para el día siguiente. Cansada, me quedé dormida en una silla. Al despertar me di cuenta de que mi bolso había desaparecido. Avisé de inmediato a la policía. Una hora después, un joven me lo devolvió: lo había encontrado cerca de los baños. Por suerte, mi pasaporte seguía ahí. Desde ese percance viajo con un buen seguro.",
      "question": "Qui a retrouvé le sac ?",
      "options": [
       "un jeune homme",

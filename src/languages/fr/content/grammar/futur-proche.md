@@ -2,7 +2,7 @@
 title: El futuro próximo
 summary: Je vais partir: aller + infinitivo
 level: A1
-order: 129
+order: 131
 ---
 
 ## Igual que «voy a + infinitivo»

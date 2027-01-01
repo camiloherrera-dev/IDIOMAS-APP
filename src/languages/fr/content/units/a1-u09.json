@@ -351,7 +351,8 @@
     "fr-w-carte",
     "fr-w-changer",
     "fr-w-velo",
-    "fr-w-voiture"
+    "fr-w-voiture",
+    "fr-w-station"
    ],
    "drill": true,
    "sentences": [
@@ -368,8 +369,8 @@
      "tr": "La parada del bus está enfrente."
     },
     {
-     "text": "Vous [changez] à la station Montmartre.",
-     "tr": "Usted hace trasbordo en la estación Montmartre."
+     "text": "Vous [changez] à la station Gambetta.",
+     "tr": "Usted hace trasbordo en la estación Gambetta."
     },
     {
      "text": "Je vais au travail à [vélo].",
@@ -378,6 +379,14 @@
     {
      "text": "Je n'ai pas de [voiture].",
      "tr": "No tengo carro."
+    },
+    {
+     "text": "Je descends à la [station] Gambetta.",
+     "tr": "Me bajo en la estación Gambetta."
+    },
+    {
+     "text": "La [station] de métro est près d'ici.",
+     "tr": "La estación de metro está cerca de aquí."
     }
    ],
    "choices": [
@@ -414,7 +423,8 @@
     "L'arrêt",
     "changez",
     "vélo",
-    "voiture"
+    "voiture",
+    "station"
    ]
   },
   {
@@ -499,7 +509,7 @@
      "options": [
       "changer de ligne",
       "acheter un vélo",
-      "descendre du train"
+      "aller à la piscine"
      ],
      "answer": 0,
      "tr": "Un aviso en el metro."
@@ -516,8 +526,8 @@
     {
      "type": "reading",
      "title": "Bienvenue à Lille !",
-     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne deux, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
-     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea dos, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
+     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne un, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
+     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea uno, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
      "question": "¿En qué estación hay que bajarse?",
      "options": [
       "Gambetta",
@@ -533,8 +543,8 @@
     {
      "type": "reading",
      "title": "Bienvenue à Lille !",
-     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne deux, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
-     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea dos, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
+     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne un, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
+     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea uno, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
      "question": "¿Qué hay enfrente de la casa?",
      "options": [
       "Una iglesia pequeña",
@@ -550,8 +560,8 @@
     {
      "type": "reading",
      "title": "Bienvenue à Lille !",
-     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne deux, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
-     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea dos, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
+     "text": "Bienvenue chez nous ! Pour venir à la maison, c'est facile. À la gare, prends le métro, ligne un, et descends à la station Gambetta. Sors du métro et va tout droit jusqu'à la place. Tourne à droite au feu. Notre maison est dans la deuxième rue à gauche, en face d'une petite église. Si tu es perdu, appelle-moi ! À pied, c'est à dix minutes.",
+     "tr": "¡Bienvenido a nuestra casa! Para venir es fácil. En la estación, toma el metro, línea uno, y bájate en la estación Gambetta. Sal del metro y sigue derecho hasta la plaza. Gira a la derecha en el semáforo. Nuestra casa está en la segunda calle a la izquierda, enfrente de una iglesia pequeña. Si te pierdes, ¡llámame! A pie son diez minutos.",
      "question": "¿Cuánto se tarda a pie desde el metro?",
      "options": [
       "Diez minutos",
@@ -649,7 +659,7 @@
      ],
      "minWords": 25,
      "model": "Prends le bus à la gare et descends à la place. Va tout droit et tourne à droite dans la rue de la pharmacie. Ma maison est à côté du parc.",
-     "modelTr": "Toma el bus en la estación y bájate en la plaza. Sigue derecho y gira a la derecha después de la farmacia. Mi casa está al lado del parque."
+     "modelTr": "Toma el bus en la estación y bájate en la plaza. Sigue derecho y gira a la derecha en la calle de la farmacia. Mi casa está al lado del parque."
     }
    ]
   },

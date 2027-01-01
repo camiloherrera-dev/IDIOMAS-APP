@@ -22,7 +22,7 @@ En la negación, dentro de **ne… pas**: *Je ne **le** vois pas.*
 Con **verbo + infinitivo**, delante del infinitivo: *Je vais **le** prendre. Vous pouvez **la** garder ?*
 
 ## Pronunciación
-*je le* suele sonar «jel» al hablar. *les* se une con z delante de vocal: *je les ai* («je lez é»).
+*je le* suele sonar «jöl» al hablar. *les* se une con z delante de vocal: *je les ai* («jö lez-e»).
 
 ## Ejemplos
 

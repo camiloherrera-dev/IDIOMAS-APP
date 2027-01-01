@@ -15,7 +15,7 @@ order: 336
 La raíz del futuro con las terminaciones del imparfait: *je serais, j'aurais, j'irais, je pourrais, nous ferions*.
 
 ## Ojo
-Después de **si** nunca va futuro ni condicional.
+Después del **si** de condición nunca va futuro ni condicional. Otra cosa es el *si* de «preguntar si»: *Je ne sais pas s'il viendra.*
 
 ## Pronunciación
 *je viendrai* y *je viendrais* suenan casi igual; el contexto y el verbo después de *si* aclaran.

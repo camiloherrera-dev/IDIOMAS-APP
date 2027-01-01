@@ -151,7 +151,7 @@
   {
    "id": "fr-b1-actualite-l3",
    "unit": "fr-b1-actualite",
-   "title": "Sucesos",
+   "title": "Accidentes y robos",
    "level": "B1",
    "kind": "vocab",
    "intro": "discours-passe",
@@ -162,13 +162,14 @@
     "fr-w-enquete",
     "fr-w-sauver",
     "fr-w-se-produire",
-    "fr-w-tableau"
+    "fr-w-tableau",
+    "fr-w-cambriolage"
    ],
    "drill": true,
    "sentences": [
     {
      "text": "J'ai lu un [fait] [divers] incroyable dans le journal.",
-     "tr": "Leí en el periódico una noticia de sucesos sorprendente."
+     "tr": "Leí en el periódico una noticia judicial sorprendente."
     },
     {
      "text": "Les [pompiers] sont arrivés en moins de dix minutes.",
@@ -193,6 +194,14 @@
     {
      "text": "L'accident s'est [produit] près de la gare.",
      "tr": "El accidente ocurrió cerca de la estación."
+    },
+    {
+     "text": "Il y a eu un [cambriolage] chez mes voisins.",
+     "tr": "Hubo un robo en la casa de mis vecinos."
+    },
+    {
+     "text": "La police cherche l'auteur du [cambriolage].",
+     "tr": "La policía busca al autor del robo."
     },
     {
      "text": "Ce phénomène se [produit] surtout en été.",
@@ -225,7 +234,8 @@
     "tableau",
     "disparu",
     "sauvé",
-    "produit"
+    "produit",
+    "cambriolage"
    ]
   },
   {
@@ -247,7 +257,7 @@
     },
     {
      "text": "Il a dit qu'il [viendrait] à la mairie le lendemain.",
-     "tr": "Él dijo que iría a la alcaldía al día siguiente."
+     "tr": "Él dijo que vendría a la alcaldía al día siguiente."
     },
     {
      "text": "La journaliste a demandé si les enfants [avaient] eu peur.",
@@ -294,8 +304,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "La nouvelle [loi] commence au mois de janvier.",
-     "tr": "La nueva ley empieza en enero."
+     "text": "On aura une nouvelle [loi] à partir de janvier.",
+     "tr": "A partir de enero tendremos una nueva ley."
     },
     {
      "text": "Le [gouvernement] doit présenter son projet cette semaine.",
@@ -319,7 +329,7 @@
     },
     {
      "text": "Le [conseil] [municipal] a lieu le premier lundi du mois.",
-     "tr": "El concejo municipal se hace el primer lunes del mes."
+     "tr": "El concejo municipal sesiona el primer lunes del mes."
     },
     {
      "text": "Une nouvelle [loi] limite la circulation en ville.",
@@ -353,6 +363,7 @@
     "disparu",
     "sauvé",
     "produit",
+    "cambriolage",
     "loi",
     "gouvernement",
     "L'élection",
@@ -374,7 +385,10 @@
     "fr-w-interroger",
     "fr-w-preciser",
     "fr-w-pretendre",
-    "fr-w-dementir"
+    "fr-w-dementir",
+    "fr-w-d-apres",
+    "fr-w-conference-de-presse",
+    "fr-w-declaration"
    ],
    "drill": true,
    "sentences": [
@@ -387,12 +401,28 @@
      "tr": "El alcalde aclaró que las obras empezarían en junio."
     },
     {
-     "text": "Quelques personnes [prétendent] que le marché va fermer.",
+     "text": "Certaines personnes [prétendent] que le marché va fermer.",
      "tr": "Algunos aseguran que el mercado va a cerrar."
     },
     {
      "text": "Le commerçant a [démenti] cette histoire à la radio.",
      "tr": "El comerciante desmintió esa historia en la radio."
+    },
+    {
+     "text": "[D'après] un témoin, la voiture allait trop vite.",
+     "tr": "Según un testigo, el carro iba demasiado rápido."
+    },
+    {
+     "text": "[D'après] le maire, les travaux finiront en juin.",
+     "tr": "Según el alcalde, las obras terminarán en junio."
+    },
+    {
+     "text": "Le maire a fait une [conférence] [de] [presse] ce matin.",
+     "tr": "El alcalde dio una rueda de prensa esta mañana."
+    },
+    {
+     "text": "Les journalistes attendent la [conférence] [de] [presse].",
+     "tr": "Los periodistas esperan la rueda de prensa."
     }
    ],
    "choices": [
@@ -422,6 +452,7 @@
     "disparu",
     "sauvé",
     "produit",
+    "cambriolage",
     "loi",
     "gouvernement",
     "L'élection",
@@ -433,7 +464,10 @@
     "interrogé",
     "précisé",
     "prétendent",
-    "démenti"
+    "démenti",
+    "D'après",
+    "conférence",
+    "de"
    ]
   },
   {
@@ -623,8 +657,8 @@
     {
      "type": "reading",
      "title": "Le tableau disparu",
-     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le réparer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
-     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía restaurarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
+     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le nettoyer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
+     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía limpiarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
      "question": "Qu'est-ce que la voisine a vu ?",
      "options": [
       "un camion devant la mairie",
@@ -641,8 +675,8 @@
     {
      "type": "reading",
      "title": "Le tableau disparu",
-     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le réparer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
-     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía restaurarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
+     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le nettoyer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
+     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía limpiarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
      "question": "Où était le tableau ?",
      "options": [
       "chez un spécialiste",
@@ -659,8 +693,8 @@
     {
      "type": "reading",
      "title": "Le tableau disparu",
-     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le réparer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
-     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía restaurarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
+     "text": "Un fait divers incroyable s'est produit mardi dans une petite ville de Provence. Un tableau a disparu de la mairie pendant la nuit. La police a ouvert une enquête et a interrogé plusieurs témoins. Une voisine a dit qu'elle avait vu un camion devant la porte vers minuit. Très vite, on a entendu une rumeur sur les réseaux sociaux : quelques personnes prétendaient que le maire avait vendu le tableau. Jeudi, le maire a démenti cette histoire à la radio. Il a expliqué que le tableau était chez un spécialiste qui devait le nettoyer. Le camion était donc celui du spécialiste. La journaliste du journal local a demandé pourquoi personne n'avait prévenu les habitants. La mairie a avoué qu'elle avait oublié de le faire.",
+     "tr": "El martes ocurrió un suceso sorprendente en un pueblo de Provenza. Un cuadro desapareció de la alcaldía durante la noche. La policía abrió una investigación e interrogó a varios testigos. Una vecina dijo que había visto un camión frente a la puerta hacia la medianoche. Muy pronto circuló un rumor en las redes sociales: algunos aseguraban que el alcalde había vendido el cuadro. El jueves, el alcalde desmintió esa historia en la radio. Explicó que el cuadro estaba donde un especialista que debía limpiarlo. El camión era, pues, el del especialista. La periodista del periódico local preguntó por qué nadie les había avisado a los habitantes. La alcaldía reconoció que se le había olvidado hacerlo.",
      "question": "Qu'est-ce que la mairie a reconnu ?",
      "options": [
       "qu'elle avait oublié de prévenir les habitants",

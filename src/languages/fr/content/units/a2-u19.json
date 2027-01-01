@@ -100,7 +100,7 @@
     },
     {
      "text": "[L'écran] de mon portable est trop petit.",
-     "tr": "La pantalla de mi celular es muy pequeña."
+     "tr": "La pantalla de mi celular es demasiado pequeña."
     },
     {
      "text": "La [batterie] dure deux jours.",
@@ -175,7 +175,11 @@
     "fr-w-leger",
     "fr-w-lourd",
     "fr-w-rapide",
-    "fr-w-lent"
+    "fr-w-lent",
+    "fr-w-large",
+    "fr-w-etroit",
+    "fr-w-dur",
+    "fr-w-haut"
    ],
    "drill": true,
    "sentences": [
@@ -198,6 +202,38 @@
     {
      "text": "L'ancien modèle est très [lent].",
      "tr": "El modelo anterior es muy lento."
+    },
+    {
+     "text": "Cette rue est très [large].",
+     "tr": "Esta calle es muy ancha."
+    },
+    {
+     "text": "Ce pantalon est trop [large] pour moi.",
+     "tr": "Este pantalón me queda demasiado ancho."
+    },
+    {
+     "text": "La salle de bains est très [étroite].",
+     "tr": "El baño es muy estrecho."
+    },
+    {
+     "text": "Ces chaussures sont trop [étroites].",
+     "tr": "Estos zapatos son demasiado angostos."
+    },
+    {
+     "text": "Le pain est trop [dur].",
+     "tr": "El pan está demasiado duro."
+    },
+    {
+     "text": "Ce lit est très [dur].",
+     "tr": "Esta cama es muy dura."
+    },
+    {
+     "text": "Le mur est très [haut].",
+     "tr": "La pared es muy alta."
+    },
+    {
+     "text": "Cette table est trop [haute] pour le bébé.",
+     "tr": "Esta mesa es demasiado alta para el bebé."
     }
    ],
    "choices": [
@@ -223,7 +259,13 @@
     "léger",
     "lourd",
     "rapide",
-    "lent"
+    "lent",
+    "large",
+    "étroite",
+    "étroites",
+    "dur",
+    "haut",
+    "haute"
    ]
   },
   {
@@ -293,8 +335,8 @@
      "tr": "Creo que es una buena marca."
     },
     {
-     "text": "À mon [avis], le prix est trop [cher].",
-     "tr": "En mi opinión, el precio es muy alto."
+     "text": "À mon [avis], c'est trop [cher].",
+     "tr": "En mi opinión, es demasiado caro."
     },
     {
      "text": "C'est le [meilleur] prix du quartier.",
@@ -337,6 +379,12 @@
     "lourd",
     "rapide",
     "lent",
+    "large",
+    "étroite",
+    "étroites",
+    "dur",
+    "haut",
+    "haute",
     "crois",
     "avis",
     "cher",
@@ -373,7 +421,7 @@
     },
     {
      "text": "Voici la livraison la [moins] chère.",
-     "tr": "Este es el domicilio más barato."
+     "tr": "Este es el domicilio menos caro."
     },
     {
      "text": "C'est le [meilleur] site pour comparer les prix.",
@@ -443,7 +491,7 @@
      "tr": "Queda una lata de tomates."
     },
     {
-     "text": "[J'ai] [besoin] [d'] un conseil.",
+     "text": "[J'ai] [besoin] d'un conseil.",
      "tr": "Necesito un consejo."
     }
    ],
@@ -471,6 +519,12 @@
     "lourd",
     "rapide",
     "lent",
+    "large",
+    "étroite",
+    "étroites",
+    "dur",
+    "haut",
+    "haute",
     "crois",
     "avis",
     "cher",
@@ -484,8 +538,7 @@
     "boîte",
     "d'occasion",
     "J'ai",
-    "besoin",
-    "d'"
+    "besoin"
    ]
   },
   {
@@ -701,8 +754,8 @@
       ]
      ],
      "minWords": 30,
-     "model": "J'ai un nouveau portable. Je pense que c'est un bon choix. L'écran est plus grand que l'ancien et la batterie est meilleure. Il est un peu cher, mais je le conseille.",
-     "modelTr": "Tengo un celular nuevo. Creo que es una buena elección. La pantalla es más grande que la del anterior y la batería es mejor. Es un poco caro, pero lo recomiendo."
+     "model": "J'ai un nouveau portable. Je pense que c'est un bon choix. L'écran est plus grand qu'avant et la batterie est meilleure. Il est un peu cher, mais je le conseille.",
+     "modelTr": "Tengo un celular nuevo. Creo que es una buena elección. La pantalla es más grande que antes y la batería es mejor. Es un poco caro, pero lo recomiendo."
     }
    ]
   },

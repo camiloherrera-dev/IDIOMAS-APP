@@ -23,12 +23,12 @@ Femenino del adjetivo + **-ment** (como «-mente»):
 Con un verbo, después de él: *Il parle **lentement**.*
 
 ## Pronunciación
-*-ment* es nasal («man»). *-emment* y *-amment* suenan igual: «amán».
+*-ment* es nasal («mã»). *-emment* y *-amment* suenan igual: «amã».
 
 ## Ejemplos
 
 ```ejemplos
-Marche lentement sur le trottoir. | Camina despacio por el andén.
+Parle plus lentement, je ne comprends pas tout. | Habla más despacio, no entiendo todo.
 C'est vraiment un bel endroit. | De verdad es un lugar bonito.
 Il faut protéger la nature, évidemment. | Hay que proteger la naturaleza, claro.
 Elle parle couramment français. | Ella habla francés con fluidez.

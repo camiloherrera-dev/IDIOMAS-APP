@@ -71,7 +71,10 @@
     "empêchent",
     "aménager",
     "terrain",
-    "amélioration"
+    "amélioration",
+    "pétition",
+    "d'améliorer",
+    "signature"
    ]
   },
   {
@@ -93,7 +96,7 @@
    "drill": true,
    "sentences": [
     {
-     "text": "En janvier, on partage la [galette] en famille.",
+     "text": "En janvier, on partage la [galette] [des] [rois] en famille.",
      "tr": "En enero se comparte la torta de Reyes en familia."
     },
     {
@@ -110,7 +113,7 @@
     },
     {
      "text": "Le premier mai, on offre du [muguet] à ses proches.",
-     "tr": "El primero de mayo se regalan lirios a los seres cercanos."
+     "tr": "El primero de mayo se regalan lirios de los valles a los seres queridos."
     },
     {
      "text": "En arrivant, Chloé a fait la [bise] à tout le monde.",
@@ -134,6 +137,8 @@
     "aura",
     "lieu",
     "galette",
+    "des",
+    "rois",
     "fève",
     "roi",
     "reine",
@@ -255,6 +260,8 @@
     "aura",
     "lieu",
     "galette",
+    "des",
+    "rois",
     "fève",
     "roi",
     "reine",
@@ -308,7 +315,7 @@
      "tr": "En Senegal, el arroz con pescado es un plato muy conocido."
     },
     {
-     "text": "Mon collègue vient de [l'outre-mer] : il est né sur une île.",
+     "text": "Mon collègue vient [d'outre-mer] : il est né sur une île.",
      "tr": "Mi colega viene de ultramar: nació en una isla."
     },
     {
@@ -341,6 +348,8 @@
     "aura",
     "lieu",
     "galette",
+    "des",
+    "rois",
     "fève",
     "roi",
     "reine",
@@ -361,7 +370,7 @@
     "Belgique",
     "Suisse",
     "Sénégal",
-    "l'outre-mer",
+    "d'outre-mer",
     "répandu",
     "façon",
     "septante",
@@ -427,6 +436,8 @@
     "aura",
     "lieu",
     "galette",
+    "des",
+    "rois",
     "fève",
     "roi",
     "reine",
@@ -447,7 +458,7 @@
     "Belgique",
     "Suisse",
     "Sénégal",
-    "l'outre-mer",
+    "d'outre-mer",
     "répandu",
     "façon",
     "septante",
@@ -596,8 +607,8 @@
     {
      "type": "reading",
      "title": "Mon premier Noël à Lyon",
-     "text": "Cette année, j'ai passé Noël chez la famille de Julie, à Lyon. En Colombie, on danse beaucoup et on se couche très tard. Ici, toute la soirée s'est déroulée à table. En arrivant, j'ai voulu embrasser tout le monde, mais le père de Julie m'a serré la main. J'étais un peu gêné. Ensuite, nous avons mangé des huîtres, un plat mijoté et une bûche faite maison. Le repas a duré presque cinq heures ! Les convives parlaient de tout, et j'ai appris beaucoup d'expressions en les écoutant. À minuit, on a ouvert les cadeaux. Je me suis vite habitué à cette façon de fêter, même si la musique de chez moi me manquait un peu.",
-     "tr": "Este año pasé la Navidad donde la familia de Julie, en Lyon. En Colombia se baila mucho y uno se acuesta muy tarde. Aquí la noche transcurrió alrededor de la mesa. Al llegar quise saludar de beso a todos, pero el papá de Julie me dio la mano. Me dio un poco de pena. Luego comimos ostras, un guiso a fuego lento y un tronco de Navidad casero. ¡La comida duró casi cinco horas! Los comensales hablaban de todo y aprendí muchas expresiones escuchándolos. A medianoche abrimos los regalos. Me acostumbré rápido a esta manera de celebrar, aunque me hacía un poco de falta la música de mi tierra.",
+     "text": "Cette année, j'ai passé Noël chez la famille de Julie, à Lyon. En Colombie, on danse beaucoup et on se couche très tard. Ici, toute la soirée s'est déroulée à table. En arrivant, j'ai voulu embrasser tout le monde, mais le père de Julie m'a serré la main. J'étais un peu gêné. Ensuite, nous avons mangé des huîtres, un plat mijoté et une bûche faite maison. Le repas a duré presque cinq heures ! Les convives parlaient de tout, et j'ai appris beaucoup d'expressions en les écoutant. À minuit, on a ouvert les cadeaux. Je me suis vite habitué à cette façon de fêter Noël, même si la musique de chez moi me manquait un peu.",
+     "tr": "Este año pasé la Navidad donde la familia de Julie, en Lyon. En Colombia se baila mucho y uno se acuesta muy tarde. Aquí la noche transcurrió alrededor de la mesa. Al llegar quise saludar de beso a todos, pero el papá de Julie me dio la mano. Me dio un poco de pena. Luego comimos ostras, un guiso a fuego lento y un tronco de Navidad casero. ¡La comida duró casi cinco horas! Los comensales hablaban de todo y aprendí muchas expresiones escuchándolos. A medianoche abrimos los regalos. Me acostumbré rápido a esta manera de celebrar la Navidad, aunque me hacía un poco de falta la música de mi tierra.",
      "question": "Pourquoi est-ce que l'auteur était gêné ?",
      "options": [
       "Le père de Julie lui a serré la main.",
@@ -614,8 +625,8 @@
     {
      "type": "reading",
      "title": "Mon premier Noël à Lyon",
-     "text": "Cette année, j'ai passé Noël chez la famille de Julie, à Lyon. En Colombie, on danse beaucoup et on se couche très tard. Ici, toute la soirée s'est déroulée à table. En arrivant, j'ai voulu embrasser tout le monde, mais le père de Julie m'a serré la main. J'étais un peu gêné. Ensuite, nous avons mangé des huîtres, un plat mijoté et une bûche faite maison. Le repas a duré presque cinq heures ! Les convives parlaient de tout, et j'ai appris beaucoup d'expressions en les écoutant. À minuit, on a ouvert les cadeaux. Je me suis vite habitué à cette façon de fêter, même si la musique de chez moi me manquait un peu.",
-     "tr": "Este año pasé la Navidad donde la familia de Julie, en Lyon. En Colombia se baila mucho y uno se acuesta muy tarde. Aquí la noche transcurrió alrededor de la mesa. Al llegar quise saludar de beso a todos, pero el papá de Julie me dio la mano. Me dio un poco de pena. Luego comimos ostras, un guiso a fuego lento y un tronco de Navidad casero. ¡La comida duró casi cinco horas! Los comensales hablaban de todo y aprendí muchas expresiones escuchándolos. A medianoche abrimos los regalos. Me acostumbré rápido a esta manera de celebrar, aunque me hacía un poco de falta la música de mi tierra.",
+     "text": "Cette année, j'ai passé Noël chez la famille de Julie, à Lyon. En Colombie, on danse beaucoup et on se couche très tard. Ici, toute la soirée s'est déroulée à table. En arrivant, j'ai voulu embrasser tout le monde, mais le père de Julie m'a serré la main. J'étais un peu gêné. Ensuite, nous avons mangé des huîtres, un plat mijoté et une bûche faite maison. Le repas a duré presque cinq heures ! Les convives parlaient de tout, et j'ai appris beaucoup d'expressions en les écoutant. À minuit, on a ouvert les cadeaux. Je me suis vite habitué à cette façon de fêter Noël, même si la musique de chez moi me manquait un peu.",
+     "tr": "Este año pasé la Navidad donde la familia de Julie, en Lyon. En Colombia se baila mucho y uno se acuesta muy tarde. Aquí la noche transcurrió alrededor de la mesa. Al llegar quise saludar de beso a todos, pero el papá de Julie me dio la mano. Me dio un poco de pena. Luego comimos ostras, un guiso a fuego lento y un tronco de Navidad casero. ¡La comida duró casi cinco horas! Los comensales hablaban de todo y aprendí muchas expresiones escuchándolos. A medianoche abrimos los regalos. Me acostumbré rápido a esta manera de celebrar la Navidad, aunque me hacía un poco de falta la música de mi tierra.",
      "question": "Comment est-ce qu'il a appris des expressions ?",
      "options": [
       "en écoutant les convives",
@@ -632,8 +643,8 @@
     {
      "type": "reading",
      "title": "Mon premier Noël à Lyon",
-     "text": "Cette année, j'ai passé Noël chez la famille de Julie, à Lyon. En Colombie, on danse beaucoup et on se couche très tard. Ici, toute la soirée s'est déroulée à table. En arrivant, j'ai voulu embrasser tout le monde, mais le père de Julie m'a serré la main. J'étais un peu gêné. Ensuite, nous avons mangé des huîtres, un plat mijoté et une bûche faite maison. Le repas a duré presque cinq heures ! Les convives parlaient de tout, et j'ai appris beaucoup d'expressions en les écoutant. À minuit, on a ouvert les cadeaux. Je me suis vite habitué à cette façon de fêter, même si la musique de chez moi me manquait un peu.",
-     "tr": "Este año pasé la Navidad donde la familia de Julie, en Lyon. En Colombia se baila mucho y uno se acuesta muy tarde. Aquí la noche transcurrió alrededor de la mesa. Al llegar quise saludar de beso a todos, pero el papá de Julie me dio la mano. Me dio un poco de pena. Luego comimos ostras, un guiso a fuego lento y un tronco de Navidad casero. ¡La comida duró casi cinco horas! Los comensales hablaban de todo y aprendí muchas expresiones escuchándolos. A medianoche abrimos los regalos. Me acostumbré rápido a esta manera de celebrar, aunque me hacía un poco de falta la música de mi tierra.",
+     "text": "Cette année, j'ai passé Noël chez la famille de Julie, à Lyon. En Colombie, on danse beaucoup et on se couche très tard. Ici, toute la soirée s'est déroulée à table. En arrivant, j'ai voulu embrasser tout le monde, mais le père de Julie m'a serré la main. J'étais un peu gêné. Ensuite, nous avons mangé des huîtres, un plat mijoté et une bûche faite maison. Le repas a duré presque cinq heures ! Les convives parlaient de tout, et j'ai appris beaucoup d'expressions en les écoutant. À minuit, on a ouvert les cadeaux. Je me suis vite habitué à cette façon de fêter Noël, même si la musique de chez moi me manquait un peu.",
+     "tr": "Este año pasé la Navidad donde la familia de Julie, en Lyon. En Colombia se baila mucho y uno se acuesta muy tarde. Aquí la noche transcurrió alrededor de la mesa. Al llegar quise saludar de beso a todos, pero el papá de Julie me dio la mano. Me dio un poco de pena. Luego comimos ostras, un guiso a fuego lento y un tronco de Navidad casero. ¡La comida duró casi cinco horas! Los comensales hablaban de todo y aprendí muchas expresiones escuchándolos. A medianoche abrimos los regalos. Me acostumbré rápido a esta manera de celebrar la Navidad, aunque me hacía un poco de falta la música de mi tierra.",
      "question": "Qu'est-ce qui lui manquait ?",
      "options": [
       "la musique de son pays",

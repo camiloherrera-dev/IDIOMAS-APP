@@ -67,14 +67,17 @@
     "enfant",
     "fils",
     "fille",
-    "fais",
-    "travaille",
-    "travail",
-    "médecin",
-    "ingénieur",
-    "avocate",
-    "métier",
-    "entreprise"
+    "avec",
+    "sans",
+    "pour",
+    "parce",
+    "que",
+    "donc",
+    "Alors",
+    "ici",
+    "là",
+    "là-bas",
+    "On"
    ]
   },
   {
@@ -137,7 +140,8 @@
     "fr-w-oncle",
     "fr-w-tante",
     "fr-w-cousin",
-    "fr-w-bebe"
+    "fr-w-bebe",
+    "fr-w-grands-parents"
    ],
    "drill": true,
    "sentences": [
@@ -176,6 +180,14 @@
     {
      "text": "Mes [cousins] sont mexicains.",
      "tr": "Mis primos son mexicanos."
+    },
+    {
+     "text": "Mes [grands-parents] habitent à Lyon.",
+     "tr": "Mis abuelos viven en Lyon."
+    },
+    {
+     "text": "J'habite chez mes [grands-parents].",
+     "tr": "Vivo en la casa de mis abuelos."
     }
    ],
    "choices": [
@@ -197,7 +209,8 @@
     "cousine",
     "bébé",
     "homme",
-    "cousins"
+    "cousins",
+    "grands-parents"
    ]
   },
   {
@@ -267,7 +280,8 @@
     "fr-w-beau",
     "fr-w-joli",
     "fr-w-gentil",
-    "fr-w-sympa"
+    "fr-w-sympa",
+    "fr-w-pauvre"
    ],
    "drill": true,
    "sentences": [
@@ -302,6 +316,14 @@
     {
      "text": "Ma tante est [sympa].",
      "tr": "Mi tía es buena gente."
+    },
+    {
+     "text": "Il n'est pas [pauvre].",
+     "tr": "Él no es pobre."
+    },
+    {
+     "text": "Ma famille n'est pas [pauvre].",
+     "tr": "Mi familia no es pobre."
     }
    ],
    "choices": [
@@ -324,6 +346,7 @@
     "bébé",
     "homme",
     "cousins",
+    "grands-parents",
     "grand",
     "petite",
     "jeune",
@@ -331,7 +354,8 @@
     "belle",
     "jolie",
     "gentil",
-    "sympa"
+    "sympa",
+    "pauvre"
    ]
   },
   {
@@ -384,7 +408,7 @@
   {
    "id": "fr-a1-famille-l4",
    "unit": "fr-a1-famille",
-   "title": "Pelo, ojos y ropa",
+   "title": "Pelo, ojos y gafas",
    "level": "A1",
    "kind": "vocab",
    "vocab": [
@@ -429,8 +453,8 @@
      "tr": "Mi papá tiene barba."
     },
     {
-     "text": "J'ai un petit [œil] ? Non !",
-     "tr": "¿Tengo un ojo pequeño? ¡No!"
+     "text": "Un [œil], des [yeux] !",
+     "tr": "¡Un ojo, unos ojos!"
     }
    ],
    "choices": [
@@ -453,6 +477,7 @@
     "bébé",
     "homme",
     "cousins",
+    "grands-parents",
     "grand",
     "petite",
     "jeune",
@@ -461,6 +486,7 @@
     "jolie",
     "gentil",
     "sympa",
+    "pauvre",
     "cheveux",
     "courts",
     "yeux",
@@ -512,8 +538,8 @@
      "tr": "Mi amigo es muy hablador."
     },
     {
-     "text": "Elle a un [caractère] [drôle].",
-     "tr": "Tiene un carácter chistoso."
+     "text": "Il a un [caractère] difficile.",
+     "tr": "Tiene un carácter difícil."
     },
     {
      "text": "Ma grand-mère est [heureuse].",
@@ -548,6 +574,7 @@
     "bébé",
     "homme",
     "cousins",
+    "grands-parents",
     "grand",
     "petite",
     "jeune",
@@ -556,6 +583,7 @@
     "jolie",
     "gentil",
     "sympa",
+    "pauvre",
     "cheveux",
     "courts",
     "yeux",
@@ -575,6 +603,173 @@
     "heureuse",
     "gentille",
     "aime"
+   ]
+  },
+  {
+   "id": "fr-a1-famille-l6",
+   "unit": "fr-a1-famille",
+   "title": "Papá, mamá y más palabras pequeñas",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-maman",
+    "fr-w-papa",
+    "fr-w-chez",
+    "fr-w-comme",
+    "fr-w-puis",
+    "fr-w-chaque",
+    "fr-w-autre",
+    "fr-w-meme",
+    "fr-w-quelque-chose",
+    "fr-w-vers"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "[Maman], tu es là ?",
+     "tr": "Mamá, ¿estás ahí?"
+    },
+    {
+     "text": "Ma [maman] est médecin.",
+     "tr": "Mi mamá es médica."
+    },
+    {
+     "text": "[Papa], tu es fatigué ?",
+     "tr": "Papá, ¿estás cansado?"
+    },
+    {
+     "text": "Mon [papa] travaille à Lyon.",
+     "tr": "Mi papá trabaja en Lyon."
+    },
+    {
+     "text": "Je suis [chez] moi.",
+     "tr": "Estoy en mi casa."
+    },
+    {
+     "text": "Elle est [chez] son grand-père.",
+     "tr": "Ella está donde su abuelo."
+    },
+    {
+     "text": "Je suis étudiant, [comme] toi.",
+     "tr": "Soy estudiante, como tú."
+    },
+    {
+     "text": "Elle est grande, [comme] son père.",
+     "tr": "Ella es alta, como su papá."
+    },
+    {
+     "text": "Je vais chez Paul, [puis] chez Léa.",
+     "tr": "Voy donde Paul y luego donde Léa."
+    },
+    {
+     "text": "Je parle espagnol, [puis] anglais.",
+     "tr": "Hablo español y luego inglés."
+    },
+    {
+     "text": "[Chaque] famille a un nom.",
+     "tr": "Cada familia tiene un apellido."
+    },
+    {
+     "text": "J'aime [chaque] enfant.",
+     "tr": "Quiero a cada niño."
+    },
+    {
+     "text": "J'ai un [autre] frère.",
+     "tr": "Tengo otro hermano."
+    },
+    {
+     "text": "C'est une [autre] famille.",
+     "tr": "Es otra familia."
+    },
+    {
+     "text": "C'est le [même] nom.",
+     "tr": "Es el mismo apellido."
+    },
+    {
+     "text": "Nous avons les [mêmes] yeux.",
+     "tr": "Tenemos los mismos ojos."
+    },
+    {
+     "text": "J'apprends [quelque] [chose] en classe.",
+     "tr": "Aprendo algo en clase."
+    },
+    {
+     "text": "Il porte [quelque] [chose].",
+     "tr": "Él lleva algo puesto."
+    },
+    {
+     "text": "Je vais [vers] Paul.",
+     "tr": "Voy hacia Paul."
+    },
+    {
+     "text": "Le bébé va [vers] sa mère.",
+     "tr": "El bebé va hacia su mamá."
+    }
+   ],
+   "choices": [
+    "famille",
+    "père",
+    "mère",
+    "frère",
+    "sœur",
+    "parents",
+    "enfant",
+    "fils",
+    "fille",
+    "mari",
+    "femme",
+    "grand-père",
+    "grand-mère",
+    "oncle",
+    "tante",
+    "cousine",
+    "bébé",
+    "homme",
+    "cousins",
+    "grands-parents",
+    "grand",
+    "petite",
+    "jeune",
+    "vieux",
+    "belle",
+    "jolie",
+    "gentil",
+    "sympa",
+    "pauvre",
+    "cheveux",
+    "courts",
+    "yeux",
+    "bruns",
+    "blonde",
+    "longs",
+    "porte",
+    "lunettes",
+    "barbe",
+    "œil",
+    "J'aime",
+    "drôle",
+    "sérieux",
+    "sportive",
+    "bavard",
+    "caractère",
+    "heureuse",
+    "gentille",
+    "aime",
+    "Maman",
+    "maman",
+    "Papa",
+    "papa",
+    "chez",
+    "comme",
+    "puis",
+    "Chaque",
+    "chaque",
+    "autre",
+    "même",
+    "mêmes",
+    "quelque",
+    "chose",
+    "vers"
    ]
   },
   {

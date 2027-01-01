@@ -23,7 +23,7 @@ Se reconoce un hecho, pero eso no cambia la conclusión.
 - **Quoique** (aunque) no es **quoi que** (cualquier cosa que): ***quoi que** tu dises* = digas lo que digas.
 
 ## Pronunciación
-*bien qu'il* se oye «biãkil», todo seguido.
+*bien qu'il* se oye «biẽ-kil», todo seguido: *bien* lleva la nasal de *vin*, no la de *an*.
 
 ## Ejemplos
 
@@ -34,5 +34,5 @@ Même si le trajet est long, je préfère prendre le train. | Aunque el recorrid
 Bien qu'elle puisse travailler chez elle, elle vient souvent au bureau. | Aunque puede trabajar en la casa, va a menudo a la oficina.
 Malgré la pluie, les habitants se sont rassemblés devant la mairie. | A pesar de la lluvia, los habitantes se reunieron frente a la alcaldía.
 Tout le monde connaît le problème ; pourtant, personne ne fait rien. | Todo el mundo conoce el problema; sin embargo, nadie hace nada.
-Quoique le film connaisse un grand succès, je le trouve décevant. | Aunque la película tiene mucho éxito, me parece decepcionante.
+Quoique je connaisse bien le quartier, je me suis perdu. | Aunque conozco bien el barrio, me perdí.
 ```

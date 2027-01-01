@@ -18,7 +18,9 @@
     "fr-w-securite-sociale",
     "fr-w-soignant",
     "fr-w-desert-medical",
-    "fr-w-aupres-de"
+    "fr-w-aupres-de",
+    "fr-w-medecine",
+    "fr-w-nefaste"
    ],
    "drill": true,
    "sentences": [
@@ -51,8 +53,24 @@
      "tr": "Es enfermera y pasa sus días acompañando a personas aisladas."
     },
     {
-     "text": "Les familles [aisées] peuvent payer des [soins] que les autres n'ont pas.",
-     "tr": "Las familias acomodadas pueden pagar atención que las demás no tienen."
+     "text": "Elle a choisi d'étudier la [médecine] à Lyon.",
+     "tr": "Escogió estudiar medicina en Lyon."
+    },
+    {
+     "text": "La [médecine] ne peut pas encore guérir toutes les maladies.",
+     "tr": "La medicina todavía no puede curar todas las enfermedades."
+    },
+    {
+     "text": "Le bruit a un effet [néfaste] sur la santé.",
+     "tr": "El ruido tiene un efecto nefasto sobre la salud."
+    },
+    {
+     "text": "Le manque de sommeil est très [néfaste] pour les enfants.",
+     "tr": "La falta de sueño es muy dañina para los niños."
+    },
+    {
+     "text": "Seules les familles [aisées] peuvent payer les [soins] que la Sécurité sociale ne rembourse pas.",
+     "tr": "Solo las familias acomodadas pueden pagar la atención que la seguridad social no reembolsa."
     },
     {
      "text": "J'ai fait une réclamation [auprès] [du] service après-vente, sans aucun résultat.",
@@ -72,6 +90,8 @@
     "médical",
     "auprès",
     "des",
+    "médecine",
+    "néfaste",
     "aisées",
     "du"
    ]
@@ -139,7 +159,8 @@
     "fr-w-sensibiliser",
     "fr-w-atteint",
     "fr-w-agir",
-    "fr-w-nombre"
+    "fr-w-nombre",
+    "fr-w-s-aggraver"
    ],
    "drill": true,
    "sentences": [
@@ -148,8 +169,8 @@
      "tr": "Un tamizaje regular permite descubrir algunos problemas antes de que se vuelvan graves."
     },
     {
-     "text": "Le [vaccin] a été distribué gratuitement aux personnes les plus fragiles que l'hôpital suivait.",
-     "tr": "La vacuna se repartió gratis a las personas más frágiles que atendía el hospital."
+     "text": "Le [vaccin] a d'abord été proposé gratuitement aux personnes les plus fragiles.",
+     "tr": "La vacuna se ofreció gratis primero a las personas más frágiles."
     },
     {
      "text": "La [sédentarité] augmente quand on travaille toute la journée devant un écran.",
@@ -172,8 +193,12 @@
      "tr": "Las personas afectadas por esta enfermedad necesitan un seguimiento regular."
     },
     {
-     "text": "On ne peut plus attendre : il faut [agir] avant que la situation devienne pire.",
-     "tr": "Ya no podemos esperar: hay que actuar antes de que la situación empeore."
+     "text": "On ne peut plus attendre : il faut [agir] avant que la situation [s'aggrave].",
+     "tr": "Ya no podemos esperar: hay que actuar antes de que la situación se agrave."
+    },
+    {
+     "text": "Sans traitement, la maladie peut [s'aggraver].",
+     "tr": "Sin tratamiento, la enfermedad puede agravarse."
     },
     {
      "text": "Les hôpitaux doivent [faire] [face] [à] une augmentation du [nombre] de patients.",
@@ -193,6 +218,8 @@
     "médical",
     "auprès",
     "des",
+    "médecine",
+    "néfaste",
     "aisées",
     "du",
     "dépistage",
@@ -204,6 +231,8 @@
     "sensibiliser",
     "atteintes",
     "agir",
+    "s'aggrave",
+    "s'aggraver",
     "faire",
     "face",
     "à"
@@ -273,6 +302,8 @@
     "médical",
     "auprès",
     "des",
+    "médecine",
+    "néfaste",
     "aisées",
     "du",
     "dépistage",
@@ -284,6 +315,8 @@
     "sensibiliser",
     "atteintes",
     "agir",
+    "s'aggrave",
+    "s'aggraver",
     "faire",
     "face",
     "à",
@@ -314,7 +347,9 @@
     "fr-w-mal-etre",
     "fr-w-surmonter",
     "fr-w-soulager",
-    "fr-w-prise-de-conscience"
+    "fr-w-prise-de-conscience",
+    "fr-w-angoisse-nom",
+    "fr-w-dependance"
    ],
    "drill": true,
    "sentences": [
@@ -335,8 +370,8 @@
      "tr": "Si hubiera entendido su angustia, la habría llamado enseguida."
     },
     {
-     "text": "Le [mal-être] des étudiants est devenu plus fort pendant les examens, selon une enquête.",
-     "tr": "El malestar de los estudiantes aumentó durante los exámenes, según una encuesta."
+     "text": "Selon une enquête, le [mal-être] des étudiants augmente pendant les examens.",
+     "tr": "Según una encuesta, el malestar de los estudiantes aumenta durante los exámenes."
     },
     {
      "text": "Avec l'aide d'un spécialiste, elle a réussi à [surmonter] cette période difficile.",
@@ -349,6 +384,22 @@
     {
      "text": "Il y a eu une vraie [prise] [de] [conscience] sur la santé mentale.",
      "tr": "Ha habido una verdadera toma de conciencia sobre la salud mental."
+    },
+    {
+     "text": "[L'angoisse] l'empêchait de dormir avant les examens.",
+     "tr": "La angustia no la dejaba dormir antes de los exámenes."
+    },
+    {
+     "text": "Beaucoup d'étudiants vivent avec [l'angoisse] de ne pas réussir.",
+     "tr": "Muchos estudiantes viven con la angustia de no lograrlo."
+    },
+    {
+     "text": "La [dépendance] aux écrans inquiète les parents.",
+     "tr": "La adicción a las pantallas preocupa a los papás."
+    },
+    {
+     "text": "Sa [dépendance] au téléphone a commencé au lycée.",
+     "tr": "Su adicción al celular empezó en el colegio."
     }
    ],
    "choices": [
@@ -364,6 +415,8 @@
     "médical",
     "auprès",
     "des",
+    "médecine",
+    "néfaste",
     "aisées",
     "du",
     "dépistage",
@@ -375,6 +428,8 @@
     "sensibiliser",
     "atteintes",
     "agir",
+    "s'aggrave",
+    "s'aggraver",
     "faire",
     "face",
     "à",
@@ -396,7 +451,10 @@
     "mal-être",
     "surmonter",
     "soulager",
-    "conscience"
+    "conscience",
+    "L'angoisse",
+    "l'angoisse",
+    "dépendance"
    ]
   },
   {
@@ -455,7 +513,15 @@
    "vocab": [
     "fr-w-acces",
     "fr-w-fosse",
-    "fr-w-egalement"
+    "fr-w-egalement",
+    "fr-w-pauvrete",
+    "fr-w-precarite",
+    "fr-w-demuni",
+    "fr-w-handicap",
+    "fr-w-beneficier",
+    "fr-w-lutter",
+    "fr-w-en-raison-de",
+    "fr-w-renoncer"
    ],
    "drill": true,
    "sentences": [
@@ -470,6 +536,62 @@
     {
      "text": "La prévention est utile, mais il faut [également] soigner ceux qui sont déjà malades.",
      "tr": "La prevención es útil, pero también hay que atender a quienes ya están enfermos."
+    },
+    {
+     "text": "La [pauvreté] a des conséquences directes sur la santé.",
+     "tr": "La pobreza tiene consecuencias directas en la salud."
+    },
+    {
+     "text": "Des milliers de familles vivent encore dans la [pauvreté].",
+     "tr": "Miles de familias todavía viven en la pobreza."
+    },
+    {
+     "text": "La [précarité] oblige certains étudiants à sauter des repas.",
+     "tr": "La precariedad obliga a algunos estudiantes a saltarse comidas."
+    },
+    {
+     "text": "La [précarité] de l'emploi crée beaucoup d'angoisse.",
+     "tr": "La inestabilidad laboral genera mucha angustia."
+    },
+    {
+     "text": "L'association aide les personnes les plus [démunies].",
+     "tr": "La asociación ayuda a las personas más desamparadas."
+    },
+    {
+     "text": "Sans salaire ni famille, il se sentait complètement [démuni].",
+     "tr": "Sin sueldo ni familia, se sentía completamente desamparado."
+    },
+    {
+     "text": "Son [handicap] ne l'empêche pas de travailler.",
+     "tr": "Su discapacidad no le impide trabajar."
+    },
+    {
+     "text": "Les personnes en situation de [handicap] ont droit à un accès facile aux soins.",
+     "tr": "Las personas con discapacidad tienen derecho a un acceso fácil a la atención médica."
+    },
+    {
+     "text": "Ils [bénéficient] d'une aide pour payer leur loyer.",
+     "tr": "Reciben una ayuda para pagar el arriendo."
+    },
+    {
+     "text": "Tout le monde devrait [bénéficier] des mêmes soins.",
+     "tr": "Todos deberían gozar de la misma atención."
+    },
+    {
+     "text": "Il faut [lutter] contre les inégalités dès l'enfance.",
+     "tr": "Hay que luchar contra las desigualdades desde la infancia."
+    },
+    {
+     "text": "Cette association [lutte] pour que personne ne dorme dans la rue.",
+     "tr": "Esta asociación lucha para que nadie duerma en la calle."
+    },
+    {
+     "text": "[En] [raison] [de] la pénurie de médecins, le centre est fermé le lundi.",
+     "tr": "Debido a la escasez de médicos, el centro está cerrado los lunes."
+    },
+    {
+     "text": "Certains renoncent aux soins [en] [raison] [du] prix.",
+     "tr": "Algunos renuncian a la atención médica debido al precio."
     }
    ],
    "choices": [
@@ -485,6 +607,8 @@
     "médical",
     "auprès",
     "des",
+    "médecine",
+    "néfaste",
     "aisées",
     "du",
     "dépistage",
@@ -496,6 +620,8 @@
     "sensibiliser",
     "atteintes",
     "agir",
+    "s'aggrave",
+    "s'aggraver",
     "faire",
     "face",
     "à",
@@ -518,9 +644,23 @@
     "surmonter",
     "soulager",
     "conscience",
+    "L'angoisse",
+    "l'angoisse",
+    "dépendance",
     "L'accès",
     "fossé",
-    "également"
+    "également",
+    "pauvreté",
+    "précarité",
+    "démunies",
+    "démuni",
+    "handicap",
+    "bénéficient",
+    "bénéficier",
+    "lutter",
+    "lutte",
+    "En",
+    "raison"
    ]
   },
   {
@@ -535,7 +675,8 @@
     "fr-w-etre-en-premiere-ligne",
     "fr-w-a-bout-de-souffle",
     "fr-w-il-est-grand-temps",
-    "fr-w-faute-de"
+    "fr-w-faute-de",
+    "fr-w-temoigner"
    ],
    "drill": true,
    "sentences": [
@@ -564,8 +705,16 @@
      "tr": "Por falta de cupo, varios enfermos tuvieron que volver a sus casas."
     },
     {
+     "text": "Des infirmières sont venues [témoigner] de leurs conditions de travail.",
+     "tr": "Unas enfermeras vinieron a dar testimonio de sus condiciones de trabajo."
+    },
+    {
+     "text": "Il a accepté de [témoigner] devant la presse.",
+     "tr": "Aceptó dar testimonio ante la prensa."
+    },
+    {
      "text": "[Faute] [de] moyens, ils ont renoncé à partir en vacances cet été.",
-     "tr": "Por falta de recursos, desistieron de salir de vacaciones este año."
+     "tr": "Por falta de recursos, desistieron de salir de vacaciones este verano."
     }
    ],
    "choices": [
@@ -581,6 +730,8 @@
     "médical",
     "auprès",
     "des",
+    "médecine",
+    "néfaste",
     "aisées",
     "du",
     "dépistage",
@@ -592,6 +743,8 @@
     "sensibiliser",
     "atteintes",
     "agir",
+    "s'aggrave",
+    "s'aggraver",
     "faire",
     "face",
     "à",
@@ -614,9 +767,23 @@
     "surmonter",
     "soulager",
     "conscience",
+    "L'angoisse",
+    "l'angoisse",
+    "dépendance",
     "L'accès",
     "fossé",
     "également",
+    "pauvreté",
+    "précarité",
+    "démunies",
+    "démuni",
+    "handicap",
+    "bénéficient",
+    "bénéficier",
+    "lutter",
+    "lutte",
+    "En",
+    "raison",
     "tiré",
     "la",
     "sonnette",
@@ -632,7 +799,8 @@
     "est",
     "grand",
     "temps",
-    "Faute"
+    "Faute",
+    "témoigner"
    ]
   },
   {
@@ -694,8 +862,8 @@
      "question": "De quoi est-ce que le journaliste doute ?",
      "options": [
       "que les jeunes médecins restent après l'aide",
-      "que la région ait des villages",
-      "que les habitants soient malades"
+      "que la région propose vraiment une aide",
+      "que les jeunes médecins aient une bonne formation"
      ],
      "answer": 0,
      "tr": "Una noticia sobre la falta de médicos en una región."
@@ -734,7 +902,7 @@
      "turns": [
       {
        "s": "M",
-       "text": "Si j'avais fait le dépistage quand le médecin me l'a conseillé, je n'aurais pas eu aussi peur."
+       "text": "Si j'avais fait le dépistage quand le médecin me l'avait conseillé, je n'aurais pas eu aussi peur."
       },
       {
        "s": "F",
@@ -761,15 +929,15 @@
    ]
   },
   {
-   "id": "fr-b2-r-une-lettre-a-mon-ancien-moi",
+   "id": "fr-b2-r-ce-que-j-aurais-du-faire-plus-tot",
    "unit": "fr-b2-societe-sante",
-   "title": "Lectura: Une lettre à mon ancien moi",
+   "title": "Lectura: Ce que j'aurais dû faire plus tôt",
    "level": "B2",
    "kind": "reading",
    "exercises": [
     {
      "type": "reading",
-     "title": "Une lettre à mon ancien moi",
+     "title": "Ce que j'aurais dû faire plus tôt",
      "text": "Il y a trois ans, je travaillais douze heures par jour et j'étais fier de ne jamais me reposer. Si quelqu'un m'avait dit que je finirais par ne plus pouvoir me lever, j'aurais ri.\nPourtant, les signes étaient là : je dormais mal, je m'énervais pour rien et je refusais les invitations de mes amis. Mon entourage s'inquiétait, mais je faisais la sourde oreille. Un matin, dans le métro, je me suis mis à pleurer sans savoir pourquoi. Le médecin a parlé d'épuisement et il m'a arrêté pendant deux mois.\nJ'aurais dû demander de l'aide bien avant. J'avais honte, comme si la santé mentale était moins sérieuse qu'une jambe cassée. Aujourd'hui, je ne regrette pas cette pause, qui m'a obligé à changer. Je regrette seulement d'avoir attendu si longtemps. Si mon témoignage pouvait encourager une seule personne à consulter plus tôt, il n'aurait pas été inutile.",
      "tr": "Hace tres años yo trabajaba doce horas al día y me sentía orgulloso de no descansar nunca. Si alguien me hubiera dicho que terminaría sin poder levantarme, me habría reído. Sin embargo, las señales estaban ahí: dormía mal, me exasperaba por nada y rechazaba las invitaciones de mis amigos. Mis allegados se preocupaban, pero yo hacía oídos sordos. Una mañana, en el metro, me puse a llorar sin saber por qué. El médico habló de agotamiento y me incapacitó dos meses. Debí pedir ayuda mucho antes. Me daba pena, como si la salud mental fuera menos seria que una pierna rota. Hoy no lamento esa pausa, que me obligó a cambiar. Solo lamento haber esperado tanto. Si mi testimonio pudiera animar a una sola persona a consultar antes, no habría sido inútil.",
      "question": "Qu'est-ce que l'auteur faisait quand ses proches étaient inquiets ?",
@@ -787,7 +955,7 @@
     },
     {
      "type": "reading",
-     "title": "Une lettre à mon ancien moi",
+     "title": "Ce que j'aurais dû faire plus tôt",
      "text": "Il y a trois ans, je travaillais douze heures par jour et j'étais fier de ne jamais me reposer. Si quelqu'un m'avait dit que je finirais par ne plus pouvoir me lever, j'aurais ri.\nPourtant, les signes étaient là : je dormais mal, je m'énervais pour rien et je refusais les invitations de mes amis. Mon entourage s'inquiétait, mais je faisais la sourde oreille. Un matin, dans le métro, je me suis mis à pleurer sans savoir pourquoi. Le médecin a parlé d'épuisement et il m'a arrêté pendant deux mois.\nJ'aurais dû demander de l'aide bien avant. J'avais honte, comme si la santé mentale était moins sérieuse qu'une jambe cassée. Aujourd'hui, je ne regrette pas cette pause, qui m'a obligé à changer. Je regrette seulement d'avoir attendu si longtemps. Si mon témoignage pouvait encourager une seule personne à consulter plus tôt, il n'aurait pas été inutile.",
      "tr": "Hace tres años yo trabajaba doce horas al día y me sentía orgulloso de no descansar nunca. Si alguien me hubiera dicho que terminaría sin poder levantarme, me habría reído. Sin embargo, las señales estaban ahí: dormía mal, me exasperaba por nada y rechazaba las invitaciones de mis amigos. Mis allegados se preocupaban, pero yo hacía oídos sordos. Una mañana, en el metro, me puse a llorar sin saber por qué. El médico habló de agotamiento y me incapacitó dos meses. Debí pedir ayuda mucho antes. Me daba pena, como si la salud mental fuera menos seria que una pierna rota. Hoy no lamento esa pausa, que me obligó a cambiar. Solo lamento haber esperado tanto. Si mi testimonio pudiera animar a una sola persona a consultar antes, no habría sido inútil.",
      "question": "Pourquoi n'a-t-il pas consulté plus tôt ?",
@@ -805,7 +973,7 @@
     },
     {
      "type": "reading",
-     "title": "Une lettre à mon ancien moi",
+     "title": "Ce que j'aurais dû faire plus tôt",
      "text": "Il y a trois ans, je travaillais douze heures par jour et j'étais fier de ne jamais me reposer. Si quelqu'un m'avait dit que je finirais par ne plus pouvoir me lever, j'aurais ri.\nPourtant, les signes étaient là : je dormais mal, je m'énervais pour rien et je refusais les invitations de mes amis. Mon entourage s'inquiétait, mais je faisais la sourde oreille. Un matin, dans le métro, je me suis mis à pleurer sans savoir pourquoi. Le médecin a parlé d'épuisement et il m'a arrêté pendant deux mois.\nJ'aurais dû demander de l'aide bien avant. J'avais honte, comme si la santé mentale était moins sérieuse qu'une jambe cassée. Aujourd'hui, je ne regrette pas cette pause, qui m'a obligé à changer. Je regrette seulement d'avoir attendu si longtemps. Si mon témoignage pouvait encourager une seule personne à consulter plus tôt, il n'aurait pas été inutile.",
      "tr": "Hace tres años yo trabajaba doce horas al día y me sentía orgulloso de no descansar nunca. Si alguien me hubiera dicho que terminaría sin poder levantarme, me habría reído. Sin embargo, las señales estaban ahí: dormía mal, me exasperaba por nada y rechazaba las invitaciones de mis amigos. Mis allegados se preocupaban, pero yo hacía oídos sordos. Una mañana, en el metro, me puse a llorar sin saber por qué. El médico habló de agotamiento y me incapacitó dos meses. Debí pedir ayuda mucho antes. Me daba pena, como si la salud mental fuera menos seria que una pierna rota. Hoy no lamento esa pausa, que me obligó a cambiar. Solo lamento haber esperado tanto. Si mi testimonio pudiera animar a una sola persona a consultar antes, no habría sido inútil.",
      "question": "Quel est le but de ce témoignage ?",

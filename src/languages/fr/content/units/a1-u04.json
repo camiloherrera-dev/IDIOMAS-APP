@@ -41,8 +41,8 @@
      "tr": "Somos cinco en la familia."
     },
     {
-     "text": "Elle a [huit] cousins et son frère [neuf].",
-     "tr": "Ella tiene ocho primos y su hermano nueve."
+     "text": "J'ai [huit] cousins et Paul [neuf].",
+     "tr": "Tengo ocho primos y Paul nueve."
     },
     {
      "text": "Ma grand-mère a [dix] enfants !",
@@ -60,15 +60,21 @@
     "huit",
     "neuf",
     "dix",
-    "J'aime",
-    "drôle",
-    "sérieux",
-    "sportive",
-    "bavard",
-    "caractère",
-    "heureuse",
-    "gentille",
-    "aime"
+    "Maman",
+    "maman",
+    "Papa",
+    "papa",
+    "chez",
+    "comme",
+    "puis",
+    "Chaque",
+    "chaque",
+    "autre",
+    "même",
+    "mêmes",
+    "quelque",
+    "chose",
+    "vers"
    ]
   },
   {
@@ -115,8 +121,8 @@
      "tr": "Tengo veinte años."
     },
     {
-     "text": "J'ai vingt [ans].",
-     "tr": "Tengo veinte años."
+     "text": "Mon fils a un [an].",
+     "tr": "Mi hijo tiene un año."
     },
     {
      "text": "Quel [âge] tu as ?",
@@ -141,7 +147,7 @@
     "quatorze",
     "seize",
     "vingt",
-    "ans",
+    "an",
     "âge"
    ]
   },
@@ -182,12 +188,12 @@
      "tr": "Mi abuelo tiene ochenta años."
     },
     {
-     "text": "Ma grand-mère a [soixante]-dix ans.",
-     "tr": "Mi abuela tiene setenta años."
+     "text": "Ma grand-mère a [soixante] ans.",
+     "tr": "Mi abuela tiene sesenta años."
     },
     {
-     "text": "J'ai [cent] amis ? Non !",
-     "tr": "¿Tengo cien amigos? ¡No!"
+     "text": "Il y a [cent] étudiants dans le cours.",
+     "tr": "Hay cien estudiantes en el curso."
     },
     {
      "text": "Il y a [mille] étudiants.",
@@ -220,7 +226,7 @@
     "quatorze",
     "seize",
     "vingt",
-    "ans",
+    "an",
     "âge",
     "cinquante",
     "quarante",
@@ -276,7 +282,7 @@
     },
     {
      "text": "Il est cinq heures [moins] [le] [quart].",
-     "tr": "Son las cinco menos cuarto."
+     "tr": "Es un cuarto para las cinco."
     },
     {
      "text": "Le cours est le [matin] ou [l'après-midi] ?",
@@ -305,7 +311,7 @@
     "quatorze",
     "seize",
     "vingt",
-    "ans",
+    "an",
     "âge",
     "cinquante",
     "quarante",
@@ -362,6 +368,10 @@
     {
      "text": "Le cours est [à] dix heures.",
      "tr": "La clase es a las diez."
+    },
+    {
+     "text": "Il est neuf heures [moins le quart].",
+     "tr": "Es un cuarto para las nueve."
     }
    ],
    "choices": [
@@ -369,8 +379,7 @@
     "heure",
     "et demie",
     "et quart",
-    "quart",
-    "moins",
+    "moins le quart",
     "midi",
     "minuit",
     "à"
@@ -442,7 +451,7 @@
     "quatorze",
     "seize",
     "vingt",
-    "ans",
+    "an",
     "âge",
     "cinquante",
     "quarante",
@@ -495,8 +504,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Il y a douze [mois].",
-     "tr": "Hay doce meses."
+     "text": "Mon bébé a six [mois].",
+     "tr": "Mi bebé tiene seis meses."
     },
     {
      "text": "Il y a douze mois dans une [année].",
@@ -527,8 +536,8 @@
      "tr": "¿El curso es en junio?"
     },
     {
-     "text": "Quelle est la date ? Le trois [juin].",
-     "tr": "¿Cuál es la fecha? El tres de junio."
+     "text": "C'est quand ? Le trois [juin].",
+     "tr": "¿Cuándo es? El tres de junio."
     }
    ],
    "choices": [
@@ -549,7 +558,7 @@
     "quatorze",
     "seize",
     "vingt",
-    "ans",
+    "an",
     "âge",
     "cinquante",
     "quarante",
@@ -606,7 +615,8 @@
     "fr-w-decembre",
     "fr-w-anniversaire",
     "fr-w-aujourd-hui",
-    "fr-w-demain"
+    "fr-w-demain",
+    "fr-w-date"
    ],
    "drill": true,
    "sentences": [
@@ -641,6 +651,14 @@
     {
      "text": "[Demain], c'est samedi.",
      "tr": "Mañana es sábado."
+    },
+    {
+     "text": "Quelle est la [date] aujourd'hui ?",
+     "tr": "¿Qué fecha es hoy?"
+    },
+    {
+     "text": "C'est la [date] de mon anniversaire.",
+     "tr": "Es la fecha de mi cumpleaños."
     }
    ],
    "choices": [
@@ -661,7 +679,7 @@
     "quatorze",
     "seize",
     "vingt",
-    "ans",
+    "an",
     "âge",
     "cinquante",
     "quarante",
@@ -710,7 +728,160 @@
     "anniversaire",
     "aujourd'hui",
     "demain",
-    "Demain"
+    "Demain",
+    "date"
+   ]
+  },
+  {
+   "id": "fr-a1-nombres-l8",
+   "unit": "fr-a1-nombres",
+   "title": "Más números: 1, 17 a 19, 21, 70 y 90",
+   "level": "A1",
+   "kind": "vocab",
+   "vocab": [
+    "fr-w-un-num",
+    "fr-w-dix-sept",
+    "fr-w-dix-huit",
+    "fr-w-dix-neuf",
+    "fr-w-vingt-et-un",
+    "fr-w-soixante-dix",
+    "fr-w-quatre-vingt-dix"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "Zéro, [un], deux, trois !",
+     "tr": "¡Cero, uno, dos, tres!"
+    },
+    {
+     "text": "J'ai deux sœurs et [un] frère.",
+     "tr": "Tengo dos hermanas y un hermano."
+    },
+    {
+     "text": "J'ai [dix-sept] ans.",
+     "tr": "Tengo diecisiete años."
+    },
+    {
+     "text": "Il est [dix-sept] heures.",
+     "tr": "Son las cinco de la tarde."
+    },
+    {
+     "text": "Mon cousin a [dix-huit] ans.",
+     "tr": "Mi primo tiene dieciocho años."
+    },
+    {
+     "text": "Le [dix-huit] mars, c'est mon anniversaire.",
+     "tr": "Mi cumpleaños es el dieciocho de marzo."
+    },
+    {
+     "text": "Nous sommes [dix-neuf] en classe.",
+     "tr": "Somos diecinueve en la clase."
+    },
+    {
+     "text": "Il y a [dix-neuf] étudiants.",
+     "tr": "Hay diecinueve estudiantes."
+    },
+    {
+     "text": "Aujourd'hui, c'est le [vingt] [et] [un] juin.",
+     "tr": "Hoy es veintiuno de junio."
+    },
+    {
+     "text": "Mon amie a [vingt] [et] [un] ans.",
+     "tr": "Mi amiga tiene veintiún años."
+    },
+    {
+     "text": "Ma grand-mère a [soixante-dix] ans.",
+     "tr": "Mi abuela tiene setenta años."
+    },
+    {
+     "text": "Il y a [soixante-dix] étudiants.",
+     "tr": "Hay setenta estudiantes."
+    },
+    {
+     "text": "Mon grand-père a [quatre-vingt-dix] ans.",
+     "tr": "Mi abuelo tiene noventa años."
+    },
+    {
+     "text": "[Quatre-vingt-dix] euros ? Non !",
+     "tr": "¿Noventa euros? ¡No!"
+    }
+   ],
+   "choices": [
+    "deux",
+    "trois",
+    "quatre",
+    "Zéro",
+    "six",
+    "sept",
+    "cinq",
+    "huit",
+    "neuf",
+    "dix",
+    "onze",
+    "douze",
+    "treize",
+    "quinze",
+    "quatorze",
+    "seize",
+    "vingt",
+    "an",
+    "âge",
+    "cinquante",
+    "quarante",
+    "trente",
+    "quatre-vingts",
+    "soixante",
+    "cent",
+    "mille",
+    "premier",
+    "deuxième",
+    "troisième",
+    "heure",
+    "midi",
+    "minuit",
+    "et",
+    "demie",
+    "quart",
+    "moins",
+    "le",
+    "matin",
+    "l'après-midi",
+    "soir",
+    "jour",
+    "semaine",
+    "lundi",
+    "jeudi",
+    "Mardi",
+    "mercredi",
+    "Vendredi",
+    "samedi",
+    "dimanche",
+    "mois",
+    "année",
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre",
+    "anniversaire",
+    "aujourd'hui",
+    "demain",
+    "Demain",
+    "date",
+    "un",
+    "dix-sept",
+    "dix-huit",
+    "dix-neuf",
+    "soixante-dix",
+    "quatre-vingt-dix",
+    "Quatre-vingt-dix"
    ]
   },
   {
@@ -812,8 +983,8 @@
     {
      "type": "reading",
      "title": "L'agenda de Thomas",
-     "text": "Thomas a une semaine très occupée. Le lundi et le mercredi, il a un cours de français à huit heures et demie. Le mardi, il travaille de midi à six heures. Le jeudi soir, il joue avec son équipe à vingt heures. Le vendredi, il a un rendez-vous à trois heures et quart. Le samedi, c'est l'anniversaire de sa mère : elle a cinquante ans le douze mars !",
-     "tr": "Thomas tiene una semana muy ocupada. Los lunes y los miércoles tiene clase de francés a las ocho y media. Los martes trabaja desde el mediodía hasta las seis. Los jueves por la noche juega con su equipo a las ocho. Los viernes tiene una cita a las tres y cuarto. El sábado es el cumpleaños de su mamá: ¡cumple cincuenta años el doce de marzo!",
+     "text": "Thomas a une semaine difficile. Le lundi et le mercredi, il a un cours de français à huit heures et demie. Le mardi, il travaille de midi à six heures. Le jeudi soir, il joue avec son équipe à vingt heures. Le vendredi, il a un rendez-vous à trois heures et quart. Samedi douze mars, c'est l'anniversaire de sa mère : elle a cinquante ans !",
+     "tr": "Thomas tiene una semana difícil. Los lunes y los miércoles tiene clase de francés a las ocho y media. Los martes trabaja desde el mediodía hasta las seis. Los jueves por la noche juega con su equipo a las ocho. Los viernes tiene una cita a las tres y cuarto. El sábado doce de marzo es el cumpleaños de su mamá: ¡cumple cincuenta años!",
      "question": "¿Cuándo tiene clase de francés Thomas?",
      "options": [
       "Los lunes y los miércoles a las ocho y media",
@@ -829,8 +1000,8 @@
     {
      "type": "reading",
      "title": "L'agenda de Thomas",
-     "text": "Thomas a une semaine très occupée. Le lundi et le mercredi, il a un cours de français à huit heures et demie. Le mardi, il travaille de midi à six heures. Le jeudi soir, il joue avec son équipe à vingt heures. Le vendredi, il a un rendez-vous à trois heures et quart. Le samedi, c'est l'anniversaire de sa mère : elle a cinquante ans le douze mars !",
-     "tr": "Thomas tiene una semana muy ocupada. Los lunes y los miércoles tiene clase de francés a las ocho y media. Los martes trabaja desde el mediodía hasta las seis. Los jueves por la noche juega con su equipo a las ocho. Los viernes tiene una cita a las tres y cuarto. El sábado es el cumpleaños de su mamá: ¡cumple cincuenta años el doce de marzo!",
+     "text": "Thomas a une semaine difficile. Le lundi et le mercredi, il a un cours de français à huit heures et demie. Le mardi, il travaille de midi à six heures. Le jeudi soir, il joue avec son équipe à vingt heures. Le vendredi, il a un rendez-vous à trois heures et quart. Samedi douze mars, c'est l'anniversaire de sa mère : elle a cinquante ans !",
+     "tr": "Thomas tiene una semana difícil. Los lunes y los miércoles tiene clase de francés a las ocho y media. Los martes trabaja desde el mediodía hasta las seis. Los jueves por la noche juega con su equipo a las ocho. Los viernes tiene una cita a las tres y cuarto. El sábado doce de marzo es el cumpleaños de su mamá: ¡cumple cincuenta años!",
      "question": "¿Qué pasa el sábado?",
      "options": [
       "Es el cumpleaños de su mamá",
@@ -846,8 +1017,8 @@
     {
      "type": "reading",
      "title": "L'agenda de Thomas",
-     "text": "Thomas a une semaine très occupée. Le lundi et le mercredi, il a un cours de français à huit heures et demie. Le mardi, il travaille de midi à six heures. Le jeudi soir, il joue avec son équipe à vingt heures. Le vendredi, il a un rendez-vous à trois heures et quart. Le samedi, c'est l'anniversaire de sa mère : elle a cinquante ans le douze mars !",
-     "tr": "Thomas tiene una semana muy ocupada. Los lunes y los miércoles tiene clase de francés a las ocho y media. Los martes trabaja desde el mediodía hasta las seis. Los jueves por la noche juega con su equipo a las ocho. Los viernes tiene una cita a las tres y cuarto. El sábado es el cumpleaños de su mamá: ¡cumple cincuenta años el doce de marzo!",
+     "text": "Thomas a une semaine difficile. Le lundi et le mercredi, il a un cours de français à huit heures et demie. Le mardi, il travaille de midi à six heures. Le jeudi soir, il joue avec son équipe à vingt heures. Le vendredi, il a un rendez-vous à trois heures et quart. Samedi douze mars, c'est l'anniversaire de sa mère : elle a cinquante ans !",
+     "tr": "Thomas tiene una semana difícil. Los lunes y los miércoles tiene clase de francés a las ocho y media. Los martes trabaja desde el mediodía hasta las seis. Los jueves por la noche juega con su equipo a las ocho. Los viernes tiene una cita a las tres y cuarto. El sábado doce de marzo es el cumpleaños de su mamá: ¡cumple cincuenta años!",
      "question": "¿Cuántos años cumple la mamá?",
      "options": [
       "Cincuenta",

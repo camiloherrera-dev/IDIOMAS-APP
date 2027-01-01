@@ -1,37 +1,40 @@
 ---
-title: Devoir
-summary: Je dois, tu dois: obligación y consejo
+title: Devoir: consejo, pasado y suposición
+summary: Tu devrais, j'ai dû, il doit être malade
 level: A2
 order: 221
 ---
 
-## El verbo devoir
+## Más que «tener que»
+Ya conoces *devoir* en presente para la obligación: *Je **dois** partir.* Tiene otros tres usos.
+
+## Consejo suave: el condicional
 
 | | |
 |---|---|
-| je **dois** | nous **devons** |
-| tu **dois** | vous **devez** |
-| il / elle / on **doit** | ils / elles **doivent** |
+| je **devrais** | nous **devrions** |
+| tu **devrais** | vous **devriez** |
+| il / elle / on **devrait** | ils / elles **devraient** |
 
-Va seguido de infinitivo: *Vous **devez** dormir.*
-
-## Il faut o devoir
-*Il faut* es general (hay que). *Devoir* dice quién: *Tu dois te reposer.*
-
-## Consejo suave
-**Tu devrais / vous devriez** = deberías, debería: *Tu devrais voir un médecin.*
+*Tu **devrais** voir un médecin* = deberías ver a un médico.
 
 ## En pasado
-*J'ai dû* = tuve que: *J'ai dû aller aux urgences.*
+*J'ai **dû*** + infinitivo = tuve que: *J'ai **dû** attendre.*
+
+## Suposición
+*Devoir* también dice que algo es probable, como «debe de»: *Il **doit** être malade* (debe de estar enfermo).
+
+## Pronunciación
+*dû* suena «dü». *devrais, devrait, devraient* suenan igual («dö-vre»).
 
 ## Ejemplos
 
 ```ejemplos
-Je dois prendre ce sirop. | Tengo que tomar este jarabe.
-Tu dois te reposer. | Tienes que descansar.
-Il doit éviter le sucre. | Él debe evitar el azúcar.
-Nous devons attendre aux urgences. | Tenemos que esperar en urgencias.
-Vous devez avaler ce comprimé avec de l'eau. | Debe tragar esta pastilla con agua.
-Ils doivent dormir huit heures. | Ellos deben dormir ocho horas.
 Tu devrais voir un médecin. | Deberías ver a un médico.
+Vous devriez vous reposer. | Usted debería descansar.
+On devrait faire du sport. | Deberíamos hacer deporte.
+J'ai dû aller aux urgences. | Tuve que ir a urgencias.
+Nous avons dû attendre une heure. | Tuvimos que esperar una hora.
+Il doit être malade : il n'est pas là. | Debe de estar enfermo: no está aquí.
+Tu dois avoir faim. | Debes de tener hambre.
 ```

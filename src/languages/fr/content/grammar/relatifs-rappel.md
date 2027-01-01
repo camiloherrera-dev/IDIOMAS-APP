@@ -20,6 +20,9 @@ order: 324
 - Después de **que** viene el sujeto: *que **je** prends*.
 - *Qui* nunca se apostrofa; *que* sí: *qu'il*.
 
+## ¿Lequel? (¿cuál?)
+Para preguntar cuál de varios: **lequel, laquelle, lesquels, lesquelles**. *J'ai deux vélos. **Lequel** tu veux ?*
+
 ## Où también para el tiempo
 *Le jour **où** les travaux ont commencé.* En español decimos «el día en que».
 

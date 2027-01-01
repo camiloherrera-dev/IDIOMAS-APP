@@ -2,7 +2,7 @@
 title: Pouvoir, vouloir, savoir + infinitivo
 summary: Je peux venir, je veux sortir
 level: A1
-order: 127
+order: 129
 ---
 
 ## Tres verbos irregulares muy usados

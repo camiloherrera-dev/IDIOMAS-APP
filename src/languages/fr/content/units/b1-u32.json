@@ -89,7 +89,8 @@
     "dépaysée",
     "mal",
     "du",
-    "pays"
+    "pays",
+    "partie"
    ]
   },
   {
@@ -102,8 +103,8 @@
    "skill": "double-pronom",
    "sentences": [
     {
-     "text": "La facture ? Je la [lui] envoie ce soir.",
-     "tr": "¿La factura? Se la envío esta noche."
+     "text": "La facture de Paul ? Je la [lui] envoie ce soir.",
+     "tr": "¿La factura de Paul? Se la envío esta noche."
     },
     {
      "text": "Le chèque ? Je [le] lui ai donné hier.",
@@ -156,12 +157,13 @@
     "fr-w-facture",
     "fr-w-impots",
     "fr-w-emprunt",
-    "fr-w-dette"
+    "fr-w-dette",
+    "fr-w-budget"
    ],
    "drill": true,
    "sentences": [
     {
-     "text": "Mettre un peu d'argent chaque mois, c'est de [l'épargne].",
+     "text": "Mettre un peu d'argent de côté chaque mois, c'est de [l'épargne].",
      "tr": "Guardar un poco de plata cada mes es ahorro."
     },
     {
@@ -193,6 +195,14 @@
      "tr": "Terminó de pagar sus deudas el año pasado."
     },
     {
+     "text": "Nous faisons un [budget] au début du mois.",
+     "tr": "Hacemos un presupuesto a comienzos de mes."
+    },
+    {
+     "text": "Mon [budget] est trop petit pour ce voyage.",
+     "tr": "Mi presupuesto no alcanza para este viaje."
+    },
+    {
      "text": "Pour acheter la maison, il faudra un [emprunt].",
      "tr": "Para comprar la casa se va a necesitar un préstamo."
     }
@@ -214,7 +224,8 @@
     "facture",
     "impôts",
     "emprunt",
-    "dettes"
+    "dettes",
+    "budget"
    ]
   },
   {
@@ -279,7 +290,8 @@
     "fr-w-se-permettre",
     "fr-w-depensier",
     "fr-w-radin",
-    "fr-w-inutile"
+    "fr-w-inutile",
+    "fr-w-juste"
    ],
    "drill": true,
    "sentences": [
@@ -292,7 +304,7 @@
      "tr": "El consumidor quiere productos más baratos."
     },
     {
-     "text": "Ne paie rien avant, c'est une [arnaque].",
+     "text": "Ne paie rien à l'avance, c'est une [arnaque].",
      "tr": "No pagues nada por adelantado, es una estafa."
     },
     {
@@ -300,8 +312,12 @@
      "tr": "Aproveché las rebajas para comprar un abrigo."
     },
     {
+     "text": "Je ne peux pas me [permettre] ce voyage.",
+     "tr": "No puedo darme el lujo de este viaje."
+    },
+    {
      "text": "Mon copain est un peu trop [dépensier].",
-     "tr": "Mi novio es un poco demasiado gastador."
+     "tr": "Mi novio es demasiado gastador."
     },
     {
      "text": "Il est tellement [radin] qu'il n'offre jamais de cadeaux.",
@@ -310,6 +326,14 @@
     {
      "text": "Cet appareil est joli, mais complètement [inutile].",
      "tr": "Este aparato es bonito, pero totalmente inútil."
+    },
+    {
+     "text": "J'ai [juste] dix euros dans mon sac.",
+     "tr": "Solo tengo diez euros en el bolso."
+    },
+    {
+     "text": "C'est un prix [juste].",
+     "tr": "Es un precio justo."
     }
    ],
    "choices": [
@@ -330,13 +354,16 @@
     "impôts",
     "emprunt",
     "dettes",
+    "budget",
     "publicité",
     "consommateur",
     "arnaque",
     "profité",
+    "permettre",
     "dépensier",
     "radin",
-    "inutile"
+    "inutile",
+    "juste"
    ]
   },
   {
@@ -390,8 +417,8 @@
      "tr": "Envíe su reclamo por correo certificado."
     },
     {
-     "text": "Les clients [se] [plaignent] parce que personne ne répond.",
-     "tr": "Los clientes se quejan porque nadie contesta."
+     "text": "Je vais [me] [plaindre] à la réception de l'hôtel.",
+     "tr": "Voy a quejarme en la recepción del hotel."
     },
     {
      "text": "Le trottoir est tellement [abîmé] qu'on peut tomber.",
@@ -416,13 +443,16 @@
     "impôts",
     "emprunt",
     "dettes",
+    "budget",
     "publicité",
     "consommateur",
     "arnaque",
     "profité",
+    "permettre",
     "dépensier",
     "radin",
     "inutile",
+    "juste",
     "réclamation",
     "plaignent",
     "défectueux",
@@ -432,7 +462,8 @@
     "remboursement",
     "courrier",
     "recommandé",
-    "se",
+    "me",
+    "plaindre",
     "abîmé"
    ]
   },
@@ -505,13 +536,16 @@
     "impôts",
     "emprunt",
     "dettes",
+    "budget",
     "publicité",
     "consommateur",
     "arnaque",
     "profité",
+    "permettre",
     "dépensier",
     "radin",
     "inutile",
+    "juste",
     "réclamation",
     "plaignent",
     "défectueux",
@@ -521,7 +555,8 @@
     "remboursement",
     "courrier",
     "recommandé",
-    "se",
+    "me",
+    "plaindre",
     "abîmé",
     "conseiller",
     "montant",

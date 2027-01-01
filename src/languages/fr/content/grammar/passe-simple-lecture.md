@@ -27,14 +27,14 @@ Es un pasado de la **lengua escrita**: novelas, cuentos, biografías y libros de
 *il fit* es de **faire**; *il fut* es de **être**; *il vit* puede ser **voir** (pasado) o **vivre** (presente): decide el contexto.
 
 ## Pronunciación
-La **-t** final no suena, y en *ils publièrent* la terminación **-ent** tampoco: suena «pi-bli-er».
+La **-t** final no suena, y en *ils publièrent* la terminación **-ent** tampoco: suena «pü-bli-er».
 
 ## Ejemplos
 
 ```ejemplos
 La romancière naquit dans un petit village, loin de la capitale. | La novelista nació en un pueblito, lejos de la capital.
 Son premier recueil fut un échec, mais elle continua à écrire. | Su primera recopilación fue un fracaso, pero siguió escribiendo.
-Elle eut enfin du succès quand elle avait quarante ans. | Por fin tuvo éxito cuando tenía cuarenta años.
+Elle eut enfin du succès à l'âge de quarante ans. | Por fin tuvo éxito a los cuarenta años.
 Les critiques firent l'éloge de son roman pendant des mois. | Los críticos elogiaron su novela durante meses.
 Un jour, un mécène vint la voir dans son atelier. | Un día, un mecenas fue a verla a su taller.
 Le peintre prit ses toiles et quitta la ville sans rien dire. | El pintor tomó sus lienzos y se fue de la ciudad sin decir nada.

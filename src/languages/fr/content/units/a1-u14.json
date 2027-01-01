@@ -194,7 +194,9 @@
     "fr-w-soiree",
     "fr-w-se-promener",
     "fr-w-rester",
-    "fr-w-s-amuser"
+    "fr-w-s-amuser",
+    "fr-w-apres",
+    "fr-w-avant"
    ],
    "drill": true,
    "sentences": [
@@ -217,6 +219,22 @@
     {
      "text": "On s'est bien [amusés] !",
      "tr": "¡Nos divertimos mucho!"
+    },
+    {
+     "text": "[Après] la fête, je suis rentré.",
+     "tr": "Después de la fiesta, volví a la casa."
+    },
+    {
+     "text": "Je dors [après] le déjeuner.",
+     "tr": "Duermo después del almuerzo."
+    },
+    {
+     "text": "[Avant] la fête, j'ai pris une douche.",
+     "tr": "Antes de la fiesta, me duché."
+    },
+    {
+     "text": "J'ai appelé Léa [avant] le dîner.",
+     "tr": "Llamé a Léa antes de la comida."
     }
    ],
    "choices": [
@@ -239,7 +257,11 @@
     "cadeau",
     "soirée",
     "promené",
-    "amusés"
+    "amusés",
+    "Après",
+    "après",
+    "Avant",
+    "avant"
    ]
   },
   {
@@ -322,9 +344,9 @@
      ],
      "question": "Qu'est-ce qu'il n'a pas fait dimanche ?",
      "options": [
-      "il n'est pas sorti",
-      "il n'a pas dormi",
-      "il n'a pas lu"
+      "sortir",
+      "dormir",
+      "lire"
      ],
      "answer": 0,
      "tr": "Un hombre cuenta su domingo."

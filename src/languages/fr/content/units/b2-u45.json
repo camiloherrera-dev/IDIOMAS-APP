@@ -18,7 +18,9 @@
     "fr-w-position",
     "fr-w-partisan",
     "fr-w-s-opposer",
-    "fr-w-propos"
+    "fr-w-propos",
+    "fr-w-deplorer",
+    "fr-w-douter"
    ],
    "drill": true,
    "sentences": [
@@ -55,12 +57,28 @@
      "tr": "Las palabras del alcalde sorprendieron a todos los que estaban en la reunión."
     },
     {
+     "text": "Je [déplore] que la mairie n'ait consulté personne avant de fermer la rue.",
+     "tr": "Lamento que la alcaldía no haya consultado a nadie antes de cerrar la calle."
+    },
+    {
+     "text": "Beaucoup d'habitants [déplorent] le silence de la mairie.",
+     "tr": "Muchos habitantes lamentan el silencio de la alcaldía."
+    },
+    {
+     "text": "Je [doute] que cette mesure suffise à régler le problème.",
+     "tr": "Dudo que esta medida baste para resolver el problema."
+    },
+    {
+     "text": "Personne ne [doute] de sa bonne volonté.",
+     "tr": "Nadie duda de su buena voluntad."
+    },
+    {
      "text": "Nous voulons [défendre] ce parc avant qu'il soit trop tard.",
      "tr": "Queremos defender ese parque antes de que sea demasiado tarde."
     },
     {
-     "text": "Ses [propos] sur les jeunes ont choqué une partie du public.",
-     "tr": "Sus palabras sobre los jóvenes escandalizaron a parte del público."
+     "text": "Ses [propos] sur les jeunes ont surpris une partie du public.",
+     "tr": "Sus palabras sobre los jóvenes sorprendieron a parte del público."
     }
    ],
    "choices": [
@@ -72,24 +90,10 @@
     "partisans",
     "s'opposent",
     "propos",
-    "défendre",
-    "Une",
-    "fois",
-    "que",
-    "Désormais",
-    "d'ici",
-    "là",
-    "Tôt",
-    "ou",
-    "tard",
-    "à",
-    "long",
-    "terme",
-    "par",
-    "la",
-    "suite",
-    "ailleurs",
-    "sinon"
+    "déplore",
+    "déplorent",
+    "doute",
+    "défendre"
    ]
   },
   {
@@ -161,6 +165,9 @@
     "partisans",
     "s'opposent",
     "propos",
+    "déplore",
+    "déplorent",
+    "doute",
     "défendre",
     "raisonnement",
     "fausse",
@@ -187,7 +194,10 @@
     "fr-w-autrement-dit",
     "fr-w-nuancer",
     "fr-w-constater",
-    "fr-w-constat"
+    "fr-w-constat",
+    "fr-w-en-outre",
+    "fr-w-par-ailleurs",
+    "fr-w-voire"
    ],
    "drill": true,
    "sentences": [
@@ -220,8 +230,32 @@
      "tr": "El diagnóstico es preocupante: uno de cada cinco alumnos no entiende lo que lee."
     },
     {
-     "text": "Je voudrais [nuancer] ce que vient de dire mon voisin.",
-     "tr": "Quisiera matizar lo que acaba de decir mi vecino."
+     "text": "La mesure coûte cher ; [en] [outre], elle ne règle rien.",
+     "tr": "La medida sale cara; además, no resuelve nada."
+    },
+    {
+     "text": "[En] [outre], plusieurs familles n'ont pas été consultées.",
+     "tr": "Además, no se consultó a varias familias."
+    },
+    {
+     "text": "Le loyer n'est pas très cher ; [par] [ailleurs], le quartier est très agréable.",
+     "tr": "El arriendo no es muy caro; por otra parte, el barrio es muy agradable."
+    },
+    {
+     "text": "[Par] [ailleurs], il faut penser aux personnes qui n'ont pas de voiture.",
+     "tr": "Por otra parte, hay que pensar en las personas que no tienen carro."
+    },
+    {
+     "text": "Les travaux vont durer des mois, [voire] des années.",
+     "tr": "Las obras van a durar meses, o incluso años."
+    },
+    {
+     "text": "Cette idée me paraît inutile, [voire] dangereuse.",
+     "tr": "Esta idea me parece inútil, e incluso peligrosa."
+    },
+    {
+     "text": "Il faudrait [nuancer] cette idée : la situation n'est pas la même partout.",
+     "tr": "Habría que matizar esa idea: la situación no es igual en todas partes."
     },
     {
      "text": "Il a « d'autres priorités » ; [autrement] [dit], il ne fera rien.",
@@ -237,6 +271,9 @@
     "partisans",
     "s'opposent",
     "propos",
+    "déplore",
+    "déplorent",
+    "doute",
     "défendre",
     "raisonnement",
     "fausse",
@@ -255,7 +292,14 @@
     "dit",
     "nuancer",
     "constate",
-    "constat"
+    "constat",
+    "en",
+    "outre",
+    "En",
+    "par",
+    "ailleurs",
+    "Par",
+    "voire"
    ]
   },
   {
@@ -283,12 +327,12 @@
      "tr": "Se me podría objetar que este ejemplo es demasiado débil para convencer a nadie."
     },
     {
-     "text": "Je ne voudrais pas te [contredire], mais les résultats prouvent exactement le contraire.",
-     "tr": "No quisiera contradecirte, pero los resultados prueban exactamente lo contrario."
+     "text": "Je ne voudrais pas te [contredire], mais les faits prouvent exactement le contraire.",
+     "tr": "No quisiera contradecirte, pero los hechos prueban exactamente lo contrario."
     },
     {
-     "text": "[Bien] [que] la réunion soit longue, il reste une dernière objection.",
-     "tr": "Aunque la reunión es larga, queda una última objeción."
+     "text": "[Bien] [que] tout le monde soit fatigué, il reste une dernière objection à examiner.",
+     "tr": "Aunque todo el mundo está cansado, queda una última objeción por examinar."
     },
     {
      "text": "[Quoique] la mesure soit populaire, elle reste très difficile à appliquer.",
@@ -323,12 +367,12 @@
      "tr": "Aunque entiendo sus temores, sigo estando a favor de esta ley."
     },
     {
-     "text": "On nous promet des économies ; [or] les dépenses ont augmenté.",
-     "tr": "Nos prometen ahorros; ahora bien, los gastos han aumentado."
+     "text": "Tout le monde croit ce chiffre ; [or] personne ne sait d'où il vient.",
+     "tr": "Todo el mundo se cree esa cifra; ahora bien, nadie sabe de dónde sale."
     },
     {
-     "text": "Je ne veux pas vous [contredire], mais les faits montrent autre chose.",
-     "tr": "No quiero contradecirlo, pero los hechos muestran otra cosa."
+     "text": "Personne n'a osé [contredire] le directeur pendant la réunion.",
+     "tr": "Nadie se atrevió a contradecir al director durante la reunión."
     }
    ],
    "choices": [
@@ -340,6 +384,9 @@
     "partisans",
     "s'opposent",
     "propos",
+    "déplore",
+    "déplorent",
+    "doute",
     "défendre",
     "raisonnement",
     "fausse",
@@ -359,6 +406,13 @@
     "nuancer",
     "constate",
     "constat",
+    "en",
+    "outre",
+    "En",
+    "par",
+    "ailleurs",
+    "Par",
+    "voire",
     "m'objecter",
     "faible",
     "contredire",
@@ -406,8 +460,8 @@
      "tr": "Todo el mundo conoce el problema; sin embargo, nadie hace nada."
     },
     {
-     "text": "Quoique le film [connaisse] un grand succès, je le trouve décevant.",
-     "tr": "Aunque la película tiene mucho éxito, me parece decepcionante."
+     "text": "Quoique je [connaisse] bien le quartier, je me suis perdu.",
+     "tr": "Aunque conozco bien el barrio, me perdí."
     }
    ],
    "choices": [
@@ -434,7 +488,9 @@
     "fr-w-enjeu",
     "fr-w-aboutir",
     "fr-w-resumer",
-    "fr-w-s-averer"
+    "fr-w-s-averer",
+    "fr-w-davantage",
+    "fr-w-nombreux"
    ],
    "drill": true,
    "sentences": [
@@ -467,6 +523,22 @@
      "tr": "La solución que parecía más sencilla resultó ser la más cara."
     },
     {
+     "text": "Il faudrait écouter [davantage] les jeunes avant de conclure.",
+     "tr": "Habría que escuchar más a los jóvenes antes de concluir."
+    },
+    {
+     "text": "Si nous avions [davantage] de temps, nous pourrions comparer les deux solutions.",
+     "tr": "Si tuviéramos más tiempo, podríamos comparar las dos soluciones."
+    },
+    {
+     "text": "De [nombreux] habitants sont venus à la réunion.",
+     "tr": "Numerosos habitantes vinieron a la reunión."
+    },
+    {
+     "text": "Les avantages de ce projet sont [nombreux].",
+     "tr": "Las ventajas de este proyecto son numerosas."
+    },
+    {
      "text": "Après des années de travail, leur projet a enfin [abouti] à une découverte utile.",
      "tr": "Después de años de trabajo, su proyecto por fin dio como fruto un descubrimiento útil."
     },
@@ -479,8 +551,8 @@
      "tr": "Lo que está en juego en esta reunión es el futuro de la biblioteca."
     },
     {
-     "text": "Le débat a fini par [aboutir] à un compromis.",
-     "tr": "El debate terminó llegando a un acuerdo intermedio."
+     "text": "Les discussions ont fini par [aboutir] à un accord que personne n'attendait.",
+     "tr": "Las conversaciones terminaron llegando a un acuerdo que nadie esperaba."
     },
     {
      "text": "[En] [définitive], c'est aux habitants de choisir.",
@@ -496,6 +568,9 @@
     "partisans",
     "s'opposent",
     "propos",
+    "déplore",
+    "déplorent",
+    "doute",
     "défendre",
     "raisonnement",
     "fausse",
@@ -515,6 +590,13 @@
     "nuancer",
     "constate",
     "constat",
+    "en",
+    "outre",
+    "En",
+    "par",
+    "ailleurs",
+    "Par",
+    "voire",
     "m'objecter",
     "faible",
     "contredire",
@@ -526,9 +608,7 @@
     "J'ai",
     "beau",
     "or",
-    "En",
     "définitive",
-    "par",
     "conséquent",
     "dès",
     "lors",
@@ -536,6 +616,8 @@
     "abouti",
     "résumer",
     "avérée",
+    "davantage",
+    "nombreux",
     "aboutir"
    ]
   },
@@ -590,8 +672,8 @@
      "tr": "Los habitantes se quejan, con toda razón, de la falta de transporte por la noche."
     },
     {
-     "text": "Les habitants se plaignent du bruit, et [à] [juste] [titre].",
-     "tr": "Los habitantes se quejan del ruido, y con razón."
+     "text": "Les commerçants protestent contre ces travaux, et [à] [juste] [titre].",
+     "tr": "Los comerciantes protestan contra estas obras, y con razón."
     },
     {
      "text": "Elle a [fait] [valoir] que le projet créerait des emplois.",
@@ -607,6 +689,9 @@
     "partisans",
     "s'opposent",
     "propos",
+    "déplore",
+    "déplorent",
+    "doute",
     "défendre",
     "raisonnement",
     "fausse",
@@ -626,6 +711,13 @@
     "nuancer",
     "constate",
     "constat",
+    "en",
+    "outre",
+    "En",
+    "par",
+    "ailleurs",
+    "Par",
+    "voire",
     "m'objecter",
     "faible",
     "contredire",
@@ -637,9 +729,7 @@
     "J'ai",
     "beau",
     "or",
-    "En",
     "définitive",
-    "par",
     "conséquent",
     "dès",
     "lors",
@@ -647,9 +737,10 @@
     "abouti",
     "résumer",
     "avérée",
+    "davantage",
+    "nombreux",
     "aboutir",
     "met",
-    "en",
     "avant",
     "tenir",
     "compte",
@@ -721,9 +812,9 @@
    ]
   },
   {
-   "id": "fr-b2-e-ecoute-un-debat-au-conseil-de-quartier",
+   "id": "fr-b2-e-escucha-un-debat-au-conseil-de-quartier",
    "unit": "fr-b2-argumenter",
-   "title": "Écoute : un débat au conseil de quartier",
+   "title": "Escucha: un débat au conseil de quartier",
    "level": "B2",
    "kind": "listening",
    "exercises": [
@@ -810,7 +901,7 @@
       },
       {
        "s": "M",
-       "text": "Pas seulement. Il faut nuancer : beaucoup suivent aussi des articles assez longs."
+       "text": "Pas seulement. Il faut nuancer : beaucoup lisent aussi des articles assez longs."
       }
      ],
      "question": "Que pense l'homme ?",
@@ -863,8 +954,8 @@
     {
      "type": "reading",
      "title": "Faut-il tout commenter ?",
-     "text": "Sur internet, chacun est invité à donner son avis sur tout, et tout de suite. Un film, une loi, la façon dont un voisin élève ses enfants : nous commentons tout. Les partisans de cette liberté font valoir, à juste titre, qu'elle permet à des personnes qu'on n'écoutait jamais de se faire entendre. Je ne voudrais pas les contredire. Néanmoins, je constate que nous confondons souvent répondre et réfléchir. Une opinion écrite en dix secondes ne repose pas toujours sur des preuves ; elle s'appuie plutôt sur une émotion. Or, une fois publiée, il devient difficile de revenir sur ce qu'on a dit, et nous la défendons même quand nous commençons à douter. Faut-il alors ne plus rien dire ? Certainement pas. Mais on pourrait s'accorder le droit de répondre : « Je ne sais pas encore. » Bien que cette phrase paraisse faible, elle demande du courage. Elle laisse le temps de lire, d'écouter et de nuancer. En définitive, un débat n'avance pas parce que tout le monde parle, mais parce que certains acceptent de changer d'avis.",
-     "tr": "En internet a todos se nos invita a opinar sobre todo, y ya mismo. Una película, una ley, la forma en que un vecino cría a sus hijos: lo comentamos todo. Los partidarios de esta libertad alegan, con toda razón, que permite que se hagan oír personas a las que nunca se escuchaba. No quisiera contradecirlos. No obstante, observo que a menudo confundimos responder con reflexionar. Una opinión escrita en diez segundos no siempre se basa en pruebas; se apoya más bien en una emoción. Ahora bien, una vez publicada, cuesta retractarse, y la defendemos incluso cuando empezamos a dudar. ¿Entonces hay que no decir nada más? Claro que no. Pero podríamos concedernos el derecho de responder: «Todavía no sé». Aunque esta frase parezca débil, exige valor. Deja tiempo para leer, escuchar y matizar. En definitiva, un debate no avanza porque todo el mundo hable, sino porque algunos aceptan cambiar de opinión.",
+     "text": "Sur internet, chacun est invité à donner son avis sur tout, et tout de suite. Un film, une loi, la façon dont un voisin élève ses enfants : nous commentons tout. Les partisans de cette liberté font valoir, à juste titre, qu'elle permet à des personnes qu'on n'écoutait jamais de se faire entendre. Je ne voudrais pas les contredire. Néanmoins, je constate que nous confondons souvent répondre et réfléchir. Une opinion écrite en dix secondes ne repose pas toujours sur des preuves ; elle s'appuie plutôt sur une émotion. Or, une fois qu'elle est publiée, il devient difficile de revenir sur ce qu'on a dit, et nous la défendons même quand nous commençons à douter. Faut-il alors ne plus rien dire ? Certainement pas. Mais on pourrait s'accorder le droit de répondre : « Je ne sais pas encore. » Bien que cette phrase paraisse faible, elle demande du courage. Elle laisse le temps de lire, d'écouter et de nuancer. En définitive, un débat n'avance pas parce que tout le monde parle, mais parce que certains acceptent de changer d'avis.",
+     "tr": "En internet a todos se nos invita a opinar sobre todo, y ya mismo. Una película, una ley, la forma en que un vecino cría a sus hijos: lo comentamos todo. Los partidarios de esta libertad alegan, con toda razón, que permite que se hagan oír personas a las que nunca se escuchaba. No quisiera contradecirlos. No obstante, observo que a menudo confundimos responder con reflexionar. Una opinión escrita en diez segundos no siempre se basa en pruebas; se apoya más bien en una emoción. Ahora bien, una vez publicada, cuesta retractarse, y la defendemos incluso cuando empezamos a dudar. ¿Entonces es mejor no decir nada? Claro que no. Pero podríamos concedernos el derecho de responder: «Todavía no sé». Aunque esta frase parezca débil, exige valor. Deja tiempo para leer, escuchar y matizar. En definitiva, un debate no avanza porque todo el mundo hable, sino porque algunos aceptan cambiar de opinión.",
      "question": "Quelle est la thèse de l'auteur ?",
      "options": [
       "Il faudrait prendre le temps de réfléchir avant de donner son avis.",
@@ -876,13 +967,13 @@
       1,
       3
      ],
-     "seconds": 160
+     "seconds": 165
     },
     {
      "type": "reading",
      "title": "Faut-il tout commenter ?",
-     "text": "Sur internet, chacun est invité à donner son avis sur tout, et tout de suite. Un film, une loi, la façon dont un voisin élève ses enfants : nous commentons tout. Les partisans de cette liberté font valoir, à juste titre, qu'elle permet à des personnes qu'on n'écoutait jamais de se faire entendre. Je ne voudrais pas les contredire. Néanmoins, je constate que nous confondons souvent répondre et réfléchir. Une opinion écrite en dix secondes ne repose pas toujours sur des preuves ; elle s'appuie plutôt sur une émotion. Or, une fois publiée, il devient difficile de revenir sur ce qu'on a dit, et nous la défendons même quand nous commençons à douter. Faut-il alors ne plus rien dire ? Certainement pas. Mais on pourrait s'accorder le droit de répondre : « Je ne sais pas encore. » Bien que cette phrase paraisse faible, elle demande du courage. Elle laisse le temps de lire, d'écouter et de nuancer. En définitive, un débat n'avance pas parce que tout le monde parle, mais parce que certains acceptent de changer d'avis.",
-     "tr": "En internet a todos se nos invita a opinar sobre todo, y ya mismo. Una película, una ley, la forma en que un vecino cría a sus hijos: lo comentamos todo. Los partidarios de esta libertad alegan, con toda razón, que permite que se hagan oír personas a las que nunca se escuchaba. No quisiera contradecirlos. No obstante, observo que a menudo confundimos responder con reflexionar. Una opinión escrita en diez segundos no siempre se basa en pruebas; se apoya más bien en una emoción. Ahora bien, una vez publicada, cuesta retractarse, y la defendemos incluso cuando empezamos a dudar. ¿Entonces hay que no decir nada más? Claro que no. Pero podríamos concedernos el derecho de responder: «Todavía no sé». Aunque esta frase parezca débil, exige valor. Deja tiempo para leer, escuchar y matizar. En definitiva, un debate no avanza porque todo el mundo hable, sino porque algunos aceptan cambiar de opinión.",
+     "text": "Sur internet, chacun est invité à donner son avis sur tout, et tout de suite. Un film, une loi, la façon dont un voisin élève ses enfants : nous commentons tout. Les partisans de cette liberté font valoir, à juste titre, qu'elle permet à des personnes qu'on n'écoutait jamais de se faire entendre. Je ne voudrais pas les contredire. Néanmoins, je constate que nous confondons souvent répondre et réfléchir. Une opinion écrite en dix secondes ne repose pas toujours sur des preuves ; elle s'appuie plutôt sur une émotion. Or, une fois qu'elle est publiée, il devient difficile de revenir sur ce qu'on a dit, et nous la défendons même quand nous commençons à douter. Faut-il alors ne plus rien dire ? Certainement pas. Mais on pourrait s'accorder le droit de répondre : « Je ne sais pas encore. » Bien que cette phrase paraisse faible, elle demande du courage. Elle laisse le temps de lire, d'écouter et de nuancer. En définitive, un débat n'avance pas parce que tout le monde parle, mais parce que certains acceptent de changer d'avis.",
+     "tr": "En internet a todos se nos invita a opinar sobre todo, y ya mismo. Una película, una ley, la forma en que un vecino cría a sus hijos: lo comentamos todo. Los partidarios de esta libertad alegan, con toda razón, que permite que se hagan oír personas a las que nunca se escuchaba. No quisiera contradecirlos. No obstante, observo que a menudo confundimos responder con reflexionar. Una opinión escrita en diez segundos no siempre se basa en pruebas; se apoya más bien en una emoción. Ahora bien, una vez publicada, cuesta retractarse, y la defendemos incluso cuando empezamos a dudar. ¿Entonces es mejor no decir nada? Claro que no. Pero podríamos concedernos el derecho de responder: «Todavía no sé». Aunque esta frase parezca débil, exige valor. Deja tiempo para leer, escuchar y matizar. En definitiva, un debate no avanza porque todo el mundo hable, sino porque algunos aceptan cambiar de opinión.",
      "question": "Quel avantage l'auteur reconnaît-il à cette liberté de commenter ?",
      "options": [
       "Elle donne la parole à des gens qu'on n'écoutait pas.",
@@ -899,8 +990,8 @@
     {
      "type": "reading",
      "title": "Faut-il tout commenter ?",
-     "text": "Sur internet, chacun est invité à donner son avis sur tout, et tout de suite. Un film, une loi, la façon dont un voisin élève ses enfants : nous commentons tout. Les partisans de cette liberté font valoir, à juste titre, qu'elle permet à des personnes qu'on n'écoutait jamais de se faire entendre. Je ne voudrais pas les contredire. Néanmoins, je constate que nous confondons souvent répondre et réfléchir. Une opinion écrite en dix secondes ne repose pas toujours sur des preuves ; elle s'appuie plutôt sur une émotion. Or, une fois publiée, il devient difficile de revenir sur ce qu'on a dit, et nous la défendons même quand nous commençons à douter. Faut-il alors ne plus rien dire ? Certainement pas. Mais on pourrait s'accorder le droit de répondre : « Je ne sais pas encore. » Bien que cette phrase paraisse faible, elle demande du courage. Elle laisse le temps de lire, d'écouter et de nuancer. En définitive, un débat n'avance pas parce que tout le monde parle, mais parce que certains acceptent de changer d'avis.",
-     "tr": "En internet a todos se nos invita a opinar sobre todo, y ya mismo. Una película, una ley, la forma en que un vecino cría a sus hijos: lo comentamos todo. Los partidarios de esta libertad alegan, con toda razón, que permite que se hagan oír personas a las que nunca se escuchaba. No quisiera contradecirlos. No obstante, observo que a menudo confundimos responder con reflexionar. Una opinión escrita en diez segundos no siempre se basa en pruebas; se apoya más bien en una emoción. Ahora bien, una vez publicada, cuesta retractarse, y la defendemos incluso cuando empezamos a dudar. ¿Entonces hay que no decir nada más? Claro que no. Pero podríamos concedernos el derecho de responder: «Todavía no sé». Aunque esta frase parezca débil, exige valor. Deja tiempo para leer, escuchar y matizar. En definitiva, un debate no avanza porque todo el mundo hable, sino porque algunos aceptan cambiar de opinión.",
+     "text": "Sur internet, chacun est invité à donner son avis sur tout, et tout de suite. Un film, une loi, la façon dont un voisin élève ses enfants : nous commentons tout. Les partisans de cette liberté font valoir, à juste titre, qu'elle permet à des personnes qu'on n'écoutait jamais de se faire entendre. Je ne voudrais pas les contredire. Néanmoins, je constate que nous confondons souvent répondre et réfléchir. Une opinion écrite en dix secondes ne repose pas toujours sur des preuves ; elle s'appuie plutôt sur une émotion. Or, une fois qu'elle est publiée, il devient difficile de revenir sur ce qu'on a dit, et nous la défendons même quand nous commençons à douter. Faut-il alors ne plus rien dire ? Certainement pas. Mais on pourrait s'accorder le droit de répondre : « Je ne sais pas encore. » Bien que cette phrase paraisse faible, elle demande du courage. Elle laisse le temps de lire, d'écouter et de nuancer. En définitive, un débat n'avance pas parce que tout le monde parle, mais parce que certains acceptent de changer d'avis.",
+     "tr": "En internet a todos se nos invita a opinar sobre todo, y ya mismo. Una película, una ley, la forma en que un vecino cría a sus hijos: lo comentamos todo. Los partidarios de esta libertad alegan, con toda razón, que permite que se hagan oír personas a las que nunca se escuchaba. No quisiera contradecirlos. No obstante, observo que a menudo confundimos responder con reflexionar. Una opinión escrita en diez segundos no siempre se basa en pruebas; se apoya más bien en una emoción. Ahora bien, una vez publicada, cuesta retractarse, y la defendemos incluso cuando empezamos a dudar. ¿Entonces es mejor no decir nada? Claro que no. Pero podríamos concedernos el derecho de responder: «Todavía no sé». Aunque esta frase parezca débil, exige valor. Deja tiempo para leer, escuchar y matizar. En definitiva, un debate no avanza porque todo el mundo hable, sino porque algunos aceptan cambiar de opinión.",
      "question": "Pourquoi la phrase « Je ne sais pas encore » demande-t-elle du courage ?",
      "options": [
       "parce qu'elle peut donner l'impression qu'on est faible",
@@ -968,7 +1059,7 @@
      ],
      "minWords": 100,
      "model": "Bonjour à tous ! Ma thèse est simple : attendre cinq minutes avant de publier un commentaire serait une bonne idée. En effet, quand nous sommes en colère, nous écrivons souvent des phrases que nous regrettons ensuite. Une petite pause permettrait de lire encore une fois et de réfléchir. On pourrait m'objecter que cette règle limite la liberté de parole. Néanmoins, personne ne serait empêché de publier : il faudrait seulement attendre un peu. Il faut aussi nuancer : pour une information urgente, ce délai serait gênant. Par conséquent, je propose de l'appliquer uniquement aux commentaires, et non aux appels à l'aide. Qu'en pensez-vous ?",
-     "modelTr": "¡Hola a todos! Mi tesis es sencilla: esperar unos minutos antes de publicar un comentario sería buena idea. En efecto, cuando estamos bravos escribimos a menudo frases que luego lamentamos. Una pequeña pausa permitiría releer y pensar. Se me podría objetar que esta regla limita la libertad de expresión. No obstante, a nadie se le impediría publicar: solo habría que esperar un poco. También hay que matizar: para una información urgente, esa demora sería molesta. Por consiguiente, propongo aplicarla únicamente a los comentarios, y no a los pedidos de ayuda. ¿Qué opinan?"
+     "modelTr": "¡Hola a todos! Mi tesis es sencilla: esperar cinco minutos antes de publicar un comentario sería buena idea. En efecto, cuando estamos bravos escribimos a menudo frases que luego lamentamos. Una pequeña pausa permitiría releer y pensar. Se me podría objetar que esta regla limita la libertad de expresión. No obstante, a nadie se le impediría publicar: solo habría que esperar un poco. También hay que matizar: para una información urgente, esa demora sería molesta. Por consiguiente, propongo aplicarla únicamente a los comentarios, y no a los pedidos de ayuda. ¿Qué opinan?"
     }
    ]
   },

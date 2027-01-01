@@ -12,7 +12,7 @@ Reemplazan a **à + persona**: *Je parle à Paul → Je **lui** parle.*
 |---|---|
 | **me** (m') | a mí |
 | **te** (t') | a ti |
-| **lui** | a él, a ella, a usted (de tercera) |
+| **lui** | a él, a ella |
 | **nous** | a nosotros |
 | **vous** | a ustedes, a usted |
 | **leur** | a ellos, a ellas |

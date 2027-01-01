@@ -2,7 +2,7 @@
 title: Il fait, il pleut
 summary: Hablar del clima
 level: A1
-order: 128
+order: 130
 ---
 
 ## Il fait + adjetivo
@@ -12,7 +12,7 @@ order: 128
 *Il **pleut** (llueve) · Il **neige** (nieva)*
 
 ## Il y a + sustantivo
-*Il y a du **soleil**, du **vent**, des **nuages**.*
+*Il y a du **soleil**, du **vent**, des **nuages**.* También se oye *il fait du soleil, il fait du vent*: las dos formas son correctas.
 
 ## En las estaciones
 **en** été, **en** automne, **en** hiver, pero **au** printemps.
@@ -23,7 +23,7 @@ order: 128
 Il fait beau aujourd'hui. | Hoy hace buen tiempo.
 Il pleut souvent à Bogota. | Llueve a menudo en Bogotá.
 Il neige en hiver. | Nieva en invierno.
-Il y a du vent. | Hace viento.
+Il y a des nuages. | Hay nubes.
 En été, il fait chaud. | En verano hace calor.
 Au printemps, il fait beau. | En primavera hace buen tiempo.
 ```

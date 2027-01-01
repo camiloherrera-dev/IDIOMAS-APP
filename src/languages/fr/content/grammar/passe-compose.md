@@ -2,7 +2,7 @@
 title: El passé composé
 summary: J'ai mangé, je suis allé: contar el pasado
 level: A1
-order: 133
+order: 135
 ---
 
 ## Avoir o être + participio
@@ -14,7 +14,12 @@ Es el tiempo para contar lo que pasó: *Hier, j'**ai mangé** au restaurant.* Eq
 - Irregulares frecuentes: *faire → fait, prendre → pris, voir → vu, boire → bu, lire → lu, avoir → eu, être → été, mettre → mis, écrire → écrit, recevoir → reçu*
 
 ## Con être
-Los verbos de movimiento (*aller, venir, partir, arriver, rentrer, rester, sortir, monter, descendre*) y todos los pronominales usan **être**, y el participio concuerda: *Elle est allé**e**. Nous sommes parti**s**.*
+Unos quince verbos, casi todos de ir y venir o de cambio de estado (*aller, venir, partir, arriver, entrer, sortir, rentrer, rester, monter, descendre, tomber, naître, mourir*), y todos los pronominales usan **être**, y el participio concuerda: *Elle est allé**e**. Nous sommes parti**s**.*
+
+Ojo: *marcher, courir* y *voyager* van con **avoir**: *J'ai couru.*
+
+## Negativo
+*ne… pas* rodea al auxiliar: *Je **n'**ai **pas** dormi. Elle **n'**est **pas** venue.*
 
 ## Ejemplos
 

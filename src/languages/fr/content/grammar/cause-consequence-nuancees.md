@@ -26,7 +26,7 @@ order: 428
 - **entraîner**, **provoquer** + sustantivo: *La hausse des prix entraîne une baisse des ventes.*
 
 ## Pronunciación
-*étant͜ donné* lleva la t del enlace: «é-tan-do-né».
+En *étant donné* la **t** no suena (sigue una consonante, no hay enlace): «e-tã do-né».
 
 ## Ejemplos
 
@@ -35,7 +35,7 @@ order: 428
 Vu que les prix montent, nous faisons plus attention. | En vista de que los precios suben, tenemos más cuidado.
 Faute de preuve, il n'a pas pu porter plainte. | Por falta de pruebas, no pudo poner la denuncia.
 Cette offre est tellement alléchante que tout le monde en profite. | Esta oferta es tan tentadora que todo el mundo la aprovecha.
-Il a tant de dettes qu'il ne dort plus. | Tiene tantas deudas que ya no duerme.
+Il a beaucoup de dettes, si bien qu'il ne dort plus. | Tiene muchas deudas, de modo que ya no duerme.
 Le site était en panne, de sorte que je n'ai rien pu commander. | La página estaba caída, así que no pude pedir nada.
 La publicité mensongère entraîne souvent des réclamations. | La publicidad engañosa suele acarrear reclamos.
 La grève a provoqué un retard des livraisons. | La huelga provocó un retraso en las entregas.

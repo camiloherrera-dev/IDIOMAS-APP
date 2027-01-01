@@ -10,9 +10,9 @@ La raíz del **futur simple** + las terminaciones del **imparfait**.
 
 | | |
 |---|---|
-| je mange**rais** | nous mange**rions** |
-| tu mange**rais** | vous mange**riez** |
-| il / elle mange**rait** | ils / elles mange**raient** |
+| je manger**ais** | nous manger**ions** |
+| tu manger**ais** | vous manger**iez** |
+| il / elle manger**ait** | ils / elles manger**aient** |
 
 Irregulares (los mismos del futuro): *être → je serais, avoir → j'aurais, aller → j'irais, faire → je ferais, pouvoir → je pourrais, devoir → je devrais, vouloir → je voudrais*.
 

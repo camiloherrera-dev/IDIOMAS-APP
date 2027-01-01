@@ -34,8 +34,8 @@
      "tr": "Quisiera intervenir sobre este punto, que me parece esencial."
     },
     {
-     "text": "[L'animatrice] a demandé à chacun de parler après l'autre.",
-     "tr": "La moderadora pidió que cada uno hablara después del otro."
+     "text": "[L'animatrice] a demandé aux invités de parler l'un après l'autre.",
+     "tr": "La moderadora les pidió a los invitados que hablaran uno después del otro."
     },
     {
      "text": "Ce soir, deux maires sont invités sur le [plateau] pour discuter du stationnement.",
@@ -208,7 +208,11 @@
     "fr-w-a-moins-que",
     "fr-w-neanmoins",
     "fr-w-toutefois",
-    "fr-w-admettre"
+    "fr-w-admettre",
+    "fr-w-en-depit-de",
+    "fr-w-pour-autant",
+    "fr-w-quitte-a",
+    "fr-w-certes"
    ],
    "drill": true,
    "sentences": [
@@ -219,68 +223,30 @@
     {
      "text": "Les bus sont gratuits, [il] [n'empêche] [que] beaucoup de gens prennent leur voiture.",
      "tr": "Los buses son gratis; eso no quita que mucha gente saque su carro."
-    }
-   ],
-   "choices": [
-    "couper",
-    "la",
-    "parole",
-    "interrompu",
-    "intervenir",
-    "L'animatrice",
-    "plateau",
-    "hausser",
-    "le",
-    "ton",
-    "en",
-    "partie",
-    "À",
-    "première",
-    "vue",
-    "mon",
-    "sens",
-    "Dans",
-    "une",
-    "certaine",
-    "mesure",
-    "Il",
-    "se",
-    "peut",
-    "que",
-    "semblerait",
-    "valable",
-    "à",
-    "moins",
-    "il",
-    "n'empêche"
-   ]
-  },
-  {
-   "id": "fr-b2-debat-l4",
-   "unit": "fr-b2-debat",
-   "title": "Refutar",
-   "level": "B2",
-   "kind": "vocab",
-   "intro": "ne-expletif",
-   "vocab": [
-    "fr-w-remettre-en-cause",
-    "fr-w-idee-recue",
-    "fr-w-amalgame",
-    "fr-w-a-tort"
-   ],
-   "drill": true,
-   "sentences": [
-    {
-     "text": "C'est une [idée] [reçue] : tous les jeunes ne passent pas leurs journées devant un écran.",
-     "tr": "Es una idea preconcebida: no todos los jóvenes se pasan el día frente a una pantalla."
     },
     {
-     "text": "Évitons [l'amalgame] entre quelques voleurs et tous les habitants du quartier.",
-     "tr": "Evitemos meter en el mismo saco a unos cuantos ladrones y a todos los habitantes del barrio."
+     "text": "[En] [dépit] [de] vos arguments, je reste opposé à ce projet.",
+     "tr": "A pesar de sus argumentos, sigo estando en contra de este proyecto."
     },
     {
-     "text": "On accuse souvent, [à] [tort], les étrangers de tous les problèmes.",
-     "tr": "A menudo se culpa equivocadamente a los extranjeros de todos los problemas."
+     "text": "La salle était pleine [en] [dépit] [de] la pluie.",
+     "tr": "La sala estaba llena a pesar de la lluvia."
+    },
+    {
+     "text": "Le projet a des défauts ; il ne faut pas [pour] [autant] l'abandonner.",
+     "tr": "El proyecto tiene defectos; no por eso hay que abandonarlo."
+    },
+    {
+     "text": "Il a beaucoup travaillé sans réussir [pour] [autant].",
+     "tr": "Trabajó mucho y aun así no lo logró."
+    },
+    {
+     "text": "Je dirai ce que je pense, [quitte] [à] choquer.",
+     "tr": "Voy a decir lo que pienso, aun a riesgo de escandalizar."
+    },
+    {
+     "text": "Mieux vaut vérifier, [quitte] [à] perdre une heure.",
+     "tr": "Más vale verificar, aunque haya que perder una hora."
     }
    ],
    "choices": [
@@ -315,10 +281,129 @@
     "moins",
     "il",
     "n'empêche",
+    "En",
+    "dépit",
+    "de",
+    "pour",
+    "autant",
+    "quitte"
+   ]
+  },
+  {
+   "id": "fr-b2-debat-l4",
+   "unit": "fr-b2-debat",
+   "title": "Refutar",
+   "level": "B2",
+   "kind": "vocab",
+   "intro": "ne-expletif",
+   "vocab": [
+    "fr-w-remettre-en-cause",
+    "fr-w-idee-recue",
+    "fr-w-amalgame",
+    "fr-w-a-tort",
+    "fr-w-infonde",
+    "fr-w-loin-de-la",
+    "fr-w-en-aucun-cas",
+    "fr-w-contresens",
+    "fr-w-pretendre",
+    "fr-w-dementir"
+   ],
+   "drill": true,
+   "sentences": [
+    {
+     "text": "C'est une [idée] [reçue] : tous les jeunes ne passent pas leurs journées devant un écran.",
+     "tr": "Es una idea preconcebida: no todos los jóvenes se pasan el día frente a una pantalla."
+    },
+    {
+     "text": "Évitons [l'amalgame] entre quelques voleurs et tous les habitants du quartier.",
+     "tr": "Evitemos meter en el mismo saco a unos cuantos ladrones y a todos los habitantes del barrio."
+    },
+    {
+     "text": "On accuse souvent, [à] [tort], les étrangers de tous les problèmes.",
+     "tr": "A menudo se culpa equivocadamente a los extranjeros de todos los problemas."
+    },
+    {
+     "text": "Cette critique est totalement [infondée].",
+     "tr": "Esta crítica es totalmente infundada."
+    },
+    {
+     "text": "Votre reproche me paraît [infondé].",
+     "tr": "Su reproche me parece sin fundamento."
+    },
+    {
+     "text": "Le problème n'est pas réglé, [loin] [de] [là].",
+     "tr": "El problema no está resuelto, ni mucho menos."
+    },
+    {
+     "text": "Je ne suis pas convaincu, [loin] [de] [là].",
+     "tr": "No estoy convencido, ni mucho menos."
+    },
+    {
+     "text": "[En] [aucun] [cas] nous n'accepterons cette condition.",
+     "tr": "En ningún caso aceptaremos esa condición."
+    },
+    {
+     "text": "Les données ne doivent [en] [aucun] [cas] être vendues.",
+     "tr": "Los datos no deben venderse en ningún caso."
+    },
+    {
+     "text": "Dire que je suis contre la loi, c'est un [contresens].",
+     "tr": "Decir que estoy en contra de la ley es una interpretación equivocada."
+    },
+    {
+     "text": "Vous faites un [contresens] sur mes propos.",
+     "tr": "Usted está interpretando mal mis palabras."
+    }
+   ],
+   "choices": [
+    "couper",
+    "la",
+    "parole",
+    "interrompu",
+    "intervenir",
+    "L'animatrice",
+    "plateau",
+    "hausser",
+    "le",
+    "ton",
+    "en",
+    "partie",
+    "À",
+    "première",
+    "vue",
+    "mon",
+    "sens",
+    "Dans",
+    "une",
+    "certaine",
+    "mesure",
+    "Il",
+    "se",
+    "peut",
+    "que",
+    "semblerait",
+    "valable",
+    "à",
+    "moins",
+    "il",
+    "n'empêche",
+    "En",
+    "dépit",
+    "de",
+    "pour",
+    "autant",
+    "quitte",
     "idée",
     "reçue",
     "l'amalgame",
-    "tort"
+    "tort",
+    "infondée",
+    "infondé",
+    "loin",
+    "là",
+    "aucun",
+    "cas",
+    "contresens"
    ]
   },
   {
@@ -331,37 +416,40 @@
    "skill": "ne-expletif",
    "sentences": [
     {
-     "text": "Appelez-le avant qu'il [ne] parte.",
+     "text": "Appelez-le [avant] qu'il ne parte.",
      "tr": "Llámelo antes de que se vaya."
     },
     {
-     "text": "Nous viendrons, à moins qu'il [ne] pleuve.",
+     "text": "Nous viendrons, à [moins] qu'il ne pleuve.",
      "tr": "Vendremos, a menos que llueva."
     },
     {
-     "text": "J'ai peur qu'il [ne] soit trop tard.",
+     "text": "J'ai [peur] qu'il ne soit trop tard.",
      "tr": "Me temo que sea demasiado tarde."
     },
     {
-     "text": "Le débat a été plus calme qu'on [ne] le pensait.",
+     "text": "Le débat a été [plus] calme qu'on ne le pensait.",
      "tr": "El debate fue más tranquilo de lo que se pensaba."
     },
     {
-     "text": "Intervenez avant que le temps [ne] soit fini.",
-     "tr": "Intervenga antes de que se acabe el tiempo."
+     "text": "Intervenez [avant] que le débat ne soit terminé.",
+     "tr": "Intervenga antes de que se termine el debate."
     },
     {
-     "text": "Il gagnera, à moins que vous [n'ayez] un meilleur argument.",
-     "tr": "Él ganará, a menos que usted tenga un mejor argumento."
+     "text": "J'ai peur qu'il ne vienne [pas].",
+     "tr": "Temo que no venga."
     },
     {
-     "text": "C'est plus compliqué qu'on [ne] le croit.",
+     "text": "C'est [plus] compliqué qu'on ne le croit.",
      "tr": "Es más complicado de lo que se cree."
     }
    ],
    "choices": [
-    "ne",
-    "n"
+    "avant",
+    "moins",
+    "peur",
+    "plus",
+    "pas"
    ]
   },
   {
@@ -432,13 +520,25 @@
     "moins",
     "il",
     "n'empêche",
+    "En",
+    "dépit",
+    "de",
+    "pour",
+    "autant",
+    "quitte",
     "idée",
     "reçue",
     "l'amalgame",
     "tort",
+    "infondée",
+    "infondé",
+    "loin",
+    "là",
+    "aucun",
+    "cas",
+    "contresens",
     "d'issue",
     "prise",
-    "de",
     "position",
     "me",
     "rallie",
@@ -477,7 +577,7 @@
     },
     {
      "text": "[Sur] [le] [fond], je suis d'accord, mais pas sur la méthode.",
-     "tr": "En el fondo estoy de acuerdo, pero no con el método."
+     "tr": "En cuanto al fondo, estoy de acuerdo, pero no con el método."
     },
     {
      "text": "Il faut écouter les riverains, [en] [l'occurrence] les commerçants de la place.",
@@ -524,13 +624,25 @@
     "moins",
     "il",
     "n'empêche",
+    "En",
+    "dépit",
+    "de",
+    "pour",
+    "autant",
+    "quitte",
     "idée",
     "reçue",
     "l'amalgame",
     "tort",
+    "infondée",
+    "infondé",
+    "loin",
+    "là",
+    "aucun",
+    "cas",
+    "contresens",
     "d'issue",
     "prise",
-    "de",
     "position",
     "me",
     "rallie",
@@ -629,7 +741,7 @@
       },
       {
        "s": "M",
-       "text": "Donc vous êtes pour la fermer ?"
+       "text": "Donc vous voulez la fermer ?"
       },
       {
        "s": "F",

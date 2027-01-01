@@ -2,7 +2,7 @@
 title: Los posesivos
 summary: mon, ma, mes, ton, son…
 level: A1
-order: 116
+order: 117
 ---
 
 ## Concuerdan con lo que se posee
@@ -13,7 +13,7 @@ order: 116
 | tu | **ton** | **ta** | **tes** |
 | su (de él o de ella) | **son** | **sa** | **ses** |
 | nuestro | **notre** | **notre** | **nos** |
-| su (de ustedes) / vuestro | **votre** | **votre** | **vos** |
+| su (de usted o de ustedes) | **votre** | **votre** | **vos** |
 | su (de ellos) | **leur** | **leur** | **leurs** |
 
 ## Cuidado

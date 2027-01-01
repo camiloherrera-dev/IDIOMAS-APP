@@ -17,6 +17,10 @@ order: 315
 
 Con auxiliar: *Il **me l'**a dit.* Con infinitivo: *Je vais **te le** prêter.*
 
+## Y y en con verbos de preposición
+- verbo + **à** + cosa → **y**: *Je pense **à mon examen**. → J'**y** pense.*
+- verbo + **de** + cosa → **en**: *J'ai besoin **de ce document**. → J'**en** ai besoin.*
+
 ## En imperativo afirmativo
 Van después, con guion, primero la cosa: *Donne-**le-moi**. Envoie-**la-lui**.*
 
@@ -29,7 +33,7 @@ Al hablar, *je le* suele sonar «jel».
 ## Ejemplos
 
 ```ejemplos
-La facture ? Je la lui envoie ce soir. | ¿La factura? Se la envío esta noche.
+La facture de Paul ? Je la lui envoie ce soir. | ¿La factura de Paul? Se la envío esta noche.
 Le chèque ? Je le lui ai donné hier. | ¿El cheque? Se lo di ayer.
 Le montant ? Il me l'a dit au téléphone. | ¿El monto? Me lo dijo por teléfono.
 Tu as mon ticket ? Donne-le-moi. | ¿Tienes mi recibo? Dámelo.

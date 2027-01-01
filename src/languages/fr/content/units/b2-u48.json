@@ -18,7 +18,8 @@
     "fr-w-hebdomadaire",
     "fr-w-enqueter",
     "fr-w-gros-titre",
-    "fr-w-envoye-special"
+    "fr-w-envoye-special",
+    "fr-w-journalisme"
    ],
    "drill": true,
    "sentences": [
@@ -28,7 +29,7 @@
     },
     {
      "text": "La [rédactrice] [en] [chef] exige que chaque information soit vérifiée deux fois.",
-     "tr": "La jefe de redacción exige que cada información se verifique dos veces."
+     "tr": "La jefa de redacción exige que cada información se verifique dos veces."
     },
     {
      "text": "Notre [correspondant] à Dakar suit les élections depuis le début.",
@@ -53,6 +54,14 @@
     {
      "text": "[L'envoyée] [spéciale] nous parle d'une ville où il n'y a plus d'électricité.",
      "tr": "La enviada especial nos habla de una ciudad donde ya no hay electricidad."
+    },
+    {
+     "text": "Elle étudie le [journalisme] parce qu'elle veut devenir correspondante.",
+     "tr": "Estudia periodismo porque quiere ser corresponsal."
+    },
+    {
+     "text": "Le [journalisme] demande de la patience et du courage.",
+     "tr": "El periodismo exige paciencia y valor."
     }
    ],
    "choices": [
@@ -67,7 +76,8 @@
     "gros",
     "titres",
     "L'envoyée",
-    "spéciale"
+    "spéciale",
+    "journalisme"
    ]
   },
   {
@@ -89,8 +99,8 @@
    "drill": true,
    "sentences": [
     {
-     "text": "Une [infox] peut traverser le monde entier avant qu'on ait pu la démentir.",
-     "tr": "Una noticia falsa puede darle la vuelta al mundo antes de que se la haya podido desmentir."
+     "text": "Une [infox] peut traverser le monde avant qu'on ait pu la démentir.",
+     "tr": "Una noticia falsa puede darle la vuelta al mundo antes de que alguien haya podido desmentirla."
     },
     {
      "text": "Ce n'était qu'un [canular], mais beaucoup de personnes y ont cru.",
@@ -134,6 +144,7 @@
     "titres",
     "L'envoyée",
     "spéciale",
+    "journalisme",
     "infox",
     "canular",
     "truquée",
@@ -159,7 +170,8 @@
     "fr-w-etouffer",
     "fr-w-pression",
     "fr-w-menace",
-    "fr-w-affaire"
+    "fr-w-affaire",
+    "fr-w-denoncer"
    ],
    "drill": true,
    "sentences": [
@@ -169,7 +181,7 @@
     },
     {
      "text": "Sous la [censure], les journalistes apprennent à dire les choses à demi-mot.",
-     "tr": "Bajo la censura, los periodistas aprenden a decir las cosas a medias."
+     "tr": "Bajo la censura, los periodistas aprenden a decir las cosas con medias palabras."
     },
     {
      "text": "Le gouvernement est accusé de vouloir [museler] les médias qui le critiquent.",
@@ -194,6 +206,14 @@
     {
      "text": "Malgré les [menaces], le reporter a refusé de révéler ses sources.",
      "tr": "A pesar de las amenazas, el reportero se negó a revelar sus fuentes."
+    },
+    {
+     "text": "Le journal a osé [dénoncer] les conditions de travail dans cette usine.",
+     "tr": "El periódico se atrevió a denunciar las condiciones de trabajo en esa fábrica."
+    },
+    {
+     "text": "Ils [dénoncent] la censure et les menaces contre les journalistes.",
+     "tr": "Denuncian la censura y las amenazas contra los periodistas."
     }
    ],
    "choices": [
@@ -209,6 +229,7 @@
     "titres",
     "L'envoyée",
     "spéciale",
+    "journalisme",
     "infox",
     "canular",
     "truquée",
@@ -226,7 +247,9 @@
     "d'étouffer",
     "l'affaire",
     "pression",
-    "menaces"
+    "menaces",
+    "dénoncer",
+    "dénoncent"
    ]
   },
   {
@@ -243,7 +266,9 @@
     "fr-w-laisser-entendre",
     "fr-w-porte-parole",
     "fr-w-communique",
-    "fr-w-dementi"
+    "fr-w-dementi",
+    "fr-w-telespectateur",
+    "fr-w-audience"
    ],
    "drill": true,
    "sentences": [
@@ -276,6 +301,22 @@
      "tr": "A pesar del desmentido oficial, el rumor sigue circulando."
     },
     {
+     "text": "Les [téléspectateurs] ont envoyé beaucoup de messages après l'émission.",
+     "tr": "Los televidentes enviaron muchos mensajes después del programa."
+    },
+    {
+     "text": "Un [téléspectateur] a souligné que le chiffre était faux.",
+     "tr": "Un televidente recalcó que la cifra era falsa."
+    },
+    {
+     "text": "Cette émission a perdu une partie de son [audience].",
+     "tr": "Este programa perdió parte de su audiencia."
+    },
+    {
+     "text": "La chaîne voudrait avoir une [audience] plus jeune.",
+     "tr": "El canal quisiera tener un público más joven."
+    },
+    {
      "text": "Le [porte-parole] du collectif a précisé qu'ils ne voulaient pas bloquer la ville.",
      "tr": "El vocero del colectivo aclaró que no querían bloquear la ciudad."
     },
@@ -297,6 +338,7 @@
     "titres",
     "L'envoyée",
     "spéciale",
+    "journalisme",
     "infox",
     "canular",
     "truquée",
@@ -315,6 +357,8 @@
     "l'affaire",
     "pression",
     "menaces",
+    "dénoncer",
+    "dénoncent",
     "nie",
     "admettre",
     "souligne",
@@ -322,7 +366,10 @@
     "entendre",
     "porte-parole",
     "communiqué",
-    "démenti"
+    "démenti",
+    "téléspectateurs",
+    "téléspectateur",
+    "audience"
    ]
   },
   {
@@ -393,7 +440,8 @@
     "fr-w-soupconner",
     "fr-w-polemique",
     "fr-w-sondage",
-    "fr-w-officieux"
+    "fr-w-officieux",
+    "fr-w-declencher"
    ],
    "drill": true,
    "sentences": [
@@ -428,6 +476,14 @@
     {
      "text": "D'après une source [officieuse], l'élection serait reportée au printemps.",
      "tr": "Según una fuente extraoficial, las elecciones se aplazarían hasta la primavera."
+    },
+    {
+     "text": "Les propos du ministre pourraient [déclencher] une nouvelle polémique.",
+     "tr": "Las palabras del ministro podrían desencadenar una nueva polémica."
+    },
+    {
+     "text": "Cette photo a [déclenché] la colère du public.",
+     "tr": "Esta foto desencadenó la indignación del público."
     }
    ],
    "choices": [
@@ -443,6 +499,7 @@
     "titres",
     "L'envoyée",
     "spéciale",
+    "journalisme",
     "infox",
     "canular",
     "truquée",
@@ -461,6 +518,8 @@
     "l'affaire",
     "pression",
     "menaces",
+    "dénoncer",
+    "dénoncent",
     "nie",
     "admettre",
     "souligne",
@@ -469,6 +528,9 @@
     "porte-parole",
     "communiqué",
     "démenti",
+    "téléspectateurs",
+    "téléspectateur",
+    "audience",
     "présumé",
     "soi-disant",
     "prétendument",
@@ -476,7 +538,9 @@
     "soupçonne",
     "polémique",
     "sondage",
-    "officieuse"
+    "officieuse",
+    "déclencher",
+    "déclenché"
    ]
   },
   {
@@ -588,6 +652,7 @@
     "titres",
     "L'envoyée",
     "spéciale",
+    "journalisme",
     "infox",
     "canular",
     "truquée",
@@ -606,6 +671,8 @@
     "l'affaire",
     "pression",
     "menaces",
+    "dénoncer",
+    "dénoncent",
     "nie",
     "admettre",
     "souligne",
@@ -614,6 +681,9 @@
     "porte-parole",
     "communiqué",
     "démenti",
+    "téléspectateurs",
+    "téléspectateur",
+    "audience",
     "présumé",
     "soi-disant",
     "prétendument",
@@ -622,6 +692,8 @@
     "polémique",
     "sondage",
     "officieuse",
+    "déclencher",
+    "déclenché",
     "tenir",
     "au",
     "courant",
@@ -649,9 +721,9 @@
    ]
   },
   {
-   "id": "fr-b2-e-ecoute-la-radio-et-les-rumeurs",
+   "id": "fr-b2-e-escucha-la-radio-et-les-rumeurs",
    "unit": "fr-b2-medias",
-   "title": "Écoute : la radio et les rumeurs",
+   "title": "Escucha: la radio et les rumeurs",
    "level": "B2",
    "kind": "listening",
    "exercises": [
@@ -759,7 +831,7 @@
       },
       {
        "s": "F",
-       "text": "Oui, on a voulu m'empêcher de publier. J'ai refusé, mais j'ai recoupé mes sources trois fois."
+       "text": "Oui, on a voulu m'empêcher de publier. Je n'ai pas cédé, mais j'ai recoupé mes sources trois fois avant de publier."
       }
      ],
      "question": "Qu'est-ce que la journaliste a fait avant de publier ?",

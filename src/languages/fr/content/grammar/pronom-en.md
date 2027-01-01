@@ -21,7 +21,7 @@ No se puede decir «j'ai six» sin **en**.
 *Je n'**en** veux pas.* · *Il n'y **en** a plus.* (ya no queda)
 
 ## Pronunciación
-*en* es una vocal nasal. Delante de vocal se une: *j'en ai* («yan-né»), *il y en a* («ilianá»).
+*en* es una vocal nasal. Delante de vocal se une: *j'en ai* («jã-ne»), *il y en a* («il-iã-na»).
 
 ## Ejemplos
 

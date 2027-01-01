@@ -17,7 +17,8 @@
     "fr-w-s-occuper",
     "fr-w-confier",
     "fr-w-efficace",
-    "fr-w-maquette"
+    "fr-w-maquette",
+    "fr-w-methode"
    ],
    "drill": true,
    "sentences": [
@@ -48,6 +49,14 @@
     {
      "text": "Julie va présenter la [maquette] du site lundi.",
      "tr": "Julie va a presentar el boceto del sitio el lunes."
+    },
+    {
+     "text": "Nous avons une nouvelle [méthode] de travail.",
+     "tr": "Tenemos un nuevo método de trabajo."
+    },
+    {
+     "text": "La [méthode] de Julie est très claire.",
+     "tr": "El método de Julie es muy claro."
     }
    ],
    "choices": [
@@ -58,6 +67,7 @@
     "confié",
     "efficace",
     "maquette",
+    "méthode",
     "Pendant",
     "que",
     "Depuis",
@@ -83,7 +93,8 @@
     "fr-w-se-depecher",
     "fr-w-presse-adj",
     "fr-w-en-avance",
-    "fr-w-suffire"
+    "fr-w-suffire",
+    "fr-w-delai"
    ],
    "drill": true,
    "sentences": [
@@ -118,6 +129,10 @@
     {
      "text": "Deux jours ne vont pas [suffire] pour tout vérifier.",
      "tr": "Dos días no van a bastar para revisar todo."
+    },
+    {
+     "text": "On ne peut pas [repousser] le [délai].",
+     "tr": "No se puede aplazar el plazo."
     }
    ],
    "choices": [
@@ -128,6 +143,7 @@
     "confié",
     "efficace",
     "maquette",
+    "méthode",
     "L'échéance",
     "repousser",
     "à",
@@ -137,7 +153,8 @@
     "pressée",
     "en",
     "avance",
-    "suffire"
+    "suffire",
+    "délai"
    ]
   },
   {
@@ -153,7 +170,8 @@
     "fr-w-brouillon",
     "fr-w-reunir",
     "fr-w-utile",
-    "fr-w-moyen"
+    "fr-w-moyen",
+    "fr-w-cas"
    ],
    "drill": true,
    "sentences": [
@@ -170,6 +188,10 @@
      "tr": "No alcanzamos a tratar esa cuestión."
     },
     {
+     "text": "Il faut [prévoir] une autre solution en [cas] de panne.",
+     "tr": "Hay que prever otra solución en caso de falla."
+    },
+    {
      "text": "Ce n'est qu'un [brouillon], on peut encore le changer.",
      "tr": "Es apenas un borrador, todavía lo podemos cambiar."
     },
@@ -178,12 +200,20 @@
      "tr": "La directora quiere reunir a todo el equipo el martes."
     },
     {
-     "text": "Vos remarques ont été très [utiles].",
-     "tr": "Sus observaciones fueron muy útiles."
+     "text": "Vos idées ont été très [utiles].",
+     "tr": "Sus ideas fueron muy útiles."
     },
     {
      "text": "Il y a toujours un [moyen] de faire mieux.",
      "tr": "Siempre hay una manera de hacerlo mejor."
+    },
+    {
+     "text": "En [cas] de panne, appelez le responsable.",
+     "tr": "En caso de daño, llame al encargado."
+    },
+    {
+     "text": "Dans ce [cas], il faut changer la date.",
+     "tr": "En ese caso hay que cambiar la fecha."
     }
    ],
    "choices": [
@@ -194,6 +224,7 @@
     "confié",
     "efficace",
     "maquette",
+    "méthode",
     "L'échéance",
     "repousser",
     "à",
@@ -204,11 +235,14 @@
     "en",
     "avance",
     "suffire",
+    "délai",
     "suggère",
     "L'ordre",
     "du",
     "jour",
     "d'aborder",
+    "prévoir",
+    "cas",
     "brouillon",
     "réunir",
     "utiles",
@@ -269,6 +303,7 @@
     "confié",
     "efficace",
     "maquette",
+    "méthode",
     "L'échéance",
     "repousser",
     "à",
@@ -279,11 +314,14 @@
     "en",
     "avance",
     "suffire",
+    "délai",
     "suggère",
     "L'ordre",
     "du",
     "jour",
     "d'aborder",
+    "prévoir",
+    "cas",
     "brouillon",
     "réunir",
     "utiles",
@@ -342,8 +380,8 @@
      "tr": "Mientras espero su respuesta, preparo el expediente."
     },
     {
-     "text": "La [salutation] à la fin d'un mail professionnel est importante.",
-     "tr": "El saludo al final de un correo de trabajo es importante."
+     "text": "Les [salutations] à la fin d'un mail professionnel sont importantes.",
+     "tr": "Los saludos de despedida al final de un correo de trabajo son importantes."
     },
     {
      "text": "[Veuillez] confirmer votre présence avant lundi.",
@@ -358,6 +396,7 @@
     "confié",
     "efficace",
     "maquette",
+    "méthode",
     "L'échéance",
     "repousser",
     "à",
@@ -368,11 +407,14 @@
     "en",
     "avance",
     "suffire",
+    "délai",
     "suggère",
     "L'ordre",
     "du",
     "jour",
     "d'aborder",
+    "prévoir",
+    "cas",
     "brouillon",
     "réunir",
     "utiles",
@@ -393,7 +435,7 @@
     "destinataire",
     "En",
     "attendant",
-    "salutation",
+    "salutations",
     "Veuillez"
    ]
   },
@@ -437,7 +479,7 @@
     },
     {
      "text": "[Au] [lieu] [de] discuter par mail, faisons une réunion.",
-     "tr": "En vez de discutir por correo, hagamos una reunión."
+     "tr": "En vez de hablar de esto por correo, hagamos una reunión."
     },
     {
      "text": "Je viendrai à la réunion, [même] [si] je suis fatigué.",
@@ -456,6 +498,7 @@
     "confié",
     "efficace",
     "maquette",
+    "méthode",
     "L'échéance",
     "repousser",
     "à",
@@ -466,11 +509,14 @@
     "en",
     "avance",
     "suffire",
+    "délai",
     "suggère",
     "L'ordre",
     "du",
     "jour",
     "d'aborder",
+    "prévoir",
+    "cas",
     "brouillon",
     "réunir",
     "utiles",
@@ -491,7 +537,7 @@
     "destinataire",
     "En",
     "attendant",
-    "salutation",
+    "salutations",
     "Veuillez",
     "pourtant",
     "cependant",
@@ -526,8 +572,8 @@
      "tr": "Ella es nueva y, sin embargo, ya conoce todos los expedientes."
     },
     {
-     "text": "L'idée est bonne ; [cependant], nous n'avons pas le temps.",
-     "tr": "La idea es buena; sin embargo, no tenemos tiempo."
+     "text": "Je n'ai pas le temps aujourd'hui ; en [revanche], je suis libre demain.",
+     "tr": "Hoy no tengo tiempo; en cambio, mañana estoy libre."
     },
     {
      "text": "Il regarde son portable [alors] que le chef parle.",
@@ -549,7 +595,7 @@
    "choices": [
     "mais",
     "pourtant",
-    "cependant",
+    "revanche",
     "alors",
     "contre",
     "lieu",
@@ -580,7 +626,7 @@
       },
       {
        "s": "M",
-       "text": "Jeudi ? Ça ne va pas suffire."
+       "text": "Jeudi ? On n'aura pas le temps."
       }
      ],
      "question": "Quel est le problème de l'homme ?",
@@ -679,8 +725,8 @@
     {
      "type": "reading",
      "title": "Un mail à toute l'équipe",
-     "text": "Bonjour à tous, suite à notre réunion de lundi, voici ce que nous avons décidé. L'échéance du projet ne change pas : nous devons livrer le site le 20 mai. Cependant, le client a demandé une page de plus. Julie s'occupe de la maquette et Lucas des textes. Moi, je vais relancer le client, car nous attendons encore ses photos. Même si le calendrier est chargé, je pense que nous finirons à temps. Par contre, je propose de faire une réunion courte chaque vendredi afin de régler les problèmes rapidement. Veuillez me dire avant mercredi si cet horaire vous convient. Vous trouverez ci-joint le compte rendu complet. Bonne journée, Camille",
-     "tr": "Hola a todos: en relación con nuestra reunión del lunes, esto es lo que decidimos. La fecha límite del proyecto no cambia: tenemos que entregar el sitio el 20 de mayo. Sin embargo, el cliente pidió una página más. Julie se encarga del boceto y Lucas de los textos. Yo voy a volver a escribirle al cliente, porque todavía estamos esperando sus fotos. Aunque el cronograma está apretado, creo que terminaremos a tiempo. En cambio, propongo hacer una reunión corta cada viernes para resolver los problemas rápido. Les ruego decirme antes del miércoles si ese horario les sirve. Adjunto encontrarán el acta completa. Que tengan un buen día, Camille.",
+     "text": "Bonjour à tous, suite à notre réunion de lundi, voici ce que nous avons décidé. L'échéance du projet ne change pas : nous devons livrer le site le 20 mai. Cependant, le client a demandé une page de plus. Julie s'occupe de la maquette et Lucas des textes. Moi, je vais relancer le client, car nous attendons encore ses photos. Même si le calendrier est chargé, je pense que nous finirons à temps. De plus, je propose de faire une réunion courte chaque vendredi afin de régler les problèmes rapidement. Veuillez me dire avant mercredi si ce jour vous convient. Vous trouverez ci-joint le compte rendu complet. Bonne journée, Camille",
+     "tr": "Hola a todos: en relación con nuestra reunión del lunes, esto es lo que decidimos. La fecha límite del proyecto no cambia: tenemos que entregar el sitio el 20 de mayo. Sin embargo, el cliente pidió una página más. Julie se encarga del boceto y Lucas de los textos. Yo voy a volver a escribirle al cliente, porque todavía estamos esperando sus fotos. Aunque el cronograma está apretado, creo que terminaremos a tiempo. Además, propongo hacer una reunión corta cada viernes para resolver los problemas rápido. Les ruego decirme antes del miércoles si ese día les sirve. Adjunto encontrarán el acta completa. Que tengan un buen día, Camille.",
      "question": "Qu'est-ce que le client a demandé ?",
      "options": [
       "une page de plus",
@@ -697,8 +743,8 @@
     {
      "type": "reading",
      "title": "Un mail à toute l'équipe",
-     "text": "Bonjour à tous, suite à notre réunion de lundi, voici ce que nous avons décidé. L'échéance du projet ne change pas : nous devons livrer le site le 20 mai. Cependant, le client a demandé une page de plus. Julie s'occupe de la maquette et Lucas des textes. Moi, je vais relancer le client, car nous attendons encore ses photos. Même si le calendrier est chargé, je pense que nous finirons à temps. Par contre, je propose de faire une réunion courte chaque vendredi afin de régler les problèmes rapidement. Veuillez me dire avant mercredi si cet horaire vous convient. Vous trouverez ci-joint le compte rendu complet. Bonne journée, Camille",
-     "tr": "Hola a todos: en relación con nuestra reunión del lunes, esto es lo que decidimos. La fecha límite del proyecto no cambia: tenemos que entregar el sitio el 20 de mayo. Sin embargo, el cliente pidió una página más. Julie se encarga del boceto y Lucas de los textos. Yo voy a volver a escribirle al cliente, porque todavía estamos esperando sus fotos. Aunque el cronograma está apretado, creo que terminaremos a tiempo. En cambio, propongo hacer una reunión corta cada viernes para resolver los problemas rápido. Les ruego decirme antes del miércoles si ese horario les sirve. Adjunto encontrarán el acta completa. Que tengan un buen día, Camille.",
+     "text": "Bonjour à tous, suite à notre réunion de lundi, voici ce que nous avons décidé. L'échéance du projet ne change pas : nous devons livrer le site le 20 mai. Cependant, le client a demandé une page de plus. Julie s'occupe de la maquette et Lucas des textes. Moi, je vais relancer le client, car nous attendons encore ses photos. Même si le calendrier est chargé, je pense que nous finirons à temps. De plus, je propose de faire une réunion courte chaque vendredi afin de régler les problèmes rapidement. Veuillez me dire avant mercredi si ce jour vous convient. Vous trouverez ci-joint le compte rendu complet. Bonne journée, Camille",
+     "tr": "Hola a todos: en relación con nuestra reunión del lunes, esto es lo que decidimos. La fecha límite del proyecto no cambia: tenemos que entregar el sitio el 20 de mayo. Sin embargo, el cliente pidió una página más. Julie se encarga del boceto y Lucas de los textos. Yo voy a volver a escribirle al cliente, porque todavía estamos esperando sus fotos. Aunque el cronograma está apretado, creo que terminaremos a tiempo. Además, propongo hacer una reunión corta cada viernes para resolver los problemas rápido. Les ruego decirme antes del miércoles si ese día les sirve. Adjunto encontrarán el acta completa. Que tengan un buen día, Camille.",
      "question": "Qui s'occupe des textes ?",
      "options": [
       "Lucas",
@@ -715,8 +761,8 @@
     {
      "type": "reading",
      "title": "Un mail à toute l'équipe",
-     "text": "Bonjour à tous, suite à notre réunion de lundi, voici ce que nous avons décidé. L'échéance du projet ne change pas : nous devons livrer le site le 20 mai. Cependant, le client a demandé une page de plus. Julie s'occupe de la maquette et Lucas des textes. Moi, je vais relancer le client, car nous attendons encore ses photos. Même si le calendrier est chargé, je pense que nous finirons à temps. Par contre, je propose de faire une réunion courte chaque vendredi afin de régler les problèmes rapidement. Veuillez me dire avant mercredi si cet horaire vous convient. Vous trouverez ci-joint le compte rendu complet. Bonne journée, Camille",
-     "tr": "Hola a todos: en relación con nuestra reunión del lunes, esto es lo que decidimos. La fecha límite del proyecto no cambia: tenemos que entregar el sitio el 20 de mayo. Sin embargo, el cliente pidió una página más. Julie se encarga del boceto y Lucas de los textos. Yo voy a volver a escribirle al cliente, porque todavía estamos esperando sus fotos. Aunque el cronograma está apretado, creo que terminaremos a tiempo. En cambio, propongo hacer una reunión corta cada viernes para resolver los problemas rápido. Les ruego decirme antes del miércoles si ese horario les sirve. Adjunto encontrarán el acta completa. Que tengan un buen día, Camille.",
+     "text": "Bonjour à tous, suite à notre réunion de lundi, voici ce que nous avons décidé. L'échéance du projet ne change pas : nous devons livrer le site le 20 mai. Cependant, le client a demandé une page de plus. Julie s'occupe de la maquette et Lucas des textes. Moi, je vais relancer le client, car nous attendons encore ses photos. Même si le calendrier est chargé, je pense que nous finirons à temps. De plus, je propose de faire une réunion courte chaque vendredi afin de régler les problèmes rapidement. Veuillez me dire avant mercredi si ce jour vous convient. Vous trouverez ci-joint le compte rendu complet. Bonne journée, Camille",
+     "tr": "Hola a todos: en relación con nuestra reunión del lunes, esto es lo que decidimos. La fecha límite del proyecto no cambia: tenemos que entregar el sitio el 20 de mayo. Sin embargo, el cliente pidió una página más. Julie se encarga del boceto y Lucas de los textos. Yo voy a volver a escribirle al cliente, porque todavía estamos esperando sus fotos. Aunque el cronograma está apretado, creo que terminaremos a tiempo. Además, propongo hacer una reunión corta cada viernes para resolver los problemas rápido. Les ruego decirme antes del miércoles si ese día les sirve. Adjunto encontrarán el acta completa. Que tengan un buen día, Camille.",
      "question": "Pourquoi est-ce que Camille propose une réunion le vendredi ?",
      "options": [
       "pour régler vite les problèmes",

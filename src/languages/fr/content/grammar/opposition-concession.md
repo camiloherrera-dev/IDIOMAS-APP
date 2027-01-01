@@ -9,13 +9,13 @@ order: 332
 | | |
 |---|---|
 | **mais** | pero |
-| **pourtant** | y sin embargo (sorprende) |
+| **pourtant** | sin embargo, aun así (sorprende) |
 | **cependant** | sin embargo (formal) |
 | **par contre**, **en revanche** | en cambio |
 | **alors que** | mientras que, cuando en realidad |
 | **même si** | aunque |
 
-## Al lugar de
+## En lugar de
 **au lieu de** + infinitivo o sustantivo: *Au lieu d'écrire, appelle-le.*
 
 ## Même si
@@ -29,7 +29,7 @@ En *cependant* la **t** final no suena.
 ```ejemplos
 Le bureau est petit, mais il est clair. | La oficina es pequeña, pero es luminosa.
 Elle est nouvelle ; pourtant, elle connaît déjà tous les dossiers. | Ella es nueva y, sin embargo, ya conoce todos los expedientes.
-L'idée est bonne ; cependant, nous n'avons pas le temps. | La idea es buena; sin embargo, no tenemos tiempo.
+Je n'ai pas le temps aujourd'hui ; en revanche, je suis libre demain. | Hoy no tengo tiempo; en cambio, mañana estoy libre.
 Il regarde son portable alors que le chef parle. | Mira el celular mientras el jefe habla.
 Je n'aime pas téléphoner ; par contre, j'écris beaucoup de mails. | No me gusta llamar; en cambio, escribo muchos correos.
 Au lieu de repousser la réunion, faisons-la en ligne. | En vez de aplazar la reunión, hagámosla en línea.

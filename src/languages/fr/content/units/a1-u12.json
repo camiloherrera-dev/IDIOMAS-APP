@@ -19,7 +19,9 @@
     "fr-w-aller-retour",
     "fr-w-aller-simple",
     "fr-w-voyage",
-    "fr-w-voyager"
+    "fr-w-voyager",
+    "fr-w-ou-donde",
+    "fr-w-quand"
    ],
    "drill": true,
    "sentences": [
@@ -56,6 +58,22 @@
      "tr": "Me gusta viajar."
     },
     {
+     "text": "[Où] est le train ?",
+     "tr": "¿Dónde está el tren?"
+    },
+    {
+     "text": "[Où] est mon billet ?",
+     "tr": "¿Dónde está mi tiquete?"
+    },
+    {
+     "text": "[Quand] est-ce que tu pars ?",
+     "tr": "¿Cuándo te vas?"
+    },
+    {
+     "text": "Le train part [quand] ?",
+     "tr": "¿Cuándo sale el tren?"
+    },
+    {
      "text": "Le [train] [part] dans dix minutes.",
      "tr": "El tren sale en diez minutos."
     }
@@ -70,14 +88,10 @@
     "simple",
     "voyage",
     "voyager",
-    "part",
-    "plage",
-    "montagne",
-    "mer",
-    "parapluie",
-    "prochain",
-    "campagne",
-    "pique-nique"
+    "Où",
+    "Quand",
+    "quand",
+    "part"
    ]
   },
   {
@@ -112,6 +126,18 @@
     {
      "text": "[Qu'est-ce que] tu fais demain ?",
      "tr": "¿Qué haces mañana?"
+    },
+    {
+     "text": "[Qui] est là ?",
+     "tr": "¿Quién está ahí?"
+    },
+    {
+     "text": "[Quel] est ton nom ?",
+     "tr": "¿Cuál es tu apellido?"
+    },
+    {
+     "text": "[Quelle] heure est-il ?",
+     "tr": "¿Qué hora es?"
     }
    ],
    "choices": [
@@ -121,7 +147,10 @@
     "comment",
     "combien",
     "pourquoi",
-    "qu'est-ce que"
+    "qu'est-ce que",
+    "qui",
+    "quel",
+    "quelle"
    ]
   },
   {
@@ -138,7 +167,9 @@
     "fr-w-retard",
     "fr-w-valise",
     "fr-w-guichet",
-    "fr-w-horaire"
+    "fr-w-horaire",
+    "fr-w-pourquoi",
+    "fr-w-bateau"
    ],
    "drill": true,
    "sentences": [
@@ -171,8 +202,24 @@
      "tr": "Compro un tiquete en la taquilla."
     },
     {
-     "text": "Où est [l'horaire] des trains ?",
-     "tr": "¿Dónde está el horario de los trenes?"
+     "text": "Où sont les [horaires] des trains ?",
+     "tr": "¿Dónde están los horarios de los trenes?"
+    },
+    {
+     "text": "[Pourquoi] est-ce que tu attends ?",
+     "tr": "¿Por qué estás esperando?"
+    },
+    {
+     "text": "[Pourquoi] le train a du retard ?",
+     "tr": "¿Por qué tiene retraso el tren?"
+    },
+    {
+     "text": "Le [bateau] part à midi.",
+     "tr": "El barco sale a mediodía."
+    },
+    {
+     "text": "Nous prenons le [bateau].",
+     "tr": "Tomamos el barco."
     }
    ],
    "choices": [
@@ -185,6 +232,9 @@
     "simple",
     "voyage",
     "voyager",
+    "Où",
+    "Quand",
+    "quand",
     "part",
     "quai",
     "départ",
@@ -193,7 +243,9 @@
     "retard",
     "valise",
     "guichet",
-    "l'horaire"
+    "horaires",
+    "Pourquoi",
+    "bateau"
    ]
   },
   {
@@ -211,7 +263,8 @@
     "fr-w-compris",
     "fr-w-rester",
     "fr-w-douche",
-    "fr-w-sejour"
+    "fr-w-sejour",
+    "fr-w-reception"
    ],
    "drill": true,
    "sentences": [
@@ -228,12 +281,20 @@
      "tr": "¿El desayuno está incluido?"
     },
     {
-     "text": "Je [reste] trois nuits.",
-     "tr": "Me quedo tres noches."
+     "text": "Nous [restons] une semaine à Nice.",
+     "tr": "Nos quedamos una semana en Niza."
     },
     {
      "text": "Bon [séjour] à Paris !",
      "tr": "¡Buena estadía en París!"
+    },
+    {
+     "text": "Je suis à la [réception].",
+     "tr": "Estoy en la recepción."
+    },
+    {
+     "text": "La [réception] de l'hôtel est ouverte.",
+     "tr": "La recepción del hotel está abierta."
     },
     {
      "text": "Je suis [resté] chez moi.",
@@ -250,6 +311,9 @@
     "simple",
     "voyage",
     "voyager",
+    "Où",
+    "Quand",
+    "quand",
     "part",
     "quai",
     "départ",
@@ -258,14 +322,18 @@
     "retard",
     "valise",
     "guichet",
-    "l'horaire",
+    "horaires",
+    "Pourquoi",
+    "bateau",
     "vacances",
     "reste",
     "nuits",
     "chambre",
     "petit-déjeuner",
     "compris",
+    "restons",
     "séjour",
+    "réception",
     "resté"
    ]
   },
@@ -318,6 +386,9 @@
     "simple",
     "voyage",
     "voyager",
+    "Où",
+    "Quand",
+    "quand",
     "part",
     "quai",
     "départ",
@@ -326,14 +397,18 @@
     "retard",
     "valise",
     "guichet",
-    "l'horaire",
+    "horaires",
+    "Pourquoi",
+    "bateau",
     "vacances",
     "reste",
     "nuits",
     "chambre",
     "petit-déjeuner",
     "compris",
+    "restons",
     "séjour",
+    "réception",
     "resté",
     "reviens",
     "renseignement",
@@ -445,8 +520,8 @@
     {
      "type": "reading",
      "title": "Un voyage à Marseille",
-     "text": "En vacances, Sophie voyage à Marseille. Elle prend le train à la gare de Lyon à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
-     "tr": "Durante las vacaciones, Sophie viaja a Marsella. Toma el tren en la estación de Lyon a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
+     "text": "En vacances, Sophie va à Marseille. Elle prend le train à Paris, à la gare de Lyon, à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
+     "tr": "Durante las vacaciones, Sophie va a Marsella. Toma el tren en París, en la estación Gare de Lyon, a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
      "question": "¿Por qué Sophie espera en el andén?",
      "options": [
       "El tren tiene retraso",
@@ -462,8 +537,8 @@
     {
      "type": "reading",
      "title": "Un voyage à Marseille",
-     "text": "En vacances, Sophie voyage à Marseille. Elle prend le train à la gare de Lyon à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
-     "tr": "Durante las vacaciones, Sophie viaja a Marsella. Toma el tren en la estación de Lyon a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
+     "text": "En vacances, Sophie va à Marseille. Elle prend le train à Paris, à la gare de Lyon, à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
+     "tr": "Durante las vacaciones, Sophie va a Marsella. Toma el tren en París, en la estación Gare de Lyon, a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
      "question": "¿Cuántas noches se queda?",
      "options": [
       "Cuatro",
@@ -479,8 +554,8 @@
     {
      "type": "reading",
      "title": "Un voyage à Marseille",
-     "text": "En vacances, Sophie voyage à Marseille. Elle prend le train à la gare de Lyon à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
-     "tr": "Durante las vacaciones, Sophie viaja a Marsella. Toma el tren en la estación de Lyon a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
+     "text": "En vacances, Sophie va à Marseille. Elle prend le train à Paris, à la gare de Lyon, à huit heures. Le train a vingt minutes de retard, alors elle attend sur le quai avec sa valise. L'arrivée est à midi. Elle reste quatre nuits dans un petit hôtel près de la mer. Le petit-déjeuner est compris. Le séjour est génial, mais elle oublie son parapluie à l'hôtel !",
+     "tr": "Durante las vacaciones, Sophie va a Marsella. Toma el tren en París, en la estación Gare de Lyon, a las ocho. El tren tiene veinte minutos de retraso, así que espera en el andén con su maleta. La llegada es a mediodía. Se queda cuatro noches en un hotel pequeño cerca del mar. El desayuno está incluido. La estadía es genial, ¡pero olvida su paraguas en el hotel!",
      "question": "¿Qué olvida en el hotel?",
      "options": [
       "Su paraguas",
@@ -578,8 +653,8 @@
       ]
      ],
      "minWords": 25,
-     "model": "Je voudrais voyager à Paris. Je vais prendre l'avion, puis le train pour Lyon. Je vais rester cinq nuits dans un hôtel. C'est mon voyage de vacances !",
-     "modelTr": "Quisiera viajar a París. Voy a tomar el avión y luego el tren a Lyon. Me voy a quedar cinco noches en un hotel. ¡Es mi viaje de vacaciones!"
+     "model": "En juillet, je vais voyager en France. Je vais prendre l'avion pour Paris, puis le train pour Lyon. Je vais rester cinq nuits dans un hôtel. C'est mon voyage de vacances !",
+     "modelTr": "En julio voy a viajar a Francia. Voy a tomar el avión a París y luego el tren a Lyon. Me voy a quedar cinco noches en un hotel. ¡Es mi viaje de vacaciones!"
     }
    ]
   },
