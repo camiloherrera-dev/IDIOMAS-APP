@@ -23,7 +23,7 @@ Di la vocal y deja salir el aire por la nariz, como cuando uno dice «mmm» pero
 
 ## Cuando la n sí suena
 
-Si después de la n viene una **vocal** o otra **n**, la vocal deja de ser nasal y la n se dice:
+Si después de la n viene una **vocal** u otra **n**, la vocal deja de ser nasal y la n se dice:
 
 | Nasal | Con n que suena |
 | --- | --- |

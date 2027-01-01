@@ -16,6 +16,8 @@ En francés muchas letras del final se escriben pero no se dicen. *Petit* se dic
 | **-c, -r, -f, -l** | Casi siempre sí | *sac, finir, neuf, sel* |
 | **-er** de los verbos | No: suena «é» | *parler, manger* |
 
+Excepciones que salen pronto: *blanc* y *tabac* (c muda), *gentil* (l muda), *monsieur* (r muda).
+
 Un truco para recordar las que sí suenan: son las letras de la palabra inglesa *careful* (c, r, f, l).
 
 ## La e muda hace sonar la consonante de antes
@@ -31,6 +33,6 @@ La **-e** final no se dice, pero «despierta» la consonante que va antes. Así 
 
 ## Lo que engaña: las terminaciones de los verbos
 
-*Je parle, tu parles, ils parlent*: las tres suenan **igual**. La *-s* y la *-nt* de los verbos no se dicen nunca. Al escuchar, quién habla lo dice el pronombre, no la terminación.
+*Je parle, tu parles, ils parlent*: las tres suenan **igual**. La *-s* y la *-ent* de los verbos no se dicen (*ils parlent* = «il parl»). Al escuchar, quién habla lo dice el pronombre, no la terminación.
 
-**Error típico:** pronunciar la *-nt* de *parlent* como en español. No suena.
+**Error típico:** pronunciar la *-ent* de *parlent* como en español. No suena.

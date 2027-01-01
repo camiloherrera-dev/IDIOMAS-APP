@@ -4,23 +4,30 @@ import { SpeakButton } from '@/components/SpeakButton';
 import { cn } from '@/components/ui/cn';
 import { Segmented } from '@/components/ui/Segmented';
 import type { LanguagePack } from '@/core/types';
+import { useContentStore } from '@/stores/content';
 import {
+  agreement,
   auxiliary,
+  auxiliaryNote,
   COMMON_VERBS,
   conjugateAll,
   FR_PERSONS,
+  isImpersonal,
   isIrregular,
-  isKnownVerb,
+  isReliable,
+  listedVerbs,
   participle,
   presentParticiple,
+  resolveVerb,
   TENSE_GROUPS,
   TENSE_LABELS,
   TENSE_TRIGGERS,
   withSubject,
+  withTrigger,
   type FrTense,
 } from '../utils/conjugate';
 
-const VERB_RE = /^(se |s'|s’)?[a-zà-ÿœ]+(er|ir|re|oir)$/;
+const VERB_RE = /^(se |s'|s’)?[a-zà-ÿœ]+(er|ir|ïr|re|oir)$/;
 
 export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
   const [verb, setVerb] = useState('être');
@@ -33,20 +40,26 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
     setTense(TENSE_GROUPS.find((g) => g.id === id)!.tenses[0]);
   };
 
-  const q = query.trim().toLowerCase();
+  // «etre» o «s'appeler» encuentran el verbo de la lista o del curso, con sus tildes
+  const course = useContentStore((s) => s.byLang[lang.id]);
+  const known = useMemo(() => {
+    const own = course?.status === 'ready' ? course.content.vocab.filter((t) => t.pos === 'verbo').map((t) => t.term) : [];
+    return [...COMMON_VERBS.map((v) => v.verb), ...own.filter((t) => !/^(?!se |s['’])\S+ /.test(t)), ...listedVerbs()];
+  }, [course]);
+  const typed = query.trim().toLowerCase();
+  const q = typed ? resolveVerb(typed, known) : '';
   const suggestions = useMemo(
-    () => (q ? COMMON_VERBS.filter((v) => v.verb.startsWith(q) || v.meaning.includes(q)) : COMMON_VERBS),
-    [q],
+    () =>
+      typed ? COMMON_VERBS.filter((v) => v.verb === q || v.verb.startsWith(typed) || v.meaning.includes(typed)) : COMMON_VERBS,
+    [q, typed],
   );
   const forms = conjugateAll(verb, tense);
   const rows = FR_PERSONS.map((p, i) => ({ p, i, form: forms?.[i] ?? '-' })).filter((r) => r.form && r.form !== '-');
   const shown = (i: number, form: string) => {
     if (tense === 'imperatif') return form;
-    const full = withSubject(i, form, verb);
-    return trigger ? `${trigger.word === 'que' && /^[aeiouyhéèêâîôû]/i.test(full) ? 'qu’' : trigger.word + ' '}${full}` : full;
+    return withTrigger(withSubject(i, form, verb), tense);
   };
   const meaning = COMMON_VERBS.find((v) => v.verb === verb)?.meaning;
-  const known = COMMON_VERBS.some((v) => v.verb === verb);
   const canUseQuery = VERB_RE.test(q) && q !== verb && !COMMON_VERBS.some((v) => v.verb === q);
 
   const choose = (v: string) => {
@@ -107,9 +120,7 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
             {isIrregular(verb) && (
               <span className="rounded-full bg-warn-soft px-2 py-0.5 text-xs font-semibold text-ink">irregular</span>
             )}
-            <span className="rounded-full bg-sunken px-2 py-0.5 text-xs font-semibold text-ink">
-              passé composé con {auxiliary(verb)}
-            </span>
+            <span className="rounded-full bg-sunken px-2 py-0.5 text-xs font-semibold text-ink">{auxiliaryNote(verb)}</span>
           </p>
         </div>
         <SpeakButton text={verb} locale={lang.locale} />
@@ -146,7 +157,7 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
         <ul className="card divide-y divide-line overflow-hidden">
           {rows.map(({ p, i, form }) => (
             <li key={p} className="flex items-center gap-3 px-4 py-2.5">
-              <span className="w-24 shrink-0 text-sm text-ink-3">{p}</span>
+              <span className="w-24 shrink-0 text-sm text-ink-3">{i === 2 && isImpersonal(verb) ? 'il' : p}</span>
               <span lang="fr-FR" className="flex-1 text-lg font-semibold">
                 {shown(i, form)}
               </span>
@@ -168,11 +179,11 @@ export default function ConjugationTool({ lang }: { lang: LanguagePack }) {
           <span lang="fr-FR" className="font-semibold text-ink">
             {participle(verb) ?? '—'}
           </span>
-          {auxiliary(verb) === 'être' && ' (concuerda con el sujeto: allé, allée, allés, allées)'}
+          {auxiliary(verb) === 'être' && ` (concuerda con el sujeto: ${agreement(verb).join(', ')})`}
         </p>
       )}
 
-      {(!known || !isKnownVerb(verb)) && (
+      {!isReliable(verb) && (
         <p className="flex gap-2 rounded-[var(--radius-control)] bg-warn-soft p-3 text-sm text-ink">
           <Warning size={18} className="mt-0.5 shrink-0 text-warn" weight="fill" />
           Conjugación calculada con las reglas generales. Si el verbo es irregular y no está en la lista, alguna forma puede no

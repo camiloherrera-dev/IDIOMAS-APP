@@ -1,7 +1,7 @@
 /**
  * Formas de los verbos del curso para el generador (content-src/fr/build.py): lee en la entrada estándar
- * una lista JSON de infinitivos y escribe un JSON { infinitivo: [formas] }. Así el generador y la app usan
- * el mismo conjugador (src/languages/fr/utils/conjugate.ts).
+ * una lista JSON de infinitivos y escribe un JSON { infinitivo: [formas] }, vacío si el conjugador no se fía
+ * de sus formas (ver `isReliable`): el generador avisa. Así el generador y la app usan el mismo conjugador (src/languages/fr/utils/conjugate.ts).
  *
  * Uso: echo '["parler","avoir"]' | npx tsx content-src/fr/herramientas/formas-verbos.ts
  */

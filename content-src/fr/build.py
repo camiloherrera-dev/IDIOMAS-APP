@@ -142,6 +142,12 @@ for lv in LEVELS:
                     'level': unit['level'], 'extra': extra, '_where': where}
             lesson['terms'].append(term); terms.append(term)
 
+# días, meses y demás sustantivos sin artículo: el género no sale del artículo
+MASCULINE_BARE = set('lundi mardi mercredi jeudi vendredi samedi dimanche janvier février mars avril mai juin juillet août '
+                     'septembre octobre novembre décembre midi minuit Noël dommage'.split())
+for t in terms:
+    if t['pos'] == 'sustantivo' and t['term'] in MASCULINE_BARE: t['extra'].setdefault('gender', 'm')
+
 by_id, by_bare = {}, collections.defaultdict(list)
 for t in terms:
     if not t['pos']: errors.append(f"{t['_where']}: «{t['term']}» necesita pos: (o una marca #v, #adj…)"); t['pos'] = 'expresión'
@@ -193,7 +199,11 @@ try:
 except (subprocess.CalledProcessError, FileNotFoundError) as e:
     print('✗ no se pudieron conjugar los verbos (¿npm install?):', getattr(e, 'stderr', e)); sys.exit(1)
 for v in verbs:
-    if not lx.verb_forms.get(v) or len(lx.verb_forms[v]) < 8: errors.append(f'el conjugador no reconoce el verbo «{v}»')
+    # sin formas: un -ir o -re que no está en IRREGULAR, FAMILIES ni en los regulares comprobados del conjugador
+    if not lx.verb_forms.get(v):
+        warnings.append(f'conjugate.ts: el verbo «{v}» no está en IRREGULAR, FAMILIES ni en los regulares comprobados')
+        lx.verb_forms[v] = [v]
+    elif len(lx.verb_forms[v]) < 8: errors.append(f'el conjugador no reconoce el verbo «{v}»')
 for t in terms: lx.add_term(t, first_lesson[t['id']])
 if os.path.exists(src('base.txt')): lx.load_base(src('base.txt'))
 if os.path.exists(src('cognados.txt')): lx.load_base(src('cognados.txt'), cognate=True)
@@ -426,6 +436,25 @@ def spread(items, n):
     return out
 
 
+def gap_forms(lesson):
+    return [w for sn in lesson_sentences.get(lesson['id'], []) for w in re.findall(r'\[([^\]]+)\]', sn['text'])]
+
+
+MIN_CHOICES = 12
+
+
+def gap_choices(unit, lesson):
+    """opciones para los huecos: formas tal como aparecen en las frases (no los lemas) de las lecciones de la unidad
+       ya vistas, incluida esta; si son pocas, se completan con las de las lecciones anteriores, las más cercanas primero"""
+    end = lesson_order[lesson['id']]
+    own = [w for l2 in unit['lessons'] if lesson_order[l2['id']] <= end for w in gap_forms(l2)]
+    out = list(dict.fromkeys(own))
+    for i in range(lesson_order[unit['lessons'][0]['id']] - 1, -1, -1):
+        if len(out) >= MIN_CHOICES: break
+        out += [w for w in dict.fromkeys(gap_forms(lessons_flat[i][1])) if w not in out]
+    return out
+
+
 if errors:
     for e in errors: print('✗', e)
     sys.exit(1)
@@ -487,9 +516,7 @@ for lv in LEVELS:
                 if len(sents) < 2: warnings.append(f"{l['id']} ({l['title']}): solo {len(sents)} frase(s)")
             if sents:
                 extra['sentences'] = sents
-                # opciones para los huecos: formas tal como aparecen en las frases de la unidad (no los lemas)
-                forms = [w for l2 in u['lessons'] for sn in lesson_sentences.get(l2['id'], []) for w in re.findall(r'\[([^\]]+)\]', sn['text'])]
-                extra['choices'] = list(dict.fromkeys(forms))
+                extra['choices'] = gap_choices(u, l)
             add(l['id'], 'vocab', l['title'], **extra)
             for kind, it in placed.get(l['id'], []): add_extra(kind, it)
         for want in ('grammar', 'listening', 'reading'):

@@ -28,6 +28,6 @@ La h nunca suena en francés. «Muda» o «aspirada» solo dice si deja unir o n
 
 ## La elisión
 
-*le, la, je, ne, que, de* pierden la vocal ante otra vocal o h muda, y se escribe un apóstrofo: *l'hôtel, j'aime, je n'ai pas, qu'il*.
+*le, la, je, me, te, se, ne, que, de, ce* pierden la vocal ante otra vocal o h muda (y *si* solo ante *il*: *s'il*), y se escribe un apóstrofo: *l'hôtel, j'aime, je n'ai pas, qu'il*.
 
 **Error típico:** hacer pausa entre *les* y *amis*. Se dicen como una sola palabra.

@@ -1,5 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { allForms, auxiliary, conjugateAll, withSubject } from './conjugate';
+import {
+  agreement,
+  allForms,
+  auxiliary,
+  auxiliaryNote,
+  conjugateAll,
+  isReliable,
+  resolveVerb,
+  withSubject,
+  withTrigger,
+} from './conjugate';
 
 const row = (v: string, t: Parameters<typeof conjugateAll>[1]) => conjugateAll(v, t)?.join(' ');
 
@@ -50,5 +60,96 @@ describe('conjugador del francés', () => {
     for (const w of ['allée', 'allés', 'aille', 'irions', 'allant', 'va']) expect(f).toContain(w);
     expect(allForms('devoir')).toContain('due');
     expect(allForms('payer')).toEqual(expect.arrayContaining(['paie', 'paye', 'paierai', 'payerai']));
+  });
+});
+
+describe('verbos que salían mal', () => {
+  it.each([
+    ['bouillir', 'bous bous bout bouillons bouillez bouillent', 'ai bouilli'],
+    ['répartir', 'répartis répartis répartit répartissons répartissez répartissent', 'ai réparti'],
+    ['assortir', 'assortis assortis assortit assortissons assortissez assortissent', 'ai assorti'],
+    ['asservir', 'asservis asservis asservit asservissons asservissez asservissent', 'ai asservi'],
+    ['nuire', 'nuis nuis nuit nuisons nuisez nuisent', 'ai nui'],
+    ['luire', 'luis luis luit luisons luisez luisent', 'ai lui'],
+    ['conduire', 'conduis conduis conduit conduisons conduisez conduisent', 'ai conduit'],
+    ['fuir', 'fuis fuis fuit fuyons fuyez fuient', 'ai fui'],
+    ['exclure', 'exclus exclus exclut excluons excluez excluent', 'ai exclu'],
+    ['distraire', 'distrais distrais distrait distrayons distrayez distraient', 'ai distrait'],
+    ['coudre', 'couds couds coud cousons cousez cousent', 'ai cousu'],
+    ['croître', 'croîs croîs croît croissons croissez croissent', 'ai crû'],
+    ['dissoudre', 'dissous dissous dissout dissolvons dissolvez dissolvent', 'ai dissous'],
+    ['conquérir', 'conquiers conquiers conquiert conquérons conquérez conquièrent', 'ai conquis'],
+    ['maudire', 'maudis maudis maudit maudissons maudissez maudissent', 'ai maudit'],
+    ['revêtir', 'revêts revêts revêt revêtons revêtez revêtent', 'ai revêtu'],
+    ['haïr', 'hais hais hait haïssons haïssez haïssent', 'ai haï'],
+  ])('%s', (verb, present, pc) => {
+    expect(row(verb, 'present')).toBe(present);
+    expect(conjugateAll(verb, 'passe-compose')?.[0]).toBe(pc);
+  });
+
+  it('s’enfuir y renaître', () => {
+    expect(row("s'enfuir", 'present')).toBe('m’enfuis t’enfuis s’enfuit nous enfuyons vous enfuyez s’enfuient');
+    expect(conjugateAll('renaître', 'passe-compose')?.[0]).toBe('suis rené');
+  });
+
+  it('passé simple de haïr, traire y participio de dissoudre', () => {
+    expect(row('haïr', 'passe-simple')).toBe('haïs haïs haït haïmes haïtes haïrent');
+    expect(conjugateAll('distraire', 'passe-simple')).toBeNull();
+    expect(allForms('dissoudre')).toContain('dissoute');
+  });
+
+  it('con h aspirada hay elisión ante el auxiliar, no ante el verbo', () => {
+    expect(withSubject(0, 'ai haï', 'haïr')).toBe('j’ai haï');
+    expect(row('se hâter', 'present')?.startsWith('me hâte te hâtes se hâte')).toBe(true);
+    expect(row('se hâter', 'passe-compose')?.startsWith('me suis hâté t’es hâté s’est hâté')).toBe(true);
+  });
+
+  it('falloir y pleuvoir solo con «il»', () => {
+    expect(row('pleuvoir', 'present')).toBe('- - pleut - - -');
+    expect(withSubject(2, 'faut', 'falloir')).toBe('il faut');
+    expect(withSubject(2, 'a plu', 'pleuvoir')).toBe('il a plu');
+    expect(withSubject(2, 'parle', 'parler')).toBe('il/elle/on parle');
+  });
+
+  it('passer, repasser y ressortir', () => {
+    expect(auxiliary('passer')).toBe('être');
+    expect(auxiliary('repasser')).toBe('avoir');
+    expect(auxiliary('ressortir')).toBe('être');
+    expect(auxiliary('revenir')).toBe('être');
+    expect(row('ressortir', 'present')).toBe('ressors ressors ressort ressortons ressortez ressortent');
+    expect(auxiliaryNote('passer')).toContain('con avoir si lleva complemento directo (j’ai passé un examen)');
+    expect(auxiliaryNote('manger')).toBe('passé composé con avoir');
+  });
+
+  it('plural de dû y concordancia del participio', () => {
+    expect(allForms('devoir')).toEqual(expect.arrayContaining(['dû', 'due', 'dus', 'dues']));
+    expect(allForms('devoir')).not.toContain('dûs');
+    expect(agreement('venir')).toEqual(['venu', 'venue', 'venus', 'venues']);
+  });
+
+  it('asseoir admite sus dos conjugaciones', () => {
+    expect(allForms('s’asseoir')).toEqual(expect.arrayContaining(['assieds', 'assois', 'assoyons', 'assoient', 'assoirai']));
+  });
+
+  it('el condicional va sin «si»', () => {
+    expect(withTrigger('je serais', 'conditionnel')).toBe('je serais');
+    expect(withTrigger('il/elle/on serait venu', 'conditionnel-passe')).toBe('il/elle/on serait venu');
+    expect(withTrigger('il/elle/on vienne', 'subjonctif')).toBe('qu’il/elle/on vienne');
+    expect(withTrigger('je parte', 'subjonctif')).toBe('que je parte');
+  });
+
+  it('un -ir o -re sin comprobar no se da por bueno', () => {
+    expect(isReliable('finir')).toBe(true);
+    expect(isReliable('mourir')).toBe(true);
+    expect(isReliable('moudre')).toBe(false);
+    expect(allForms('moudre')).toEqual([]);
+  });
+
+  it('encuentra el verbo escrito sin tildes o con otro apóstrofo', () => {
+    const known = ['être', 'préférer', 's’appeler'];
+    expect(resolveVerb('etre', known)).toBe('être');
+    expect(resolveVerb('preferer', known)).toBe('préférer');
+    expect(resolveVerb("s'appeler", known)).toBe('s’appeler');
+    expect(resolveVerb('voyager', known)).toBe('voyager');
   });
 });

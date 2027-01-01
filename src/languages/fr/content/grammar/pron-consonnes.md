@@ -9,9 +9,11 @@ order: 0.5
 
 | Se escribe | Suena | Ejemplos |
 | --- | --- | --- |
-| **s** entre vocales | **z**: zumba | *maison, poison, désert, cousin* |
+| **s** entre vocales | **s con zumbido** («zzz» de abeja; como la s de «mismo») | *maison, poison, désert, cousin* |
 | **ss** | **s** | *poisson, dessert, coussin* |
-| **z** | **z** | *zéro* |
+| **z** | **s con zumbido** | *zéro* |
+
+En Colombia la z suena como s; la z francesa siempre zumba.
 
 *Poisson* es «pescado» y *poison* es «veneno». La única diferencia es si la s zumba.
 

@@ -18,6 +18,10 @@ order: 0.7
 | **qu** | «k» | *qui, quatre* |
 | **ç** | «s» | *garçon, ça* |
 | **ph** | «f» | *photo* |
+| **ui** | la *u* francesa y una «i», en un golpe | *huit, nuit, je suis* |
+| **-tion** | «sion» (tras *s*, como en *question*, suena «tion») | *station, nation* |
+| **th** | «t» | *thé, théâtre* |
+| **h** | no suena | *hôtel, heure* |
 
 ## La excepción de ill
 
@@ -29,4 +33,4 @@ Casi siempre *ill* suena «y»: *fille* se dice «fiy». Pero en *ville, mille* 
 - Antes de *e, i*: c = «s» y g = «sh» con voz (*cent, page*).
 - La **ç** sirve para tener «s» antes de *a, o, u*: *garçon*.
 
-**Error típico:** leer *oi* como en «oigo». En francés siempre es «ua».
+**Error típico:** leer *oi* como en «oigo». En francés es «ua»; con n (*oin*: *loin, moins, point*) es «u» seguida de la e nasal de *vin*, por la nariz.

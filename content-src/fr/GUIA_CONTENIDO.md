@@ -48,8 +48,9 @@ La tanda está terminada cuando esa orden no imprime ninguna línea que empiece 
   `les gens (m)`. Plural irregular tras una coma (`le travail, travaux`). Los plurales regulares (`-s`; `-eau
   → -eaux`; `-al → -aux`) los deduce el generador.
 - **Verbos en infinitivo con `#v`**. El conjugador de la app saca todas sus formas, irregulares incluidos.
-  Pronominales con `se` o `s'`: `se lever = levantarse #v`. Si el conjugador no conoce un irregular, el
-  generador lo dice: avisa en el informe, no lo inventes.
+  Pronominales con `se` o `s'`: `se lever = levantarse #v`. Un verbo en -ir o -re que no esté en `IRREGULAR`,
+  `FAMILIES` ni en los regulares comprobados de `conjugate.ts` sale como aviso en el informe: añádelo allí
+  después de comprobar su conjugación.
 - Lo demás lleva la clase al final: `#adj`, `#adv`, `#prep`, `#conj`, `#expr`, `#pron`, `#num`, `#interj`.
   Los adjetivos van en masculino singular; si el femenino es irregular, `formas:` (`beau` → `formas: bel
   belle beaux belles`). Nombres de persona con femenino: `fem: actrice`.

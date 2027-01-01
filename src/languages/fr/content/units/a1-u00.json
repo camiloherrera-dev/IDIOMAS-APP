@@ -299,7 +299,7 @@
     },
     {
      "type": "translate-write",
-     "prompt": "grande (f.)",
+     "prompt": "grande (una sola, femenino)",
      "audioText": "grande",
      "answers": [
       "grande"
@@ -309,7 +309,7 @@
     },
     {
      "type": "translate-write",
-     "prompt": "verde (f.)",
+     "prompt": "verde (una sola, femenino)",
      "audioText": "verte",
      "answers": [
       "verte"
@@ -569,6 +569,17 @@
       "rue",
       "roue",
       "route"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena «ui»?",
+     "prompt": "huit · nuit",
+     "options": [
+      "La u francesa y una i, en un solo golpe",
+      "Como «ui» en «muy»",
+      "Como una «u» sola"
      ],
      "answer": 0
     },
@@ -984,7 +995,7 @@
       },
       {
        "text": "don",
-       "tr": "regalo"
+       "tr": "donación"
       }
      ]
     },
@@ -1137,12 +1148,12 @@
     },
     {
      "type": "multiple-choice",
-     "question": "¿Se dice la n de «bon»?",
+     "question": "¿Se dice la n de «bon» (la palabra sola)?",
      "prompt": "bon",
      "options": [
       "No: la o suena por la nariz y la n no se dice",
       "Sí, como en español",
-      "Solo si sigue una vocal"
+      "Sí, pero muy suave"
      ],
      "answer": 0
     },
@@ -1176,6 +1187,17 @@
       "bonne",
       "bon",
       "banc"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena «un»?",
+     "prompt": "un · lundi",
+     "options": [
+      "Una vocal por la nariz, sin n",
+      "Como «un» en español",
+      "Como «u» y luego n"
      ],
      "answer": 0
     },
@@ -1436,8 +1458,8 @@
      "question": "¿Cómo suena la s de «maison»?",
      "prompt": "maison",
      "options": [
-      "Como z: zumba",
-      "Como la s del español",
+      "Con zumbido, como una abeja: «zzz»",
+      "Como la s de «casa»",
       "No suena"
      ],
      "answer": 0
@@ -1450,6 +1472,17 @@
       "Como «sh»",
       "Como la ch del español",
       "Como k"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena la g de «cage» (ante e o i)?",
+     "prompt": "cage · page",
+     "options": [
+      "Como la j de «joue»: «sh» con voz",
+      "Como la g de «gato»",
+      "Como la j del español"
      ],
      "answer": 0
     },
@@ -1935,7 +1968,7 @@
      "options": [
       "Como s",
       "Como k",
-      "Como z"
+      "Como «sh»"
      ],
      "answer": 0
     },
@@ -1947,6 +1980,17 @@
       "Como f",
       "Como p",
       "Como p y luego h"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "multiple-choice",
+     "question": "¿Cómo suena «-tion»?",
+     "prompt": "station · nation",
+     "options": [
+      "Como «sion»",
+      "Como «tion»",
+      "Como «shon»"
      ],
      "answer": 0
     },

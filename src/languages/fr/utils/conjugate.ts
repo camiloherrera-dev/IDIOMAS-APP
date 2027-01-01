@@ -115,6 +115,9 @@ export const ETRE_VERBS = new Set([
   'décéder',
   'apparaître',
   'passer',
+  'redevenir',
+  'ressortir',
+  'renaître',
 ]);
 /** verbos que también se usan con avoir (con complemento directo): j’ai sorti la poubelle, j’ai passé un examen */
 export const BOTH_AUX = new Set([
@@ -127,7 +130,20 @@ export const BOTH_AUX = new Set([
   'apparaître',
   'remonter',
   'redescendre',
+  'ressortir',
 ]);
+/** ejemplo con complemento directo (y por tanto con avoir) de cada verbo de BOTH_AUX */
+const WITH_OBJECT: Record<string, string> = {
+  passer: 'j’ai passé un examen',
+  sortir: 'j’ai sorti la poubelle',
+  monter: 'j’ai monté les valises',
+  descendre: 'j’ai descendu la poubelle',
+  rentrer: 'j’ai rentré la voiture',
+  retourner: 'j’ai retourné la crêpe',
+  remonter: 'j’ai remonté les valises',
+  redescendre: 'j’ai redescendu les cartons',
+  ressortir: 'j’ai ressorti mes vieux cours',
+};
 
 /** «se lever» → { verb: 'lever', pronominal: true } */
 export function splitPronominal(input: string): { verb: string; pronominal: boolean } {
@@ -154,6 +170,10 @@ interface Irregular {
   imparfait?: string;
   /** passé simple: raíz y tipo de terminación */
   ps: [string, 'a' | 'i' | 'u' | 'in'];
+  /** passé simple escrito entero, cuando las terminaciones no son las del tipo; null si el verbo no lo tiene */
+  psForms?: Forms | null;
+  /** femenino del participio, si no es pp + e (dissous → dissoute) */
+  ppFem?: string;
   /** participio presente, si no sale de «nous» */
   ppres?: string;
   /** verbo impersonal (solo il) */
@@ -352,7 +372,66 @@ const IRREGULAR: Record<string, Irregular> = {
     subj: F('promeuve promeuves promeuve promouvions promouviez promeuvent'),
     ps: ['prom', 'u'],
   },
-  haïr: { present: F('hais hais hait haïssons haïssez haïssent'), pp: 'haï', ps: ['ha', 'i'] },
+  haïr: {
+    present: F('hais hais hait haïssons haïssez haïssent'),
+    pp: 'haï',
+    ps: ['ha', 'i'],
+    // con diéresis no lleva circunflejo
+    psForms: F('haïs haïs haït haïmes haïtes haïrent'),
+  },
+  bouillir: { present: F('bous bous bout bouillons bouillez bouillent'), pp: 'bouilli', ps: ['bouill', 'i'] },
+  exclure: { present: F('exclus exclus exclut excluons excluez excluent'), pp: 'exclu', ps: ['excl', 'u'] },
+  traire: {
+    present: F('trais trais trait trayons trayez traient'),
+    pp: 'trait',
+    subj: F('traie traies traie trayions trayiez traient'),
+    ps: ['', 'i'],
+    psForms: null,
+  },
+  coudre: { present: F('couds couds coud cousons cousez cousent'), pp: 'cousu', ps: ['cous', 'i'] },
+  croître: {
+    present: F('croîs croîs croît croissons croissez croissent'),
+    futur: 'croîtr',
+    pp: 'crû',
+    ps: ['cr', 'u'],
+    psForms: F('crûs crûs crût crûmes crûtes crûrent'),
+  },
+  accroître: {
+    present: F('accrois accrois accroît accroissons accroissez accroissent'),
+    futur: 'accroîtr',
+    pp: 'accru',
+    ps: ['accr', 'u'],
+  },
+  décroître: {
+    present: F('décrois décrois décroît décroissons décroissez décroissent'),
+    futur: 'décroîtr',
+    pp: 'décru',
+    ps: ['décr', 'u'],
+  },
+  dissoudre: {
+    present: F('dissous dissous dissout dissolvons dissolvez dissolvent'),
+    pp: 'dissous',
+    ppFem: 'dissoute',
+    ps: ['dissol', 'u'],
+    psForms: null,
+  },
+  absoudre: {
+    present: F('absous absous absout absolvons absolvez absolvent'),
+    pp: 'absous',
+    ppFem: 'absoute',
+    ps: ['absol', 'u'],
+    psForms: null,
+  },
+  maudire: { present: F('maudis maudis maudit maudissons maudissez maudissent'), pp: 'maudit', ps: ['maud', 'i'] },
+  vêtir: { present: F('vêts vêts vêt vêtons vêtez vêtent'), pp: 'vêtu', ps: ['vêt', 'i'] },
+  pourvoir: { present: F('pourvois pourvois pourvoit pourvoyons pourvoyez pourvoient'), pp: 'pourvu', ps: ['pourv', 'u'] },
+  mouvoir: {
+    present: F('meus meus meut mouvons mouvez meuvent'),
+    futur: 'mouvr',
+    pp: 'mû',
+    subj: F('meuve meuves meuve mouvions mouviez meuvent'),
+    ps: ['m', 'u'],
+  },
   acquérir: {
     present: F('acquiers acquiers acquiert acquérons acquérez acquièrent'),
     futur: 'acquerr',
@@ -363,6 +442,9 @@ const IRREGULAR: Record<string, Irregular> = {
 };
 
 /** familias que se conjugan como un modelo: «apprendre» como «prendre» */
+/** terminan como «partir» o «sortir» pero son regulares en -ir: je répartis, nous répartissons */
+const NOT_LIKE_PARTIR = new Set(['répartir', 'assortir', 'désassortir', 'réassortir', 'asservir', 'impartir']);
+
 const FAMILIES: [RegExp, string][] = [
   [/^(.*)prendre$/, 'prendre'],
   [/^(.*)mettre$/, 'mettre'],
@@ -385,12 +467,19 @@ const FAMILIES: [RegExp, string][] = [
   [/^(.*)(courir)$/, 'courir'],
   [/^(.*)(plaire)$/, 'plaire'],
   [/^(.*)(envoyer)$/, 'envoyer'],
+  [/^(.*)(fuir)$/, 'fuir'],
+  [/^(.*)(bouillir)$/, 'bouillir'],
+  [/^(.*)(traire)$/, 'traire'],
+  [/^(.*)(coudre)$/, 'coudre'],
+  [/^(.*)(vêtir)$/, 'vêtir'],
+  [/^(.*)(naître)$/, 'naître'],
+  [/^(.*)(quérir)$/, 'quérir'],
 ];
 
 function family(verb: string): { model: string; prefix: string; root?: string } | null {
   for (const [re, model] of FAMILIES) {
     const m = re.exec(verb);
-    if (m) return { model, prefix: m[1], root: m[2] };
+    if (m && !(model === 'partir' && NOT_LIKE_PARTIR.has(verb))) return { model, prefix: m[1], root: m[2] };
   }
   return null;
 }
@@ -451,7 +540,9 @@ function familyIrregular(verb: string): Irregular | null {
     }
     case 'conduire': {
       const r = p + f.root!.slice(0, -3); // condu
-      return { present: F(`${r}is ${r}is ${r}it ${r}isons ${r}isez ${r}isent`), pp: r + 'it', ps: [r + 'is', 'i'] };
+      // nuire y luire: participio sin t (j’ai nui, il a lui)
+      const pp = /(nuire|luire)$/.test(verb) ? r + 'i' : r + 'it';
+      return { present: F(`${r}is ${r}is ${r}it ${r}isons ${r}isez ${r}isent`), pp, ps: [r + 'is', 'i'] };
     }
     case 'peindre': {
       const r = p + f.root!.slice(0, -4); // pei / crai / rejoi
@@ -492,6 +583,14 @@ function familyIrregular(verb: string): Irregular | null {
       const vous = p === 're' ? 'dites' : 'disez';
       return { present: F(`${p}dis ${p}dis ${p}dit ${p}disons ${p}${vous} ${p}disent`), pp: p + 'dit', ps: [p + 'd', 'i'] };
     }
+    case 'quérir':
+      return {
+        present: P('quiers quiers quiert quérons quérez quièrent'),
+        futur: p + 'querr',
+        pp: p + 'quis',
+        subj: P('quière quières quière quérions quériez quièrent'),
+        ps: [p + 'qu', 'i'],
+      };
     default: {
       const base = IRREGULAR[f.model];
       if (!base || !p) return base ?? null;
@@ -505,6 +604,7 @@ function familyIrregular(verb: string): Irregular | null {
         imparfait: base.imparfait ? p + base.imparfait : undefined,
         pp: p + base.pp,
         ps: [p + base.ps[0], base.ps[1]],
+        psForms: base.psForms ? (base.psForms.map(add) as Forms) : base.psForms,
         ppres: base.ppres ? p + base.ppres : undefined,
       };
     }
@@ -516,6 +616,33 @@ function irregular(verb: string): Irregular | null {
 }
 
 // ---------------------------------------------------------------------------------------------------- regulares
+
+/**
+ * Verbos en -ir y -re comprobados como regulares. Un -ir o -re que no esté aquí ni en IRREGULAR o FAMILIES no se da
+ * por bueno: `allForms` no devuelve nada, el generador avisa y la herramienta lo advierte. Los -er son regulares.
+ */
+const REGULAR_IR = new Set(
+  (
+    'abolir aboutir accomplir accroupir adoucir affaiblir affranchir agir agrandir alourdir alunir amaigrir amerrir amincir ' +
+    'amortir anéantir aplatir appauvrir applaudir approfondir arrondir assainir asservir assombrir assortir assoupir ' +
+    'assouplir assourdir attendrir atterrir avertir bâtir bénir blanchir blêmir blottir bondir brandir brunir chérir ' +
+    'choisir compatir convertir définir démolir désassortir désobéir désunir divertir durcir éblouir éclaircir élargir ' +
+    'embellir endurcir enfouir engloutir enhardir enlaidir enrichir ensevelir envahir épaissir épanouir établir évanouir ' +
+    'faiblir farcir finir fleurir flétrir fournir fraîchir franchir frémir garantir garnir gémir grandir gravir grossir ' +
+    'guérir impartir intervertir invertir investir jaillir jaunir jouir maigrir meurtrir mincir moisir mugir munir mûrir ' +
+    'noircir nourrir obéir obscurcir pâlir périr pervertir pétrir polir pourrir punir raccourcir raffermir rafraîchir ' +
+    'raidir rajeunir ralentir ravir réagir réassortir rebondir reconvertir refroidir réfléchir réjouir rejaillir remplir répartir ' +
+    'resplendir rétablir retentir rétrécir réunir réussir rôtir rougir rugir saisir salir sévir subir subvertir surgir ' +
+    'tapir tarir ternir trahir unir verdir vernir vieillir vomir'
+  ).split(' '),
+);
+const REGULAR_RE = new Set(
+  (
+    'attendre condescendre confondre correspondre défendre démordre dépendre descendre détendre distendre entendre étendre ' +
+    'fendre fondre mordre morfondre pendre perdre pondre pourfendre prétendre redescendre refondre rendre répandre ' +
+    'répondre revendre sous-entendre suspendre tendre tondre tordre vendre'
+  ).split(' '),
+);
 
 /** verbos en -eler y -eter que cambian la e por è (los demás doblan la consonante: appelle, jette) */
 const E_GRAVE = new Set([
@@ -611,6 +738,19 @@ function present(verb: string): Forms | null {
   return irregular(verb)?.present ?? regularPresent(verb);
 }
 
+function feminineParticiple(verb: string, pp: string): string {
+  const own = irregular(verb)?.ppFem;
+  if (own) return own;
+  return (pp.endsWith('û') ? pp.slice(0, -1) + 'u' : pp) + 'e'; // dû → due, crû → crue
+}
+
+function pluralParticiple(pp: string): string {
+  if (pp.endsWith('s')) return pp;
+  // dû → dus, mû → mus: el circunflejo solo va en el masculino singular (crû conserva «crûs»)
+  if (/(^|re)(dû|mû)$/.test(pp)) return pp.slice(0, -1) + 'us';
+  return pp + 's';
+}
+
 function pastParticiple(verb: string): string | null {
   const ir = irregular(verb);
   if (ir) return ir.pp;
@@ -683,6 +823,7 @@ function imperatif(verb: string): [string, string, string] | null {
 function passeSimple(verb: string): Forms | null {
   const ir = irregular(verb);
   if (ir) {
+    if (ir.psForms !== undefined) return ir.psForms;
     const [stem, kind] = ir.ps;
     return PS_END[kind].map((e) => stem + e) as Forms;
   }
@@ -706,16 +847,35 @@ export function presentParticiple(verb: string): string | null {
   return softStem(s, 'ant') + 'ant';
 }
 
+/** [masculino, femenino, masculino plural, femenino plural] del participio */
+export function agreement(input: string): string[] {
+  const { verb } = splitPronominal(input);
+  const pp = pastParticiple(verb);
+  if (!pp) return [];
+  const fem = feminineParticiple(verb, pp);
+  return [pp, fem, pluralParticiple(pp), fem + 's'];
+}
+
 /** auxiliar de los tiempos compuestos */
 export function auxiliary(verb: string): 'être' | 'avoir' {
   const { verb: v, pronominal } = splitPronominal(verb);
-  return pronominal || ETRE_VERBS.has(v) || ETRE_VERBS.has(v.replace(/^re/, '')) ? 'être' : 'avoir';
+  return pronominal || ETRE_VERBS.has(v) ? 'être' : 'avoir';
+}
+
+/** lo que la herramienta dice del passé composé del verbo */
+export function auxiliaryNote(input: string): string {
+  const { verb, pronominal } = splitPronominal(input);
+  const base = `passé composé con ${auxiliary(input)}`;
+  if (pronominal || !BOTH_AUX.has(verb)) return base;
+  const example = WITH_OBJECT[verb];
+  return example ? `${base}; con avoir si lleva complemento directo (${example})` : `${base}; a veces también con avoir`;
 }
 
 const REFLEXIVE = ['me', 'te', 'se', 'nous', 'vous', 'se'];
 
 function elide(word: string, next: string, verb?: string): string {
-  const blocked = verb && H_ASPIREE.has(verb);
+  // la h aspirada es la del propio verbo: ante el auxiliar sí hay elisión (j’ai haï, il s’est hâté)
+  const blocked = verb && H_ASPIREE.has(verb) && /^h/i.test(next);
   if (!blocked && VOWEL.test(next) && /^(je|me|te|se)$/.test(word)) return word.slice(0, -1) + '’';
   return word + ' ';
 }
@@ -730,7 +890,7 @@ function compound(verb: string, auxTense: 'present' | 'imparfait' | 'futur' | 'c
   return a.map((x, i) => {
     if (x === '-') return '-';
     // con être el participio concuerda: se muestra la forma masculina con la marca del plural
-    const part = aux === 'être' ? (i >= 3 ? pp + (pp.endsWith('s') ? '' : 's') : pp) : pp;
+    const part = aux === 'être' && i >= 3 ? pluralParticiple(pp) : pp;
     return `${x} ${part}`;
   }) as Forms;
 }
@@ -799,9 +959,20 @@ function tenseAux(t: FrTense): 'present' | 'imparfait' | 'futur' | 'conditionnel
 /** pronombre sujeto con elisión: «j’aime», «je parle», «il/elle/on parle» */
 export function withSubject(person: number, form: string, verb: string): string {
   if (!form || form === '-') return '';
-  const subj = FR_PERSONS[person];
+  const subj = person === 2 && isImpersonal(verb) ? 'il' : FR_PERSONS[person];
   if (subj === 'je') return elide('je', form, splitPronominal(verb).verb).endsWith('’') ? `j’${form}` : `je ${form}`;
   return `${subj} ${form}`;
+}
+
+/** falloir, pleuvoir: solo se conjugan con «il» */
+export function isImpersonal(input: string): boolean {
+  return Boolean(irregular(splitPronominal(input).verb)?.impersonal);
+}
+
+/** «que je parle», «qu’il vienne». El condicional va sin «si»: nunca se dice «si je serais» */
+export function withTrigger(full: string, tense: FrTense): string {
+  if (!full || !tense.startsWith('subjonctif')) return full;
+  return (VOWEL.test(full) ? 'qu’' : 'que ') + full;
 }
 
 export function conjugate(verb: string, person: FrPerson, tense: FrTense): string | null {
@@ -821,11 +992,36 @@ export function isKnownVerb(verb: string): boolean {
   return Boolean(irregular(v)) || /(er|ir|re)$/.test(v);
 }
 
+/** las formas del conjugador son de fiar: irregular conocido, -er o regular comprobado */
+export function isReliable(input: string): boolean {
+  const v = splitPronominal(input).verb;
+  return Boolean(irregular(v)) || v.endsWith('er') || REGULAR_IR.has(v) || REGULAR_RE.has(v);
+}
+
+const plain = (s: string) => s.trim().toLowerCase().replace(/’/g, "'").normalize('NFD').replace(/\p{M}/gu, '');
+
+/** el verbo de `known` que alguien quiso escribir sin tildes o con otro apóstrofo («etre», «s'appeler») */
+export function resolveVerb(input: string, known: Iterable<string>): string {
+  const typed = input.trim().toLowerCase().replace(/’/g, "'");
+  const list = [...known];
+  const match = list.find((v) => v.replace(/’/g, "'") === typed) ?? list.find((v) => plain(v) === plain(typed));
+  if (match) return match;
+  const { verb, pronominal } = splitPronominal(typed);
+  if (!pronominal) return typed;
+  const base = list.find((v) => plain(v) === plain(verb));
+  return base ? typed.slice(0, -verb.length) + base : typed;
+}
+
+/** infinitivos que el conjugador conoce por su nombre, para buscarlos sin tildes */
+export function listedVerbs(): string[] {
+  return [...new Set([...Object.keys(IRREGULAR), ...REGULAR_IR, ...REGULAR_RE, ...E_GRAVE, ...H_ASPIREE, ...ETRE_VERBS])];
+}
+
 /** todas las formas simples del verbo, más el participio con su concordancia y el participio presente.
  *  Sirve para reconocerlo en un texto: «allées» es aller, «fassiez» es faire. */
 export function allForms(input: string): string[] {
   const { verb } = splitPronominal(input);
-  if (!isKnownVerb(verb)) return [];
+  if (!isKnownVerb(verb) || !isReliable(verb)) return [];
   const out = new Set<string>([verb]);
   const add = (f: Forms | null) => f?.forEach((x) => x && x !== '-' && out.add(x));
   for (const p of presentVariants(verb)) add(p);
@@ -847,14 +1043,14 @@ export function allForms(input: string): string[] {
   const imp = imperatif(verb);
   imp?.forEach((x) => x && out.add(x));
   add(passeSimple(verb));
-  const pp = pastParticiple(verb);
-  if (pp) {
-    out.add(pp);
-    const fem = pp.endsWith('û') ? pp.slice(0, -1) + 'u' : pp; // dû → due
-    out.add(fem + 'e');
-    out.add(fem + 'es');
-    if (!pp.endsWith('s')) out.add(pp + 's');
+  // asseoir tiene una segunda conjugación igual de corriente: j’assois, nous assoyons, j’assoirai
+  if (verb.endsWith('asseoir')) {
+    const head = verb.slice(0, -'eoir'.length);
+    for (const end of ['ois', 'oit', 'oyons', 'oyez', 'oient', 'oie', 'oies', 'oyions', 'oyiez']) out.add(head + end);
+    for (const e of IMP_END) out.add(head + 'oy' + e);
+    for (const e of [...FUT_END, ...IMP_END]) out.add(head + 'oir' + e);
   }
+  agreement(verb).forEach((x) => out.add(x));
   const ppres = presentParticiple(verb);
   if (ppres) out.add(ppres);
   out.delete('-');

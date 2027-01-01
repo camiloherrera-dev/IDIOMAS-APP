@@ -29,8 +29,8 @@ mc: ¿Suena la letra final? | neuf | Sí: la f final suena | No: es muda | Suena
 mc: ¿Suena la letra final? | trop | No: la p final es muda | Sí: se dice la p | Suena como b
 mc: ¿Por qué en «petite» sí se oye la t? | petite | Porque la e final, aunque no suena, hace sonar la consonante de antes | Porque la t final siempre suena | Porque se dice la e final
 dic: sac | bolso
-dic: grande | grande (f.)
-dic: verte | verde (f.)
+dic: grande | grande (una sola, femenino)
+dic: verte | verde (una sola, femenino)
 
 == p2 | u y ou | pron-u-ou
 par: rue / roue | calle / rueda
@@ -46,6 +46,7 @@ par: si / su | si / sabido
 mc: ¿Cómo se escribe la «u» del español? | la u de «luna» | ou | u | eu
 mc: ¿Cómo se pone la boca para la u francesa? | rue · tu · vu | Lengua como para decir «i» y labios redondos como para «u» | Igual que la u del español | Lengua como para «a» y boca abierta
 mc: ¿Cuál tiene la u francesa? | rue · roue · route | rue | roue | route
+mc: ¿Cómo suena «ui»? | huit · nuit | La u francesa y una i, en un solo golpe | Como «ui» en «muy» | Como una «u» sola
 dic: roue | rueda
 dic: dessous | debajo
 dic: loup | lobo
@@ -73,7 +74,7 @@ dic: café | café
 == p4 | Las nasales | pron-nasales
 par: vin / vent / vont | vino / viento / van
 par: sans / son | sin / sonido
-par: dent / don | diente / regalo
+par: dent / don | diente / donación
 par: lent / long | lento / largo
 par: blanc / blond | blanco / rubio
 par: cent / sont | cien / son
@@ -81,10 +82,11 @@ par: pain / pont | pan / puente
 par: beau / bon | bonito / bueno
 par: bon / bonne | bueno / buena
 par: plein / pleine | lleno / llena
-mc: ¿Se dice la n de «bon»? | bon | No: la o suena por la nariz y la n no se dice | Sí, como en español | Solo si sigue una vocal
+mc: ¿Se dice la n de «bon» (la palabra sola)? | bon | No: la o suena por la nariz y la n no se dice | Sí, como en español | Sí, pero muy suave
 mc: ¿Y la de «bonne»? | bonne | Sí: con nn y e la n suena y la o deja de ser nasal | No: es igual que bon | No: la e la vuelve muda
 mc: ¿Cómo suenan «an» y «en»? | blanc · vent | Igual | Distinto: en suena como «in» | Las dos con la n del español
 mc: ¿Cuál no tiene vocal nasal? | bonne · bon · banc | bonne | bon | banc
+mc: ¿Cómo suena «un»? | un · lundi | Una vocal por la nariz, sin n | Como «un» en español | Como «u» y luego n
 dic: pont | puente
 dic: blond | rubio
 dic: plein | lleno
@@ -100,8 +102,9 @@ par: vous / bout | ustedes / punta
 par: vol / bol | vuelo / tazón
 par: rue / lue | calle / leída
 par: riz / lit | arroz / cama
-mc: ¿Cómo suena la s de «maison»? | maison | Como z: zumba | Como la s del español | No suena
+mc: ¿Cómo suena la s de «maison»? | maison | Con zumbido, como una abeja: «zzz» | Como la s de «casa» | No suena
 mc: ¿Cómo suena la ch de «chat»? | chat | Como «sh» | Como la ch del español | Como k
+mc: ¿Cómo suena la g de «cage» (ante e o i)? | cage · page | Como la j de «joue»: «sh» con voz | Como la g de «gato» | Como la j del español
 mc: ¿Cómo se dice la v francesa? | vin · vol | Con los dientes de arriba sobre el labio de abajo | Igual que la b | Con los dos labios juntos
 mc: ¿Dónde se hace la r francesa? | rue · riz | Atrás, en la garganta | Con la punta de la lengua, como la rr | No se pronuncia
 dic: poison | veneno
@@ -138,8 +141,9 @@ mc: ¿Cómo suena «ai»? | lait · mai | Como «e» abierta | Como el «ai» de
 mc: ¿Cómo suena «gn»? | montagne | Como ñ | Como g y n por separado | Como n
 mc: ¿Cómo suena «ill» en «famille»? | famille · fille | Como «y» | Como «l» | Como «il»
 mc: ¿Cuál tiene «ill» con sonido de l? | ville · fille · famille | ville | fille | famille
-mc: ¿Cómo suena la ç de «garçon»? | garçon | Como s | Como k | Como z
+mc: ¿Cómo suena la ç de «garçon»? | garçon | Como s | Como k | Como «sh»
 mc: ¿Cómo suena «ph»? | photo | Como f | Como p | Como p y luego h
+mc: ¿Cómo suena «-tion»? | station · nation | Como «sion» | Como «tion» | Como «shon»
 dic: montagne | montaña
 dic: famille | familia
 dic: garçon | niño

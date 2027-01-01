@@ -74,12 +74,18 @@ def feminine(w):
     return {w + 'e'}
 
 
+# adverbios con sentido propio: no se dan por sabidos con el adjetivo, necesitan su tarjeta
+OWN_ADVERBS = {'heureusement', 'doucement', 'justement', 'franchement'}
+
+
 def adverb(fem, masc):
-    """adverbio en -ment: lent → lentement, vrai → vraiment, courant → couramment"""
-    if masc.endswith('ant'): return {masc[:-3] + 'amment'}
-    if masc.endswith('ent'): return {masc[:-3] + 'emment'}
-    if masc.endswith(('ai', 'i', 'é', 'u')): return {masc + 'ment'}
-    return {fem + 'ment'}
+    """adverbio en -ment: lent → lentement, vrai → vraiment, courant → couramment, évident → évidemment"""
+    if masc.endswith('ant'): out = {masc[:-3] + 'amment'}
+    # -ent: évidemment, pero lentement (del femenino); se aceptan las dos
+    elif masc.endswith('ent'): out = {masc[:-3] + 'emment', fem + 'ment'}
+    elif masc.endswith(('ai', 'i', 'é', 'u')): out = {masc + 'ment'}
+    else: out = {fem + 'ment'}
+    return out - OWN_ADVERBS
 
 
 def adjective_forms(w):
