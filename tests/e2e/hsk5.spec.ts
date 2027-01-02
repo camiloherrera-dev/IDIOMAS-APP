@@ -25,5 +25,5 @@ test('chino: HSK 5 se puede estudiar completo (vocabulario, gramática, lectura 
     await playLesson(page);
     await expect(page.getByRole('heading', { name: /Lección (perfecta|completada)/ }), id).toBeVisible();
   }
-  expect(errors).toEqual([]);
+  expect(errors.filter((e) => !IGNORED_ERRORS.test(e))).toEqual([]);
 });

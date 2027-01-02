@@ -71,6 +71,8 @@ test('ajustes: el tema Bosque se elige junto a Claro y Oscuro, y al salir vuelve
   await onboard(page, 'Alemán');
   await page.goto('/ajustes');
   const html = page.locator('html');
+  // la paleta se pone al arrancar la app: en WebKit se llegaba a leer antes y salía null
+  await expect(html).toHaveAttribute('data-palette', /.+/);
   const before = await html.getAttribute('data-palette');
   await page.getByRole('radio', { name: 'Bosque', exact: true }).first().click();
   await expect(html).toHaveAttribute('data-palette', 'bosque');
